@@ -356,7 +356,7 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
 
   return (
     <div className="min-h-[100dvh]">
-      <div ref={headRef} className="sticky top-0 z-20 bg-canvas pt-[env(safe-area-inset-top)]">
+      <div ref={headRef} data-sticky-head className="sticky top-0 z-20 bg-canvas pt-[env(safe-area-inset-top)]">
         <div className="max-w-[640px] mx-auto px-5 sm:px-6 h-14 flex items-center gap-2">
           <ExitLesson href={`/unit/${unit.id}`} />
           <LessonProgress titles={lesson.stages.map((s) => s.title)} index={index} sub={sub} onRecap={setRecap} />

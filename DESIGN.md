@@ -325,6 +325,7 @@ The Brilliant diagram language:
   - Remove duplicate value chips under the stage when the same value is already in the readouts.
 - **Formula:** the stage's formula renders under the stage in KaTeX, `body` size, centred.
 - **Codex thumbnails** render the sim with labels hidden (`data-thumb`), never shrunk.
+- **Sticky-stage rule (Bink, 2026-11-28; every sim, app-wide).** On phones a sim stage is sticky (pinned under the header) only if the stage plus its controls fit in the viewport at 390×844, minus the sticky top chrome (app header or lesson header) and the bottom chrome (tab bar or lesson action bar). Otherwise it scrolls normally, so no control is ever trapped under a pinned stage. "Its controls" are the open sliders and chips plus the closed "More controls" row; opening that row never unpins the stage. `SimView` measures this at runtime (`data-sticky="on|off"` on the stage wrapper) and re-checks on resize.
 
 ### 5.6b Changes to the v3 draft
 - **Stage padding 12, not 24.** At 390 px wide the stage is 342 px. 24 px padding would leave 290 px for the diagram, and 14 px labels would then need 19 viewBox units in a 400-wide sim. 12 px leaves 314 px.

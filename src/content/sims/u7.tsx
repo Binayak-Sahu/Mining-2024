@@ -1,5 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { T, INK, INK2, INK3, ON_LIGHT, ON_DEEP, GREYS, U, OK, BAD, OK_TEXT, BAD_TEXT, OK_LIGHT, BAD_LIGHT, BAD_PALE, LBL, Arrow, Axes, Dot, curve, pts, num, clamp, px, textW, scale, hue } from "@/components/sim/v3";
+import { T, INK, INK2, INK3, ON_LIGHT, ON_DEEP, GREYS, U, OK, BAD, BAD_TEXT, OK_LIGHT, BAD_LIGHT, BAD_PALE, LBL, Arrow, Dot, curve, pts, num, clamp, px, scale, hue } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
 /** §5.6 frames (v3e) = the legacy plot frames, so lesson hotspots and grips keep their coordinates. */
@@ -421,8 +421,10 @@ export const psychroSim: SimDef = {
           Rock
         </T>
         {/* statutory wet-bulb limits */}
-        <line x1={92} x2={122} y1={y305} y2={y305} style={{ stroke: INK }} strokeWidth={1.5} strokeDasharray="5 4" />
-        <line x1={92} x2={122} y1={y335} y2={y335} style={{ stroke: INK }} strokeWidth={1.5} />
+        {/* the limit lines run right to a bracket whose leader ends at lesson pin 3 (160,72) in every state */}
+        <line x1={92} x2={166} y1={y305} y2={y305} style={{ stroke: INK }} strokeWidth={1.5} strokeDasharray="5 4" />
+        <line x1={92} x2={166} y1={y335} y2={y335} style={{ stroke: INK }} strokeWidth={1.5} />
+        <line x1={166} x2={166} y1={y305} y2={82} style={{ stroke: INK }} strokeWidth={1.5} />
         <T x={126} y={y305 + 18}>30.5</T>
         <T x={126} y={y335 - 5}>33.5</T>
         {th(p.Td, 40, "Dry", U.deep)}

@@ -3,8 +3,7 @@
  * thick-seam BG vs LTCC, froth flotation circuit, and FLP/IS electrical zoning.
  */
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, Plot, clamp, rad, deg, polyline, Cracks } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { Arrow, clamp, rad, deg, Cracks } from "@/components/sim/svg";
 import { Axes, T, INK, INK2, INK3, OK_LIGHT, ON_LIGHT, ON_DEEP, GREYS, U, OK, BAD, BAD_TEXT, BAD_LIGHT, BAD_PALE, SURFACE, pts, num } from "@/components/sim/v3";
 
 /* =========================================================================

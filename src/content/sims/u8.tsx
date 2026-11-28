@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, Plot, clamp, polyline, Dim, Stream } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, polyline } from "@/components/sim/svg";
 import { SvgTex } from "@/components/sim/Tex";
 import { T as ET, INK as EINK, INK2 as EINK2, INK3 as EINK3, GREYS as EGREYS, U as EU, ON_LIGHT as EON_LIGHT, OK_LIGHT as EOK_LIGHT, BAD as EBAD, BAD_LIGHT as EBAD_LIGHT } from "@/components/sim/v3";
 import { T as T3, GREYS, Arrow as Arrow3, INK as BINK, INK3 as BINK3, U as BU, ON_LIGHT as BON } from "@/components/sim/v3";
@@ -75,13 +74,26 @@ export const bowditchSim: SimDef = {
     const k = 0.85;
     const X = (x: number) => 60 + x * k;
     const Y = (y: number) => 215 - y * k;
-    const ex = 400; // exaggeration of error for visibility
-    const exag = (arr: [number, number][]) => arr.map(([x, y], i): [number, number] => [X(V[i % V.length][0] + (x - V[i % V.length][0]) * ex), Y(V[i % V.length][1] + (y - V[i % V.length][1]) * ex)]);
-    const meas = exag(t.pts);
-    const cor = exag(t.cor);
+    // Errors are exaggerated for visibility: ×400, stepped down only when the drawn lines would run under the legend box
+    // (x 252–388, y 22–136) or off the stage. Display only; every readout uses the true values.
+    const exagBy = (ex: number) => (arr: [number, number][]) => arr.map(([x, y], i): [number, number] => [X(V[i % V.length][0] + (x - V[i % V.length][0]) * ex), Y(V[i % V.length][1] + (y - V[i % V.length][1]) * ex)]);
+    const clear = (pl: [number, number][]) =>
+      pl.every(([x, y], i) => {
+        if (x < 14 || x > 386 || y < 14 || y > 236) return false;
+        if (i === 0) return true;
+        const [x0, y0] = pl[i - 1];
+        for (let f = 0; f <= 1; f += 0.02) {
+          const sx = x0 + (x - x0) * f;
+          const sy = y0 + (y - y0) * f;
+          if (sx > 250 && sy > 20 && sy < 138) return false;
+        }
+        return true;
+      });
+    const ex = [400, 300, 200, 150, 100, 50].find((e) => clear(exagBy(e)(t.pts)) && clear(exagBy(e)(t.cor))) ?? 25;
+    const meas = exagBy(ex)(t.pts);
+    const cor = exagBy(ex)(t.cor);
     const truth = [...V, V[0]].map(([x, y]): [number, number] => [X(x), Y(y)]);
     const adj = !!p.show;
-    const state = t.prec >= 10000 ? "safe" : "unsafe";
     const line = adj ? cor : meas;
     const ends = meas;
     const lab: [number, number, "start" | "middle" | "end"][] = [
@@ -137,7 +149,7 @@ export const bowditchSim: SimDef = {
           True
         </T>
         <T x={376} y={220} anchor="end" fill={ON_LIGHT}>
-          Errors ×400
+          {`Errors ×${ex}`}
         </T>
       </g>
     );
@@ -593,7 +605,10 @@ export const koepeSim: SimDef = {
         <rect x={lx - 22} y={170 + tr} width={44} height={46} rx={3} style={{ fill: U.mid, stroke: INK3 }} strokeWidth={1.5} />
         <rect x={rx - 22} y={146 - tr} width={44} height={40} rx={3} style={{ fill: GREYS.light, stroke: INK3 }} strokeWidth={1.5} />
         <path d={`M ${lx} ${yL} Q ${(lx + rx) / 2} 226.5 ${rx} ${yR}`} fill="none" style={{ stroke: INK3 }} strokeWidth={1.5} strokeDasharray="5 4" />
-        <T x={26} y={132} fill={ON_LIGHT}>
+        {/* T₁ leader to the tight-side rope; lesson pin 2 (153,135) sits on it whatever the rope does */}
+        <line x1={52} x2={120} y1={135} y2={135} style={{ stroke: ON_LIGHT }} strokeWidth={1.5} />
+        <line x1={120} x2={lx - 3} y1={135} y2={135} style={{ stroke: INK3 }} strokeWidth={1.5} />
+        <T x={26} y={141} fill={ON_LIGHT}>
           T₁
         </T>
         <T x={296} y={132} fill={INK}>

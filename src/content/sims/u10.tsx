@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, clamp, SANS, Stream } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, Stream } from "@/components/sim/svg";
 import { T, INK, INK2, INK3, ON_LIGHT, ON_DEEP, GREYS, U, textW, OK, BAD, OK_LIGHT, BAD_LIGHT } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
@@ -18,8 +17,6 @@ export const ROLES = [
   { name: "Mining Sirdar", tier: 4, duty: "In charge of a smaller district: inspects working places, tests for gas, makes places safe and withdraws persons from danger." },
   { name: "Shotfirer", tier: 4, duty: "Charges, stems and fires shots under the regulations; tests for gas before firing; deals with misfires; accounts for explosives." },
 ];
-
-const LAWS = ["Mines Act 1952 / OSH&WC Code 2020", "Mines Rules 1955 · Rescue Rules 1985 · VT Rules", "CMR 2017 · MMR 1961 · CEA safety regs", "DGMS circulars & technical circulars", "Mine standing orders · SMP · SSR"];
 
 export const rolesSim: SimDef = {
   id: "u10-roles",

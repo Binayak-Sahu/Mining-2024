@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, clamp, rad, deg, polyline, Cracks, Stream } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, rad, deg, Cracks, Stream } from "@/components/sim/svg";
 import { T, LBL, INK, INK3, ON_LIGHT, GREYS, U, OK_LIGHT, BAD_LIGHT, BAD, OK, Arrow as V3Arrow, DimLine, pts, num, textW } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
@@ -310,6 +309,16 @@ export const matchSim: SimDef = {
         {/* dump bay */}
         <polygon points="338,96 372,96 364,128 344,128" fill={GREYS.deep} style={{ stroke: INK3 }} strokeWidth={1.5} strokeLinejoin="round" />
         {trucks}
+        {/* match-factor gauge (lesson pin 4 sits on its track at every input): MF 0 → 2 across x 100 → 300, tick at MF = 1 */}
+        <line x1={100} x2={300} y1={34} y2={34} style={{ stroke: INK3 }} strokeWidth={1.5} strokeLinecap="round" />
+        {[0, 0.5, 1.5, 2].map((m) => (
+          <line key={m} x1={100 + m * 100} x2={100 + m * 100} y1={30} y2={38} style={{ stroke: INK3 }} strokeWidth={1.5} />
+        ))}
+        <line x1={200} x2={200} y1={26} y2={42} style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
+        <circle cx={100 + clamp(r.mf, 0, 2) * 100} cy={34} r={6} style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} />
+        <T x={92} y={40} anchor="end" fill={INK}>
+          MF
+        </T>
         {/* labels */}
         <line x1={50} y1={68} x2={50} y2={104} style={{ stroke: INK3 }} strokeWidth={1.5} />
         <T x={24} y={62} fill={INK}>

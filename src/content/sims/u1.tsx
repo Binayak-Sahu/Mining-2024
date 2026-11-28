@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, Dim, clamp, rad, deg, Meter } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, rad, deg } from "@/components/sim/svg";
 import { T, INK, INK2, INK3, ON_LIGHT, GREYS, U, LBL, HeatRamp, num, OK_LIGHT, BAD_LIGHT, textW } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
@@ -109,8 +108,14 @@ export const coalRank: SimDef = {
             </g>
           );
         })}
+        {/* Ro scale rail beside the ladder (x 164, fixed): the pointer slides on it, so lesson pin 4 (150,178) marks the Ro scale at every depth */}
+        <line x1={164} x2={164} y1={CR.top} y2={CR.bottom} style={{ stroke: INK3 }} strokeWidth={1.5} strokeLinecap="round" />
+        {RANKS.map((r, i) => (
+          <line key={r.name} x1={161} x2={167} y1={bandTop(i)} y2={bandTop(i)} style={{ stroke: INK3 }} strokeWidth={1.5} />
+        ))}
+        <line x1={164} x2={CR.lx - 19} y1={py} y2={py} style={{ stroke: INK }} strokeWidth={1.5} />
         <path d={`M${CR.lx - 6} ${py} l-13 -8 v16 z`} style={{ fill: INK }} strokeLinejoin="round" />
-        <SvgTex x={CR.lx - 22} y={ly} tex="R_o" size={LBL} anchor="end" color="var(--text)" />
+        <SvgTex x={158} y={ly} tex="R_o" size={LBL} anchor="end" color="var(--text)" />
       </g>
     );
   },

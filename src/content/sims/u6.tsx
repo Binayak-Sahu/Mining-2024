@@ -1,5 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { T, textW, OK, INK, INK3, ON_LIGHT, ON_DEEP, GREYS, U, BAD, OK_TEXT, BAD_TEXT, OK_LIGHT, BAD_LIGHT, BAD_PALE, Arrow, pts, num, clamp, LBL } from "@/components/sim/v3";
+import { T, textW, OK, INK, INK3, ON_LIGHT, ON_DEEP, GREYS, U, BAD, OK_LIGHT, BAD_LIGHT, Arrow, pts, clamp, LBL } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
 /* ---------------- Depillaring goaf & main fall ---------------- */

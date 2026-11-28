@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Plot, sample, clamp, polyline } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, polyline } from "@/components/sim/svg";
 import { erf } from "./u3";
 import { T, Axes, Dot, U, INK, INK3, curve as v3curve, scale as v3scale, clamp as v3clamp } from "@/components/sim/v3";
 import { GREYS, INK2, ON_LIGHT, SURFACE, DimLine, pts, textW } from "@/components/sim/v3";
@@ -442,6 +441,8 @@ export const radarSim: SimDef = {
         </T>
         <g clipPath="url(#u9-radar-plot)">
           {fitOk && <line x1={sx(0)} y1={sy(r.a)} x2={xe} y2={sy(Math.max(0, r.a + r.b * Math.min(r.tfp, 130)))} style={{ stroke: U.deep }} strokeWidth={2} strokeDasharray="6 4" strokeLinecap="round" />}
+          {/* the 1/v trend the readings scatter about (1/v = (tf − t)/A, the same law the readings are drawn from); lesson pin 1 sits on it */}
+          <line x1={sx(0)} y1={sy(p.tf / 200)} x2={xf} y2={sy(0)} style={{ stroke: INK3 }} strokeWidth={1.5} strokeDasharray="1.5 4" strokeLinecap="round" />
           <line x1={xn} x2={xn} y1={14} y2={204} style={{ stroke: INK3 }} strokeWidth={1.5} strokeDasharray="3 3" />
           <line x1={xf} x2={xf} y1={14} y2={204} style={{ stroke: INK }} strokeWidth={2} strokeLinecap="round" />
           {r.pts.map(([t, y], i) => (
@@ -457,6 +458,7 @@ export const radarSim: SimDef = {
         </T>
         {/* legend */}
         <g>
+          <line x1={20} x2={37} y1={266} y2={266} style={{ stroke: INK3 }} strokeWidth={1.5} strokeDasharray="1.5 4" strokeLinecap="round" />
           <circle cx={30} cy={266} r={3} style={{ fill: INK }} />
           <T x={42} y={272}>
             1/v (h/mm)
