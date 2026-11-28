@@ -54,8 +54,8 @@ export const U7L5_FLOW: FlowScreen[] = [
     answer: 0,
     why: [
       "Lignite and subbituminous coals started self-heating around 30 °C; the bituminous coals only near 60 °C and above.",
-      "Bituminous coals tested needed about 60 °C or more, roughly twice the low-rank figure.",
-      "The lowest self-heating temperatures were measured for lignite and subbituminous coals; the bituminous coals tested needed about 60 °C or more.",
+      "The bituminous coals tested needed roughly twice the low-rank starting temperature.",
+      "The lowest temperatures measured were for lignite and subbituminous coals, the lowest ranks.",
       "Self-heating temperature varied with rank in the tests.",
     ],
     concept: "Low-rank coals self-heat at lower temperatures",
@@ -69,7 +69,7 @@ export const U7L5_FLOW: FlowScreen[] = [
   {
     kind: "reveal",
     prompt: "Tap the ratio that fresh air leaking into the sample cannot fool.",
-    hotspot: { x: 232, y: 22, title: "Graham's ratio", body: "CO formed divided by the oxygen deficiency. Leaking fresh air dilutes both in the same proportion, so the ratio stays put. Its trend, test after test, is what matters." },
+    hotspot: { x: 232, y: 22, title: "Graham's ratio", body: "CO formed ÷ oxygen deficiency. Leaking fresh air dilutes both alike, so the ratio holds. Watch its trend, test after test." },
     src: ["usbm-ri8474", "cmr-2017"],
   },
   {

@@ -4,7 +4,7 @@ import type { FlowScreen } from "@/lib/types";
 export const U7L2_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "An airway carries 40 m³/s. The district now needs 80 m³/s through the same airway. How much more pressure must the fan give it?",
+    q: "Same airway, 40 → 80 m³/s. How much more pressure must the fan give?",
     options: ["Twice the pressure", "Four times the pressure", "About 1.4 times the pressure", "The same pressure, run longer"],
     answer: 1,
     why: [
@@ -62,7 +62,7 @@ export const U7L2_FLOW: FlowScreen[] = [
     goal: (_p, o) => o.Q1 >= 45,
     // Fan pressure and airway resistances stay fixed: only the regulator changes.
     couple: (p) => ({ ...p, Pf: 1500, R0: 0.1, R1: 0.4, R2: 0.2 }),
-    after: "District 1 gained air only because the regulator choked district 2. The whole mine now resists more, so the fan delivers less air in total.",
+    after: "District 1 gained air only because district 2 was choked. The whole mine now resists more, so total airflow fell.",
     src: ["usbm-b589"],
   },
   {
@@ -109,7 +109,7 @@ export const U7L2_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Overman",
-    scene: "Tubs pass a ventilation door between the main intake and return every few minutes. The haulage crew wants to wedge it open for the shift. The second door of the pair is shut.",
+    scene: "Tubs pass a ventilation door between the main intake and return every few minutes. The haulage crew wants to wedge it open for the shift.",
     claimBy: "The haulage in-charge",
     claim: "The other door is closed, so propping this one open costs us no air.",
     options: ["Agree: one shut door is all a pair needs", "Refuse: doors must self-close, never propped", "Agree, if the fan speed is raised for the shift", "Refuse: only the Manager may open this door"],

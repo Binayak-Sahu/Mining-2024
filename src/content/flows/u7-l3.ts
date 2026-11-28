@@ -5,7 +5,7 @@ export const U7L3_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A roof fall partly blocks the main return. Nobody touches the fan. What happens to the air it delivers?",
-    options: ["It stays the same: the fan is unchanged", "It falls: the fan now works against more resistance", "It rises: the fan pushes harder to compensate", "It stops until the fan is reset"],
+    options: ["It stays the same, since the fan is unchanged", "It falls: more resistance means less air", "It rises: the fan pushes harder to compensate", "It stops until the fan is reset"],
     answer: 1,
     why: [
       "A fan has no fixed output. What it delivers depends on the mine it is pushing against too.",
@@ -92,7 +92,7 @@ export const U7L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A mine moves its main fan to a site at a much higher elevation. What changes in its performance?",
-    options: ["Its pressure at each quantity, which falls with density", "Nothing: a fan curve is fixed", "Only its efficiency, which falls", "Only its speed, which rises"],
+    options: ["Its pressure, which drops in thinner air", "Nothing, because a fan curve is fixed by its maker", "Only its efficiency, which falls with height", "Only its speed, which rises to compensate"],
     answer: 0,
     why: [
       "Fan pressure follows air density, so the same fan at a higher, thinner site gives less pressure for the same quantity.",
