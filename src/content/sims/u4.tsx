@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, Plot, sample, clamp, Meter } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp } from "@/components/sim/svg";
 import { OK_LIGHT, BAD_LIGHT, BAD_PALE, LBL, Dot, Axes, curve, scale, BAD, SURFACE } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 import { T, INK, INK2, INK3, ON_LIGHT, GREYS, U, hue } from "@/components/sim/v3";

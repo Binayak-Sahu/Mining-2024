@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, Dim, clamp, rad } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, rad } from "@/components/sim/svg";
 import { T, INK, INK3, ON_LIGHT, GREYS, U, OK_LIGHT } from "@/components/sim/v3";
 import * as F3 from "@/components/sim/v3";
 
@@ -57,7 +56,6 @@ export const accessSim: SimDef = {
     ];
     const max = Math.max(...bars.map((b) => b.v));
     const seamY = yS + 28 <= 221 ? yS + 28 : yS - 30;
-    const panelH = bars.length * 28 + 12;
     return (
       <g>
         <defs>

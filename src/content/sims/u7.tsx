@@ -1,5 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { T, INK, INK2, INK3, ON_LIGHT, ON_DEEP, GREYS, U, OK, BAD, OK_TEXT, BAD_TEXT, OK_LIGHT, BAD_LIGHT, BAD_PALE, LBL, Arrow, Axes, Dot, curve, pts, num, clamp, px, textW, scale, hue } from "@/components/sim/v3";
+import { T, INK, INK2, INK3, ON_LIGHT, ON_DEEP, GREYS, U, OK, BAD, BAD_TEXT, OK_LIGHT, BAD_LIGHT, BAD_PALE, LBL, Arrow, Dot, curve, pts, num, clamp, px, scale, hue } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
 /** §5.6 frames (v3e) = the legacy plot frames, so lesson hotspots and grips keep their coordinates. */

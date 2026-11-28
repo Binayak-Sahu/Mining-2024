@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Plot, sample, clamp, polyline } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, polyline } from "@/components/sim/svg";
 import { erf } from "./u3";
 import { T, Axes, Dot, U, INK, INK3, curve as v3curve, scale as v3scale, clamp as v3clamp } from "@/components/sim/v3";
 import { GREYS, INK2, ON_LIGHT, SURFACE, DimLine, pts, textW } from "@/components/sim/v3";

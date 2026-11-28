@@ -1,6 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { C, Txt, Arrow, Plot, clamp, polyline, Dim, Stream } from "@/components/sim/svg";
-import { MAT } from "@/components/sim/defs";
+import { clamp, polyline } from "@/components/sim/svg";
 import { SvgTex } from "@/components/sim/Tex";
 import { T as ET, INK as EINK, INK2 as EINK2, INK3 as EINK3, GREYS as EGREYS, U as EU, ON_LIGHT as EON_LIGHT, OK_LIGHT as EOK_LIGHT, BAD as EBAD, BAD_LIGHT as EBAD_LIGHT } from "@/components/sim/v3";
 import { T as T3, GREYS, Arrow as Arrow3, INK as BINK, INK3 as BINK3, U as BU, ON_LIGHT as BON } from "@/components/sim/v3";
@@ -81,7 +80,6 @@ export const bowditchSim: SimDef = {
     const cor = exag(t.cor);
     const truth = [...V, V[0]].map(([x, y]): [number, number] => [X(x), Y(y)]);
     const adj = !!p.show;
-    const state = t.prec >= 10000 ? "safe" : "unsafe";
     const line = adj ? cor : meas;
     const ends = meas;
     const lab: [number, number, "start" | "middle" | "end"][] = [
