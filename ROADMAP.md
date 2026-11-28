@@ -69,7 +69,7 @@ Delivered:
 - §11.1: a mining **degree** holder sits only paper (a); a mining **diploma** holder or other candidate sits (a), (b) and (c).
 - No conflict with the 2021 amendment: G.S.R. 555(E) substitutes §1.3, 1.6, 1.8, 2.0–2.6, 4.2, 8.0 and 10.0–10.2 only. §11 and Annexure I are unchanged.
 - The Legislation item names the Mines Act 1952, Mines Rules 1955, CMR 2017, Mines Rescue Rules 1985, CEA Regulations 2010 and MVTR 1966. Three of those are now historical (CLAUDE.md, OSH Rules 2026). The map keeps the line as printed; lessons teach current law.
-- Limits: Legislation is one paragraph (3 lines), so line counts understate the law syllabus (Phase 17 law books cover it). No source gives marks per topic, so lines are unweighted. `coverage/_cmr_regs.json` (the old CMR-heading stand-in) is no longer read.
+- Limits: Legislation is one paragraph (3 lines), so line counts understate the law syllabus (Phase 17 law books cover it). No source gives marks per topic, so lines are unweighted. The old CMR-heading stand-in file was deleted in Phase 15.5 polish (2026-11-28).
 
 **Top gaps (full list in `coverage/MAP.md`).** Rank = syllabus lines, then NITR lines:
 1. Mine management: organisation, leadership, conflict, motivation (27 lines, paper a): new lesson in u9.
@@ -135,7 +135,7 @@ Delivered:
 ### 16 — Deep theory (52 remaining theory stages): next
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
-- **Owner choice open:** a degree holder sits only paper (a). Counting paper (a) alone gives U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1. The order above counts all three papers (the diploma route, and the whole syllabus). Pick one; the default is all three papers.
+- **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
 - Convert 4–5 lessons per run through `.claude/skills/sourced-flow/SKILL.md`.
 - Gap lessons from the ranked list are appended at the end of their units (each unit keeps its separate boss; stage indexes untouched). "Screens in an existing lesson" gaps become new stages appended at the end of that lesson's stage list.
 
