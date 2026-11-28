@@ -143,7 +143,7 @@ Delivered:
 Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U6 → U5 → U4 → U3 → U2 → U1 → U9 → U8. **U10 is excluded** (Phase 17 makes it an overview; its gap rows g-accidents-safety, g-occupational-health and g-statute-admin wait for Phase 17). Inside each unit: theory stages without a `flow:` in lesson order, then that unit's gaps from `coverage/MAP.md` in rank order. "screens in <lesson>" = a new stage appended at the end of that lesson; "new lesson" = appended at the end of the unit. Each run takes the next 4–5 unchecked items.
 
 **U7**
-- [ ] u7-l2 Airflow: Atkinson's Law & Networks
+- [x] u7-l2 Airflow: Atkinson's Law & Networks
 - [ ] u7-l3 Fans, Stall & NVP
 - [ ] u7-l4 Heat (theory stage)
 - [ ] u7-l5 Spontaneous combustion (theory stage)

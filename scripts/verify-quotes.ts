@@ -23,6 +23,7 @@ const SOURCE_FILE: Record<string, string> = {
   "niosh-ic9486-ch10": "research/cache/niosh-ic9486.txt",
   "niosh-hoc": "research/cache/niosh-hoc.txt",
   "cmr-2017-153": "src/content/statutes.ts",
+  "cmr-2017": "sources/CMR 2017.txt",
 };
 
 function norm(t: string): string {

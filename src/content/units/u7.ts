@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { dust, es, pump, ratios } from "../sims/u7";
 import { U7L1_FLOW } from "../flows/u7-l1";
+import { U7L2_FLOW } from "../flows/u7-l2";
 
 export const U7: Unit = {
   id: "u7",
@@ -170,6 +171,12 @@ export const U7: Unit = {
             ],
             tags: ["ventilation", "Atkinson", "network"],
           },
+          flow: U7L2_FLOW,
+          flowSummary: [
+            "Twice the air needs four times the pressure: friction grows with the square of the flow.",
+            "Splits between the same two junctions share one pressure drop; a regulator adds resistance to steer air, at the cost of total flow.",
+            "Leakage is a parallel path back to the fan, so air is judged where it reaches the workings.",
+          ],
         },
         {
           kind: "sim",

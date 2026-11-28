@@ -5,6 +5,46 @@ import type { Reference } from "@/lib/types";
  * during authoring (accessed date below); claims are paraphrased, never copied.
  */
 export const REFS: Record<string, Reference> = {
+  "usbm-b385": {
+    title: "Engineering Factors in the Ventilation of Metal Mines (Bulletin 385)",
+    author: "C.E. McElroy, US Bureau of Mines",
+    publisher: "US Government Printing Office, 1935, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/206400/cdc_206400_DS1.pdf",
+    accessed: "2026-11-28",
+    tier: 2,
+    licence: "public-domain",
+    where: "Rock temperatures; Natural draft, pp. 91–92",
+  },
+  "reddy-wang-1992": {
+    title: "An experimental setup for multiple-fan ventilation systems (SME preprint 92-223)",
+    author: "N.P. Reddy, Y.J. Wang (West Virginia University)",
+    publisher: "Society for Mining, Metallurgy, and Exploration, 1992, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/215224/cdc_215224_DS1.pdf",
+    accessed: "2026-11-28",
+    tier: 2,
+    licence: "copyright",
+    where: "Introduction (fan stall)",
+  },
+  "usbm-b589": {
+    title: "Introduction to Mine Ventilating Principles and Practices (Bulletin 589)",
+    author: "D.S. Kingery, US Bureau of Mines",
+    publisher: "US Government Printing Office, 1960, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/206398/cdc_206398_DS1.pdf",
+    accessed: "2026-11-28",
+    tier: 2,
+    licence: "public-domain",
+    where: "Fundamentals of airflow, pp. 16–21; Mechanical ventilation, pp. 22–36",
+  },
+  "cmr-2017": {
+    title: "Coal Mines Regulations 2017 (Gazette of India, G.S.R. 1449(E))",
+    author: "Ministry of Labour & Employment, Government of India",
+    publisher: "Gazette of India Extraordinary, Part II Sec. 3(i), 2017 (copy in sources/CMR 2017.txt)",
+    url: "https://dgms.gov.in/",
+    accessed: "2026-11-28",
+    tier: 1,
+    licence: "govt-India",
+    where: "Fire precautions (Gazette pp. 232–233) and Ch. XII Ventilation (Gazette pp. 245–249)",
+  },
   "niosh-ic9486-ch1": {
     title: "Handbook for Methane Control in Mining (IC 9486), ch. 1: Methane control fundamentals",
     author: "F.N. Kissell (ed.), NIOSH",
