@@ -5,6 +5,36 @@ import type { Reference } from "@/lib/types";
  * during authoring (accessed date below); claims are paraphrased, never copied.
  */
 export const REFS: Record<string, Reference> = {
+  "usbm-ri9346": {
+    title: "Large-Scale Studies of Spontaneous Combustion of Coal (RI 9346)",
+    author: "A.C. Smith, Y. Miron, C.P. Lazzara, US Bureau of Mines",
+    publisher: "US Bureau of Mines, 1991, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/10568/cdc_10568_DS1.pdf",
+    accessed: "2026-11-28",
+    tier: 2,
+    licence: "public-domain",
+    where: "Abstract; Discussion",
+  },
+  "usbm-ri8474": {
+    title: "Spontaneous Combustion Susceptibility of U.S. Coals (RI 8474)",
+    author: "J.M. Kuchta, V.R. Rowe, D.S. Burgess, US Bureau of Mines",
+    publisher: "US Bureau of Mines, 1980, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/201702/cdc_201702_DS1.pdf",
+    accessed: "2026-11-28",
+    tier: 2,
+    licence: "public-domain",
+    where: "Abstract; Introduction",
+  },
+  "niosh-heat-2016": {
+    title: "Criteria for a Recommended Standard: Occupational Exposure to Heat and Hot Environments (Pub. 2016-106)",
+    author: "B. Jacklitsch et al., NIOSH",
+    publisher: "NIOSH / CDC, US Dept. of Health and Human Services, 2016, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/37911/cdc_37911_DS1.pdf",
+    accessed: "2026-11-28",
+    tier: 2,
+    licence: "public-domain",
+    where: "Glossary; §3.2.3 Evaporation; §4.1–4.2; Ch. 5 opening",
+  },
   "usbm-b385": {
     title: "Engineering Factors in the Ventilation of Metal Mines (Bulletin 385)",
     author: "C.E. McElroy, US Bureau of Mines",

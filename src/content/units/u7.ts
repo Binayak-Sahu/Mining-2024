@@ -3,6 +3,7 @@ import { dust, es, pump, ratios } from "../sims/u7";
 import { U7L1_FLOW } from "../flows/u7-l1";
 import { U7L2_FLOW } from "../flows/u7-l2";
 import { U7L3_FLOW } from "../flows/u7-l3";
+import { U7L4_FLOW } from "../flows/u7-l4";
 
 export const U7: Unit = {
   id: "u7",
@@ -430,6 +431,12 @@ export const U7: Unit = {
             ],
             tags: ["heat", "psychrometry", "CMR"],
           },
+          flow: U7L4_FLOW,
+          flowSummary: [
+            "The body sheds heat by evaporating sweat; humid air blocks it, so CMR 2017 limits the wet bulb, not the dry bulb.",
+            "Faster air raises evaporative cooling: above 30.5 °C wet bulb the face needs air at 1 m/s, and above 33.5 °C no one may work.",
+            "Heat stroke is an emergency: cool the worker fast and get medical care.",
+          ],
         },
         {
           kind: "sim",

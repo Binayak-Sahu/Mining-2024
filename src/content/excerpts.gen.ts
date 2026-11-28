@@ -435,6 +435,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "§4.2 Acute heat disorders"
       },
       {
+        "excerpt": "a major factor associated with worker heat-related illness",
+        "location": "Executive summary"
+      },
+      {
         "excerpt": "acclimatization plan for new and returning workers",
         "location": "Executive summary"
       }
@@ -457,6 +461,110 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "a speed of not less than one meter per second",
         "location": "Reg. 153(2)(d)"
+      }
+    ]
+  },
+  "u7-l5": {
+    "usbm-ri9346": [
+      {
+        "excerpt": "the oxidation rate of coal is a temperature-dependent reaction",
+        "location": "Discussion, Development of reaction zone"
+      },
+      {
+        "excerpt": "increasing with decreasing particle size",
+        "location": "Discussion"
+      },
+      {
+        "excerpt": "the heat of wetting can cause greater temperature",
+        "location": "Discussion"
+      },
+      {
+        "excerpt": "there is an optimum ventilation rate to promote and sustain self-heating",
+        "location": "Discussion"
+      },
+      {
+        "excerpt": "the freshness of the coal surfaces, the heat-of-wetting effect",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "instead of dissipating the heat, the ventilation flow will aggravate conditions",
+        "location": "Discussion"
+      },
+      {
+        "excerpt": "thermal runaway occurring near the center of the coalbed after 23 days",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "CO is the most sensitive indicator of the early stages of coal oxidation",
+        "location": "Discussion, Gas adsorption and emission"
+      },
+      {
+        "excerpt": "several sources of CO 2 are usually present in",
+        "location": "Discussion"
+      }
+    ],
+    "usbm-ri8474": [
+      {
+        "excerpt": "without excessive removal of the heat generated",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "The optimum air leakage flows for self-heating are rather low",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "gob areas are again the most suspect",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Balancing the pressure across the mine roadways",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "leakage paths develop as a result of mining stresses",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "subbituminous coals can be as low as 30° C",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "presence of CO alone in a mine is not necessarily an indication",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "independent of normal ventilation or dilution",
+        "location": "Introduction"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "worked in panels having independent ventilation",
+        "location": "Precautions against spontaneous heating, Gazette p. 232"
+      },
+      {
+        "excerpt": "within the incubation period of the coal seam",
+        "location": "same"
+      },
+      {
+        "excerpt": "No coal, shale or other carbonaceous material shall be left or stacked",
+        "location": "same"
+      },
+      {
+        "excerpt": "A panel shall be isolated by adequate stoppings as soon as",
+        "location": "same"
+      },
+      {
+        "excerpt": "with a view to determining the ratio CO-",
+        "location": "same, early-detection clause"
+      },
+      {
+        "excerpt": "successive tests show any steady increase",
+        "location": "same"
+      },
+      {
+        "excerpt": "shall be immediately withdrawn from the mine",
+        "location": "Precautions after a fire has broken out, Gazette p. 233"
       }
     ]
   }
