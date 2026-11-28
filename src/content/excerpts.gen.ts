@@ -343,6 +343,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "may operate with or against the mechanical draft",
         "location": "same"
+      },
+      {
+        "excerpt": "All fan-performance data are based upon a standard density",
+        "location": "Selection of fans"
+      },
+      {
+        "excerpt": "pressure is the intake quantity squared times the R factor",
+        "location": "Ventilation planning example"
       }
     ],
     "usbm-b385": [
@@ -385,6 +393,70 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the electrical supply or the other source of drive to any auxiliary fan",
         "location": "Installation and maintenance of mechanical ventilator, Gazette p. 247"
+      }
+    ]
+  },
+  "u7-l4": {
+    "niosh-heat-2016": [
+      {
+        "excerpt": "The evaporation of water (sweat) from the skin surface results in a heat loss",
+        "location": "§3.2.3 Evaporation"
+      },
+      {
+        "excerpt": "a function of air motion (Va) and the water vapor pressure difference",
+        "location": "§3.2.3"
+      },
+      {
+        "excerpt": "even though sweating continues … the evaporation of sweat is inhibited",
+        "location": "§4.1 Physiologic responses"
+      },
+      {
+        "excerpt": "even if the ambient dry temperature is within a comfortable range",
+        "location": "§4.1"
+      },
+      {
+        "excerpt": "The lowest temperature to which the ambient air can be cooled by evaporation",
+        "location": "Glossary, Temperature, psychrometric wet bulb"
+      },
+      {
+        "excerpt": "humidity or, more precisely, water … vapor pressure; (3) air velocity",
+        "location": "Ch. 5 Measurement of heat stress, opening"
+      },
+      {
+        "excerpt": "Sweating results in significant dehydration",
+        "location": "§4.1"
+      },
+      {
+        "excerpt": "failure of the temperature-regulating mechanism",
+        "location": "Glossary, Heat stroke"
+      },
+      {
+        "excerpt": "Heat stroke is a medical emergency, and rapidly cooling the affected worker is imperative.",
+        "location": "§4.2 Acute heat disorders"
+      },
+      {
+        "excerpt": "acclimatization plan for new and returning workers",
+        "location": "Executive summary"
+      }
+    ],
+    "usbm-b385": [
+      {
+        "excerpt": "Virgin mine-rock temperatures increase with depth",
+        "location": "Natural draft, p. 91"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "excessive rise of temperature or humidity which may be harmful",
+        "location": "Ch. XII, Standard of ventilation"
+      },
+      {
+        "excerpt": "the wet bulb temperature in any working place does not exceed 33.5",
+        "location": "Ch. XII, Standard of ventilation (Reg. 153(2)(d))"
+      },
+      {
+        "excerpt": "a speed of not less than one meter per second",
+        "location": "Reg. 153(2)(d)"
       }
     ]
   }

@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { dust, es, pump, ratios } from "../sims/u7";
 import { U7L1_FLOW } from "../flows/u7-l1";
 import { U7L2_FLOW } from "../flows/u7-l2";
+import { U7L3_FLOW } from "../flows/u7-l3";
 
 export const U7: Unit = {
   id: "u7",
@@ -301,6 +302,12 @@ export const U7: Unit = {
             ],
             tags: ["fans", "NVP", "stall"],
           },
+          flow: U7L3_FLOW,
+          flowSummary: [
+            "The fan runs where its curve meets the mine's resistance curve, so more resistance means less air.",
+            "Fan laws: quantity follows speed, pressure speed squared, power speed cubed.",
+            "Natural draft comes from the weight difference of air columns; it changes with the seasons and can help or oppose the fan.",
+          ],
         },
         {
           kind: "sim",

@@ -144,7 +144,7 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 
 **U7**
 - [x] u7-l2 Airflow: Atkinson's Law & Networks
-- [ ] u7-l3 Fans, Stall & NVP
+- [x] u7-l3 Fans, Stall & NVP
 - [ ] u7-l4 Heat (theory stage)
 - [ ] u7-l5 Spontaneous combustion (theory stage)
 - [ ] u7-l6 Coal dust (theory stage)
