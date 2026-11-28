@@ -1,6 +1,10 @@
 import type { Unit } from "@/lib/types";
 import { dust, es, pump, ratios } from "../sims/u7";
 import { U7L1_FLOW } from "../flows/u7-l1";
+import { U7L2_FLOW } from "../flows/u7-l2";
+import { U7L3_FLOW } from "../flows/u7-l3";
+import { U7L4_FLOW } from "../flows/u7-l4";
+import { U7L5_FLOW } from "../flows/u7-l5";
 
 export const U7: Unit = {
   id: "u7",
@@ -170,6 +174,12 @@ export const U7: Unit = {
             ],
             tags: ["ventilation", "Atkinson", "network"],
           },
+          flow: U7L2_FLOW,
+          flowSummary: [
+            "Twice the air needs four times the pressure: friction grows with the square of the flow.",
+            "Splits between the same two junctions share one pressure drop; a regulator adds resistance to steer air, at the cost of total flow.",
+            "Leakage is a parallel path back to the fan, so air is judged where it reaches the workings.",
+          ],
         },
         {
           kind: "sim",
@@ -294,6 +304,12 @@ export const U7: Unit = {
             ],
             tags: ["fans", "NVP", "stall"],
           },
+          flow: U7L3_FLOW,
+          flowSummary: [
+            "The fan runs where its curve meets the mine's resistance curve, so more resistance means less air.",
+            "Fan laws: quantity follows speed, pressure speed squared, power speed cubed.",
+            "Natural draft comes from the weight difference of air columns; it changes with the seasons and can help or oppose the fan.",
+          ],
         },
         {
           kind: "sim",
@@ -416,6 +432,12 @@ export const U7: Unit = {
             ],
             tags: ["heat", "psychrometry", "CMR"],
           },
+          flow: U7L4_FLOW,
+          flowSummary: [
+            "The body sheds heat by evaporating sweat; humid air blocks it, so CMR 2017 limits the wet bulb, not the dry bulb.",
+            "Faster air raises evaporative cooling: above 30.5 °C wet bulb the face needs air at 1 m/s, and above 33.5 °C no one may work.",
+            "Heat stroke is an emergency: cool the worker fast and get medical care.",
+          ],
         },
         {
           kind: "sim",
@@ -537,6 +559,12 @@ export const U7: Unit = {
             ],
             tags: ["spontaneous combustion", "fire", "gas ratios"],
           },
+          flow: U7L5_FLOW,
+          flowSummary: [
+            "Coal self-heats when oxidation heat builds faster than air removes it; slow leakage through goaf is the worst case.",
+            "Fines, fresh surfaces and low-rank coals react most readily.",
+            "CO is the earliest sign; trend the CO-formed/oxygen-absorbed ratio and act on a steady rise.",
+          ],
         },
         {
           kind: "sim",

@@ -157,7 +157,7 @@ export interface Reference {
   author: string;
   publisher: string;
   url: string;
-  accessed: "2026-11-25";
+  accessed: "2026-11-25" | "2026-11-28";
   tier: 1 | 2 | 3;
   licence: "public-domain" | "govt-India" | "free-personal-use" | "copyright";
   /** Where in the source the cited material sits. */

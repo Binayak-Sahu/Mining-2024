@@ -15,7 +15,22 @@ The owner's decisions, the phase plan and a run log. `BUILD_PROGRESS.md` holds t
 7. **Every concept flow includes role-based situation screens.** Roles vary across a unit. The correct option must not be predictable by position or length.
 
 ## Statute gate: pending
-_(none. Proposed statutory changes are listed here as old → new, source, location, and are applied only after owner approval.)_
+_Proposed statutory changes are listed here as old → new, source, location, and are applied only after owner approval._
+
+**Phase 16 run 1 (2026-11-28): proposed NEW entries for `src/content/statutes.ts`** (none exist today, so "old" is "—"). All text is in `sources/CMR 2017.txt` (G.S.R. 1449(E), 27-11-2017). The flows already teach these rules **without** regulation numbers or values; approving them lets later flows cite the number and value.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G1 | — | Every connection between a main intake and a main return airway has at least two doors, spaced so one is always closed (or the connection is sealed). | CMR 2017 Reg. 158(4), Gazette p. 248 | u7-l2 situation |
+| G2 | — | Ventilation doors are self-closing and never propped or fixed open; a door kept open frequently needs a door attendant every shift; the door frame is built up in masonry/concrete not less than 25 cm thick. | CMR 2017 Reg. 159(3)–(5), Gazette p. 248 | u7-l2 situation (no value used) |
+| G3 | — | Stoppings between main intake and main return: masonry/brick or unreinforced concrete ≥ 25 cm (reinforced ≥ 15 cm), plastered to prevent leakage. | CMR 2017 Reg. 159(7), Gazette p. 248 | not used yet |
+| G4 | — | Main mechanical ventilator on the surface, ≥ 10 m from the shaft/incline opening; separate electric circuit; two power sources; a recording instrument continuously registering pressure; air current reversible. | CMR 2017 Reg. 154(1)–(5), Gazette pp. 245–246 | u7-l3 (recorder, reversal; no value used) |
+| G5 | — | Ventilation officer checks main fan speed, motor current and fan-drift water gauge at least once a day and investigates any unusual water-gauge change; determines fan efficiency at least once in three months. | CMR 2017 Reg. 46(1)(f)–(g) | u7-l3 situation (no value used) |
+| G6 | — | On stoppage of a main fan or booster fan, the power to any auxiliary fan is disconnected immediately (sequence control); stoppages are recorded and the manager decides on disconnecting the mine's supply. | CMR 2017 Reg. 156(6)–(7), Gazette pp. 246–247 | not used yet |
+| G7 | — | Spontaneous heating: panels with independent ventilation; panel size allows full extraction within the seam's incubation period; no coal/shale left or stacked belowground; panel isolated as soon as goaved out; return air of every depillaring district and un-isolated goaf tested for CO at least once in 7 days (approved automatic detector) and fully analysed at least once in 30 days for the CO-formed/O₂-absorbed ratio; a steady rise → locate and deal with the heating. | CMR 2017 Reg. 137(1)–(4), (9), (12), Gazette p. 232 | u7-l5 (no reg. number, no 7/30-day values used) |
+| G8 | — | On smoke or other signs of fire or spontaneous heating, all persons not needed to deal with it are withdrawn from the mine. | CMR 2017 Reg. 138(1), Gazette p. 233 | not used yet |
+
+Note for the owner: `statutes.ts` cites the quantity rule as Reg. 153(2)(a) but its wording omits that the quantity must pass "along the last ventilation connection in the district" (the in-bye-most gallery). Proposed wording change for entry **air-quantity**: old "Air quantity at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output." → new "… whichever is larger, passing along the last ventilation connection (in-bye-most gallery) of every ventilating district." Source: CMR 2017 Reg. 153(2)(a), Gazette p. 245. u7-l2 teaches the "last ventilation connection" point without the numbers.
 
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
@@ -139,12 +154,110 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): next
+### 16 — Deep theory (52 remaining theory stages): in progress (4/75 queue items done)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
 - Convert 4–5 lessons per run through `.claude/skills/sourced-flow/SKILL.md`.
 - Gap lessons from the ranked list are appended at the end of their units (each unit keeps its separate boss; stage indexes untouched). "Screens in an existing lesson" gaps become new stages appended at the end of that lesson's stage list.
+
+#### Phase 16 queue
+Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U6 → U5 → U4 → U3 → U2 → U1 → U9 → U8. **U10 is excluded** (Phase 17 makes it an overview; its gap rows g-accidents-safety, g-occupational-health and g-statute-admin wait for Phase 17). Inside each unit: theory stages without a `flow:` in lesson order, then that unit's gaps from `coverage/MAP.md` in rank order. "screens in <lesson>" = a new stage appended at the end of that lesson; "new lesson" = appended at the end of the unit. Each run takes the next 4–5 unchecked items.
+
+**U7**
+- [x] u7-l2 Airflow: Atkinson's Law & Networks
+- [x] u7-l3 Fans, Stall & NVP
+- [x] u7-l4 Psychrometry & Heat Stress
+- [x] u7-l5 Spontaneous Combustion & Fire Gas Ratios
+- [ ] u7-l6 Coal dust (theory stage)
+- [ ] u7-l7 Mine pumping (theory stage)
+- [ ] g-inrush-water (#4, new lesson in u7)
+- [ ] g-methane-drainage-cbm (#7, new lesson in u7)
+- [ ] g-lamps-lighting (#8, new lesson in u7)
+
+**U6**
+- [ ] u6-l1 Bord & Pillar Depillaring & Goaf Behaviour
+- [ ] u6-l2 Longwall: Abutments & Powered Supports
+- [ ] u6-l3 Metalliferous Stoping & Dilution
+- [ ] u6-l4 Block Caving & Draw Control
+- [ ] g-thick-multi-seam (#3, new lesson in u6)
+- [ ] g-mine-working-statutory (#14, screens in u6-l1)
+- [ ] g-special-mining (#18, new lesson in u6)
+- [ ] g-coal-seam-development (#21, screens in u6-l1)
+- [ ] g-stowing-filling (#23, new lesson in u6)
+
+**U5**
+- [ ] u5-l1 Pit Geometry & Stripping Ratio
+- [ ] u5-l2 Dragline Cut-and-Cast & Excavator Envelopes
+- [ ] u5-l3 Truck–Shovel Match Factor
+- [ ] u5-l4 Haul Road Physics & Design
+- [ ] u5-l5 Waste Dump Stability & Reclamation
+- [ ] g-continuous-opencast (#6, new lesson in u5)
+- [ ] g-environment (#11, new lesson in u5)
+- [ ] g-tailings-closure (#17, new lesson in u5)
+
+**U4**
+- [ ] u4-l1 Rock Drilling Mechanics
+- [ ] u4-l2 Explosive Thermochemistry & Detonation Physics
+- [ ] u4-l3 Fragmentation: Kuz-Ram
+- [ ] u4-l4 Delay Timing, NONEL Sequencing & Misfires
+- [ ] u4-l5 Ground Vibration, Airblast & Flyrock
+
+**U3**
+- [ ] u3-l1 In-situ Stress & the Kirsch Solution
+- [ ] u3-l2 Failure Criteria
+- [ ] u3-l3 Rock Mass Classification
+- [ ] u3-l4 Roof Bolting
+- [ ] u3-l5 Pillar Design
+- [ ] u3-l6 Opencast Slope Stability
+- [ ] u3-l7 Subsidence, Rockbursts & Coal Bumps
+- [ ] g-ground-instrumentation (#12, new lesson in u3)
+- [ ] g-mine-geomech-design (#19, screens in u3-l4)
+- [ ] g-numerical-geomech (#22, new lesson in u3)
+
+**U2**
+- [ ] u2-l1 Access Selection & Shaft Pillars
+- [ ] u2-l2 Shaft Sinking Cycle & the Galloway Stage
+- [ ] u2-l3 Special Sinking: Freezing & Cementation
+- [ ] u2-l4 Drift Drill-and-Blast: the Burn Cut
+- [ ] u2-l5 Mechanical Excavation
+
+**U1**
+- [ ] u1-l1 Coal Genesis, Rank & Macerals
+- [ ] u1-l2 Ore Genesis & Supergene Enrichment
+- [ ] u1-l3 True vs Apparent Dip
+- [ ] u1-l4 Faults
+- [ ] u1-l5 Diamond Core Drilling & RQD
+- [ ] u1-l6 UNFC Classification & Reserve Estimation
+- [ ] g-coalfields-maps (#16, screens in u1-l1)
+- [ ] g-coal-quality (#27, screens in u1-l1)
+
+**U9**
+- [ ] u9-l1 Discounted Cash Flow & Indian Mineral Levies
+- [ ] u9-l2 Grade–Tonnage, Cut-off & Sampling Theory
+- [ ] u9-l3 Ultimate Pit Limits: Lerchs–Grossmann
+- [ ] u9-l4 Digital Mining
+- [ ] g-mgmt-org (#1, new lesson in u9)
+- [ ] g-production-mgmt (#10, new lesson in u9)
+- [ ] g-mine-finance (#13, screens in u9-l1)
+- [ ] g-mine-planning (#15, new lesson in u9)
+- [ ] g-sustainability (#20, new lesson in u9)
+- [ ] g-data-analytics (#26, new lesson in u9)
+- [ ] g-geostatistics (#29, new lesson in u9)
+
+**U8**
+- [ ] u8-l1 Traverse Closure & Bowditch Adjustment
+- [ ] u8-l2 Shaft Plumbing, Weisbach & Gyro-theodolites
+- [ ] u8-l3 Comminution
+- [ ] u8-l4 Settling, Flotation & Coal Washability
+- [ ] u8-l5 Mine Electricals: Earthing, FLP & IS
+- [ ] u8-l6 Koepe Winding & Haulage Safety Devices
+- [ ] g-machinery (#9, new lesson in u8)
+- [ ] g-survey-instruments (#25, new lesson in u8)
+- [ ] g-mine-plans (#28, new lesson in u8)
+- [ ] g-winding-statutory (#30, screens in u8-l6)
+
+Total: 75 items.
 
 ### 17 — Code Underground merge
 Input: the owner's app, `sources/code-underground/code-underground.html` (uploaded 2026-11-26; single-file app; progress key `osh-tour-v2`). Not processed yet.
@@ -268,6 +381,7 @@ Restructure the exam simulator to the DGMS First Class paper layout from `source
 ## Run log
 | date (UTC) | run | outcome |
 |---|---|---|
+| 2026-11-28 | Phase 16 run 1: queue built; u7-l2, u7-l3, u7-l4, u7-l5 sourced flows | Queue: 75 items (U7 → U6 → U5 → U4 → U3 → U2 → U1 → U9 → U8; U10 excluded for Phase 17), committed on its own. Four theory stages now carry sourced ConceptFlows: u7-l2 Atkinson/splits/regulators/leakage (USBM Bull. 589 + CMR 2017), u7-l3 fan curves/fan laws/stall/NVP (USBM Bull. 589, 385, Reddy & Wang 1992 + CMR 2017), u7-l4 heat stress (NIOSH 2016-106, USBM Bull. 385 + CMR wet-bulb values from `statutes.ts`), u7-l5 spontaneous combustion (USBM RI 9346, RI 8474 + CMR 2017). Situation roles: Overman, Manager, Sirdar, Safety Officer. Fact-checker per lesson: 0 wrong claims; every PARTLY/UNSUPPORTED reworded or dropped (summaries in each research file). Design review: no component issues; content fixes applied (option-length balance, shorter scenes and nudge texts, misconception visual). Statute gate: 8 new-entry proposals (G1–G8) + 1 wording change (air-quantity) added; no `statutes.ts` edit. Blocked hosts: www.mvsengineering.com (502, down), www.osti.gov, core.ac.uk, ro.uow.edu.au (403, not allowlisted): the "stall zone sits left of the pressure peak" claim was dropped for want of a reachable source. Gates: validate 0 errors (quotes 130 found, 0 not found; `excerpts.gen.ts` grew 109 → 300+ lines, private cache filled with `fetch:sources`), tsc, lint 0 problems (after merging the 15.5 polish that landed on `main` mid-run; ROADMAP conflict resolved, all gates re-run on the merged tree), build, base-path build, audit:svg not run (no sim render changed by this run), 390×844 light + dark walk of all four flows start to finish (0 console errors, 0 overflow, CTA on screen every screen, summary reached), touch suite 50/50, Inspector acceptance byte-identical (599-byte seed, u7-l2..l5 sandbox walks) at 390×844 and 1366×900; the pre-existing intermittent React #418 on `/` appeared once in three Inspector runs. Not run: real-device check. Merged to `main`. |
 | 2026-11-28 | Phase 15.5 polish (final): sticky-stage rule, 8 unsure sims, lint, cleanup | Sticky rule in DESIGN §5.6 + `SimView`. Sims: u7-psychro, u5-match, u2-access, u1-coalrank, u1-dip, u9-radar, u8-koepe → done-v2; u8-bowditch unsure (pins A/C fix the scale). Lint 62 → 0 warnings. `_cmr_regs.json` deleted; Phase 16 order = all three papers. Gates: validate 0 errors (404 stages; quotes 25 found, 0 not found), tsc, lint 0, build, base-path build, audit:svg 843 renders 0/0/0/0, audit:sim 0 findings (v3.2 60/61), test:golden 61/61, touch suite 50/50, Inspector acceptance byte-identical (u10-l1 + u7-l4, 10 stage jumps with slider/chip/Check, 390×844 and 1366×900, 0 page errors). 390×844 light+dark walk with 160 px wheel steps: u10-roles lesson stage unpinned, 0 controls covered, CTA always on screen, 0 overflow; all 61 sims in Sim Lab: 0 overflow. Console: the walk logs React #418 (10 on this branch, 12 on `main` in the same walk; 0 in 3 plain sweeps of 366 loads on either build), the known pre-existing hydration error logged for Phase 19. Dark shots `.audit/polish/walk/` (local). Not run: design review, real-device check. Merged to `main`. |
 | 2026-11-28 | 15.5-v3e complete: 61/61 sims redrawn (53 done-v2, 8 unsure) | Step A: DESIGN §5.6d(a) inset rule = text only; audit-measure pin check follows (pin must be inside the stage, not 10 units from its edge); fixed the 12 pin findings (surface/slope/NPSHr/gassy lines 2 px or labels moved; u4-drill, u4-explosive, u7-fan labels moved); 15 unsure sims promoted to done-v2 after a visual check (u7-sponcom, u7-dust, u6-goaf, u6-longwall, u5-pit, u5-haul, u5-dump, u10-roles, u10-risk, u10-fta, u10-scba, u4-drill, u4-explosive, u4-kuzram, u3-kirsch); u4-kuzram Stemming label moved off the plot axis; u10-fta objective-met golden state defined from the lesson goal (`scripts/lib/golden.ts` MANUAL entry; recorded with `golden:record -- --force u10-fta`, only the old not-met placeholder changed). Step B: 31 todo sims redrawn one agent per sim, golden test per sim exact. Unsure (8): u7-psychro (pin 3 ~40 units above the wet-bulb lines), u5-match (pin 4 over empty stage), u1-coalrank (pin 4 only on the Ro pointer at some depths), u1-dip (pin 1 ~11 below strike line), u2-access (at D=max the incline is drawn over the Incline label and capex bars), u9-radar (pin 1 over empty stage), u8-bowditch (traverse ~49% of stage width; lines run under the legend at error maxima), u8-koepe (pin 2 ~22 from the rope). Gates: validate 0 errors (quotes 25 found, 0 not found), tsc, lint 0 errors (62 warnings, mostly unused imports left by redraws), build, base-path build, audit:svg 843 renders 0/0/0/0, audit:sim 61 sims 0 findings (v3.2 checks on 53), test:golden 61/61, touch suite 50/50, Inspector acceptance byte-identical (u7-l2, u7-l4, u3-l5 × 390×844, 1366×900; 6 stage jumps each; 0 page errors), `shots-sims.mjs` 61 sims × 2 themes 1224/1230 (6 intermittent React #418 on lab pages, 128/128 on rerun), 390×844 walk of every sim in its lesson stage with real wheel scrolling only (no scrollTo): every slider/chip reachable, uncovered, with the stage on screen, slider drags move the value without scrolling the page, chip targets ≥ 40 px, 122/122 (u10-roles has a narrow reachable window, ~80 px of scroll: its 10 role chips sit behind the sticky stage outside it; passes at a 40 px scroll step, fails at 160). Not run: design review, real-device check. Merged to `main`. |
 | 2026-11-28 | 15.5-v3e partial: 30/61 redrawn, merged for review | v3e partial: 30/61 redrawn (11 done-v2, 19 unsure), 31 todo; merged for review. Gates on the branch: validate 0 errors (quotes 25 found, 0 not found; `excerpts.gen.ts` untouched), tsc, lint (0 errors, 20 warnings), build, base-path build, `test:golden` 61/61, touch suite 50/50. **audit:svg FAILED: 843 renders, clip 0, overlap 0, occlude 0, pin 12 (list under 15.5-v3e); merged anyway at Bink's request.** audit:sim (counts only, not a gate this merge): 30 sims, grid/gradient/text/hue/golden/inset/state/control/echo/tracker/render 0, v3.2 11/30; note: u10-fta golden objective-met state not found (pre-existing). Touch-test fix (test scripts only, no sim or app change): v3.2 renamed the lesson sim slider `.slider` to `.sim-slider`, so the slider-drag checks silently skipped (34 checks instead of 50). `touch-tests.cjs` and `touch-tests-more.cjs` now accept both names and scroll a slider clear of the sticky stage before dragging; 4 sliders on u7-l1 (light + dark) now drag correctly. Not run: Inspector acceptance, design review, 390×844 Playwright walk, real-device check. 19 unsure sims are listed in `docs/sim-redraw.md`. |

@@ -13,6 +13,7 @@ const PRIVATE = {
   "zipf-ch59": "https://stacks.cdc.gov/view/cdc/220503/cdc_220503_DS1.pdf",
   "esterhuizen-2008": "https://stacks.cdc.gov/view/cdc/226984/cdc_226984_DS1.pdf",
   "mark-pillar-sota": "https://stacks.cdc.gov/view/cdc/9421/cdc_9421_DS1.pdf",
+  "reddy-wang-1992": "https://stacks.cdc.gov/view/cdc/215224/cdc_215224_DS1.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");
