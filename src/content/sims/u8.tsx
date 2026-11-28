@@ -591,7 +591,10 @@ export const koepeSim: SimDef = {
         <rect x={lx - 22} y={170 + tr} width={44} height={46} rx={3} style={{ fill: U.mid, stroke: INK3 }} strokeWidth={1.5} />
         <rect x={rx - 22} y={146 - tr} width={44} height={40} rx={3} style={{ fill: GREYS.light, stroke: INK3 }} strokeWidth={1.5} />
         <path d={`M ${lx} ${yL} Q ${(lx + rx) / 2} 226.5 ${rx} ${yR}`} fill="none" style={{ stroke: INK3 }} strokeWidth={1.5} strokeDasharray="5 4" />
-        <T x={26} y={132} fill={ON_LIGHT}>
+        {/* T₁ leader to the tight-side rope; lesson pin 2 (153,135) sits on it whatever the rope does */}
+        <line x1={52} x2={120} y1={135} y2={135} style={{ stroke: ON_LIGHT }} strokeWidth={1.5} />
+        <line x1={120} x2={lx - 3} y1={135} y2={135} style={{ stroke: INK3 }} strokeWidth={1.5} />
+        <T x={26} y={141} fill={ON_LIGHT}>
           T₁
         </T>
         <T x={296} y={132} fill={INK}>

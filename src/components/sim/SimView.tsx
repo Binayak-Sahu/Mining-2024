@@ -427,11 +427,50 @@ export function Controls({ def, values, onChange, disabled, only }: { def: SimDe
 }
 
 /**
+ * DESIGN §5.6 sticky-stage rule: on phones the stage pins under the header only when the stage plus its open
+ * controls fit in the viewport between the sticky top chrome (app header or lesson header) and the bottom chrome
+ * (tab bar or lesson action bar). Otherwise it scrolls with the page, so no control is ever trapped under it.
+ */
+function useStickyFit() {
+  const stageRef = useRef<HTMLDivElement | null>(null);
+  const controlsRef = useRef<HTMLDivElement | null>(null);
+  const [fits, setFits] = useState(false);
+  useEffect(() => {
+    const stage = stageRef.current;
+    if (!stage || typeof window === "undefined") return;
+    const chrome = (sel: string) =>
+      Math.max(0, ...Array.from(document.querySelectorAll<HTMLElement>(sel)).filter((e) => e.offsetParent !== null || getComputedStyle(e).position === "fixed").map((e) => (getComputedStyle(e).display === "none" ? 0 : e.offsetHeight)));
+    const measure = () => {
+      const top = chrome("header.chrome, [data-sticky-head]");
+      // The action bar holds the feedback sheet too; only its resting height (the CTA row) counts.
+      const bottom = Math.max(chrome(".ds-tabbar"), ...Array.from(document.querySelectorAll<HTMLElement>(".action-bar")).map((e) => (e.lastElementChild as HTMLElement | null)?.offsetHeight ?? e.offsetHeight));
+      const avail = window.innerHeight - top - bottom;
+      const controls = controlsRef.current;
+      // Its controls = the open sliders and chips plus the closed "More controls" row; opening that row never unpins.
+      const extra = (controls?.querySelector<HTMLElement>("details[open] > div")?.offsetHeight) ?? 0;
+      const need = stage.offsetHeight + (controls ? controls.offsetHeight - extra + 16 : 0);
+      setFits(need <= avail);
+    };
+    measure();
+    const ro = typeof ResizeObserver !== "undefined" ? new ResizeObserver(measure) : null;
+    ro?.observe(stage);
+    if (controlsRef.current) ro?.observe(controlsRef.current);
+    window.addEventListener("resize", measure);
+    return () => {
+      ro?.disconnect();
+      window.removeEventListener("resize", measure);
+    };
+  }, []);
+  return { stageRef, controlsRef, fits };
+}
+
+/**
  * Full interactive sim: diorama + telemetry + controls. On phones the diagram stays pinned under the
  * header while the controls scroll beneath it, so the effect of every change stays in view. Parameters
  * with an on-canvas grip are driven by the grip; their sliders live in a collapsed "Fine-tune" row.
  */
 export function SimView({ def, values, onChange, overlay, disabled, objective, corner }: { def: SimDef; values: Vals; onChange: (v: Vals) => void; overlay?: ReactNode; disabled?: boolean; objective?: Objective; corner?: ReactNode }) {
+  const { stageRef, controlsRef, fits } = useStickyFit();
   const gripKeys = disabled ? [] : [...new Set((def.handles ?? []).map((h) => h.key))];
   const nonGrip = def.params.map((p) => p.key).filter((k) => !gripKeys.includes(k));
   // One visual, one control: at most two sliders open; the rest (and grip fine-tuning) sit in one row.
@@ -441,22 +480,25 @@ export function SimView({ def, values, onChange, overlay, disabled, objective, c
   return (
     <div className="space-y-4">
       {objective && <ObjectiveLine objective={objective} />}
-      {/* Phones: the plate stays pinned under the header while the readouts and controls scroll beneath it. Pinning the
-          2 readout rows too left only 200–345 px for the controls on a 390×844 phone. */}
-      <div className="max-sm:sticky max-sm:top-[calc(env(safe-area-inset-top)+var(--sim-top,3.5rem))] max-sm:z-10 bg-canvas max-sm:-mx-1 max-sm:px-1 max-sm:py-1">
+      {/* Phones: the stage pins under the header only if it and its controls fit on screen (§5.6 sticky-stage rule). */}
+      <div ref={stageRef} data-sticky={fits ? "on" : "off"} className={`${fits ? "max-sm:sticky max-sm:top-[calc(env(safe-area-inset-top)+var(--sim-top,3.5rem))] max-sm:z-10" : ""} bg-canvas max-sm:-mx-1 max-sm:px-1 max-sm:py-1`}>
         <SimCanvas def={def} values={values} overlay={overlay} onChange={disabled ? undefined : onChange} objective={objective} corner={corner} noObjectiveLine />
       </div>
-      {open.length > 0 && <Controls def={def} values={values} onChange={onChange} disabled={disabled} only={open} />}
-      {more.length > 0 && (
-        <details className="group">
-          <summary className="btn-3d btn-sm tone-ghost list-none cursor-pointer select-none [&::-webkit-details-marker]:hidden">
-            {moreLabel}
-            <ChevronDown size={18} aria-hidden className="transition-transform group-open:rotate-180" />
-          </summary>
-          <div className="pt-4 space-y-4">
-            <Controls def={def} values={values} onChange={onChange} disabled={disabled} only={more} />
-          </div>
-        </details>
+      {(open.length > 0 || more.length > 0) && (
+        <div ref={controlsRef} className="space-y-4">
+          {open.length > 0 && <Controls def={def} values={values} onChange={onChange} disabled={disabled} only={open} />}
+          {more.length > 0 && (
+            <details className="group">
+              <summary className="btn-3d btn-sm tone-ghost list-none cursor-pointer select-none [&::-webkit-details-marker]:hidden">
+                {moreLabel}
+                <ChevronDown size={18} aria-hidden className="transition-transform group-open:rotate-180" />
+              </summary>
+              <div className="pt-4 space-y-4">
+                <Controls def={def} values={values} onChange={onChange} disabled={disabled} only={more} />
+              </div>
+            </details>
+          )}
+        </div>
       )}
       <div>
         <Readouts def={def} values={values} part="primary" />

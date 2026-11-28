@@ -5,6 +5,16 @@ import * as F3 from "@/components/sim/v3";
 
 /* ---------------- Access selection: adit vs incline vs shaft ---------------- */
 
+// Depth → stage y. Legacy scale (170 per 900 m from the surface at y 40) down to 250 m, so the lesson pins at the
+// default depth stay put; deeper seams compress so the seam never drops below y 128 into the capex bars (y 148+).
+const ACC_KNEE = 250;
+const ACC_K = (128 - (40 + (ACC_KNEE * 170) / 900)) / (900 - ACC_KNEE);
+const accY = (D: number) => (D <= ACC_KNEE ? 40 + (D * 170) / 900 : 40 + (ACC_KNEE * 170) / 900 + (D - ACC_KNEE) * ACC_K);
+const accD = (y: number) => {
+  const yk = 40 + (ACC_KNEE * 170) / 900;
+  return y <= yk ? ((y - 40) * 900) / 170 : ACC_KNEE + (y - yk) / ACC_K;
+};
+
 export const accessSim: SimDef = {
   id: "u2-access",
   // §5.9: the objective's variables come first in the readout rows.
@@ -31,17 +41,16 @@ export const accessSim: SimDef = {
     { key: "best", label: "Preferred access", format: (v) => ["ADIT (drift from hillside)", "INCLINE (belt conveyor)", "VERTICAL SHAFT (winding)"][v], tone: () => "ok" },
   ],
   caption: "Indicative cost model (₹ crore): incline ≈ 0.08/m + belt drives; shaft ≈ fixed headgear + 0.25/m sinking & lining + winding capacity. Adit only where the seam outcrops above drainage.",
-  handles: [{ key: "D", axis: "y", at: (p) => [372, 40 + (p.D * 170) / 900 + 3], toValue: (y) => ((y - 43) * 900) / 170, color: "#0F172A" }],
-  // §5.6d redraw (v3.2): legacy frame kept (surface y 40, scale 170/900, shaft x 324, bars at y 150) so the four pins stay put.
+  handles: [{ key: "D", axis: "y", at: (p) => [372, accY(p.D) + 3], toValue: (y) => accD(y - 3), color: "#0F172A" }],
+  // §5.6d redraw (v3.2): legacy frame kept (surface y 40, scale 170/900 to 250 m then compressed, shaft x 324, bars at y 148) so the four pins stay put.
   v3: { viewH: 250 },
   render: (p, o) => {
     const surf = 40;
-    const scale = 170 / 900;
-    const yS = surf + p.D * scale;
+    const yS = accY(p.D);
     const xShaft = 324;
     const xEnd = 270;
     const tan = Math.tan(rad(p.ang));
-    const xStart = xEnd - (p.D * scale) / tan;
+    const xStart = xEnd - (yS - surf) / tan;
     const hill = p.hill === 1;
     const ground = hill ? "M0 100 L120 100 L220 15 L400 15 L400 250 L0 250 Z" : `M0 ${surf} H400 V250 H0 Z`;
     const best = o.best;
