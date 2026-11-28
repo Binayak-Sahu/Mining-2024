@@ -4,6 +4,7 @@ import { U7L1_FLOW } from "../flows/u7-l1";
 import { U7L2_FLOW } from "../flows/u7-l2";
 import { U7L3_FLOW } from "../flows/u7-l3";
 import { U7L4_FLOW } from "../flows/u7-l4";
+import { U7L5_FLOW } from "../flows/u7-l5";
 
 export const U7: Unit = {
   id: "u7",
@@ -558,6 +559,12 @@ export const U7: Unit = {
             ],
             tags: ["spontaneous combustion", "fire", "gas ratios"],
           },
+          flow: U7L5_FLOW,
+          flowSummary: [
+            "Coal self-heats when oxidation heat builds faster than air removes it; slow leakage through goaf is the worst case.",
+            "Fines, fresh surfaces and low-rank coals react most readily.",
+            "CO is the earliest sign; trend the CO-formed/oxygen-absorbed ratio and act on a steady rise.",
+          ],
         },
         {
           kind: "sim",

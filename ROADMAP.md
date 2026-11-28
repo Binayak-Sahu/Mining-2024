@@ -15,7 +15,22 @@ The owner's decisions, the phase plan and a run log. `BUILD_PROGRESS.md` holds t
 7. **Every concept flow includes role-based situation screens.** Roles vary across a unit. The correct option must not be predictable by position or length.
 
 ## Statute gate: pending
-_(none. Proposed statutory changes are listed here as old → new, source, location, and are applied only after owner approval.)_
+_Proposed statutory changes are listed here as old → new, source, location, and are applied only after owner approval._
+
+**Phase 16 run 1 (2026-11-28): proposed NEW entries for `src/content/statutes.ts`** (none exist today, so "old" is "—"). All text is in `sources/CMR 2017.txt` (G.S.R. 1449(E), 27-11-2017). The flows already teach these rules **without** regulation numbers or values; approving them lets later flows cite the number and value.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G1 | — | Every connection between a main intake and a main return airway has at least two doors, spaced so one is always closed (or the connection is sealed). | CMR 2017 Reg. 158(4), Gazette p. 248 | u7-l2 situation |
+| G2 | — | Ventilation doors are self-closing and never propped or fixed open; a door kept open frequently needs a door attendant every shift; the door frame is built up in masonry/concrete not less than 25 cm thick. | CMR 2017 Reg. 159(3)–(5), Gazette p. 248 | u7-l2 situation (no value used) |
+| G3 | — | Stoppings between main intake and main return: masonry/brick or unreinforced concrete ≥ 25 cm (reinforced ≥ 15 cm), plastered to prevent leakage. | CMR 2017 Reg. 159(7), Gazette p. 248 | not used yet |
+| G4 | — | Main mechanical ventilator on the surface, ≥ 10 m from the shaft/incline opening; separate electric circuit; two power sources; a recording instrument continuously registering pressure; air current reversible. | CMR 2017 Reg. 154(1)–(5), Gazette pp. 245–246 | u7-l3 (recorder, reversal; no value used) |
+| G5 | — | Ventilation officer checks main fan speed, motor current and fan-drift water gauge at least once a day and investigates any unusual water-gauge change; determines fan efficiency at least once in three months. | CMR 2017 Reg. 46(1)(f)–(g) | u7-l3 situation (no value used) |
+| G6 | — | On stoppage of a main fan or booster fan, the power to any auxiliary fan is disconnected immediately (sequence control); stoppages are recorded and the manager decides on disconnecting the mine's supply. | CMR 2017 Reg. 156(6)–(7), Gazette pp. 246–247 | not used yet |
+| G7 | — | Spontaneous heating: panels with independent ventilation; panel size allows full extraction within the seam's incubation period; no coal/shale left or stacked belowground; panel isolated as soon as goaved out; return air of every depillaring district and un-isolated goaf tested for CO at least once in 7 days (approved automatic detector) and fully analysed at least once in 30 days for the CO-formed/O₂-absorbed ratio; a steady rise → locate and deal with the heating. | CMR 2017 Reg. 137(1)–(4), (9), (12), Gazette p. 232 | u7-l5 (no reg. number, no 7/30-day values used) |
+| G8 | — | On smoke or other signs of fire or spontaneous heating, all persons not needed to deal with it are withdrawn from the mine. | CMR 2017 Reg. 138(1), Gazette p. 233 | not used yet |
+
+Note for the owner: `statutes.ts` cites the quantity rule as Reg. 153(2)(a) but its wording omits that the quantity must pass "along the last ventilation connection in the district" (the in-bye-most gallery). Proposed wording change for entry **air-quantity**: old "Air quantity at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output." → new "… whichever is larger, passing along the last ventilation connection (in-bye-most gallery) of every ventilating district." Source: CMR 2017 Reg. 153(2)(a), Gazette p. 245. u7-l2 teaches the "last ventilation connection" point without the numbers.
 
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
@@ -146,7 +161,7 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] u7-l2 Airflow: Atkinson's Law & Networks
 - [x] u7-l3 Fans, Stall & NVP
 - [x] u7-l4 Psychrometry & Heat Stress
-- [ ] u7-l5 Spontaneous combustion (theory stage)
+- [x] u7-l5 Spontaneous Combustion & Fire Gas Ratios
 - [ ] u7-l6 Coal dust (theory stage)
 - [ ] u7-l7 Mine pumping (theory stage)
 - [ ] g-inrush-water (#4, new lesson in u7)

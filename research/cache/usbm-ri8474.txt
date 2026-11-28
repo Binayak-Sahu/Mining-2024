@@ -1,0 +1,4322 @@
+Source: https://stacks.cdc.gov/view/cdc/201702/cdc_201702_DS1.pdf (fetched 2026-11-28; US public domain, US Bureau of Mines / NIOSH)
+
+rRil 8474
+Bureau of Mines Report of Investigations/1980
+
+Spontaneous Combustion
+Susceptibility of U.S. Coals
+By J. M. Kuchta, V. R. Rowe, and D. S. Burgess
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+
+Report of Investigations 8474
+
+Spontaneous Combustion
+Susceptibility
+
+of U.S. Coals
+
+By J. M. Kuchta, V. R. Rowe, and D. S. Burgess
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+Cecil D. Andrus, Secretary
+BUREAU OF MINES
+
+Lindsay D. Norman, Director
+
+This publication has been cataloged as follows:
+
+Kuchta, J M
+Spontaneous combustion susceptibility of U.S. coals.
+(Report of investigations. U.S. Bureau of Mines; 8474)
+
+Bibliography: p. 3)"37.
+SupL of Docs. no.: I 28.23:8474.
+
+1. Coal-Combustion. 2. Combustion. Spontaneous. 3. Coal-United
+States. L Rowe, V. R., joim author. II. Burgess, David S., joint author.
+III. Title. iv. Series: United States. Bureau of Mines. Report of inves"
+ÜgatIons ; 8474.
+
+TN23.U43 (TP326.U61 6225 ¡662.6'221
+
+79-607932
+
+CONTENTS
+
+Page
+Abstract.'............................................................... 1
+
+Introduction. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . .. . . . . . . .. . 1
+
+Criteria for spontaneous combustion...................................................................... 2
+Chemical. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+Thermal. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+Contributing factors of spontaneous combustion.......................... 4
+Experimental apparatus and procedures................................... 6
+Desorption experiments............................................. 6
+Self-heating experiments........................................... 7
+Results and discussion.................................................. 9
+Coal analyses...................................................... 9
+Exposure of coals to air in closed vessels......................... 9
+Gas emissions--CO, CO2' and CH4............................... 9
+col lI02 ratio.................................................. 14
+Comparison with mine atmosphere analyses...................... 16
+O2 absorption rate............................................ 18
+Exposure of coals to 1.02-argon atmosphere......................... 22
+Self-heating of coals.............................................. 26
+
+Conclusions. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 33
+References. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . 35
+ILLUSTRATIONS
+
+1. Adiabatic heating apparatus........................................ 8
+2. CO and CO2 formation and O2 depletion versus time in closed vessel
+experiments with 10- to 20-mesh dried and undried Bruceton coal
+in air at 25° C...................... ............................ 11
+3. Variation of CO formation with moisture and oxygen (MA) content of
+10- to 20-mesh dried coals on exposure to air _ at 25 ° C........... 13
+4. col lI02 ratio versus time in closed vessel experiments with 10- to
+20-mesh dried coals exposed to air at 25° c...................... 14
+5. Variation of col lI02 ratio with oxygen (MA) content of 10- to
+20-mesh dried and undried coals on exposure to air at 25° C in
+closed vessel experiments........................................ 15
+6. Variation of col lI02 and co/c02 ratios with temperature in
+15 cm3/min flow tests with 3 undried coals of 10 to 20 mesh...... 16
+7. Variation of CO and CO/ lI02 with time for dry and wet as-mined
+~6. 35-mm Bruceton coal on exposure to air at 25° C in closed
+vessel experiments............................................... 17
+8. Variation of CO and col lI02 with time for wet as mined ~6. 35-cm
+Bruceton coal with and without the addition of CO in large-scale
+
+experiments. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19
+9. Semilog plot of oxygen partial pressure (P02) with time for 10- to
+20-mesh dried coals exposed to air at 25° C in closed vessel
+experiments...................................................... 19
+10. Variation of initial O2 absorption rate (24 hours) with oxygen
+(MAF) content of 10- to 20-mesh dried coals exposed to air at
+25° C in closed vessel experiments............................... 21
+
+ii
+ILLUSTRATIONS--Continued
+
+Page
+
+11. Gas chromatographic analysis of CO, CO2, and O2 versus time in
+closed vessel experiments with 10- to 20-mesh undried Bruceton
+coal exposed to 1802 simulated air at 25°, 50°, 75°, and 100° C... 21
+12. Mass spectrometric analyses of CI80, C160180, and CI8oi80 versus
+time in closed vessel experiments with 10- to 20-mesh undried
+Bruceton coal exposed to 18 O2 simulated air at 25° and 50° C..... 24
+13. Temperature effect on formation of carbon oxide isotopes in 1802
+desorption experiments with 10- to 20-mesh Bruceton coal......... 24
+14. Temperature histories in self-heating experiments with 50- to
+70-mesh undried Somerset coal in dry air at 60°, 70°, and 90° C
+
+initial tempera tures. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 26
+15. Temperature histories in self-heating experiments with various
+undried bituminous coals in dry air and one (Prince) in moist air 27
+16. Humidity effects in self-heating experiments with 100- to 200-mesh
+
+dried Dravo seam 80 coal in air and nitrogen atmospheres at 30° C 29
+17. Temperature histories in self-heating experiments with 100- to
+200-mesh dried samples of low and high rank coals in moist air at
+30 ° C............................................................ 30
+18. Log dT/dt versus reciprccal temperature for self-heating experiments with 50- to 70-mesh undried Somerset coal in dry air at
+60°, 70°. and 90° C initial temperatures......................... 31
+TABLES
+
+1. Statistics of reported coal mine fires during 1952-69.............. 2
+2. Analyses of coals as received...................................... 10
+3. Composition range for three classes of coals as received........... 11
+
+. 2
+
+4. Gas emissions by ground coals in closed vessel experiments. 7 days. 12
+5. Mass spectrometric analyses from desorption experiments with
+Bruceton and Somerset coals exposed to 180 -argon atmosphere at
+various temperatures. 0.00.....0...0..0.....0.........0.0.0........ 23
+
+6. Sumary of data from self-heating tests in adiabatic calorimeter... 28
+7. Comparison of adiabatic self-heating temperatures and minimum AIT' s
+of four coals in air at atmospheric pressure........... 0...0..... 32
+
+SPONT ANEOUS COMBUSTION SUSCEPTIBILITY OF U.S. COALS
+by
+J. M. Kuchta,l V. R. Rowe,
+
+2 and D. S. Burgess3
+
+ABSTRACT
+
+The chemical and thermal criteria used for predicting the spontaneous
+combustion hazard are briefly reviewed and data are presented to characterize
+the gas desorptions and self-heating tendencies of 29 U.S. coals. Closed
+vessel desorption experiments showed that CO, CO2, and CH4 are the main gases
+evolved and that the CO, CO/ ~02 index, and O2 absorption rate increase with
+decreasing rank and increasing oxygen content of the coal. In this Bureau
+of Mines report, the effects of temperature, moisture, and other variables
+are discussed together with the application of the data to the complex conditions encountered in a mining environment. An important finding is that the
+presence of CO alone in a mine is not necessarily an indication of a selfheating reaction of the coal. Based upon experiments conducted in an
+adiabatic-type calorimeter, the self-heating temperatures of lignite and
+subbituminous coals can be as low as 30° C, whereas the bituminous coals
+require a temperature of about 60° C or more. The self-heating hazard is
+greatest when the coals are dried and exposed to a high humidity condition,
+apparently as a result of the "heat-af-wetting. II Generally, the hazard is
+greatest with the western coals of the United States.
+INTRODUCTION
+
+Coal mine fires due to spontaneous combustion, or self-heating, generally develop by slow oxidation in the coal seams or gob areas and occur most
+frequently with low-rank coals. Even if an outbreak of fire does not occur,
+the mining operator may be forced to take d~astic action, such as abandonment of an entire mine section. Statistics show that France (15)4 and
+Great Britain (~) each average about seven to eight cases of spontaneous
+combustion in coal mines each year. In the United States, the incidence
+ISupervisory research chemist.
+
+2Research chemist.
+3Research supervisor.
+
+All authors are with the Pittsburgh Research Center, Bureau of Mines,
+Pittsburgh, Pa.
+4Underlined numbers in parentheses refer to items in the list of references
+at the end of this report.
+
+2
+
+rate is somewhat lower even though the number of mines is much greater; one
+survey for the period from 1952-69 (table 1) indicates that 84 gob fires or
+less than 10 pet of the total coal mine fires (877) were probably attributable
+to spontaneous combustion (16). In any case, the future incidence of such
+fires should be expected to become greater as the mining industry expands and
+increases its dependence upon coals of lower rank. Such coals are most prevalent west of the Mississippi River in the United States.
+TABLE 1. - Statistics of reported coal mine fires during 1952-691
+
+Loca t ion
+
+Face area equipment. ..
+Conveyor belts.......
+Power cables.........
+
+Locomotives................ ..
+
+Trolley wires. . . . . . . .
+Gob areas........................
+
+Tvne of fire
+FataliElectri- Fric- Spontaneous Total Inj uries ties
+cal
+tional combustion
+333
+27
+
+112
+38
+57
+0
+35
+
+0
+91
+0
+
+0
+0
+0
+0
+
+0
+0
+0
+0
+0
+
+65
+
+351
+134
+112
+38
+57
+84
+
+61
+
+18
+13
+
+TotaL......... .
+
+Administration (MSHA)
+
+0
+
+3
+
+5
+
+12
+
+18
+
+3
+
+101
+17
+0
+877
+127
+602
+91
+65
+1private communication with Edward M. Kawenski, Mine Safety and Health
+
+Miscellaneous.. .. .. .. .. .. .. ..
+
+20
+11
+
+3
+
+4
+
+61
+
+, Pittsburgh, Pa.
+
+The Bureau i s recent research in this area has emphasized the development
+of detection systems (I, ll) and the characterization of the spontaneous combustion tendencies of various U.S. coals (l¿). Results of the spontaneous
+combustion work were largely limited to bituminous coals and provided useful
+guidelines for predicting their self-heating hazard as a function of temperature and of their intrinsic properties; an important finding was that CO
+formation is not always indicative of self-heating. The prediction of this
+hazard in a mining environment depends upon the self-heating criterion used
+and the effects attributable to both the intrinsic nature of the coal and the
+type of mining or geological condition. This Bureau of Mines report disthe relative importance of these contributing factors and extends the
+cusses
+previously obtained data to other temperature and humidity conditions, particularly to coals of lower rank such as the western subbituminous and lignite
+
+grades. The greatest emphasis is upon the reaction of these coals in moist
+dry air at near-ambient temperature. The reported self-heating temperatures
+define the minimum or critical temperature above which the coal mass could
+produce a sustained exothermic reaction under adiabatic conditions.
+
+CRITERIA FOR SPONTANOUS COMBUSTION
+
+Chemical
+The chemical aspects of the spontaneous combustion of coal are not well
+understood because of the complex compositions of coals and the varied heterogeneous surface reactions that can be involved. It is generally believed that
+the low-temperature stage of oxidation produces coal-oxygen complexes (19),
+such as carbonyl and carboxyl compounds, which upon further heating, liberate
+
+3
+
+CO and CO2' Thus, the CO or CO2 emission rates or the corresponding O2 depletion rates are frequently relied upon as a criterion of coal spontaneous combustion. The Graham index (~), ratio of CO formation to O2 deficiency
+(CO/602 ), was proposed for this purpose at the turn of the century and has
+the practical advantage of being independent of normal ventilation or dilution
+
+effects.
+
+Today, CO monitoring systems have been adopted by several sectors of the
+European community for early detection of spontaneous combustion in coal
+mines (~, l). Similarly, a system that provides a measure of the CO/602 index
+has recently been successfully applied by the Bureau to a U.S. mine where this
+hazard existed. 5 One complication that can arise in such measurements is that
+the observed CO may be merely due to the desorption of gases formed during
+some earlier period, such as the coalification stage, and therefore not indicative of any self-heating. Another complication is that the CO is known to
+disappear under some conditions (l). Also, the CO/602 index can be difficult
+to analyze when the sampled mine atmosphere has been diluted by ventilation
+streams of vitiated air, rather than by fresh air. Such uncertainties indicate the need for knowing the background CO or CO index of a mine and the
+expected variations with ventilation, temperature, or other complicating
+
+factors.
+
+HertzbergO has shown that earlier warning of incipient combustion may be
+attained for some materials by monitoring submicrometer smoke particulates
+than by monitoring CO formation. However, the spontaneous combustion of coal
+is a special case of incipient combustion; CO is released at low temperatures
+(ambient to 1000 C) even in the absence of an incipient fire, whereas smoke
+particulates are generally formed at higher temperatures. Other material
+sensing methods, based on changes in mass or composition of the coal, are
+generally unattractive because of poor sensitivity or impracticality in field
+
+operations.
+Thermal
+Temperature or temperature rise of the reacting coal is the most commonly
+used criterion of spontaneous combustion. Any temperature rise of the reacting mass is indicative of self-heating, although the exothermic reaction may
+not be sustained because of conductive or convective heat losses. Assuming
+heat loss is largely by conduction (q2) and that the chemical heat release
+follows the Arrhenius law (q , ), the self-heating rate (q) of a dried coal mass
+in quiescent air may be expressed as follows:
+aT = pQZe-E/ RT + ÀV2 T
+pc at
+
+q
+
+5Work cited in reference 2.
+6Work c~ted in reference 13.
+
+q,
+
+q2
+
+(1)
+
+4
+
+where p is density, c is specific heat, T is temperature, t is time, Q is
+heat of reaction, Z is rate constant, E is activation energy, R is molar gas
+constant, À is thermal conductivity, and 92 is the Laplacian differential
+operator. Under steady-state conditions, this equation reduces to qi = q ,
+which permits calculation of the self-heating temperature as a function ol the
+size of reactant mass if the chemical kinetic constants (Z and E) are known.
+These constants can be calculated for the adiabatic case (q = q i ) from experimentally determined self-heating rates at various temperatures, as obtained in
+this report. In the practical cases, allowance must be made for heat losses
+due to ventilation and moisture evaporation effects and reduced reaction rates
+due to any oxygen depletion.
+The self-heating temperatures of some coals may extend down to nearambient temperature under adiabatic conditions (11, 14). Under such conditions, Stott (26) reports that the heat evolutio~ ca;-be on the order of
+3 cal/cm3 oj O~absorbed for bituminous coals. Generally, the self-heating
+rates wiii increase with increasing temperature and result in increasing CO
+and CO emission rates. At some elevated temperature, generally between 50°
+and iobo c, the oxidation rates of all coals will accelerate greatly and ultimately produce smoldering or flaming combustion. Above such critical temperatures, the temperature coefficient of the rate-controlling process appears to
+increase, as revealed in earlier Bureau studies.
+These self-heating temperatures should not be confused with minimum autoignition temperatures (AIT's) that are associated with nonadiabatic conditions
+and much shorter reaction times (a few minutes or less). Under these conditions, the AIT's of coals tend to be about 1500 C or more according to
+Nagy (21), whereas their self-heating temperatures under adiabatic conditions
+would be expected to be much lower. Comparison of such temperatures is made
+in this report.
+
+CONTRIBUTING FACTORS OF SPONTANEOUS COMBUSTION
+An evaluation of the spontaneous combustion hazard in coal mines requires
+consideration of the following factors: (1) properties of coal, (2) geological features of coal seams, and (3) mining practices and conditions.
+Properties of Coal.--Coals most susceptible to self-heating are characterized by a high pyritic content or by a high intrinsic moisture and oxygen
+content, as found in the low-rank coals, namely, the subbituminous and lignite
+grades. The subbituminous- and lignite-grade coals also tend to have a low
+methane content because of their low degree of coalification and because
+their internal structure is sufficiently permeable to permit a high level of
+sorption or desorption. The reactivity of these coals, including oxidation
+and CO emission, is greatest when the coals are finely divided and dried.
+For coals capable of self-heating, the heat evolved can be as much as
+2~ times greater for exposures in moist air than in dry air, and the heat of
+wetting itself can be greater than the heat of oxidation.7 Van Krevelen (29)
+7Works cited in references 11, l4,and 26.
+
+5
+
+states that the heat of wetting can be assumed to be about 1 calllO m2 of
+internal surface of a carbonaceous solid. Such moisture effects are particularly important where the coal is subject to "weathering." Any heating by
+condensation, oxidation, or sorption processes can he expected to be a strong
+function of the permeability, particle size, and surface area of the coal
+
+mass. The permeability and internal surface area will vary with the petro-
+
+graphic components of the coal. Agroskin (l) claims that a coal with a high
+fusain content is most favorable for adsorption of oxygen at low temperatures
+because of the fibrous structure. However, the adsorption of gases decreases
+with increasing temperature, whereas the oxidation process is accelerated,
+indicating the less fibrous structures of coal (vi
+train and clarain) may exert
+the greater influence on oxidation at high temperatures. Most data indicate
+that coals with a high vitrain content are more susceptible to self-heating
+
+than others.
+Other coal properties such as specific heat and thermal conductivity are
+primarily important in determining heat loss limitations in a reacting mass.
+They are particularly sensitive to the porosity and moisture content.
+Geological Features of Coal Seams.--The geological features of a coal
+seam, like the specific coal properties, are factors that cannot be controlled
+to prevent spontaneous combustion. This includes the geometrical and physical
+
+features of both the coal seam and adjacent rock strata. A complete sumry
+
+of the important features is given in a comprehensive report by Soviet investigators (31) and in the previously cited reports of French and Canadian
+investigators.
+
+8 The main features that enhance the susceptibility of coals to
+
+spontaneous combustion are thick or multiple coal seams, highly pitched seams,
+weak or disturbed strata, and coal seams with faults or shallow overburden.
+According to Soviet investigators, coal seams less than 1.5 m thick appear to
+pose the least hazard and coal seams greater than 3 m thick pose the greatest
+hazard. In the United States, the thickest seams are found in the Rocky
+Mountains where some seams are up to at least 15 m thick, as opposed to less
+than 3 il in the Appalachian Mountains. Since tectonic disturbances were
+greatest in the Rocky Mountain region, the coal seams in this area are the
+most likely to be steeply pitched and to contain faults or cavings. All of
+these geological factors contribute to the development of fissures which
+increases the air leakage needed to promote any combustion.
+
+Geothermal anomalies in the given strata may also produce heating to
+conceivably initiate spontaneous combustion of a coal seam. However, although
+such heating has been suspected as a possible cause of a few fires ~in western
+U.S. mines, the evidence has not been conclusive.
+Mining Practices and Conditions .--Mining itself requires disturbing the
+coal seam and adjacent strata and, therefore, can produce conditions that are
+favorable for initiating spontaneous combustion. These conditions depend
+greatly upon the mining method and the ventilation provided to the mined or
+unmined coal. In longwall mining, the retreating method is less hazardous
+than the advancing method because the retreating method requires ventilation
+8Works cited in references 8 and 15.
+
+6
+
+of roadways along an unmined panel~ whereas the advancing method involves ventilation beside the mined out or caved panel (gob area) across which air leakage can readily occur. The optimum air leakage flows for self-heating are
+rather low, the minimum predicted velocity being on the order of 5 cm/min for
+beds of coarse coal (minus 3-mesh) (12). Balancing the pressure across the
+mine roadways is one means of minimizing the air leakage although this is not
+practical in the working areas.
+In room-and-pillar mining, the self-heating hazard is similarly related
+to those conditions that result in optimal air leakages through a permeable
+mass of coal; gob areas are again the most suspect. Although the gob areas
+are normally IIsealedtl off, iris often not possible to make the gobs air-tight
+because of faults or permeability of the surrounding strata; thus, the air
+leakage can be sufficient to sustain oxidation and promote a coal gob fire.
+In the case of coal pillars or other solid sections of coal, the leakage paths
+
+develop as a resul t of mining stresses or tectonic disturbances; some frictional heating can also be expected when fissured or pulverized layers are
+formed by this action. In all cases, the self-heating hazard will be greatest
+for those ventilation conditions that insure a sufficient supply of oxygen to
+the reacting mass without excessive removal of the heat generated.
+
+EXPERIMENTAL APPARTUS AN PROCEDURES
+Desorption ExperLments
+The various coals were exposed to dry air at ambient temperature (25 D C)
+to characterize their gas emissions and oxygen uptakes. The coal samples were
+crushed and classified in a glove box and stored in a nitrogen atmosphere
+prîor to use. Most of the experiments were made in a 250-ml vessel with
+50-g samples of freshly ground coal of 10 to 20 mesh (0.2 to 0.085 em). The
+mass of at:ospheric oxygen in the 250-ml vessel (about 0.05 g) was generally
+insignificant relative to the several weight-percent of oxygen initially present in the coal. The procedure consisted of sealing the sample in an
+Erlenmeyer flask equipped with a pressure transducer and sampling the gases
+for extended periods to determine the CO, CO2, and CH4 emissions and the 02
+absorption; the gas samples were withdrawn through a vessel port by a hypodermic syringe. The gases were analyzed by conventional gas chromatographic
+methods that could detect CO concentrations down to 5 ppm and O2 differences
+of 500 ppm or more. These experiments were made with both dried and undried
+coal samples; here, dried coals refer to samples previously exposed to flowing
+nitrogen at 70D C for about 24 hours, which reduced the intrinsic moisture
+content to a few percent or less.
+
+Similar experiments were also made in a simulated air atmosphere of
+79 pet argon and 21 pet 1802 isotope to determine whether the CO and CO2
+emissions are attributable to ongoing oxidation of the coal sample. Argon
+was preferred to nitrogen because the latter has the same mass as d 6 0 and,
+therefore, its use would increase the analytical uncertainties. For these
+experiments, a 110-ml cylindrical glass reaction tube was fabricated with an
+O-ring joint to permit easy loading and wrapped with a heating tape for varying the temperature~ The reaction vessel was connected to a vacuum and gas
+
+7
+
+transfer system and pressure instrumentation, including a McLeod gage for
+vacuum measurements and a strain gage pressure transducer for monitoring total
+pressure changese All coal samples were prepared and stored in an argon
+atmosphere, using a glove box as in the previous test phase. Here, the experiments were made with an ~25-g sample of 10- to 20-mesh coal unless otherwise
+noted. The sample was loaded in the reaction cell, evacuated, and exposed to
+the simulated air for periods of up to 1 week. Gas samples were withdrawn
+into 10-ml sampling bulbs at various time intervals to examine the desorption
+or oxidation products. For experiments at elevated temperatures, the loaded
+reaction cell was placed in an oven at the desired temperature and heated for
+various time intervals before transferring the reaction cell back to the
+kinetics rack for sampling the reaction products.
+
+Gas samples in the isotope tracer experiments were analyzed by gas
+chromatography and mass spectrometry using both low- and high-resolution
+techniques. These analyses included total concentrations of 0z, CO, and COz
+and the isotopic distributions of each of these gases. The isotopic purity
+of the 180Z was between 95 and 99 at. pet, and 180160 was the major impurity.
+Self-Heating Experiments
+
+The self-heating tendencies of the coals were studied in an adiabatic
+calorimeter. Figure l~ is a schematic of the adiabatic heating apparatus and
+figure lB shows the apparatus in operation. This apparatus is designed to
+maintain~the coal and its imediate surroundings (oven) at the same temperature during at least the incipient stage of combustion. With such control of
+temperature (~T = 0), the self-heating rate should follow that predicted by
+equation 1 for the adiabatic case (qz = 0). The calorimeter consists of an
+insulated oven chamber with three separate heaters, a lS-cm-diam Dewar vessel
+containing a sample oven (middle heater), and a stainless steel wire sample
+basket (7.6 em in diameter by 7.6 em high) suspended by a wire strand. Preheated air is brought into the calorimeter by passing it through an externally
+heated line and the outer oven; the air enters near the bottom and slowly
+circulates up around the sample with the help of a magnetically controlled
+fan (~5 rpm). Iron-constantan thermocouples are installed at various locations, three of which are shown in figure l~, for determining the sample and
+oven temperatures; sample-oven differential thermocouples were used for control purposes and for detection of self-heating. All thermocouples were
+simultaneously calibrated.
+Thermocouple outputs were fed to an instrument console that was equipped
+with solid-state electronic components for programing the heating and for
+monitoring or controlling the sample and oven temperatures. These outputs
+were recorded continuously on millivolt recorders and spot-checked by use of
+a digital differential voltmeter. This system was sufficiently sensitive to
+detect temperature differences as small as 0.02° C and had a drift rate from
+electronic instability of about 0.05° per hour at 50° C. The calorimeter is
+also equipped with a load cell for monitoring sample weight changes but which
+was ~ot sufficiently sensitive for work where mass changes due to reaction
+
+were very small.
+
+8
+
+---Load cell
+
+Air ouilet
+
+W¡resupporl
+for sample
+
+Top heater
+Air line
+
+10 Dewar
+
+Middle heater
+
+with
+
+cutaway view
+
+Thermocouples
+Wire sample basket
+(76cm x7.6cmJ
+
+Sideheafer
+Dewar flask
+
+Circulating fan
+with magnet
+
+(15cm IDl
+
+Air inlet-Bottom
+
+!nsulation-- -
+
+heater
+
+stirrer
+with motor
+
+_Magnetic
+
+FIGURE 1 A. Schematic of adiabatic heating apparatus.
+
+Experiments were made
+with both dried and undried
+100-g samples of freshly
+ground coals; the particle
+size was either 50 to 70
+mesh or 100 to 200 mesh.
+The 100 to 200 particle size
+samples were used for most
+of the present determinations. The sample was
+placed in the calorimeter
+and brought to the test
+temperature (set point) in a
+stream of flowing nitrogen,
+at which time the sample and
+oven (inner) temperatures
+agreed to within 0.10 C.
+Subsequently, the calorimeter is put into an automatic cøntrol mode and the
+sample is exposed to a flowing stream of dry or moist
+air for a period of at least
+24 hours, unless self-heating
+occurs earlier. An air flow
+
+FIGUR E l~. - Adiabatic heating apparatus.
+
+9
+
+rate of 50 cm3/min has been found optimum for self-heating in this apparatus.
+The sample temperature is varied to define the minimum temperature for selfheating, as evidenced by a significant temperature rise of the sample. In
+these determinations, the automatic temperature controls must be carefully
+adjusted to insure that the observed temperature rise is not attributable to
+any "boot strapping" effect by systematic deviations of the oven temperature
+controls. Thus, it is important that the sample oven temperature does not
+exceed the sample temperature during any self-heating.
+
+RESULTS AN DISCUSSION
+Coal Analyses
+
+Proximate and ultimate analyses were obtained for all coal samples investigated in this work (table 2). The oxygen contents should be considered as
+relative values since they were determined by the difference technique. The
+heating values were calculated by applying the following formula:
+Q = l4.54C + 62.03 (H-0/8) + 4050S,
+
+(2)
+
+where Q is the heating value in British thermal units per pound and C, H, 0,
+and S are the element constituents in weight fractions; the conversion factor
+for metric equivalents is 0.556 cal/g.
+
+Table 2 presents the analyses obtained for the different coals, including
+lignite, subbituminous, and bituminous. The coals are listed in an increasing
+order of calorific values (as received basis) which essentially corresponds to
+their approximate classification by rank~ As expected, the moisture and oxygen contents of the as received samples are greatest for the lignites and
+generally decrease with the increased rank of the coal. The increased rank
+is also reflected by an increased carbon content, whereas no apparent correlation exists with volatile content, although the Pocahontas coal stands out as
+the least volatile. Most of the coals were low sulfur content, only a few
+exceeding 2.5 wt-pct, namely those from the Prince (Nova Scotia, Canada),
+Allison (Ohio) and (Napoleon (Ohio) mines. Based upon these data, the three
+classes of coal samples may be characterized as shown in table 3.
+Exposure of Coals to Air in Closed Vessels
+Gas Emissions--CO, CO2, and CH4
+
+The gas emissions of over 25 coals were determined in the closed vessel
+experiments in air at ambient temperature~ The main gases evolved werp. CO,
+CO2, and CH4 which varied with exposure time or O2 consumption and the composition, dryness, and particle size of coal. Generally, the CO emissions
+after which
+increased linearly with time up to certain concentration levels
+they leveled off or were less time-dependent as the O2 in the vessel became
+greatly depleted. The CO2 and CH4 emissions also increased with exposure time
+but the data trends were not necessarily the same as those for CO.
+
+at-
+
+TABLE 2. - Analyses of coals as received
+
+Heating Proximate anal
+
+Sulfur
+
+Location value, Mois- Volatile
+
+Mine
+
+Btu/lb ture matter
+LIGNITE
+
+Bel uga. . . . . . . . . . . . . . Alaska.... .
+
+31.1
+29.5
+30.7
+31.9
+32.5
+30.5
+39.5
+
+5.9
+6.7
+7.0
+6.4
+6.7
+6.6
+6.4
+
+42.0
+0.7
+43.0
+.8
+42.7
+.6
+I.
+43.3
+1.2
+46.1
+.7
+.8
+46.1
+50.8
+.9
+
+35.8
+41.9
+42.8
+37.6
+41.5
+39.7
+30.6
+
+23.3
+19.6
+20.9
+19.2
+20.6
+19.1
+17.3
+
+6.1
+
+6.2
+5.9
+
+54.6
+54.5
+
+0.7
+
+10.2
+
+31.9
+27.9
+
+17.2
+16.1
+
+0.5
+.8
+
+47.7
+49.9
+46.9
+46.9
+
+4.6
+2.8
+3.7
+3.4
+
+5.8
+5.8
+5.4
+6.0
+
+1.4 25.6 15.7
+1.0 27.4 16.4
+1.1 23.5 16.0
+24.2 16.2
+1. 7
+
+.9
+.4
+.4
+.6
+
+46.3
+55.4
+52.4
+54.2
+52.4
+45.1
+53.2
+53.7
+54.2
+53.9
+46.3
+50.7
+50.3
+54.1
+55.8
+75.9
+
+9.6
+7.9
+9.3
+8.6
+7.3
+5.0
+4.7
+6.0
+2.9
+8.8
+7.7
+4.9
+4.4
+9.2
+3.8
+5.1
+
+5.4 65.5
+5.2 70.8
+4.9 69.7
+5.2 71.1
+5.2 71.5
+5.7 70.6
+5.5 73.5
+5.4 74.4
+5.8 76.5
+5.3 75.7
+5.4 73.2
+5.6 76.3
+5.6 75.6
+5.1 76.0
+5.6 79.7
+4.5 84.1
+
+15.7 10.2
+14.0 9.8
+10.1 8.2
+11.2 8.2
+7.5
+12.3
+9.8
+14.2
+13.6 10.3
+12.2 10.7
+12.6 9.9
+8.2
+7.6
+7.1 5.6
+7.1
+9.2
+7.3
+10.2
+7.3
+7.9
+6.9
+7.9
+4.6 2.6
+
+2.5
+
+24.5
+34.0
+34.1
+29.4
+32.0
+31.1
+21.1
+
+Mont...... . 9,330
+Mont...... . 9,460
+
+22.0
+18.5
+
+32.5
+33.5
+
+39.4
+37.8
+
+Dravo, seam No. 82.. . Wyo.. .. .. .. 10,620
+
+14.7
+15.7
+11.2
+11.7
+
+33.0
+31.6
+38.2
+38.0
+
+Gascoyne strip..... . N.
+N.
+Husky
+
+Dak.... .
+
+strip........ . Dak.... .
+Monticello. . . . . . . . . . Tex....... .
+Center strip....... . N. Dak.... .
+Darco strip........ . Tex....... .
+Sandow strin........
+Sarpy Creek, Rosebud
+Sarpy Creek,
+stray No. 2.
+
+Tex....... .
+
+Jim Bridger......... Wyo...... .. 10,740
+P&M, Mammoth. . . . . . . .
+
+Dravo
+
+seam No.
+
+Sunnyhill No.
+Inland No.
+
+Mont...... . 11 , 130
+
+80.. Wyo....... . 11,190
+
+9..... Ohio...... . 11,520
+
+6........ Ill....... . 12,370
+
+Pr ince. . . . . . . . . . . . . . Noya Scotia 12,580
+Sahara No. 21...... . 111....... . 12,650
+Sahara No. 20...... . IlL. .. .. .. . 12,760
+Napoleon........... . Ohio...... . 12,830
+Sunnyside No. 1.... . Utah...... . 13,060
+Somerset No. 2...... Colo...... . 13,250
+Somerset No. 1...... Colo...... . 13,770
+York Canyon......... N. Mex... .. 13,680
+Allison. . . . . . . . . . . . . Ohio...... . 13,660
+Powha tan No. 3...... Ohio...... . 13,690
+Vail............... . Ohio...... . 13,780
+Scotia............. . Ky........ . 13,850
+Bruceton. . . . . . . . . . . . Pa........ . 14,500
+Pocahontas No.
+
+3... . W. Va..... . 14 360
+
+MAF Moisture-ash free.
+
+1,
+
+SUBBITUMINOUS
+
+BITUMINOUS
+
+8.2
+6.2
+3.2
+4.5
+6.5
+6.2
+4.7
+2.7
+3.8
+1.4
+2.5
+2.9
+4.1
+1.6
+1.5
+2.7
+
+35.9
+30.5
+35.1
+32.7
+33.8
+43.3
+37.4
+37.6
+39.1
+35.9
+43.5
+41.5
+41.2
+35.1
+38.9
+16.3
+
+0.1
+
+15.5
+6.3
+6.2
+11.0
+4.6
+5.9
+10.3
+
+28.9
+30.2
+29.0
+27.7
+30.9
+32.5
+29.1
+
+7,000
+7,150
+7,280
+7,430
+7,660
+7,850
+8,940
+
+61. 7
+
+62.6
+65.9
+64.1
+
+.7
+
+1.3
+1.6
+1.3
+1.5
+1.6
+1.4
+1.5
+1.5
+1.6
+1.6
+1.3
+1. 7
+
+1.6
+1.2
+1.8
+1.1
+
+1. 3
+
+.6
+.6
+.4
+
+1.0
+1.0
+
+.5
+
+4.7
+2.4
+2.1
+3.1
+1. 2
+
+.5
+
+.6
+.4
+
+5.3
+2.3
+2.6
+.6
+
+1.2
+.6
+
+11
+
+TABLE 3. - Composition range for three classes of coals as received
+
+Lignite Subbituninous Bituminous
+
+Samole
+Moisture.................. 0...... .wt-pct:.
+Volatiles........................ .wt-pct..
+Fixed carbon.................... .owt-pct:.
+Oxygen........... 0... ........... ..wt-pct:.
+Heating value.. 0......0.......... .Btu/lb..
+Heating value............ 0........ .cal/g..
+
+20-35
+30-40
+25-35
+30-45
+
+10-25
+30-40
+35-50
+20-30
+
+1-10
+15-45
+45-75
+5-15
+
+7-9,000
+4-5.000
+
+9-11,000
+5-6.000
+
+11-15,000
+6-8, 300
+
+Figure 2 shows the desorption data obtained with 50-g samples of 10- to
+20-mesh Bruceton bituminous coal in a 250-ml vessel. Note that the CO
+emission closely follows the O2 reduction and is noticeably greater for the
+predried sample (N2 at 700 C) than the undried sample. In comparison, the CO2
+tends to become saturated earlier and is much greater for the undried sample,
+just the opposite of that of the CO emission. The CH4 emission (not shown)
+was also greater with an undried coal. These data suggest that CO2 is more
+loosely held than CO within the coal but that upon therml drying the CO formation is enhanced, apparently due to some partial oxidation of the coal or
+greater ease of diffusion by
+20
+the CO species. Thus, dried
+samples should be relied
+KEY
+ü~
+. Dried
+upon to obtain the most cono Undried
+a 10
+servative estimate of the CO
+Ñ
+formation of coals at
+
+,
+
+o
+
+ambient temperature.
+0
+
+Similar data trends were
+in experiments with
+ground samples of other
+coals, although their desorption rates varied with the
+
+0.14
+.12
+
+Ü
+~
+,
+
+found
+
+-
+
+.10
+
+.08
+
+coal rank. Table 4 sumrizes
+
+.04
+
+the gas desorption data
+obtained for both dried and
+undried samples of various
+u.s. coals after an exposure
+
+, 06
+a
+
+Õ
+u
+
+02
+
+period of 7 days. As in
+
+0
+
+table 2, the descending order
+of coals is approximately in
+order of increasing rank.
+
+1.0
+
+.8
+
+Ü
+~
+,
+
+,
+
+a
+Ñ
+
+0
+u
+
+0
+
+0
+
+.6
+
+A
+.2
+
+o 2 4 6 8 10 12 14
+TIME, days
+
+FIGURE 2. - CO and CO 2 formation and 02 depletion versus
+time in closed vessel experiments with 10- to 20-mesh
+
+dried and undried Bruceton coal in air at 25° C.
+
+Data are included from earlier Bureau work in which the
+coal particle size was larger
+(minus 3-mesh) than that (10
+to 20 mesh) used in the present work. Although such particle size differences can
+affect the desorption rates,
+they did not have a large
+effect upon the final ratio
+of CO formation to oxygen
+reduction (CO index).
+
+12
+TABLE 4. - Gas emissions by ground coals in closed vessel experiments, 7 days
+(Sample loading--50 g in 250-ml vessel; particle size--lO to 20 mesh)
+
+~.
+
+Mine
+
+CO,
+
+vol ct/vol ct
+
+7.15
+
+2.90
+5.20
+3.00
+
+Undried coal
+0.230
+.400
+.220
+
+ND
+
+ND
+
+ND
+
+ND
+
+strip........... . Tex.. ......
+
+.001
+.001
+
+3.33
+10.10
+
+3.00
+3.20
+
+Beluga............... .... Alaska.... .
+
+0.001
+
+2.70
+2.90
+
+0.250
+
+Beluga................. . Alaska.... .
+
+Gascoyne strip. . . . . . . . . . N. Dak. ....
+Husky
+
+strip............ . N. Dak.. ...
+
+Monticello. . . . . . . . . . . . . . Tex....... .
+Center strip........... . N. Dak.... .
+Darco strip. . . . . . . . . . . . . Tex....... .
+Sandow
+
+Gascoyne strip. . . . . . . . . . N. Dak. ....
+Husky
+
+strip......,..... . N. Dak.... .
+
+Monticello. . . . . . . . . . . . . . Tex....... .
+Center strip. . . . . . . . . . . . N. Dak.. ...
+Darco strip. . . . . . . . . . . . . Tex.. ......
+Sandow strin. . . . . . . . . . . . Tex....... .
+
+0.001
+
+0.76
+
+.002
+.001
+
+.60
+
+ND
+
+ND
+
+.001
+.002
+.002
+.002
+.001
+.001
+
+.99
+.47
+.85
+
+.013
+.160
+.450
+.420
+
+1.40
+1.61
+
+3.500
+.020
+
+SUBBITUINOUS
+Sarpy Creek, Rosebud. . . . Mont. ......
+Sarpy Creek, stray No. 2 Mont. . . . . . .
+
+Dravo, seam No. 82..... . Wyo.. ......
+Jim Bridger.............
+
+Wyo...... ..
+
+P&M Mammth.... .. . ..... . Mont..... ..
+Dravo, seam No. 80..... . Wyo. ........
+
+Mont...... .
+
+0.001
+.015
+.001
+-(.001
+.001
+.003
+
+Sarpy Creek, Rosebud... .
+Sarpy Creek, stray No. 2 Mont..... ..
+
+0.001
+.010
+
+Wyo...... ..
+
+.002
+.002
+
+Dravo, seam No. 82..... . Wyo....... .
+Jim Bridger.............
+
+P&M Mammoth.. . . . . . . . . . . . Mont...... .
+seam No. 80..... . Wvo....... .
+
+Dravo
+
+-( .001
+
+.002
+
+1.90
+3.30
+1.00
+14.30
+15.50
+6.10
+0.72
+.57
+.90
+
+2.85
+11.30
+7.90
+
+0.080
+
+Q2.
+~O,
+m/vol ct
+
+.077
+.073
+
+114
+197
+160
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+.160
+.200
+
+.053
+.063
+
+91
+185
+
+1.44
+33.85
+3.06
+.87
+1.02
+.11
+22.00
+
+198
+244
+246
+191
+215
+195
+228
+
+0.207
+
+153
+170
+121
+152
+241
+149
+
+Dried coal
+0.370
+.440
+.490
+.390
+.430
+.380
+.440
+
+Undried coal
+0.290
+.300
+.240
+.92
+.67
+.100
+.87
+.130
+2.10
+.220
+Dried coal
+0.020 0.360
+.170
+.440
+
+1.40
+2.80
+
+.200
+.100
+.230
+.210
+
+.500
+.340
+.280
+.370
+
+.107
+.261
+.149
+.150
+.105
+
+17.82
+2.59
+2.50
+3.40
+1.22
+1. 76
+
+178
+216
+250
+188
+292
+285
+
+BITUMINOUS
+
+Sunnyhill No. 9......... OhioI..... .
+Inland No. 6........... . IlL. i ......
+Prince. . . . . . . . . . . . . . . . . . Nova Scotia
+
+......
+
+Sahara No. 21.......... . IlL. 1
+Sahara No. 20.......... . Ill....... .
+Napoleon. . . . . . . . . . . . . . . . OhioI..... .
+Sunnyside No. 1..... ..... Utahl..... .
+Somerset No. 2......... . Colo. 1
+Colo...... .
+Somerset No.
+York Canyon. . . . . . . . . . . . . N. Mex... ..
+
+.....
+
+L.........
+
+OhioI..... .
+Powhatan............... . OhioI..... .
+Vail................... . OhioI..... .
+
+Allison. ................
+
+Undried coal
+
+0.29
+.60
+.001
+.45
+14.80
+.01
+.02
+.81
+
+6.40
+13.10
+17 .40
+
+0.36
+.40
+.57
+.26
+.88
+
+o.no
+
+.110
+.038
+.058
+.061
+.065
+.025
+.100
+
+0.306
+.275
+.067
+.223
+.069
+.054
+.132
+.323
+
+76
+141
+
+108
+
+13.80
+.70
+9.30
+19.50
+12.80
+
+1.20
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+1.95
+1.27
+.93
+
+17.70
+
+.27
+.30
+.64
+.45
+.66
+.74
+.41
+
+.051
+.012
+.020
+.013
+.036
+.049
+.024
+
+.189
+.040
+.031
+.093
+.055
+.066
+.057
+
+159
+34
+49
+
+17 .40
+
+.19
+.31
+
+82
+30
+56
+
+179
+124
+
+Ky........ .
+
+1.00
+
+......
+
+7.00
+
+16.80
+15.50
+8.50
+10.00
+10.20
+
+Sunnyhill No. 9........ . OhioI..... .
+Inland No. 6........... . IlL. 1 ......
+Prince................. . Nova Scotia
+
+0.001
+
+6.30
+
+0.200
+
+Dried coal
+0.160
+
+0.80
+
+110
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+Scotia. . . . . . . . . . . . . . . . . .
+
+.
+Bruceton............... . Pa........
+i
+Pocahontas No. 3....... . Wyo.
+
+......
+
+Sahara No. 21.......... . IlL. 1
+Sahara No. 20.......... . Ill....... .
+
+Napoleon............... . OhioI..... .
+Sunnyside No. 1........ . Utahl..... .
+Somerset No. 2......... . Colo. .....
+Somerset No. 1......... . Colo...... .
+York Canyon......... .... N. Mex. ....
+.
+Allison............. .... Ohio!.....
+i ......
+Powhatan.. ..............
+i ......
+Vail................... .
+1
+
+.87
+.28
+
+.001
+
+.160
+
+.HO
+
+.69
+
+179
+
+ND
+
+ND
+
+ND
+
+ND
+
+1.00
+
+.020
+
+.150
+
+7.50
+
+75
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+14.74
+
+ND
+
+ND
+
+.540
+ND
+
+.001
+ND
+
+.040
+.023
+
+77
+29
+45
+22
+
+17.50
+ND
+
+4.10
+16.90
+
+.220
+
+.060
+
+.27
+
+178
+
+ND
+
+ND
+
+ND
+
+ND
+
+.130
+.037
+
+.200
+.052
+
+1.53
+1.41
+
+119
+131
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+
+Ohio
+
+ND
+
+ND
+
+ND
+
+ND
+
+ND
+ND
+
+ND
+
+Ohio
+
+ND
+ND
+
+ND
+
+ND
+
+ND
+
+.035
+.082
+.210
+
+.047
+.089
+.027
+
+1.33
+1.09
+
+48
+
+.13
+
+66
+
+Ky...... ...
+Bruceton............... . Pa........ .
+Scotia. . . . . . . . . . . . . . . . . .
+
+.033
+.061
+
+Pocahontas............. . W'Vo.1..... .
+
+2.90
+
+11.10
+8.80
+16.80
+
+ND Not determined for the indicated dried or undried coal samples.
+Iparticle size of minus 3-mesh.
+
+74
+
+13
+
+Generally, the CO and CO2 emissions and the 02 absorptions were greatest
+for the lower ranked coals, although the data were not entirely consistent
+with their order of ranking. The uncertainties in obtaining and preparing a
+representative mine sample can account for most of the inconsistencies; for
+example, samples taken from various parts of a given coal seam can vary in
+composition and, therefore, can yield different levels of CO and CO2, Consistent with figure 2, the levels of CO2 are greater than CO for undried
+coals, whereas except for a few the opposite is found for dried coals. The
+same trend would be expected from the weathering of coals during their storage
+or transportation. Figure 3 shows that the CO formation is a strong function
+of the intrinsic moisture and oxygen (moisture-ash free, MAF) content of the
+coal. The data are for dried samples and show that CO formation correlates
+inversely with the rank of coal. A CO concentration of about 0.25 vol-pet
+or 0.5 cm' CO per 50 g of coal appears to be the critical value for distinguishing between the bituminous coals and the more reactive lignite and subbituminous coals; the corresponding value for undried samples of coal is
+about 0.1 vol-pet or 0.2 em' per 50 g of coal. In the application of these
+data, only the relative differences for the coals are significant since the
+measurements reflect only the residual CO, CO2' and CH4 after crushing.
+
+The lower rank coals were also characterized by CH4 desorptions that were
+barely detectable (table 4). For both dried and undried samples, the CH4
+
+0.6
+
+.5
+
+.
+
+.
+
+.
+
+..
+
+KEY
+o Bituminous
+
+.4
+
+. Subbituminous
+
+-u
+
+or lignite
+
+.
+
+a.
+,
+
+a,. .3
+
+Õ
+u
+
+o
+
+.2
+o
+
+.1
+
+o
+d'
+
+o
+
+° 6 \2 \8 24 30 36 0 5 10 15 20 25
+MOISTURE, wi-pcl OXYGEN (MAF), wl-pCI
+FIGURE 3. - V.ariation of CO formalion wiih moisture and oxygen (MAF) content of 10- to 20mesh dried coals on exposure to air at 25° C.
+
+14
+
+yield was not more than O. 003 vol-pet or 0.006 cm3 per 50 g for the lignite
+and subbituminous coals, except for the Montana Sarpy Creek stray No. 2 sample
+that was 0.01 to 0.015 vol-pet. In comparison, the corresponding values for
+most of the bituminous coals were at least an order of magnitude greater; for
+undried samples, they ranged from a low of 0.001 pet for the Nova Scotia
+Prince mine sample to a high of 14.8 pct for the Illinois Sahara No. 20 sample.
+The CH content of coals depends greatly upon the depth and friability of the
+4
+coal seam. The present results indicate that the lignite, subbituminous, and
+Prince bituminous coals were highly friable and/or their seams were readily
+degassed because of widespread fissuring or proximity to the surface. Recent
+core sample data by McCulloch (20) showed that the total gas content at a seam
+depth of about 240 m is 1 to 2 ~ per g for the Illinois Inland coalbed, 4 to
+6.5 cm3 per g for the Pittsburgh coalbed and at least 9 cm3 per g for the
+West Virginia Pocahontas coalbed. According to Soviet investigators,9 coal
+seams that have a CH4 content less than 5 cm3 per g are most likely to undergo
+spontaneous combustion. The data from reference 20 indicate that these criteria would be met by coal seams with a CH4 content less than that of the
+Pittsburgh coalbed (for example, Bruceton). Although CHo is not known to
+be vital to the spontaneous combustion process, a low concentration in the
+coal should at least enhance the 0, absorption. In any event, the hazard
+correlation with CH4 content should be cause for concern in the drainage of
+methane from coalbeds. This recently developed method for controlling and
+conserving the methane emission in a mine might lead to an increase in the
+
+spontaneous combustion hazard.
+280
+
+Co/ f', Ratio
+
+Since, in practice, the
+CO concentration will vary
+with the air ventilation rate,
+the CO/ ~O, ratio should be a
+more useful quantity for mining applications. In the
+closed vessel experiments,
+this CO index reached a rela-
+
+Drava No.82, Wyo.
+Husky strip, N. Oak.
+
+Beluga, Alaska ..
+o
+
+-'
+
+Sar Creek Rosebud, Mont.
+
+a~
+
+"E
+
+00-
+
+ti vely cons tant value even
+
+Somerset, Colo.
+
+while CO and ~O, were continu-
+
+aN 120
+
+ing to increase. Figure 4
+
+.;
+
+"-
+
+a'-
+
+shows typical resul ts obtained
+Bruceton, Po.
+
+80
+
+as a function of time for
+dried coals of different rank;
+note that the CO index rises
+more rapidly with decreased
+rank and is greatest for the
+
+Scotia, K .
+
+40
+
+o
+
+4
+
+2
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+TI ME, days
+FIGURE 4. - CO/~02 ratio
+
+versus time in closed vessel
+
+experiments with 10- to 20-mesh dried coals
+exposed to oir at 25° C.
+
+lower rank coals. Although
+the data in table 4 are not
+complete for all coals, it
+is apparent that the CO
+index is noticeably greater
+for the dried coals. The
+CO/C02 ratios were also
+9Work ci ted in reference 31.
+
+15
+320
+280
+
+KEY
+o Bituminous
+
+J
+
+. Subbituminous
+
+orlignile
+
+240
+
+.
+
+/. .
+
+.I
+
+~
+
+?-200
+
+,g
+~
+n 160
+
+a.
+
+/
+
+~ 120
+
+ao
+
+/
+
+/'. '
+
+The variation of CO
+index with rank was complicated because the CO emmissian did not vary consistently with the initial O2
+
+I"
+If
+
+80
+
+content of the various coals.
+
+40 ~
+&
+
+Dried
+
+Undried
+i
+
+o
+
+greater for dried samples.
+Where small differences of
+O2 cannot be measured with
+sufficient precision, the
+CO/C02 ratios can be more
+meaningful as a criterion
+of spontaneous combustion.
+
+5
+
+10
+
+15
+
+20 25 a 5
+OXYGEN (MAFJ, wi-pet
+
+10
+
+15
+
+20
+
+Figure 5 compares the oxygen
+effect on the CO index (ppm
+CO/ "02 vol-pet) for dried
+and undried coal samples.
+25
+The index varied with moisture content in roughly the
+
+FIGURE 5. Variation of (0//\02 ratio with oxygen (MAF)
+
+same way. Al though fair
+
+content of LO~ to 20~mesh dried and undried coals on
+
+correlations were obtained
+exposure to air at 25°( in closed vessel experiments. with the oxygen (MAF) content of the bituminous coals,
+the same correlations could not be simply extended to the subbituminous or
+lignite coals because of the data scatter. Nevertheless, according to the
+data for dried samples, a CO index greater than 180 ppm/vol-pct O2 appears to
+be characteristic of coals most susceptible to spontaneous combustion, that is,
+lignite and subbituminous. For undried samples, the discriminating value is
+uncertain because of the data scatter due to any moisture effect. It is also
+worth noting in table 4 that the bituminous coals with a CO index between 100
+and 180 included the Nova Scotia Prince coal and four western coals (Inland,
+ILL., Sunnyside, Utah, Somerset, Colo., and York Canyon, N. Mex.) Therefore,
+these coals should be suspected of having an intermediate susceptibility to
+self-heating and of being more hazardous than the other bituminous coals.
+
+With increased coal temperature, the CO formtion and the CO index can be
+expected to increase. This is shown in figure 6 from earlier Bureau studies
+in which the variation of the CO/,,02 and CO/C02 ratio was determined under
+isothermal flow conditions for the Bruceton, Pocahontas, and Somerset 10- to
+20-mesh bituminous coals. The CO/ ,,02 ratios for these coals roughly doubled
+for each 500 increment between 500 and 1500 C; the CO/C02 ratios tend to be
+about 1 order of magnitude greater under these conditions. Such data are
+useful in predicting the temperature of a reacting coal. For example, a
+CO/ ,,02 ratio of 200 to 300 ppm/vol-pct indicates a temperature of 1000 C for
+coals of this rank; H, and C2 ~ also become detectable at about this temperature. Chamberlain (~) reported a CO index of 70 ppm/vol-pct as indicative of
+elevated temperature for a number of British coals.
+
+16
+
+Comparison With Mine
+Atmosphere Analyses
+
+104
+
+x~
+
+CO/C02
+
+The CO index (CO/1102)
+
+was initially considered to
+be the optimum criterion for
+incipient combustion for the
+reasons suggested above;
+namely, that it is unaffected by duration of expo-
+
+-o
+
+0.
+
+~
+
+..g 103
+E
+00-
+
+sure of the coal (fig. 4),
+it is unaffected by dilution
+of the products with air, it
+increases dramatically with
+temperature (fig. 6), and it
+correlates well with the
+known susceptibilities of
+coals to spontaneous combustion. It was anticipated
+that mine atmospheres could
+be analyzed for CO and for
+O2 deficiency and values of
+CO index could be derived
+that would resemble the
+
+N
+
+atJ
+..a
+tJ
+
+(;
+N
+
+~ 102
+
+..
+a
+
+KEY
+
+tJ
+
+x Somerset
+o Pocahontos
+v Bruceton
+
+values in table 4.
+
+10'
+
+25
+
+50
+
+75 100 125
+
+150
+
+175
+
+TEMPERATURE,oC
+
+FIGURE 6. . Variation of CO/A02 and CO/C02 ratios with
+
+temperature in 15 cm3/min flow tests with 3
+undried cools of 10 to 20 mesh.
+
+tially at cons tant pressure.
+
+However, it was recognized that the constantvolume test method, as
+described, could introduce
+systematic differences from
+measurements of a mine
+atmosphere that is essen-
+
+Consider the definition
+
+CO index =
+
+final CO - initial CO
+initial O2 - final o2 .
+
+(3)
+
+During exposure of the coal to air in the closed vessel experiments, the pressure in the vessel is reduced to about Y, atmosphere because of O2 removal by
+the coal and because of repeated sampling of the air for gas analysis. In the
+above definition, the terms "initial CO" and "final oxygen" are approximately
+zero. However, the term "final CO" is a concentration at !z atmosphere while
+the tenn "initial O2'' is a concentration at 1 atmosphere. Thus, the CO
+indices derived from the concentration values are actually twice the true
+ratio of CO produced to oxygen removed. From this, it would be expected that
+an experiment at constant pressure would give about half the value of CO index
+derived from constant-volume experiments.
+
+17
+
+This point was apparently borne out by the Bureau 1 s earliest access to
+in-mine gas concentrations. Carbon monoxide indices were measured for 18
+eastern coals, ranging from 24 to 52 ppm/vol-pct and averaging 39 ppm/vol-pct.
+One particular coal sample had been measured several times, giving an average
+CO index in the laboratory of 46 ppm/vol-pct. In the Powhatan No.3, (Ohio)
+mine, where this coal sample originated, 123 air samples from 13 locations
+gave CO/~02 averaging 19.5 ppm/vol-pct. To the extent that 19.5 is clearly
+less than half 46 ppm/vol-pct, it could be argued that the mine was somewhat
+cooler than the laboratory, which would affect the CO index in the appropriate
+
+direction.
+This rationalization was negated by the in-mine experience at Somerset,
+Colo.,10 where the laboratory-measured CO indices for Somerset coal were consistently in the 100 to 200 ppm/vol-pct range, as shown in figures 4 and 6 and
+in table 4. But in the intake air to a working section of the mine, the measured CO index was 12 ppm/vol-pct. Also, there were sealed gob areas within
+which the oxygen concentration was effectively zero and the CO concentration
+held tenaciously at about 30 ppm (a CO index of 1.5 ppm/vol-pct). Only one of
+the sealed areas appeared to be characterized by high CO conentrations, most
+between 500 and 1,500 ppm, and CO indices comparable to those found in the
+laboratory (100 to 200 ppm/vol-pct).
+
+500
+
+-i KEY i
+
+50
+
+There is a loss mechanism for CO in mines that is
+not indicated by any of the
+
+40
+
+because of the very large
+oxygen deficiency of most of
+the gob atmospheres at
+Somerset, even a small leakage into the active areas
+could cause dramatic reductions in the CO index of the
+
+oeo
+· eO//'°2
+
+laboratory work above. Also,
+
+400
+
+-
+
+OJ
+
+E
+00-
+
+åù
+
+30 -a9-
+
+300
+
+:0
+
+"-
+
+E
+00-
+
+I
+i
+I
+
+200
+
+200'"
+
+I
+I
+
+~o
+ù
+
+I
+I
+
+I
+I
+
+100
+
+10
+
+I
+I
+
+i
+
+I
+I /",/
+
+Wet
+
+o/ 2 3 4 5 60
+TIME. doys
+
+FIGURE 7. - Variation of CO and CO/1\02 with time for
+dry and wet as-mined -;6.35-mm Bruceton coolon exposure to air at 25° C in closed vessel experiments.
+
+working section.
+Concerning the loss
+mechanism for CO, no progress can be reported in
+understanding it, but there
+is considerable circumstantial evidence that wetness
+of the coal is involved.
+Figure 7 shows that wet
+
+"as-mined" "-6. 35-nn Bruceton
+coal provides almost no
+measurable CO and a CO index
+that is correspondingly low;
+these data are from closed
+vessel experiments with 50-g
+lUWork cited in reference 2.
+
+18
+coal samples. Also, in an experiment with 205 kg of wet "as-mined" "6. 35-cm
+Bruceton coal in a 6.l-m3 closed chamber, 700 ppm CO was added to the chamber
+atmosphere and disappeared within 4 to 5 days (fig. 8). The CO emission would
+be expected to be less for wet coal than dry coal since added moisture should
+tend to fill or seal the micropores of the coal and, thereby retard the gas
+desorptions. However, no explanation is apparent for the disappearance of CO
+that has been observed with wet coal.
+Finally, gas analyses from boreholes extending into the sealed Scotia
+(Ky.) mine following the explosions in 1976 were obtained. A careful review
+of all gas concentrations is in preparation, but for present purposes it suffices that CO from the explosion disappeared within a few weeks at each of the
+five borehole locations in the sealed mine.
+
+The implication in CO monitoring is that no sophisticated interpretation
+should be attempted as yet of gas concentrations in gob areas (of course, a
+sudden upturn of CO concentration from a previously established level is
+always a warning of trouble). Monitoring of CO in working areas is largely
+unaffected by these considerations, but it is still advisable to collect the
+gas sample for analysis as close as possible to the incipient combustion, For
+this reason, the Bureau strongly recommends the tube bundle sampling method as
+opposed to monitoring a ventilating airstream at great distance from the
+source of combustion products.
+O2 Absorption Rate
+
+The rate of Oi consumption is proposed by some investigators as a more
+reliable measure of spontaneous combustion of coal than CO formation or the
+CO index. If the reaction is first order, the O2 in contact with the coal
+should vary as an exponential function of time according to the following
+
+expressions:
+c
+In c
+
+Cue"' kt ,
+
+(4)
+
+-k t + In co'
+
+(5)
+
+where c refers to 02 concentration at time t, Co is initial 02 concentration,
+and k is a constant that varies with the physical and chemical nature of the
+coal sample. In the present desorption experiments, the O2 reduction in the
+reaction vessel was not consistent with the above expressions over the entire
+period of desorption; figure 9 shows a semilog plot of the O2 partial pressure
+with time for dried samples of several coals. Essentially, the O2 concentration decreased exponentially with time for about 24 hours, after whic.h the
+reaction changed to a lower rate, as evidenced by a change in slope of the
+curves in figure 9. Generally, the deceleration of the absorption rate
+tended to be greatest for the most reactive coals, such as the Gascoyne strip
+and Beluga lignite samples. The change in reactivity for each coal is not
+surprising since the total pressure varied (decreased) significantly with time
+in these constant-volume experiments. Under constant pressure conditions, the
+O2 absorption would not be limited by any total pressure effect, and the
+relationship of In Po with time would be expected to be linear for extended
+2
+
+time periods until the O2 concentration became a limiting factor.
+
+-"
+
+Q.
+,
+
+a~
+
+80
+60
+
+..
+
+eQ.
+Q.
+
+o Air
+
+KEY
+
+. Air with added CO
+
+40
+
+0'"
+20
+~
+0u
+
+400
+KEY
+
+o
+
+200
+
+0
+
+o Prince
+
+. Husky strip
+
+6 Bruceton
+
+.. Sarpy Creek, stray NO.2
+
+'V Some rset
+o Drovo NO.82
+
+. Gasco)lne strip
+. Beluga
+
+120
+
+100
+
+100
+'"
+
+:i
+E
+
+80
+
+E
+
+60
+N
+
+e
+
+r£
+
+Q.
+Q.
+
+60
+Ó
+u
+40
+20
+2,0
+
+o
+
+o 234567
+
+TIME, days
+FIGURE 8, Variation of (0 and (0/"-°2 with time for wet
+
+2 3 4 5 6 7
+TIME, days
+FIGURE 9. Semi
+
+log plot of oxygen partial pressure (Po)
+
+"as mined" ~6.35-cm Bruceton coal with and
+
+with time for 10- to 20-mesh dried coals expos€d
+
+without the addition of (0 in large.scale experi-
+
+to air at 25° ( in closed vessel experiments.
+
+ments (205 kg coal in 6. i m3 closed chamber).
+
+f'"
+
+20
+
+Because of the total pressure variation in the desorption experiments,
+the initial O2 absorption rates are considered to be the most meaningful way
+of predicting relative reactivity for each coal. For the dried samples of
+10- to 20-mesh crushed coal, the average rates for the initial 24-hour
+sorption period ranged between 0.1 and 0.8 cm3/hr (0.002 and 0.016 cm3/hr-g
+of coal) for the bituminous coals and between 0.8 and 1.4 cm3lhr (0.016 and
+0.028 cm3/hr-g of coal) for most of the subbituminous and lignite coals. As
+shown in figure 10 these initial rates varied in direct proportion to the
+oxygen content of the coal. Regression analysis gave the following expression
+for these data:
+d02/dt = 0.062(0)0031 -0.055,
+
+(6)
+
+where d02 / dt is in cubic centimeters per hour and (0)0031 is in weight-percent
+(MAF). Thus, the coals most susceptible to spontaneous combustion appear to
+have an O2 absorption rate of at least 0.016 cm3/hr-g (~0.02 mg/hr-g) when the
+coals are dry and finely divided. In the case of undried coal samples, the
+rates tended to be lower than those shown in figure 10. However, similar data
+obtained by other Bureau investigators (J~) indicate that the maximum O2
+absorption rate for some coals can occur at intermediate levels of moisture
+content; their values ranged between 0.03 and 0.09 mg/hr-g for a coarse-sized
+North Dakota lignite at 25° C and moisture contents between 5.0 and 32.8
+wt-pct. These investigators also found the absorption reaction to be first
+order with respect to the O2 partial pressure for reaction times of up to a
+few hours. In the present experiments, the rate dependency upon O2 concentration of the atmosphere was somewhat greater, probably because of coal composition and particle size differences, and decreased after extended periods of
+oxida tion (~24 hours).
+
+Soviet investigators claim that the O2 absorption rate is not always a
+reliable criterion of spontaneous combustion. In the comprehensive report by
+Veselovskii,ll the absorption rates of coals in laboratory tests were
+described by the following expression:
+
+dO
+/ dt = k' P (7)
+2 0
+2
+
+where Po is the oxygen partial pressure of the atmosphere and W is the
+2
+
+reactivity constant of the coal as determined from its average 02 absorption
+rate (cm3/hr-g) during a fixed period of exposure. However, these rates can
+display a complex dependence upon the extent of pulverization and the amount
+
+of CH, desorbed. The residual CH, content of the coal was reported to be the bes t
+indicator for predicting a spontaneous combustion hazard in a mine. For example,
+
+(l~) coal seams that were known to produce spontaneous heating and O2 absorption
+rates (24 hours) between 0.009 to 0.091 cm3/hr-g and a CH, content less than
+5 m3 per ton of coal (5 cm3/ g); seams that did not produce such endogeneous
+fires had O2 absorption rates between 0.015 and 0.072 cm3/hr-g and a CH, content
+greater than 5 m3 per ton. If indeed a methane content of less than 5 m3 per
+ton is critical as a criterion of spontaneous combustion susceptibility, the
+
+llWork cited in reference 31.
+
+25
+1.6
+
+20
+13
+
+"- 15
+,
+
+~
+
+0
+E
+
+10
+
+0N
+
+5
+
+0
+4
+
+-u
+
+"-
+
+75°C
+
+100°C
+
+1
+1
+
+,
+
+1
+
+-0 500C
+
+"i,'fr
+.-
+
+O-25°C
+
+'"
+
+0
+
+2
+
+E
+
+1
+
+I~' ...J
+
+N
+
+8
+
+0
+
+e,'
+
+0.3
+
+I
+
+-n
+
+100°C
+13
+
+",
+
+i
+
+.2
+
+I
+
+'"
+
+Õ
+
+i
+
+E
+
+Ó
+u
+
+.1
+
+i
+
+i
+
+,1
+I,
+i
+
+r
+
+75°C
+50°C
+
+1/
+
+~::--
+
+25°C
+
+I' ..'"
+
+o 4
+
+8 12 16 20 24
+OXYGEN (MAFI, wt-pet
+
+FIGURE 10. - Variation of initial 02 absorption rate (24
+hours) with oxygen (MAF) content of 10. to
+20-mesh dried coals exposed to air at 25° C
+in closed vessel experiments.
+
+o
+
+2 TIME,
+3 days
+4 5 6 7
+
+FIGURE 11. - Gas chromatographic analysis of CO, CO2,
+
+and O2 versus time in ci ased vessel experiments with 10. to 20-mesh undried Bruceton
+coal exposed to 1802 simulated air at 25';
+50°, 750, and 100° C.
+
+N
+
+f-
+
+22
+
+coals meeting this criterion should generally have relatively high O2 absorption rates. To establish the reliability of this criterion, data are needed
+on the effect of varying methane content on the spontaneous combustion tendency of the given coal.
+18
+
+Exposure of Coals to O2 -Argon Atmosphere
+The closed vessel tests in which air was replaced with 79 pet argon and
+the 21 pet 1802 isotope were made with only a few bituminous coals, including
+the Bruceton and Somerset mine coals. Total concentrations of the gaseous
+products were determined by gas chromatography and their isotopic distributions by mass spec trometry. Figure 11 shows the total O2, CO, and CO2
+histories that were obtained with 10- to 20-mesh samples of the undried
+Bruceton coal for 1 week exposures at 25°, 50°, 75°, and 100° C; the sample
+loading was 25 g in the 110-ml reaction vessel (0.23 g/cm3). Consistent with
+tests in normal air (21 pct 1602), the total CO or CO2 formation increased
+with increasing time and temperature and became limited by the diminishing
+oxygen in the vessel. Thus, the CO and CO2 concentrations at 100° C were near
+maximum within 1 day since the O2 had decreased to less than 1 pet. With
+decreasing temperature, the rate of O2 reduction and its effect on the gas
+emissións tends to be progressively less critical. The CO2 levels were
+between 1 and 2 orders of magnitude greater than the CO levels but still
+substantially less than expected for the amounts of O2 depletion. An analysis
+of the isotopic product distributions was necessary to provide a possible
+explanation for these results.
+
+Mass spectrometric analyses of the desorption or oxidation products indicated that little apparent reaction occurred between the coals and the 1802
+isotope at 25° C (table 5). Reaction of the coals with this isotope could
+conceivably yield such 180 containing compounds as C180, C1802, and CI60180
+whose concentrations should vary with the exposure period. The CI60180 product was possible because 160180 was an impurity (~5 pct) in the 1802 reactant
+and also because free or combined 1602 was initially present in the coals.
+However, although such carbon oxide isotopes were detected at 25° C, their
+combined concentrations were a small fraction of the total carbon oxides and
+they varied little with exposure times of up to 1 week. Figure 12 shows the
+C180, C1802, and CI60180 analytical data obtained for the Bruceton coal at
+
+25° and 50° C. Even at 50° C, the only convincing evidence of any 1802 reaction was the formation of C160180 which increased with exposure time and was
+two to four times greater than that detected at 25° C.
+
+The effect of increasing temperature is more clearly evident in figure 13
+where the isotopic product distributions are compared after 24-hour exposures
+of the coals at 25° to 100° C. This exposure time was selected because of the
+rapid oxygen consumption at the higher temperatures. Essentially, these data
+show that the CI80 and both CI602 and CI60180 increase noticeably when the
+temperature is increased above 50° C or 75° C, whereas the CI 8 O2 decreases
+sharply above 50° C; CI60 data are not shown because of their incompleteness
+in this test series. The negative temperature coefficient for the CI 8 O2
+species is offered without explanation. Nevertheless, it is apparent that
+the formation of CI6 018 0 is a better criterion of reaction than CI 8 0 or CI8 O2
+
+23
+
+for coals exposed to 180. Similar results were obtained with a western
+bituminous coal (Somerse1) that normally tends to yield more CO than the
+eastern bituminous coals (table 4). These results are sumarized in table 5.
+Generally, the formation of 18 O-containing products increased with decreasing
+coal particle size, indicating the reactions with the 18°2 isotope were
+heterogeneous and surface controlled.
+TABLE 5. - Mass spectrometric analyses from desorption experiments
+
+with Bruceton and Somerset coals exposed to
+
+18°2 -argon atmosphere at various temperatures
+
+(Exposure time--24 hours; sample 10ading--25 or 3.7 g in 110 ml-vessel)
+
+Coal i
+
+Bruceton
+Somerset
+Do.. .
+
+c' 6 0' 8 0
+0,25
+0,25
+
+3.7
+
+16.5
+~8.0
+~8.0
+
+0.02 0.037
+" .14
+ND
+
+.070
+.095
+
+ND
+
+0.86
+
+0.060
+
+ND
+
+.050
+
+ND
+
+0.025
+.060
+.090
+
+0.92
+
+0.044
+
+.07
+.06
+
+.060
+.090
+
+0.025
+".125
+
+1.53
+
+0.077
+
+.65
+.51
+
+.050
+.110
+
+1.93
+3.91
+
+0.096
+.106
+.230
+
+50° C
+
+Bruceton
+Somerset
+
+0,25
+0,25
+
+13.5
+0.01
+~6.8
+
+0.05 0.033
+.16
+.026
+.140
+ND
+
+ND
+
+1.75
+
+0.166
+.260
+
+.84
+
+.160
+
+75° C
+
+Bruceton
+Somerset
+Do.. .
+
+0,25
+0,25
+
+Bruceton
+Somerset
+
+0,25
+0,25
+
+3.7
+
+3.01
+.35
+.79
+
+0.15 0.053 ND
+.094 1.037
+.76
+ND
+
+.140
+
+.270
+
+2.32
+
+0.006
+
+ND
+ND
+
+.014
+.090
+
+.88
+
+100° C
+
+3.7
+ND Not determined.
+Do.. .
+
+0.27
+
+".01
+.05
+.05
+
+0.26 0.081
+.68
+.054
+ND
+ND
+
+.085
+.190
+
+3.84 "0.001
+".005
+1. 738 8.60
+"
+.005
+1.360 ND
+ND
+
+.840
+
+ND
+
+.050
+
+4.17
+5.89
+6.11
+1.88
+
+0.300
+.117
+.220
+.580
+
+io,25-g sample with 10- to 20-mesh coals and 3. 7-g sample with 100- to 200-mesh
+
+coals.
+
+2Gas chromatographic analyses.
+
+These data provided some insight to the fate of the O2 reactant and the
+possible mechanisms of reaction in such exposures of crushed coals. The Cl 6 0
+and C'602 were the main gaseous products instead of C'80 and C'802 and indicated that most of the '8°2 consumption was not attributable to oxidation
+processes. Essentially this implies that the primry low temperature reac-
+
+tions involved mostly absorption of '8 O2, The desorption of the free or
+loosely combined carbon oxides present in the coal, namely C'60 (decarbonyla-
+
+tion) and C'6 O2 (decarboxylation). from previously absorbed 16°2 accounted for
+most of the oxidation products. The chemisorption of oxygen on carbon surfaces and the formation of carbon-oxygen surface complexes has been well
+demonstrated (12, 18). If each carbon surface site of the coal is designated
+C,' the sorption of'8 O2 onto an unoccupied site can be expressed as follows:
+
+N
+
+-u 0.06
+
+KEY
+
+,
+
+. 25DC
+
+Ü
+0-
+
+0
+
+0 50DC
+
+Õ
+
+ci
+
+'"
+
+"
+
+0
+0
+
+Ó .01
+
+!!
+
+.
+
+!!
+
+()
+
+!!0
+
+u
+0
+
+0
+0.16
+
+5
+
+t;
+
+-u
+
+0-
+
+~0
+
+.12
+
+ci
+,
+
+Ó
+
+Ô
+
+"'
+
+.OS
+
+"'
+
+-0
+"'
+
+U .04
+
+.
+
+.
+
+.
+
+;p
+u
+0~
+
+3
+
+2
+
+°
+
+!!
+,£0
+
+u
+
+0
+
+0.06
+
+o 0.12o
+
+.04
+
+-"
+
+-u
+i
+
+4
+
+E
+
+'"
+
+ci
+
+.02
+
+E
+
+!!
+
+'"
+
+0
+
+,
+
+E
+
+Õ
+E
+
+..
+
+0.03
+
+c¡ .08
+"
+
+Õ
+E
+
+Õ
+
+"'
+
+Ó .04
+
+()
+
+!!
+
+Ô .02
+
+E
+
+o 234567
+TIME, days
+
+u
+
+o 25 50 75 100
+TEMPERATURE, DC
+
+FIGURE 12. . Mass spectrometric analyses of C 180, C 1.0 180,
+
+FIGURE 13. Temperature effect an formation of carbon
+
+and C 180180 versus time in closed vessel exper.
+
+ox i de isotopes in 1802 desorpt i on expe riments with 10. to 20-mesh Bruceton coal.
+
+iments with 10- to 20-mesh undried Bruceton coal
+exposed to 1802 simulatedairot25°ond 500e.
+
+25
+
+s 2 s 2'
+
+c +' 8 0 ~ C (' 8 0 )
+
+(8)
+
+where C, (' 8 0,) represents a carbon-oxygen surface complex in which the oxygen
+is loosely bonded. For the case of occupied surface sites, simultaneous sorption and desorption would be expected so that the following expressions would
+depict the displacement of the C'60 and C'60, initially in the coal:
+C, (C'60) + ,80, -- C, ('80,) + C'60,
+
+(9)
+
+C, (C'6 O2) + ,80, -- C, C' B 0,) + Cl 60, .
+
+(10)
+
+Thus, C'60 and C'602 could form by simple molecular exchange, whereas the
+formation of other gaseous products (C'80, C'BO" and C'60'BO) requires the
+assumption of oxidation, such as
+c, +' 8 O2 -- C' B 0 + c' B O2 '
+
+(ll)
+
+C, + '60'BO -- c'6d80,
+
+(12)
+
+or the assumption of isotopic oxygen exchange, such as
+C, (C'602) + 'BO, :; C, ('60'80) + d6o'80,
+
+(13)
+
+C' 6 O2 + C' 8 a == c' 60 + c' 6 0' B 0)
+
+(14)
+
+where C'6 0' BOis more likely to form than C'80 or C' B O2, as in the present
+
+experiments. Although such exchange reactions have been shown to be possible
+by other investigators, the chemical kinetics are controversial and have been
+mostly studied at rather high temperatures (~, 30). In any event, both oxidation and isotopic exchange reactions were relatively unimportant in this
+work up to at least 50° C. Also, since the total concentrations of carbon
+oxide emissions could hardly account for thè '80, depletion, most of the 'B02
+apparently ended up physically or chemically bonded to unoccupied coal surface
+sites, as proposed by equation 8.
+It may be argued that any low temperature oxidation by 'B Oi could not be
+detected because of the small mass concentrations of 'B 0, and '80 containing
+carbon oxide products compared to the much higher mass concentrations of '602
+and '60 carbon oxides that were present in the coal from previous exposure.
+However, if oxidation did occur at 25° C, at least some small but significant
+increases in the 'BO-containing products should have resulted with increasing
+exposure time. As noted in figure 12, only the 50° data (particularly
+
+C'6 0'8 0) show such a trend.
+Based on these data, small concentrations of CO or CO, in a coal mine
+entry cannot always be considered as evidence of ongoing oxidation or an
+incipient stage of combustion. For bituminous coals, the data suggest that
+the emission of these gases at temperatures up to at least 50° C largely
+represent decarbonylation or decarboxylation products from previous reactions
+by the coals in their virgin state; the reactions could have extended back to
+the coalification stage of the coalbed. For subbituminous and lignite coals,
+
+26
+
+the corresponding critical temperatures would be expected to be less than
+50° C because of their greater reactivity; this is confirmed by the selfheating data given in the following section of this report. These data point
+to the importance of establishing the normal background CO and CO2 concentrations in the different working areas of a mine a
+Self-hea ting of Coals
+
+The self-heating tendency of a coal mass can vary with its porosity,
+moisture content, and ventilation rate and with the humidity of the ventilating air. Exploratory experiments in this work indicated that self-heating of
+most coals could be obtained with a maximum particle size of about 50 to 70
+mesh at an air flow of about 50 cm3/min; here, the air flowed around the coal
+sample and therefore, the flow within the coal bed was substantially lower
+than the reported rate. Moisture or humidity effects appeared to be greatest
+for the lowes t rank coals.
+
+Initial data were obtained with undried samples of the bituminous-grade
+coals in dry air. These coals required an ambient temperature of at least
+60° C to achieve a sustaining self-heating reaction. Figure 14 shows the
+temperature histories obtained for 50- to 70-mesh samples of the Somerset
+bituminous coal that was exposed to dry air at various initial temperatures.
+
+200
+180
+
+0° 160
+w
+
+n: 140
+
+::
+I-
+
+0:
+n:
+
+w 120
+n.
+
+::
+
+w
+I-
+
+100
+
+80
+60
+
+o 4
+
+8 24 52
+
+TIME, hours
+FIGURE 14. - Temperature histories in self-heating experiments with 50. to 70-mesh undried
+Somerset cool in dry air at 60°, 70°, and 90° C initial temperatures.
+
+27
+
+Actual duration of each experiment was at least 2 hours longer than shown
+since the initial heat-up period in flowing nitrogen is not included here.
+As noted, this coal self-heated within 10 hours at 90° C but required an
+exposure time of over 50 hours at 60° C before the reaction became highly
+exothermic; below 60° C a sustained exothermic reaction was not observed even
+with a much finer size coal of 100 to 200 mesh. Generally, the initial rate
+of temperature rise increased with increasing temperature and decreasing coal
+rank. For the Somerset coal, the initial rate of temperature rise increased
+from about ~o per hour to over 2° per hour when the initial temperature was
+increased from 60° to 90° C. Although the experiments were terminated before
+ignition became manifest, it can be assumed that the ignition temperature of
+the given coal would have been eventually reached if the reaction had been
+permitted to continue.
+The minimum self-heating temperature of the Sahara No. 20 coal was also
+approximately 60° C in dry air, whereas the other bituminous coals required
+
+temperatures between 70° and 105° C. Figure 15 compares the temperature
+histories that were obtained for several of the high-rank coals at or near
+
+their self-heating temperatures. For these coals, a reduction in particle
+
+size (50 to 70 mesh versus 100 to 200 mesh) or the use of saturated moist air
+
+'1-,
+
+220
+
+Screen size,
+
+Powhatan No.3,
+
+200
+
+Ohio (A)
+
+fA) 50 to 100 mesh
+(8) 100 to 200 mesh
+
+Bruceton, Pa. (A)
+Sunnyside No.1,
+
+180
+
+u
+°
+
+Sahara No. 20,
+
+Utah !A)
+Pocahontas Na.3,
+
+III. (A)-
+
+W. Va (B)
+
+_ 160
+
+w
+ci
+=:
+
+~ 140ci
+w
+"-
+
+~ 120
+I-
+
+Prince, Novo Scotia (8)
+
+100
+
+60
+
+o 4
+
+8 12 16 24 28
+TIME, hours
+
+FIGURE 15.
+
+Temperature histories În self.heating experiments with various undried
+bituminous coals in dry air and one (Prince) in moist air. Particle size
+
+is given in table 6.
+
+80
+
+28
+
+instead of dry air usually increased their reactivity; however, these effects
+tended to be less noticeable with increasing temperature and were not pronounced at the self-heating temperature of these high-rank coals. Coal volatility also had a relatively small effect. For example, the lowest selfheating temperature was approximately 800 C for the Bruceton high volatility
+coal and 900 C for the Pocahontas low volatility coal. The self-heating data
+for the various coals examined in this work are presented in table 6. Table 6
+also includes data obtained by the National Bureau of Standards for a few
+coals using an adiabatic heating apparatus similar in design to that of this
+
+work (10).
+TABLE 6. - Summary of data from self-heating tests in adiabatic calorimeter
+(Air flow--50 cm3/min)
+
+Mine
+
+Location
+
+Self-heating Ini t:al Apparent
+tempera ture,
+dT/dt, activation
+°
+0
+C
+
+LIGNITE'
+. 100 TO 200 MESH' MOIST AIR
+Alaska. . . . .
+32
+
+Beluga. . . . . . . . . . . . . . . . . . . . . . .
+Gascoyne
+
+strip.............. . N. Dak.... .
+Husky strip................. . N. Dak.... .
+Center strip................ . N. Dak.. ...
+Darco strip................. . Tex....... .
+Sandow strip................ . Tex....... .
+
+C/hr
+
+energy, liE,
+kcal/mole
+
+4.5
+
+8.5
+5.1
+7.1
+8.3
+9.0
+
+30
+5.9
+30
+5.0
+30
+6.5
+30
+6.0
+30
+3.0
+SUBBITUMINOUS: 100 TO 200 MESH', MOIST AIR
+Sarpy Creek, Rosebud........ . Mont...... .
+30
+3.0
+Sarpy Creek, stray No.
+Mont...... .
+30
+5.0
+Jim Bridger. . . . . . . . . . . . . . . . . . Wyo....... .
+32
+3.8
+
+2.....
+
+Mammoth Divide. . . . . . . . . . . . . . .
+
+Mont... ....
+
+Dravo, seam No. 80.......... .
+Dravo, seam No. 82.......... .
+
+Wyo .. .. .. ..
+
+70
+f30
+30
+
+1.9
+5.0
+3.6
+5.0
+
+Wvo...... ..
+70
+BITUINOUS: 100 TO 200 MESH; MOIST AIR
+130
+Sahara No.
+ND
+130
+Somerset No.
+Colo...... .
+3.0
+Nova Scotia
+70
+1.5
+170
+Scotia. . . . . . . . . . . . . . . . . . . . . . . Kv..... ....
+1.8
+BITUMINOUS: ~50 TO 70 MESH; DRY AIR
+Sahara No.
+60
+0.4
+275
+Sahara No.
+1.8
+Somerset No.
+Colo...... .
+60
+.6
+270
+Sunnyhill No.
+Ohio...... .
+3.3
+270
+Sunnyside No.
+Utah...... .
+3.2
+Bruceton.. ..... .............. Pa........ .
+80
+2.5
+Pocahontas No.
+W.
+90
+.8
+Powha tan No.
+Ohio...... .
+105
+1.0
+ND Not determined because of data limitations.
+
+2................ . Ill....... .
+2.............. .
+
+Prince...................... .
+
+20............... . Ill....... .
+21............... . Ill....... .
+1.............. .
+9..............
+1............. .
+3............. Va......
+3.............. .
+
+lNoticeable exotherm but reaction not sustained.
+2Data from experiments by National Bureau of Standards; reported in
+reference 17.
+
+ND
+
+6.6
+7.0
+ND
+ND
+
+11.2
+6.5
+12.5
+ND
+ND
+
+13.3
+ND
+
+15.3
+17.9
+13.9
+17.3
+15.9
+9.2
+16.7
+15.4
+
+29
+
+Low-rank coals were capable of sustained self-heating at temperatures
+noticeably below 60° C. As noted in table 6, 100- to 200-mesh samples of all
+the lignites and most of the subbituminous coals self-heated at near-ambient
+temperature (~30° C). To obtain such low reaction threshold temperatures, it
+was necessary to use dried coal samples and saturated moist air; her~, special
+effort was taken to minimize the intrinsic moisture content of the coal since
+even a few percent could affect reactivity. Figure 16 illustrates the large
+humidity effect that is possible with thoroughly dried samples of the Dravo
+Seam No. 80 subbituminous coal in air and nitrogen. Based on these data, an
+exotherm of at least 10° C appears possible due to the heat of moisture
+adsorption alone (note moist N2 curve) and apparently is sufficient to promote
+self-heating of this coal in moist air. The bituminous coals also displayed
+this lIheat-of-wettingH effect but the temperature rises were insufficient to
+produce a sustained reaction. This is apparent for the Bruceton and Somerset
+coals in figure 17 in which the temperature histories are compared for several
+different ranked coals that were exposed to moist air at 30° C. Other coals
+that were examined gave similar results, depending upon their rank. The high
+reactivity of the dried coals in moist air appears to be comparable to that
+possible in a dry oxygen atmosphere, according to Stott (25). He obtained
+ignition of a subbituminous coal in both saturated air and dry oxygen within
+the same time of exposure, 12 hours at 18° C.
+Since adiabatic conditions were simulated in these experiments and the
+flow velocity through the coal bed was negligible, the self-heating rates of
+
+140
+
+KEY
+
+120
+
+Air
+
+00
+
+Moist
+Dry
+
+~IOO
+w
+a:
+
+.
+
+.
+
+Nitrogen
+('
+
+0
+
+=i
+
+I- 80
+ci
+a:
+w
+0.
+
+:: 60
+w
+
+I-
+
+40
+20
+
+0
+
+2
+
+4
+
+6
+
+8
+
+10
+
+12
+
+14
+
+16
+
+18
+
+20
+
+TIME, hours
+
+FIGURE16. Humidity effects in sell-heating experiments with 100. to 200-mesh dried
+Drava seam 80 caal in air and nitrogen atmospheres ot 30° C.
+
+22
+
+30
+
+180
+
+160
+Darco strip, Tex.
+
+Sarpy Creek, Rosebud, Mont.
+
+140
+
+Gascoyne strip, N. Oak.
+
+u
+
+So ndow stri p, Tex.
+
+° .120
+
+lJ
+a:
+=i
+
+Oravo No. 80, Wyo.
+
+~ 100
+
+a:
+lJ
+CL
+
+::
+lJ 80
+
+I-
+
+Somerset, Colo.
+
+60
+Bruceton, Po.
+
+40
+20
+
+a 2
+
+4 6 8 10 12 14 16 18 20 22
+TIME, hours
+
+FIGURE 17. - Temperature histories in self-heating experiments with 100- to 200'mesh dried
+samples of low and high rank coals in moist air at 30° C.
+the coals should be essentially equivalent to their chemical heat release
+rates. For such conditions, the self-heating equation (1) given at the outset
+of this report reduces to the case where heat loss (q2) is negligible.
+
+or
+
+dT/dt = ~ e-E/ RT,
+c
+
+(15)
+
+In dT/dt = -E/RT + In k,
+
+(16)
+
+where the rate of temperature rise (dT/dt) of the coal is an exponential
+function of temperature and k is equal to the rate coefficient QZ/c. The
+temperature rise rates from this work were largely consistent in this respect
+and tended to correlate for each coal over the range of experimental tempera-
+
+tures. Figure 18 is a semilog plot (log dT/ dt versus lIT) of the results for
+the Somerset coal at initial temperatures of 60°, 70°, and 90° C. A single
+curve can be drawn to approximate all the rate data, although the slope tends
+to decrease at the higher temperatures (~140° C) where the reaction was presumbly oxygen limited; the oxygen limitation would be less where the air
+
+31
+
+.i
+
+10°
+
+0"0'
+
+passes through the coal
+I
+
+00
+
+.
+
+I
+
+I
+
+I
+
+I
+
+I
+
+°0
+
+.°0
+00
+
+~o
+
+bed
+
+instead of around it. Apparent global activation energies (~E) derived from the
+slopes (-E/r) of such rate
+plots were between 12 and 14
+kcal/mole for the Somerset
+
+0,
+'bo
+
+00
+00
+
+coaL.
+
+. co
+
+'~6' °
+
+10-' -
+
+-
+
+.0orn
+
+.0o
+
+c
+
+"'q¡
+
+,ü,
+,
+
+Ë
+
+. ¡Oo
+
+KEY
+lni tial temperature
+. 600
+
+TI
+
+1-.
+TI
+
+. on 0
+
+..
+
+o 70°
+o 900
+
+° ~ n
+
+. 0
+
+. . .0 .0
+..0. ..
+
+.... -
+
+..
+... .
+
+10.2 -
+
+..
+
+As shown in table 6,
+the global activation energies for the self-heating
+data of all the bituminous
+coals fall in the 10- to
+20-kcal/mole range. They
+reflect reactivity of the
+coals above 60° C and are
+typical of surface oxidations in which the reaction
+rate is controlled by O2
+absorp tion, CO or CO2
+
+desorption, or other physical processes that are less
+
+temperature-dependent than
+
+10.3
+
+22
+
+i
+
+I
+
+23
+
+24
+
+iI,
+
+25 2.6 2.7
+
+,
+
+,
+
+2.8
+
+2,9
+
+I.OOO/T, K'I
+
+the actual oxidation reaction. These temperature
+coefficients are also con60 sistent with those obtained
+from the CO and CO2 emis-
+
+FIGURE 18. - Log dT/dt versus reciprocal temperature for selfheating experiments with 50- to 70-mesh undried Somerset
+
+s ion rates 0 f such coals at
+
+elevated temperatures .12 In
+comparison, the rate data
+for the lower ranked coals
+were complicated by the heat-af-wetting effect and were not necessarily a
+monotonic function of temperature at all temperatures. The global activation
+energies from rate data for these coals were largely less than 10 kcal/mole,
+at least in the low-temperature range of '\300 to 70° C. These lower activacoal in dry air at 60(1, 70°, and 90t: C initial temperatures.
+
+tion energies reflect the higher reacti vi ties of lower rank coals.
+The above data are roughly consistent with the findinys of Soviet investigators for the early stages of coal combustion. Oreshko 3 reported that the
+initial step is the chemisorption of oxygen with an activation energy of 3 to
+4 kcal/mole and that this is followed by the decomposition of the chemisorbed
+oxygen complex with an activation energy of about 6 kcal/mole. The latter
+step would involve decarbonylation or decarboxylation, similar to that noted
+
+in the present i 8 02 tracer experiments. The subsequent oxidation step
+
+reportedly involves the formation of an lIoxycoal" compound with an activation
+
+12Work cited in reference 17.
+13Work cited in reference 29, p. 251.
+
+32
+
+energy of the order of 16 kcal/mole, similar to that observed at elevated temperatures in this work. In reality, all of these reactions compete simultaneously but their importance will depend upon both the reactivity of the coal
+
+and the reaction temperature. Both Soviet (Q) and English G.) investigators
+claim that 700 C is the approximte critical temperature above which the oxidation of their coals undergoes a radical change and accelerates greatly.
+Reznik (23) reported that the activation energy is approximately 5 kcal/mole
+for the low-temperature state (200 to 700 C) and 30 kcal/mole for the high-
+
+temperature stage (~70° C). The value of 5 kcal/mole appears to agree well
+with those obtained in this work for the low-temperature stage of reaction of
+the lignite and subbituminous coals.
+Self-heating temperatures are substantially lower under adiabatic than
+nonadiabatic conditions. The latter conditions are more common in real life
+and include those used to define so-called minimum AIT's; these are determined
+in a heated vessel at a fixed temperature and involve relatively high heating
+rates to overcome the heat losses. Table 7 compares the two different sets
+of temperatures for 100- to 200-mesh samples of four different coals that were
+investigated. Although the minimm AlT's do not vary greatly, the differences
+have practical significance and reflect a greater ignition hazard for the
+western or lower ranked coals. This is especially important in determining
+the safe external surface temperature for permissible electrical equipment in
+coal mines, which are presently limited to 1500 C by Federal Schedule 2G (28).
+The data in table 7 indicate that the value of 1500 C may not be sufficiently
+conservative, particularly for the western coals; however, this assumes the
+coal dust layers are several centimeters thick so that heat losses are not
+
+excessive.
+TABLE 7. - Comparison of adiabatic self-heating temperatures
+and minimum AIT' s of four coals in air
+at atmospheric pressure
+(Particle size-- 100 to 200 mesh)
+
+Mine
+
+Location
+
+strip................ . Tex... ..
+
+Darco
+Dravo, seam No. 82......... .
+
+Wyo .. .. .
+
+Self-heating
+
+Minimum AlT, 2
+1
+
+temperature,
+
+0
+
+Bruceton. ...................
+
+C
+
+C
+
+30
+30
+60
+80
+
+Colo... .
+Pa..... .
+i 100-g dried sample in adiabatic calorimeter with moist air.
+
+Somerset. . . . . . . . . . . . . . . . . . . .
+
+0
+
+120
+120
+130
+140
+
+250_g undried sample in 500 cm3 open vessel with dry air.
+
+In the application of these data, both temperature and the corresponding
+temperature rise rate are important in defining the potential fire hazard
+associated with heating of the coals. Typically, the critical self-heating
+rates under nonadiabatic conditions are of the order of a few Centigrade
+degrees per minute at the minimum reaction temperature of the coal; they were
+between ~o and 30 per minute at the AlT's of the finely divided coals in
+table 7. In comparison, the critical rates are much lower for sustaining an
+
+33
+
+adiabatic s~lf-heating reaction and usually of the order of a few Centigrade
+degrees per hour. The values (dT/ dt) given in table 6 are less than 10. per
+hour and refer to the average rate during the first few hours of reaction at
+the indicated initial temperature. These rates are also indicative of the
+heat loss rates that could prevent sustained exothermic reaction under nonadiabatic and near-adiabatic heating conditions. In either case, they can be
+expected to increase with the size of the reacting mass, as predicted by
+
+equation 1.
+The self-heating hazard in a coal mine may be reduced by increasing the
+ventilation of a gob area or porous coalbed to prevent any heat accumulation
+or by reducing the air supply sufficiently to starve the coal of needed oxygen
+for sustaining an exothermic reaction. Water infusion of a coalhed is another
+possible control measure that is currently being investigated. Since it is
+impossible to implement such protection throughout a coal mine, the mining
+industry should be knowledgeable of the self-heating characteristics of coals
+and the need for early detection of this hazard.
+CONCLUSIONS
+
+The prediction of the spontaneous combustion hazard in coal mines
+requires a knowledge of incipient combustion criteria and the effects of the
+properties of the coal, geological features of the coal seam, and the conditions or practices employed in mining. Laboratory-scale studies, such as
+those of this work, are useful in developing chemical or thermal criteria for
+detecting and evaluating this hazard. The most widely used criterion is the
+CO emission or CO index (ppm CO/vol-pet 602), but it is important to know that
+all coals can form CO at near-ambient temperature without necessarily any
+self-heating. Furthermore, any application of these guidelines to the mining
+environment requires consideration of the many ventilation networks, coalbed
+variations, and other factors that complicate the scaling. The main conclusions from the present desorption and self-heating experiments are summarized
+
+as follows:
+1. The CO emission and CO index measured in a closed system increase
+with decreasing coal rank and are greatest for western coals. They are greatest for dried coal samples, indicating the increased hazard associated with
+
+"weathering, II and tend to increase with increasing oxygen content of the
+particular class of coal. At normal ambient temperature, the CO index of
+finely divided dried coals ranged between 50 to 300 for the bituminous,
+subbituminous and lignite grades under sealed conditions; corresponding values
+for undried coals were between 20 and 250.
+2. In a mining environment, the CO and CO index can be an order of
+magnitude or so less than the closed vessel laboratory values because of the
+escessive dilution and complicated ventilation possible in a mine. Laboratory
+constant-volume values should correlate best with those for sealed mine
+atmospheres but the problem of CO loss with wet coals is not well understoúd.
+
+34
+
+3. The CO index is sensitive to temperature and, therefore, may be used
+to indicate the temperature of the reacting coal. However, isotopic tracer
+experiments have shown little evidence of oxidation for at least the bituminous coals up to about 50° C; decarbonylation or decarboyxlation prodncts from
+previous reaction of the coals appeared to account for the desorption products
+at near-ambient temperature. Therefore, the presence of small concentrations
+of CO in a coal mine should not be always assumed as an absolute indicator of
+
+spontaneous combustion.
+4. The O2 absorption rate of a coal can also be used as a criterion of
+spontaneous combustion and does not require any knowledge of the oxidation
+
+products. However, the extrapolation of any laboratory rate data to a mining
+situation involves much greater uncertainties than the use of the CO index.
+
+5. The self-heating temperatures of the coals decrease with decreasing
+rank, consistent with the CO, CO index, and AOi rate data, and are lowest when
+the coals are predried and exposed to moist air. The critical temperatures
+for sustaining an exothermic reaction are at least 60° C for the bituminous
+coals and as low as 30° C for most of the lignite or subbituminous coals.
+6. The heat-of-wetting appears to be sufficient to initiate self-heating
+of the lower ranked coals at near-ambient temperature. These coals do not
+display such a marked temperature dependence for their oxidation rate as do
+the less reactive coals. Humidity or moisture effects are minimal for the
+bituminous coals that have relatively high self-heating temperatures.
+
+7. Spontaneous combustion susceptibility of the coals increases with
+decreasing methane content! which could conceivably pose a problem in mines
+where methane drainage is being used to minimize the gaseous explosion hazard.
+8. The fire hazard may be reduced by sealing the reacting coalbed or gob
+area to eliminate the oxygen supply, ventilating th~ coalbed to prevent accumulation of heat, or by injecting water to provide sufficient cooling. Early
+detection of any self-heatinr, is necessary because of the practical limitations of applying the above protective measures if the self-heating mass is
+very large or if its temperature is beyond control.
+
+35
+
+REFERENCES
+
+1. Agroskin, A. A. Oxidation and Spontaneous Ignition of CoaL. Khimiya i
+Tekhnologiya Uglya. USSR, Moscow, 1961; Chem. and Techno1. Coal,
+Israel Program for Scientific Translations Ltd., IPST Cat. No. 1271,
+
+Jerusalem, 1966, p. 37.
+2. Burgess, D. S., and H. H. Hayden. Carbon Monoxide Index Monitoring
+
+System in an Underground Coal Mine. Trans. Soc. Min. Eng., AIME,
+v. 260, December 1976, pp. 312-317.
+
+3.
+
+Chakravorty, R. N.. H. Ali, and S. Bagchi. Disappearance of Carbon
+Monoxide in Coal Mines. J. Mines, Metals and Fuels, v. 10, November
+
+1962,p.7.
+
+4. Chamberlain, E. A.' C. Spontaneous Combustion of CoaL. Colliery Guardian,
+March 1974, p. 79.
+
+5. Chamberlain, E. A. C., and D. A. HalL. The Practical Early Detection of
+Spontaneous Combustion. Colliery Guardian, May 1973, p. 100.
+
+6. Chamberlain, E. A. C., D. A. Hall, and J. T. Thirlway. The Ambient Temperature Oxidation of Coal in Relation to Early Detection of Spontaneous
+Heating. Min. Eng., v. 130, October 1970, p. 1.
+
+7.
+
+Eicker, H., and H. J. Kartenberg. Improved Early Detection of Mine Fires
+by Mini-Computers. Glückauf, v. 3, 1975, pp. 59-63.
+
+8. Feng, K. K., R. N. Chakravorty, and T. S. Cochrane. Spontaneous Combus-
+
+tion--A Coal Mining Hazard. Can. Min-. and Met: BulL., v. 66, October
+1973, p. 75.
+
+9.
+
+Graham, J. I.
+Adsorption of Oxygen by Coal.
+v. 48, 1914, p. 521.
+
+Trans. Inst. Min. Eng.,
+
+10. Gross, D., and A. F. Robertson. Self-Ignition Temperatures of Materials
+
+From Kinetic Reaction Data. National Bureau of Standards, J. Res.,
+v. 61, No.5, 1958, p. 413.
+
+11. Guney, M. An Adiabatic Study of the Influence of Moisture on the
+Spontaneous Heating of CoaL. Can. Min. and Met: BulL., v. 64, No. 707,
+1971, p. 138.
+
+12.
+
+Hart, P. J., F. J. Vastola, andP. L. Walker, Jr. Oxygen Chemisorption
+
+on Well-Cleaned Carbon Surfaces.
+
+Carbon, v. 5, No.4, September 1967,
+
+p. 363.
+
+13. Hertzberg, M., C. D. Litton, and R. Garloff. Studies of Incipient
+Combustion and Its Detection. BuMines RI 8206, 1977, 19 pp.
+
+36
+
+14.
+
+Hodges, D. J., and B. Acherjee. A Microcalorimeter Study of the Influence
+of Moisture on the Spontaneous Combustion of Coal. Min. Eng., v. 126,
+1966, p. 121.
+
+15. Jeger, C., and C. Froger. Conditions for the Initiation of Spontaneous
+Combustion--Application to Prevention and Monitoring. Proc. 16th
+Internat. Conf. on Coal Mine Safety Research, Washington, D.C.,
+Sept. 22-26, 1975, pp. II 3.1-II 3.14; available at Pittsburgh Research
+Center, Bureau of Mines, Pittsburgh, Pa.
+
+16.
+
+Kawenski, E. M. Private communication, 1977. Available upon request
+from E. M. Kawenski, Mine Safety and Health Adminis tra tion ~
+Pittsburgh, Pa.
+
+17. Kuchta, J. M., M. Hertzberg, R. J. Cato, C. D. Litton, D. S. Burgess, and
+R. W. Van Dolah. Criteria of Incipient Combustion in Coal Mines.
+15th Internat. Symp. on Combustion, Tokyo, Japan, The Combustion
+Institute, Aug. 25-31, 1974, pp. 127-136.
+
+18. Laine, N. R., F. J. Vastola, and P. L. Walker, Jr. The Role of Surface
+Complex in the Carbon-Oxygen Reaction. Proc. 5th Conf. on Carbon,
+University Park, Pa., June 19-23, 1961, Pergamon Press, New York,
+v. 2, 1963, p. 211.
+19. Lidin, G. D. (ed.). Air Pollution in Mines--Theory, Hazards and Control.
+Akademiya Nauk USSR, National Science Foundation, Trans. No. 3218,
+1962, pp. 260-274.
+
+20. McCulloch, C. M., J. R. Levine, F. N. Kissel, and M. Duel. Measuring
+the Methane Content of Bituminous Coalbeds. BuMines RI 8043, 1975,
+
+22 pp.
+
+21. Nagy, J., H. G. Dorsett, Jr., and A. R. Cooper. Explosibilityof
+Carbonaceous Dusts. BuMines RI 6597, 1965, 30 pp.
+
+22. Petrenko, I. G., and I. B. Krichko. Study of the Exchange Reaction
+Between Carbon Monoxide and Dioxide Under Homogeneous Conditions.
+Tr. Inst. Goryuch. Iskop., Akad, Nauk USSR, v. 13, 1960, p. 13.
+23. Reznik, M. G., and B. Y. A. Chekhovskoi. Determining the Kinetics of
+Low-Temperature Coal Oxidation by Mathematical Simulation. Coke Cher.,
+USSR, v. 4, 1971, p. 5.
+
+M.
+
+Sondrea1, E. A., and R. C. Ellman. Laboratory Determination of Factors
+Affecting Storage of North Dakota Lignite. Computer Simulation of
+Spontaneous Heatings. BuMines RI 7887, 1974, 83 pp.
+
+25.
+
+Stott, J. B.
+
+Influence of Moisture on the Spontaneous Heating of Coal.
+
+Nature, v. 188, No. 4744, 1960, p. 54.
+
+37
+
+26. The Importance of Humidity in the Spontaneous Heating of Coal.
+Proc. Mining and Quarrying Conf., University of Otago, Dunedin,
+New Zealand; Coal Min., v. 3, No. 64, Aug. 14-16, 1956, 15 pp.
+
+27. Stott, J. B., and B. A. Murtagh. The Influence of Moisture Transfer on
+Spontaneous Heating. Proc. 39th Cong., Australian and New Zealand
+Association for Advancement of Science, Melbourne, Australia,
+Jan. 16-20, 1967, 16 pp.
+28. U. S. Code of Federal Regulations. Title 30--Mineral Resources;
+Chapter I--Mine Safety and Health Administration, Department of
+Labor; Subchapter D--Electrical Equipment, Lamps, Methane Detectors;
+Tests for Permissibility; Fees; Part l8--Electric Motor-Driven Mine
+Equipment and Accessories, July 1, 1978, p. 99.
+
+29. Van Krevelen, D. W. Coal. Elsevier Publishing Co., New York, 1961,
+p. 133.
+
+30.
+
+Vastola, F. J., P. J. Hart, and P. L. Walker, Jr.
+Oxygen Surface Complexes Using 180 as a Tracer.
+1964, p. 65.
+
+A Study of CarbonCarbon, v. 2, No.1,
+
+31. Veselovskii, V. S. (ed.). Prediction and Prevention of Endogenic Fires.
+Academy of Sci., USSR, 1975, p. 85.
+
+32.
+
+Vinogradova, L. P., B. A. Surnatchev, and E. A. Terpogosova. How Gas
+in Seams Affects Heatings and Susceptibility to Spontaneous Combustion.
+
+Ugol (Coal), USSR, No.9, September 1977, p. 24.
+
+"U.S. GOVERNMENT PRINTING OFFICE: 1980-603-102/100
+
+INT.-BU.OF MINES,PGH_,PA. 24815
+
+

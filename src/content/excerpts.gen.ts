@@ -563,6 +563,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "same"
       },
       {
+        "excerpt": "until fire dams or stoppings have been provided in all entrance to the panel",
+        "location": "Precautions against spontaneous heating, Gazette p. 232"
+      },
+      {
         "excerpt": "shall be immediately withdrawn from the mine",
         "location": "Precautions after a fire has broken out, Gazette p. 233"
       }
