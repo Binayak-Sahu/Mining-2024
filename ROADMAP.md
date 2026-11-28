@@ -139,6 +139,104 @@ Delivered:
 - Convert 4–5 lessons per run through `.claude/skills/sourced-flow/SKILL.md`.
 - Gap lessons from the ranked list are appended at the end of their units (each unit keeps its separate boss; stage indexes untouched). "Screens in an existing lesson" gaps become new stages appended at the end of that lesson's stage list.
 
+#### Phase 16 queue
+Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U6 → U5 → U4 → U3 → U2 → U1 → U9 → U8. **U10 is excluded** (Phase 17 makes it an overview; its gap rows g-accidents-safety, g-occupational-health and g-statute-admin wait for Phase 17). Inside each unit: theory stages without a `flow:` in lesson order, then that unit's gaps from `coverage/MAP.md` in rank order. "screens in <lesson>" = a new stage appended at the end of that lesson; "new lesson" = appended at the end of the unit. Each run takes the next 4–5 unchecked items.
+
+**U7**
+- [ ] u7-l2 Airflow: Atkinson's Law & Networks
+- [ ] u7-l3 Fans, Stall & NVP
+- [ ] u7-l4 Heat (theory stage)
+- [ ] u7-l5 Spontaneous combustion (theory stage)
+- [ ] u7-l6 Coal dust (theory stage)
+- [ ] u7-l7 Mine pumping (theory stage)
+- [ ] g-inrush-water (#4, new lesson in u7)
+- [ ] g-methane-drainage-cbm (#7, new lesson in u7)
+- [ ] g-lamps-lighting (#8, new lesson in u7)
+
+**U6**
+- [ ] u6-l1 Bord & Pillar Depillaring & Goaf Behaviour
+- [ ] u6-l2 Longwall: Abutments & Powered Supports
+- [ ] u6-l3 Metalliferous Stoping & Dilution
+- [ ] u6-l4 Block Caving & Draw Control
+- [ ] g-thick-multi-seam (#3, new lesson in u6)
+- [ ] g-mine-working-statutory (#14, screens in u6-l1)
+- [ ] g-special-mining (#18, new lesson in u6)
+- [ ] g-coal-seam-development (#21, screens in u6-l1)
+- [ ] g-stowing-filling (#23, new lesson in u6)
+
+**U5**
+- [ ] u5-l1 Pit Geometry & Stripping Ratio
+- [ ] u5-l2 Dragline Cut-and-Cast & Excavator Envelopes
+- [ ] u5-l3 Truck–Shovel Match Factor
+- [ ] u5-l4 Haul Road Physics & Design
+- [ ] u5-l5 Waste Dump Stability & Reclamation
+- [ ] g-continuous-opencast (#6, new lesson in u5)
+- [ ] g-environment (#11, new lesson in u5)
+- [ ] g-tailings-closure (#17, new lesson in u5)
+
+**U4**
+- [ ] u4-l1 Rock Drilling Mechanics
+- [ ] u4-l2 Explosive Thermochemistry & Detonation Physics
+- [ ] u4-l3 Fragmentation: Kuz-Ram
+- [ ] u4-l4 Delay Timing, NONEL Sequencing & Misfires
+- [ ] u4-l5 Ground Vibration, Airblast & Flyrock
+
+**U3**
+- [ ] u3-l1 In-situ Stress & the Kirsch Solution
+- [ ] u3-l2 Failure Criteria
+- [ ] u3-l3 Rock Mass Classification
+- [ ] u3-l4 Roof Bolting
+- [ ] u3-l5 Pillar Design
+- [ ] u3-l6 Opencast Slope Stability
+- [ ] u3-l7 Subsidence, Rockbursts & Coal Bumps
+- [ ] g-ground-instrumentation (#12, new lesson in u3)
+- [ ] g-mine-geomech-design (#19, screens in u3-l4)
+- [ ] g-numerical-geomech (#22, new lesson in u3)
+
+**U2**
+- [ ] u2-l1 Access Selection & Shaft Pillars
+- [ ] u2-l2 Shaft Sinking Cycle & the Galloway Stage
+- [ ] u2-l3 Special Sinking: Freezing & Cementation
+- [ ] u2-l4 Drift Drill-and-Blast: the Burn Cut
+- [ ] u2-l5 Mechanical Excavation
+
+**U1**
+- [ ] u1-l1 Coal Genesis, Rank & Macerals
+- [ ] u1-l2 Ore Genesis & Supergene Enrichment
+- [ ] u1-l3 True vs Apparent Dip
+- [ ] u1-l4 Faults
+- [ ] u1-l5 Diamond Core Drilling & RQD
+- [ ] u1-l6 UNFC Classification & Reserve Estimation
+- [ ] g-coalfields-maps (#16, screens in u1-l1)
+- [ ] g-coal-quality (#27, screens in u1-l1)
+
+**U9**
+- [ ] u9-l1 Discounted Cash Flow & Indian Mineral Levies
+- [ ] u9-l2 Grade–Tonnage, Cut-off & Sampling Theory
+- [ ] u9-l3 Ultimate Pit Limits: Lerchs–Grossmann
+- [ ] u9-l4 Digital Mining
+- [ ] g-mgmt-org (#1, new lesson in u9)
+- [ ] g-production-mgmt (#10, new lesson in u9)
+- [ ] g-mine-finance (#13, screens in u9-l1)
+- [ ] g-mine-planning (#15, new lesson in u9)
+- [ ] g-sustainability (#20, new lesson in u9)
+- [ ] g-data-analytics (#26, new lesson in u9)
+- [ ] g-geostatistics (#29, new lesson in u9)
+
+**U8**
+- [ ] u8-l1 Traverse Closure & Bowditch Adjustment
+- [ ] u8-l2 Shaft Plumbing, Weisbach & Gyro-theodolites
+- [ ] u8-l3 Comminution
+- [ ] u8-l4 Settling, Flotation & Coal Washability
+- [ ] u8-l5 Mine Electricals: Earthing, FLP & IS
+- [ ] u8-l6 Koepe Winding & Haulage Safety Devices
+- [ ] g-machinery (#9, new lesson in u8)
+- [ ] g-survey-instruments (#25, new lesson in u8)
+- [ ] g-mine-plans (#28, new lesson in u8)
+- [ ] g-winding-statutory (#30, screens in u8-l6)
+
+Total: 75 items.
+
 ### 17 — Code Underground merge
 Input: the owner's app, `sources/code-underground/code-underground.html` (uploaded 2026-11-26; single-file app; progress key `osh-tour-v2`). Not processed yet.
 - **A. Data.** The 4 books become lazy-loaded JSON:
