@@ -35,7 +35,7 @@ export const U7L7_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Sump water warms from 25 °C to 45 °C. Pump and lift stay the same. What happens to the suction margin?",
-    options: ["It shrinks: warm water boils at a higher pressure", "It grows: warm water flows more easily", "It stays the same: only the lift matters", "It grows: warm water carries less air"],
+    options: ["It shrinks: warm water boils more easily", "It grows: warm water flows more easily", "It stays the same: only the lift matters", "It grows: warm water carries less air"],
     answer: 0,
     why: [
       "Vapour pressure rises with temperature, so more of the available head is used up before the water would boil.",
@@ -51,7 +51,7 @@ export const U7L7_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u7-pump",
     start: { T: 45, lift: 4, npshr: 4 },
-    ask: "The sump water is 45 °C. Without changing the water or the pump, win back an NPSH margin of at least 1.5 m.",
+    ask: "Water is 45 °C. Lower the pump until NPSHa clears NPSHr by at least 1.5 m.",
     goal: (p, o) => p.T === 45 && o.margin >= 1.5,
     couple: (p) => ({ ...p, T: 45, npshr: 4 }),
     after: "Lowering the pump returns head to the inlet metre for metre. Some installations set the pump below sump level to avoid cavitation.",
@@ -85,7 +85,7 @@ export const U7L7_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "What sets the flow a mine pump actually delivers into its rising main?",
-    options: ["The design point on its rating plate", "Where its curve crosses the pipe system's curve", "The rated power of its motor alone", "The volume of water stored in the sump"],
+    options: ["The design point on its rating plate", "Where pump and system curves cross", "The rated power of its motor alone", "The volume of water stored in the sump"],
     answer: 1,
     why: [
       "The design point is the best-efficiency duty. The real operating point may or may not fall there.",

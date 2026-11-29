@@ -5,7 +5,7 @@ export const U7L6_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A small firedamp ignition at the face sends a blast down a roadway coated with fine coal dust. What turns it into a mine-wide explosion?",
-    options: ["The blast lifts the dust into a cloud ahead of the flame", "The methane keeps burning all along the roadway", "The flame's heat ignites the dust lying on the floor", "The coal in the ribs catches fire and spreads it"],
+    options: ["The blast lifts the dust into a cloud", "The methane keeps burning all along the roadway", "The flame's heat ignites the dust lying on the floor", "The coal in the ribs catches fire and spreads it"],
     answer: 0,
     why: [
       "The pressure wave runs ahead and raises the dust; the flame following it ignites that cloud, and the cycle repeats.",
@@ -29,7 +29,7 @@ export const U7L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Which settled coal dust adds most to the explosion hazard?",
-    options: ["Dust on the roof, ribs and belt structure", "Coarse dust lying on the roadway floor", "Dust packed into the floor by traffic", "Every settled layer counts the same"],
+    options: ["Dust on roof, ribs and belt structure", "Coarse dust lying on the roadway floor", "Dust packed into the floor by traffic", "Every settled layer counts the same"],
     answer: 0,
     why: [
       "Dust on elevated surfaces is finer and the blast lifts it far more easily than floor dust.",
@@ -49,20 +49,20 @@ export const U7L6_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "Stone dust on the floor stops an explosion just by being there.",
-    truth: "It only works if the blast throws it into the air with the coal dust. A weak ignition can scour a layer of float coal dust off the top and leave the stone dust beneath, and that coal dust can build into a stronger explosion.",
+    truth: "It works only if the blast throws it into the air with the coal dust. A weak ignition can scour float coal dust off the top and leave the stone dust beneath; that coal dust can then feed a stronger explosion.",
     src: ["niosh-ic9530"],
   },
   {
     kind: "reveal",
     prompt: "Tap the share that decides whether roadway dust can carry a flame.",
-    hotspot: { x: 380, y: 212, title: "Incombustible content", body: "The share of non-burnable material in the roadway dust: the coal's own ash, any moisture counted, and added stone dust. CMR 2017 sets the share the dust must hold." },
+    hotspot: { x: 200, y: 195, title: "Incombustible content", body: "The share of non-burnable material in the roadway dust: the coal's own ash, any moisture counted, and added stone dust. CMR 2017 sets the share the dust must hold." },
     src: ["niosh-ic9530", "cmr-2017"],
   },
   {
     kind: "nudge",
     sim: "u7-dust",
     start: { Mc: 1, ash: 25, moist: 3, Ms: 1, gas: 0 },
-    ask: "Spread stone dust until the roadway dust meets the target shown.",
+    ask: "Raise the stone dust applied until the incombustible content reaches the target used here.",
     goal: (_p, o) => o.inc >= o.req,
     couple: (p) => ({ ...p, gas: 0 }),
     after: "The share of incombustible matter is what counts, not the stone dust mass alone. Every new layer of coal dust lowers that share again.",
