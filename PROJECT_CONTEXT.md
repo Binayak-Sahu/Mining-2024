@@ -144,6 +144,7 @@ BUILD_PROGRESS.md         Phase-by-phase build log and decisions
   - `strata-resume`: `{ at: { [lessonId]: { index, t } } }`, the last stage per lesson, which powers "Continue from stage N".
   - `strata-reports`: Inspector phone-testing reports plus the FPS toggle.
   - `strata-storage-persist` and `strata-backup-nudge`: flag keys for `navigator.storage.persist()` and the weekly backup toast.
+- **Law store (Phase 17B1a)** — `localStorage["strata-law-v1"]`, zustand `persist` version 1 (`src/lib/lawStore.ts`): `stops` (finished law stops), `attempts`, `srs` (keys `law:<stopId>@sit` / `@q<k>`), `drill` (17B3), `lastBook`, `exams` (17B3). A law run writes only here, plus XP through the existing `addXp` (owner Q6). Law flows have no hearts (Q7). Warmup reads both stores' due items; a law item replays its screen from `lawFlow()`. Backup: a separate file `{ app: "strata-law", schema: 1 }` (`src/lib/lawSync.ts`, Profile → Move progress → Law books); the main export (schema 2) is unchanged. "Erase all progress" clears both.
 - **Per-screen review:**
   - A ConceptFlow miss is queued as `lesson#stage@screen`, using an optional `SrsItem.screen` field (additive, no version bump).
   - Warmup renders only that screen (`StageRenderer screen=`).
@@ -170,6 +171,8 @@ BUILD_PROGRESS.md         Phase-by-phase build log and decisions
 **Back navigation and recap (14.5; 15.5c: tap a finished section of the one notched bar):** ConceptFlow has Back and swipe-right, and answered screens reopen in a review state. Tapping a completed progress segment opens it read-only (`StageRecap`). The header Notes sheet (`src/lib/notes.ts`, session-only) lists the explanations seen so far.
 
 **Inspector phone kit:** a header Report flag (it used to float), an Inspector menu with the stage jumper and refill (in lessons it opens from the ⋯ menu since 15.5c), a (saves route, lesson/stage/screen, viewport, user agent and build) and an FPS meter. Profile can export reports as JSON, open the Sound test (now available in production) and shows the build stamp (`NEXT_PUBLIC_BUILD`, git short hash + date, injected in `next.config.ts`). Each card's footer renders in a sticky, safe-area-aware **ActionBar** whose spacer tracks the bar's real height; the Workbench and Crisis cards put their step indicator, active input and primary action in that bar so they never fall below the fold on a 390 × 844 phone.
+
+**Law stops (Phase 17B1a):** `/law/<book>/<stop>/` loads the book JSON with a dynamic `import()` (`src/lib/lawLoad.ts`), builds the flow with `lawFlow()` (`src/lib/lawFlow.ts`: situation → one explain screen per sentence piece → checks → summary; options pre-arranged by `lawArrange`, wording verbatim) and plays it through `LessonPlayer` in law mode (`law` prop) inside a `LawProvider`, which gives ConceptFlow the book eyebrow, the cite chip on every screen and the "Read the law" sheet (exact Gazette text from `<book>.text.json`). Stops unlock in book order inside a chapter; each chapter's first stop is open; free roam opens all. `/law/<book>/` is a plain stop list until 17B1b's law board.
 
 ### 6.5 Design system
 **`DESIGN.md` is the design system** for every screen (tokens, type, spacing, components §5, motion §6, checks §7, Never List §8). Change it first, then the code. Phase 15.5 (done 2026-11-27) moved the whole app onto it. Where the code lives:

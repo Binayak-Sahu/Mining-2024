@@ -63,8 +63,8 @@ function SimTitle({ title }: { title: string }) {
  * its icon, the stage title (§3 `display`) and the content. The optional footer is lifted into the bottom action
  * bar (§5.1), which turns into the feedback sheet (§5.7) while a verdict is showing.
  */
-export function CardFrame({ kind, title, children, footer, compact = false, footerKey }: { kind: StageKind; title: string; children: ReactNode; footer?: ReactNode; compact?: boolean; footerKey?: string }) {
-  const m = STAGE_META[kind];
+export function CardFrame({ kind, title, children, footer, compact = false, footerKey, eyebrow }: { kind: StageKind; title: string; children: ReactNode; footer?: ReactNode; compact?: boolean; footerKey?: string; /** Overrides the stage-kind eyebrow (law stops: the book). */ eyebrow?: { label: string; Icon: typeof BookOpen } }) {
+  const m = eyebrow ?? STAGE_META[kind];
   const [slot, setSlot] = useState<HTMLElement | null>(null);
   const [verdicts, setVerdicts] = useState<Record<string, boolean>>({});
   const report = useCallback((id: string, ok: boolean | null) => {

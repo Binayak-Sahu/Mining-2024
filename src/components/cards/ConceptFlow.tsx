@@ -37,6 +37,7 @@ function Visual({ stage, v }: { stage: TheoryStage; v?: FlowVisual }) {
   return <SimCanvas def={def} values={values} still focus={pins.map((h) => [h.x, h.y] as [number, number])} overlay={pins.length ? overlay : undefined} />;
 }
 
+const LAW_EYEBROW = { osh: "Law · OSH Code 2020", cmr: "Law · CMR 2017", rules: "Law · OSH Rules 2026", mgmt: "Law · Management" } as const;
 const lawOf = (f: FlowScreen): LawScreenMeta | undefined => ("law" in f ? f.law : undefined);
 
 type Phase = { pick: number | null; tried: number[]; verdict: "none" | "wrong" | "right"; revealed: boolean; met: boolean };
@@ -196,10 +197,10 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         {s.kind === "situation" ? (
           <SituationHeader role={s.role} roleText={s.law?.role} scene={s.scene} claim={s.claim} claimBy={s.claimBy} visual={s.visual ? <Visual stage={stage} v={s.visual} /> : undefined} />
         ) : (
-          <>
-            {s.kind === "check" && s.law?.role && <p className="t-label text-fg-2 -mb-4">{s.law.role}</p>}
+          <div className="space-y-2">
+            {s.kind === "check" && s.law?.role && <p className="t-label text-fg-2">{s.law.role}</p>}
             <p className="flow-q text-fg">{nb(s.q)}</p>
-          </>
+          </div>
         )}
         <div className="grid gap-3" role="radiogroup">
           {s.options.map((o, k) => {
@@ -244,8 +245,10 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     body = (
       <div className="space-y-8">
         {s.visual && <Visual stage={stage} v={s.visual} />}
-        {s.law?.heading && <h2 className="t-heading text-fg -mb-4">{s.law.heading}</h2>}
-        <p className="flow-body text-fg">{nb(s.text)}</p>
+        <div className="space-y-2">
+          {s.law?.heading && <h2 className="t-heading text-fg">{s.law.heading}</h2>}
+          <p className="flow-body text-fg">{nb(s.text)}</p>
+        </div>
         {s.law?.nums && <NumbersStrip nums={s.law.nums} />}
         {s.law?.example && (
           <div className="rounded-[20px] bg-surface-2 p-5">
@@ -335,7 +338,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   }
 
   return (
-    <CardFrame kind="theory" title={stage.title} compact={i > 0 && !single} footer={footer} footerKey={`${i}-${ph.verdict}-${ph.revealed}-${ph.met}`}>
+    <CardFrame kind="theory" title={stage.title} eyebrow={lawCtx ? { label: LAW_EYEBROW[lawCtx.book], Icon: Scale } : undefined} compact={i > 0 && !single} footer={footer} footerKey={`${i}-${ph.verdict}-${ph.revealed}-${ph.met}`}>
       <AnimatePresence mode="wait" initial={false}>
         <motion.div
           key={i}
@@ -349,7 +352,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
           <div className="flex items-center justify-between gap-3 -mt-4">
             <span className="flex items-center gap-1 t-label text-fg-2">
               {!single && i > 0 && (
-                <button type="button" onClick={back} aria-label="Previous screen" className="-ml-3 w-11 h-11 -my-2 rounded-full flex items-center justify-center text-fg-2">
+                <button type="button" onClick={back} aria-label="Previous screen" className="-ml-3 w-11 h-11 shrink-0 -my-2 rounded-full flex items-center justify-center text-fg-2">
                   <ChevronLeft size={22} />
                 </button>
               )}
