@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { useCallback, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { useReducedMotion } from "framer-motion";
-import { Check, ChevronRight, Dumbbell, BookMarked, Flame, GraduationCap, Lock, Map as MapIcon, Play, Zap } from "lucide-react";
+import { Check, ChevronRight, Dumbbell, BookMarked, Flame, GraduationCap, Lock, Map as MapIcon, Play, Scale, Zap } from "lucide-react";
+import { LAW_BOOK_META, LAW_BOOK_ORDER } from "@/content/law";
+import { useLaw } from "@/lib/lawStore";
 import { UNITS, allCodex } from "@/content";
 import { useStrata, liveStreak, type LessonRecord } from "@/lib/store";
 import { rankFor, RANKS } from "@/lib/ranks";
@@ -283,9 +285,37 @@ export function Home() {
               )}
             </Layers>
           </div>
+          <LawRow />
         </div>
       </section>
       <HomeAside />
+    </div>
+  );
+}
+
+/**
+ * Plan §4: a "Law" row under the current-unit card, shown only once a law stop is done (so a new learner's Home is
+ * unchanged). It opens the last law book played. Reads the law store; never writes.
+ */
+function LawRow() {
+  const hydrated = useHydrated();
+  const stops = useLaw((x) => x.stops);
+  const last = useLaw((x) => x.lastBook);
+  if (!hydrated) return null;
+  const books = LAW_BOOK_ORDER.filter((id) => LAW_BOOK_META[id].chapters.length > 0);
+  const started = books.filter((id) => LAW_BOOK_META[id].chapters.some((c) => c.stops.some((st) => stops[st])));
+  if (!started.length) return null;
+  const id = last && books.includes(last) ? last : started[0];
+  const ids = LAW_BOOK_META[id].chapters.flatMap((c) => c.stops);
+  const n = ids.filter((st) => stops[st]).length;
+  return (
+    <div className="flex justify-center mt-3 px-6" data-family="teal">
+      <Link href={`/law/${id}/`} className="btn-3d tone-ghost btn-sm px-5 inline-flex items-center gap-2 max-w-full" data-testid="home-law">
+        <Scale size={18} className="shrink-0 text-action-tint-text" aria-hidden />
+        <span className="truncate">
+          Law · {LAW_BOOK_META[id].short} <span className="tnum">{n}/{ids.length}</span>
+        </span>
+      </Link>
     </div>
   );
 }
@@ -390,6 +420,19 @@ function HomeAside() {
             {codexHave}/{codexTotal} cheat sheets
           </div>
         </div>
+      </Link>
+
+      <Link href="/law/" className="card course-card p-4 flex items-center gap-3" data-testid="aside-law">
+        <span className="w-11 h-11 rounded-[12px] bg-surface-2 text-fg flex items-center justify-center" aria-hidden>
+          <Scale size={22} />
+        </span>
+        <div className="flex-1 min-w-0">
+          <div className="font-bold text-fg">Law books</div>
+          <div className="t-label text-fg-2" style={{ fontWeight: 400 }}>
+            OSH Code · CMR 2017 · Central Rules
+          </div>
+        </div>
+        <ChevronRight size={20} className="text-fg-3" aria-hidden />
       </Link>
 
       <Link href="/exam" className="card course-card p-4 flex items-center gap-3">

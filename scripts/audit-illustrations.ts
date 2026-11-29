@@ -152,7 +152,7 @@ function main() {
   const arg = process.argv[2];
   const dir = arg ?? join(__dirname, "..", "src", "assets", "illustrations");
   const units = Object.keys(UNIT_FAMILY);
-  const files = arg ? readdirSync(dir).filter((f) => f.endsWith(".svg")).sort() : units.map((u) => `${u}.svg`);
+  const files = arg ? readdirSync(dir).filter((f) => f.endsWith(".svg")).sort() : [...units, "law"].map((u) => `${u}.svg`);
   let failed = 0;
   for (const f of files) {
     const path = join(dir, f);

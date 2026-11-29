@@ -1764,6 +1764,84 @@ a.press-card:active {
   }
 }
 
+/* ---------- §5.8b law boards (Phase 17B1b): map labels, the done stamp ---------- */
+.law-tag {
+  display: inline-block;
+  max-width: 100%;
+  padding: 4px 12px;
+  border-radius: 9999px;
+  border: 2px solid var(--edge);
+  background: var(--surface);
+  color: var(--text-2);
+  font-weight: 600;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.law-tag[data-kind="solid"] {
+  background: var(--u-tint);
+  border-color: var(--u-ink);
+  color: var(--u-ink);
+  font-weight: 700;
+}
+.law-tag[data-kind="no"] {
+  background: var(--danger-tint);
+  border-color: var(--danger-tint-text);
+  color: var(--danger-tint-text);
+}
+.law-tag[data-kind="yes"] {
+  background: var(--success-tint);
+  border-color: var(--success-tint-text);
+  color: var(--success-tint-text);
+}
+.law-tag-row {
+  padding: 0 0 20px;
+}
+.law-tag-btn {
+  display: block;
+  min-height: 44px;
+  padding: 4px 0;
+  border: 0;
+  border-radius: 18px;
+  background: none;
+  cursor: pointer;
+  -webkit-tap-highlight-color: transparent;
+}
+.law-tag-btn:focus-visible {
+  outline: 3px solid color-mix(in srgb, var(--u-ink) 60%, transparent);
+  outline-offset: 3px;
+}
+/* Law Path book cards: one chip per chapter; a finished chapter turns success. */
+.law-ch-chip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  min-width: 36px;
+  height: 32px;
+  padding: 0 10px;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 2px solid var(--edge);
+  background: var(--surface-2);
+  color: var(--text-2);
+  font-weight: 700;
+}
+.law-ch-chip[data-done] {
+  background: var(--success-tint);
+  border-color: var(--success-tint);
+  color: var(--success-tint-text);
+}
+/* The seal on a done stop's top face (centre 60, 27), in the family text-on colour like the unit board's check. */
+.law-stamp {
+  position: absolute;
+  left: 46px;
+  top: 13px;
+  width: 28px;
+  height: 28px;
+  display: flex;
+  color: var(--u-on);
+  pointer-events: none;
+}
+
 /* ---------- §5.6 sim stage (v3, Phase 15.5-v3e: converted sims only; legacy sims still draw on .plate) ---------- */
 .sim-stage {
   background: var(--surface);

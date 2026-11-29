@@ -389,6 +389,20 @@ One unit's lessons as a vertical board of pedestals (route `/unit/<id>/board/`).
 - **Levels** are the derived split of §5.2 (`src/lib/levels.ts`); node states use the same `done` / `lessonUnlocked` / `bossUnlocked` / `currentLessonId` rules as Path. No new store.
 - **Check:** for a saved mid-progress state, every node's done / current / open / locked state matches the Path card for the same lesson.
 
+### 5.8b Law Path and law boards (Phase 17B1b, 2026-11-29)
+The law books (Phase 17) on the map, built from §5.3 and §5.8 with no new colours (plan `docs/PHASE17_PLAN.md` §3).
+- **Law tab:** the last course tab of the §5.3 unit scroller, "Law", in the `teal` family, with its own illustration `src/assets/illustrations/law.svg` (an open Gazette with a pick across it; teal + one yellow accent + greys, §5.5 rules; `audit:illus` checks it). It opens the **Law Path** `/law/`. The U10 Path header also carries a ghost pill "Law books" (lucide `Scale`) next to "Board".
+- **Law Path** (`/law/`): the §5.3 header (eyebrow "DGMS 1ST CLASS · PAPER A · LEGISLATION", hero "The law books", 120 px law art), then one §5.3 course card per sourced book, joined by the spine: a 96 px tile with a lucide icon (`Scale` OSH Code, `Pickaxe` CMR, `ScrollText` Rules; a check when the book is done), "N STOPS · M CHAPTERS", the title, a progress bar with "n/N" once started, and one 32 px chapter chip per chapter (`--surface-2`; `success` tint when the chapter is done). The Management book joins as a fourth card in `orange` only once 17D sources a stop.
+- **Law board** (`/law/<book>/`): the §5.8 board unchanged (top bar with the law art, zigzag, pedestals, node states, scroll-to-current, bottom glow), with:
+  - **levels = chapters** (OSH Chapter XI: one level per Part). Header eyebrow "CHAPTER V" (or "CHAPTER XI · PART IV", or the book's own label such as "MINES"); title = the chapter or part name as written in the book;
+  - **unlocking:** each chapter's first stop is open; inside a chapter, in book order; free roam opens all; Inspector Mode as §5.8;
+  - a **warmup node** after each chapter (sheet: "SPACED REVIEW · n LAW ITEMS DUE");
+  - **done = a stamp:** a done pedestal shows lucide `Stamp` (28 px, family text-on) in place of the check. A stop finished since the board was last shown in this session presses in: pedestal scale 0.9 → 1 and the stamp drops from −28 px at scale 1.4, both `tactilePress`; reduced motion: `fadeQuick` only;
+  - **current stop:** its `fx` motion glyph floats in place of the bobbing illustration (stops without `fx` float the law art and bob as §5.8). Glyph = a 56 px tile in the family `light` with a 4 px `mid` ledge, drawn in `deep` and `mid` only; 15 loops (`gas`, `gascloud`, `fan`, `clock`, `prohibit`, `rooffall`, `register`, `hierarchy`, `accident`, `welfare`, `tape`, `spray`, `leak`, `mineLine`, `action`) on `glyphLoop` (1.2 s run, 4 s rest), each resting on a meaningful last frame; reduced motion shows that frame, still;
+  - **map labels:** the current stop's `tags` sit under it as wrapping chips (`label`, pill, 2 px border): plain = `--surface` / `--text-2`; `solid` = tab tint with `ink` border and text; `no` = `danger` tint; `yes` = `success` tint. They fade and rise 8 px with `stageSlide` when scrolled into view; the row is one 44 px+ button that opens the node sheet. Only the current stop shows them on the board (at 390 px the zigzag's open side is 140–200 px wide, too narrow for three labels per node); every node's sheet shows its own.
+- **Law node sheet** (§5.9): eyebrow "S. 2 · 11 SCREENS · ~7 MIN" (cite, flow screens + summary, minutes as §5.3), title, the map labels, the first card's numbers strip (at most 2 tiles), one button (`unit` Start / `ink` Review / `ink` "Inspect (not saved)" / disabled "Finish “<previous stop>” first"), then a ghost "Read the law" button (lucide `Scale`) that opens the exact Gazette text sheet.
+- **Home:** a ghost pill "Law · <book> n/N" under the "Board / All lessons" row, only once a law stop is done (it opens the last book played); on wide screens the side panel has a "Law books" row.
+
 ### 5.9 Sheets, popovers, feedback (kept from v2)
 - **Sheets and popovers:**
   - face `--surface-2`, 2 px `--edge` border;
@@ -451,6 +465,7 @@ export const tactilePress  = { type: "spring", stiffness: 500, damping: 30, mass
 export const stageSlide    = { type: "spring", stiffness: 300, damping: 32, mass: 1 } as const;   // screen-to-screen, progress bar
 export const feedbackSheet = { type: "spring", stiffness: 400, damping: 36, mass: 0.9 } as const; // verdict sheet, popovers
 export const fadeQuick     = { duration: 0.16, ease: "easeOut" } as const;                         // reduced-motion fallback
+export const glyphLoop     = { duration: 1.2, repeat: Infinity, repeatDelay: 4, ease: "easeInOut" } as const; // law-board stop glyphs (§5.8b)
 ```
 
 - **Screen change:** the outgoing screen moves x 0 → −24 and fades out. The incoming one moves x 24 → 0 and fades in, with `stageSlide`.
