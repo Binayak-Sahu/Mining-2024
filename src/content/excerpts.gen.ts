@@ -699,6 +699,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "is always combined with not less than 30 per cent. by weight of water",
         "location": "Reg. 144(3)(b), Gazette p. 239"
+      },
+      {
+        "excerpt": "systematic samples of mine dust shall be collected, tested",
+        "location": "Reg. 145(1), Gazette p. 240"
       }
     ]
   },
@@ -769,6 +773,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Lecture 38"
       },
       {
+        "excerpt": "Q is the volume flow rate of the fluid through the pump, and P is the shaft power",
+        "location": "Lecture 34, eq. 34.4"
+      },
+      {
         "excerpt": "For multistage pumps, the specific speed refers to a single stage.",
         "location": "Lecture 38"
       }
@@ -777,6 +785,16 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "Boiling or cavitations may damage the pump.",
         "location": "Lecture 25, NPSH"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "all persons shall be withdrawn from the mine sufficiently in advance",
+        "location": "Reg. 149(5), Gazette p. 242"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped and the Chief Inspector",
+        "location": "Reg. 150(6), Gazette p. 244"
       }
     ],
     "nptel-vapour-pressure": [
