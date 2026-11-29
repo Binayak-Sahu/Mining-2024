@@ -19,7 +19,11 @@ Owner notes for this run (may be empty): $ARGUMENTS
 - Each stop: `ch, t (title), cam, tags (map labels), secs [section numbers], cards[{s cite, h heading, p body, n [[value,label]] numbers, ex example}], role, q, o[], a, w` (one situation per stop) and `qs[{role,q,o,a,w}]` (checks).
 - Measured counts: osh 63 stops / 207 cards / 97 qs / 143 sections; cmr 118 / 352 / 242 / 260 regs; rules 45 / 104 / 123 / 186 rules; mgmt 31 / 91 / 135 / **no texts** (the Management book has no source text: owner decision 5 says re-source it). 555 of 754 cards exceed the 60-word law cap and must be split.
 - Practice: `CALC` = 21 generated numeric problems (OMS, availability, standard time…), the "numbers drill". The strings "Reg 111" / "Reg 30" do NOT appear: find what the ROADMAP's "Reg 111 / Reg 30 calculators" actually are, or report that they don't exist.
-- Storage: `localStorage` keys `cu-v3` (state `{book, books:{<id>:{seen, ans, last}}, lens, migrated}`) and `cu-practice`. `osh-tour-v2` is a *legacy* key the old app already migrates into `cu-v3`. The ROADMAP's "progress key osh-tour-v2" is stale: the importer reads `cu-v3` + `cu-practice` (and `osh-tour-v2` only if `cu-v3` is absent).
+- Storage in the old app: `localStorage` keys `cu-v3`, `cu-practice` (legacy `osh-tour-v2`).
+
+**Owner decisions for Phase 17 (2026-11-29):**
+- **No progress importer.** Code Underground only ever ran as a Claude artifact and a local HTML file, never on a website, so its progress can't be read. The owner starts the law books from the first stop. Drop the importer from the ROADMAP's Phase 17 B list and say why.
+- **Management book: Claude decides and does it.** Keep it hidden from learners until its stops are re-sourced in 17D; each stop appears once it is sourced.
 
 ## 2. The checklist (create in 17.0, reuse after)
 If ROADMAP.md has no "Phase 17 checklist", 17.0 creates it with these sub-phases (17.0 may split any that won't fit one context window, e.g. 17B1a/17B1b):
@@ -28,10 +32,10 @@ If ROADMAP.md has no "Phase 17 checklist", 17.0 creates it with these sub-phases
 - [ ] **17B1 Law track + law player** — the books on the map, stops playing as flows.
 - [ ] **17B2 Law Library** — Codex: exact Gazette text, search, tap-to-define glossary.
 - [ ] **17B3 Practice** — numbers drill → SRS, calculators into Tools, Legislation paper in the exam.
-- [ ] **17B4 Progress importer** — Code Underground progress into STRATA.
 - [ ] **17C Statutes + U10** — reconcile statutes.ts, re-point Mines Act citations, U10 becomes an overview.
 - [ ] **17D Management book** — re-source through the sourced-flow pipeline.
 Each run: do the next unchecked sub-phase only. Tick it when merged.
+Intended model per sub-phase (the owner picks it when opening the session; mention in the report if the next one should differ): 17.0 Opus · 17A Opus · 17B1 Opus · 17B2 Sonnet · 17B3 Sonnet · 17C Opus · 17D Sonnet.
 
 ## 3. Sub-phase details
 
@@ -41,10 +45,10 @@ Write `docs/PHASE17_PLAN.md` and the checklist, then STOP for owner approval. Th
 2. Target shape: `src/content/law/<book>.json` (generated, lazy-loaded with dynamic import or fetch under the base path; precached automatically by build-sw.mjs since it lists all of out/ — confirm, don't edit it), TypeScript types, and how a stop maps to a law flow: situation → situation screen; each card → explain screen(s) split at sentence boundaries, never reworded, ≤ 60 words, cite `s` kept on every screen, `n` numbers as a numbers strip, `ex` as an example line; qs → check screens. Law flows are exempt from the misconception rule. Answer order must still pass the ≤ 40 %-per-slot shuffle rule (shuffle deterministically; never change wording).
 3. Map design: how the Law track sits on UnitMap in STRATA's map language (DESIGN.md), with animated, interactive stops (motion springs from DESIGN.md, reduced-motion fallback). Describe it; build nothing.
 4. Storage: a NEW separate store (e.g. `strata-law-v1`, version 1) for law progress and law SRS. Do not change `strata-progress-v1` or `strata-prefs`. Explain how Warmup/Home read both. If anything forces a write into the main progress store, list it as a question.
-5. Importer: same-origin feasibility. localStorage is per origin: the import only works directly if Code Underground was served from `binayak-sahu.github.io`. Ask the owner where it was hosted; plan a fallback (a tiny "Copy my progress" snippet or file the owner runs in the old app, pasted/uploaded into Profile → Import).
+5. No importer (owner decision). Confirm nothing in STRATA reads the old `cu-*` keys.
 6. Trust: the cards are the owner's earlier paraphrases, not Gazette text. Plan a scripted check: every card's `s` cite resolves to a section in `texts`; every number in a card (`p` and `n`) appears in its cited section's text (normalised); mismatches listed, not auto-fixed. Plan a fact-checker sample per book.
 7. The Mines Act citation inventory (ROADMAP says 10; grep shows ~11 lines in src/): every one with file:line and the proposed OSH Code 2020 / OSH (Central) Rules 2026 replacement, for the statute gate. Apply nothing.
-8. Management book options (no source text): keep hidden until 17D / show as "being re-sourced" / other. Owner decides.
+8. Management book plan for 17D (decided: hidden until sourced): map each of the 31 mgmt stops to G.S.R. 910(E) paper (a) Mine Management syllabus lines in coverage/MAP.md, and to any Phase 16 queue items on the same lines (`g-mgmt-org`, `g-production-mgmt` in u9). Propose which open Tier 2 sources can carry each stop (e.g. NPTEL management courses, open textbooks, DGMS circulars for safety management), so 17D has a source per stop. Stops with no reachable source are listed, not padded.
 9. Run estimate per sub-phase; split any that won't fit one context window.
 End with the questions the owner must answer before 17A.
 
@@ -68,18 +72,17 @@ End with the questions the owner must answer before 17A.
 - Calculators into Tools (whatever 17.0 found the "Reg 111 / Reg 30" calculators to be).
 - A "Legislation" paper mode in the exam simulator using law qs (don't change existing paper modes' behaviour).
 
-### 17B4 Progress importer
-- Profile → Import Code Underground progress: same-origin read of `cu-v3` / `cu-practice` (and legacy `osh-tour-v2`), or the fallback from the plan. Map old stop ids → new stop ids by stop id (`id` field), never by position. Non-destructive and idempotent: importing twice changes nothing; existing STRATA progress is never overwritten. Show a summary (stops seen, answers imported) before confirming. Test with a fixture built from the real key shapes.
-
 ### 17C Statutes + U10
 - Apply only statute-gate entries the owner notes approve. Re-point the Mines Act citations as approved. Merge latest main first: Phase 16 may have appended entries to statutes.ts.
 - U10 becomes an overview that links into the law books (owner decision 6). Its existing stages keep their order and count (SRS keys depend on it): change their content and add links, never delete or reorder stages.
 
 ### 17D Management book
-- Re-source each of the 31 mgmt stops through `.claude/skills/sourced-flow/SKILL.md` (4–5 stops per run; add "17D.1, 17D.2 …" rows to the checklist). Until a stop is sourced it stays hidden or labelled per the owner's 17.0 choice.
+- Re-source each of the 31 mgmt stops through `.claude/skills/sourced-flow/SKILL.md`, using the source plan from 17.0 item 8 (4–5 stops per run; add "17D.1, 17D.2 …" rows to the checklist). The old card text is a guide to what to teach, never a source: every claim needs a fetched source, and unsourced claims are dropped. This is general management theory, not statute, so the normal content rules apply (misconception screen included).
+- A stop becomes visible only once sourced; the rest stay hidden.
+- If a Phase 16 u9 gap lesson already teaches the same syllabus line, link to it instead of duplicating; if it is still in the Phase 16 queue, do the stop here and mark that queue item "covered by 17D <stop id>" in ROADMAP (only that line).
 
 ## 4. Must not touch (all sub-phases)
-- Phase 16 territory: `research/`, `src/content/flows/`, units u1–u9, the Phase 16 queue.
+- Phase 16 territory: `src/content/flows/` and research files of Phase 16 lessons, units u1–u9, the Phase 16 queue (except 17D's "covered by" note). 17D adds its own `research/mgmt-*.md` files.
 - Progress/prefs store names and versions (`strata-progress-v1` v2, `strata-prefs` v1), sync/export schema 2, `public/sw.js`, `scripts/build-sw.mjs`, basePath handling, sim geometry/hotspot x/y, Inspector logic, existing exam paper modes. Add no dependencies without asking.
 - statutes.ts until 17C, and then only approved entries.
 - Never rewrite law wording: Gazette text and card text are copied, only split.
