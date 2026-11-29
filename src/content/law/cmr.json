@@ -2276,7 +2276,7 @@
           "o": [
             "440 V; 1 MVA or above",
             "650 V; 1.5 MVA or above",
-            "440 V; 1 MVA or above, either one"
+            "3.3 kV; 5 MVA or above, in any mine"
           ],
           "a": 1,
           "w": "Reg 32(1) first proviso: voltage exceeding 650 V and installed capacity 1.5 MVA and above (both conditions). A mechanical engineer is also required where the aggregate horse power of machinery exceeds 1,500 (second proviso).",
@@ -3389,7 +3389,7 @@
           "o": [
             "One month",
             "Three months",
-            "Six months, as with surveys"
+            "Six months before the current date"
           ],
           "a": 1,
           "w": "reg 64(4): plans maintained corrected up to a date not earlier than three months.",
@@ -4921,14 +4921,15 @@
           "role": "You are an exam candidate",
           "q": "Internal parts of the winding engine are examined at least once every:",
           "o": [
-            "Three months, at the least",
-            "Six months",
+            "Twenty-four months",
+            "Eighteen months",
             "Twelve months"
           ],
           "a": 2,
           "w": "reg 88(1)(d): every twelve months.",
           "rw": [
-            0
+            0,
+            1
           ]
         }
       ]
@@ -6829,7 +6830,7 @@
           "o": [
             "One year after the last entry",
             "Three years after the last entry",
-            "One year after the date of the last entry"
+            "Six months after the date of the last entry"
           ],
           "a": 1,
           "w": "reg 117(5)(a): at least three years after the date of the last entry.",
@@ -11457,7 +11458,7 @@
           "role": "You are an exam candidate",
           "q": "Which explosives are prohibited in all mines?",
           "o": [
-            "Permitted explosives of P5 class",
+            "Permitted explosives of any class, in cartridge form",
             "Liquid oxygen explosives",
             "Slurry explosives"
           ],
@@ -13094,7 +13095,7 @@
           "role": "You are an exam candidate",
           "q": "After exploration, boreholes must be:",
           "o": [
-            "Left open for ventilation and for later gas drainage",
+            "Left open for ventilation, with a warning board at the collar",
             "Effectively sealed or plugged unless needed further",
             "Filled with water"
           ],
@@ -13473,7 +13474,7 @@
           "role": "You are an exam candidate",
           "q": "Methane monitors and the monitoring system must be calibrated:",
           "o": [
-            "Monthly, at the least",
+            "Half-yearly",
             "Quarterly",
             "Yearly"
           ],

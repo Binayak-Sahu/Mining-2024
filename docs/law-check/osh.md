@@ -282,7 +282,7 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `osh-words-about-hazards-and-time` | situation | C | It’s serious only if the finger is amputated. | It’s serious only if the finger is amputated; a fracture alone is minor. |
 | `osh-words-about-hazards-and-time` | check 3 | A | Midnight on Sunday | Midnight on Sunday, in every area |
 | `osh-words-for-mines` | check 1 | A | In any place more than 10 m deep | In any working place lying more than 10 m below the surface of the ground |
-| `osh-other-words-the-code-defines` | situation | A | The owner, always. | The owner of the factory, whoever is named manager. |
+| `osh-other-words-the-code-defines` | situation | A | The owner, always. | The State factory inspector for the area, as the authority overseeing the washery. |
 | `osh-other-words-the-code-defines` | check 1 | C | The Inspector-cum-Facilitator | The Inspector-cum-Facilitator for the area |
 | `osh-registration-and-notice-of-operations` | situation | A | Yes. s.3(7) bars employing anyone until the establishment is registered. | Yes. Under s.3(7) you cannot employ anyone until the registering officer actually issues the certificate. |
 | `osh-what-every-employer-owes` | situation | A | Fine. It’s the contractor’s own arrangement. | Fine. It’s the contractor’s own arrangement with his workers, so the owner and manager aren’t concerned. |
@@ -298,7 +298,7 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `osh-daily-hours-weekly-holiday-overtime` | situation | A | Refusing is misconduct; overtime is part of the job. | Refusing is misconduct; reasonable overtime is part of the job when dispatch is behind. |
 | `osh-night-shifts-relays-and-the-12-hour-gap` | situation | C | Yes. Different employers, so the limits reset. | Yes. Different employers, so the hour limits reset each day. |
 | `osh-journalists-and-sales-staff` | check 1 | A | 48 hours in a week | Not more than 48 hours in any single week |
-| `osh-journalists-and-sales-staff` | check 2 | B | 1/18 of service, on half wages | 1/18 of service, on half wages, yearly |
+| `osh-journalists-and-sales-staff` | check 2 | B | 1/18 of service, on half wages | 1/18 of the period of service, on half wages |
 | `osh-annual-leave-with-wages` | situation | A | 12 days (one per 20 days). | 12 days (one day for every 20 days of work done). |
 | `osh-registers-notices-wage-slips-returns` | situation | C | Only the principal employer issues slips. | Only the principal employer issues wage slips, so the contractor need not. |
 | `osh-registers-notices-wage-slips-returns` | check 1 | C | Only with DGMS permission | Only with written DGMS permission |

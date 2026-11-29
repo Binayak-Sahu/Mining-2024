@@ -400,7 +400,7 @@
           "role": "You are an exam candidate",
           "q": "A mine’s notice of commencement, reopening or closing is given in:",
           "o": [
-            "FORM-VI, within 30 days after the event",
+            "FORM-VII, within 30 days after the event",
             "FORM-VII, at least 30 days before",
             "FORM-II, within 60 days"
           ],
@@ -1683,7 +1683,7 @@
           "o": [
             "One year",
             "Three years",
-            "Five years, at the most"
+            "Five years from the last training"
           ],
           "a": 1,
           "w": "rule 54(iv): refresher training every three years.",
@@ -2182,7 +2182,7 @@
           "o": [
             "Monthly",
             "Quarterly",
-            "Annually, at the least"
+            "Once a year, as for plantations"
           ],
           "a": 1,
           "w": "rule 59: quarterly (plantations annually).",
@@ -4173,7 +4173,7 @@
           "o": [
             "One month",
             "Three months",
-            "Six months, at the most"
+            "Six months before the tracing date"
           ],
           "a": 1,
           "w": "rule 138(1): more than three legible tracings of the workings, up to a date not before the three preceding months. They must also show the ventilation system, air crossings, doors, stoppings, fire-fighting equipment, water dams and haulage and travelling roadways (rule 138(2)).",
@@ -4282,7 +4282,7 @@
         "o": [
           "Yes; experience matters most.",
           "No: a person selected for rescue training must be between 21 and 40 years of age.",
-          "Yes, as long as the manager certifies his fitness and long experience for the work."
+          "Yes, as long as the manager certifies his long underground experience for the work."
         ],
         "a": 1,
         "w": "rule 140(i) requires a person selected for training in rescue work to be between 21 and 40 years of age and hold a valid first-aid certificate, besides the manager’s, doctor’s and superintendent’s certifications.",
@@ -4297,7 +4297,7 @@
           "o": [
             "Six months",
             "Twelve months",
-            "Three years, at the latest"
+            "Every three years"
           ],
           "a": 1,
           "w": "rule 142: once at least in every twelve months, to the FORM IX standard.",
@@ -5272,7 +5272,7 @@
           "o": [
             "Two",
             "Three",
-            "Five, at the most"
+            "Five in all"
           ],
           "a": 1,
           "w": "rule 177(8) proviso: not more than three adjournments.",
@@ -5400,7 +5400,7 @@
           "o": [
             "One month",
             "Three months",
-            "Six months, at the most"
+            "Six months from the order"
           ],
           "a": 1,
           "w": "rule 180(10): within three months from the date of the order constituting it.",

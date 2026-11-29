@@ -838,7 +838,7 @@
         "role": "You are the DGMS Inspector",
         "q": "At a coal washery run as a factory by a private firm, the owner has formally named a works manager as the factory’s manager. Who is the principal employer of the contract labour there?",
         "o": [
-          "The owner of the factory, whoever is named manager.",
+          "The State factory inspector for the area, as the authority overseeing the washery.",
           "The person named as manager of the factory.",
           "The contractor."
         ],
@@ -2435,7 +2435,7 @@
           "q": "Earned leave for sales promotion employees is at least…",
           "o": [
             "1/11 of time on duty, on full wages",
-            "1/18 of service, on half wages, yearly",
+            "1/18 of the period of service, on half wages",
             "1/20 of days worked"
           ],
           "a": 0,

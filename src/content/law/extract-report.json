@@ -912,7 +912,7 @@
       "slot": "sit",
       "i": 0,
       "from": "The owner, always.",
-      "to": "The owner of the factory, whoever is named manager."
+      "to": "The State factory inspector for the area, as the authority overseeing the washery."
     },
     {
       "bookId": "osh",
@@ -1040,7 +1040,7 @@
       "slot": "q1",
       "i": 1,
       "from": "1/18 of service, on half wages",
-      "to": "1/18 of service, on half wages, yearly"
+      "to": "1/18 of the period of service, on half wages"
     },
     {
       "bookId": "osh",
@@ -1416,7 +1416,7 @@
       "slot": "q0",
       "i": 2,
       "from": "3.3 kV; 5 MVA or above",
-      "to": "440 V; 1 MVA or above, either one"
+      "to": "3.3 kV; 5 MVA or above, in any mine"
     },
     {
       "bookId": "cmr",
@@ -1480,7 +1480,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Six months",
-      "to": "Six months, as with surveys"
+      "to": "Six months before the current date"
     },
     {
       "bookId": "cmr",
@@ -1544,7 +1544,15 @@
       "slot": "q1",
       "i": 0,
       "from": "Three months",
-      "to": "Three months, at the least"
+      "to": "Twenty-four months"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-examining-winding-equipment",
+      "slot": "q1",
+      "i": 1,
+      "from": "Six months",
+      "to": "Eighteen months"
     },
     {
       "bookId": "cmr",
@@ -1616,7 +1624,7 @@
       "slot": "q1",
       "i": 2,
       "from": "Five years after the last entry",
-      "to": "One year after the date of the last entry"
+      "to": "Six months after the date of the last entry"
     },
     {
       "bookId": "cmr",
@@ -1728,7 +1736,7 @@
       "slot": "q0",
       "i": 0,
       "from": "Permitted explosives",
-      "to": "Permitted explosives of P5 class"
+      "to": "Permitted explosives of any class, in cartridge form"
     },
     {
       "bookId": "cmr",
@@ -1800,7 +1808,7 @@
       "slot": "q1",
       "i": 0,
       "from": "Left open for ventilation",
-      "to": "Left open for ventilation and for later gas drainage"
+      "to": "Left open for ventilation, with a warning board at the collar"
     },
     {
       "bookId": "cmr",
@@ -1824,7 +1832,7 @@
       "slot": "q1",
       "i": 0,
       "from": "Monthly",
-      "to": "Monthly, at the least"
+      "to": "Half-yearly"
     },
     {
       "bookId": "cmr",
@@ -1872,7 +1880,7 @@
       "slot": "q0",
       "i": 0,
       "from": "FORM-VI, within 30 days after",
-      "to": "FORM-VI, within 30 days after the event"
+      "to": "FORM-VII, within 30 days after the event"
     },
     {
       "bookId": "rules",
@@ -1984,7 +1992,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Five years",
-      "to": "Five years, at the most"
+      "to": "Five years from the last training"
     },
     {
       "bookId": "rules",
@@ -2032,7 +2040,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Annually",
-      "to": "Annually, at the least"
+      "to": "Once a year, as for plantations"
     },
     {
       "bookId": "rules",
@@ -2240,7 +2248,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Six months",
-      "to": "Six months, at the most"
+      "to": "Six months before the tracing date"
     },
     {
       "bookId": "rules",
@@ -2256,7 +2264,7 @@
       "slot": "sit",
       "i": 2,
       "from": "Yes, with the manager’s certificate.",
-      "to": "Yes, as long as the manager certifies his fitness and long experience for the work."
+      "to": "Yes, as long as the manager certifies his long underground experience for the work."
     },
     {
       "bookId": "rules",
@@ -2264,7 +2272,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Three years",
-      "to": "Three years, at the latest"
+      "to": "Every three years"
     },
     {
       "bookId": "rules",
@@ -2344,7 +2352,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Five",
-      "to": "Five, at the most"
+      "to": "Five in all"
     },
     {
       "bookId": "rules",
@@ -2360,7 +2368,7 @@
       "slot": "q0",
       "i": 2,
       "from": "Six months",
-      "to": "Six months, at the most"
+      "to": "Six months from the order"
     },
     {
       "bookId": "rules",

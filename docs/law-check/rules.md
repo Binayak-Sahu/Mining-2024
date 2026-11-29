@@ -125,7 +125,7 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | Stop | Item | Option | Was | Now |
 |---|---|---|---|---|
 | `rules-what-these-rules-are` | situation | A | The Mines Rules, 1955 and the Mines Rescue Rules, 1985. | The Mines Rules, 1955 and the Mines Rescue Rules, 1985, which still govern both of these matters. |
-| `rules-mine-notices-and-appointment-letters` | check 1 | A | FORM-VI, within 30 days after | FORM-VI, within 30 days after the event |
+| `rules-mine-notices-and-appointment-letters` | check 1 | A | FORM-VI, within 30 days after | FORM-VII, within 30 days after the event |
 | `rules-mine-notices-and-appointment-letters` | check 2 | A | Within 30 days after closing | A notice within 30 days after closing |
 | `rules-mine-notices-and-appointment-letters` | check 3 | A | He may start; the letter can follow within a year | He may start at once; the appointment letter can follow within a year of joining the mine |
 | `rules-dangerous-occurrences` | check 1 | A | A conveyor belt slipping without damage | A conveyor belt slipping on its drive without damage |
@@ -139,13 +139,13 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `rules-latrines-and-waste` | check 3 | C | Provided on request only | Provided only on request, from the first-aid room |
 | `rules-washing-bathing-lockers` | check 2 | C | Located inside the workroom | Located inside the workroom itself, for the convenience of the workers |
 | `rules-first-aid` | situation | C | Yes, first aid training is optional in mines. | Yes. First-aid training is optional in mines, so any number of trained workers, of either sex, will do here. |
-| `rules-first-aid` | check 1 | C | Five years | Five years, at the most |
+| `rules-first-aid` | check 1 | C | Five years | Five years from the last training |
 | `rules-first-aid` | check 3 | C | None if a dispensary is nearby | None at all, if a dispensary is nearby on the same mine site |
 | `rules-first-aid-stations-in-mines` | situation | C | Only if more than 50 people work there. | Only if more than 50 people work in the district at one time, whatever the distance to the station. |
 | `rules-first-aid-stations-in-mines` | check 2 | B | Only the mine office | Only the mine office and the weighbridge cabin |
 | `rules-welfare-officer` | check 1 | C | Four | Four, one per 300 |
 | `rules-welfare-officer` | check 2 | C | A first-class manager’s certificate | A First Class Manager’s Certificate, or a degree in mining engineering with experience |
-| `rules-creche-and-mock-drills` | check 1 | C | Annually | Annually, at the least |
+| `rules-creche-and-mock-drills` | check 1 | C | Annually | Once a year, as for plantations |
 | `rules-creche-and-mock-drills` | check 3 | A | Both quarterly | Both of them quarterly, like every establishment |
 | `rules-mine-medicals-and-housing` | check 2 | C | Only at retirement | Only at retirement, with a final certificate |
 | `rules-mine-medicals-and-housing` | check 3 | C | The canteen committee | The canteen managing committee of the mine itself |
@@ -171,10 +171,10 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `rules-rescue-equipment-and-duties` | situation | C | Use them for training only and keep them in the room. | Use them for training only and keep them in the rescue room, apart from the in-service stock, until they are actually needed for drills. |
 | `rules-rescue-equipment-and-duties` | check 2 | C | Within 30 days | Within 30 days of completion |
 | `rules-rescue-equipment-and-duties` | check 3 | A | Of any approved type | Of any approved type, mixed freely |
-| `rules-rescue-readiness-at-the-mine` | check 1 | C | Six months | Six months, at the most |
+| `rules-rescue-readiness-at-the-mine` | check 1 | C | Six months | Six months before the tracing date |
 | `rules-rescue-readiness-at-the-mine` | check 3 | C | By messenger only | By messenger only, in a vehicle kept ready |
-| `rules-becoming-rescue-trained` | situation | C | Yes, with the manager’s certificate. | Yes, as long as the manager certifies his fitness and long experience for the work. |
-| `rules-becoming-rescue-trained` | check 1 | C | Three years | Three years, at the latest |
+| `rules-becoming-rescue-trained` | situation | C | Yes, with the manager’s certificate. | Yes, as long as the manager certifies his long underground experience for the work. |
+| `rules-becoming-rescue-trained` | check 1 | C | Three years | Every three years |
 | `rules-becoming-rescue-trained` | check 3 | C | Prosecute him at once without a hearing | Prosecute him at once under the Code, without giving him any hearing or chance to explain first |
 | `rules-managing-an-emergency` | check 1 | C | The safety officer at the office | The safety officer, from the mine office |
 | `rules-managing-an-emergency` | check 2 | A | The rescue station superintendent | The rescue station superintendent, as soon as he reaches the surface of the mine |
@@ -184,9 +184,9 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `rules-special-training` | check 2 | C | He needs only a medical check | He needs only a fresh medical check by the doctor |
 | `rules-special-training` | check 3 | A | Nothing; he is experienced | Nothing; he is an experienced operator already employed at the mine |
 | `rules-trainers-certificates-closure` | check 2 | C | Notice within 7 days after closure | Notice within 7 days after the closure, with reasons |
-| `rules-penalty-enquiry` | check 1 | C | Five | Five, at the most |
+| `rules-penalty-enquiry` | check 1 | C | Five | Five in all |
 | `rules-penalty-enquiry` | check 3 | A | Must still record full evidence | Must still record the full evidence |
-| `rules-accident-inquiry` | check 1 | C | Six months | Six months, at the most |
+| `rules-accident-inquiry` | check 1 | C | Six months | Six months from the order |
 | `rules-accident-inquiry` | check 2 | C | Only with the employer’s consent | Only with the employer’s consent, given to it in writing well beforehand |
 | `rules-compounding-offences` | check 2 | A | FORM-XXV | FORM-XXVII |
 | `rules-compounding-offences` | check 3 | C | Only after conviction | Only after conviction, to reduce the sentence imposed |

@@ -99,7 +99,7 @@
     },
     "cmr-engineers-overmen-surveyors@q0": {
       "o": {
-        "2": "440 V; 1 MVA or above, either one"
+        "2": "3.3 kV; 5 MVA or above, in any mine"
       },
       "was": {
         "2": "3.3 kV; 5 MVA or above"
@@ -107,10 +107,12 @@
     },
     "cmr-examining-winding-equipment@q1": {
       "o": {
-        "0": "Three months, at the least"
+        "0": "Twenty-four months",
+        "1": "Eighteen months"
       },
       "was": {
-        "0": "Three months"
+        "0": "Three months",
+        "1": "Six months"
       }
     },
     "cmr-experience-attempts-fees@sit": {
@@ -123,7 +125,7 @@
     },
     "cmr-explosives-supply-and-magazine@q0": {
       "o": {
-        "0": "Permitted explosives of P5 class"
+        "0": "Permitted explosives of any class, in cartridge form"
       },
       "was": {
         "0": "Permitted explosives"
@@ -259,7 +261,7 @@
     },
     "cmr-methane-exploration@q1": {
       "o": {
-        "0": "Left open for ventilation and for later gas drainage"
+        "0": "Left open for ventilation, with a warning board at the collar"
       },
       "was": {
         "0": "Left open for ventilation"
@@ -267,7 +269,7 @@
     },
     "cmr-methane-pipelines-and-ventilation@q1": {
       "o": {
-        "0": "Monthly, at the least"
+        "0": "Half-yearly"
       },
       "was": {
         "0": "Monthly"
@@ -363,7 +365,7 @@
     },
     "cmr-roof-collapse-and-the-inspectors-register@q1": {
       "o": {
-        "2": "One year after the date of the last entry"
+        "2": "Six months after the date of the last entry"
       },
       "was": {
         "2": "Five years after the last entry"
@@ -371,7 +373,7 @@
     },
     "cmr-rules-for-every-plan@q0": {
       "o": {
-        "2": "Six months, as with surveys"
+        "2": "Six months before the current date"
       },
       "was": {
         "2": "Six months"
@@ -645,7 +647,7 @@
     },
     "osh-journalists-and-sales-staff@q1": {
       "o": {
-        "1": "1/18 of service, on half wages, yearly"
+        "1": "1/18 of the period of service, on half wages"
       },
       "was": {
         "1": "1/18 of service, on half wages"
@@ -709,7 +711,7 @@
     },
     "osh-other-words-the-code-defines@sit": {
       "o": {
-        "0": "The owner of the factory, whoever is named manager."
+        "0": "The State factory inspector for the area, as the authority overseeing the washery."
       },
       "was": {
         "0": "The owner, always."
@@ -1015,7 +1017,7 @@
   "rules": {
     "rules-accident-inquiry@q0": {
       "o": {
-        "2": "Six months, at the most"
+        "2": "Six months from the order"
       },
       "was": {
         "2": "Six months"
@@ -1031,7 +1033,7 @@
     },
     "rules-becoming-rescue-trained@q0": {
       "o": {
-        "2": "Three years, at the latest"
+        "2": "Every three years"
       },
       "was": {
         "2": "Three years"
@@ -1047,7 +1049,7 @@
     },
     "rules-becoming-rescue-trained@sit": {
       "o": {
-        "2": "Yes, as long as the manager certifies his fitness and long experience for the work."
+        "2": "Yes, as long as the manager certifies his long underground experience for the work."
       },
       "was": {
         "2": "Yes, with the manager’s certificate."
@@ -1071,7 +1073,7 @@
     },
     "rules-creche-and-mock-drills@q0": {
       "o": {
-        "2": "Annually, at the least"
+        "2": "Once a year, as for plantations"
       },
       "was": {
         "2": "Annually"
@@ -1151,7 +1153,7 @@
     },
     "rules-first-aid@q0": {
       "o": {
-        "2": "Five years, at the most"
+        "2": "Five years from the last training"
       },
       "was": {
         "2": "Five years"
@@ -1327,7 +1329,7 @@
     },
     "rules-mine-notices-and-appointment-letters@q0": {
       "o": {
-        "0": "FORM-VI, within 30 days after the event"
+        "0": "FORM-VII, within 30 days after the event"
       },
       "was": {
         "0": "FORM-VI, within 30 days after"
@@ -1359,7 +1361,7 @@
     },
     "rules-penalty-enquiry@q0": {
       "o": {
-        "2": "Five, at the most"
+        "2": "Five in all"
       },
       "was": {
         "2": "Five"
@@ -1415,7 +1417,7 @@
     },
     "rules-rescue-readiness-at-the-mine@q0": {
       "o": {
-        "2": "Six months, at the most"
+        "2": "Six months before the tracing date"
       },
       "was": {
         "2": "Six months"

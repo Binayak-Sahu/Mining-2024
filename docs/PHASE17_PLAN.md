@@ -1,6 +1,6 @@
 # Phase 17 plan: Code Underground merge
 
-Written 2026-11-29 (17.0 audit, Opus). Nothing in `src/` was changed in this run. **Status: waiting for owner approval.** 17A starts only once the owner's notes say the plan is approved and the questions in §10 are answered.
+Written 2026-11-29 (17.0 audit, Opus). Nothing in `src/` was changed in this run. **Status: approved by the owner 2026-11-29** (answers to §10 recorded in ROADMAP.md, "Phase 17 owner answers"). 17A done 2026-11-29. Changes from this plan made in 17A: the shuffle key is `law:<stop>@sit|q<k>` (not a screen index); law flows have no hearts (Q7); wrong options may be rewritten (Q3).
 
 All counts below come from scripts run on the extracted `BOOKS` literal, not from reading the file (`JSON.parse` of the text between `const BOOKS = ` and `const BOOK_ORDER`, 1,932,405 bytes).
 
