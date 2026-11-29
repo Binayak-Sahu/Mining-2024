@@ -2,7 +2,7 @@
 // check their excerpts locally. Never commit these texts.
 //   npm run fetch:sources        (needs curl + pdftotext, and network access to the hosts below)
 import { execFileSync } from "node:child_process";
-import { mkdirSync, existsSync, mkdtempSync } from "node:fs";
+import { mkdirSync, existsSync, mkdtempSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 import { tmpdir } from "node:os";
 
@@ -31,6 +31,39 @@ for (const [id, url] of Object.entries(PRIVATE)) {
     const pdf = join(tmp, `${id}.pdf`);
     execFileSync("curl", ["-sSL", "-m", "120", "-o", pdf, url]);
     execFileSync("pdftotext", [pdf, txt]); // reading order (not -layout): two-column PDFs stay intact
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+
+// HTML lecture pages (NPTEL): fetched, tags stripped, pages joined in order into one text per id.
+const NPTEL_FM = "https://archive.nptel.ac.in/content/storage2/courses/112104117/chapter_";
+const NPTEL_CE = "https://archive.nptel.ac.in/content/storage2/courses/103104043/lecture25/";
+const HTML = {
+  "nptel-fluid-machinery": ["7/7_12", "8/8_3", "8/8_7", "8/8_8", "8/8_10"].map((p) => `${NPTEL_FM}${p}.html`),
+  "nptel-pump-npsh": ["25_2", "25_3", "25_4"].map((p) => `${NPTEL_CE}${p}.htm`),
+  "nptel-vapour-pressure": ["https://archive.nptel.ac.in/content/storage2/courses/112104118/lecture-2/2-10-vapour_pressure.htm"],
+};
+const strip = (h) =>
+  h
+    .replace(/<(script|style)[\s\S]*?<\/\1>/gi, "")
+    .replace(/<[^>]+>/g, " ")
+    .replace(/&nbsp;/g, " ")
+    .replace(/&amp;/g, "&")
+    .replace(/&#39;|&rsquo;|&lsquo;/g, "'")
+    .replace(/&quot;|&ldquo;|&rdquo;/g, '"')
+    .replace(/&ndash;|&mdash;/g, "–")
+    .replace(/\s+/g, " ");
+for (const [id, urls] of Object.entries(HTML)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = urls.map((u) => strip(execFileSync("curl", ["-sSL", "-m", "60", u], { encoding: "utf8" })));
+    writeFileSync(txt, parts.join("\n"));
     console.log(`fetched ${id}`);
   } catch (e) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);

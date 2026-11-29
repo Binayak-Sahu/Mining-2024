@@ -701,5 +701,93 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Reg. 144(3)(b), Gazette p. 239"
       }
     ]
+  },
+  "u7-l7": {
+    "nptel-fluid-machinery": [
+      {
+        "excerpt": "the liquid starts boiling and the pockets of vapour are formed",
+        "location": "Lecture 31, Cavitation"
+      },
+      {
+        "excerpt": "create vapour locks to the flow",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "should always be more than the vapour pressure of the liquid",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "Cavitation is likely to occur at the inlet to the pump",
+        "location": "Lecture 36, Cavitation in centrifugal pumps"
+      },
+      {
+        "excerpt": "the vertical height above which the pump is situated from the supply reservoir",
+        "location": "Lecture 36"
+      },
+      {
+        "excerpt": "plus the velocity head and frictional losses in the suction pipe",
+        "location": "Lecture 36"
+      },
+      {
+        "excerpt": "Strainers and non-return valves are commonly fitted to intake pipes",
+        "location": "Lecture 36"
+      },
+      {
+        "excerpt": "above the head corresponding to vapor pressure",
+        "location": "Lecture 36, eq. 36.2"
+      },
+      {
+        "excerpt": "set the pump below the liquid level at the sump",
+        "location": "Lecture 36"
+      },
+      {
+        "excerpt": "critical cavitation parameter are defined accordingly",
+        "location": "Lecture 36 (and Lecture 31)"
+      },
+      {
+        "excerpt": "The energy required at the shaft exceeds",
+        "location": "Lecture 34, efficiencies"
+      },
+      {
+        "excerpt": "proportional to the square of the flow rate",
+        "location": "Lecture 37, Matching pump and system"
+      },
+      {
+        "excerpt": "total opposing head of the pumping system",
+        "location": "Lecture 37"
+      },
+      {
+        "excerpt": "which may or may not lie at the design point",
+        "location": "Lecture 37"
+      },
+      {
+        "excerpt": "Pumps are combined in series to obtain an increase in head",
+        "location": "Lecture 38, Pumps in series and parallel"
+      },
+      {
+        "excerpt": "in parallel for an increase in flow rate",
+        "location": "Lecture 38"
+      },
+      {
+        "excerpt": "For multistage pumps, the specific speed refers to a single stage.",
+        "location": "Lecture 38"
+      }
+    ],
+    "nptel-pump-npsh": [
+      {
+        "excerpt": "Boiling or cavitations may damage the pump.",
+        "location": "Lecture 25, NPSH"
+      }
+    ],
+    "nptel-vapour-pressure": [
+      {
+        "excerpt": "the vapour pressure increases with the increase in temperature",
+        "location": "Lecture 2, Vapour pressure"
+      },
+      {
+        "excerpt": "the total pressure impressed on its surface, the liquid starts boiling",
+        "location": "Lecture 2"
+      }
+    ]
   }
 };

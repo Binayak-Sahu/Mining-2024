@@ -6,6 +6,7 @@ import { U7L3_FLOW } from "../flows/u7-l3";
 import { U7L4_FLOW } from "../flows/u7-l4";
 import { U7L5_FLOW } from "../flows/u7-l5";
 import { U7L6_FLOW } from "../flows/u7-l6";
+import { U7L7_FLOW } from "../flows/u7-l7";
 
 export const U7: Unit = {
   id: "u7",
@@ -785,6 +786,12 @@ export const U7: Unit = {
             ],
             tags: ["pumping", "NPSH", "drainage"],
           },
+          flow: U7L7_FLOW,
+          flowSummary: [
+            "Water boils at the pump inlet if its pressure falls to the vapour pressure; height above the sump, suction losses and warm water all eat the margin.",
+            "Keep suction height small, even below sump level; a bigger motor does not stop cavitation.",
+            "Pumps in series add head, and a pump runs where its curve meets the pipe system's curve.",
+          ],
         },
         {
           kind: "sim",
