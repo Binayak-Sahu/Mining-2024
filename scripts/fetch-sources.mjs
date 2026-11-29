@@ -14,6 +14,8 @@ const PRIVATE = {
   "esterhuizen-2008": "https://stacks.cdc.gov/view/cdc/226984/cdc_226984_DS1.pdf",
   "mark-pillar-sota": "https://stacks.cdc.gov/view/cdc/9421/cdc_9421_DS1.pdf",
   "reddy-wang-1992": "https://stacks.cdc.gov/view/cdc/215224/cdc_215224_DS1.pdf",
+  "cashdollar-1996": "https://stacks.cdc.gov/view/cdc/220562/cdc_220562_DS1.pdf",
+  "sapko-2006": "https://stacks.cdc.gov/view/cdc/226673/cdc_226673_DS1.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");

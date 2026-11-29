@@ -5,6 +5,7 @@ import { U7L2_FLOW } from "../flows/u7-l2";
 import { U7L3_FLOW } from "../flows/u7-l3";
 import { U7L4_FLOW } from "../flows/u7-l4";
 import { U7L5_FLOW } from "../flows/u7-l5";
+import { U7L6_FLOW } from "../flows/u7-l6";
 
 export const U7: Unit = {
   id: "u7",
@@ -680,6 +681,12 @@ export const U7: Unit = {
             formulas: [{ expr: "Ms = Mc·(I − a) / (1 − I)", meaning: "Stone dust needed to reach incombustible fraction I", vars: "a = existing incombustible fraction of coal dust" }],
             tags: ["coal dust", "stone dust", "explosion"],
           },
+          flow: U7L6_FLOW,
+          flowSummary: [
+            "A firedamp ignition's pressure wave lifts settled coal dust, most readily from roof, ribs and structures, and the following flame ignites the cloud.",
+            "Stone dust is a heat sink, but only once the blast throws it into the air with the coal dust.",
+            "Finer and higher-volatile coal dust needs more stone dust, and humid air alone does not make dust safe.",
+          ],
         },
         {
           kind: "sim",

@@ -571,5 +571,135 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Precautions after a fire has broken out, Gazette p. 233"
       }
     ]
+  },
+  "u7-l6": {
+    "niosh-ic9530": [
+      {
+        "excerpt": "Coal dust explosions typically occur when a flammable methane and air mixture is ignited",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "may steepen into a shock wave as it propagates away",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "disperses the dust preferentially from any elevated and",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "the lagging flame front igniting and propagating the explosion",
+        "location": "Background, Fig. 3 caption"
+      },
+      {
+        "excerpt": "These five elements make up the explosion pentagon.",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "Particles less than 75 µm in size are most reactive.",
+        "location": "Background, p. 4"
+      },
+      {
+        "excerpt": "generally finer in",
+        "location": "Background, p. 4–5"
+      },
+      {
+        "excerpt": "but the reverse is not true",
+        "location": "Background, p. 5"
+      },
+      {
+        "excerpt": "reduces the preheating of unburned coal particles ahead of the flame front",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "by its mere presence, is incorrectly thought to prevent the ignition",
+        "location": "Background, p. 4"
+      },
+      {
+        "excerpt": "in a 4:1 ratio (80% rock dust",
+        "location": "Background, p. 4"
+      },
+      {
+        "excerpt": "a weak methane ignition will scour",
+        "location": "Background, p. 6"
+      },
+      {
+        "excerpt": "High humidity and wet entries do not stop a propagating coal dust explosion.",
+        "location": "Background, p. 5"
+      },
+      {
+        "excerpt": "even lifted from standing water by an explosion",
+        "location": "Background, p. 6"
+      },
+      {
+        "excerpt": "Total incombustible content includes the moisture, ash content of the coal",
+        "location": "footnote 6, p. 6"
+      },
+      {
+        "excerpt": "along belt conveyors and at transfer points",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "dust on timbers or other horizontal surfaces may remain dry",
+        "location": "Background, p. 5"
+      }
+    ],
+    "cashdollar-1996": [
+      {
+        "excerpt": "higher volatile coals and finer sized coals are more hazardous",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "more rock dust is required to inert",
+        "location": "Experimental data, rock dust inerting"
+      },
+      {
+        "excerpt": "at least as important as volatility in determining the explosion hazard",
+        "location": "Abstract"
+      }
+    ],
+    "sapko-2006": [
+      {
+        "excerpt": "will prevent coal dust explosions by acting as a heat sink",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "with more rock dust needed to",
+        "location": "Abstract"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "dust on the floor, roof and sides and any support or structure",
+        "location": "Reg. 144(3)(a), Gazette p. 239"
+      },
+      {
+        "excerpt": "in case of coal seam containing more than 30 per cent. of such volatile matter",
+        "location": "Reg. 144(3)(a), Gazette p. 239"
+      },
+      {
+        "excerpt": "before treating with incombustible dust, all coal dust shall be cleaned",
+        "location": "Reg. 144(6)(a), Gazette p. 239"
+      },
+      {
+        "excerpt": "shall be carried out in the direction of the flow of the air",
+        "location": "Reg. 144(6)(c), Gazette p. 240"
+      },
+      {
+        "excerpt": "it does not cake but it is dispersed into the air",
+        "location": "Reg. 144(4)(b), Gazette p. 239"
+      },
+      {
+        "excerpt": "to prevent an ignition or explosion from extending from one part of the mine",
+        "location": "Reg. 146(1), Gazette p. 241"
+      },
+      {
+        "excerpt": "which is not naturally wet throughout or which is not isolated by explosion-proof",
+        "location": "Reg. 144(3), Gazette p. 239"
+      },
+      {
+        "excerpt": "is always combined with not less than 30 per cent. by weight of water",
+        "location": "Reg. 144(3)(b), Gazette p. 239"
+      }
+    ]
   }
 };
