@@ -1084,6 +1084,13 @@ svg[role="img"] {
   display: grid;
   grid-template-columns: repeat(6, minmax(0, 1fr));
 }
+/* The tab bar is phone-only (§5.8; BottomNav's md:hidden). This unlayered rule's display: grid beat the layered
+   md:hidden utility, so the bar also showed on desktop over the footer; restate the breakpoint here. */
+@media (min-width: 768px) {
+  .ds-tabbar {
+    display: none;
+  }
+}
 .ds-tab {
   display: flex;
   flex-direction: column;
