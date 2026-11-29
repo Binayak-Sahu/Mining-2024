@@ -157,8 +157,8 @@ export function UnitMap({ unitId }: { unitId: string }) {
     <div className="page-glow" data-family={familyOf(unit.id)}>
       <div className="max-w-[640px] mx-auto pt-2 pb-8 sm:pb-10">
         <div className="px-6">
-          <Link href="/" className="t-label inline-flex items-center gap-2 min-h-[44px] text-fg-2 hover:text-fg">
-            <ArrowLeft size={20} aria-hidden /> Home
+          <Link href="/" aria-label="Home" className="w-11 h-11 -ml-2 rounded-full inline-flex items-center justify-center text-fg-2 hover:text-fg">
+            <ArrowLeft size={24} aria-hidden />
           </Link>
         </div>
         <div className="mt-2">

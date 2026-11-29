@@ -1794,7 +1794,7 @@ a.press-card:active {
   color: var(--success-tint-text);
 }
 .law-tag-row {
-  padding: 0 0 20px;
+  padding: 12px 0 20px;
 }
 .law-tag-btn {
   display: block;
@@ -1809,6 +1809,13 @@ a.press-card:active {
 .law-tag-btn:focus-visible {
   outline: 3px solid color-mix(in srgb, var(--u-ink) 60%, transparent);
   outline-offset: 3px;
+}
+/* §4: sheet buttons stay 56 px on touch screens. The coarse-pointer rule's `a.btn-3d { min-height: 44px }` otherwise
+   shrinks link buttons (Start / Review / Inspect) in the board node sheets. Scoped here so Home's measured layout is untouched. */
+@media (pointer: coarse) {
+  [data-testid="board-sheet"] a.btn-3d:not(.btn-sm) {
+    min-height: 56px;
+  }
 }
 /* Law Path book cards: one chip per chapter; a finished chapter turns success. */
 .law-ch-chip {

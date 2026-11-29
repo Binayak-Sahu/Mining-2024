@@ -392,7 +392,7 @@ One unit's lessons as a vertical board of pedestals (route `/unit/<id>/board/`).
 ### 5.8b Law Path and law boards (Phase 17B1b, 2026-11-29)
 The law books (Phase 17) on the map, built from §5.3 and §5.8 with no new colours (plan `docs/PHASE17_PLAN.md` §3).
 - **Law tab:** the last course tab of the §5.3 unit scroller, "Law", in the `teal` family, with its own illustration `src/assets/illustrations/law.svg` (an open Gazette with a pick across it; teal + one yellow accent + greys, §5.5 rules; `audit:illus` checks it). It opens the **Law Path** `/law/`. The U10 Path header also carries a ghost pill "Law books" (lucide `Scale`) next to "Board".
-- **Law Path** (`/law/`): the §5.3 header (eyebrow "DGMS 1ST CLASS · PAPER A · LEGISLATION", hero "The law books", 120 px law art), then one §5.3 course card per sourced book, joined by the spine: a 96 px tile with a lucide icon (`Scale` OSH Code, `Pickaxe` CMR, `ScrollText` Rules; a check when the book is done), "N STOPS · M CHAPTERS", the title, a progress bar with "n/N" once started, and one 32 px chapter chip per chapter (`--surface-2`; `success` tint when the chapter is done). The Management book joins as a fourth card in `orange` only once 17D sources a stop.
+- **Law Path** (`/law/`): a 44 px back-arrow icon button to Home (no text link, §8; the unit Path uses the same since 17B1b), the §5.3 header (eyebrow "DGMS 1ST CLASS · PAPER A · LEGISLATION", hero "The law books", 120 px law art), then one §5.3 course card per sourced book, joined by the spine: a 96 px tile with a lucide icon (`Scale` OSH Code, `Pickaxe` CMR, `ScrollText` Rules; a check when the book is done), "N STOPS · M CHAPTERS", the title, a progress bar with "n/N" once started, and one 32 px chapter chip per chapter (`--surface-2`; `success` tint when the chapter is done). The Management book joins as a fourth card in `orange` only once 17D sources a stop.
 - **Law board** (`/law/<book>/`): the §5.8 board unchanged (top bar with the law art, zigzag, pedestals, node states, scroll-to-current, bottom glow), with:
   - **levels = chapters** (OSH Chapter XI: one level per Part). Header eyebrow "CHAPTER V" (or "CHAPTER XI · PART IV", or the book's own label such as "MINES"); title = the chapter or part name as written in the book;
   - **unlocking:** each chapter's first stop is open; inside a chapter, in book order; free roam opens all; Inspector Mode as §5.8;
@@ -466,6 +466,7 @@ export const stageSlide    = { type: "spring", stiffness: 300, damping: 32, mass
 export const feedbackSheet = { type: "spring", stiffness: 400, damping: 36, mass: 0.9 } as const; // verdict sheet, popovers
 export const fadeQuick     = { duration: 0.16, ease: "easeOut" } as const;                         // reduced-motion fallback
 export const glyphLoop     = { duration: 1.2, repeat: Infinity, repeatDelay: 4, ease: "easeInOut" } as const; // law-board stop glyphs (§5.8b)
+export const stampDelay    = { pedestal: 0.25, seal: 0.35 } as const;                                // law-board done stamp (§5.8b), seconds
 ```
 
 - **Screen change:** the outgoing screen moves x 0 → −24 and fades out. The incoming one moves x 24 → 0 and fades in, with `stageSlide`.

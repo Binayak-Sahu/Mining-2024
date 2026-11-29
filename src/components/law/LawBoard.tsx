@@ -16,7 +16,7 @@ import { usePrefs } from "@/lib/prefs";
 import { useHydrated } from "@/lib/useHydrated";
 import { lessonMinutes } from "@/lib/levels";
 import { todayKey } from "@/lib/date";
-import { fadeQuick, feedbackSheet, stageSlide, tactilePress } from "@/lib/motion";
+import { fadeQuick, feedbackSheet, stageSlide, stampDelay, tactilePress } from "@/lib/motion";
 import { nbh } from "@/lib/typo";
 import { StreakPill, XpPill } from "@/components/shell/TopBar";
 import { Pedestal, type PedestalState } from "@/components/pages/Pedestal";
@@ -73,7 +73,7 @@ function Node({ node, fresh, onOpen, nodeRef }: { node: BoardNode; fresh: boolea
           className="board-ped"
           initial={fresh ? (reduce ? { opacity: 0 } : { scale: 0.9 }) : false}
           animate={reduce ? { opacity: 1 } : { scale: 1 }}
-          transition={reduce ? fadeQuick : { ...tactilePress, delay: 0.25 }}
+          transition={reduce ? fadeQuick : { ...tactilePress, delay: stampDelay.pedestal }}
         >
           <Pedestal state={pedestalOf(state)} mark={!isStop ? "warmup" : stamped ? "none" : undefined} />
           {stamped && (
@@ -83,7 +83,7 @@ function Node({ node, fresh, onOpen, nodeRef }: { node: BoardNode; fresh: boolea
               data-fresh={fresh || undefined}
               initial={fresh ? (reduce ? { opacity: 0 } : { y: -28, scale: 1.4, opacity: 0 }) : false}
               animate={{ y: 0, scale: 1, opacity: 1 }}
-              transition={reduce ? fadeQuick : { ...tactilePress, delay: 0.35 }}
+              transition={reduce ? fadeQuick : { ...tactilePress, delay: stampDelay.seal }}
             >
               <Stamp size={28} strokeWidth={2.6} />
             </motion.span>

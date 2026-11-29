@@ -8,3 +8,5 @@ export const feedbackSheet = { type: "spring", stiffness: 400, damping: 36, mass
 export const fadeQuick = { duration: 0.16, ease: "easeOut" } as const; // reduced-motion fallback
 /** Law-board stop glyphs (Phase 17B1b, DESIGN.md §5.8b): one 1.2 s run, then a 4 s rest, forever. Off under reduced motion. */
 export const glyphLoop = { duration: 1.2, repeat: Infinity, repeatDelay: 4, ease: "easeInOut" } as const;
+/** Law-board done stamp (§5.8b): the pedestal presses, then the seal lands, after the page settles. Seconds. */
+export const stampDelay = { pedestal: 0.25, seal: 0.35 } as const;
