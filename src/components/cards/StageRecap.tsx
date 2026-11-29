@@ -34,7 +34,7 @@ export function StageRecap({ stage }: { stage: Stage }) {
             if (f.kind === "predict" || f.kind === "check" || f.kind === "situation")
               return (
                 <P key={k}>
-                  <b>{f.kind === "situation" ? `As ${f.role}: ` : ""}</b>
+                  <b>{f.kind === "situation" ? (f.law?.role ? `${f.law.role}: ` : `As ${f.role}: `) : ""}</b>
                   {f.kind === "situation" ? f.scene : f.q} <span className="text-emerald-800 font-semibold">→ {f.options[f.answer]}</span>
                 </P>
               );

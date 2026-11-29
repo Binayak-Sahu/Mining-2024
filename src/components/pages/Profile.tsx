@@ -11,6 +11,7 @@ import { addDays, todayKey } from "@/lib/date";
 import { allLessons, allCodex } from "@/content";
 import { usePrefs, type ThemePref } from "@/lib/prefs";
 import { SyncCard } from "./SyncCard";
+import { useLaw } from "@/lib/lawStore";
 import * as Dialog from "@radix-ui/react-dialog";
 import { toast } from "sonner";
 import { setInspector } from "@/lib/inspector";
@@ -167,7 +168,7 @@ export function Profile() {
             <Dialog.Overlay className="fixed inset-0 z-50 bg-black/45 data-[state=open]:animate-[fadein_160ms_ease-out]" />
             <Dialog.Content className="fixed z-50 left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[min(92vw,420px)] ds-pop p-6 space-y-4 focus:outline-none">
               <Dialog.Title className="t-heading text-fg">Erase all progress?</Dialog.Title>
-              <Dialog.Description className="t-secondary">XP, streaks, completed lessons, Field Codex unlocks, exam history and the review queue on this device will be deleted. Export your progress first if you want a backup.</Dialog.Description>
+              <Dialog.Description className="t-secondary">XP, streaks, completed lessons, Field Codex unlocks, exam history, law book progress and the review queue on this device will be deleted. Export your progress first if you want a backup.</Dialog.Description>
               <div className="flex gap-3 pt-1">
                 <Dialog.Close asChild>
                   <button type="button" className="btn-3d tone-ghost flex-1">
@@ -178,6 +179,7 @@ export function Profile() {
                   type="button"
                   onClick={() => {
                     s.resetAll();
+                    useLaw.getState().resetAll();
                     setConfirm(false);
                     toast("Progress erased");
                   }}

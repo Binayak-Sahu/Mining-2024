@@ -12,6 +12,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { citeKeys, lawArrange, lawItems, type LawBook, type LawText } from "../../src/lib/law";
+import { lawFlow } from "../../src/lib/lawFlow";
 
 const ROOT = path.resolve(__dirname, "../..");
 const LAW = path.join(ROOT, "src/content/law");
@@ -274,6 +275,41 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
       ...rw.map((r) => `| \`${r.stopId}\` | ${r.slot === "sit" ? "situation" : `check ${Number(r.slot.slice(1)) + 1}`} | ${"ABC"[r.i]} | ${r.from.replace(/\|/g, "/")} | ${r.to.replace(/\|/g, "/")} |`),
       ``,
     ].join("\n");
+    // 17B1a: the run-time law flow (lawFlow) for every sourced stop: screen count, cite on every screen, wording and
+    // answers unchanged by the display order, one SRS key per multiple-choice screen.
+    for (const st of book.stops) {
+      if (!st.sourced) continue;
+      checks++;
+      const lf = lawFlow(book, st);
+      const fl = lf.stage.flow ?? [];
+      const w = `${at} ${st.id} flow`;
+      const pieces = st.cards.reduce((n, c) => n + c.pieces.length, 0);
+      if (fl.length !== 1 + pieces + st.qs.length) fail(`${w}: ${fl.length} screens, expected ${1 + pieces + st.qs.length}`);
+      if (lf.keys.length !== fl.length) fail(`${w}: keys/screens mismatch`);
+      const items = [st.sit, ...st.qs];
+      let mcI = 0;
+      const shown: string[] = [];
+      fl.forEach((f, k) => {
+        const meta = "law" in f ? f.law : undefined;
+        if (!meta?.cite.trim()) fail(`${w} screen ${k + 1}: no cite`);
+        if (f.kind === "explain") {
+          if (!f.text.trim()) fail(`${w} screen ${k + 1}: empty`);
+          shown.push(f.text);
+          if (lf.keys[k] !== null) fail(`${w} screen ${k + 1}: explain has an SRS key`);
+        } else if (f.kind === "situation" || f.kind === "check") {
+          const it = items[mcI++];
+          const sameSet = f.options.length === it.o.length && [...f.options].sort().join("\u0000") === [...it.o].sort().join("\u0000");
+          if (!sameSet) fail(`${w} screen ${k + 1}: options changed`);
+          if (f.options[f.answer] !== it.o[it.a]) fail(`${w} screen ${k + 1}: answer moved off the correct option`);
+          if (f.why[f.answer] !== it.w) fail(`${w} screen ${k + 1}: explanation changed`);
+          const want = mcI === 1 ? `law:${st.id}@sit` : `law:${st.id}@q${mcI - 2}`;
+          if (lf.keys[k] !== want) fail(`${w} screen ${k + 1}: SRS key ${lf.keys[k]} ≠ ${want}`);
+        } else fail(`${w} screen ${k + 1}: unexpected kind ${f.kind}`);
+      });
+      const norm = (t: string) => t.replace(/\s+/g, " ").trim();
+      if (norm(shown.join(" ")) !== norm(st.cards.map((c) => c.p).join(" "))) fail(`${w}: shown card text differs from the cards`);
+    }
+
     const docPath = path.join(DOCS, `${id}.md`);
     if (!fs.existsSync(docPath) || fs.readFileSync(docPath, "utf8") !== md) fs.writeFileSync(docPath, md);
     lines.push(

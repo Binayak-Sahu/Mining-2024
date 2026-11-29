@@ -7,11 +7,16 @@ import { motion, AnimatePresence } from "framer-motion";
 import { tactilePress, stageSlide } from "@/lib/motion";
 import { sfx } from "@/lib/sfx";
 import { allLessons, getLesson } from "@/content";
-import { useStrata } from "@/lib/store";
+import { useStrata, type SrsItem } from "@/lib/store";
 import { useHydrated } from "@/lib/useHydrated";
 import { todayKey } from "@/lib/date";
 import { StageRenderer } from "@/components/cards/StageRenderer";
 import type { Stage } from "@/lib/types";
+import { useLaw, bookOfStop } from "@/lib/lawStore";
+import { loadLawBook } from "@/lib/lawLoad";
+import { lawFlow } from "@/lib/lawFlow";
+import type { LawBookId } from "@/lib/law";
+import { LawProvider } from "@/components/law/LawContext";
 
 interface Item {
   key: string;
@@ -22,6 +27,8 @@ interface Item {
   concept: string;
   /** ConceptFlow screen to review on its own (per-screen SRS items). */
   screen?: number;
+  /** Law SRS item (Phase 17): its book; results go to the law store. */
+  law?: { book: LawBookId; title: string };
 }
 
 /** First check screen of a flow — where legacy whole-stage SRS entries for a flow theory stage now point. */
@@ -34,16 +41,43 @@ function firstCheck(st: Stage): number | undefined {
 const WARMUP_SIZE = 5;
 const REVIEW_KINDS = new Set(["predict", "swipe", "equation", "numeric", "crisis"]);
 
-function buildQueue(): Item[] {
-  const s = useStrata.getState();
-  const today = todayKey();
-  const due = Object.values(s.srs)
+/** Due items in both stores (main progress and law), oldest first, most-missed first. Read only. */
+function dueItems(today: string) {
+  const tag = (law: boolean) => (i: SrsItem) => ({ ...i, law });
+  return [...Object.values(useStrata.getState().srs).map(tag(false)), ...Object.values(useLaw.getState().srs).map(tag(true))]
     .filter((i) => i.due <= today)
     .sort((a, b) => a.due.localeCompare(b.due) || b.misses - a.misses);
+}
+
+/** A law SRS item replays its check screen from `lawFlow(stop)`. Null if the book or stop is gone. */
+async function lawItem(d: SrsItem): Promise<Item | null> {
+  const id = bookOfStop(d.lessonId);
+  if (!id) return null;
+  try {
+    const book = await loadLawBook(id);
+    const stop = book.stops.find((x) => x.id === d.lessonId && x.sourced);
+    if (!stop) return null;
+    const f = lawFlow(book, stop);
+    const screen = f.keys.indexOf(d.key);
+    if (screen < 0) return null;
+    return { key: d.key, lessonId: d.lessonId, stageIndex: 0, stage: f.stage, srs: true, concept: d.concept, screen, law: { book: id, title: stop.t } };
+  } catch {
+    return null;
+  }
+}
+
+async function buildQueue(): Promise<Item[]> {
+  const s = useStrata.getState();
+  const today = todayKey();
   const items: Item[] = [];
-  for (const d of due) {
-    const st = getLesson(d.lessonId)?.stages[d.stageIndex];
-    if (st) items.push({ key: d.key, lessonId: d.lessonId, stageIndex: d.stageIndex, stage: st, srs: true, concept: d.concept, screen: d.screen ?? firstCheck(st) });
+  for (const d of dueItems(today)) {
+    if (d.law) {
+      const it = await lawItem(d);
+      if (it) items.push(it);
+    } else {
+      const st = getLesson(d.lessonId)?.stages[d.stageIndex];
+      if (st) items.push({ key: d.key, lessonId: d.lessonId, stageIndex: d.stageIndex, stage: st, srs: true, concept: d.concept, screen: d.screen ?? firstCheck(st) });
+    }
     if (items.length >= WARMUP_SIZE) break;
   }
   if (items.length < WARMUP_SIZE) {
@@ -71,10 +105,14 @@ export function Warmup() {
   const [i, setI] = useState(0);
   const [missed, setMissed] = useState(false);
   const [score, setScore] = useState(0);
-  const srsCount = useStrata((s) => Object.keys(s.srs).length);
+  const srsCount = useStrata((s) => Object.keys(s.srs).length) + useLaw((s) => Object.keys(s.srs).length);
+  const [busy, setBusy] = useState(false);
 
-  const start = () => {
-    setQueue(buildQueue());
+  const start = async () => {
+    setBusy(true);
+    const q = await buildQueue();
+    setBusy(false);
+    setQueue(q);
     setI(0);
     setScore(0);
     setMissed(false);
@@ -93,7 +131,7 @@ export function Warmup() {
   const onDone = useCallback(() => {
     if (!cur || !queue) return;
     const s = useStrata.getState();
-    if (cur.srs) s.reviewResult(cur.key, !missed);
+    if (cur.srs) (cur.law ? useLaw.getState() : s).reviewResult(cur.key, !missed);
     if (!missed) setScore((n) => n + 1);
     s.addXp(missed ? 4 : 10);
     if (i + 1 >= queue.length) {
@@ -105,13 +143,13 @@ export function Warmup() {
     window.scrollTo({ top: 0, behavior: "smooth" });
   }, [cur, queue, missed, i]);
 
-  const lessonsDone = useMemo(() => (hydrated ? Object.keys(useStrata.getState().lessons).length : 0), [hydrated]);
+  const lessonsDone = useMemo(() => (hydrated ? Object.keys(useStrata.getState().lessons).length + Object.keys(useLaw.getState().stops).length : 0), [hydrated]);
 
   if (!hydrated) return null;
 
   if (!queue) {
     const today = todayKey();
-    const due = Object.values(useStrata.getState().srs).filter((x) => x.due <= today).length;
+    const due = dueItems(today).length;
     return (
       <div className="max-w-xl mx-auto px-5 py-8">
         <div className="card p-5 sm:p-6 space-y-5 text-center">
@@ -140,8 +178,8 @@ export function Warmup() {
           {due === 0 && lessonsDone === 0 ? (
             <p className="t-secondary text-left">Nothing to review yet. Complete a lesson first — missed concepts and completed stages feed this queue.</p>
           ) : (
-            <button type="button" onClick={start} className="btn-3d tone-tech w-full">
-              Start warmup
+            <button type="button" onClick={start} disabled={busy} className="btn-3d tone-tech w-full">
+              {busy ? "Preparing…" : "Start warmup"}
             </button>
           )}
           <Link href="/" className="inline-flex items-center gap-2 min-h-[44px] t-label text-fg-2 hover:text-fg" style={{ fontWeight: 700 }}>
@@ -195,11 +233,17 @@ export function Warmup() {
       </div>
       <div className="t-label text-fg-2 mb-4 truncate">
         {cur.srs ? "Spaced repetition · " : "Review · "}
-        {getLesson(cur.lessonId)?.title}
+        {cur.law ? cur.law.title : getLesson(cur.lessonId)?.title}
       </div>
       <AnimatePresence mode="wait" initial={false}>
         <motion.div key={`${cur.key}-${i}`} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={stageSlide}>
-          <StageRenderer stage={cur.stage} onMistake={onMistake} onDone={onDone} seed={`${cur.lessonId}#${cur.stageIndex}`} screen={cur.screen} />
+          {cur.law ? (
+            <LawProvider book={cur.law.book}>
+              <StageRenderer stage={cur.stage} onMistake={onMistake} onDone={onDone} seed={`${cur.lessonId}#${cur.stageIndex}`} screen={cur.screen} />
+            </LawProvider>
+          ) : (
+            <StageRenderer stage={cur.stage} onMistake={onMistake} onDone={onDone} seed={`${cur.lessonId}#${cur.stageIndex}`} screen={cur.screen} />
+          )}
         </motion.div>
       </AnimatePresence>
     </div>

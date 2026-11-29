@@ -156,11 +156,14 @@ export function XpPill() {
 /** The §5.8 unit board draws its own bar (back arrow, stat pills, unit illustration). */
 export const isBoardPath = (path: string) => /^\/unit\/[^/]+\/board(\/|$)/.test(path);
 
+/** A lesson or a law stop (Phase 17): the player draws its own top bar and has no tab bar. */
+export const isPlayerPath = (path: string) => path.startsWith("/lesson") || /^\/law\/[^/]+\/[^/]+/.test(path);
+
 export function TopBar() {
   const hydrated = useHydrated();
   const path = usePathname();
   const xp = useStrata((s) => s.xp);
-  if (path.startsWith("/lesson") || isBoardPath(path)) return null;
+  if (isPlayerPath(path) || isBoardPath(path)) return null;
   const { rank, index } = rankFor(hydrated ? xp : 0);
 
   return (
@@ -196,7 +199,7 @@ export function TopBar() {
 /** Thumb-zone tab bar for phones (DESIGN.md §5.8): solid --bg, one active style, 12 px labels. */
 export function BottomNav() {
   const path = usePathname();
-  if (path.startsWith("/lesson")) return null;
+  if (isPlayerPath(path)) return null;
   return (
     <>
       <div className="md:hidden h-[calc(64px+env(safe-area-inset-bottom))]" aria-hidden />

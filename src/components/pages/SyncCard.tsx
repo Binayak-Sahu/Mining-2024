@@ -1,14 +1,32 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Download, Upload, Smartphone } from "lucide-react";
+import { Download, Upload, Smartphone, Scale } from "lucide-react";
+import { toast } from "sonner";
 import { downloadProgress } from "@/lib/sync";
 import { restoreFromFile } from "@/lib/restore";
+import { downloadLaw, importLaw } from "@/lib/lawSync";
 
 /** Export / import progress JSON so XP, streaks, Codex unlocks and SRS move between PC and phone. */
 export function SyncCard() {
   const fileRef = useRef<HTMLInputElement>(null);
+  const lawRef = useRef<HTMLInputElement>(null);
   const [mode, setMode] = useState<"merge" | "replace">("merge");
+
+  // Law progress is a separate file (owner Q8); the main export (schema 2) is unchanged.
+  const onLawFile = async (f: File | undefined) => {
+    if (!f) return;
+    try {
+      const text = await f.text();
+      if (mode === "replace" && !window.confirm("Replace ALL law progress on this device with the imported file?")) return;
+      const r = importLaw(text, mode);
+      toast.success(`Law progress imported (${mode}): ${r.stops} stops done.`);
+    } catch (e) {
+      toast.error((e as Error).message);
+    } finally {
+      if (lawRef.current) lawRef.current.value = "";
+    }
+  };
 
   const onFile = async (f: File | undefined) => {
     await restoreFromFile(f, mode);
@@ -31,6 +49,19 @@ export function SyncCard() {
           <Upload size={18} aria-hidden /> Import progress (JSON)
         </button>
         <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" aria-label="Progress file" onChange={(e) => onFile(e.target.files?.[0])} />
+      </div>
+      <div className="t-eyebrow flex items-center gap-2 pt-2">
+        <Scale size={16} aria-hidden /> Law books
+      </div>
+      <p className="t-secondary">Law book progress is saved in its own file. Export and import it the same way.</p>
+      <div className="grid sm:grid-cols-2 gap-3">
+        <button type="button" onClick={downloadLaw} className="btn-3d tone-ghost">
+          <Download size={18} aria-hidden /> Export law progress
+        </button>
+        <button type="button" onClick={() => lawRef.current?.click()} className="btn-3d tone-ghost">
+          <Upload size={18} aria-hidden /> Import law progress
+        </button>
+        <input ref={lawRef} type="file" accept="application/json,.json" className="hidden" aria-label="Law progress file" onChange={(e) => onLawFile(e.target.files?.[0])} />
       </div>
       <div className="flex flex-wrap gap-x-6 t-label text-fg">
         <label className="flex items-center gap-2 min-h-[44px]">

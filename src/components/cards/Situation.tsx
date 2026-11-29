@@ -25,7 +25,7 @@ export const ROLE_META: Record<SituationRole, { Icon: LucideIcon }> = {
  * the scene, and someone's claim in a speech bubble. Compact so the options stay above the fold.
  * Motion is transform-only (presets from src/lib/motion.ts), so the global MotionConfig (reducedMotion="user") turns it off.
  */
-export function SituationHeader({ role, scene, claim, claimBy, visual }: { role: SituationRole; scene: string; claim?: string; claimBy?: string; visual?: ReactNode }) {
+export function SituationHeader({ role, roleText, scene, claim, claimBy, visual }: { role: SituationRole; /** Law flows: the role as written ("You are the banksman"). */ roleText?: string; scene: string; claim?: string; claimBy?: string; visual?: ReactNode }) {
   const m = ROLE_META[role];
   return (
     <div className="space-y-6">
@@ -34,7 +34,7 @@ export function SituationHeader({ role, scene, claim, claimBy, visual }: { role:
           <motion.span className="inline-flex w-8 h-8 rounded-full items-center justify-center bg-surface text-fg border-2 border-line" initial={{ scale: 0.5 }} animate={{ scale: 1 }} transition={tactilePress}>
             <m.Icon size={16} strokeWidth={2.4} aria-hidden />
           </motion.span>
-          You are the {role}
+          {roleText ?? `You are the ${role}`}
         </span>
       </div>
       {visual}
@@ -46,7 +46,7 @@ export function SituationHeader({ role, scene, claim, claimBy, visual }: { role:
           <p className="relative flow-body text-fg">“{nb(claim)}”</p>
         </motion.div>
       )}
-      <p className="flow-q text-fg">What do you do?</p>
+      {!roleText && <p className="flow-q text-fg">What do you do?</p>}
     </div>
   );
 }

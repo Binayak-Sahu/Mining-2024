@@ -28,11 +28,13 @@ export function familyOf(id: string | undefined | null): Family {
 
 /** The family a route belongs to: /unit/u4/ and /lesson/u4-l2/ (any base path). Everything else is the default blue. */
 export function familyOfPath(path: string): Family {
+  // Law books (Phase 17): the U10 family (plan §3).
+  if (/\/law(\/|$)/.test(path)) return "teal";
   const m = /\/(?:unit|lesson)\/(u\d+(?:-[\w-]+)?)\/?/.exec(path);
   return familyOf(m?.[1]);
 }
 
 /** Inline script that sets <html data-family> before first paint, so a static page never flashes the wrong hue. */
-export const FAMILY_BOOT = `(function(){try{var m=/\\/(?:unit|lesson)\\/u(\\d+)/.exec(location.pathname);var f=${JSON.stringify(
+export const FAMILY_BOOT = `(function(){try{if(/\\/law(\\/|$)/.test(location.pathname)){document.documentElement.setAttribute("data-family","teal");return}var m=/\\/(?:unit|lesson)\\/u(\\d+)/.exec(location.pathname);var f=${JSON.stringify(
   Object.fromEntries(Object.entries(UNIT_FAMILY).map(([k, v]) => [k.slice(1), v])),
 )};document.documentElement.setAttribute("data-family",(m&&f[m[1]])||"blue")}catch(e){}})();`;

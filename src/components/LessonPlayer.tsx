@@ -25,6 +25,26 @@ import { fadeQuick, feedbackSheet, stageSlide, tactilePress } from "@/lib/motion
 import { useNotes } from "@/lib/notes";
 import { useWhere } from "@/lib/reports";
 import { STAGE_META } from "./cards/ui";
+import { useLaw } from "@/lib/lawStore";
+import type { Lesson } from "@/lib/types";
+
+/**
+ * Law mode (Phase 17B1a): the player runs a law stop. The lesson is built by `lawFlow()`; progress, attempts and misses
+ * go to the law store (`strata-law-v1`), never to `strata-progress-v1`, except XP through the existing `addXp`
+ * (owner Q6). Law flows have no hearts (owner Q7). Sandbox rules are the same as for lessons.
+ */
+export interface LawRun {
+  lesson: Lesson;
+  /** SRS key per flow screen (null for explain screens). */
+  keys: (string | null)[];
+  /** Multiple-choice screens in the stop (for accuracy). */
+  mc: number;
+  /** Whether the stop is open through real progress (or free roam). */
+  open: (done: Record<string, unknown>, freeRoam: boolean) => boolean;
+  backHref: string;
+  backLabel: string;
+  next: { href: string; title: string } | null;
+}
 
 /** XP-burst dots: the §2.2 faces. */
 const CONFETTI = ["#3B5BF6", "#15803D", "#F5B417", "#DC2626"];
@@ -46,10 +66,10 @@ function celebrate(big: boolean) {
   frame();
 }
 
-export function LessonPlayer({ lessonId }: { lessonId: string }) {
+export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun }) {
   const hydrated = useHydrated();
-  const lesson = getLesson(lessonId);
-  const unit = lesson ? getUnit(lesson.unitId) : undefined;
+  const lesson = law ? law.lesson : getLesson(lessonId);
+  const unit = lesson && !law ? getUnit(lesson.unitId) : undefined;
 
   const [attempt, setAttempt] = useState(0);
   const [index, setIndex] = useState(0);
@@ -94,9 +114,12 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
   // Jumper was used — is a sandbox: nothing is written to the progress store.
   const master = usePrefs((p) => p.masterUnlock);
   const doneMap = useStrata((st) => st.lessons);
+  const lawDone = useLaw((st) => st.stops);
   const freeRoam = useStrata((st) => st.freeRoam);
-  const [genuine] = useState(() => (lesson ? genuinelyOpen(UNITS, lesson.id, useStrata.getState().lessons, useStrata.getState().freeRoam) : false));
-  const genuineNow = hydrated && lesson ? genuinelyOpen(UNITS, lesson.id, doneMap, freeRoam) : genuine;
+  const isOpen = (lessons: Record<string, unknown>, stops: Record<string, unknown>, fr: boolean) =>
+    !lesson ? false : law ? law.open(stops, fr) : genuinelyOpen(UNITS, lesson.id, lessons as typeof doneMap, fr);
+  const [genuine] = useState(() => isOpen(useStrata.getState().lessons, useLaw.getState().stops, useStrata.getState().freeRoam));
+  const genuineNow = hydrated && lesson ? isOpen(doneMap, lawDone, freeRoam) : genuine;
   const sandbox = hydrated && ((master && !genuineNow) || jumped);
   const sandboxRef = useRef(sandbox);
   sandboxRef.current = sandbox;
@@ -106,14 +129,16 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
   const recordAttempt = useCallback(() => {
     if (!lesson || sandboxRef.current || started.current === attempt) return;
     started.current = attempt;
-    useStrata.getState().startAttempt(lesson.id);
-  }, [lesson, attempt]);
+    if (law) useLaw.getState().startAttempt(lesson.id);
+    else useStrata.getState().startAttempt(lesson.id);
+  }, [lesson, attempt, law]);
 
   const failed = hearts <= 0;
 
   const onMistake = useCallback(
     (concept: string, opts?: { heart?: boolean; screen?: number }) => {
-      const keepHeart = opts?.heart === false;
+      // Law flows never cost a heart (owner Q7).
+      const keepHeart = opts?.heart === false || !!law;
       if (!lesson) return;
       // QA flag (localStorage "strata-qa" = "1") keeps one heart so automated walkthroughs can traverse a whole lesson.
       let qa = false;
@@ -128,11 +153,16 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
       if (!keepHeart) sfx.heart();
       if (sandboxRef.current) return;
       recordAttempt();
+      if (law) {
+        const key = opts?.screen !== undefined ? law.keys[opts.screen] : null;
+        if (key) useLaw.getState().recordMiss(lesson.id, key, concept);
+        return;
+      }
       const s = useStrata.getState();
       if (!keepHeart) s.loseHeart();
       s.recordMiss(lesson.id, index, concept, opts?.screen);
     },
-    [lesson, index, recordAttempt],
+    [lesson, index, recordAttempt, law],
   );
 
   /** Theory-first: skip a collapsed Bonus maths stage (no XP); finishing the lesson never requires it. */
@@ -168,7 +198,7 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
     if (!sb) s.addXp(gained);
     let total = xp + gained;
     let filed = false;
-    if (stage.kind === "theory") {
+    if (stage.kind === "theory" && !law) {
       if (!sb && !s.codex[stage.codex.id]) {
         setUnlocked((u) => [...u, stage.codex.title]);
         toast.success(`Field Codex: “${stage.codex.title}” unlocked`, { icon: <BookMarked size={16} /> });
@@ -192,7 +222,8 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
       const bonus = lesson.boss ? BOSS_BONUS : LESSON_BONUS;
       if (!sb) {
         s.addXp(bonus);
-        s.completeLesson(lesson.id, hearts, total + bonus);
+        if (law) useLaw.getState().completeStop(lesson.id, total + bonus);
+        else s.completeLesson(lesson.id, hearts, total + bonus);
       }
       total += bonus;
       setFinished(true);
@@ -202,7 +233,7 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
     }
     window.scrollTo({ top: 0, behavior: "smooth" });
     setXp(total);
-  }, [lesson, index, cardMistakes, xp, hearts, failed, recordAttempt]);
+  }, [lesson, index, cardMistakes, xp, hearts, failed, recordAttempt, law]);
 
 
   useEffect(() => {
@@ -255,7 +286,7 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
     window.scrollTo({ top: 0 });
   };
 
-  if (!lesson || !unit) {
+  if (!lesson || (!unit && !law)) {
     return (
       <div className="max-w-xl mx-auto p-6 text-center">
         <p className="text-slate-600">Lesson not found.</p>
@@ -279,8 +310,8 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
   };
 
   if (finished) {
-    const nxt = nextLesson(unit, lesson);
-    const stagesN = lesson.stages.length;
+    const nxt = unit ? nextLesson(unit, lesson) : null;
+    const stagesN = law ? law.mc : lesson.stages.length;
     const acc = Math.max(0, Math.round(((stagesN - Math.min(stagesN, mistakesTotal)) / stagesN) * 100));
     const boss = !!lesson.boss;
     return (
@@ -294,7 +325,7 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
             </span>
           </motion.div>
           <motion.h1 initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ ...fadeQuick, delay: 0.3 }} className="mt-8 t-display text-fg">
-            {boss ? "Boss Exam cleared!" : "Lesson mastered!"}
+            {boss ? "Boss Exam cleared!" : law ? "Stop complete!" : "Lesson mastered!"}
           </motion.h1>
           <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ ...fadeQuick, delay: 0.4 }} className="t-secondary mt-3">
             {lesson.title}
@@ -304,7 +335,9 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
             {[
               { k: "Total XP", v: `+${xp}`, c: "text-fg", Icon: Zap },
               { k: "Accuracy", v: `${acc}%`, c: "text-fg", Icon: Trophy },
-              { k: "Hearts", v: `${hearts}/${HEARTS_PER_LESSON}`, c: "text-danger-tint-text", Icon: Heart },
+              law
+                ? { k: "Checks", v: `${law.mc}`, c: "text-fg", Icon: Check }
+                : { k: "Hearts", v: `${hearts}/${HEARTS_PER_LESSON}`, c: "text-danger-tint-text", Icon: Heart },
             ].map((t, i) => (
               <motion.div key={t.k} initial={reduce ? { opacity: 0 } : { opacity: 0, y: 12 }} animate={{ opacity: 1, y: 0 }} transition={reduce ? fadeQuick : { ...tactilePress, delay: 0.5 + i * 0.08 }} className="card px-2 py-3">
                 <div className="t-label text-fg-2">{t.k}</div>
@@ -334,10 +367,20 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
         </div>
         <div className="sticky bottom-0 bg-canvas">
           <div className="max-w-[640px] mx-auto px-4 pt-3 pb-[calc(16px+env(safe-area-inset-bottom))] flex gap-3">
-            <Link href={`/unit/${unit.id}`} className="btn-3d tone-ghost flex-1 !px-4">
-              <MapIcon size={18} aria-hidden /> Unit map
+            <Link href={law ? law.backHref : `/unit/${unit?.id}`} className="btn-3d tone-ghost flex-1 !px-4">
+              <MapIcon size={18} aria-hidden /> {law ? law.backLabel : "Unit map"}
             </Link>
-            {nxt ? (
+            {law ? (
+              law.next ? (
+                <Link href={law.next.href} className="btn-3d tone-safe flex-[1.4] min-w-0 !px-4">
+                  <span className="truncate">Next stop</span> <ArrowRight size={18} className="shrink-0" aria-hidden />
+                </Link>
+              ) : (
+                <Link href="/" className="btn-3d tone-safe flex-[1.4] !px-4">
+                  Expedition <ArrowRight size={18} aria-hidden />
+                </Link>
+              )
+            ) : nxt ? (
               <Link href={`/lesson/${nxt.id}`} className="btn-3d tone-safe flex-[1.4] min-w-0 !px-4">
                 <span className="truncate">{nxt.boss ? "Boss Exam" : "Next lesson"}</span> <ArrowRight size={18} className="shrink-0" aria-hidden />
               </Link>
@@ -358,10 +401,10 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
     <div className="min-h-[100dvh]">
       <div ref={headRef} data-sticky-head className="sticky top-0 z-20 bg-canvas pt-[env(safe-area-inset-top)]">
         <div className="max-w-[640px] mx-auto px-5 sm:px-6 h-14 flex items-center gap-2">
-          <ExitLesson href={`/unit/${unit.id}`} />
+          <ExitLesson href={law ? law.backHref : `/unit/${unit?.id}`} />
           <LessonProgress titles={lesson.stages.map((s) => s.title)} index={index} sub={sub} onRecap={setRecap} />
           <MoreMenu inspector={hydrated && master} onInspector={() => setInspectorOpen(true)} />
-          <HeartsPill n={hearts} />
+          {!law && <HeartsPill n={hearts} />}
         </div>
         {sandbox && <InspectorStrip />}
       </div>
@@ -440,7 +483,7 @@ export function LessonPlayer({ lessonId }: { lessonId: string }) {
                 </div>
               </div>
               <div className="flex gap-3">
-                <Link href={`/unit/${unit.id}`} className="btn-3d tone-ghost flex-1">
+                <Link href={law ? law.backHref : `/unit/${unit?.id}`} className="btn-3d tone-ghost flex-1">
                   Exit
                 </Link>
                 <button type="button" onClick={retry} className="btn-3d tone-ink flex-1">

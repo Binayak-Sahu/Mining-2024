@@ -2,8 +2,8 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
-import { BookMarked, Lightbulb } from "lucide-react";
-import type { FlowScreen, FlowVisual, TheoryStage, Vals } from "@/lib/types";
+import { BookMarked, Check, Lightbulb, Scale } from "lucide-react";
+import type { FlowScreen, FlowVisual, LawScreenMeta, TheoryStage, Vals } from "@/lib/types";
 import { getSim } from "@/content";
 import { useLessonSources } from "@/lib/lessonSources";
 import { fadeQuick, stageSlide } from "@/lib/motion";
@@ -14,6 +14,7 @@ import { useWhere } from "@/lib/reports";
 import { useNotes, stageOf } from "@/lib/notes";
 import { ChevronLeft } from "lucide-react";
 import { SituationHeader } from "./Situation";
+import { CiteChip, NumbersStrip, useLawCtx } from "@/components/law/LawContext";
 import { nb } from "./ui";
 import { CardFrame, OptionKey, PrimaryButton, VerdictBar, optionClass, type CardProps } from "./ui";
 
@@ -35,6 +36,8 @@ function Visual({ stage, v }: { stage: TheoryStage; v?: FlowVisual }) {
   );
   return <SimCanvas def={def} values={values} still focus={pins.map((h) => [h.x, h.y] as [number, number])} overlay={pins.length ? overlay : undefined} />;
 }
+
+const lawOf = (f: FlowScreen): LawScreenMeta | undefined => ("law" in f ? f.law : undefined);
 
 type Phase = { pick: number | null; tried: number[]; verdict: "none" | "wrong" | "right"; revealed: boolean; met: boolean };
 const FRESH: Phase = { pick: null, tried: [], verdict: "none", revealed: false, met: false };
@@ -105,9 +108,12 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   const stageIndex = stageOf(seed);
 
   const raw: FlowScreen | null = i < screens.length ? screens[i] : null;
+  // Law mode (Phase 17): a LawProvider above supplies the book and the Read-the-law sheet.
+  const lawCtx = useLawCtx();
   // Balanced deterministic option order (answer and reasons follow their option); key `${lesson}#${stage}@${screen}`.
+  // Law screens arrive already in their display order (`lawArrange`), so they are not shuffled again.
   const s: FlowScreen | null = useMemo(() => {
-    if (!raw || (raw.kind !== "predict" && raw.kind !== "check" && raw.kind !== "situation")) return raw;
+    if (!raw || (raw.kind !== "predict" && raw.kind !== "check" && raw.kind !== "situation") || lawOf(raw)) return raw;
     const sh = shuffleItem(`${seed ?? stage.title}@${i}`, raw.options, raw.answer, raw.why);
     return { ...raw, options: sh.options, why: sh.why as string[], answer: sh.answer };
   }, [raw, stage.title, seed, i]);
@@ -145,6 +151,8 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     }
   };
 
+  const firstLaw = screens.map(lawOf).find(Boolean);
+
   let body: React.ReactNode = null;
   let footer: React.ReactNode = null;
   let label = "";
@@ -162,9 +170,19 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
             </motion.li>
           ))}
         </ul>
+        {lawCtx && firstLaw && (
+          <button type="button" onClick={() => lawCtx.open(firstLaw.cite, firstLaw.secs)} className="tile-3d w-full flex items-center gap-3 px-4 min-h-[56px] text-left">
+            <Scale size={20} className="text-action-tint-text shrink-0" aria-hidden />
+            <span className="flex-1 t-label text-fg">Read the law: {firstLaw.cite}</span>
+          </button>
+        )}
       </div>
     );
-    footer = (
+    footer = lawCtx ? (
+      <PrimaryButton onClick={onDone}>
+        <Check size={18} /> Finish stop
+      </PrimaryButton>
+    ) : (
       <PrimaryButton onClick={onDone}>
         <BookMarked size={18} /> File to Codex
       </PrimaryButton>
@@ -176,9 +194,12 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
       <div className="space-y-8">
         {s.kind === "predict" && s.visual && <Visual stage={stage} v={s.visual} />}
         {s.kind === "situation" ? (
-          <SituationHeader role={s.role} scene={s.scene} claim={s.claim} claimBy={s.claimBy} visual={s.visual ? <Visual stage={stage} v={s.visual} /> : undefined} />
+          <SituationHeader role={s.role} roleText={s.law?.role} scene={s.scene} claim={s.claim} claimBy={s.claimBy} visual={s.visual ? <Visual stage={stage} v={s.visual} /> : undefined} />
         ) : (
-          <p className="flow-q text-fg">{nb(s.q)}</p>
+          <>
+            {s.kind === "check" && s.law?.role && <p className="t-label text-fg-2 -mb-4">{s.law.role}</p>}
+            <p className="flow-q text-fg">{nb(s.q)}</p>
+          </>
         )}
         <div className="grid gap-3" role="radiogroup">
           {s.options.map((o, k) => {
@@ -223,7 +244,15 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     body = (
       <div className="space-y-8">
         {s.visual && <Visual stage={stage} v={s.visual} />}
+        {s.law?.heading && <h2 className="t-heading text-fg -mb-4">{s.law.heading}</h2>}
         <p className="flow-body text-fg">{nb(s.text)}</p>
+        {s.law?.nums && <NumbersStrip nums={s.law.nums} />}
+        {s.law?.example && (
+          <div className="rounded-[20px] bg-surface-2 p-5">
+            <div className="t-label !font-bold text-fg-2 mb-1">Example</div>
+            <p className="flow-body text-fg">{nb(s.law.example)}</p>
+          </div>
+        )}
       </div>
     );
     footer = <PrimaryButton onClick={next}>Continue</PrimaryButton>;
@@ -333,6 +362,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
                 </>
               )}
             </span>
+            {s && lawOf(s) && <CiteChip meta={lawOf(s) as LawScreenMeta} />}
           </div>
           {body}
         </motion.div>

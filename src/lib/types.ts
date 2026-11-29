@@ -133,12 +133,29 @@ export interface FlowVisual {
   focus?: number[];
 }
 
-/** One screen of a concept flow. Every screen cites reference ids from src/content/references.ts. */
+/**
+ * Law flows only (Phase 17, built at run time by `lawFlow()` from `src/content/law/`): the cite shown on the screen, and
+ * on explain screens the card's heading, numbers strip and example. When present, the options are already in their
+ * deterministic display order (`lawArrange`), so ConceptFlow does not shuffle them again. Text is copied, never reworded.
+ */
+export interface LawScreenMeta {
+  /** Cite chip text, as written (e.g. "reg 39(2)(c)" or "s. 6"). */
+  cite: string;
+  /** Section keys to show in the Read-the-law sheet; when absent they are parsed from `cite`. */
+  secs?: string[];
+  heading?: string;
+  nums?: [string, string][];
+  example?: string;
+  /** The role as written ("You are the banksman"), shown in place of the fixed role badge text (owner Q4). */
+  role?: string;
+}
+
+/** One screen of a concept flow. Every screen cites reference ids from src/content/references.ts (law flows: `law.cite`). */
 export type FlowScreen =
   | { kind: "predict"; q: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[] }
-  | { kind: "explain"; text: string; visual?: FlowVisual; src: string[] }
+  | { kind: "explain"; text: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta }
   | { kind: "reveal"; prompt: string; hotspot: Hotspot; visual?: FlowVisual; src: string[] }
-  | { kind: "check"; q: string; options: string[]; answer: number; why: string[]; hint?: string; concept: string; src: string[] }
+  | { kind: "check"; q: string; options: string[]; answer: number; why: string[]; hint?: string; concept: string; src: string[]; law?: LawScreenMeta }
   | { kind: "misconception"; claim: string; truth: string; visual?: { sim: string; params?: Vals }; src: string[] }
   /** `couple` maps every change to a constrained state (e.g. O₂ tied to CH₄ along the air-dilution line). */
   | { kind: "nudge"; sim: string; start?: Vals; ask: string; goal: (p: Vals, o: Vals) => boolean; couple?: (p: Vals) => Vals; after: string; src: string[] }
@@ -146,7 +163,7 @@ export type FlowScreen =
    * Role-based situation: you are someone on the job, a scene (≤ 40 words, framing may be invented) and
    * optionally someone's claim (often the wrong belief). The fact that decides the answer must be sourced.
    */
-  | { kind: "situation"; role: SituationRole; scene: string; claim?: string; claimBy?: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[] };
+  | { kind: "situation"; role: SituationRole; scene: string; claim?: string; claimBy?: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta };
 
 export type SituationRole = "Manager" | "Overman" | "Sirdar" | "Shotfirer" | "Ventilation Officer" | "Surveyor" | "Safety Officer" | "DGMS Inspector" | "Exam candidate";
 

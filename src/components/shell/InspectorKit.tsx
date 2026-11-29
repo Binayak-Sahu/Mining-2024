@@ -8,6 +8,7 @@ import { toast } from "sonner";
 import { usePrefs } from "@/lib/prefs";
 import { BUILD, useReportUi, useReports, useWhere } from "@/lib/reports";
 import { useHydrated } from "@/lib/useHydrated";
+import { isPlayerPath } from "./TopBar";
 
 /** Rolling frames-per-second readout (Inspector Mode toggle). */
 function FpsMeter() {
@@ -46,7 +47,7 @@ export function InspectorKit() {
   const setOpen = useReportUi((u) => u.setOpen);
   const note = useRef<HTMLTextAreaElement>(null);
   if (!hydrated || !on) return null;
-  const inLesson = path.startsWith("/lesson");
+  const inLesson = isPlayerPath(path);
   const save = () => {
     const w = useWhere.getState();
     useReports.getState().add({
