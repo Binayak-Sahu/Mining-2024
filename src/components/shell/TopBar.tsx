@@ -153,8 +153,8 @@ export function XpPill() {
   );
 }
 
-/** The §5.8 unit board draws its own bar (back arrow, stat pills, unit illustration). */
-export const isBoardPath = (path: string) => /^\/unit\/[^/]+\/board(\/|$)/.test(path);
+/** The §5.8 unit board and the law boards (`/law/<book>/`, Phase 17B1b) draw their own bar (back arrow, stat pills, art). */
+export const isBoardPath = (path: string) => /^\/unit\/[^/]+\/board(\/|$)/.test(path) || /^\/law\/[^/]+\/?$/.test(path);
 
 /** A lesson or a law stop (Phase 17): the player draws its own top bar and has no tab bar. */
 export const isPlayerPath = (path: string) => path.startsWith("/lesson") || /^\/law\/[^/]+\/[^/]+/.test(path);

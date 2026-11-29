@@ -268,3 +268,526 @@ export const LAW_STOP_IDS: Record<(typeof LAW_BOOK_ORDER)[number], string[]> = {
     "mg-light-heat-sanitation"
   ]
 };
+// Per book, for the Law Path cards (17B1b): title, short name and its sourced stops grouped by chapter in book order.
+export interface LawBookMeta { title: string; short: string; chapters: { ch: string; name: string; stops: string[] }[] }
+export const LAW_BOOK_META: Record<(typeof LAW_BOOK_ORDER)[number], LawBookMeta> = {
+  "osh": {
+    "title": "OSH Code, 2020",
+    "short": "OSH Code",
+    "chapters": [
+      {
+        "ch": "I",
+        "name": "Preliminary",
+        "stops": [
+          "osh-what-this-code-is",
+          "osh-which-government-is-in-charge",
+          "osh-establishment-factory-manufacturing",
+          "osh-the-people-the-code-talks-about",
+          "osh-words-about-hazards-and-time",
+          "osh-words-for-mines",
+          "osh-other-words-the-code-defines"
+        ]
+      },
+      {
+        "ch": "II",
+        "name": "Registration",
+        "stops": [
+          "osh-registration-and-notice-of-operations"
+        ]
+      },
+      {
+        "ch": "III",
+        "name": "Duties of employer and employees",
+        "stops": [
+          "osh-what-every-employer-owes",
+          "osh-owner-agent-and-manager-of-a-mine",
+          "osh-designers-makers-importers-suppliers",
+          "osh-architects-and-project-engineers",
+          "osh-accidents-dangerous-occurrences-diseases",
+          "osh-workers-duties-and-rights"
+        ]
+      },
+      {
+        "ch": "IV",
+        "name": "Occupational safety and health",
+        "stops": [
+          "osh-national-and-state-advisory-boards",
+          "osh-standards-research-surveys-statistics",
+          "osh-safety-committees-and-safety-officers"
+        ]
+      },
+      {
+        "ch": "V",
+        "name": "Health, safety and working conditions",
+        "stops": [
+          "osh-health-and-working-conditions"
+        ]
+      },
+      {
+        "ch": "VI",
+        "name": "Welfare provisions",
+        "stops": [
+          "osh-welfare-facilities-and-headcount"
+        ]
+      },
+      {
+        "ch": "VII",
+        "name": "Hours of work and annual leave",
+        "stops": [
+          "osh-daily-hours-weekly-holiday-overtime",
+          "osh-night-shifts-relays-and-the-12-hour-gap",
+          "osh-journalists-and-sales-staff",
+          "osh-annual-leave-with-wages"
+        ]
+      },
+      {
+        "ch": "VIII",
+        "name": "Registers, records and returns",
+        "stops": [
+          "osh-registers-notices-wage-slips-returns"
+        ]
+      },
+      {
+        "ch": "IX",
+        "name": "Inspector-cum-Facilitators",
+        "stops": [
+          "osh-who-the-inspectors-are",
+          "osh-powers-of-inspection",
+          "osh-special-powers-prohibition-orders",
+          "osh-secrecy-facilities-surveys-medical-officers"
+        ]
+      },
+      {
+        "ch": "X",
+        "name": "Special provision for women",
+        "stops": [
+          "osh-women-at-work"
+        ]
+      },
+      {
+        "ch": "XI",
+        "name": "Contract labour, migrants and special sectors",
+        "stops": [
+          "osh-when-the-contract-labour-rules-apply",
+          "osh-the-contractors-licence",
+          "osh-the-principal-employers-backstop",
+          "osh-core-work-and-emergencies",
+          "osh-workers-from-another-state",
+          "osh-film-tv-and-web-sets",
+          "osh-one-mine-one-manager",
+          "osh-when-the-code-steps-back",
+          "osh-emergencies-and-exemptions",
+          "osh-under-18-training-and-rescue",
+          "osh-beedi-and-cigar-premises",
+          "osh-building-sites",
+          "osh-setting-up-a-factory",
+          "osh-hazardous-processes",
+          "osh-inquiries-limits-and-the-right-to-warn",
+          "osh-life-on-a-tea-estate",
+          "osh-pesticides-on-the-estate"
+        ]
+      },
+      {
+        "ch": "XII",
+        "name": "Offences and penalties",
+        "stops": [
+          "osh-general-penalty-and-obstruction",
+          "osh-records-and-false-documents",
+          "osh-secrecy-and-hazardous-duties",
+          "osh-accident-and-order-penalties",
+          "osh-prosecuting-mine-management",
+          "osh-chance-to-comply-and-limits",
+          "osh-penalty-enquiry-and-compounding"
+        ]
+      },
+      {
+        "ch": "XIV",
+        "name": "Miscellaneous",
+        "stops": [
+          "osh-age-burden-and-licences",
+          "osh-inquiries-and-surveys",
+          "osh-confidentiality-and-good-faith",
+          "osh-exemptions-by-government",
+          "osh-rule-and-regulation-making",
+          "osh-what-mine-regulations-cover",
+          "osh-mine-bye-laws"
+        ]
+      },
+      {
+        "ch": "Sch",
+        "name": "The Schedules",
+        "stops": [
+          "osh-first-schedule",
+          "osh-second-schedule",
+          "osh-third-schedule"
+        ]
+      }
+    ]
+  },
+  "cmr": {
+    "title": "Coal Mines Regulations, 2017",
+    "short": "CMR 2017",
+    "chapters": [
+      {
+        "ch": "I",
+        "name": "Preliminary",
+        "stops": [
+          "cmr-scope-and-status",
+          "cmr-workings-and-places",
+          "cmr-gassy-and-fiery-seams",
+          "cmr-opencast-and-machine-words",
+          "cmr-who-is-who"
+        ]
+      },
+      {
+        "ch": "II",
+        "name": "Returns, notices and records",
+        "stops": [
+          "cmr-opening-returns-closing",
+          "cmr-ownership-and-appointments",
+          "cmr-accidents-and-occurrences"
+        ]
+      },
+      {
+        "ch": "III",
+        "name": "Examinations and certificates of competency and fitness",
+        "stops": [
+          "cmr-board-of-mining-examination",
+          "cmr-certificates-and-eligibility",
+          "cmr-experience-attempts-fees",
+          "cmr-exchange-duplicate-custody",
+          "cmr-suspension-and-fitness"
+        ]
+      },
+      {
+        "ch": "IV",
+        "name": "Inspectors and mine officials",
+        "stops": [
+          "cmr-who-inspects-who-manages",
+          "cmr-acting-manager-and-handover",
+          "cmr-safety-and-ventilation-officers",
+          "cmr-assistant-managers",
+          "cmr-engineers-overmen-surveyors",
+          "cmr-competent-persons-general"
+        ]
+      },
+      {
+        "ch": "V",
+        "name": "Duties of management, contractors, makers, officials",
+        "stops": [
+          "cmr-owners-duties",
+          "cmr-suppliers-contractors-workers",
+          "cmr-managers-duties",
+          "cmr-safety-asst-vent-duties",
+          "cmr-overman-and-sirdar",
+          "cmr-specialist-roles",
+          "cmr-winding-and-shaft-signals",
+          "cmr-haulage-hemm-magazine"
+        ]
+      },
+      {
+        "ch": "VI",
+        "name": "Plans and sections",
+        "stops": [
+          "cmr-rules-for-every-plan",
+          "cmr-the-statutory-plans",
+          "cmr-abandonment-plans-and-checks"
+        ]
+      },
+      {
+        "ch": "VII",
+        "name": "Means of access and egress",
+        "stops": [
+          "cmr-two-outlets",
+          "cmr-shafts-fences-weekly-check"
+        ]
+      },
+      {
+        "ch": "VIII",
+        "name": "Winding in shafts",
+        "stops": [
+          "cmr-winding-engineman-new-installations",
+          "cmr-building-the-winder",
+          "cmr-shaft-signals-and-fittings",
+          "cmr-man-winding",
+          "cmr-winding-in-sinking-shafts",
+          "cmr-winding-ropes-and-capping",
+          "cmr-suspension-gear-and-recapping-trips",
+          "cmr-examining-winding-equipment",
+          "cmr-gates-bypasses-and-shaft-work"
+        ]
+      },
+      {
+        "ch": "IX",
+        "name": "Haulage",
+        "stops": [
+          "cmr-haulage-roads-and-runaways",
+          "cmr-haulage-signals-and-manholes",
+          "cmr-travelling-roadways",
+          "cmr-tubs-and-their-movement",
+          "cmr-haulage-ropes-and-conveyors",
+          "cmr-haulage-checks-and-locomotives",
+          "cmr-wagons-haul-roads-and-gates"
+        ]
+      },
+      {
+        "ch": "X",
+        "name": "Mine working",
+        "stops": [
+          "cmr-safety-management-plan",
+          "cmr-opencast-benches",
+          "cmr-reclamation-and-dumps",
+          "cmr-transport-rules-and-codes",
+          "cmr-pillar-and-gallery-sizes",
+          "cmr-depillaring",
+          "cmr-roof-collapse-and-the-inspectors-register",
+          "cmr-multi-seam-railways-closure",
+          "cmr-mine-boundaries",
+          "cmr-strata-control-and-support-plan",
+          "cmr-setting-supports",
+          "cmr-withdrawal-canopies-steep",
+          "cmr-fencing-dangerous-places",
+          "cmr-sirdars-examination",
+          "cmr-avoidance-of-danger",
+          "cmr-working-at-height-and-general-precautions"
+        ]
+      },
+      {
+        "ch": "XI",
+        "name": "Fire, dust, gas and water",
+        "stops": [
+          "cmr-classifying-gassy-seams",
+          "cmr-fire-precautions-on-surface",
+          "cmr-fire-precautions-underground",
+          "cmr-spontaneous-heating",
+          "cmr-when-fire-breaks-out",
+          "cmr-firefighting-equipment",
+          "cmr-fires-nearby-and-stoppings",
+          "cmr-respirable-dust-limits",
+          "cmr-keeping-dust-down",
+          "cmr-coal-dust-treatment",
+          "cmr-dust-sampling-and-barriers",
+          "cmr-gas-eruption-and-recovery",
+          "cmr-danger-from-surface-water",
+          "cmr-underground-inundation",
+          "cmr-flooding-and-water-dams"
+        ]
+      },
+      {
+        "ch": "XII",
+        "name": "Ventilation",
+        "stops": [
+          "cmr-standard-of-ventilation",
+          "cmr-main-fan-and-boosters",
+          "cmr-fan-stoppages-and-measurements",
+          "cmr-splits-doors-and-stoppings",
+          "cmr-air-velocity-and-auxiliary-fans",
+          "cmr-ventilation-fire-and-obstructions",
+          "cmr-when-gas-is-found",
+          "cmr-measuring-firedamp",
+          "cmr-gassy-mine-precautions",
+          "cmr-contraband-and-relighting"
+        ]
+      },
+      {
+        "ch": "XIII",
+        "name": "Lighting and safety lamps",
+        "stops": [
+          "cmr-whitewash-and-general-lighting",
+          "cmr-electric-lighting-and-personal-lamps",
+          "cmr-safety-lamp-care"
+        ]
+      },
+      {
+        "ch": "XIV",
+        "name": "Explosives and shotfiring",
+        "stops": [
+          "cmr-explosives-supply-and-magazine",
+          "cmr-carrying-explosives",
+          "cmr-shot-firers-and-tools",
+          "cmr-drilling-charging-stemming",
+          "cmr-electric-shot-firing",
+          "cmr-shelter-and-danger-zone",
+          "cmr-permitted-explosives-and-gas",
+          "cmr-after-firing-and-misfires",
+          "cmr-end-of-shift-and-explosive-rules"
+        ]
+      },
+      {
+        "ch": "XV",
+        "name": "Machinery, plant and equipment",
+        "stops": [
+          "cmr-approved-machinery-and-codes",
+          "cmr-pressure-guards-and-engine-rooms",
+          "cmr-running-and-examining-machinery",
+          "cmr-face-equipment",
+          "cmr-cranes-and-lifting-gear",
+          "cmr-hemm-and-operators"
+        ]
+      },
+      {
+        "ch": "XVI",
+        "name": "Extraction of methane",
+        "stops": [
+          "cmr-methane-exploration",
+          "cmr-methane-extraction-notices",
+          "cmr-methane-drilling",
+          "cmr-methane-pipelines-and-ventilation"
+        ]
+      },
+      {
+        "ch": "XVII",
+        "name": "Miscellaneous",
+        "stops": [
+          "cmr-fences-notices-general-safety",
+          "cmr-personal-protective-equipment",
+          "cmr-officials-reports-manpower",
+          "cmr-who-can-be-a-competent-person",
+          "cmr-place-of-accident",
+          "cmr-emergency-response-plan",
+          "cmr-appeals-and-final-provisions"
+        ]
+      }
+    ]
+  },
+  "rules": {
+    "title": "OSH (Central) Rules, 2026 · mines parts",
+    "short": "Central Rules",
+    "chapters": [
+      {
+        "ch": "I",
+        "name": "Preliminary",
+        "stops": [
+          "rules-what-these-rules-are"
+        ]
+      },
+      {
+        "ch": "II",
+        "name": "Registration and notices",
+        "stops": [
+          "rules-registration",
+          "rules-mine-notices-and-appointment-letters"
+        ]
+      },
+      {
+        "ch": "III",
+        "name": "Duties of employer and employee",
+        "stops": [
+          "rules-accident-notices",
+          "rules-dangerous-occurrences",
+          "rules-disease-and-worker-reports"
+        ]
+      },
+      {
+        "ch": "IV",
+        "name": "Safety committees and safety officers",
+        "stops": [
+          "rules-safety-committee-in-mines",
+          "rules-safety-officers-in-mines"
+        ]
+      },
+      {
+        "ch": "V",
+        "name": "Health, safety and working conditions",
+        "stops": [
+          "rules-mine-hygiene-and-climate",
+          "rules-water-space-and-light",
+          "rules-latrines-and-waste"
+        ]
+      },
+      {
+        "ch": "VI",
+        "name": "Welfare",
+        "stops": [
+          "rules-washing-bathing-lockers",
+          "rules-canteen",
+          "rules-first-aid",
+          "rules-first-aid-stations-in-mines",
+          "rules-ambulance-room-and-shelters",
+          "rules-welfare-officer",
+          "rules-creche-and-mock-drills",
+          "rules-mine-medicals-and-housing"
+        ]
+      },
+      {
+        "ch": "VII",
+        "name": "Hours of work",
+        "stops": [
+          "rules-hours-holidays-overtime"
+        ]
+      },
+      {
+        "ch": "VIII",
+        "name": "Registers, records and returns",
+        "stops": [
+          "rules-registers-and-returns"
+        ]
+      },
+      {
+        "ch": "IX",
+        "name": "Inspectors and medical officers",
+        "stops": [
+          "rules-inspector-samples-and-notices",
+          "rules-medical-officer"
+        ]
+      },
+      {
+        "ch": "X",
+        "name": "Employment of women",
+        "stops": [
+          "rules-women-at-night"
+        ]
+      },
+      {
+        "ch": "Mines",
+        "name": "Part IV Mines: managers, scope and medical examinations",
+        "stops": [
+          "rules-manager-qualifications",
+          "rules-mines-outside-the-code",
+          "rules-medical-exams-notices",
+          "rules-medical-certificates",
+          "rules-medical-appeals-and-unfitness",
+          "rules-exempt-from-hours"
+        ]
+      },
+      {
+        "ch": "Rescue",
+        "name": "Part IV Mines: rescue",
+        "stops": [
+          "rules-rescue-stations-and-rooms",
+          "rules-rescue-staff-qualifications",
+          "rules-rescue-equipment-and-duties",
+          "rules-rescue-readiness-at-the-mine",
+          "rules-becoming-rescue-trained",
+          "rules-managing-an-emergency",
+          "rules-fresh-air-base-and-the-team",
+          "rules-rescue-costs-and-relaxation"
+        ]
+      },
+      {
+        "ch": "Training",
+        "name": "Part IV Mines: vocational training",
+        "stops": [
+          "rules-training-scheme",
+          "rules-special-training",
+          "rules-training-centre-and-staff",
+          "rules-trainers-certificates-closure"
+        ]
+      },
+      {
+        "ch": "XII",
+        "name": "Offences, inquiries and compounding",
+        "stops": [
+          "rules-penalty-enquiry",
+          "rules-accident-inquiry",
+          "rules-compounding-offences"
+        ]
+      }
+    ]
+  },
+  "mgmt": {
+    "title": "Mine Management & General Safety",
+    "short": "Management",
+    "chapters": []
+  }
+};

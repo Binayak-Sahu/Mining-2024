@@ -2,7 +2,7 @@
 
 import Link from "next/link";
 import { useEffect, useRef } from "react";
-import { ArrowLeft, BookOpen, Check, CircleHelp, Crown, Lock, Map as MapIcon } from "lucide-react";
+import { ArrowLeft, BookOpen, Check, CircleHelp, Crown, Lock, Map as MapIcon, Scale } from "lucide-react";
 import { UNITS, getUnit } from "@/content";
 import { useStrata } from "@/lib/store";
 import { bossUnlocked, lessonUnlocked, unitProgress } from "@/lib/progress";
@@ -19,8 +19,11 @@ import { UnitArt } from "./UnitArt";
 
 const NNBSP = " ";
 
-/** §5.3 unit tabs: 140 × 96 course tabs with the 56 px illustration; the selected one scrolls into view (horizontally only). */
-function UnitTabs({ selected }: { selected: string }) {
+/**
+ * §5.3 unit tabs: 140 × 96 course tabs with the 56 px illustration; the selected one scrolls into view (horizontally
+ * only). The last tab, "Law", opens the Law Path (`/law/`, Phase 17B1b, plan §3); `selected="law"` marks it.
+ */
+export function UnitTabs({ selected }: { selected: string }) {
   const box = useRef<HTMLDivElement>(null);
   useEffect(() => {
     const el = box.current;
@@ -52,6 +55,22 @@ function UnitTabs({ selected }: { selected: string }) {
             </Link>
           );
         })}
+        <Link
+          href="/law/"
+          replace={selected !== "law"}
+          scroll={selected === "law" ? undefined : false}
+          data-family="teal"
+          aria-current={selected === "law" ? "page" : undefined}
+          data-on={selected === "law"}
+          className="course-tab"
+          style={{ width: 140, height: 96, paddingBottom: selected === "law" ? 12 : 4 }}
+          data-testid="tab-law"
+        >
+          <UnitArt unitId="law" size={56} />
+          <span className="t-tab" style={{ fontWeight: selected === "law" ? 800 : 600, color: selected === "law" ? "var(--text)" : "var(--text-2)" }}>
+            Law
+          </span>
+        </Link>
       </div>
     </nav>
   );
@@ -138,8 +157,8 @@ export function UnitMap({ unitId }: { unitId: string }) {
     <div className="page-glow" data-family={familyOf(unit.id)}>
       <div className="max-w-[640px] mx-auto pt-2 pb-8 sm:pb-10">
         <div className="px-6">
-          <Link href="/" className="t-label inline-flex items-center gap-2 min-h-[44px] text-fg-2 hover:text-fg">
-            <ArrowLeft size={20} aria-hidden /> Home
+          <Link href="/" aria-label="Home" className="w-11 h-11 -ml-2 rounded-full inline-flex items-center justify-center text-fg-2 hover:text-fg">
+            <ArrowLeft size={24} aria-hidden />
           </Link>
         </div>
         <div className="mt-2">
@@ -170,9 +189,16 @@ export function UnitMap({ unitId }: { unitId: string }) {
                 {NNBSP}questions
               </span>
             </p>
-            <Link href={`/unit/${unit.id}/board`} className="btn-3d tone-ghost btn-sm px-5 mt-4 inline-flex items-center gap-2" data-testid="path-board">
+            <div className="mt-4 flex flex-wrap gap-3">
+            <Link href={`/unit/${unit.id}/board`} className="btn-3d tone-ghost btn-sm px-5 inline-flex items-center gap-2" data-testid="path-board">
               <MapIcon size={18} aria-hidden /> Board
             </Link>
+            {unit.id === "u10" && (
+              <Link href="/law/" className="btn-3d tone-ghost btn-sm px-5 inline-flex items-center gap-2" data-testid="path-law">
+                <Scale size={18} aria-hidden /> Law books
+              </Link>
+            )}
+            </div>
             {progress > 0 && (
               <div className="mt-3 max-w-[240px]">
                 <ProgressBar f={progress} label={`Unit ${unit.n} progress`} />
