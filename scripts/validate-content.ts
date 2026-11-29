@@ -18,6 +18,7 @@ import { REFS } from "../src/content/references";
 import type { FlowScreen } from "../src/lib/types";
 import { allMcItems, arrange } from "../src/lib/shuffle";
 import { unitCounts, lessonQuestions } from "../src/lib/questions";
+import { runLawChecks } from "./lib/law-checks";
 
 let errors = 0;
 let flows = 0;
@@ -297,6 +298,12 @@ console.log(`concept flows: ${flows}`);
     if (a[i].questions === 0) fail(`${u.id}: unit has 0 answerable screens`);
   });
   console.log(`question counts: ` + UNITS.map((u, i) => `${u.id} ${a[i].lessons}L/${a[i].questions}Q`).join(" · "));
+}
+// ---- Law books (Phase 17): generated data, structure errors, trust warnings ----
+{
+  const law = runLawChecks(fail);
+  checks += law.checks;
+  console.log(law.summary);
 }
 console.log(`${checks} stages checked across ${UNITS.length} units — ${errors} error(s).`);
 process.exit(errors ? 1 : 0);

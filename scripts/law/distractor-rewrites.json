@@ -1,0 +1,1545 @@
+{
+  "_about": "Owner decision Q3 (2026-11-29): wrong options rewritten so the correct option is not the longest in more than 40 % of a book's items. Keys are <stopId>@sit or <stopId>@q<k>; o = option index -> new text; was = the source text it replaces (the extractor fails if the source changes). Never rewrite the question, the correct option or the explanation.",
+  "cmr": {
+    "cmr-abandonment-plans-and-checks@sit": {
+      "o": {
+        "0": "Start depillaring now and correct the plan as the old galleries near the water are exposed."
+      },
+      "was": {
+        "0": "Start depillaring and correct the plan as you go."
+      }
+    },
+    "cmr-approved-machinery-and-codes@q0": {
+      "o": {
+        "2": "An engineer’s certificate of fitness for the engine"
+      },
+      "was": {
+        "2": "The engineer’s certificate"
+      }
+    },
+    "cmr-avoidance-of-danger@q1": {
+      "o": {
+        "0": "Left open but clearly signposted as dangerous ground"
+      },
+      "was": {
+        "0": "Left open but signposted"
+      }
+    },
+    "cmr-building-the-winder@q0": {
+      "o": {
+        "0": "120×"
+      },
+      "was": {
+        "0": "60×"
+      }
+    },
+    "cmr-certificates-and-eligibility@sit": {
+      "o": {
+        "0": "Yes. A medical certificate stays valid for two full years from the date on which it was issued."
+      },
+      "was": {
+        "0": "Yes, medical certificates are valid for two years."
+      }
+    },
+    "cmr-competent-persons-general@sit": {
+      "o": {
+        "2": "Reappoint all of them afresh through the Regional Inspector before any one of them works in the mine again."
+      },
+      "was": {
+        "2": "Reappoint all of them through the Regional Inspector."
+      }
+    },
+    "cmr-contraband-and-relighting@q1": {
+      "o": {
+        "2": "A First Aid Certificate from St John"
+      },
+      "was": {
+        "2": "A First Aid Certificate"
+      }
+    },
+    "cmr-cranes-and-lifting-gear@q1": {
+      "o": {
+        "0": "Fuel level of the engine"
+      },
+      "was": {
+        "0": "Fuel level"
+      }
+    },
+    "cmr-depillaring@q0": {
+      "o": {
+        "0": "The Chief Inspector of Mines"
+      },
+      "was": {
+        "0": "The Chief Inspector"
+      }
+    },
+    "cmr-emergency-response-plan@q0": {
+      "o": {
+        "2": "The Chief Inspector of Mines"
+      },
+      "was": {
+        "2": "The Chief Inspector"
+      }
+    },
+    "cmr-end-of-shift-and-explosive-rules@q0": {
+      "o": {
+        "2": "Hand them over to the next shot-firer at the face, with a note of the quantities"
+      },
+      "was": {
+        "2": "Hand them to the next shot-firer at the face"
+      }
+    },
+    "cmr-end-of-shift-and-explosive-rules@q1": {
+      "o": {
+        "2": "Rubber-soled shoes only, no metal fittings"
+      },
+      "was": {
+        "2": "Rubber-soled shoes only"
+      }
+    },
+    "cmr-engineers-overmen-surveyors@q0": {
+      "o": {
+        "2": "440 V; 1 MVA or above, either one"
+      },
+      "was": {
+        "2": "3.3 kV; 5 MVA or above"
+      }
+    },
+    "cmr-examining-winding-equipment@q1": {
+      "o": {
+        "0": "Three months, at the least"
+      },
+      "was": {
+        "0": "Three months"
+      }
+    },
+    "cmr-experience-attempts-fees@sit": {
+      "o": {
+        "0": "Already, counting the internships done during the degree course."
+      },
+      "was": {
+        "0": "Already, counting internships during the degree."
+      }
+    },
+    "cmr-explosives-supply-and-magazine@q0": {
+      "o": {
+        "0": "Permitted explosives of P5 class"
+      },
+      "was": {
+        "0": "Permitted explosives"
+      }
+    },
+    "cmr-explosives-supply-and-magazine@q1": {
+      "o": {
+        "2": "The magazine in-charge’s consent, entered in the magazine register"
+      },
+      "was": {
+        "2": "The magazine in-charge’s consent"
+      }
+    },
+    "cmr-face-equipment@q0": {
+      "o": {
+        "0": "Continuous miners at the face"
+      },
+      "was": {
+        "0": "Continuous miners"
+      }
+    },
+    "cmr-fencing-dangerous-places@q1": {
+      "o": {
+        "0": "A temporary barricade with a warning board"
+      },
+      "was": {
+        "0": "A temporary barricade"
+      }
+    },
+    "cmr-firefighting-equipment@q1": {
+      "o": {
+        "1": "Soda-acid type"
+      },
+      "was": {
+        "1": "Soda-acid"
+      }
+    },
+    "cmr-gas-eruption-and-recovery@q0": {
+      "o": {
+        "2": "Two persons, one of them an official"
+      },
+      "was": {
+        "2": "Five persons"
+      }
+    },
+    "cmr-gas-eruption-and-recovery@q1": {
+      "o": {
+        "0": "0.75 m deep"
+      },
+      "was": {
+        "0": "1 m deep"
+      }
+    },
+    "cmr-gassy-and-fiery-seams@q0": {
+      "o": {
+        "0": "First, as both limits are met"
+      },
+      "was": {
+        "0": "First"
+      }
+    },
+    "cmr-gassy-and-fiery-seams@sit": {
+      "o": {
+        "0": "First degree, because the percentage in the general body of air stays below 0.1."
+      },
+      "was": {
+        "0": "First degree, because the percentage is below 0.1."
+      }
+    },
+    "cmr-haulage-checks-and-locomotives@q0": {
+      "o": {
+        "0": "8 hours, every shift"
+      },
+      "was": {
+        "0": "8 hours"
+      }
+    },
+    "cmr-haulage-checks-and-locomotives@q1": {
+      "o": {
+        "2": "The safety officer, as part of his duties"
+      },
+      "was": {
+        "2": "The safety officer"
+      }
+    },
+    "cmr-haulage-hemm-magazine@q0": {
+      "o": {
+        "0": "One hour of the start of the shift, in writing"
+      },
+      "was": {
+        "0": "One hour of the start of the shift"
+      }
+    },
+    "cmr-haulage-hemm-magazine@sit": {
+      "o": {
+        "0": "Fresh stock first, to keep the returned boxes sealed for issue later, once the fresh stock runs short."
+      },
+      "was": {
+        "0": "Fresh stock, to keep the returned boxes sealed."
+      }
+    },
+    "cmr-managers-duties@q0": {
+      "o": {
+        "0": "Three"
+      },
+      "was": {
+        "0": "Two"
+      }
+    },
+    "cmr-methane-drilling@q0": {
+      "o": {
+        "2": "Every fifth borehole drilled in the panel"
+      },
+      "was": {
+        "2": "Every fifth borehole"
+      }
+    },
+    "cmr-methane-drilling@q1": {
+      "o": {
+        "2": "No permission at all is needed in a degree I gassy mine"
+      },
+      "was": {
+        "2": "No permission in degree I mines"
+      }
+    },
+    "cmr-methane-exploration@q0": {
+      "o": {
+        "0": "30 days ahead"
+      },
+      "was": {
+        "0": "30 days"
+      }
+    },
+    "cmr-methane-exploration@q1": {
+      "o": {
+        "0": "Left open for ventilation and for later gas drainage"
+      },
+      "was": {
+        "0": "Left open for ventilation"
+      }
+    },
+    "cmr-methane-pipelines-and-ventilation@q1": {
+      "o": {
+        "0": "Monthly, at the least"
+      },
+      "was": {
+        "0": "Monthly"
+      }
+    },
+    "cmr-mine-boundaries@q0": {
+      "o": {
+        "2": "12.5 m"
+      },
+      "was": {
+        "2": "15 m"
+      }
+    },
+    "cmr-opencast-and-machine-words@q0": {
+      "o": {
+        "2": "Only if the hole diameter exceeds 100 mm, whatever the depth"
+      },
+      "was": {
+        "2": "Only if diameter exceeds 100 mm"
+      }
+    },
+    "cmr-opencast-and-machine-words@sit": {
+      "o": {
+        "0": "Both drills are HEMM, and both sets of holes count as deep-hole blasting here."
+      },
+      "was": {
+        "0": "Both drills are HEMM; both hole sets are deep holes."
+      }
+    },
+    "cmr-opening-returns-closing@q0": {
+      "o": {
+        "0": "1 January each year"
+      },
+      "was": {
+        "0": "1 January"
+      }
+    },
+    "cmr-owners-duties@q0": {
+      "o": {
+        "1": "Engineering control of the hazard"
+      },
+      "was": {
+        "1": "Engineering control"
+      }
+    },
+    "cmr-permitted-explosives-and-gas@q1": {
+      "o": {
+        "0": "With the manager’s permission in writing, recorded in a book"
+      },
+      "was": {
+        "0": "With the manager’s permission"
+      }
+    },
+    "cmr-personal-protective-equipment@q1": {
+      "o": {
+        "2": "The contractor who employs the person"
+      },
+      "was": {
+        "2": "The contractor"
+      }
+    },
+    "cmr-place-of-accident@q1": {
+      "o": {
+        "0": "Never; nothing at the place may be moved before the Inspector arrives"
+      },
+      "was": {
+        "0": "Never before the Inspector arrives"
+      }
+    },
+    "cmr-reclamation-and-dumps@q0": {
+      "o": {
+        "0": "42.5°"
+      },
+      "was": {
+        "0": "30°"
+      }
+    },
+    "cmr-reclamation-and-dumps@q1": {
+      "o": {
+        "0": "150 m"
+      },
+      "was": {
+        "0": "45 m"
+      }
+    },
+    "cmr-roof-collapse-and-the-inspectors-register@q0": {
+      "o": {
+        "1": "Seven days, for at least 30 days"
+      },
+      "was": {
+        "1": "Seven days, for 30 days"
+      }
+    },
+    "cmr-roof-collapse-and-the-inspectors-register@q1": {
+      "o": {
+        "2": "One year after the date of the last entry"
+      },
+      "was": {
+        "2": "Five years after the last entry"
+      }
+    },
+    "cmr-rules-for-every-plan@q0": {
+      "o": {
+        "2": "Six months, as with surveys"
+      },
+      "was": {
+        "2": "Six months"
+      }
+    },
+    "cmr-rules-for-every-plan@sit": {
+      "o": {
+        "2": "It only matters if the mine is about to be abandoned, when the plans are sent in to the Inspector."
+      },
+      "was": {
+        "2": "It only matters if the mine is about to be abandoned."
+      }
+    },
+    "cmr-safety-asst-vent-duties@sit": {
+      "o": {
+        "2": "Yes, provided the Regional Inspector gives permission in writing for the extra duties at the mine."
+      },
+      "was": {
+        "2": "Yes, with the Regional Inspector’s permission."
+      }
+    },
+    "cmr-safety-lamp-care@q1": {
+      "o": {
+        "0": "One shift of the day"
+      },
+      "was": {
+        "0": "One shift"
+      }
+    },
+    "cmr-safety-management-plan@q0": {
+      "o": {
+        "0": "PPE first, then minimise, control at source, and eliminate last"
+      },
+      "was": {
+        "0": "PPE, minimise, control, eliminate"
+      }
+    },
+    "cmr-spontaneous-heating@q2": {
+      "o": {
+        "2": "Left unplastered so they can be inspected"
+      },
+      "was": {
+        "2": "Left unplastered for inspection"
+      }
+    },
+    "cmr-suspension-gear-and-recapping-trips@q0": {
+      "o": {
+        "0": "Three"
+      },
+      "was": {
+        "0": "Two"
+      }
+    },
+    "cmr-suspension-gear-and-recapping-trips@sit": {
+      "o": {
+        "0": "Keep winding at reduced speed until the weekend shutdown, then replace the cracked shaft."
+      },
+      "was": {
+        "0": "Keep winding at reduced speed until the weekend."
+      }
+    },
+    "cmr-the-statutory-plans@sit": {
+      "o": {
+        "2": "Only if both seams are being extracted at the same time; otherwise separate plans for each of the two seams are enough."
+      },
+      "was": {
+        "2": "Only if the seams are both being extracted at the same time."
+      }
+    },
+    "cmr-travelling-roadways@q0": {
+      "o": {
+        "2": "Platforms at intervals of 10 m, nothing else"
+      },
+      "was": {
+        "2": "Platforms every 10 m only"
+      }
+    },
+    "cmr-two-outlets@q0": {
+      "o": {
+        "2": "22.5 m"
+      },
+      "was": {
+        "2": "45 m"
+      }
+    },
+    "cmr-ventilation-fire-and-obstructions@q1": {
+      "o": {
+        "2": "The ventilation officer acting on his own"
+      },
+      "was": {
+        "2": "The ventilation officer alone"
+      }
+    },
+    "cmr-when-fire-breaks-out@q1": {
+      "o": {
+        "0": "The safety officer, after a gas test"
+      },
+      "was": {
+        "0": "The safety officer"
+      }
+    },
+    "cmr-whitewash-and-general-lighting@q1": {
+      "o": {
+        "0": "At the shaft bottom and the pit top only, near the cage"
+      },
+      "was": {
+        "0": "At the shaft bottom only"
+      }
+    },
+    "cmr-who-can-be-a-competent-person@q1": {
+      "o": {
+        "2": "A Gas Testing Certificate, nothing more"
+      },
+      "was": {
+        "2": "A Gas Testing Certificate only"
+      }
+    },
+    "cmr-who-is-who@sit": {
+      "o": {
+        "0": "Yes, if he’s qualified and appointed in writing by you."
+      },
+      "was": {
+        "0": "Yes, if he’s qualified and appointed in writing."
+      }
+    },
+    "cmr-winding-in-sinking-shafts@q1": {
+      "o": {
+        "0": "13.5 m"
+      },
+      "was": {
+        "0": "10 m"
+      }
+    },
+    "cmr-withdrawal-canopies-steep@q1": {
+      "o": {
+        "2": "The Chief Inspector, after implementation begins"
+      },
+      "was": {
+        "2": "The Chief Inspector, after implementation"
+      }
+    },
+    "cmr-workings-and-places@q2": {
+      "o": {
+        "0": "The normal water line in the dry season"
+      },
+      "was": {
+        "0": "The normal water line"
+      }
+    }
+  },
+  "osh": {
+    "osh-accidents-dangerous-occurrences-diseases@sit": {
+      "o": {
+        "2": "Neither. Nobody was seriously hurt, and the empty cage hurt no one at all."
+      },
+      "was": {
+        "2": "Neither. Nobody was seriously hurt."
+      }
+    },
+    "osh-age-burden-and-licences@q0": {
+      "o": {
+        "2": "Referred to the Centre for a decision"
+      },
+      "was": {
+        "2": "Referred to the Centre"
+      }
+    },
+    "osh-annual-leave-with-wages@sit": {
+      "o": {
+        "0": "12 days (one day for every 20 days of work done)."
+      },
+      "was": {
+        "0": "12 days (one per 20 days)."
+      }
+    },
+    "osh-beedi-and-cigar-premises@q0": {
+      "o": {
+        "2": "Ten years, then renewable"
+      },
+      "was": {
+        "2": "Ten years"
+      }
+    },
+    "osh-beedi-and-cigar-premises@q1": {
+      "o": {
+        "2": "Within 30 days after the licence expires"
+      },
+      "was": {
+        "2": "Within 30 days after expiry"
+      }
+    },
+    "osh-beedi-and-cigar-premises@sit": {
+      "o": {
+        "0": "Yes. Any renewal application filed before the expiry date keeps the licence alive until the authority decides it, so the workers can carry on as usual meanwhile."
+      },
+      "was": {
+        "0": "Yes. A renewal application keeps the licence alive until it’s decided."
+      }
+    },
+    "osh-daily-hours-weekly-holiday-overtime@sit": {
+      "o": {
+        "0": "Refusing is misconduct; reasonable overtime is part of the job when dispatch is behind."
+      },
+      "was": {
+        "0": "Refusing is misconduct; overtime is part of the job."
+      }
+    },
+    "osh-designers-makers-importers-suppliers@q0": {
+      "o": {
+        "2": "No particular standard, as long as it is CE marked"
+      },
+      "was": {
+        "2": "No standard, if CE marked"
+      }
+    },
+    "osh-emergencies-and-exemptions@sit": {
+      "o": {
+        "2": "Get an Inspector-cum-Facilitator’s written permission before they start, since work beyond the s.25 limits always needs it in advance."
+      },
+      "was": {
+        "2": "Get the Inspector’s permission before they start."
+      }
+    },
+    "osh-establishment-factory-manufacturing@sit": {
+      "o": {
+        "0": "It’s a factory: 20 or more people work there with power, so the State factory inspector has charge of it."
+      },
+      "was": {
+        "0": "It’s a factory: 20 or more workers with power."
+      }
+    },
+    "osh-hazardous-processes@q0": {
+      "o": {
+        "0": "Six calendar months"
+      },
+      "was": {
+        "0": "Six months"
+      }
+    },
+    "osh-hazardous-processes@sit": {
+      "o": {
+        "0": "Correct. Special exams cover only current exposure, so they stop once he leaves the benzene job."
+      },
+      "was": {
+        "0": "Correct. Exams only cover current exposure."
+      }
+    },
+    "osh-health-and-working-conditions@q1": {
+      "o": {
+        "0": "The State Government of the area"
+      },
+      "was": {
+        "0": "The State Government"
+      }
+    },
+    "osh-inquiries-limits-and-the-right-to-warn@q0": {
+      "o": {
+        "1": "The National OSH Advisory Board"
+      },
+      "was": {
+        "1": "The National Board"
+      }
+    },
+    "osh-journalists-and-sales-staff@q0": {
+      "o": {
+        "0": "Not more than 48 hours in any single week"
+      },
+      "was": {
+        "0": "48 hours in a week"
+      }
+    },
+    "osh-journalists-and-sales-staff@q1": {
+      "o": {
+        "1": "1/18 of service, on half wages, yearly"
+      },
+      "was": {
+        "1": "1/18 of service, on half wages"
+      }
+    },
+    "osh-life-on-a-tea-estate@sit": {
+      "o": {
+        "2": "Only if there’s no government school within 5 km of the estate."
+      },
+      "was": {
+        "2": "Only if there’s no government school within 5 km."
+      }
+    },
+    "osh-mine-bye-laws@q0": {
+      "o": {
+        "0": "The District Magistrate of the district where the mine is"
+      },
+      "was": {
+        "0": "The District Magistrate"
+      }
+    },
+    "osh-national-and-state-advisory-boards@q0": {
+      "o": {
+        "2": "Five years from appointment"
+      },
+      "was": {
+        "2": "Five years"
+      }
+    },
+    "osh-night-shifts-relays-and-the-12-hour-gap@sit": {
+      "o": {
+        "2": "Yes. Different employers, so the hour limits reset each day."
+      },
+      "was": {
+        "2": "Yes. Different employers, so the limits reset."
+      }
+    },
+    "osh-one-mine-one-manager@q0": {
+      "o": {
+        "0": "A committee of officials appointed by the owner"
+      },
+      "was": {
+        "0": "A committee of officials"
+      }
+    },
+    "osh-one-mine-one-manager@sit": {
+      "o": {
+        "2": "Nothing wrong, provided the agent confirms the instruction in writing to the overman the next morning."
+      },
+      "was": {
+        "2": "Nothing, provided the agent confirms it in writing next morning."
+      }
+    },
+    "osh-other-words-the-code-defines@q0": {
+      "o": {
+        "2": "The Inspector-cum-Facilitator for the area"
+      },
+      "was": {
+        "2": "The Inspector-cum-Facilitator"
+      }
+    },
+    "osh-other-words-the-code-defines@sit": {
+      "o": {
+        "0": "The owner of the factory, whoever is named manager."
+      },
+      "was": {
+        "0": "The owner, always."
+      }
+    },
+    "osh-owner-agent-and-manager-of-a-mine@sit": {
+      "o": {
+        "0": "A valid defence. Once qualified officials are appointed under the Code, responsibility passes to the manager and officials."
+      },
+      "was": {
+        "0": "A valid defence. Responsibility passes to the manager."
+      }
+    },
+    "osh-penalty-enquiry-and-compounding@sit": {
+      "o": {
+        "2": "₹2.25 lakh: a penalty is compounded for 75% of the maximum penalty."
+      },
+      "was": {
+        "2": "₹2.25 lakh: 75% of the maximum."
+      }
+    },
+    "osh-pesticides-on-the-estate@sit": {
+      "o": {
+        "2": "He can see it only through a formal application under the Right to Information Act."
+      },
+      "was": {
+        "2": "Only through an RTI application."
+      }
+    },
+    "osh-powers-of-inspection@sit": {
+      "o": {
+        "2": "Only the District Magistrate can order the place to be left untouched during an inquiry."
+      },
+      "was": {
+        "2": "Only the District Magistrate can stop him."
+      }
+    },
+    "osh-prosecuting-mine-management@q0": {
+      "o": {
+        "0": "The State Government’s previous sanction, given in writing"
+      },
+      "was": {
+        "0": "The State Government’s sanction"
+      }
+    },
+    "osh-registers-notices-wage-slips-returns@q0": {
+      "o": {
+        "2": "Only with written DGMS permission"
+      },
+      "was": {
+        "2": "Only with DGMS permission"
+      }
+    },
+    "osh-registers-notices-wage-slips-returns@sit": {
+      "o": {
+        "2": "Only the principal employer issues wage slips, so the contractor need not."
+      },
+      "was": {
+        "2": "Only the principal employer issues slips."
+      }
+    },
+    "osh-registration-and-notice-of-operations@sit": {
+      "o": {
+        "0": "Yes. Under s.3(7) you cannot employ anyone until the registering officer actually issues the certificate."
+      },
+      "was": {
+        "0": "Yes. s.3(7) bars employing anyone until the establishment is registered."
+      }
+    },
+    "osh-safety-committees-and-safety-officers@sit": {
+      "o": {
+        "2": "Only if the government first orders a Safety Committee at the mine itself."
+      },
+      "was": {
+        "2": "Only if the government orders a Safety Committee."
+      }
+    },
+    "osh-second-schedule@q1": {
+      "o": {
+        "1": "s.133(2)(f)"
+      },
+      "was": {
+        "1": "s.136"
+      }
+    },
+    "osh-secrecy-and-hazardous-duties@q0": {
+      "o": {
+        "2": "The court acting on its own motion, without sanction"
+      },
+      "was": {
+        "2": "The court’s own motion"
+      }
+    },
+    "osh-secrecy-facilities-surveys-medical-officers@sit": {
+      "o": {
+        "2": "You can reveal the complainant’s name, but only after the inspection has ended and the report is filed."
+      },
+      "was": {
+        "2": "You can reveal it after the inspection ends."
+      }
+    },
+    "osh-setting-up-a-factory@q0": {
+      "o": {
+        "2": "It is referred to the court for orders"
+      },
+      "was": {
+        "2": "It goes to court"
+      }
+    },
+    "osh-setting-up-a-factory@q1": {
+      "o": {
+        "2": "Only the owner of the building"
+      },
+      "was": {
+        "2": "Only the owner"
+      }
+    },
+    "osh-setting-up-a-factory@sit": {
+      "o": {
+        "2": "Appeal to the Centre within 30 days, since silence from the State is not permission."
+      },
+      "was": {
+        "2": "Appeal to the Centre within 30 days."
+      }
+    },
+    "osh-special-powers-prohibition-orders@sit": {
+      "o": {
+        "2": "Work may resume while the objection is pending before the Centre, though the forty are still owed full wages for the six days."
+      },
+      "was": {
+        "2": "Work can continue during the objection, but wages are owed."
+      }
+    },
+    "osh-standards-research-surveys-statistics@sit": {
+      "o": {
+        "0": "He’s right. Medical tests for a health survey fall outside working hours, so the extra hour after the shift goes unpaid."
+      },
+      "was": {
+        "0": "He’s right. Tests are outside working hours."
+      }
+    },
+    "osh-the-principal-employers-backstop@q1": {
+      "o": {
+        "2": "Nobody, since contract labour is outside welfare duties"
+      },
+      "was": {
+        "2": "Nobody, for contract labour"
+      }
+    },
+    "osh-the-principal-employers-backstop@sit": {
+      "o": {
+        "2": "The labour department pays them in full from its welfare fund and later recovers it from the contractor."
+      },
+      "was": {
+        "2": "The labour department pays them from a welfare fund."
+      }
+    },
+    "osh-third-schedule@sit": {
+      "o": {
+        "0": "No. Hearing loss isn’t listed as a notifiable occupational disease, so no notice is due under s.12 or under rule 8."
+      },
+      "was": {
+        "0": "No; hearing loss isn’t an occupational disease."
+      }
+    },
+    "osh-welfare-facilities-and-headcount@sit": {
+      "o": {
+        "0": "No. Only 70 are your own workers; contract labourers aren’t counted."
+      },
+      "was": {
+        "0": "No. Only 70 are your own workers."
+      }
+    },
+    "osh-what-every-employer-owes@q0": {
+      "o": {
+        "2": "Six months from commencement"
+      },
+      "was": {
+        "2": "Six months"
+      }
+    },
+    "osh-what-every-employer-owes@sit": {
+      "o": {
+        "0": "Fine. It’s the contractor’s own arrangement with his workers, so the owner and manager aren’t concerned."
+      },
+      "was": {
+        "0": "Fine. It’s the contractor’s own arrangement."
+      }
+    },
+    "osh-what-mine-regulations-cover@q0": {
+      "o": {
+        "1": "s.133"
+      },
+      "was": {
+        "1": "s.18"
+      }
+    },
+    "osh-what-mine-regulations-cover@q1": {
+      "o": {
+        "2": "Rules under the Factories Act, 1948"
+      },
+      "was": {
+        "2": "The Factories Act"
+      }
+    },
+    "osh-what-mine-regulations-cover@sit": {
+      "o": {
+        "0": "s.133, the appropriate Government’s general power to make rules for carrying out the whole Code."
+      },
+      "was": {
+        "0": "s.133, the appropriate Government’s rule-making power."
+      }
+    },
+    "osh-what-this-code-is@q0": {
+      "o": {
+        "2": "Act 29 of 2020, nine laws"
+      },
+      "was": {
+        "2": "Act 29, nine laws"
+      }
+    },
+    "osh-what-this-code-is@sit": {
+      "o": {
+        "0": "Everyone. With 45 people working there, the whole office counts as an establishment."
+      },
+      "was": {
+        "0": "Everyone. With 45 people it is an establishment."
+      }
+    },
+    "osh-when-the-code-steps-back@sit": {
+      "o": {
+        "2": "Only s.35, 38, 40, 41 and 44 apply until the Centre issues a declaration; until then the rest of the Code stays switched off."
+      },
+      "was": {
+        "2": "Only s.35, 38, 40, 41 and 44 apply until the Centre issues a declaration."
+      }
+    },
+    "osh-when-the-contract-labour-rules-apply@sit": {
+      "o": {
+        "2": "It applies only if the contractor is a pure manpower supplier; a service contract for cleaning conveyors falls outside the Part altogether."
+      },
+      "was": {
+        "2": "It applies only if the contractor is a manpower supply contractor."
+      }
+    },
+    "osh-which-government-is-in-charge@sit": {
+      "o": {
+        "0": "He’s right. Any premises with 20 or more workers using power is a factory, so the State inspector is in charge, whatever the mining lease may say."
+      },
+      "was": {
+        "0": "He’s right. Any premises with 20 or more workers using power is a factory."
+      }
+    },
+    "osh-who-the-inspectors-are@q1": {
+      "o": {
+        "1": "Inspections held only on the owner’s written request"
+      },
+      "was": {
+        "1": "Inspections only on the owner’s request"
+      }
+    },
+    "osh-who-the-inspectors-are@sit": {
+      "o": {
+        "2": "That’s fine, as long as the inspection was allotted to you at random under the s.34 web-based inspection scheme, with no choice on your part."
+      },
+      "was": {
+        "2": "Fine if the inspection is web-allotted at random."
+      }
+    },
+    "osh-women-at-work@sit": {
+      "o": {
+        "2": "Allowed only once DGMS gives prior written permission, issued separately for each woman by name."
+      },
+      "was": {
+        "2": "Allowed only with DGMS’s written permission for each woman."
+      }
+    },
+    "osh-words-about-hazards-and-time@q2": {
+      "o": {
+        "0": "Midnight on Sunday, in every area"
+      },
+      "was": {
+        "0": "Midnight on Sunday"
+      }
+    },
+    "osh-words-about-hazards-and-time@sit": {
+      "o": {
+        "2": "It’s serious only if the finger is amputated; a fracture alone is minor."
+      },
+      "was": {
+        "2": "It’s serious only if the finger is amputated."
+      }
+    },
+    "osh-words-for-mines@q0": {
+      "o": {
+        "0": "In any working place lying more than 10 m below the surface of the ground"
+      },
+      "was": {
+        "0": "In any place more than 10 m deep"
+      }
+    }
+  },
+  "rules": {
+    "rules-accident-inquiry@q0": {
+      "o": {
+        "2": "Six months, at the most"
+      },
+      "was": {
+        "2": "Six months"
+      }
+    },
+    "rules-accident-inquiry@q1": {
+      "o": {
+        "2": "Only with the employer’s consent, given to it in writing well beforehand"
+      },
+      "was": {
+        "2": "Only with the employer’s consent"
+      }
+    },
+    "rules-becoming-rescue-trained@q0": {
+      "o": {
+        "2": "Three years, at the latest"
+      },
+      "was": {
+        "2": "Three years"
+      }
+    },
+    "rules-becoming-rescue-trained@q2": {
+      "o": {
+        "2": "Prosecute him at once under the Code, without giving him any hearing or chance to explain first"
+      },
+      "was": {
+        "2": "Prosecute him at once without a hearing"
+      }
+    },
+    "rules-becoming-rescue-trained@sit": {
+      "o": {
+        "2": "Yes, as long as the manager certifies his fitness and long experience for the work."
+      },
+      "was": {
+        "2": "Yes, with the manager’s certificate."
+      }
+    },
+    "rules-compounding-offences@q1": {
+      "o": {
+        "0": "FORM-XXVII"
+      },
+      "was": {
+        "0": "FORM-XXV"
+      }
+    },
+    "rules-compounding-offences@q2": {
+      "o": {
+        "2": "Only after conviction, to reduce the sentence imposed"
+      },
+      "was": {
+        "2": "Only after conviction"
+      }
+    },
+    "rules-creche-and-mock-drills@q0": {
+      "o": {
+        "2": "Annually, at the least"
+      },
+      "was": {
+        "2": "Annually"
+      }
+    },
+    "rules-creche-and-mock-drills@q2": {
+      "o": {
+        "0": "Both of them quarterly, like every establishment"
+      },
+      "was": {
+        "0": "Both quarterly"
+      }
+    },
+    "rules-dangerous-occurrences@q0": {
+      "o": {
+        "0": "A conveyor belt slipping on its drive without damage"
+      },
+      "was": {
+        "0": "A conveyor belt slipping without damage"
+      }
+    },
+    "rules-disease-and-worker-reports@q0": {
+      "o": {
+        "2": "The District Magistrate of the district concerned"
+      },
+      "was": {
+        "2": "The District Magistrate"
+      }
+    },
+    "rules-disease-and-worker-reports@q1": {
+      "o": {
+        "2": "With the next annual return to the Inspector"
+      },
+      "was": {
+        "2": "At the next annual return"
+      }
+    },
+    "rules-exempt-from-hours@q0": {
+      "o": {
+        "1": "s.13, the duties of employees at work"
+      },
+      "was": {
+        "1": "s.13, workers’ duties"
+      }
+    },
+    "rules-exempt-from-hours@q1": {
+      "o": {
+        "1": "No, only the manager is listed there"
+      },
+      "was": {
+        "1": "No, only the manager is"
+      }
+    },
+    "rules-exempt-from-hours@q2": {
+      "o": {
+        "2": "All of Chapter XII of the Code"
+      },
+      "was": {
+        "2": "All of Chapter XII"
+      }
+    },
+    "rules-first-aid-stations-in-mines@q1": {
+      "o": {
+        "1": "Only the mine office and the weighbridge cabin"
+      },
+      "was": {
+        "1": "Only the mine office"
+      }
+    },
+    "rules-first-aid-stations-in-mines@sit": {
+      "o": {
+        "2": "Only if more than 50 people work in the district at one time, whatever the distance to the station."
+      },
+      "was": {
+        "2": "Only if more than 50 people work there."
+      }
+    },
+    "rules-first-aid@q0": {
+      "o": {
+        "2": "Five years, at the most"
+      },
+      "was": {
+        "2": "Five years"
+      }
+    },
+    "rules-first-aid@q2": {
+      "o": {
+        "2": "None at all, if a dispensary is nearby on the same mine site"
+      },
+      "was": {
+        "2": "None if a dispensary is nearby"
+      }
+    },
+    "rules-first-aid@sit": {
+      "o": {
+        "2": "Yes. First-aid training is optional in mines, so any number of trained workers, of either sex, will do here."
+      },
+      "was": {
+        "2": "Yes, first aid training is optional in mines."
+      }
+    },
+    "rules-fresh-air-base-and-the-team@q1": {
+      "o": {
+        "2": "Two hours at any one time"
+      },
+      "was": {
+        "2": "Two hours"
+      }
+    },
+    "rules-hours-holidays-overtime@q1": {
+      "o": {
+        "2": "One full hour"
+      },
+      "was": {
+        "2": "One hour"
+      }
+    },
+    "rules-inspector-samples-and-notices@q1": {
+      "o": {
+        "2": "Four, one held by the manager"
+      },
+      "was": {
+        "2": "Four"
+      }
+    },
+    "rules-latrines-and-waste@q2": {
+      "o": {
+        "2": "Provided only on request, from the first-aid room"
+      },
+      "was": {
+        "2": "Provided on request only"
+      }
+    },
+    "rules-latrines-and-waste@sit": {
+      "o": {
+        "0": "Two latrines for men, one for women, two urinals, and one latrine shared by disabled and transgender employees of both sexes."
+      },
+      "was": {
+        "0": "Two latrines for men, one for women, two urinals."
+      }
+    },
+    "rules-manager-qualifications@q0": {
+      "o": {
+        "2": "A Mining Supervisor’s Certificate, with five years’ service there"
+      },
+      "was": {
+        "2": "A Mining Supervisor’s Certificate"
+      }
+    },
+    "rules-manager-qualifications@q1": {
+      "o": {
+        "0": "Of the current calendar year so far"
+      },
+      "was": {
+        "0": "Of the current year so far"
+      }
+    },
+    "rules-manager-qualifications@sit": {
+      "o": {
+        "0": "No; above 20,000 m³ a month the mine needs an unrestricted First Class certificate, since restricted ones stop at 20,000 m³ in a month."
+      },
+      "was": {
+        "0": "No; above 20,000 m³ needs an unrestricted First Class certificate."
+      }
+    },
+    "rules-managing-an-emergency@q0": {
+      "o": {
+        "2": "The safety officer, from the mine office"
+      },
+      "was": {
+        "2": "The safety officer at the office"
+      }
+    },
+    "rules-managing-an-emergency@q1": {
+      "o": {
+        "0": "The rescue station superintendent, as soon as he reaches the surface of the mine"
+      },
+      "was": {
+        "0": "The rescue station superintendent"
+      }
+    },
+    "rules-medical-appeals-and-unfitness@q0": {
+      "o": {
+        "2": "The manager and two workers’ representatives chosen from the mine staff"
+      },
+      "was": {
+        "2": "The manager and two workers"
+      }
+    },
+    "rules-medical-appeals-and-unfitness@sit": {
+      "o": {
+        "0": "Yes. A person declared unfit must stop work after 30 days, appeal or not, and stays off work until the appellate board decides it."
+      },
+      "was": {
+        "0": "Yes, unfit persons stop after 30 days, appeal or not."
+      }
+    },
+    "rules-medical-certificates@q1": {
+      "o": {
+        "0": "One year after the worker leaves the mine"
+      },
+      "was": {
+        "0": "One year after leaving"
+      }
+    },
+    "rules-medical-exams-notices@q2": {
+      "o": {
+        "2": "Get the approval of the recognised union first"
+      },
+      "was": {
+        "2": "Get union approval"
+      }
+    },
+    "rules-medical-officer@q0": {
+      "o": {
+        "2": "Mine ventilation and gas testing methods"
+      },
+      "was": {
+        "2": "Mine ventilation"
+      }
+    },
+    "rules-medical-officer@q1": {
+      "o": {
+        "1": "Only the worker’s own family and his school records"
+      },
+      "was": {
+        "1": "Only the worker’s family"
+      }
+    },
+    "rules-mine-hygiene-and-climate@q0": {
+      "o": {
+        "0": "At the worker’s own cost, deducted from wages"
+      },
+      "was": {
+        "0": "At the worker’s cost"
+      }
+    },
+    "rules-mine-medicals-and-housing@q1": {
+      "o": {
+        "2": "Only at retirement, with a final certificate"
+      },
+      "was": {
+        "2": "Only at retirement"
+      }
+    },
+    "rules-mine-medicals-and-housing@q2": {
+      "o": {
+        "2": "The canteen managing committee of the mine itself"
+      },
+      "was": {
+        "2": "The canteen committee"
+      }
+    },
+    "rules-mine-notices-and-appointment-letters@q0": {
+      "o": {
+        "0": "FORM-VI, within 30 days after the event"
+      },
+      "was": {
+        "0": "FORM-VI, within 30 days after"
+      }
+    },
+    "rules-mine-notices-and-appointment-letters@q1": {
+      "o": {
+        "0": "A notice within 30 days after closing"
+      },
+      "was": {
+        "0": "Within 30 days after closing"
+      }
+    },
+    "rules-mine-notices-and-appointment-letters@q2": {
+      "o": {
+        "0": "He may start at once; the appointment letter can follow within a year of joining the mine"
+      },
+      "was": {
+        "0": "He may start; the letter can follow within a year"
+      }
+    },
+    "rules-mines-outside-the-code@q2": {
+      "o": {
+        "2": "Only the welfare chapter of the Code"
+      },
+      "was": {
+        "2": "Only the welfare chapter"
+      }
+    },
+    "rules-penalty-enquiry@q0": {
+      "o": {
+        "2": "Five, at the most"
+      },
+      "was": {
+        "2": "Five"
+      }
+    },
+    "rules-penalty-enquiry@q2": {
+      "o": {
+        "0": "Must still record the full evidence"
+      },
+      "was": {
+        "0": "Must still record full evidence"
+      }
+    },
+    "rules-registers-and-returns@sit": {
+      "o": {
+        "2": "Within one month of the discontinuance, so by 31 August this year."
+      },
+      "was": {
+        "2": "Within one month, by 31 August."
+      }
+    },
+    "rules-rescue-costs-and-relaxation@q0": {
+      "o": {
+        "0": "The mine manager of the mine concerned"
+      },
+      "was": {
+        "0": "The mine manager"
+      }
+    },
+    "rules-rescue-equipment-and-duties@q1": {
+      "o": {
+        "2": "Within 30 days of completion"
+      },
+      "was": {
+        "2": "Within 30 days"
+      }
+    },
+    "rules-rescue-equipment-and-duties@q2": {
+      "o": {
+        "0": "Of any approved type, mixed freely"
+      },
+      "was": {
+        "0": "Of any approved type"
+      }
+    },
+    "rules-rescue-equipment-and-duties@sit": {
+      "o": {
+        "2": "Use them for training only and keep them in the rescue room, apart from the in-service stock, until they are actually needed for drills."
+      },
+      "was": {
+        "2": "Use them for training only and keep them in the room."
+      }
+    },
+    "rules-rescue-readiness-at-the-mine@q0": {
+      "o": {
+        "2": "Six months, at the most"
+      },
+      "was": {
+        "2": "Six months"
+      }
+    },
+    "rules-rescue-readiness-at-the-mine@q2": {
+      "o": {
+        "2": "By messenger only, in a vehicle kept ready"
+      },
+      "was": {
+        "2": "By messenger only"
+      }
+    },
+    "rules-rescue-staff-qualifications@q1": {
+      "o": {
+        "1": "Five years’ belowground experience and a First Class Manager’s Certificate of any kind at all"
+      },
+      "was": {
+        "1": "Five years and a First Class certificate"
+      }
+    },
+    "rules-rescue-stations-and-rooms@q0": {
+      "o": {
+        "2": "Fifty-five"
+      },
+      "was": {
+        "2": "Fifty"
+      }
+    },
+    "rules-safety-officers-in-mines@q1": {
+      "o": {
+        "2": "Shift-in-charge duties on the production side"
+      },
+      "was": {
+        "2": "Shift-in-charge duties"
+      }
+    },
+    "rules-special-training@q1": {
+      "o": {
+        "2": "He needs only a fresh medical check by the doctor"
+      },
+      "was": {
+        "2": "He needs only a medical check"
+      }
+    },
+    "rules-special-training@q2": {
+      "o": {
+        "0": "Nothing; he is an experienced operator already employed at the mine"
+      },
+      "was": {
+        "0": "Nothing; he is experienced"
+      }
+    },
+    "rules-trainers-certificates-closure@q1": {
+      "o": {
+        "2": "Notice within 7 days after the closure, with reasons"
+      },
+      "was": {
+        "2": "Notice within 7 days after closure"
+      }
+    },
+    "rules-training-scheme@q2": {
+      "o": {
+        "2": "Repeat the full initial training course again from the start"
+      },
+      "was": {
+        "2": "Repeat the full initial training"
+      }
+    },
+    "rules-washing-bathing-lockers@q1": {
+      "o": {
+        "2": "Located inside the workroom itself, for the convenience of the workers"
+      },
+      "was": {
+        "2": "Located inside the workroom"
+      }
+    },
+    "rules-water-space-and-light@q0": {
+      "o": {
+        "2": "They are washed with hot water every hour"
+      },
+      "was": {
+        "2": "They are washed hourly"
+      }
+    },
+    "rules-water-space-and-light@q2": {
+      "o": {
+        "2": "Connected to the same switchboard and supply as the general lighting, so it comes on with it"
+      },
+      "was": {
+        "2": "Connected to the same board as general lighting"
+      }
+    },
+    "rules-welfare-officer@q0": {
+      "o": {
+        "2": "Four, one per 300"
+      },
+      "was": {
+        "2": "Four"
+      }
+    },
+    "rules-welfare-officer@q1": {
+      "o": {
+        "2": "A First Class Manager’s Certificate, or a degree in mining engineering with experience"
+      },
+      "was": {
+        "2": "A first-class manager’s certificate"
+      }
+    },
+    "rules-what-these-rules-are@sit": {
+      "o": {
+        "0": "The Mines Rules, 1955 and the Mines Rescue Rules, 1985, which still govern both of these matters."
+      },
+      "was": {
+        "0": "The Mines Rules, 1955 and the Mines Rescue Rules, 1985."
+      }
+    },
+    "rules-women-at-night@q0": {
+      "o": {
+        "2": "The manager’s oral permission, given to them at the start of each night shift"
+      },
+      "was": {
+        "2": "The manager’s oral permission"
+      }
+    }
+  }
+}

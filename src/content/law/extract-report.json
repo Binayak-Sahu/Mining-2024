@@ -1,0 +1,2390 @@
+{
+  "_generated": "scripts/extract-law.mjs from sources/code-underground/code-underground.html (sha1 9a24af1a9095d1e4ac35f5885c0cbb3e4baf2d79); do not hand-edit",
+  "longSentences": [
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-this-code-is",
+      "card": 2,
+      "words": 63,
+      "text": "When the Code takes effect it repeals 13 Acts: the Factories Act 1948, Plantations Labour Act 1951, Mines Act 1952, two Working Journalists Acts (1955, 1958), Motor Transport Workers Act 1961, Beedi and Cigar Workers Act 1966, Contract Labour Act 1970, Sales Promotion Employees Act 1976, Inter-State Migrant Workmen Act 1979, Cine-Workers Act 1981, Dock Workers Act 1986 and Building Workers Act 1996."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-welfare-facilities-and-headcount",
+      "card": 0,
+      "words": 64,
+      "text": "As the Centre prescribes: washing facilities for men and women separately; bathing places and locker rooms for male, female and transgender employees separately; somewhere to keep and dry clothes; seats for people who work standing; a canteen where 100 or more workers, contract labour included, are ordinarily employed; first-aid boxes accessible at all times; and, in mines, medical examination before employment and at intervals."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-powers-of-inspection",
+      "card": 0,
+      "words": 89,
+      "text": "Enter any workplace with helpers or experts; inspect premises, plant and machinery; inquire into accidents and dangerous occurrences and take statements on the spot; demand registers and documents; search for and seize records relevant to an offence; order that premises or anything in them be left undisturbed; take measurements, photographs and video; sample substances and air; have a dangerous article dismantled or tested (without damaging it unless necessary) and detain it for as long as the examination needs; issue show-cause notices; inform and sensitise employers and workers; and prosecute."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-emergencies-and-exemptions",
+      "card": 0,
+      "words": 71,
+      "text": "In an emergency with serious risk to the mine or its people, an actual or feared accident, an act of God, or urgent repairs after a breakdown of machinery, plant or equipment, the manager can let people work beyond the daily and below-ground hour limits (s.25), despite the bar on working after work in another mine or factory within the preceding 12 hours (s.30) and outside the displayed work-period notice (s.31(1))."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-life-on-a-tea-estate",
+      "card": 1,
+      "words": 69,
+      "text": "The State can require every plantation employer to provide: housing with drinking water, kitchen and toilet for each worker and family; a crèche where 50 or more workers, contractor’s workers included, were employed on any day of the last year (a shared crèche is allowed); educational facilities where workers’ children aged 6 to 12 number more than 25; health facilities for workers and families, or ESI coverage; and recreation."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-general-penalty-and-obstruction",
+      "card": 0,
+      "words": 64,
+      "text": "Unless the Code provides otherwise, for any contravention of the Code, its regulations, rules, bye-laws or standards, or of any written order under them, the employer or principal employer is liable to a penalty of not less than ₹2 lakh and up to ₹3 lakh, and if the contravention continues after conviction, a further penalty of up to ₹2,000 for each day it continues."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-general-penalty-and-obstruction",
+      "card": 1,
+      "words": 87,
+      "text": "Whoever wilfully (i) prevents or obstructs the Chief Inspector-cum-Facilitator, an Inspector-cum-Facilitator, a government officer or an authorised person from doing his duty or exercising his power; (ii) refuses entry to the Chief Inspector-cum-Facilitator, Inspector-cum-Facilitator, a person or public authority under s.35(1)(i) or an expert under s.37 where he’s entitled to enter; (iii) fails or refuses to produce a required document; or (iv) fails to comply with a requisition or order, is punishable with imprisonment up to three months, or a fine up to ₹1 lakh, or both."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-records-and-false-documents",
+      "card": 0,
+      "words": 68,
+      "text": "Anyone who, except as permitted, contravenes (i) any provision of the Code, rules, regulations or bye-laws, or (ii) an order prohibiting, restricting or regulating employment of workers including women, audio-visual workers, contract labour and, in mines, employees below 18, is liable to a penalty of ₹50,000 to ₹1 lakh; on a repeat conviction, imprisonment up to three months, or a fine up to ₹2 lakh, or both (s.97)."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-records-and-false-documents",
+      "card": 1,
+      "words": 84,
+      "text": "Whoever (a) produces false records, counterfeits, or knowingly makes or uses a false statement, declaration or evidence about compliance; (b) falsifies a plan or section required by the Code, or produces one knowing it false; or (c) knowingly makes or delivers a false plan, section, return, notice, record or report, is punishable with imprisonment up to three months, or a fine up to ₹1 lakh, or both; on a repeat conviction, up to six months, or a fine of ₹1–2 lakh, or both (s.98)."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-secrecy-and-hazardous-duties",
+      "card": 1,
+      "words": 61,
+      "text": "Whoever fails to comply with or contravenes (i) duties under clauses (a)–(h) of s.6(1) or s.6(2), or s.13(d), so far as they relate to hazardous processes, or (ii) s.80, is punishable with imprisonment up to two years and a fine up to ₹5 lakh, with an additional fine up to ₹25,000 for every day the failure continues after the first conviction."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-accident-and-order-penalties",
+      "card": 0,
+      "words": 61,
+      "text": "If a contravention of duties under the Code, regulations, rules, bye-laws or orders results in an accident or dangerous occurrence causing (a) death: imprisonment up to two years, or a fine of not less than ₹5 lakh, or both; (b) serious bodily injury to anyone in the establishment: imprisonment up to one year, or a fine of ₹2–4 lakh, or both."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-age-burden-and-licences",
+      "card": 0,
+      "words": 68,
+      "text": "Where an offence turns on a person’s age and the court thinks he is prima facie under it, the accused must prove he isn’t. The prescribed medical authority certifying age considers the Aadhaar card; failing that, the school date-of-birth certificate or matriculation certificate; failing that, a birth certificate from a corporation, municipality or panchayat; and only if none exists, an ossification or other modern medical age test (s.117)."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-inquiries-and-surveys",
+      "card": 0,
+      "words": 74,
+      "text": "After an accident that caused, or could have caused, serious danger to employees and others in and around the workplace (immediate or delayed), or an outbreak in epidemic proportions of a Third Schedule disease (contracted or suspected), the appropriate Government may appoint one or more persons with legal or special knowledge as assessors or competent persons to inquire into the causes, fix responsibility, suggest a plan to prevent recurrence, and report to the Government."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-exemptions-by-government",
+      "card": 1,
+      "words": 66,
+      "text": "In a public emergency, disaster or pandemic affecting all or part of India, the appropriate Government may by notification exempt any workplace, work activity or class from any provisions, for a period and on conditions, but no notification can run for more than one year at a time; a “public emergency” is a grave emergency threatening India’s security by war, external aggression or internal disturbance (s.128)."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-rule-and-regulation-making",
+      "card": 1,
+      "words": 176,
+      "text": "The appropriate Government (s.133), the Central Government (s.134) and State Governments (s.135) may make rules after previous publication. s.133 lists matters such as registration, notices of accidents, dangerous occurrences and diseases, safety committees and officers, overtime limits, double employment, registers, sampling, medical examinations, contract labour, compounding and survey procedure. s.134 (Central) covers, among other things, the National Board, health, welfare and crèche standards, the District Magistrate’s powers, the sole manager of mines, the depth and other conditions for exempt mines, mine medicals, exemptions for supervisory staff, vocational training and rescue in mines, the medical authority on age and inquiry procedure, and the language of mine bye-laws (these are what the 2026 Central Rules cover). s.135 (State) covers the State Advisory Board, beedi and cigar premises licences and home work (ss.74–76), hazardous-process disclosure and worker protection (ss.84–86), exposure limits (s.88), and plantation facilities and safety, including safeguards for women and adolescents handling hazardous chemicals (ss.92–93); site appraisal (s.83) and dangerous operations (s.82) fall under s.133; and the Centre can make uniform factory rules in consultation with States."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-mine-regulations-cover",
+      "card": 0,
+      "words": 164,
+      "text": "The Central Government may make regulations: (a) qualifications for Inspector-cum-Facilitators; (b) duties and powers of the Chief Inspector-cum-Facilitator and Inspectors in mine inspection; (c) duties of owners, agents, managers and those under them, and qualifications (including age) of agents and managers and those under them; (d) facilities for managers and others to do their duties; (e) examining qualifications and granting and renewing certificates of competency; (f) examination and certificate fees; (g) when more than one mine may be under one manager, or a mine under an unqualified manager; (h) inquiries, including into misconduct or incompetence of certificate holders, and suspending or cancelling certificates, with civil-court powers; (i) storage, conveyance and use of explosives, subject to the Explosives Act, 1884; (j) employing women on dangerous work and limiting loads they carry; (k) safety, entry and exit, number of shafts or outlets, fencing of shafts, pits, outlets, pathways and subsidences; (l) prohibiting employment of anyone not paid by and directly answerable to the owner or manager."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-mine-regulations-cover",
+      "card": 1,
+      "words": 236,
+      "text": "Also: (m) roads and working places, pillar formation and extraction, and barriers between mines; (n) inspection of workings and sealed fire areas, restricting work near sea, lakes, rivers, water bodies, public roads or buildings, and precautions against inrush, fire and premature collapse; (o) ventilation, dust, fire, inflammable and noxious gases, spontaneous combustion, underground fire and coal dust; (p) electricity in mines, subject to the Electricity Act, 2003, and all machinery and plant; (q) machinery, haulage roads and underground locomotives; (r) lighting, safety lamps and searching persons; (s) explosions, ignitions, irruptions and accumulations of water, and extraction likely to cause collapse; (t) types of accidents for s.10 notices, and notices, reports and returns; (u) fixed boundaries, plans, sections and field notes, fresh surveys, and surveys by another agency at the owner’s cost as land revenue; (v) procedure after accidents and explosions; (w) the s.5 notice; (x) notice before working within 45 m of a railway, public road or public works; (y) protecting government, local-authority or railway property when workings are discontinued; (z) protective works before closure, done by another agency at the owner’s cost if he fails; (za) fencing for public protection; (zb)–(ze) number and qualifications of officials, agents’ qualifications and residence in India; (zf) duties of suppliers, designers, importers and contractors; (zg) safety management plans; (zh) codes of practice and SOPs; (zi) opencast safety; (zj) methane extraction; (zk) forms of returns; and (zl)–(zzk) dock work matters."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-first-schedule",
+      "card": 0,
+      "words": 154,
+      "text": "The industries involving hazardous processes under s.2(za): (1) ferrous metallurgy: integrated iron and steel, ferro-alloys, special steels; (2) primary non-ferrous metallurgy: zinc, lead, copper, manganese, aluminium; (3) ferrous and non-ferrous foundries, castings and forgings, including sand and shot blasting; (4) coal (including coke) industries: coal, lignite, coke and fuel gases (coal gas, producer gas, water gas); (5) power generation; (6) pulp and paper; (7) fertilisers: nitrogenous, phosphatic, mixed; (8) cement; (9) petroleum: refining, lubricating oils and greases; (10) petro-chemicals; (11) drugs and pharmaceuticals; (12) fermentation: distilleries and breweries; (13) synthetic rubber; (14) paints and pigments; (15) leather tanning; (16) electroplating; (17) chemicals: (a) coke-oven by-products and coal-tar distillation, (b) industrial gases, (c) industrial carbon, (d) alkalies and acids, (e) chromates and dichromates, (f) lead and its compounds, (g) electrochemicals, (h) electrothermal products, (i) nitrogenous compounds, (j) phosphorus and its compounds, (k) halogens and halogenated compounds, and (l) explosives, including industrial explosives, detonators and fuses."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-first-schedule",
+      "card": 1,
+      "words": 138,
+      "text": "(18) insecticides, fungicides, herbicides and other pesticides; (19) synthetic resin and plastics; (20) man-made fibres; (21) manufacture and repair of electrical accumulators; (22) glass and ceramics; (23) grinding or glazing of metals; (24) asbestos and its products; (25) extraction of oils and fats from vegetable and animal sources; (26) benzene and substances containing it; (27) carbon disulphide processes; (28) dyes and dyestuffs and their intermediates; (29) highly flammable liquids and gases; (30) printing and dyeing on textiles, and plywood and laminate manufacture; (31) radium and radioactive substances; (32) stone crushing; (33) extraction of oil and raw material from scrap tyres; (34) cigarette manufacturing; (35) ship breaking; (36) hazardous waste and e-waste processing; (37) semiconductor manufacturing; (38) styrene; (39) nano-particle industries; and (40) mercury and its compounds, lead tetra-ethyl, manganese, arsenic, chrome, the aliphatic series, beryllium, phosgene and isocyanates."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-second-schedule",
+      "card": 0,
+      "words": 191,
+      "text": "The matters on which the Central Government may set standards under s.18(2)(f) (amendable only on the National Board’s recommendation after ≥45 days’ notice, s.18(3)) include: (1) fencing of machinery; (2) work on or near machinery in motion; (3) adolescents on dangerous machines; (4) striking gear and power cut-off devices; (5) self-acting machines; (6) casing of new machinery; (7) no women, children or adolescents near cotton openers; (8) hoists and lifts; (9) lifting machines, chains, ropes and tackle; (10) revolving machinery; (11) pressure plant; (12) floors, stairs and access; (13) pits, sumps and floor openings; (14) safety officers; (15) eye protection; (16) dangerous fumes and gases; (17) portable electric lights; (18) explosive or inflammable dusts and gases; (19) safety committees; (20) specifications of defective parts and stability tests; (21) safety of buildings and machinery; (22) maintenance of buildings; (23) prohibition in cases of danger; (24) accident notices; (25) courts of inquiry; (26) safety management in plantations; (70) emergency standards for hazardous processes in factories; (71) maximum permissible exposure limits for chemical and toxic substances in factories; (72) lightning; and (73) anything else the Central Government considers necessary for better safety at work."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-second-schedule",
+      "card": 1,
+      "words": 89,
+      "text": "Entries 27–51 cover dock work: construction and maintenance of working places; approaches; lighting; ventilation and temperature; fire and explosion; access to ships and holds; lifting and cargo appliances; container terminals; fencing of machinery and live conductors; staging; derricks; testing of loose gear; escape from holds; stacking and stowing; dangerous substances; cleaning and painting; operating hatch covers and ship’s equipment; transport of dock workers; noise, vibration and air pollution; protective equipment; welfare facilities; medical supervision; ambulance rooms and rescue; investigation of accidents and diseases; and statements of accidents and cargo."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-second-schedule",
+      "card": 1,
+      "words": 79,
+      "text": "Entries 52–69 cover building and construction: safe access and scaffolding; demolition; explosives; transport equipment and operators; hoists and lifting gear with testing; lighting; dust and fume control and ventilation; stacking; machinery guarding; compressed-air tools; fire precautions; weight limits for lifting; transport by water and rescue from drowning; live electric wires; safety nets, sheets and belts; standards for scaffolds, ladders, lifting gear and earth-moving equipment; pile driving, concrete, hot asphalt, insulation, demolition, excavation and underground construction; and a safety policy."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-third-schedule",
+      "card": 0,
+      "words": 97,
+      "text": "The diseases an employer must notify under s.12(1): (1) lead poisoning, including by any lead preparation or compound, or its sequelae; (2) lead tetra-ethyl poisoning; (3) phosphorus poisoning; (4) mercury poisoning; (5) manganese poisoning; (6) arsenic poisoning; (7) poisoning by nitrous fumes; (8) carbon bisulphide poisoning; (9) benzene poisoning, including its homologues and their nitro or amido derivatives; (10) chrome ulceration; (11) anthrax; (12) silicosis; (13) poisoning by halogens or halogen derivatives of aliphatic hydrocarbons; (14) pathological manifestations due to (a) radium or other radioactive substances and (b) X-rays; and (15) primary epitheliomatous cancer of the skin."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-third-schedule",
+      "card": 1,
+      "words": 67,
+      "text": "(16) toxic anaemia; (17) toxic jaundice due to poisonous substances; (18) oil acne or dermatitis from mineral oils; (19) byssinosis; (20) asbestosis; (21) occupational or contact dermatitis from chemicals and paints, of two types, primary irritants and allergic sensitisers; (22) noise-induced hearing loss; (23) beryllium poisoning; (24) carbon monoxide poisoning; (25) coal miners’ pneumoconiosis; (26) phosgene poisoning; (27) occupational cancer; (28) isocyanates poisoning; and (29) toxic nephritis."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-accidents-and-occurrences",
+      "card": 0,
+      "words": 74,
+      "text": "CMR lists 19, including explosion or ignition, spontaneous heating, smoke or fire, a machine falling from height, bursting of pressure equipment, influx of gas, inrush of water, a bump (sudden pillar failure), premature collapse of workings, any explosives accident, breakage of a winding rope, chain or headgear, an overwind, failure of a winding engine’s essential part or emergency brake, slides, dump or side failure in opencast, structural failure, and an electrical flash-over burning someone."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-assistant-managers",
+      "card": 2,
+      "words": 80,
+      "text": "The total is the sum of three parts: (A) general-shift posts for overall charge, planning, coal and overburden working, dumps, blasting (one per 20 tonnes of explosive a day), haul and light-vehicle roads, slope monitoring, lighting, work environment, legal compliance on medical exams and training, principal hazard management and the SMP, dispatch and CHP; (B) shift posts for coal, overburden, dumps, roads, lighting, dust and dispatch; and (C) extra posts for each slice of AMH above a band’s lower limit."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-owners-duties",
+      "card": 1,
+      "words": 84,
+      "text": "The owner must make sure the mine is designed, built and equipped (communication included) for safe operation; machines are commissioned, run, maintained and decommissioned safely; ground stability is maintained where people go; where practicable every underground workplace has two exits to separate ways out; the work environment is monitored; underground workings are adequately ventilated; hazardous zones have operating plans; fires, explosions and inundations are prevented, detected and fought; work stops and people are evacuated in serious danger; and reported non-compliance is corrected at once."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-safety-asst-vent-duties",
+      "card": 0,
+      "words": 84,
+      "text": "Visits surface and underground to talk safety with workers; takes new recruits round the mine; investigates all accidents and incidents, minor ones included, and keeps statistics to find common causes; studies dangers such as inundation, fire and coal dust; runs safety classes, talks and safety weeks; makes sure standing orders, codes of practice and support plans are known; helps with training (vocational, gas testing, first aid); reports on compliance; follows up Safety Committee and workmen’s inspectors’ recommendations; and puts the emergency plan in place."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-safety-asst-vent-duties",
+      "card": 2,
+      "words": 117,
+      "text": "Checks the main fan’s speed, motor amperage and fan-drift water gauge at least daily, investigating unusual changes; finds fan efficiency at least every three months; posts standing orders for fan stoppage; sites auxiliary and booster fans; inspects doors, brattices, crossings, regulators and stoppings; makes sure enough good air reaches every working place, takes air, temperature and humidity readings, works out the Ventilation Efficiency Quotient, and has air samples analysed within 48 hours; keeps ventilation, rescue, stone dusting and dust sampling plans up to date; watches the barometer; checks returns and old workings for heating; rehearses firefighting; sees that wet cutting and water spraying work at and within 90 m of working places; and maintains stone dust barriers."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-winding-and-shaft-signals",
+      "card": 0,
+      "words": 142,
+      "text": "Examines engine, brakes and appliances at the start of the shift; keeps them clean and oiled and the engine room free of flammables; reports defects in writing; lets no unauthorised person in; knows the signal code and starts only on a proper, clear signal (asking for a repeat if it’s indistinct); avoids jerks and brings the cage gently to rest; keeps to the man-riding speed fixed by the manager and approved by the Regional Inspector; tests the brake against full engine power before unclutching a drum, and never lowers people or materials from an unclutched drum; never leaves the handle or brake while the engine is moving or people are riding; and doesn’t leave the engine while people are at work in the shaft, or at shift end before all are out of the shaft unless relieved by a duly appointed substitute."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-winding-and-shaft-signals",
+      "card": 1,
+      "words": 144,
+      "text": "Has full control of the shaft top, bottom or inset; knows and transmits the signals, acting on a doubtful signal only if he believes it means “stop”; reports signal defects; doesn’t leave his post while on duty, or at shift end before everyone is out of the shaft unless relieved by a duly appointed substitute; never allows more than the authorised number in the cage, or bulky materials without the manager’s written authority (except explosives carried by a shot-firer or competent person); after any stoppage of more than 2 hours runs the cage one complete trip up and down before anyone rides; allows nobody on top of the cage except for shaft work; closes cage gates before signalling; checks tub catches; keeps gates, fences and cage floors in order; lashes long materials to the rope; and signals stop at once if anything sounds wrong."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-hemm-magazine",
+      "card": 2,
+      "words": 61,
+      "text": "The magazine in-charge receives, stores and issues explosives with full records; issues only to competent persons, and re-issues returned explosives before fresh stock; records each issue and return by name; locks every canister and checks it comes back locked; lets nobody unauthorised in; never issues explosives past their shelf life; and reports any shortage to the manager in writing at once."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-hemm-magazine",
+      "card": 3,
+      "words": 67,
+      "text": "Operators of draglines, shovels and excavators inspect and test the machine each shift and record it, keep cab and walkways clear, carry no unauthorised riders, don’t move near people, never swing the bucket over passing haulage units or the cab being loaded, ground the bucket, cut power and lock the cab before leaving, follow the codes of practice, and log the machine’s condition for the next operator."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-hemm-magazine",
+      "card": 3,
+      "words": 70,
+      "text": "Truck, tipper and dumper drivers also inspect and record, drive defensively, sound the horn before overtaking, at loading equipment, at blind corners and before reversing (only with a clear view behind), slow and look at crossings, check clearances, follow the transport rules, don’t overload or let loads project sideways, mark front or rear projections with a red flag by day and red light after daylight, and carry no unauthorised riders."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-rules-for-every-plan",
+      "card": 0,
+      "words": 82,
+      "text": "Every plan or section must name the mine, the owner and its purpose; show true north, or the magnetic meridian with its date; carry a scale at least 25 cm long, suitably subdivided; be drawn (unless otherwise provided) at a representative factor of 2000:1 or 1000:1, unless the Chief Inspector allows or requires another scale; be inked on durable paper, tracing cloth or polyester film and kept in good condition; and carry an abstract of every statutory restriction on any specified working."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-the-statutory-plans",
+      "card": 0,
+      "words": 70,
+      "text": "The underground plan shows the workings; every borehole and shaft with depth, incline, cross-measure drift, goaf, fire stopping or seal, water dam (with construction details), pumping station and haulage road; important surface features within 200 m of the workings; dip; seam and strata sections; rolls, washouts, dykes and faults with throw and hade; the abstract of restrictions; and a dotted line through the face ends dated with the last survey."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-abandonment-plans-and-checks",
+      "card": 0,
+      "words": 66,
+      "text": "When a mine, seam or section is abandoned or closed, or its workings discontinued for more than 60 days, the person who owned it at the time sends the Chief Inspector two true copies of the up-to-date surface, underground, vertical-section, joint survey and water-danger plans: within 30 days of abandonment or closure, or within 90 days of discontinuance (at once if ownership changes in that period)."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-two-outlets",
+      "card": 0,
+      "words": 68,
+      "text": "Apart from shaft sinking and driving the means of access and egress with the necessary development, nobody may be employed below ground unless the workings have at least two shafts, inclines or other outlets to the surface: connected to every seam or section at work so as to give separate ways in and out, without their surface openings in the same building, and under the manager’s sole control."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-winding-ropes-and-capping",
+      "card": 2,
+      "words": 64,
+      "text": "With white metal capping, the socket’s taper must be at least 6½ times the rope diameter for ropes up to 26 mm and 7⅓ times above 26 mm; the metal melts at not more than 300 °C and is poured at not more than 363 °C into a socket preheated to about 100 °C, with the fibre core cut and wires untwisted and cleaned."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-roads-and-runaways",
+      "card": 1,
+      "words": 157,
+      "text": "Where haulage is by rope: (a) at the top of every inclined plane, at least one stop-block or equal contrivance to stop tubs running out of control; (b) at least one runaway switch below the first stop-block, further away than the length of a set or train of tubs, but not more than 10 m beyond that length; if the Regional Inspector orders in writing, the stop-block and switch are inter-coupled so they never remain ineffective at the same time; (c) a back-stay, drag or similar behind an ascending tub or set so it can’t run back (on an endless rope or chain, automatic catches along the track satisfy this; the Regional Inspector can exempt where not reasonably practicable); (d) safety hooks, jazz-rails or similar against forward runaways; and (e) tub re-railers at intervals of not more than 250 m. A tub re-railed by hand is first detached from the rope, or the haulage engine is stopped."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-safety-management-plan",
+      "card": 1,
+      "words": 79,
+      "text": "The plan contains (a) the company’s mine safety and health policy; (b) a plan to implement it; (c) how the mine will build the capability to achieve it; (d) principal hazard management plans; (e) standard operating procedures; (f) ways to measure, monitor and evaluate performance and correct non-conformities; (g) a plan for regular review and continual improvement; (h) a plan to review it when significant changes occur; and (i) how mine workers are involved in developing and applying it."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-pillar-and-gallery-sizes",
+      "card": 1,
+      "words": 89,
+      "text": "Gallery width up to 3.0 / 3.6 / 4.2 / 4.8 m: depth not over 60 m → 12.0 / 15.0 / 18.0 / 19.5 m; 60–90 m → 13.5 / 16.5 / 19.5 / 21.0 m; 90–150 m → 16.5 / 19.5 / 22.5 / 25.5 m; 150–240 m → 22.5 / 25.5 / 30.5 / 34.5 m; 240–360 m → 28.5 / 34.5 / 39.5 / 45.0 m; over 360 m → 39.0 / 42.0 / 45.0 / 48.0 m. Use the slider above to read it."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-strata-control-and-support-plan",
+      "card": 2,
+      "words": 95,
+      "text": "The owner, agent or manager also issues standing orders on (a) procuring and supplying enough supports of suitable material and strength; (b) handling, dismantling, assembling and transporting them from surface to face and between sites; (c) maintaining and checking supports, dressing roof and sides, erecting, examining, re-tightening and re-erecting dislodged supports with proper tools; (d) a panel of competent substitutes when a regular supportsman or dresser is absent; and (e) making loaders, dressers, supportsmen, shotfirers, sirdars, overmen, assistant managers and substitutes conversant with the plan, these orders and reg 129, and with their own tasks."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-sirdars-examination",
+      "card": 2,
+      "words": 61,
+      "text": "At the end of his shift he records, without delay, in a bound paged book in the specified format, an accurate report: (a) the details checked under sub-regulations (5) and (7); (b) the number of persons under his charge; (c) safety instructions he gave; and (d) the date and time of the inspections, his signature, and when the report was written."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-sirdars-examination",
+      "card": 2,
+      "words": 86,
+      "text": "In a shaft being sunk, the competent person (a) has entire charge of the shaft bottom and stays in the shaft while people work at the bottom; (b) is the last to ascend at the end of his shift and, if another shift follows immediately, doesn’t leave the bottom until his reliever has come down; and (c) after each round of shots, at the start of every shift and after any stoppage over 2 hours, examines the shaft sides and removes loose pieces before people descend."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-classifying-gassy-seams",
+      "card": 0,
+      "words": 62,
+      "text": "If the percentage of inflammable gas in the general body of air, or the emission rate, rises enough to put a gassy seam into a higher degree, the owner, agent or manager informs the Regional Inspector within 24 hours of learning of it and starts observing all the precautions for the higher degree; the Regional Inspector verifies and reclassifies within 30 days."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-fire-precautions-underground",
+      "card": 0,
+      "words": 69,
+      "text": "No one lights a fire below ground, except that (a) in a first- or second-degree gassy seam, flame or electric welding or repairing apparatus can be used if the manager permits by written order naming the person in charge of it, who brings it back to the surface when it’s no longer needed; and (b) in a third-degree seam, only with the Regional Inspector’s prior written permission and conditions."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-spontaneous-heating",
+      "card": 2,
+      "words": 73,
+      "text": "Air in the return of every depillaring district and of every goaf not yet isolated is (a) tested for carbon monoxide at least once every 7 days with an automatic detector approved by the Chief Inspector, and (b) completely analysed at least once every 30 days to find the ratio of CO formed to O₂ absorbed; if successive tests show a steady rise in that ratio, the heating is located and dealt with."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-when-fire-breaks-out",
+      "card": 1,
+      "words": 90,
+      "text": "Throughout any work of dealing with or sealing off a fire or heating: (a) a competent person is present on the spot; (b) precautions protect people from noxious, asphyxiating or inflammable gases, flame, steam, ejected or rolling hot material, water-gas explosions, and falling into crevices or pot holes; (c) at or near all places below ground there are enough self-rescuers and at least two smoke helmets or other approved apparatus, an approved CO detector, and a flame safety lamp or other approved means of detecting carbon dioxide and oxygen deficiency."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-firefighting-equipment",
+      "card": 0,
+      "words": 144,
+      "text": "In every mine: (a) unless the Regional Inspector exempts in writing, enough water at sufficient pressure reaches all working places below ground and other fire risks such as coal stocks, carbonaceous spoil heaps and exposed coal liable to heat; (b) fire stations with fire-fighting equipment are kept at convenient points on surface and below ground; (c) sand or incombustible material and portable extinguishers, or automatic suppression, are provided at (i) every mine or district entrance, landing and shaft bottom in use; (ii) every store of timber, grease, oil or inflammables; (iii) every engine room, diesel workshop, filling station and battery charging station; (iv) every locomotive, self-propelled man-riding car and personnel carrier; (v) every permanent and temporary electrical installation; (vi) wherever arc or flame welding, cutting or soldering is done; (vii) every machine, plant and installation; and (viii) other special fire risks the manager names."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-fires-nearby-and-stoppings",
+      "card": 0,
+      "words": 127,
+      "text": "Without the Chief Inspector’s prior written permission, no one is employed in a seam (a) where a fire or spontaneous heating exists in a lower seam, sealed or not; (b) that shares a ventilation system with a seam on fire; (c) whose outlets or openings, or connected broken ground, are within 60 m of an active fire or heating in a higher seam or in a surface ash, spoil or other heap, or of any other fire or heating that can’t be controlled immediately; or (d) where the parting from an overlying seam on fire or heating, from an active surface fire or heating in a heap, or from any other fire or heating that can’t be controlled immediately, is less than 10 m of hard rock."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-respirable-dust-limits",
+      "card": 3,
+      "words": 65,
+      "text": "The manager of every mine generating airborne dust sets out and implements a scheme covering (a) location, frequency, timing, duration and pattern of sampling; (b) instruments and accessories; (c) the laboratory for respirable dust and quartz; (d) the recording format; (e) the organisation for monitoring and for examining and maintaining dust controls and respirators; and (f) how everyone involved is made conversant with their tasks."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-coal-dust-treatment",
+      "card": 0,
+      "words": 73,
+      "text": "Every part not naturally wet throughout or isolated by explosion-proof stoppings is treated (a) with fine incombustible dust so the dust on floor, roof, sides and supports always has at least 75% incombustible matter for seams under 30% volatile matter (dry ash-free), or 85% for seams over 30%; or (b) with water so dust is always mixed with at least 30% water by weight; or (c) as the Regional Inspector approves in writing."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-underground-inundation",
+      "card": 0,
+      "words": 72,
+      "text": "Where work is (i) below another seam or section; (ii) at a lower level than any place in a lower seam or section; (iii) approaching a fault through an upper seam or section that may hold water or flowable material; or (iv) in water-bearing strata, all useful information on position, extent and depth is collected and recorded, and a scheme of working to prevent an eruption is prepared and put into operation."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-underground-inundation",
+      "card": 2,
+      "words": 63,
+      "text": "Such a working is no more than 2.4 m high and wide, with at least one borehole near the centre of the face, enough flank holes on each side and, where needed, holes above and below at intervals of not more than 5 m. Boreholes are close enough that the face can’t accidentally hole through, and always kept at least 3 m ahead."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-main-fan-and-boosters",
+      "card": 1,
+      "words": 61,
+      "text": "In a fiery seam or a gassy seam of the second or third degree, no booster fan is installed below ground unless the manager is satisfied, from a survey of the ventilation of every part of the mine likely to be affected, that it’s necessary or expedient, and 7 days’ prior notice with the survey particulars goes to the Regional Inspector."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-fan-stoppages-and-measurements",
+      "card": 0,
+      "words": 61,
+      "text": "Except in an emergency, no one starts, stops, restarts, removes, alters, repairs or interferes with a ventilator or booster fan except by or on the written authority of the manager or an official he authorises in writing; that authority states the conditions for starting, stopping and restarting, how long it may be stopped, and the procedure for removal, repair or alteration."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-fan-stoppages-and-measurements",
+      "card": 2,
+      "words": 90,
+      "text": "Where a mechanical ventilator is used, air quantity is measured at least once every 14 days (once every 30 days in a non-fiery seam or a first-degree gassy seam): (i) in every main intake and return of every seam or section, near the mine entrance; (ii) in every split, near where it starts; (iii) in every ventilating district, near where the air is sub-divided at the end of a split and where it enters the first working place; and (iv) at any other point the Regional Inspector specifies in writing."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-air-velocity-and-auxiliary-fans",
+      "card": 1,
+      "words": 67,
+      "text": "Every auxiliary fan is installed, located and worked so (i) enough air always reaches it that it doesn’t recirculate, and (ii) the air it moves can’t be contaminated by substantial inflammable or noxious gas or dust; it’s efficiently earthed against electrostatic charge, however driven; and its air duct is maintained to minimise leakage and deliver adequate air to within 3.0 m of the face or blind end."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-gassy-mine-precautions",
+      "card": 0,
+      "words": 77,
+      "text": "In every gassy mine: no working or gallery goes more than 3 m beyond the nearest ventilation connection unless the air is coursed to within 3 m of the face by fire-resistant pipes, tubes, brattices or similar; no narrow main or advance gallery is driven more than 3 m ahead of the widened gallery; and every stopping between main intake and main return is substantially built and every air crossing built and maintained to withstand an explosion."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-whitewash-and-general-lighting",
+      "card": 0,
+      "words": 74,
+      "text": "The roof and sides of these belowground places are kept effectively whitewashed: (a) every shaft inset, shaft bottom or siding and every bypass in regular use; (b) the top and bottom of every haulage plane, every regular stopping place, siding, landing, pass-bye and junction, except within 100 m of the face; (c) every travelling roadway; (d) every room or place containing an engine, motor or other apparatus; and (e) every first-aid station below ground."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-whitewash-and-general-lighting",
+      "card": 1,
+      "words": 141,
+      "text": "Adequate general lighting is provided during working hours (a) on the surface where natural light is insufficient: (i) every engine house; (ii) near every working shaft; (iii) every opencast working; (iv) every shunting or marshalling yard; (v) every place where people work; and (b) below ground: (i) every shaft inset, bottom, landing or siding in regular use; (ii) every travelling road normally used by 50 or more people in a shift (satisfied if every person at work has an electric lamp); (iii) the top and bottom of every self-acting incline in regular use; (iv) every place on a haulage road where tubs are regularly coupled, uncoupled, attached or detached; (v) every place where tubs are regularly filled mechanically; (vi) every room with an engine, motor or apparatus; (vii) every place where a pillar is being extracted; and (viii) every first-aid station."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-whitewash-and-general-lighting",
+      "card": 2,
+      "words": 63,
+      "text": "Where electric lighting is used, an extra light with no connection to the electric supply is kept continuously burning (i) below ground at every shaft inset, bottom or landing in regular use and in every engine room; (ii) on the surface after dark at the top of every working shaft and in every engine room; and (iii) in travelling roads and escape routes."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-shot-firers-and-tools",
+      "card": 2,
+      "words": 71,
+      "text": "Every shot-firer on duty has (a) a suitable shot-firing apparatus; (b) a suitable cable; (c) an electric lamp or torch, a whistle and a stop watch; (d) a charging and stemming tool made entirely of wood; (e) a brass or wooden scraper; (f) crimpers; (g) where detonators are used, a wooden or non-ferrous pricker; (h) a tool for detecting cracks; (i) a methanometer for solid blasting; and (j) a circuit tester."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-electric-shot-firing",
+      "card": 1,
+      "words": 108,
+      "text": "The shot-firer (a) keeps the key of the firing apparatus throughout his shift; (b) uses a well-insulated cable long enough for proper shelter, below ground long enough to take two right-angle turns of pillar, and never shorter than 50 m; (c) couples the cable to the detonator leads himself before coupling it to the apparatus; (d) keeps the cable away from power or lighting cables and electrical apparatus; (e) protects conductors and apparatus from injury; (f) couples the cable to the apparatus himself, only after seeing everyone nearby has taken shelter under reg 196; and (g) after firing, disconnects the cable from the apparatus before entering the place."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-electric-shot-firing",
+      "card": 2,
+      "words": 76,
+      "text": "Where more than one shot is fired at the same time: (a) all connections are properly made; (b) below ground, all shots are connected in series; (c) the circuit is tested for resistance or continuity with an apparatus designed for that purpose, before connecting to the firing apparatus and only after everyone nearby has taken shelter; (d) the cable to the apparatus is connected last; and (e) only detonators of the same electrical resistance are used."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-shelter-and-danger-zone",
+      "card": 0,
+      "words": 99,
+      "text": "In opencast he doesn’t charge or fire unless (a) he has done that; (b) sufficient warning by efficient signals or other means approved by the manager has been given over the whole area within 500 m of the firing place (the danger zone), and everyone in it has taken shelter; and (c) where a public road or railway lies in the danger zone, two persons are posted, one in each direction at its extreme points within the zone, who have reported clearance of traffic by telephone, hooter, loudspeaker or other means and have warned passers-by and, where possible, vehicles."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-approved-machinery-and-codes",
+      "card": 0,
+      "words": 65,
+      "text": "In every degree II or III gassy seam only flameproof electrical apparatus is used below ground, unless the CEA safety regulations, 2010 provide otherwise; where a degree I mine is reclassified as degree II or III, the Central Government, the Chief Inspector or an Inspector authorised by the Central Government can permit existing non-flameproof equipment to continue, on conditions, for no more than one year."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-approved-machinery-and-codes",
+      "card": 2,
+      "words": 71,
+      "text": "Where machinery is used for lifting, pulling, drilling (other than hand-held), dinting, ripping, cutting, loading, hauling or dumping, a person authorised for the purpose frames a separate safe code of practice for each type, covering the method of work, erection, installation, operation, repair, maintenance, dismantling and transport, accident prevention, and the safety, health, convenience and discipline of the people employed; the engineer authorised for the purpose is responsible for implementing it."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-face-equipment",
+      "card": 1,
+      "words": 77,
+      "text": "Where remote-controlled devices operate continuous miners or similar equipment below ground, the owner, agent and manager ensure (a) the remotes are tested to confirm they’re on separate frequencies and can’t accidentally activate or move a machine not intentionally operated; (b) all operators are properly trained on them; and (c) a mining scheme for remote-controlled equipment sets safe locations for operators and other workers, protecting them from crushing while the machine moves and from respirable dust and noise."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-exploration",
+      "card": 0,
+      "words": 66,
+      "text": "To explore for methane in any coal seam or coal-measure strata of a working or abandoned mine, to exploit it or other gases for captive, domestic or industrial use, the owner, agent and manager give written notice in the Chief Inspector’s specified form to the Chief Inspector and the Regional Inspector at least six months before exploration starts (for an abandoned mine, a reopening notice too)."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-exploration",
+      "card": 0,
+      "words": 81,
+      "text": "It comes with (a) a pre-feasibility report by a recognised expert agency; (b) the manner of exploration and the organisation, agency and contractors doing it, with timings; (c) machinery, equipment, instruments and apparatus with specifications; (d) the persons and categories of persons with an organisation chart of duties; (e) mine plans and sections showing seams, strata, target seams and places where methane is to be extracted, and present and future coal workings; and (f) plans and sections of the exploration layout."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-extraction-notices",
+      "card": 0,
+      "words": 69,
+      "text": "It comes with a detailed project report by a recognised expert agency covering (a) the manner of extraction and the organisation, agencies and contractors with timings; (b) machinery, equipment, instruments and apparatus with specifications; (c) persons and categories of persons with an organisation chart; (d) mine plans and sections showing seams, strata, targets and present and future methane and coal workings; and (e) plans showing exploration completed and remaining."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-extraction-notices",
+      "card": 1,
+      "words": 66,
+      "text": "To close, abandon or discontinue methane extraction, written notice goes to the Chief Inspector and Regional Inspector at least 60 days before, with (a) the reasons; (b) mine plans showing where methane has been extracted and present and future workings; (c) plans showing completed work, the condition of all boreholes and the parts abandoned; and (d) protective work like sealing or isolation done and still required."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-personal-protective-equipment",
+      "card": 2,
+      "words": 62,
+      "text": "Where the Regional Inspector or the Chief Inspector thinks a person or class of persons is exposed to undue hazard from the nature of the work, he can order the owner, agent or manager to supply them, free of charge, gloves, goggles, shin guards, respirators or other specified protective equipment, replaced free when made unserviceable by legitimate use (otherwise at full cost)."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-who-can-be-a-competent-person",
+      "card": 0,
+      "words": 68,
+      "text": "These include overman-level officials (reg 33), the weekly examination of shafts, inclines and outlets (reg 75), the weekly haulage and travelling-road examination, depillaring-district idle-day and unused-working fire inspections, the person present while fighting a fire, monthly fire-equipment checks, weekly fire-stopping inspections, inundation precautions, fortnightly airway and door examinations, re-entry after an auxiliary-fan interruption, first inspection after reopening, weekly gas inspection of unused workings, firedamp determinations and exploder testing."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-who-can-be-a-competent-person",
+      "card": 1,
+      "words": 74,
+      "text": "Competent persons under regs 129 and 130 (district examination and avoidance of danger), reg 135(6) (weekly surface fire inspection), reg 136(7) (illicit-liquor checks), reg 147 (advance boreholes near gassy goaf), reg 165(1) (supervising de-watering) and reg 166 (dealing with gas) must hold a Manager’s, Overman’s or Sirdar’s Certificate together with a gas-testing certificate; the gas-testing part doesn’t apply to people employed above ground or in opencast workings, or to the reg 135(6) competent person."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-place-of-accident",
+      "card": 0,
+      "words": 73,
+      "text": "When an accident in or about a mine causes loss of life or serious bodily injury, the place isn’t disturbed or altered before the arrival, or without the consent, of the Chief Inspector or the Inspector who must be notified under section 23(1) of the Act, unless it’s necessary to prevent another accident, to remove bodies, or to rescue anyone from danger, or unless stopping work there would seriously impede the mine’s working."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-emergency-response-plan",
+      "card": 1,
+      "words": 90,
+      "text": "(e) Procedures for workers who stay to do critical operations before evacuating: only specially trained people, safe locations for those not immediately withdrawn, and gas-detection and other equipment for the job; (f) escape equipment, such as self-contained breathing apparatus, for people with particular risks; (g) a trained, equipped response team immediately available for fires and other hazards; (h) procedures to account for every worker after evacuation; (i) information and training for all personnel at all levels, with regular exercises and periodic emergency drills; and (j) mock rehearsals at regular intervals."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-what-these-rules-are",
+      "card": 1,
+      "words": 70,
+      "text": "Made under sections 133 and 134 of the Code, they supersede, among others, the Mines Rules, 1955; the Mines Rescue Rules, 1985; the Mines Vocational Training Rules, 1966; the Pithead Bath Rules, 1959; the Mines Crèche Rules, 1966; the Contract Labour (Regulation and Abolition) Central Rules, 1971; the Inter-State Migrant Workmen Central Rules, 1979; the Dock Workers and Building Workers rules; and the working journalists, cine-workers and sales promotion rules."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-notices-and-appointment-letters",
+      "card": 1,
+      "words": 77,
+      "text": "It records: name; date of birth; father’s or mother’s name; Aadhaar number (with consent); the establishment’s Labour Identification Number; UAN and/or insurance number; designation; type of employment (regular, fixed-term or contractual); skill category; date of joining; wages, basic pay and dearness allowance; other allowances including accommodation; EPFO and ESIC applicability; the broad nature of duties; maternity benefits under Chapter VI of the Code on Social Security, 2020 (for women); and any other information, signed by the employer."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-dangerous-occurrences",
+      "card": 0,
+      "words": 197,
+      "text": "(i) bursting of plant, pipeline or equipment under pressure (petroleum, steam, compressed air and so on); (ii) collapse or failure of a crane, derrick, winch, hoist or appliance raising or lowering persons or goods, or a crane overturning; (iii) explosion, fire, toxic gas release, or escape of molten metal, hot liquid or gas causing injury or damage; (iv) explosion of a pressure receiver or container; (v) collapse or failure of lifting appliances, hoists or conveyors handling building material, breakage of rope, chain or loose gear, or a construction crane overturning; (vi) spontaneous heating, outbreak of fire, or smoke or other sign of heating or fire in belowground mines; (vii) collapse or subsidence of floor, gallery, roof, bridge, tunnel, chimney, wall, building, soil, platform, staging, scaffolding, access or formwork; (viii) spillage or leakage of hazardous substances and damage to containers; (ix) eruption or inrush of water or other liquid in mines; (x) collapse, capsizing, toppling or collision of transport equipment; (xi) fall of excavation, loading or transport machinery from height, or objects falling from height; (xii) instantaneous failure of a pillar or pillars below ground; (xiii) rock-burst below ground, or premature collapse of any part of the workings."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-dangerous-occurrences",
+      "card": 1,
+      "words": 181,
+      "text": "(xiv) breakage, fracture or failure of machinery parts (derrick, draw-works, casing line) or failure of an emergency brake endangering people; (xv) a slide injuring anyone, damaging machinery or interrupting normal mining; (xvi) failure of a dump or side in opencast working; (xvii) failure of any structure or installation endangering people; (xviii) uncontrolled chemical spillage; (xix) blowout in oil mines; (xx) electrical flash-over spark causing a burn; (xxi) explosion or ignition in mines; (xxii) influx of inflammable or noxious gas below ground or in oil mines; (xxiii) any accident due to explosives in mines; (xxiv) breakage or fracture of rope, chain, headgear, pulley, axle or bearing, or other gear lowering or raising persons or materials in a belowground mine; (xxv) overwinding or hard landing of cages or other conveyances while persons or materials are being lowered or raised in a belowground mine; (xxvi) breakage or fracture of any part of the winding engine, crankshaft, coupling, bearing, gearing, clutch, drum or drum shaft, or failure of the emergency brake, in a belowground mine; and (xxvii) anything else the Central Government specifies by order."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-disease-and-worker-reports",
+      "card": 0,
+      "words": 67,
+      "text": "When a worker contracts a disease in the Third Schedule to the Code, the employer sends notice forthwith, electronically or by speed post, to the Inspector-cum-Facilitator or Chief Inspector-cum-Facilitator, giving the employer and establishment, its nature, the mineral (for mines), the patient’s name, worker number, address and precise occupation, the disease, date of detection, the medical practitioner’s details, and whether it was reported to the Medical Officer."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-safety-committee-in-mines",
+      "card": 2,
+      "words": 92,
+      "text": "The committee (a) discusses remedial measures for unsafe conditions and practices reported to it and recommends; (b) considers the proposed safety and health measures before work starts in a new area, a new oil-mine installation, new electrical or mechanical installations, or a new mining technique; (c) discusses accident and dangerous-occurrence inquiry reports and recommends; (d) formulates and runs safety campaigns based on accident analysis; (e) is a forum for safety and health communication; (f) discusses the SOPs for plant, equipment, installations and methods and recommends; and (g) reviews the Safety Management Plan."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-safety-officers-in-mines",
+      "card": 0,
+      "words": 103,
+      "text": "Qualifications: (a) coal: belowground, a First Class Manager’s Certificate (Coal) from DGMS; opencast, a First Class Manager’s Certificate (Coal), unrestricted or restricted to opencast; (b) metal: belowground, a First Class Manager’s Certificate (Metal); opencast, a Manager’s Certificate (Metal), unrestricted or opencast-restricted; (c) where a coal or metal mine appoints more than one safety officer, a mechanical engineering graduate may also be appointed, reporting to the mining safety officer; (d) oil mines: a degree in engineering or industrial safety, or a PG diploma in industrial safety from the Central or Regional Labour Institutes, plus at least five years’ experience managing or supervising oil-mine operations."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-safety-officers-in-mines",
+      "card": 1,
+      "words": 129,
+      "text": "His duties: (a) visit surface and underground parts to talk safety with employees and invite suggestions; (b) take charge of new recruits and show them safe and unsafe acts around the mine; (c) investigate all accidents, dangerous occurrences and incidents, even minor ones, and analyse their causes; (d) keep and analyse accident statistics; (e) study and apprise the manager of dangers like inundation, fire, coal dust and blowouts; (f) hold safety classes and talks for supervisors; (g) organise safety weeks and education programmes; (h) see employees know the standing orders, codes of practice and support plan; (i) help plan training (vocational, gas testing, fire-fighting, first aid); (j) report to the manager whether the Code, rules and regulations are complied with; and (k) promote safe practices and follow up compliance."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-hygiene-and-climate",
+      "card": 0,
+      "words": 139,
+      "text": "The employer of every mine ensures (i) all workplaces, workrooms, passages, staircases, stores and service rooms are sanitary and hygienic; (ii) walls, ceilings, windows and skylights are kept clean; (iii) workroom floors are clean and, as far as possible, dry and non-slippery; (iv) where wet processes are carried on, (a) effective drainage, (b) false floors, platforms, mats or other dry standing places, and (c) anti-skid footwear and other protective gear, free of cost to employees; (v) workplaces are cleaned as often as the work needs; (vi) sweeping and cleaning are done, as far as practicable, (a) between work and (b) without raising dust; (vii) where cleaning must happen during working hours, means and precautions prevent contaminating the air with dust or obnoxious substances; and (viii) daily collection, storage, disposal or treatment of every type of waste is effectively supervised."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-hygiene-and-climate",
+      "card": 1,
+      "words": 129,
+      "text": "The employer of every belowground mine ensures (i) suitable atmospheric conditions, naturally or artificially, avoiding insufficient air, stagnant or vitiated air, harmful draughts, excessive heat or cold, sudden temperature changes and, where practicable, excessive humidity or dryness and objectionable odours; (ii) adequate ventilation at all workplaces to clear smoke, fume, steam and dust and dilute inflammable or noxious gases until harmless; (iii) protection from extreme weather by changing working hours, protective clothing or other provisions; (iv) mechanical ventilation where natural ventilation can’t supply enough fresh air or would cause uncomfortable draughts; (v) at surface workplaces, temperature suited to the work and humidity varied with the work and outside conditions; and (vi) air quantity, temperature and humidity measured regularly, with entries kept up to date at each air measurement station."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-hygiene-and-climate",
+      "card": 2,
+      "words": 65,
+      "text": "The employer of every belowground mine (rule 28) (i) minimises emission of gas, fume, vapour or dust into workplace air and limits exposure to respirable dust, gas, fume or vapour as far as reasonably practicable, never above harmful limits; and (ii) lets no one enter any workplace or confined space until all practicable measures have brought noxious gas, fume, vapour or dust within permissible limits."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-hygiene-and-climate",
+      "card": 2,
+      "words": 70,
+      "text": "Under rule 29, the employer (i) tests and records relative humidity in a belowground mine and, if harmful, regulates it artificially so humidity and temperature cause no discomfort; (ii) uses water from a public supply or drinking source, or purified, for humidification; (iii) provides and maintains instruments to measure and record humidity and temperature at appropriate points; and (iv) trains employees to recognise symptoms that may lead to heat stress."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-water-space-and-light",
+      "card": 0,
+      "words": 99,
+      "text": "Employers of every factory, mine, construction work, beedi premises, motor transport, dock work and plantation ensure (i) an adequate supply of clean, wholesome, safe drinking water readily accessible to all employees at all workplaces; (ii) non-piped drinking water is kept in suitable vessels marked in Hindi or English and the local language as safe to drink, replenished daily and protected from contamination; (iii) common drinking tumblers or cups aren’t used unless water comes from a rising jet; and (iv) water unsafe to drink, or for other uses, is marked as such in Hindi or English and the local language."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-water-space-and-light",
+      "card": 1,
+      "words": 83,
+      "text": "Employers ensure (i) floor space isn’t crowded with machinery dangerously or overcrowded with materials or products; (ii) enough space around machines and process units for operation, adjustment, ordinary repair and materials; and (iii) overcrowding is prevented wherever employees work or assemble, including (a) signs or symbols in English or Hindi and the local language showing overcrowding hazards and the maximum number allowed at once; (b) vehicle and pedestrian paths separated by barriers in distinctive colours; and (c) vehicles deployed so overcrowding is avoided."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-water-space-and-light",
+      "card": 2,
+      "words": 72,
+      "text": "Employers ensure (i) every place where employees work or pass, or may have to in an emergency, including amenities, has adequate natural or artificial lighting suited to the work, with natural light wherever possible; (ii) artificial lighting when daylight fails or is insufficient; and (iii) wherever employees would be at risk if artificial lighting failed, automatic emergency lighting of sufficient intensity on an energy source independent of the general lighting, kept working."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-latrines-and-waste",
+      "card": 1,
+      "words": 108,
+      "text": "(6) Sanitary napkins are provided free in women’s toilets, replenished daily; (7) lidded disposal bins are provided in women’s toilets and used napkins disposed of safely, with lidded bins in men’s, transgender and disabled toilets too; (8) every latrine is covered and partitioned for privacy, with a proper door, fastenings and exhaust; (9) each block carries “For men only”, “For women only”, “For transgender persons only” or “For persons with disabilities only” in Hindi or English and the local language; (10) waste water is treated and safely disposed of; and (11) taps are provided in or near latrines where piped water exists, or water is otherwise conveniently available."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-latrines-and-waste",
+      "card": 2,
+      "words": 67,
+      "text": "Employers ensure (i) proper arrangements to discharge liquid effluents and gaseous emissions and dispose of solid waste; (ii) effective treatment of wastes and effluents in compliance with safety and health requirements; (iii) hazards of handling, storing and processing wastes and effluents are identified and controlled; (iv) PPE based on risk assessment is provided free to those handling them; and (v) those employees are trained on the hazards."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-washing-bathing-lockers",
+      "card": 1,
+      "words": 81,
+      "text": "Employers provide, as the work needs, (i) separate installations for keeping and drying clothes not worn during work, (ii) in rooms separate from workrooms; (iii) separate changing rooms for drying and hanging clothes, with lockers separating work clothes from street clothes where needed to avoid contamination with poisonous, infectious, irritating or radioactive substances; (iv) dry clothes available on return to work where work clothes get wet or must be washed between shifts; and (v) individual ventilated lockers and benches or seats."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-canteen",
+      "card": 0,
+      "words": 85,
+      "text": "It’s placed a suitable distance from latrines, urinals and process areas to avoid dust, smoke and fumes; has at least a dining hall, kitchen, store, pantry and separate washing places for people and utensils; separate entry and exit doors; a dining hall separated from anywhere hazardous substances could contaminate food; seating for the number normally using it at once; a part of the hall and service counter reserved for women and disabled employees; and separate, screened washing places for male, female, transgender and disabled employees."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid-stations-in-mines",
+      "card": 0,
+      "words": 101,
+      "text": "In mines, the employer trains workers and supervisors in first aid and provides first-aid stations equipped as Annexure V lists, at convenient places: (a) above ground, at the top of every shaft or incline where men or materials are normally wound or hauled, in every workshop, at every screening plant and loading place, and wherever more than 50 persons are employed at once; (b) in every opencast working, at every shovel or dragline loading point, at rest shelters and portable rest shelters, at pumping stations, at refuelling stations, at dump yards, and wherever more than 50 persons are employed at once."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid-stations-in-mines",
+      "card": 1,
+      "words": 79,
+      "text": "The person in charge keeps equipment in good order and replenished; every station is in the charge of a worker or supervisor holding a first-aid certificate from a government-recognised institute; an up-to-date list of all stations is kept in the mine office; and every supervisor or official holding a valid first-aid certificate carries on duty a packed, dirt- and water-proof outfit: one large and one small sterilised dressing, adhesive bandage, skin-closure strips, cotton balls, antiseptic solution and round-tipped scissors."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-welfare-officer",
+      "card": 1,
+      "words": 94,
+      "text": "Duties: (a) maintain harmonious relations through contacts and consultation; (b) bring workers’ grievances to management for quick redressal and act as liaison; (c) understand workers’ views to help shape labour policy and explain it to workers in their language; (d) advise on compliance with hours, maternity benefit, medical care, injury and sickness compensation, welfare and social security; (e) advise on welfare facilities like housing, food, recreation, sanitation, personal problems and children’s education; and (f) advise on training of recruits, apprentices, transferees, instructors and supervisors, notice boards and bulletins, and encourage attendance at technical institutes."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-hours-holidays-overtime",
+      "card": 0,
+      "words": 76,
+      "text": "Compensatory holidays (except for continuous technical processes) are spaced so no more than two fall in one week; a notice of who gets them in the following month, and the dates, goes up by the end of the month in which holidays were lost, beside the notice of periods of work; any change is made at least three days ahead; and they’re given before a worker is discharged or dismissed, not counted in any notice period."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-hours-holidays-overtime",
+      "card": 1,
+      "words": 89,
+      "text": "In docks, mines and construction the rule 64 hours may be exceeded for: (a) urgent repairs; (b) preparatory or complementary work; (c) work so intermittent that idle intervals on duty exceed rest intervals; (d) continuous technical processes; (e) articles of prime necessity needed daily; (f) seasonal processes; (g) work dependent on irregular natural forces; (h) engine rooms, boiler houses, power plant or transmission machinery; (i) machinery breakdown; (j) loading or unloading wagons, lorries, trucks or ships; (k) exceptional press of work; and (l) work notified as of national importance."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-officer",
+      "card": 1,
+      "words": 61,
+      "text": "As the Central Government directs, he examines and reports on: (a) workers in hazardous processes in the First Schedule to the Code; (b) medical supervision where chronic occupational illness has occurred; (c) establishments whose operations risk workers’ health; (d) occupational health surveys where Third Schedule diseases have occurred or are prevalent; and (e) the age and fitness of adolescents for employment."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-women-at-night",
+      "card": 0,
+      "words": 136,
+      "text": "Women may be employed at night, before 6 a.m. or after 7 p.m., only if: (a) the woman consents in writing; (b) no woman is employed against the maternity benefit provisions of the Code on Social Security, 2020; (c) adequate transport picks up and drops her at home; (d) the workplace and passages to toilets, washrooms, drinking water and entry and exit are well lit, those facilities are near the workplace, and CCTV covers the way to them; (e) working conditions are safe, secure and healthy so no woman is disadvantaged; (f) dedicated establishment phone numbers are displayed at the workplace and in vehicles for emergencies; (g) in a belowground mine, not fewer than three women are on duty at any place; and (h) the Sexual Harassment of Women at Workplace Act, 2013 is complied with."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mines-outside-the-code",
+      "card": 0,
+      "words": 143,
+      "text": "Except for sections 35, 38, 40, 41 and 44, the Code doesn’t apply to (i) any mine or part excavated only for prospecting, not for obtaining minerals for use or sale, provided (a) no more than 20 persons are employed there on any day, (b) the excavation’s depth from highest to lowest point nowhere exceeds 6 m (15 m in coal), and (c) no part extends below superjacent ground; and (ii) any mine extracting kankar, murram, laterite, boulder, gravel, shingle, ordinary sand (not moulding, glass or other mineral sands), ordinary clay (not kaolin, china, white or fire clay), building stone, slate, road metal, earth, fuller’s earth, marl, chalk and limestone, provided (a) the workings don’t extend below superjacent ground, or (b) if opencast, the depth nowhere exceeds 6 m, no more than 50 persons work on any day, and no explosives are used."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-exempt-from-hours",
+      "card": 0,
+      "words": 127,
+      "text": "These persons are exempt from sections 25(1), 26(1), 30 and 31(1) of the Code (daily and weekly working hours, the weekly holiday, the bar on double employment in a mine or factory within 12 hours, and the notice of periods of work): (i) persons in supervisory, managerial or similar positions employed in a confidential capacity; (ii) the manager, deputy manager, installation manager, fire officer, assistant manager, ventilation officer, safety officer, and IT, instrumentation and communication officials; (iii) mining, electrical and mechanical engineers; (iv) mining supervisors, assistant mining supervisors and oil-mine supervisors; (v) mechanical and electrical foremen and supervisors; (vi) surveyors and assistant surveyors; (vii) qualified medical practitioners, dressers, compounders, chemists, assayers, metallurgists and welfare or personnel officers; and (viii) anyone else the Central Government specifies by order."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-equipment-and-duties",
+      "card": 1,
+      "words": 105,
+      "text": "The superintendent is in overall charge of the station and the rooms it serves; ensures all equipment at the station, rooms and mine entrances is maintained, inspected by instructors at specified intervals, and tested and adjusted; keeps spare parts; countersigns records; ensures trainees get the approved instruction and certificates; inspects rooms periodically; in an emergency does the rescue and recovery work the manager (or principal official at the surface) assigns; sends a daily report and a complete report within 24 hours after the operation ends to the Inspector-cum-Facilitator or Chief Inspector-cum-Facilitator; and records his inspections and actions in a bound book or non-editable electronic form."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-readiness-at-the-mine",
+      "card": 0,
+      "words": 69,
+      "text": "A belowground mine keeps more than three legible tracings of its workings, up to a date no earlier than three months before, showing the ventilation system: air direction, measuring points, air crossings, doors, stoppings, booster fans and other regulating devices, fire dams and preparatory stoppings, fire-fighting equipment, water dams with construction details, pumping, telephone and ambulance stations, rooms storing inflammable material, reserve stations, and every haulage and travelling road."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-becoming-rescue-trained",
+      "card": 0,
+      "words": 88,
+      "text": "No one is selected for rescue training unless he (i) is between 21 and 40 years old and holds a valid first-aid certificate from a government-recognised institute; (ii) is certified by the manager to have sufficient underground experience; (iii) is certified by a qualified medical practitioner designated by the manager, to the standard the Chief Inspector-cum-Facilitator specifies, as free of organic disease or weakness and fit for rescue work; and (iv) is judged suitable for work with breathing apparatus by the rescue station superintendent after examination and interview."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-managing-an-emergency",
+      "card": 0,
+      "words": 84,
+      "text": "On information of any emergency likely to need a rescue team, the manager, or in his absence the principal official present at the surface, immediately (i) informs the rescue room or station serving the mine; (ii) summons the mine’s rescue-trained persons; (iii) asks the owner, agent or manager of nearby mines to make their rescue-trained persons available if needed; (iv) tells the rescue station the nature of the occurrence and whether its help is needed; (v) summons medical help; and (vi) informs the Inspector-cum-Facilitator."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-fresh-air-base-and-the-team",
+      "card": 0,
+      "words": 67,
+      "text": "Except where delay would endanger life, teams don’t go beyond where a base is to be set up until it has: (i) two persons, one a qualified medical practitioner if practicable and the other rescue-trained; (ii) a spare team with apparatus ready; (iii) reviving apparatus and oxygen revivers; (iv) a first-aid box and stretcher; (v) CO testing apparatus; (vi) a hygrometer; and (vii) two flame safety lamps."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-training-scheme",
+      "card": 0,
+      "words": 84,
+      "text": "It includes at least: (i) initial training for new entrants; (ii) refresher training for those employed; (iii) training when new technology, equipment or work procedures arrive; (iv) assessing current competencies and prior learning to set training needs; (v) assessing training needs for safe mining operations; (vi) appointing people competent to train and assess; (vii) keeping and auditing records of assessments and training; (viii) the Chief Inspector-cum-Facilitator’s standards, modules and guidelines; and (ix) course material for different categories for lectures at the vocational training centre."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-what-management-is",
+      "card": 2,
+      "words": 77,
+      "text": "Henri Fayol, a French mining engineer, gave the administrative view: division of work, authority and responsibility, discipline, unity of command (one boss for each person), unity of direction (one head and one plan for each group of activities with the same objective), subordination of individual interest to the general interest, remuneration, centralisation, scalar chain (the line of authority, with Fayol’s ‘gang plank’ for direct contact between equals), order, equity, stability of tenure, initiative and esprit de corps."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-wages-welfare",
+      "card": 1,
+      "words": 72,
+      "text": "With T the time taken, S the standard time and R the hourly rate: Halsey premium plan pays T×R plus a bonus of usually 50% of the time saved, so earnings = T×R + 0.5(S−T)×R. Rowan plan pays a bonus equal to the proportion of time saved to the standard time, applied to the time-based wage: earnings = T×R + (S−T)/S × T×R; total earnings can never reach double the time wage."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-operations-research",
+      "card": 2,
+      "words": 73,
+      "text": "For a single server with Poisson arrivals (rate λ) and exponential service (rate μ), the M/M/1 model: utilisation ρ = λ ÷ μ (must be below 1), average number in the system L = λ ÷ (μ − λ), average number in the queue Lq = λ² ÷ [μ(μ − λ)], time in the system W = 1 ÷ (μ − λ), waiting time in queue Wq = λ ÷ [μ(μ − λ)]."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-closure-rr",
+      "card": 0,
+      "words": 65,
+      "text": "For coal, the Ministry of Coal’s mine closure guidelines require a mine closure plan as part of the mining plan: progressive closure activities carried out year by year during operation (backfilling, dump stabilisation, reclamation, plantation), and final closure activities when mining ends (making the site safe: sealing shafts and inclines, stabilising high walls, decommissioning plant, treating water, and restoring land for an agreed post-mining use)."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-risk-assessment-sms",
+      "card": 1,
+      "words": 64,
+      "text": "Controls are chosen from most to least effective: elimination (remove the hazard: no one under unsupported roof), substitution (use something less hazardous: permitted explosives, fire-resistant fluids), engineering controls (isolate people from the hazard: guards, interlocks, proximity warning devices, roof bolting, ventilation), administrative controls (procedures, permits to work, training, signage, rotation) and personal protective equipment (helmets, safety boots, respirators, ear protection) as the last line."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-risk-assessment-sms",
+      "card": 2,
+      "words": 65,
+      "text": "Qualitative and quantitative tools include job safety analysis (JSA, task by task), what-if and checklists, HAZOP (hazard and operability study using guidewords), FMEA (failure mode and effects analysis), fault tree analysis (deductive: from a top event back to basic causes with AND/OR gates), event tree analysis (inductive: from an initiating event forward to outcomes) and bow-tie analysis (causes, preventive barriers, the event, mitigating barriers, consequences)."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-inundation",
+      "card": 2,
+      "words": 80,
+      "text": "Keep accurate, up-to-date plans of all workings including old ones, and verify them; leave barriers of solid coal against waterlogged workings and water bodies as the regulations require; drive advance and flank boreholes ahead of workings approaching suspected water; build embankments, diversions and drains so surface water stays out and openings sit above the highest flood level; seal and fill old boreholes; keep adequate pumping capacity with standby; and have an emergency plan with escape routes, warning systems and training."
+    },
+    {
+      "bookId": "mgmt",
+      "stopId": "mg-rescue-apparatus",
+      "card": 2,
+      "words": 67,
+      "text": "Each mine needs an emergency response and evacuation plan: a chain of command (an incident controller, normally the manager, with a control room), alarm and communication systems, escape routes marked and kept clear, assembly points, a reliable system to account for every person underground (lamp, tally or electronic tagging), arrangements with the rescue station, hospitals and the district administration, and regular mock drills with the lessons recorded."
+    }
+  ],
+  "rewrites": [
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-this-code-is",
+      "slot": "sit",
+      "i": 0,
+      "from": "Everyone. With 45 people it is an establishment.",
+      "to": "Everyone. With 45 people working there, the whole office counts as an establishment."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-this-code-is",
+      "slot": "q0",
+      "i": 2,
+      "from": "Act 29, nine laws",
+      "to": "Act 29 of 2020, nine laws"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-which-government-is-in-charge",
+      "slot": "sit",
+      "i": 0,
+      "from": "He’s right. Any premises with 20 or more workers using power is a factory.",
+      "to": "He’s right. Any premises with 20 or more workers using power is a factory, so the State inspector is in charge, whatever the mining lease may say."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-establishment-factory-manufacturing",
+      "slot": "sit",
+      "i": 0,
+      "from": "It’s a factory: 20 or more workers with power.",
+      "to": "It’s a factory: 20 or more people work there with power, so the State factory inspector has charge of it."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-words-about-hazards-and-time",
+      "slot": "sit",
+      "i": 2,
+      "from": "It’s serious only if the finger is amputated.",
+      "to": "It’s serious only if the finger is amputated; a fracture alone is minor."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-words-about-hazards-and-time",
+      "slot": "q2",
+      "i": 0,
+      "from": "Midnight on Sunday",
+      "to": "Midnight on Sunday, in every area"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-words-for-mines",
+      "slot": "q0",
+      "i": 0,
+      "from": "In any place more than 10 m deep",
+      "to": "In any working place lying more than 10 m below the surface of the ground"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-other-words-the-code-defines",
+      "slot": "sit",
+      "i": 0,
+      "from": "The owner, always.",
+      "to": "The owner of the factory, whoever is named manager."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-other-words-the-code-defines",
+      "slot": "q0",
+      "i": 2,
+      "from": "The Inspector-cum-Facilitator",
+      "to": "The Inspector-cum-Facilitator for the area"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-registration-and-notice-of-operations",
+      "slot": "sit",
+      "i": 0,
+      "from": "Yes. s.3(7) bars employing anyone until the establishment is registered.",
+      "to": "Yes. Under s.3(7) you cannot employ anyone until the registering officer actually issues the certificate."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-every-employer-owes",
+      "slot": "sit",
+      "i": 0,
+      "from": "Fine. It’s the contractor’s own arrangement.",
+      "to": "Fine. It’s the contractor’s own arrangement with his workers, so the owner and manager aren’t concerned."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-every-employer-owes",
+      "slot": "q0",
+      "i": 2,
+      "from": "Six months",
+      "to": "Six months from commencement"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-owner-agent-and-manager-of-a-mine",
+      "slot": "sit",
+      "i": 0,
+      "from": "A valid defence. Responsibility passes to the manager.",
+      "to": "A valid defence. Once qualified officials are appointed under the Code, responsibility passes to the manager and officials."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-designers-makers-importers-suppliers",
+      "slot": "q0",
+      "i": 2,
+      "from": "No standard, if CE marked",
+      "to": "No particular standard, as long as it is CE marked"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-accidents-dangerous-occurrences-diseases",
+      "slot": "sit",
+      "i": 2,
+      "from": "Neither. Nobody was seriously hurt.",
+      "to": "Neither. Nobody was seriously hurt, and the empty cage hurt no one at all."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-national-and-state-advisory-boards",
+      "slot": "q0",
+      "i": 2,
+      "from": "Five years",
+      "to": "Five years from appointment"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-standards-research-surveys-statistics",
+      "slot": "sit",
+      "i": 0,
+      "from": "He’s right. Tests are outside working hours.",
+      "to": "He’s right. Medical tests for a health survey fall outside working hours, so the extra hour after the shift goes unpaid."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-safety-committees-and-safety-officers",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only if the government orders a Safety Committee.",
+      "to": "Only if the government first orders a Safety Committee at the mine itself."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-health-and-working-conditions",
+      "slot": "q1",
+      "i": 0,
+      "from": "The State Government",
+      "to": "The State Government of the area"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-welfare-facilities-and-headcount",
+      "slot": "sit",
+      "i": 0,
+      "from": "No. Only 70 are your own workers.",
+      "to": "No. Only 70 are your own workers; contract labourers aren’t counted."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-daily-hours-weekly-holiday-overtime",
+      "slot": "sit",
+      "i": 0,
+      "from": "Refusing is misconduct; overtime is part of the job.",
+      "to": "Refusing is misconduct; reasonable overtime is part of the job when dispatch is behind."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-night-shifts-relays-and-the-12-hour-gap",
+      "slot": "sit",
+      "i": 2,
+      "from": "Yes. Different employers, so the limits reset.",
+      "to": "Yes. Different employers, so the hour limits reset each day."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-journalists-and-sales-staff",
+      "slot": "q0",
+      "i": 0,
+      "from": "48 hours in a week",
+      "to": "Not more than 48 hours in any single week"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-journalists-and-sales-staff",
+      "slot": "q1",
+      "i": 1,
+      "from": "1/18 of service, on half wages",
+      "to": "1/18 of service, on half wages, yearly"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-annual-leave-with-wages",
+      "slot": "sit",
+      "i": 0,
+      "from": "12 days (one per 20 days).",
+      "to": "12 days (one day for every 20 days of work done)."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-registers-notices-wage-slips-returns",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only the principal employer issues slips.",
+      "to": "Only the principal employer issues wage slips, so the contractor need not."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-registers-notices-wage-slips-returns",
+      "slot": "q0",
+      "i": 2,
+      "from": "Only with DGMS permission",
+      "to": "Only with written DGMS permission"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-who-the-inspectors-are",
+      "slot": "sit",
+      "i": 2,
+      "from": "Fine if the inspection is web-allotted at random.",
+      "to": "That’s fine, as long as the inspection was allotted to you at random under the s.34 web-based inspection scheme, with no choice on your part."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-who-the-inspectors-are",
+      "slot": "q1",
+      "i": 1,
+      "from": "Inspections only on the owner’s request",
+      "to": "Inspections held only on the owner’s written request"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-powers-of-inspection",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only the District Magistrate can stop him.",
+      "to": "Only the District Magistrate can order the place to be left untouched during an inquiry."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-special-powers-prohibition-orders",
+      "slot": "sit",
+      "i": 2,
+      "from": "Work can continue during the objection, but wages are owed.",
+      "to": "Work may resume while the objection is pending before the Centre, though the forty are still owed full wages for the six days."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-secrecy-facilities-surveys-medical-officers",
+      "slot": "sit",
+      "i": 2,
+      "from": "You can reveal it after the inspection ends.",
+      "to": "You can reveal the complainant’s name, but only after the inspection has ended and the report is filed."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-women-at-work",
+      "slot": "sit",
+      "i": 2,
+      "from": "Allowed only with DGMS’s written permission for each woman.",
+      "to": "Allowed only once DGMS gives prior written permission, issued separately for each woman by name."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-when-the-contract-labour-rules-apply",
+      "slot": "sit",
+      "i": 2,
+      "from": "It applies only if the contractor is a manpower supply contractor.",
+      "to": "It applies only if the contractor is a pure manpower supplier; a service contract for cleaning conveyors falls outside the Part altogether."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-the-principal-employers-backstop",
+      "slot": "sit",
+      "i": 2,
+      "from": "The labour department pays them from a welfare fund.",
+      "to": "The labour department pays them in full from its welfare fund and later recovers it from the contractor."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-the-principal-employers-backstop",
+      "slot": "q1",
+      "i": 2,
+      "from": "Nobody, for contract labour",
+      "to": "Nobody, since contract labour is outside welfare duties"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-one-mine-one-manager",
+      "slot": "sit",
+      "i": 2,
+      "from": "Nothing, provided the agent confirms it in writing next morning.",
+      "to": "Nothing wrong, provided the agent confirms the instruction in writing to the overman the next morning."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-one-mine-one-manager",
+      "slot": "q0",
+      "i": 0,
+      "from": "A committee of officials",
+      "to": "A committee of officials appointed by the owner"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-when-the-code-steps-back",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only s.35, 38, 40, 41 and 44 apply until the Centre issues a declaration.",
+      "to": "Only s.35, 38, 40, 41 and 44 apply until the Centre issues a declaration; until then the rest of the Code stays switched off."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-emergencies-and-exemptions",
+      "slot": "sit",
+      "i": 2,
+      "from": "Get the Inspector’s permission before they start.",
+      "to": "Get an Inspector-cum-Facilitator’s written permission before they start, since work beyond the s.25 limits always needs it in advance."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-beedi-and-cigar-premises",
+      "slot": "sit",
+      "i": 0,
+      "from": "Yes. A renewal application keeps the licence alive until it’s decided.",
+      "to": "Yes. Any renewal application filed before the expiry date keeps the licence alive until the authority decides it, so the workers can carry on as usual meanwhile."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-beedi-and-cigar-premises",
+      "slot": "q0",
+      "i": 2,
+      "from": "Ten years",
+      "to": "Ten years, then renewable"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-beedi-and-cigar-premises",
+      "slot": "q1",
+      "i": 2,
+      "from": "Within 30 days after expiry",
+      "to": "Within 30 days after the licence expires"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-setting-up-a-factory",
+      "slot": "sit",
+      "i": 2,
+      "from": "Appeal to the Centre within 30 days.",
+      "to": "Appeal to the Centre within 30 days, since silence from the State is not permission."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-setting-up-a-factory",
+      "slot": "q0",
+      "i": 2,
+      "from": "It goes to court",
+      "to": "It is referred to the court for orders"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-setting-up-a-factory",
+      "slot": "q1",
+      "i": 2,
+      "from": "Only the owner",
+      "to": "Only the owner of the building"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-hazardous-processes",
+      "slot": "sit",
+      "i": 0,
+      "from": "Correct. Exams only cover current exposure.",
+      "to": "Correct. Special exams cover only current exposure, so they stop once he leaves the benzene job."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-hazardous-processes",
+      "slot": "q0",
+      "i": 0,
+      "from": "Six months",
+      "to": "Six calendar months"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-inquiries-limits-and-the-right-to-warn",
+      "slot": "q0",
+      "i": 1,
+      "from": "The National Board",
+      "to": "The National OSH Advisory Board"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-life-on-a-tea-estate",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only if there’s no government school within 5 km.",
+      "to": "Only if there’s no government school within 5 km of the estate."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-pesticides-on-the-estate",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only through an RTI application.",
+      "to": "He can see it only through a formal application under the Right to Information Act."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-secrecy-and-hazardous-duties",
+      "slot": "q0",
+      "i": 2,
+      "from": "The court’s own motion",
+      "to": "The court acting on its own motion, without sanction"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-prosecuting-mine-management",
+      "slot": "q0",
+      "i": 0,
+      "from": "The State Government’s sanction",
+      "to": "The State Government’s previous sanction, given in writing"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-penalty-enquiry-and-compounding",
+      "slot": "sit",
+      "i": 2,
+      "from": "₹2.25 lakh: 75% of the maximum.",
+      "to": "₹2.25 lakh: a penalty is compounded for 75% of the maximum penalty."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-age-burden-and-licences",
+      "slot": "q0",
+      "i": 2,
+      "from": "Referred to the Centre",
+      "to": "Referred to the Centre for a decision"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-mine-regulations-cover",
+      "slot": "sit",
+      "i": 0,
+      "from": "s.133, the appropriate Government’s rule-making power.",
+      "to": "s.133, the appropriate Government’s general power to make rules for carrying out the whole Code."
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-mine-regulations-cover",
+      "slot": "q0",
+      "i": 1,
+      "from": "s.18",
+      "to": "s.133"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-what-mine-regulations-cover",
+      "slot": "q1",
+      "i": 2,
+      "from": "The Factories Act",
+      "to": "Rules under the Factories Act, 1948"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-mine-bye-laws",
+      "slot": "q0",
+      "i": 0,
+      "from": "The District Magistrate",
+      "to": "The District Magistrate of the district where the mine is"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-second-schedule",
+      "slot": "q1",
+      "i": 1,
+      "from": "s.136",
+      "to": "s.133(2)(f)"
+    },
+    {
+      "bookId": "osh",
+      "stopId": "osh-third-schedule",
+      "slot": "sit",
+      "i": 0,
+      "from": "No; hearing loss isn’t an occupational disease.",
+      "to": "No. Hearing loss isn’t listed as a notifiable occupational disease, so no notice is due under s.12 or under rule 8."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-workings-and-places",
+      "slot": "q2",
+      "i": 0,
+      "from": "The normal water line",
+      "to": "The normal water line in the dry season"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-gassy-and-fiery-seams",
+      "slot": "sit",
+      "i": 0,
+      "from": "First degree, because the percentage is below 0.1.",
+      "to": "First degree, because the percentage in the general body of air stays below 0.1."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-gassy-and-fiery-seams",
+      "slot": "q0",
+      "i": 0,
+      "from": "First",
+      "to": "First, as both limits are met"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-opencast-and-machine-words",
+      "slot": "sit",
+      "i": 0,
+      "from": "Both drills are HEMM; both hole sets are deep holes.",
+      "to": "Both drills are HEMM, and both sets of holes count as deep-hole blasting here."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-opencast-and-machine-words",
+      "slot": "q0",
+      "i": 2,
+      "from": "Only if diameter exceeds 100 mm",
+      "to": "Only if the hole diameter exceeds 100 mm, whatever the depth"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-who-is-who",
+      "slot": "sit",
+      "i": 0,
+      "from": "Yes, if he’s qualified and appointed in writing.",
+      "to": "Yes, if he’s qualified and appointed in writing by you."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-opening-returns-closing",
+      "slot": "q0",
+      "i": 0,
+      "from": "1 January",
+      "to": "1 January each year"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-certificates-and-eligibility",
+      "slot": "sit",
+      "i": 0,
+      "from": "Yes, medical certificates are valid for two years.",
+      "to": "Yes. A medical certificate stays valid for two full years from the date on which it was issued."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-experience-attempts-fees",
+      "slot": "sit",
+      "i": 0,
+      "from": "Already, counting internships during the degree.",
+      "to": "Already, counting the internships done during the degree course."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-engineers-overmen-surveyors",
+      "slot": "q0",
+      "i": 2,
+      "from": "3.3 kV; 5 MVA or above",
+      "to": "440 V; 1 MVA or above, either one"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-competent-persons-general",
+      "slot": "sit",
+      "i": 2,
+      "from": "Reappoint all of them through the Regional Inspector.",
+      "to": "Reappoint all of them afresh through the Regional Inspector before any one of them works in the mine again."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-owners-duties",
+      "slot": "q0",
+      "i": 1,
+      "from": "Engineering control",
+      "to": "Engineering control of the hazard"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-managers-duties",
+      "slot": "q0",
+      "i": 0,
+      "from": "Two",
+      "to": "Three"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-safety-asst-vent-duties",
+      "slot": "sit",
+      "i": 2,
+      "from": "Yes, with the Regional Inspector’s permission.",
+      "to": "Yes, provided the Regional Inspector gives permission in writing for the extra duties at the mine."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-hemm-magazine",
+      "slot": "sit",
+      "i": 0,
+      "from": "Fresh stock, to keep the returned boxes sealed.",
+      "to": "Fresh stock first, to keep the returned boxes sealed for issue later, once the fresh stock runs short."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-hemm-magazine",
+      "slot": "q0",
+      "i": 0,
+      "from": "One hour of the start of the shift",
+      "to": "One hour of the start of the shift, in writing"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-rules-for-every-plan",
+      "slot": "sit",
+      "i": 2,
+      "from": "It only matters if the mine is about to be abandoned.",
+      "to": "It only matters if the mine is about to be abandoned, when the plans are sent in to the Inspector."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-rules-for-every-plan",
+      "slot": "q0",
+      "i": 2,
+      "from": "Six months",
+      "to": "Six months, as with surveys"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-the-statutory-plans",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only if the seams are both being extracted at the same time.",
+      "to": "Only if both seams are being extracted at the same time; otherwise separate plans for each of the two seams are enough."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-abandonment-plans-and-checks",
+      "slot": "sit",
+      "i": 0,
+      "from": "Start depillaring and correct the plan as you go.",
+      "to": "Start depillaring now and correct the plan as the old galleries near the water are exposed."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-two-outlets",
+      "slot": "q0",
+      "i": 2,
+      "from": "45 m",
+      "to": "22.5 m"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-building-the-winder",
+      "slot": "q0",
+      "i": 0,
+      "from": "60×",
+      "to": "120×"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-winding-in-sinking-shafts",
+      "slot": "q1",
+      "i": 0,
+      "from": "10 m",
+      "to": "13.5 m"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-suspension-gear-and-recapping-trips",
+      "slot": "sit",
+      "i": 0,
+      "from": "Keep winding at reduced speed until the weekend.",
+      "to": "Keep winding at reduced speed until the weekend shutdown, then replace the cracked shaft."
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-suspension-gear-and-recapping-trips",
+      "slot": "q0",
+      "i": 0,
+      "from": "Two",
+      "to": "Three"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-examining-winding-equipment",
+      "slot": "q1",
+      "i": 0,
+      "from": "Three months",
+      "to": "Three months, at the least"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-travelling-roadways",
+      "slot": "q0",
+      "i": 2,
+      "from": "Platforms every 10 m only",
+      "to": "Platforms at intervals of 10 m, nothing else"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-checks-and-locomotives",
+      "slot": "q0",
+      "i": 0,
+      "from": "8 hours",
+      "to": "8 hours, every shift"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-haulage-checks-and-locomotives",
+      "slot": "q1",
+      "i": 2,
+      "from": "The safety officer",
+      "to": "The safety officer, as part of his duties"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-safety-management-plan",
+      "slot": "q0",
+      "i": 0,
+      "from": "PPE, minimise, control, eliminate",
+      "to": "PPE first, then minimise, control at source, and eliminate last"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-reclamation-and-dumps",
+      "slot": "q0",
+      "i": 0,
+      "from": "30°",
+      "to": "42.5°"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-reclamation-and-dumps",
+      "slot": "q1",
+      "i": 0,
+      "from": "45 m",
+      "to": "150 m"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-depillaring",
+      "slot": "q0",
+      "i": 0,
+      "from": "The Chief Inspector",
+      "to": "The Chief Inspector of Mines"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-roof-collapse-and-the-inspectors-register",
+      "slot": "q0",
+      "i": 1,
+      "from": "Seven days, for 30 days",
+      "to": "Seven days, for at least 30 days"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-roof-collapse-and-the-inspectors-register",
+      "slot": "q1",
+      "i": 2,
+      "from": "Five years after the last entry",
+      "to": "One year after the date of the last entry"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-mine-boundaries",
+      "slot": "q0",
+      "i": 2,
+      "from": "15 m",
+      "to": "12.5 m"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-withdrawal-canopies-steep",
+      "slot": "q1",
+      "i": 2,
+      "from": "The Chief Inspector, after implementation",
+      "to": "The Chief Inspector, after implementation begins"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-fencing-dangerous-places",
+      "slot": "q1",
+      "i": 0,
+      "from": "A temporary barricade",
+      "to": "A temporary barricade with a warning board"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-avoidance-of-danger",
+      "slot": "q1",
+      "i": 0,
+      "from": "Left open but signposted",
+      "to": "Left open but clearly signposted as dangerous ground"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-spontaneous-heating",
+      "slot": "q2",
+      "i": 2,
+      "from": "Left unplastered for inspection",
+      "to": "Left unplastered so they can be inspected"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-when-fire-breaks-out",
+      "slot": "q1",
+      "i": 0,
+      "from": "The safety officer",
+      "to": "The safety officer, after a gas test"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-firefighting-equipment",
+      "slot": "q1",
+      "i": 1,
+      "from": "Soda-acid",
+      "to": "Soda-acid type"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-gas-eruption-and-recovery",
+      "slot": "q0",
+      "i": 2,
+      "from": "Five persons",
+      "to": "Two persons, one of them an official"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-gas-eruption-and-recovery",
+      "slot": "q1",
+      "i": 0,
+      "from": "1 m deep",
+      "to": "0.75 m deep"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-ventilation-fire-and-obstructions",
+      "slot": "q1",
+      "i": 2,
+      "from": "The ventilation officer alone",
+      "to": "The ventilation officer acting on his own"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-contraband-and-relighting",
+      "slot": "q1",
+      "i": 2,
+      "from": "A First Aid Certificate",
+      "to": "A First Aid Certificate from St John"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-whitewash-and-general-lighting",
+      "slot": "q1",
+      "i": 0,
+      "from": "At the shaft bottom only",
+      "to": "At the shaft bottom and the pit top only, near the cage"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-safety-lamp-care",
+      "slot": "q1",
+      "i": 0,
+      "from": "One shift",
+      "to": "One shift of the day"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-explosives-supply-and-magazine",
+      "slot": "q0",
+      "i": 0,
+      "from": "Permitted explosives",
+      "to": "Permitted explosives of P5 class"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-explosives-supply-and-magazine",
+      "slot": "q1",
+      "i": 2,
+      "from": "The magazine in-charge’s consent",
+      "to": "The magazine in-charge’s consent, entered in the magazine register"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-permitted-explosives-and-gas",
+      "slot": "q1",
+      "i": 0,
+      "from": "With the manager’s permission",
+      "to": "With the manager’s permission in writing, recorded in a book"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-end-of-shift-and-explosive-rules",
+      "slot": "q0",
+      "i": 2,
+      "from": "Hand them to the next shot-firer at the face",
+      "to": "Hand them over to the next shot-firer at the face, with a note of the quantities"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-end-of-shift-and-explosive-rules",
+      "slot": "q1",
+      "i": 2,
+      "from": "Rubber-soled shoes only",
+      "to": "Rubber-soled shoes only, no metal fittings"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-approved-machinery-and-codes",
+      "slot": "q0",
+      "i": 2,
+      "from": "The engineer’s certificate",
+      "to": "An engineer’s certificate of fitness for the engine"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-face-equipment",
+      "slot": "q0",
+      "i": 0,
+      "from": "Continuous miners",
+      "to": "Continuous miners at the face"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-cranes-and-lifting-gear",
+      "slot": "q1",
+      "i": 0,
+      "from": "Fuel level",
+      "to": "Fuel level of the engine"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-exploration",
+      "slot": "q0",
+      "i": 0,
+      "from": "30 days",
+      "to": "30 days ahead"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-exploration",
+      "slot": "q1",
+      "i": 0,
+      "from": "Left open for ventilation",
+      "to": "Left open for ventilation and for later gas drainage"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-drilling",
+      "slot": "q0",
+      "i": 2,
+      "from": "Every fifth borehole",
+      "to": "Every fifth borehole drilled in the panel"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-drilling",
+      "slot": "q1",
+      "i": 2,
+      "from": "No permission in degree I mines",
+      "to": "No permission at all is needed in a degree I gassy mine"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-methane-pipelines-and-ventilation",
+      "slot": "q1",
+      "i": 0,
+      "from": "Monthly",
+      "to": "Monthly, at the least"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-personal-protective-equipment",
+      "slot": "q1",
+      "i": 2,
+      "from": "The contractor",
+      "to": "The contractor who employs the person"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-who-can-be-a-competent-person",
+      "slot": "q1",
+      "i": 2,
+      "from": "A Gas Testing Certificate only",
+      "to": "A Gas Testing Certificate, nothing more"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-place-of-accident",
+      "slot": "q1",
+      "i": 0,
+      "from": "Never before the Inspector arrives",
+      "to": "Never; nothing at the place may be moved before the Inspector arrives"
+    },
+    {
+      "bookId": "cmr",
+      "stopId": "cmr-emergency-response-plan",
+      "slot": "q0",
+      "i": 2,
+      "from": "The Chief Inspector",
+      "to": "The Chief Inspector of Mines"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-what-these-rules-are",
+      "slot": "sit",
+      "i": 0,
+      "from": "The Mines Rules, 1955 and the Mines Rescue Rules, 1985.",
+      "to": "The Mines Rules, 1955 and the Mines Rescue Rules, 1985, which still govern both of these matters."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-notices-and-appointment-letters",
+      "slot": "q0",
+      "i": 0,
+      "from": "FORM-VI, within 30 days after",
+      "to": "FORM-VI, within 30 days after the event"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-notices-and-appointment-letters",
+      "slot": "q1",
+      "i": 0,
+      "from": "Within 30 days after closing",
+      "to": "A notice within 30 days after closing"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-notices-and-appointment-letters",
+      "slot": "q2",
+      "i": 0,
+      "from": "He may start; the letter can follow within a year",
+      "to": "He may start at once; the appointment letter can follow within a year of joining the mine"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-dangerous-occurrences",
+      "slot": "q0",
+      "i": 0,
+      "from": "A conveyor belt slipping without damage",
+      "to": "A conveyor belt slipping on its drive without damage"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-disease-and-worker-reports",
+      "slot": "q0",
+      "i": 2,
+      "from": "The District Magistrate",
+      "to": "The District Magistrate of the district concerned"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-disease-and-worker-reports",
+      "slot": "q1",
+      "i": 2,
+      "from": "At the next annual return",
+      "to": "With the next annual return to the Inspector"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-safety-officers-in-mines",
+      "slot": "q1",
+      "i": 2,
+      "from": "Shift-in-charge duties",
+      "to": "Shift-in-charge duties on the production side"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-hygiene-and-climate",
+      "slot": "q0",
+      "i": 0,
+      "from": "At the worker’s cost",
+      "to": "At the worker’s own cost, deducted from wages"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-water-space-and-light",
+      "slot": "q0",
+      "i": 2,
+      "from": "They are washed hourly",
+      "to": "They are washed with hot water every hour"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-water-space-and-light",
+      "slot": "q2",
+      "i": 2,
+      "from": "Connected to the same board as general lighting",
+      "to": "Connected to the same switchboard and supply as the general lighting, so it comes on with it"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-latrines-and-waste",
+      "slot": "sit",
+      "i": 0,
+      "from": "Two latrines for men, one for women, two urinals.",
+      "to": "Two latrines for men, one for women, two urinals, and one latrine shared by disabled and transgender employees of both sexes."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-latrines-and-waste",
+      "slot": "q2",
+      "i": 2,
+      "from": "Provided on request only",
+      "to": "Provided only on request, from the first-aid room"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-washing-bathing-lockers",
+      "slot": "q1",
+      "i": 2,
+      "from": "Located inside the workroom",
+      "to": "Located inside the workroom itself, for the convenience of the workers"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid",
+      "slot": "sit",
+      "i": 2,
+      "from": "Yes, first aid training is optional in mines.",
+      "to": "Yes. First-aid training is optional in mines, so any number of trained workers, of either sex, will do here."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid",
+      "slot": "q0",
+      "i": 2,
+      "from": "Five years",
+      "to": "Five years, at the most"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid",
+      "slot": "q2",
+      "i": 2,
+      "from": "None if a dispensary is nearby",
+      "to": "None at all, if a dispensary is nearby on the same mine site"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid-stations-in-mines",
+      "slot": "sit",
+      "i": 2,
+      "from": "Only if more than 50 people work there.",
+      "to": "Only if more than 50 people work in the district at one time, whatever the distance to the station."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-first-aid-stations-in-mines",
+      "slot": "q1",
+      "i": 1,
+      "from": "Only the mine office",
+      "to": "Only the mine office and the weighbridge cabin"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-welfare-officer",
+      "slot": "q0",
+      "i": 2,
+      "from": "Four",
+      "to": "Four, one per 300"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-welfare-officer",
+      "slot": "q1",
+      "i": 2,
+      "from": "A first-class manager’s certificate",
+      "to": "A First Class Manager’s Certificate, or a degree in mining engineering with experience"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-creche-and-mock-drills",
+      "slot": "q0",
+      "i": 2,
+      "from": "Annually",
+      "to": "Annually, at the least"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-creche-and-mock-drills",
+      "slot": "q2",
+      "i": 0,
+      "from": "Both quarterly",
+      "to": "Both of them quarterly, like every establishment"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-medicals-and-housing",
+      "slot": "q1",
+      "i": 2,
+      "from": "Only at retirement",
+      "to": "Only at retirement, with a final certificate"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mine-medicals-and-housing",
+      "slot": "q2",
+      "i": 2,
+      "from": "The canteen committee",
+      "to": "The canteen managing committee of the mine itself"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-hours-holidays-overtime",
+      "slot": "q1",
+      "i": 2,
+      "from": "One hour",
+      "to": "One full hour"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-registers-and-returns",
+      "slot": "sit",
+      "i": 2,
+      "from": "Within one month, by 31 August.",
+      "to": "Within one month of the discontinuance, so by 31 August this year."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-inspector-samples-and-notices",
+      "slot": "q1",
+      "i": 2,
+      "from": "Four",
+      "to": "Four, one held by the manager"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-officer",
+      "slot": "q0",
+      "i": 2,
+      "from": "Mine ventilation",
+      "to": "Mine ventilation and gas testing methods"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-officer",
+      "slot": "q1",
+      "i": 1,
+      "from": "Only the worker’s family",
+      "to": "Only the worker’s own family and his school records"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-women-at-night",
+      "slot": "q0",
+      "i": 2,
+      "from": "The manager’s oral permission",
+      "to": "The manager’s oral permission, given to them at the start of each night shift"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-manager-qualifications",
+      "slot": "sit",
+      "i": 0,
+      "from": "No; above 20,000 m³ needs an unrestricted First Class certificate.",
+      "to": "No; above 20,000 m³ a month the mine needs an unrestricted First Class certificate, since restricted ones stop at 20,000 m³ in a month."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-manager-qualifications",
+      "slot": "q0",
+      "i": 2,
+      "from": "A Mining Supervisor’s Certificate",
+      "to": "A Mining Supervisor’s Certificate, with five years’ service there"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-manager-qualifications",
+      "slot": "q1",
+      "i": 0,
+      "from": "Of the current year so far",
+      "to": "Of the current calendar year so far"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-mines-outside-the-code",
+      "slot": "q2",
+      "i": 2,
+      "from": "Only the welfare chapter",
+      "to": "Only the welfare chapter of the Code"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-exams-notices",
+      "slot": "q2",
+      "i": 2,
+      "from": "Get union approval",
+      "to": "Get the approval of the recognised union first"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-certificates",
+      "slot": "q1",
+      "i": 0,
+      "from": "One year after leaving",
+      "to": "One year after the worker leaves the mine"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-appeals-and-unfitness",
+      "slot": "sit",
+      "i": 0,
+      "from": "Yes, unfit persons stop after 30 days, appeal or not.",
+      "to": "Yes. A person declared unfit must stop work after 30 days, appeal or not, and stays off work until the appellate board decides it."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-medical-appeals-and-unfitness",
+      "slot": "q0",
+      "i": 2,
+      "from": "The manager and two workers",
+      "to": "The manager and two workers’ representatives chosen from the mine staff"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-exempt-from-hours",
+      "slot": "q0",
+      "i": 1,
+      "from": "s.13, workers’ duties",
+      "to": "s.13, the duties of employees at work"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-exempt-from-hours",
+      "slot": "q1",
+      "i": 1,
+      "from": "No, only the manager is",
+      "to": "No, only the manager is listed there"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-exempt-from-hours",
+      "slot": "q2",
+      "i": 2,
+      "from": "All of Chapter XII",
+      "to": "All of Chapter XII of the Code"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-stations-and-rooms",
+      "slot": "q0",
+      "i": 2,
+      "from": "Fifty",
+      "to": "Fifty-five"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-staff-qualifications",
+      "slot": "q1",
+      "i": 1,
+      "from": "Five years and a First Class certificate",
+      "to": "Five years’ belowground experience and a First Class Manager’s Certificate of any kind at all"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-equipment-and-duties",
+      "slot": "sit",
+      "i": 2,
+      "from": "Use them for training only and keep them in the room.",
+      "to": "Use them for training only and keep them in the rescue room, apart from the in-service stock, until they are actually needed for drills."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-equipment-and-duties",
+      "slot": "q1",
+      "i": 2,
+      "from": "Within 30 days",
+      "to": "Within 30 days of completion"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-equipment-and-duties",
+      "slot": "q2",
+      "i": 0,
+      "from": "Of any approved type",
+      "to": "Of any approved type, mixed freely"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-readiness-at-the-mine",
+      "slot": "q0",
+      "i": 2,
+      "from": "Six months",
+      "to": "Six months, at the most"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-readiness-at-the-mine",
+      "slot": "q2",
+      "i": 2,
+      "from": "By messenger only",
+      "to": "By messenger only, in a vehicle kept ready"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-becoming-rescue-trained",
+      "slot": "sit",
+      "i": 2,
+      "from": "Yes, with the manager’s certificate.",
+      "to": "Yes, as long as the manager certifies his fitness and long experience for the work."
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-becoming-rescue-trained",
+      "slot": "q0",
+      "i": 2,
+      "from": "Three years",
+      "to": "Three years, at the latest"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-becoming-rescue-trained",
+      "slot": "q2",
+      "i": 2,
+      "from": "Prosecute him at once without a hearing",
+      "to": "Prosecute him at once under the Code, without giving him any hearing or chance to explain first"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-managing-an-emergency",
+      "slot": "q0",
+      "i": 2,
+      "from": "The safety officer at the office",
+      "to": "The safety officer, from the mine office"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-managing-an-emergency",
+      "slot": "q1",
+      "i": 0,
+      "from": "The rescue station superintendent",
+      "to": "The rescue station superintendent, as soon as he reaches the surface of the mine"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-fresh-air-base-and-the-team",
+      "slot": "q1",
+      "i": 2,
+      "from": "Two hours",
+      "to": "Two hours at any one time"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-rescue-costs-and-relaxation",
+      "slot": "q0",
+      "i": 0,
+      "from": "The mine manager",
+      "to": "The mine manager of the mine concerned"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-training-scheme",
+      "slot": "q2",
+      "i": 2,
+      "from": "Repeat the full initial training",
+      "to": "Repeat the full initial training course again from the start"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-special-training",
+      "slot": "q1",
+      "i": 2,
+      "from": "He needs only a medical check",
+      "to": "He needs only a fresh medical check by the doctor"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-special-training",
+      "slot": "q2",
+      "i": 0,
+      "from": "Nothing; he is experienced",
+      "to": "Nothing; he is an experienced operator already employed at the mine"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-trainers-certificates-closure",
+      "slot": "q1",
+      "i": 2,
+      "from": "Notice within 7 days after closure",
+      "to": "Notice within 7 days after the closure, with reasons"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-penalty-enquiry",
+      "slot": "q0",
+      "i": 2,
+      "from": "Five",
+      "to": "Five, at the most"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-penalty-enquiry",
+      "slot": "q2",
+      "i": 0,
+      "from": "Must still record full evidence",
+      "to": "Must still record the full evidence"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-accident-inquiry",
+      "slot": "q0",
+      "i": 2,
+      "from": "Six months",
+      "to": "Six months, at the most"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-accident-inquiry",
+      "slot": "q1",
+      "i": 2,
+      "from": "Only with the employer’s consent",
+      "to": "Only with the employer’s consent, given to it in writing well beforehand"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-compounding-offences",
+      "slot": "q1",
+      "i": 0,
+      "from": "FORM-XXV",
+      "to": "FORM-XXVII"
+    },
+    {
+      "bookId": "rules",
+      "stopId": "rules-compounding-offences",
+      "slot": "q2",
+      "i": 2,
+      "from": "Only after conviction",
+      "to": "Only after conviction, to reduce the sentence imposed"
+    }
+  ]
+}
