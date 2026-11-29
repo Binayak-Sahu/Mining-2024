@@ -46,7 +46,7 @@ function LawTextBody({ book, cite, secs }: { book: LawBookId; cite: string; secs
   if (t.state === "error" || !t.data) return <p className="t-secondary">The Gazette text for this book is not available.</p>;
   const keys = keysFor(t.data, cite, secs);
   return (
-    <div className="space-y-6">
+    <div className="space-y-6" data-family="teal">
       <p className="t-secondary">
         Exact Gazette text for <span className="font-bold text-fg">{cite}</span>. The lesson screens summarise it in plain words.
       </p>
@@ -54,11 +54,11 @@ function LawTextBody({ book, cite, secs }: { book: LawBookId; cite: string; secs
       {keys.map((k) => {
         const paras = t.data!.sections[k] ?? t.data!.extra[k] ?? [];
         return (
-          <section key={k} className="rounded-2xl hairline p-4">
+          <section key={k} className="rounded-[18px] hairline p-4">
             <h3 className="t-label !font-bold text-action-tint-text mb-2">{t.data!.extra[k] ? k : `${WORD[book]} ${k}`}</h3>
             <div className="space-y-3">
               {paras.map((p, j) => (
-                <p key={j} className="text-[16px] leading-[25px] text-fg">
+                <p key={j} className="t-secondary !text-fg">
                   {p}
                 </p>
               ))}
@@ -79,10 +79,10 @@ export function CiteChip({ meta }: { meta: LawScreenMeta }) {
       type="button"
       onClick={() => ctx.open(meta.cite, meta.secs)}
       aria-label={`Read the law: ${meta.cite}`}
-      className="ds-focus inline-flex items-center gap-1.5 min-h-[44px] max-w-[60%] -my-2 rounded-full bg-action-tint px-3 t-label !font-bold text-action-tint-text"
+      className="ds-focus inline-flex items-center gap-1.5 min-h-[44px] max-w-[60%] -my-2 rounded-full bg-action-tint px-3 py-1 t-label !font-bold text-action-tint-text text-left"
     >
       <Scale size={16} className="shrink-0" aria-hidden />
-      <span className="truncate">{meta.cite}</span>
+      <span className="line-clamp-2 break-words">{meta.cite}</span>
     </button>
   );
 }
@@ -92,8 +92,8 @@ export function NumbersStrip({ nums }: { nums: [string, string][] }) {
   return (
     <ul className="grid grid-cols-2 gap-3" aria-label="Key numbers">
       {nums.map(([v, l], k) => (
-        <li key={k} className="rounded-[18px] border-2 border-line border-b-4 bg-surface p-3">
-          <div className="text-[20px] leading-[26px] font-extrabold text-fg tabular-nums">{v}</div>
+        <li key={k} className="rounded-[18px] border-2 border-line border-b-4 bg-surface px-5 py-3">
+          <div className="t-card-title !font-extrabold text-fg tabular-nums">{v}</div>
           <div className="t-label text-fg-2 mt-0.5">{l}</div>
         </li>
       ))}

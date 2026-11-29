@@ -50,20 +50,7 @@ export function SyncCard() {
         </button>
         <input ref={fileRef} type="file" accept="application/json,.json" className="hidden" aria-label="Progress file" onChange={(e) => onFile(e.target.files?.[0])} />
       </div>
-      <div className="t-eyebrow flex items-center gap-2 pt-2">
-        <Scale size={16} aria-hidden /> Law books
-      </div>
-      <p className="t-secondary">Law book progress is saved in its own file. Export and import it the same way.</p>
-      <div className="grid sm:grid-cols-2 gap-3">
-        <button type="button" onClick={downloadLaw} className="btn-3d tone-ghost">
-          <Download size={18} aria-hidden /> Export law progress
-        </button>
-        <button type="button" onClick={() => lawRef.current?.click()} className="btn-3d tone-ghost">
-          <Upload size={18} aria-hidden /> Import law progress
-        </button>
-        <input ref={lawRef} type="file" accept="application/json,.json" className="hidden" aria-label="Law progress file" onChange={(e) => onLawFile(e.target.files?.[0])} />
-      </div>
-      <div className="flex flex-wrap gap-x-6 t-label text-fg">
+      <div className="flex flex-wrap gap-x-6 t-label text-fg" aria-label="Import mode (both files)">
         <label className="flex items-center gap-2 min-h-[44px]">
           <input type="radio" name="sync-mode" checked={mode === "merge"} onChange={() => setMode("merge")} className="w-5 h-5 accent-[var(--action)]" />
           Merge (keep the best of both)
@@ -72,6 +59,19 @@ export function SyncCard() {
           <input type="radio" name="sync-mode" checked={mode === "replace"} onChange={() => setMode("replace")} className="w-5 h-5 accent-[var(--action)]" />
           Replace this device
         </label>
+      </div>
+      <div className="border-t-2 border-line pt-6 mt-6 t-card-title text-fg flex items-center gap-2">
+        <Scale size={20} className="text-fg-2" aria-hidden /> Law books
+      </div>
+      <p className="t-secondary">Law book progress is saved in its own file. The Merge / Replace choice above applies to it too.</p>
+      <div className="grid sm:grid-cols-2 gap-3">
+        <button type="button" onClick={downloadLaw} className="btn-3d tone-ghost">
+          <Download size={18} aria-hidden /> Export law progress
+        </button>
+        <button type="button" onClick={() => lawRef.current?.click()} className="btn-3d tone-ghost">
+          <Upload size={18} aria-hidden /> Import law progress
+        </button>
+        <input ref={lawRef} type="file" accept="application/json,.json" className="hidden" aria-label="Law progress file" onChange={(e) => onLawFile(e.target.files?.[0])} />
       </div>
     </div>
   );

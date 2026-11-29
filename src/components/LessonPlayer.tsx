@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import confetti from "canvas-confetti";
 import { toast } from "sonner";
-import { Heart, BookMarked, RotateCcw, ArrowRight, ShieldAlert, Crown, Trophy, Zap, Map as MapIcon, Check } from "lucide-react";
+import { Heart, BookMarked, RotateCcw, ArrowRight, ShieldAlert, Crown, Trophy, Zap, Map as MapIcon, Check, Target } from "lucide-react";
 import { getLesson, getUnit, UNITS } from "@/content";
 import { usePrefs } from "@/lib/prefs";
 import { genuinelyOpen } from "@/lib/progress";
@@ -334,7 +334,7 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
           <div className="mt-8 grid grid-cols-3 gap-3 w-full">
             {[
               { k: "Total XP", v: `+${xp}`, c: "text-fg", Icon: Zap },
-              { k: "Accuracy", v: `${acc}%`, c: "text-fg", Icon: Trophy },
+              { k: "Accuracy", v: `${acc}%`, c: "text-fg", Icon: Target },
               law
                 ? { k: "Checks", v: `${law.mc}`, c: "text-fg", Icon: Check }
                 : { k: "Hearts", v: `${hearts}/${HEARTS_PER_LESSON}`, c: "text-danger-tint-text", Icon: Heart },

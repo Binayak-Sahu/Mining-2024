@@ -251,7 +251,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         </div>
         {s.law?.nums && <NumbersStrip nums={s.law.nums} />}
         {s.law?.example && (
-          <div className="rounded-[20px] bg-surface-2 p-5">
+          <div className="rounded-[18px] bg-surface-2 p-5">
             <div className="t-label !font-bold text-fg-2 mb-1">Example</div>
             <p className="flow-body text-fg">{nb(s.law.example)}</p>
           </div>

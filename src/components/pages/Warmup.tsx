@@ -238,9 +238,11 @@ export function Warmup() {
       <AnimatePresence mode="wait" initial={false}>
         <motion.div key={`${cur.key}-${i}`} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={stageSlide}>
           {cur.law ? (
-            <LawProvider book={cur.law.book}>
-              <StageRenderer stage={cur.stage} onMistake={onMistake} onDone={onDone} seed={`${cur.lessonId}#${cur.stageIndex}`} screen={cur.screen} />
-            </LawProvider>
+            <div data-family="teal">
+              <LawProvider book={cur.law.book}>
+                <StageRenderer stage={cur.stage} onMistake={onMistake} onDone={onDone} seed={`${cur.lessonId}#${cur.stageIndex}`} screen={cur.screen} />
+              </LawProvider>
+            </div>
           ) : (
             <StageRenderer stage={cur.stage} onMistake={onMistake} onDone={onDone} seed={`${cur.lessonId}#${cur.stageIndex}`} screen={cur.screen} />
           )}

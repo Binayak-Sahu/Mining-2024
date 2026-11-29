@@ -39,8 +39,8 @@ export function LawBookIndex({ bookId }: { bookId: string }) {
 
   return (
     <div className="max-w-[640px] mx-auto px-5 sm:px-6 pt-6 pb-12">
-      <Link href="/" className="inline-flex items-center gap-2 min-h-[44px] t-label text-fg-2 -ml-1" style={{ fontWeight: 700 }}>
-        <ArrowLeft size={16} aria-hidden /> Expedition
+      <Link href="/" aria-label="Back to the expedition" className="w-11 h-11 -ml-2 rounded-full inline-flex items-center justify-center text-fg-2 hover:text-fg">
+        <ArrowLeft size={24} aria-hidden />
       </Link>
       <div className="t-eyebrow !text-action-tint-text mt-4">DGMS 1st class · Paper A · Legislation</div>
       <h1 className="t-display text-fg mt-2">{b.title}</h1>
@@ -64,10 +64,10 @@ export function LawBookIndex({ bookId }: { bookId: string }) {
                 const inner = (
                   <>
                     <span className={`w-10 h-10 shrink-0 rounded-full flex items-center justify-center ${isDone ? "bg-success text-[var(--success-on)]" : open ? "bg-action-tint text-action-tint-text" : "bg-surface-2 text-fg-3"}`} aria-hidden>
-                      {isDone ? <Check size={20} strokeWidth={3} /> : open ? <span className="t-label !font-extrabold">{secsLabel(b, s.secs.slice(0, 1)).replace(/^\D+/, "") || "•"}</span> : <Lock size={18} />}
+                      {isDone ? <Check size={20} strokeWidth={3} /> : open ? <span className="t-label !font-extrabold">{stops.indexOf(s) + 1}</span> : <Lock size={18} />}
                     </span>
                     <span className="flex-1 min-w-0">
-                      <span className="block t-label !text-[16px] !font-bold text-fg">{s.t}</span>
+                      <span className={`block t-card-title ${open ? "text-fg" : "text-fg-2"}`}>{s.t}</span>
                       <span className="block t-label text-fg-2 truncate">{secsLabel(b, s.secs)}</span>
                     </span>
                   </>
@@ -79,7 +79,7 @@ export function LawBookIndex({ bookId }: { bookId: string }) {
                         {inner}
                       </Link>
                     ) : (
-                      <div className="tile-3d w-full flex items-center gap-3 px-4 py-3 min-h-[64px] text-left opacity-60" aria-label={`${s.t}, locked`}>
+                      <div className="tile-3d w-full flex items-center gap-3 px-4 py-3 min-h-[64px] text-left" aria-label={`${s.t}, locked`}>
                         {inner}
                       </div>
                     )}
