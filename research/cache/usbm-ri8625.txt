@@ -1,0 +1,3612 @@
+/ PB82201336
+
+l
+
+\11111\ \\111111\111111\ \\\ \111\
+
+'I
+
+J
+
+'------------
+
+Report of Investigations 8625
+
+.,
+
+.
+
+Diagnostics of Sealed Coal Mine Fires
+By J. M. Kuchta, A. L. Furno, L. E. Dalverny,
+M. J. Sapko, and C. D. Litton
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+James G. Watt, Secretary
+BUREAU OF MINES
+Robert C. Horton, Director
+
+u.s. D~~:~~~~~~g:~:merceKUI.
+
+National Technical Intormation Service
+Springfield, VirgInia 22161
+
+This publ ication has been cataloged as follows:
+
+Diagnostics of sealed coal mine fires.
+(Report of invesrigarions / Unired Srares Deparcmenr of rhe Imerior,
+Bureau of Mines; 8625)
+Bibliography: p. 25.
+Supr. of Docs. no.: I 28.23:8625.
+I. Coal mines and mining-Fires and fice prevenrion. 2. Fire derec[Drs-Tesring. I. Kuchra, J. M. II. Series: Report of invesrigarions
+(Unired Srares. Bureau of Mines) ; 8625.
+
+TN23.U43
+
+[TN31S]
+
+622s [622' .8]
+
+81-607106
+
+AACR2
+
+REPORT DOCUMENTATION
+
+PAGE
+
+z.
+
+11. REPORT NO.
+
+Bur1ines RI 8625
+
+4. nu•• nd Subtltl.
+
+So. ~ DetII
+
+March 1982
+
+Diagnostics of Sealed Coal Mine Fires
+
+60
+
+7. Autftor<.)
+
+J. M. Kuchta, A. L. Furno, L. E. Dalverny, M. J.
+c;.,nlr,-,
+
+"nn
+
+r
+
+n
+
+T,; ttnn
+
+9. "'rf""",I"lI O... nintlon N......nd Add,...
+
+Pittsburgh Research Center
+Bur eau of r1in es
+Cochrans Mill Road, P.O. Box 18070
+Pittsburgh, PA 15236
+
+u. CaMnctfC) . . car.nt(Gl .....
+(Cl
+
+lGI
+1L T,.. til "-poot II ~ C-.cl
+
+Office of the Director--Minerals Health & Safety Technology
+Bureau of prines
+U.S. Department of the Interior
+T.T~ ~h .;~~ r,-,n
+nr ?n?lt'
+
+Report of
+Investigations
+
+1---------------- coal
+The Bur~~~'-~{ Mines investigated fou"r' simulated ----------------1
+gob fires to obtain a more reliable data base
+16. ~ (Umlt: 200 - a s )
+
+for defining the state of a seeded mine fire and to
+evaluate the rerformance of various fire detectors.
+The fires were conducted in a multiple-entry section
+of the Bruceton Experimental ~Iine by heating
+4.00l) to ::!l,OOO pounds of rubblized bituminous coal
+to ignition and monitoring the temperature, gas
+emiss:ons. and smoke under ventilated and sealed
+combustion conditions. Product gas concentrations
+depended upon the coal bed size. -coal temperature,
+heating rate. and oxygen concentration or ventilating condition but varied little after the fires were
+sealed. Expressions are given that define the temporal \'ariations of CO and 0, after sealing when
+the coal tempe,ature decreased rapidly. The COl
+CO, ratio is a more sensiti\-e fire indicator than the
+CO't.O, ratio. although the latter 1S universally
+used for detecting the incipient state of a coal fire.
+In comparison, the J ones- Trickett ratio
+CO, -+- ~CO - ~,~ H.
+
+60,
+
+1-----------17. Document Ana"....
+
+L
+
+is less reliable for this purpose, The best detector
+for determining the state of a mine fire after it has
+been sealed was a prototype submicrometer smoke
+particulate sensor. Limitations of the various ·detector systems are also discussed.
+
+0-1010'-
+
+Mine fires - sealed
+Coal mines
+Mine gases - detectors
+
+~
+
+-------------------1
+
+COSATI ~~/G~D
+
+160 A".il.bll;ty SbNmetn
+
+11. 5Kum, CIna (Thn ~
+
+Unclassified
+Unlimited release by NTIS
+(See AHSI-Z:!9.181
+
+n. ..... ttI~.
+
+32
+
+2l1. ~ cae. (71jn ~)
+
+Uncrassl! led -
+
+OfIT'IONAL I'OIftII T17 C4-m
+l ' _ r l y NTI~35l
+
+e.a-ttle--
+
+\
+CONTENTS
+
+Abstract •••••••••••••••••••••••••••••••••••••••••••••••••••• '," .'...............
+In t roduc t ion •••••••••••••••••••••••••••••••••••••••••••••',. • • • • • • • • • • • • • • • • • • • • •
+
+1
+1
+
+Description of sealed mine fire tests..........................................
+
+2
+
+Experimental results ••••••••••••••••••••••••••••
+
+8
+
+'e..............................
+
+Temperature histories.....................................................
+
+8
+
+Thermal wave velocities ••••••••••••••••••••••••••••••••••••••••• '..........
+
+11
+
+Product gas analyses in fire zone.........................................
+Product gas analyses beyond fire zone.....................................
+Relative performance of analyzers.........................................
+Discussion.......... •••••••• •••••••••••••••••••••••••••••••••••••••••••••••••••
+
+12
+15
+15
+16
+
+Rate of 02 consumption ••••••••••••••••••••••••••••••••••••••••••'•••••• e·e..
+Rate of CO formation ••••••••••••••••••••••••••••••••••• '...................
+
+16
+17
+
+Ratios of gaseous products................................................
+Smoke particulate
+Conclusions. • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
+References ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+22
+23
+25
+
+formation...............................................
+
+e.........
+
+19
+
+ILLUSTRATIONS
+1.
+
+10.
+
+Perspective drawing of multiple-entry test section in sealed mine fires at
+Bruceton Experimental Mine ••••••••••••••••••••••••••••••••••••••••••••••
+Diagram of multiple-entry test section showing gas-sampling stations and
+ventilation stoppings in sealed mine fires ••••••••••••••••••••••••••••••
+Smoldering coal combustion after 5 hours of heating in sealed mine fire
+SCMF-1 •••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••-.
+Remote instrument control center for sealed mine fires ••••••••••••••••••••
+Temperature histories at three levels on vertical axis of conical coalbed
+(4,000 pounds) for fire SCMF-1 ••••••••••••••••••••••••••••••••••••••••••
+Temperature histories at three levels on vertical axis of ellipsoidal
+coalbed (8.400 pounds) for fire SCMF-2 ••••••••••••••••••••••••••••••••••
+Temperature histories at three levels on vertical axis of rectangular
+coalbed (16.500 pounds) for fire 8CMF-3 •••••••••••••••••••••••••••••••••
+Temperature histories at three levels on vertical axis of rectangular
+c oa 1 bed (21.000 pound s) for fire SCMF- 4'•••••••••••••••••••••••••••••••••
+Temperature histories at four locations on horizontal axis of rectangular
+coalbed for fire SCMF-4 ••••••••••••••••••••• ~...........................
+Product gas concentrations versus time in fire zone (station S3) for fire
+
+11.
+
+Product gas concentrations versus time in fire zone (station 83) for fire
+
+12.
+
+Product gas concentrations versus time in fire zone (station S3) for fire
+
+13.
+
+Product gas concentrations versus time in fire zone (station S3) for fire
+
+14.
+
+Product gas concentrations versus time at remote station (SI0) from fire
+zone for fire SCMF-4 ••••••••••••••••••••••••••••••••••••••••••••••••••••
+Semilog plots of the variation of O2 consumption with time in fire zone
+(station 83) for sealed min~ fires ••••••••••••••••••••••••••••••••••••••
+Semi log plots of the vRriation of CO formation with time in fire zone
+(station 53) for sealed mine fires ••••••••••••••••••••••••••••••••••••••
+Log-log plots of the variat,ion of CO formation with time in fire zone
+(station 53) for sealed mine fires ••••••••••••••••••••••••••••••••••••••
+
+2.
+3.
+
+4.
+5.
+6.
+7.
+8.
+9.
+
+SCMF-l •••••••••••' . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+SCMF-2 ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+SCMF-3 •••••••••••••••••••••••••••••••••••••' . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+SCMF-4.. • ••••• ••••••••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+15.
+16.
+
+17.
+
+3
+
+4
+6
+7
+8
+
+9
+9
+
+10
+11
+12
+13
+13
+14
+
+15
+
+17
+18
+18
+
+ii
+lLLUSTRATIONS--Continued
+18.
+19.
+20.
+21.
+22.
+
+CO/C0 2 , CO/60 2 , and Jones-Trickett (JT) ratios in fire SCMF-2.............
+CO/C0 2 , CO/60 2 , and Jones-Trickett (JT) ratios in fire SCMF-3.............
+CO/C0 2 , CO/60 2 , and Jones-Trickett (JT) ratios in fire SCMF-4.............
+Variation of CO and smoke particulate concentrations with time in fire
+SCMF-4 at a station (S7) 125 feet from the center of coalbed............
+Semilog plot of smoke particulate concentrations and maximum coalbed temperature versus time in fire SCMF-4.....................................
+
+20
+20
+21
+22
+23
+
+TABLES
+1.
+2.
+3.
+4.
+5.
+
+Proximate and ultimate analyses of Bruceton Safety Research Mine coal
+(Pittsburgh bituminous seam)............................................
+Test conditions and scenarios for simulated coal mine gob fires in Bruce-
+
+5
+
+ton Experimental Mine...................................................
+
+5
+
+Average thermal wave velocities along vertical and horizontal axis of
+coalbed in sealed mine fires............................................
+Relative performance of gas analyzers in sealed mine fires................
+CO/C0 2 , CO/60 2 , and Jones-Trickett (JT) ratios for sealed mine fires......
+
+12
+16
+20
+
+(.
+DIAGNOSTICS OF SEALED COAL MINE FIRES
+
+by
+J. M. Kuchta, 1 A. L. Furno, 2 L. E. Dolverny,3
+M. J. Sopko,4 and C. D. L ittan 5
+
+ABSTRACT
+The Bureau of Mines investigated
+four simulated coal gob fires to obtain a
+more reliable data base for defining the
+state of a sealed mine fire and toevaluate the performance of various fire detectors.
+The fires were conducted in a
+multiple-entry section' of - the Bruceton
+Experimental Mine by heating 4.000 to
+21.000 pounds of rubblized
+bitUMinous
+coal to ignition and monitoring the tem~
+perature. gas emissions. and smoke under
+ventilated and sealed combustion conditions.
+Product gas
+concentrations
+depended upon the coal bed size. coal
+temperature. heating rate. and oxygen
+concentraiion o~ ventilating condition
+but varied little after the fires were
+
+sealed.
+Expressions are given that define the temporal variation of CO and 02
+after sealing when the coal temperature
+decreased rapidly. The CO/C02 ratio is a
+more sensitive fire indicator than the
+CO/t:.02 ratio. although the latter .is universally used for detecting the incipient
+state of a coal fire.
+In comparison. the
+.
+CO 2 + 3/4 CO - 1/4 H2
+Jones-Tn.ckett ratio
+tl0
+.
+2
+is less reliable for this purpose.
+The
+best detector for determining the state
+of a rnine fire after it has been sealed
+was a prototype submicrometer smoke particulate sensor. Limitations of the various detector systems are also discussed.
+
+INTRODUCTION
+
+An uncontrolled fire in an underground coal mine frequently can only be
+attacked by sealing off the fire zone. or
+the entire mine in th~more drastic situations. The sealing operation itself can
+pose a high risk to the miners, although.
+this risk can be greatly reduced by use
+of the remote-sealing technique developed
+
+1supervisory research chemist, retired.
+2supervisory physical scientist.
+3Research physicist.
+4Che~ical engineer.
+SSupervisory research physicist.
+All authors are with Pittsburgh Research
+Center, Bureau of Mines, Bruceton, Pa.
+
+under a Bureau of Mines contract (11).6
+Nevertheless. once a mine fire has~een
+sealed. the problem then arises as to
+when and under what conditions can the
+sealed area be opened without the risk of
+reignition or explosion. Thepossibility
+always exists that restoration .of the
+mine ventila~ion air may rekindle an extinguished fire. which in turn could ignite pockets of flammable mine gas-air
+mixtures that· have accumulated in the immediate area.
+Reignitions have been
+known to occur even after the mine fire
+areas were flooded with water (10). Prudent decisions in mine fire recovery and
+~Jnderlined numbers
+
+in parentheses refer
+to items in the list of references
+at the end of this report.
+
+2
+
+rescue operations are not always possibl~
+because of the complexities of sealed
+mine fires and the
+uncertainties of
+available data for making such decisions.
+The state of a coal mine fire is
+normally determined by analysis of mine
+air samplings taken inby and outby the
+fire zone.
+If the fire is only in the
+incipient stage, that is. self-heating
+with no incandescence, the main gaseous
+products are expected to be CO. CO 2 , and
+CH 4 (~).
+If the fire is in a glowing or
+flaming co~bustion stage. the products
+will be mainly CO. CO 2 • CH 4 • and H2 •
+Generally. the fire condition is predictable from the ratios of these gaseous
+products and the consumed oxygen.
+In
+either case. continuous Monitoring of the
+mine air composition is necessary to define the transitory fire and explosion
+conditions and to reveal any significant
+trends.
+The Bureau has demonstrated the
+utility of continuous-gas-monitoring systems in detecting spontaneous combustion
+in a coal mine (1) and in facilitating
+the sealing. reventilation, and recovery
+of a mine fire area (3).
+However. these
+and other field experiences indicated
+that a reliable interpretation of mine
+fire gas data requires not only a good
+data base but also a broad understanding
+of the diagnostics of sealed mine fires.
+
+research has included both laboratoryscale and full-scale fire studies.
+Of
+particular interest in such studies have
+been the variation of mine fire gas compositions with temperatures and propagation rates. effects of ventilation air.
+response of the fire to sealing. and effects of scaling factors.
+Such information has been documented for relatively
+small tunnel-type fires in which Model
+ducts were lined with coal (~).
+The
+present work extends these data to fullscale fires in which various size piles
+of a bituminous coal (Pittsburgh seam)
+were ignited to simulate a gob fire.
+These experi~ents were conducted in the
+Bureau's Experimental Mine at Bruceton.
+Pa •• and monitored by a new remote instrumentationfacility which was equipped
+with a video system and various data acquisition systems. Mine fire temperature
+and gas composition data were defined
+temporally and spatially for four different size coal rubble fires (2 to 10.5
+tons) that were sealed after the burning
+became fully developed. Different criteria for predicting the initiation. propagation. and extinction of such mine fires
+are discussed. and performance data are
+compared for
+thermal- and combustionproduct-type detectors. A more complete
+report on the performance evaluation of
+the fire detectors used was published in
+1980 <.~).
+
+To develop improved guidelines for
+fighting mine fires. the Bureau's ongoing
+DESCRIPTION OF SEALED MINE FIRE TESTS
+The four sealed mine fire tests were
+performed in a multiple-entry section of
+the Bruceton Experimental Mine.
+A perspective drawing of the mine test section
+appears in figure 1. together with a detailed
+drawing of the fire zone. The
+multiple-entry section consisted of five
+parallel rooms that were connected to a
+cornmon intake airway and a common return
+or exhaust airway; all rooms were cement
+lined to protect against ignition of
+the mine coal seam.
+A section
+of one
+room
+(No.6) was modified to form a
+
+circular-archshaped, tunnel and lined with
+fire or insulating brick.
+This resulted
+in a fire zone that measured 20 feet wide
+at the floor, 5-1/3 feet high at the center, and 28 feet long; total
+length
+of a room passageway was approximately
+200 feet with each coal pillar a nominal
+90 feet long.
+Temporary stoppings were
+erected at appropriate points to direct
+the ventilating air into the fire zone
+and to restrict the flow patterns of the
+mine fire gases throughout the multipleentry test section (fig. 2).
+
+/
+
+\
+
+.,,'
+I
+
+.:~'
+
+~'~~~ ;
+
+-"
+
+3
+
+SEALED COAL MINE. fIRE
+1ES1 ARE.A
+
+.FIGURE 1.' pe<spec"ve draw'ng o! ",uh'ple..ntlY 'es' sec"on 'n seo
+b;perimento \ Mine.
+
+s
+
+led
+n"ne h,e
+
+0' Bruceton
+
+4
+
+2 LEFT BUTT .S9
+
+D
+
+Sump
+0 .S7r-83
+
+I LEFT BUTT
+
+0 81
+
+:---
+
+.S8
+
+.....
+
+r--'
+
+S6
+
+•
+
+Rooms
+
+7
+
+8
+
+f
+
+t
+
+5
+
+4
+
+0
+84
+
+0
+86
+
+t
+6
+
+S5
+
+•
+
+wI
+
+I
+
+\I')
+
+a::
+
+;:)
+
+0
+85
+
+0$3
+S2
+
+•
+
+•
+
+88
+0
+D
+
+t
+
+0 LEFT BUTT
+
+u
+
+a::
+
+<l:
+
+t
+
+81
+
+SA
+
+0
+
+z
+<l:
+
+:::l!:
+
+-
+
+II
+
+LEGEND
+.SI-.SIO Sampling stations
+081-088
+
+-=r:
+
+=n=
+
+Boreholes
+Brattice stopping
+Bulkhead
+
+'j1L" Bulkhead with door
+_
+
+Intake airflow
+----< Exhaust airflow
+
+n
+
+o
+,
+
+50
+Scale, feet
+I·
+
+I
+
+FIGURE 2•• Diagram of multiple.entry test section showing gas-sampling stations and ventilation stop·
+pings in sealed mine fires.
+
+Run-of-the-mine bituninous coal fron
+the adjacent Bruceton Safety Research
+Mine was used in
+these experiments.
+Proximate and ultimate analyses of the
+coal are given in table 1.
+The coal was
+loaded in the fire zone to simulate a gob
+pile of sone predetermined shape and
+size. then ignited under a ventilating
+condition to produce a fully developed
+fire. and subsequently sealed for a week
+or more.
+The mass of the coalbed ranged
+from 4.000 to 21.000 pounds and was ignited by II-inch-diameter ring heaters
+and/or 48-inch elongated tube heaters
+that were centrally positione'd in ,the
+coalbed. generally near the top surface;
+the number of heaters used in each fire
+
+is given in table 2. Both slow and rapid
+ignition conditions were investigated.
+The first three fires (SCMF-I. 2. and 3)
+involved relatively rapid ignition (5 to
+6 hours) and coalbed sizes ranging from
+4.000 to 16.500 pounds; the fourth fire
+(SCMF-4) involved very slow ignition (65
+hours) and a'2I.OOO-pound bed.
+Table 2
+summarizes the different test conditions
+used for the four fire scenarios. including the tines for sealing and reopening
+the mine test entry; the indicated shapes
+for the coalbeds represent gross descriptions of their actualgeonetrical configurations.
+The
+first
+fire provided
+preliminary data for checking out the
+instruT:lentation.
+
+5
+I
+
+TABLE 1. - Proximate and ~ltimate analyses of Bruceton Safety Mine
+coal (Pittsburgh bituminous seam),! percent
+
+I As received I Moisture free I Moisture and ash free
+
+----------l--:..;;;:;,.....:~-=-P=-RO~X=:-:I==-MATEANALYS I S
+
+None
+1.5
+None
+41.1
+38.9
+39.5
+58.9
+55.8
+56.6
+None
+3.8
+3.9
+As h •••••••••••••'.
+ULTIMATE ANALYSIS
+Hydrogen •••••••••
+5.7
+5.6
+5.5
+Carbon ••••••••.••
+79.7
+81.0
+84.3
+Nitrogen •••••••••
+1.8
+1.8
+1.9
+Oxygen •••••••••••
+7.9
+6.6
+6.9
+Sulfur •.••...••••
+1.2
+1.2
+1.2
+None
+Ash ••••....••••••
+3.8
+3.9
+lHeating value, 14,_500 Btu/1b (calculated from ultimate analysis).
+
+Moisture •••••••••
+
+Volatiles •••••••• ·
+Fixed carbon •••••
+
+TABLE 2. - Test conditions and scenarios for simulated coal mine
+gob fires in Bruceton Experimental Mine
+SCMF-l
+
+SCMF-2
+
+SCMF-3
+
+SCMF-4
+
+Coal bed:
+lConica1 2Hemie11ipsoida1 2Rectangu1ar prism 2Rectangu1ar prism
+Sha pe .• .' ..•••••••
+~18 x 14 x 2-1/2
+~18 x 14 x 1-1/2
+Size ••••••• feet •• ~8 x 6-1/2 ~13 x 9 x 4-1/2
+Mass ••••• pounds ••
+4,000
+8,400
+16,500
+21,000
+Ventilation rate
+before sealing
+ft/min ••
+100-200
+100
+100
+50
+Ignition source:
+Ring heaters,
+II-inch diameter
+1
+1
+2
+2
+Tube heaters,
+42-inch length,
+12 inches apart
+2
+2
+2
+2
+'Mine fire scenario,
+hours:
+, Ignition time .'•••
+6
+5
+6
+65
+Sealing time •••••
+24
+23
+27
+94
+Reopening time •••
+387
+313
+190
+427
+None
+Resealing time •••
+316
+None
+.None
+2d reopening time
+None
+None
+None
+529
+lOimensions refer to maximum base diameter and height of bed, respectively.
+20imensions refer to maximum length, width, and height of bed, respectively.
+Fire growth or decay was monitored
+by temperature and combustion product
+sensors. The coal temperatures were measured by a vertical array of thermocouples at the center of' the coa1bed and by
+a horizontal array at various distances
+from the vertical axis of the bed; thermocouples were equally spaced at 1- or
+
+o
+
+2-foot intervals, - depending
+upon the
+-dimensions of the coa1bed. ~ine gas.temperatures were also measured during the
+fires.
+However, these data are not included in this report since they displayed little variation with time at remote distances from the fire zone.
+
+~
+
+I
+
+6
+
+The gaseous combustion products were
+measured by an array of detectors at each
+of the sampling stations shown in figure 2. Samples of the gases at each station were taken at fixed time intervals
+by programed sampling valves and analyzed
+by specific detectors for CO, C02' CH4'
+and 02; also, grab samples were periodically taken for gas chromatographic
+analyses to determine H2 formation and to
+check reliability of the different analyzers.
+The
+various
+detectors
+or
+analyzers that were used follow: 7
+
+co:
+
+Mine Safety Appliance, MSA Lira
+model 300;
+Infrared Industries, IRI model
+702-002
+
+Beckman Instruments, model 865;
+Infrared Industries, IRI model
+702-054
+Beckman Industries, model 865;
+Infrared Industries, IRI model
+702-053
+Mine
+Safety
+Appliance,
+MSA
+model 802;
+Beckman Instruments, model 855;
+Edmont Wilson,
+model 60-620;
+Taylor, Servomex, model OA. 272
+In addition,
+submicrometer
+smoke
+particulate concentrations were measured
+in one of the fires (SCMF-4) to compare
+
+FIGURE 3. - Smoldering cool combustion after 5 hours of heating in sealed mine fire SCMF-l.
+
+7Re ference to specific trade names is made
+endorsement by the Bureau of Mines.
+
+for information only and does
+Reproduced from
+best available copy.
+
+not imply
+i
+I
+~
+
+;
+
+,,'
+
+7
+the ~eli~bility of such ~easurements with
+those of temperature and gaseous ~oQbus­
+tion products for determining the state
+of the mine fire.
+The smoke detector was
+a prototype model developed by Litton.
+Graybeal. and Hertzberg (8) and was specifically compared with~a CO detector.
+I~
+these comparisons an Ecolyzer detector (Series 2000) was used for low CO
+concentrations (~SOO ppm) and IRI model
+702-002 for
+high
+CO
+concentrations
+()SOO ppm). The smoke emission that can
+occur in such fires is shown in figure 3;
+this photograph was taken during the
+smoldering combustion stage of the SCMF-1
+fire after Shours of heating. "
+
+....",----'\
+,~.aaGi.
+1
+
+I i,
+
+,," \ '."CiGiCiQi
+
+Signal outputs of the temperature.
+gas. and smoke detec~ors were fed to a
+data logger system in the mine test entry
+and eventually to an instrument control
+center above the mine. 'The remote data
+control center was initially located in a
+pair of field trailers (fig. 1) but later
+installed in a laboratory building as a
+more permanent facility.
+Figure 4 shows
+the remote instrUment control facility.
+which is' equipped with various gas analyzers. recorders. a computer printout
+terminal. and other
+data acquisition
+instrumentation; 'it .lso has a video
+capability for observing the status of a
+mine fire •
+
+• • 6'
+
+..
+
+"~_=-Ci.aCi"gj
+
+i
+
+.i
+
+"
+
+- -.......
+,' • ,•" ,",~
+' ~,'.. J«
+~~=--,
+
+,
+
+,
+
+'I
+
+:
+
+1--=
+'~~
+
+,
+
+j
+
+.
+
+--:.J '
+
+--,-
+
+FIGURE 4.• Remote instrument control center for sealed mine fires.
+
+:::::==:;;:;n~;:===~~1
+~~Ced
+from
+\
+
+\L.-=--------I
+
+best available copy·
+
+--J
+
+1
+
+•
+
+....,,;;;.._: I'
+
+8
+
+EXPERIMENTAL RESULTS
+Sustained fires were achieved in
+each of the four fire scenarios described
+in table 2.
+Reignition after re~pening
+the sealed mine fires occurred only in
+the initial scenario (SCMF-l). which was
+primarily intended to serve as a "shakedown test" of the monitoring systeos.
+A
+brief description of each fire and the
+
+response of the various oonitoring systems is given herein.
+In all the fire
+scenarios, the initial teMperature rises
+prior to ignition should not be construed
+as being due to self-heating of the coal
+but rather to the external application of
+heat.
+
+Temperature Histories
+
+1,000,.-----,----,----.,------,-----,---.,.----,
+
+SCMF-l.--This scenario involved the
+smallest quantity of coal. a 4.000-pound
+conical bed. and relatively early ignition (6 hours) by the electrical resistance heaters used in this work. Figure 5
+shows the temperature histories obtained
+at three levels on the vertical. central axis of the conical coalbed. As
+indicated by temperature
+measurements
+closest to the top of the coalbed. the
+bed temperature rose rapidly to nearly
+600 0 C prior to sealing (24 hours) and.
+after leveling off. increased abruptly to
+over 950 0 C because of apparent flaming
+combusti.on.
+Temperatures at both this
+location and the other bed locations
+peaked only after the test entry had been
+sealed for over 40 hours. Although these
+temperatures
+subsequently
+decreased
+sharply, they peaked again before the
+entry was reopened at 387 hours; apparently the sMoldering coal became inflamed
+as a result of air leakage. which was
+indicated by the gas analyses. Since the
+middle and bottom coalbed temperatures
+were still above 300 0 C when the Mine was
+reopened. it is not surprising that the
+temperature data indicated the coal bed
+reignited upon being reventilated.
+
+900
+
+800
+
+700
+
+.;; 600
+~
+
+0::
+
+240
+
+320
+
+400
+
+480
+
+560
+
+TIME, hours
+
+FIGURE 5.• Temperature histories at three lev·
+els on vertical axis of con ical coal·
+bed (4,000 pounds) for fire SCMF·l.
+
+9
+
+SCMF-2.--The second scenario utilized a shallow hemiellipsoidal coalbed
+(8,400 pounds) that was roughly twice as
+large in mass as that used in SCMF-l; i t
+had similar times for igniting (5 hours),
+sealing
+(23
+hours),
+and
+reopening
+
+(313 . hours).
+Temperature histories in
+the central region of the coalbed for
+this fire are shown in figure 6.
+As in
+the initial fire, the coal bed temperatures near the surface rose rapidly after
+ignition and peaked (>600 0 C) at the time
+of sealing or after sealing, depending
+upon their location.
+However, in this
+experiment, all three bed temperatures
+eventually
+fell
+to
+below
+100 0 C
+-150 hours
+after sealing and did not
+rise after reventilation of the test entry at 313 and 529 hours.
+
+700r--,------,--....,------,--....,-----,-------,
+
+100
+
+150
+
+200
+
+250
+
+SCMF-3.--In this fire, the igniting
+(6 hours) and sealing (27 hours) times
+were essentially the same as in the
+first two fires, but the reopening time
+(190 hours) was much earlier and the
+coalbed mass (16,500 pounds) and shape
+(rectangular prism) were different. Figure 7 shows the temperature histories of
+the coalbed for this fire, in which peak
+temperatures were about 750 0 C. Although
+the top thermocouple indicated some evidence of reignition -70 hours after sealing, the coalbed temperature remained
+below 100 0 C after reventilation, similar
+to the SCMF-2 fire.
+
+350
+
+TIME, hours
+
+FIGURE 6•• Temperature histories at three levels on vertical axis of ellipsoidal
+coalbed· (8,400
+paunds) for fire
+SCMF-2.
+
+SCMF-4.--The final fire was also
+made with a rectangular coalbed. It differed from SCMF-3 in that the bed was
+
+800.----...,-------,r-----:-;------r---....,....------r----r-----.---~--...,
+
+r""
+I I
+
+(.) 600
+
+~
+
+I
+
+a:
+~
+
+~ 400
+
+/
+
+\
+
+I
+
+5
+
+I
+
+W
+
+I
+
+~
+
+'-- ''(11/2 feet
+\
+
+.\-----r'
+
+I
+
+r-- 200
+
+Ig
+
+//;'
+
+.,/
+
+//
+
+~~
+
+--",
+\
+
+;,/- ' - . . . . \--------0 feet
+
+--
+
+~
+
+\
+
+.........
+
+/
+
+0==:t.=~-=-;':......J.---l~---l...-
+
+20
+
+'
+
+__ ...... ~~
+
+/
+
+I·~
+
+lv' -
+
+1/2 fool
+----.L.:....:.=...:..:...:..:~~
+
+40
+
+_ _..L..
+60
+
+L __ __ l .
+
+80
+
+100
+
+...L
+
+...l-.-
+
+120
+
+140
+
+L___ ___l._...l.._
+
+160
+
+180
+
+TIME, hours
+
+FIGURE 7. - Temperature histories at three levels on vertical axis of rectangular coalbed
+(16,500 pounds) for fire SCMF-3.
+
+_J
+
+200
+
+10
+larger (21,000 pounds) and the igniting
+(65 hours), sealing (94 hours), and reopening (427 hours)
+times
+were much
+later. Prior to ignition. the maximum
+temperature measured in· the coalbed was
+approximately 70 0 C. near the surface
+(fig. 8). The top and middle bed temperature peaked at slightly over 800 0 and
+
+respectively, before sealing.
+550 0 C.
+Burning appeared to be sustained in the
+middle of the bed for about 250 hours after the test was sealed. after which bed
+temperatures fell to below 100 0 C and did
+not rise after reventilation
+of the
+entry.
+
+I,OOO,.-----r---,...-------,------r----,.------,.---""T""---,------,
+
+800
+
+,~
+
+1\\,1\
+
+u
+
+0
+
+I
+
+~
+
+w
+a::: 600
+::>
+
+t
+
+\
+
+I'
+
+,'\ """,,
+,
+\
+I
+',.., 0 feet
+I
+,
+,I \
+
+l-
+
+<{
+
+a:::
+
+w
+
+a.
+
+:::i!:
+
+w
+
+~
+
+400
+
+I
+I
+
+....
+
+I
+I
+
+200
+
+0
+
+( 2 feet
+
+~
+
+-
+
+J
+50
+
+I foot
+
+\f-
+
+I
+
+,,,
+
+,,,
+
+100
+
+\
+
+.........
+
+_- ----------
+
+150
+
+" '~~
+
+-
+
+200
+
+-
+
+...........
+
+250
+
+......
+
+.(
+
+- -.-.... ....... --
+
+... ... .....
+
+-- -----
+
+300
+
+350
+
+400
+
+450
+
+TIME, hours
+FIGURE 8•• Temperature histories at three levels on vertical axis of rectangular coalbed (21,000 pounds)
+for fire SCMF·4.
+
+(
+
+)1
+
+Generally, the fires spread More.
+rapidly horizontally than vertically down
+through the coalbed.
+Also, the propagation tended to extend farther upstream
+than
+downstream
+of
+the
+ignition
+sources(s) apparently because
+of the
+greater . availability of fresh oxygen at
+the upstream end, particularly during the
+ventilation stage, that is,· prior to
+sealing; this assumes the ventilation air
+becomes more vitiated in passing across
+the burning coalbed.
+Figure 9 shows the
+horizontal temperature histories obtained
+at four upstream positions in SCMF-4.
+Note that the .100 0 C level was reached
+at the 6-foot horizontal station
+in
+900
+
+800
+
+I
+
+700
+
+1\
+1\
+I~
+I f.-O foet
+I
+(
+I
+
+600
+~
+
+.J
+a:
+
+\
+\
+
+500
+
+...:::>
+a:
+'" 400
+
+,f
+"
+
+UJ
+Cl.
+
+::;
+
+...
+
+UJ
+
+I
+
+300,
+
+t,
+
+\ ,,"
+\
+\
+
+I
+
+\
+
+I
+
+2.00
+
+\
+I
+
+\
+\
+
+I
+
+I
+
+,..
+
+'-t--
+
+Ignillo
+.,/
+
+I
+
+60
+
+--- --,
+
+"
+
+--
+
+Reopening
+
+,
+
+I
+
+:/5eOllng
+
+"-
+
+\.6 fee'
+
+\
+
+I
+100
+
+2. feel
+
+\
+
+\
+
+8 feel .... -___
+
+\
+\
+
+, .-" - "_. _~" -..,=.-=.",,=~
+,
+12.0
+
+180
+2.40
+300
+TIME, hours
+
+360
+
+\
+
+\
+
+42.0
+
+480
+
+FIGURE 9.• Temperature histories at four loco·
+tions on horizontal axis of rectangular coalbed for fire SCMF·4.
+
+approximately 85 hours, whereas in figure 8, this temperature was not realized
+at the 2-foot vertical station until 95
+hours had elapsed~
+The other fires gave
+a similar trend to that displayed by
+SCMF-4.
+Thernal Wave Velocities
+Propagation of the fires after ignition was greater with the larger coalbeds,
+which were
+relatively shallow
+(1-1/2 or 2-112 feet). This was largely
+attributable to the greater bed ventila~
+tion expected with the shallower beds and
+the fact· that an additional ring heater
+was used for their ignition.
+Table 3
+sumnarizes .the average thermal wave velocities that were deduced
+fron the
+temperature-tine profiles found at,various vertical (central axis) and horizontal (najor axis) stations in the bed.
+The
+downward
+thermal velocities
+at
+100 0 and 200 0 C temperature levels were
+between 0.25 and 0.55 inlhr for SCMF-l
+and 2 and between 0.66 and 0.80 inlhr for
+SCMF-3 and 4.
+These values roughly
+approximated the Maximum linear burning
+rates of the coalbeds.
+Generally, the
+horizon.tal ther:mal wave rates were about.
+four times greater than th~ vertical
+rates, but the former could not be precisely
+defined for
+the
+conical or
+ellipsoidal coalbeds (SCMF-l and 2). The
+vertical rate data for these coal gob
+fires were not greatly different from
+those reported for small coal tunnel
+fires (2); however, the horizontal rates
+were m~ch lo~er than those found in the
+tunnel fires because the latter involved
+noticeably higher ventilation rates and
+much
+lower
+radiative
+heat
+losses.
+
+12
+TABLE 3. - Average thermal wave velocities along vertical and horizontal
+axis of coalbed in sealed mine fires
+Thermal wave velocity, 1 in/hr
+Downward
+Horizontal
+
+Test
+
+Height (nominal)
+of bed, feet
+
+SCMF-l
+
+6-1/2
+
+Weight
+of coal,
+pounds
+4,000
+
+SCMF-2
+
+4-1/2
+
+8,400
+
+100
+200
+
+.25
+.40
+
+NA
+NA
+
+SCMF-3
+
+1-1/2
+
+16,500
+
+100
+200
+
+.73
+.66
+
+2.5
+2.4
+
+SCMF-4
+
+2-1/2
+
+21,000
+
+lOa
+200
+
+.80
+.78
+
+3.7
+3.5
+
+Thermal wave
+temperature, a C
+100
+200
+
+0.55
+.41
+
+NA
+NA
+
+NA Not available.
+lAverage rates inferred from temperature measurement along central vertical axis
+(downward) and major horizontal axis of the coalbed. Rates for SCMF-l and SCMF-2
+achieved after sealing; rates for SCMF-3 and SCMF-4 achieved prior to sealing.
+Product Gas Analyses in Fire Zone
+The main gaseous products evolved in
+the mine fires were CO, CO 2 , CH4 , and H2 •
+Their formation and oxygen consumption in
+the fire zone of each experiment are compared in figures 10-13.
+These data were
+obtained at the upstream end of the coalbed (station S3) and near the mine roof.
+Corresponding data at the downstream end
+or at other vertical sampling levels did
+not differ greatly because of the high
+degree of convective mixing that was induced by the fires.
+Also, the CO, CO 2 ,
+CH 4 , and 02 data largely represent continuous analyzer samples, while the H2
+data refer to grab samples taken at regular time intervals; an. exception are the
+SCMF-2 data which refer to grab samples
+for all the gaaes because of an analyzer
+malfunction.
+Although the continuous
+analyzer and grab sample data for CO
+agreed reasonably well, the former data
+tended to be noticeably higher ()10 pct)
+in many instances for CO 2 and CH4 •
+Sampling uncertainties could account for
+this discrepancy.
+The variations of the
+mine fire gases are summarized in the
+following paragraphs:
+
+25r--,---,---,---,--------,--,-----,---,
+20
+15
+10
+
+o'-----'---_---l_ _- L - _ - - L _ - - - l l - _ - l - _ - - - - L
+
+__
+
+co
+
+Ignllion
+
+Reopening
+0:-'--<L--;&;-----;;!;;;-------;~-"'>20!;r0~-2~5"'O-'3;i:.OO;;------;3~50;---'4';-;!OO
+
+TIME. hours
+
+FIGURE 10. - Product gas concentrations versus time
+in fire zone (station 53) for fire 5CMF-l. Dashed portion of CH 4 curve gi ves opproxi mote trend; do to were
+ill-defined owing to electronic molfunction •.
+
+13
+
+25r----.--...........----,----,.-----.----,
+
+25.-----,---,----,-----,---,.--___,_-____,
+
+°2
+10
+
+5
+
+5
+
+0
+
+0
+
+1.6,
+
+1.6
+1.2
+
+U 1.2
+C?-
+
+U .8
+l?-
+
+o>
+
+Z
+
+e>
+
+,8
+
+Z
+
+0
+
+of::
+
+«
+0:::
+
+.4
+
+Z
+
+0
+
+~
+
+W
+
+u
+
+z
+
+0
+
+u
+~
+
+u
+
+:::>
+
+Cl
+
+0
+
+~
+
+0
+
+0::
+
+3
+
+w
+u
+
+2
+
+f-Z
+
+Jr :'
+
+z
+
+C~4 j t5
+
+CH 4
+
+0
+
+u
+
+:
+
+:::>
+
+Cl
+
+12
+
+0
+
+0::
+
+a..
+
+0
+0:::
+
+0-
+
+.4
+
+o
+
+L....-_.d....-_---L_----L_---.J~_.L-_......L_
+
+__.J
+
+12r---.---,-~__,_--__,_--.__-___,_-____,
+
+8
+8
+
+4
+4
+
+0
+4
+
+O""--....",::...L..-_---'-:-_..l.--_-..I.._ _.l...-_-L._--:-I
+
+Ignition
+
+4 r-----r-----,----,-----,---,.-----,--____,
+
+co
+
+CO
+
+2
+
+360
+FIGURE 11.· Productgosconcentrationsversustime
+in fire zone (station 53) for fire 5CMF·2.
+
+Oxygen (O~).--Before the mine fires
+were sealed, t e 02 concentration in the
+fire zone decreased only slightly, from
+20.9 percent to approximately 20 percent,
+indicating the mine ventilation rate was
+more than adequate to sustain burning of
+each .coal bed. ,Most of this 02 reduction
+occurred after the coal beds were brought
+to ignition. After sealing, the 02 concentrations fell sharply and tended to
+level off at some minimum value, except
+in the smallest size fire (SCMF-l), where
+the 02 increased substantially ,after falling to a minimum (fig. 10).
+
+,210
+
+FIGURE 12•• Product gas c6ncentrations versus time
+in fi re zon e (s tat ion 53) for fi re 5CM F-3. Da shed portjon of H curve givesa,pproximate trend; data were
+ill-define owing to electronic malfunction.
+
+J
+
+The minimum 02 after sealing was
+about 5 percent in three of the fires
+(SCMF-2, 3, and 4) but not less than
+10 percent in the initial fire (SCMF-l).
+Although the latter result was consistent, since this fire was the smallest
+(4,000 pounds of coal), the fact that the
+subsequent 02 concentrations increased
+substantially in this same fire indicated
+that noticeable air leakage into the entry had occurred; air leakage after sealing was also apparent in SCMF-2 (fig. 11)
+
+14
+25,----r--....,----,-----,---,---,----,--...,
+2 0 r - -......
+15
+
+10
+51-- .
+
+stage of these fires was obviously due to
+the great dilution of the combustion
+products by the ventilating air.
+A discussion of the low-level CO emissions is
+given later in this report.
+
+O'----'------'--...l--.......J..--.L-----L.--L------J
+I .6,---....,------r--,------,---.-----,---,------,
+
+1.2
+
+uCo
+
+.8
+
+i;
+
+4
+
+is
+
+O'-----'----I.----''----'-----'----'---'---.l...---'
+3,----,---,,----r--....,----,-----,---,--..,
+
+>
+
+~
+
+et:
+
+f-
+
+t5
+u
+
+2
+
+z
+
+a
+
+u
+
+f-
+
+u
+::>
+
+o
+
+a
+
+O'---.............----'--...l----'----.L-----L.--L--...J
+
+et:
+0..
+
+I 'c=ij
+4,---....,------r--,------,---.-----,---,------,
+
+co
+
+2
+
+Reopening
+
+oL.-~~60~~~--:1-!:870--:2:.1:470--=3~0=-0-736.1:-:0:---472:1:0:----:-!480
+TIME, hours
+
+FIGURE 13. - Productgas concentrations versus time
+in fire zone (station 53) for fire 5CMF-4.
+
+Furthermore, without any air leakage, the
+sealed fires involving at least the larger coalbeds (figs. 12 and 13) would have
+been expected to consume practically all
+of the initially available 02'
+Confirming evidence of air leakage was found in
+examination of barometric pressure records, which correlated with many of the
+small excursions of the O2 concentration
+histories.
+Carbon Monoxide (CO).--The early formation prior to sealing was at a relatively low level «0.10 percent) for each
+fire and required the use of a more sensitive range of the detector than those
+used to obtain the data shown in figures 10-13.
+The low level of CO concentrations observed during
+the initial
+
+After sealing, the CO increased to
+some maximum value and then tended to
+level off as c6mbustion diminished to a
+low and relatively constant rate.
+The
+peak CO levels varied consistently with
+the size of the burning coalbed, increasing from about 1.2 percent to 3.5 percent
+as the coal bed size was increased from
+4,000 to 21,000 pounds. Air leakage into
+the sealed entry appeared to have little
+or no effect on the CO formation; the.
+peak CO levels decreased during sealing
+only in the two smallest fires (figs. lOll) and these decreases were small. Generally, the CO formation varied with
+the 02 consumption.
+Carbon Dioxide (C0 2 ).--Like CO, the
+C02 emissions prior to sealing
+were
+relatively small, although their levels
+were much greater than that of CO. These
+early data are discussed later together
+with the corresponding CO data.
+The CO 2 concentrations peaked shortly after sealing and then decreased at a
+relatively slow rate because
+of the
+apparent air leakage.
+The peak CO 2 levels were much greater than the CO levels,
+as would be expected in most coal mine
+fires. Here, the peak C02 level increased from about 7 percent to 10 percent when the coalbed was increased from
+4,000 pounds to 8,400 pounds or more. In
+all four fires, the peak CO 2 level subsequently decreased by one-third or more,
+indicative of air leakage effects.
+The
+CO 2 formation was generally consistent
+with the O2 reduction.
+Methane (CH4 ). --This gas is ordinarily a major constituent of the gases
+found in coals and is largely consumed as
+a result of combustion, although its concentration level will vary with the coal
+temperature.
+Thus, the CH4 emissions of
+a given coal should largely depend upon
+the temperature and loading density of
+the coal.
+Because of the ventilation
+
+15
+rate, this gas wa~ barely detectable
+prior to sealing. In the present experiments,'the peak CH4 level increased from
+about 1/2 percent
+to
+slightly
+over
+2 percent when the ,coalbed weight increased ,from 4,000
+to '21,000 pourids.
+These concentrations were substantially
+below the lower limit of flaMMability of
+CH4-air mixtures (5 percent).
+In fact,
+the combined fuel emissions of CH 4 , CO,
+and H2 were never high enough to form a
+flammable mixture in any of the fires.
+This is not to imply that flammable mixtures would not form if larger heated
+coalbeds were involved.
+Explosions are'
+known to have occurred after some mine
+fires.
+Hydrogen (H 2 ).--Hydrogen is formed
+primarily during the combustion of the
+coal but was not detected until after
+sealing because of dilution . by the air
+ventilation.
+The peak H2 values were
+nominally between 0.8 and 1.5 percent for
+these fires and also decreased subsequently because of air leakage.
+The
+air leakage effect was pronounced in the
+smallest size fire (fig. 10), which was
+consistent with the 02 data. As mentioned earlier, these data were obtained
+solely by grab samples that were analyzed
+by gas chromatography.
+Product Gas Analyses Beyond Fire Zone
+Corresponding gas samples' taken at
+other locations in the sealed mine section did not vary greatly froQ those
+found in the fire zone.
+This can be explained by the fact the fire induced
+great mixing of the mine gases upstream
+and downstream of the fire zone.
+Flow
+probe data indicated that flow reversal
+in the fire zone occurred even prior to
+sealing the fires and thereby effected a
+high degree of mixing; air leakage into
+the mine test section would also help the
+mixing process.
+Figure 14 is based on
+gas-sampling data obtained at one of the
+most remote stations (510) from the fire
+zone for the largest size fire (SCMF-4).
+These data varied little
+from those
+obtained in the fire zone (fig. 13). The
+m~n~mum
+02 level and peak CO, CO 2 , CH 4 "
+and H2 (not shown in fig. 14) levels were
+
+30,-----,-------,---,------,---r-----,---,-----,
+
+20b----
+
+10
+
+"'i'- O'------'----''-----'--------L---'-----'-'--,-----'--'--:-'---'
+
+~
+
+~- J~:~/C~_--"------l-~----L ~C___'__H4i-=---___=_~j
+-_
+
+~ 12,---,------,---,-------,----,-----,---r----,
+
+z
+
+t!
+
+~ 8
+
+u
+
+I-
+
+u
+
+84
+0::
+C.
+
+o"---_""'-O:::"-'--'--_--L_ _'--_...L-_--"-_--L_ ___.J
+4,-----,-------,---,-------.---r-----,---,-----,
+co
+
+2
+
+Reopening
+
+Ignition
+
+O,L-.......,~=I::..~-___:_':_::__~~___::~-,,-L-----"L----.J
+
+120
+
+,180
+
+240
+
+300
+
+360
+
+420
+
+480
+
+TIME, hours
+
+F IGU RE 14.• Product gas concentrat ions versus
+time at remote station (S10)from
+fire zone for fire SCMF-4.
+
+essentially the same at the 53 and 510
+sampling locations. The main difference,
+although small, was that the gas concentration \ levels were observed somewhat
+later at the remote station.
+Obviously,
+a greater difference would be expected if
+the data comparisons were made for substanttally shorter sampling time intervals than used in these tests (-1 hour).
+Remote-sampling data obtained in the other fires displayed similar trends to that
+observed in SCMF-4.
+Relative Performance of Analyzers
+The greatest uncertainty in the gas
+analytical data was in the SCMF-l mine
+fire,in which reliability of the data
+was q'uestionable because of analyzer de-'
+ficiencies. Table 4 summarizes the relative performance of the gas analyzers
+used in the four fires.
+In SCMF-l, the
+analyzers for monitoring CO, CO 2 , and CH 4
+~uffered from
+the fact that their response was nonlinear and affected by the
+concentration of the background gases
+that were present; also, one of the
+
+16
+
+analyzers for monitoring 02 had a rather
+slow response, which could present undue
+constraints in programing the sampling
+frequency. For these reasons, other analyzers were substituted in the larger
+fires for monitoring these gases.
+Overall, the IRI analyzers for CO, CO 2 , and
+CH 4 gave satisfactory performance; the
+Beckman 02 analyzer also performed satisfactorily.
+Accuracy of these analyzers
+compared favorably with that obtained by
+gas chromatographic (GC) analyses of selected samples and indicated that such
+
+analyzers should be suitable for field
+use under similar mine fire conditions.
+However, since the concentration range of
+ea'ch analyzer was selected to include the
+maximum concentration expected in these
+mine fires, the reliability of each analyzer at very low concentrations in the
+parts-per-rnillion range was not determined.
+No problems were encountered in
+monitoring the H2 formation, which was
+determined solely by GC analyses of grab
+samples.
+
+TABLE 4. - Relative performance of gas analyzers in sealed mine fires
+Gas
+CO 2 ••••
+
+SCMF-l
+MSA (Lira)-nonlinear.
+Beckman--nonlinear.
+
+CH4··· •
+
+Beckman--nonlinear.
+
+H2· ••••
+
+GC--satisfactory.
+
+°2·····
+
+Taylor-satisfactory.
+MSA--slow response.
+
+CO •••••
+
+SCMF-2
+IRI-satisfactory.
+IRI-satisfactory.
+IRI-satisfactory.
+GC-satisfactory.
+Taylor-r.lalfunction.
+Edmont Wilson-satisfactory.
+
+SCMF-3
+IRI--satisfactory.
+
+SCMF-4
+IRI--satisfactory.
+
+IRI--satisfactory.
+
+IRI--satisfactory.
+
+IRI--satisfactory.
+
+IRI--satisfactory.
+
+GC--satisfactory.
+
+GC-satisfactory.
+
+Beckman-satisfactory.
+
+Beckman-satisfactory.
+
+DISCUSSION
+Rate of 02 Consumption
+If the burning coal mass in a sealed
+mine fire is relatively large compared
+with the available oxygen, the rate of
+reaction will be controlled by the oxygen
+concentration (02) of the cine atmosphere.
+In such fires, the reaction
+should follow a first-order rate law for
+
+In the present simulated
+
+fires, the
+
+02 reduction generally displayed an expo-
+
+the rate of oxygen consumption (~~2)
+(1)
+
+which upon integration yields
+£n 02 = - k t + constant
+
+where t is time and k is the reaction
+rate constant. This implies that a semilog plot of 02 versus t should give a
+straight line with a negative slope of k.
+A change in the slope would reflect a
+change in the rate-controlling step, as
+governed by chemical or physical factors.
+
+(2)
+
+or
+(3)
+
+nential time dependence from the time the
+fire was sealed until the 02 concentration began to level off at a minimum
+value.
+The semilog plots of the 02 data
+obtained in the fire zone for these fires
+are given in figure 15.
+These data show
+that the 02 depletion rate after sealing was least for the
+smallest fire
+(SCMF-l)
+and greatest
+for the
+two
+intermediate-size fires (SCMF-2 and 3);
+the data for the largest fire (SCMF-4)
+fall in between.
+The low depletion rate
+
+17
+
+4Or-----.----,.------.-----,------,-------,
+
+KEY
+o SCMF - I
+
+(95-percent confidence level) drawn in
+figure 15 up to the time where the 02
+levels off:
+
+D SCMF-2
+~
+
+-
+
+•
+
+20
+
+SCMF- 3
+SCMF-4
+
+SCMF-1
+
+21.02 exp (-rot);
+t< 20; m = 0.0185
+± 0.0015
+(4)
+
+SCMF-2
+
+18.90 exp (-mt);
+t< 30; m = 0.040
+± 0.002
+
+u
+
+';'"0
+,.
+
+N
+
+0
+
+10
+
+8
+
+SCMF-3
+
+6
+
+exp (-mt);
+°2 = 18.47
+t< 30; m = 0.0405
+± 0.001
+
+4
+
+0
+
+10
+
+20
+
+30
+
+40
+
+50
+
+60
+
+TIME AFTER SEALING, hours
+
+FIGURE 15.· 5emilo9plotsofthevariationof0 2
+consumption with time in fire zone
+(station 53) for sea led mine fires.
+
+in SCMF-1 is most likely attributable to
+the s~all size of this fire and the relatively great amount of
+air
+leakage
+that' occurred
+(see
+also
+fig. 10),
+note that .the 02 concentration leveled
+off at approximately 15 percent within
+20 hours after sealing and did not fall
+below 10 percent subsequently.
+The fact
+that the 02 consumption rate in SCMF-4
+was less than that observed in SCMF-2 and
+3 is more difficult to explain since the
+former fire was made with a larger coalbed.
+However, the SCMF-4 fire also involved different ignition and presealing
+conditions, a
+lower
+ventilation rate
+(-50 versus 100 ft/min), a longer heating
+time before ignition (65 versus 5 to
+6 hours), and a longer burning time before sealing (29 versus 18 to 21 hours).
+Apparently, these' differences were sufficiently significant to result in less
+complete or extensive burning of the
+largest coalbed used, at least during the
+early stage
+30 hours) of the sealing
+period.
+
+«(
+
+Expressions were derived from the
+data in figure 14 to define the temporal variation of the 02 concentration
+for each fire after sealing.
+These
+expressions are given oelow and represent the straignt lines of best fit
+
+SCMF-4
+
+(5)
+
+(6)
+
+exp (-mt);
+°2 = 18.17
+t< 40; m = 0.024
+± 0.001
+
+(7)
+
+where 02 is in volume percent, t is in
+hours, and the coefficients before the
+exponential terms represent the initial
+02 concentrations, that is, the y-axis
+intercepts in figure 15.
+The m coefficients represent the reaction rate constants as reflected by the initial slopes
+of the curves in figure 15 in units of
+percentage per hour.
+Thus, in these
+fires, the initial oxygen consumption
+rates ranged from a mini~um 1.85 percent initial
+concentration
+per hour
+(SCMF-1) to a maximum of 4.05 percent per
+hour (SCMF-3).
+Rate of CO Formation
+The CO formation did not follow an
+exponential time dependence like that observed. for the 02 consumption, nor should
+one expect such an agreement.
+Figure 16
+shows a semi log plot of the CO versus
+time observed in the fire zone after the
+fires were sealed.
+As noted, the slopes
+of the curves change greatly from the onset of sealing to the time the CO level
+tends to be maximum. The changing slopes
+are consistent with the fact that the
+chemical kinetics will ·vary with great
+variation in temperature or oxygen concentration, which in turn affects the
+ratio of CO and CO 2 products.
+In the
+present experiments, both temperature and
+
+18
+4,...---,---,----,-----r-----,--,-----,
+
+4.0
+
+• •
+•
+
+2
+
+c:P-C~ COo
+
+KEY
+
+, SCMF-I
+SCMF-2
+
+2.0
+
+o
+
+•
+
+0
+
+SCMF -3
+SCMF -4
+
+10
+u
+
+.6
+
+g
+
+.6
+
+~
+
+1.0
+
+ci
+
+u
+
+.4
+
+o
+u
+
+.2
+
+KEY
+
+.-
+
+o SCMF-I
+o SCMF-2
+" SCMF-3
+• SCMF-4
+
+.1
+
+I
+
+2
+
+4
+6
+6 10
+'20
+TIME AFTER SEALING, hours
+
+40
+
+60
+
+60100
+
+FIGURE 17. - Log-log plots of the variation of CO
+formation with time in fire zone
+(station 53) for sealed mine fires.
+70
+
+FIGURE 16. - 5emilogpiotsofthevoriotionofCO
+formotion with time in fire zone
+(station 53) for sealed mine fires.
+
+oxygen concentration decreased drastically during sealing; in addition, the rate
+of CO formation was complicated by the
+fact that the surface area of burning was
+continuously changing and not a controlled variable in any of the fires.
+
+The best-fit expressions for describing the early CO variations after
+sealing were simply a power function of
+time.
+These are given below for time
+periods that roughly correspond to those
+used in defining the 02 consumption in
+each fire (95-percent confidence level):
+SCMF-l
+SCMF-2
+
+A log-log plot of CO versus time was
+found to describe these data best, as illustrated in figure 17.
+The log-log
+plots for each fire approximated a linear
+dependence upon time between the instant
+of sealing and the time at which the CO
+formation peaked and leveled off.
+These
+data show that the rate of CO formation
+in the SCMF-l fire was practically the
+same as in the SCMF-2 fire and somewhat
+higher than in the SCMF-3 and 4 fires.
+However, the level of CO formation generally increased with the size of the
+coalbed, although the data were not entirely consistent, particularly those involving the largest coalbed (SCMF-4).
+Under normal and uniform burning conditions, the CO level would have been expected to be highest in SCMF-4 before and
+after the sealing periods. Nevertheless,
+these CO data are consistent with the
+gross trends of the O2 data.
+
+SCMF-3
+SCMF-4
+
+CO = 0.056 t m; t< 20;
+m = 0.93 ± 0.11
+
+(8)
+
+0.120 t m ; t< 35;
+m = 0.85 ± 0.035
+
+(9)
+
+0.20 t m ; t< 35;
+m = 0.70 ± 0.035
+
+(0)
+
+0.28 t m; t< 70;
+m = 0.56 ± 0.02
+
+(11)
+
+CO
+CO
+CO
+
+where CO is in volume-percent and t is in
+hours. The form of these equations indicates that the rate of CO formation could
+not be predicted from the rate of oxygen
+consumption, which varied exponentially
+with time during roughly the same time
+periods.
+Although' similar expressions
+were not derived for the CO 2 data, their
+temporal dependence also was not an exponential type; however, they were somewhat
+more time dependent than the CO data;
+that is, the m values in the above equations were slightly greater for the CO 2
+formation.
+
+19
+Ratios of Gaseous Products
+The different stages of a coal mine
+fire can be characterized by a knowledge
+of the composition and relative ratios of
+the gaseous products.
+In the incipient
+or spontaneous co~bustion stage, slow reactions are initiated at near ambient
+temperature «100 0 C) and the main oxidation products are CO and C02 in rather
+small concentrations, depending upon the
+confinement.
+~ith
+increasing temperature, both CO and CO 2 evolution increases
+but the conversion to CO 2 becomes increasingly greater, particularly above
+the autoignition temperature (~150° C),
+where rapid oxidation occurs; H2 formation also becomes noticeable at these
+temperatures.
+In the flaming combustion
+stage the coal reaches a maximum temperature of about 1,000 0 C accompanied by
+peak levels of C02 and H2 •
+Although the
+state of a coal mine fire can be ascertained in theory from analyses of the
+fire gases, the interpretation of the data is difficult in practice because of
+mine air dilution effects. Therefore, it
+is frequently more meaningful to rely upon the ratios of the various product
+gases, which are not affected by air
+dilution. Three different ratios were
+compared in the present sealed 'fires:
+CO/C02.--This ratio indicates the
+completeness of the combustion or oxidation and is defined in terms of volumepercent concentrations of CO and C02 th~t
+are formed.
+The ratio is «1 in a lean
+coal-air fire and varies with coal temperature and the oxygen concentration of
+the atmosphere.
+CO/~02 (CO index).--This ratio indicates the amount of CO formed per unit
+volume of 02 that is consumed or absorbed
+and is defined in terms of volume-percent
+concentrations. More specifically, it is
+defined as follows:
+
+where i and f refer
+
+to
+
+the 'initial and
+
+later or fina~ concentrations. The ratio
+is strongly dependent upon, temperature
+and is 0.1 or more above the autoignition
+temper~ture (~150° C) of the coal.
+A re.cent report by Kuchta , Rowe, and Burgess (6) characterizes the CO indexes for
+many U:S. coals and their susceptibility
+to spontaneous combustion
+at various
+temperatures.
+JT ratio.--
+
+This ratio (JT) was developed by
+Jones and Tricket (4) for determining
+whether methane or coal dust has been involved in a Mine explosion.
+It has also
+been applied to the analysis of mine
+fires, although it was not intended for
+such complicated combustion conditions.
+Each of the product gas concentrations is
+in volume-percent.
+By this equation,
+methane would' have a JT value of 0.5 for
+complete combustion to C02; the values
+for other' hydrocarb6ns would be greater
+than 0.5, depending upon their H/C mole
+ratio.
+In comparison, the JT value can
+be 0.5 to 1.0 for coal and equal to or
+greater than 1.0 for wood (7).
+Thus, a
+ratio noticeably less than 0:5 in a ~oal
+mine fire could be indicative of extinguishment or greatly reduced coal temperatures.
+Tunnel coal
+fiFe data
+by
+Chaiken, Singer, and Lee (2) indicate
+that the JT ratio tends to decrease
+monotonically
+with
+temperature after
+sealing.
+However, any extrapolation to
+spontaneous combustion temperatures would
+be rather tenuous.
+The CO/C02' CO/~02' and JT'ratios
+derived from three of the present mine
+fire experiments are shown in the composite plots of figures 18 (SCMF-2),
+19 (SCMF-3), and 20 (SQIT-4).
+Some specific values before and after sealing are
+given ,in table 5.
+Grab sample data were
+used in, all cases for the sake of consistency and because they were the only
+available data for hydrogen, which is
+necessary for calculating JT ratios.
+
+20
+TABLE 5. - CO/C02'
+
+CO/~02'
+
+c
+
+and Jones-Trickett (JT) ratios for sealed mine fires
+
+SCMF-l :
+At sealing ......................................................................................
+At reopeni'ng .................. . '..............................................................
+SCMF-2 :
+At sealing .....................................................................................
+At reopen! ng .............................................................................. '. ..
+SCMF-3:
+At sealing ......................................................................................
+At reopening ..................................................................................
+SCMF-4:
+At sealing .....................................................................................
+At reopening ..................................................................................
+CO 2 + 3/4 CO - 1/4 H 2
+
+CO/ CO 2
+
+CO/~02
+
+JT ratio 1
+
+0.15
+.34
+
+0.09
+.21
+
+0.68
+.74
+
+• 11
+.30
+
+.08
+.15
+
+.70
+.60
+
+.09
+.40
+
+.07
+.18
+
+.69
+.55
+
+.17
+.52
+
+.11
+.18
+
+.48
+
+.77
+
+M2
+
+o,e.----"'TI-o-T"""""---.-----r--.,...-----.-----r----,
+I 0
+I
+1
+I
+I
+I
+
+O.B
+
+..Q,
+o 60
+0
+Q 0
+{'1:7-0--""~~r-40--'l..<l...-'lo-"--...,,.--~J
+0
+
+I
+
+.61-
+
+-
+
+I
+I
+
+,2-1
+I
+I
+
+I
+
+_ _ '_
+_~
+_
+1
+1
+
+_....l__
+I
+
+I
+
+~
+4 I
+0::
+
+,
+I
+
+~
+
+I
+
+2,
+
+-
+
+O'--_....lI_ _...L..--'-_....l__
+I
+I
+
+0
+0
+
+I
+
+0
+
+~ Ai-I
+
+~
+...,
+
+I
+
+6
+
+"""""
+
+,I
+
+o
+
+I
+
+......g".
+
+I
+
+__''----___J
+I
+
+.3
+N
+
+o
+~ .2
+u
+
+Reopening
+
+BO
+100
+TIME, hours
+
+120
+
+140
+
+160
+
+200
+
+FIGURE 18.•.CO/CO 2, COl ~O 2/ and Jones-
+
+FIGURE 19.• CO/C0 2, CO/~02, and Jones-
+
+Trickett (JT) ratios in fire SCMF·2.
+
+Trickett (JT) ral ios in fire SCMF-3.
+
+21
+1.0r--,---,---,---,--,.---.-----.----r--,
+
+0.3
+x
+
+LJ.I
+
+.2
+
+~
+0
+
+.1
+
+0
+
+u
+
+0
+0.6
+
+N
+
+A
+
+Ignilion
+
+The maximum or equilibrium CO/~02
+values after sealing were between 0.15
+and 0.20 as compared with corresponding
+CO/C02 values between 0.30 and 0.50.
+Since the CO/C02 ratio was noticeably
+more time dependent than the CO/~02 ratio. it was a more sensitive criterion
+for determining the status of the coal
+mine fires. This observation is consistent with that su~~ested earlier (5).
+Nevertheless. since the currently avaIlable CO 2 field detectors are less sensitive than CO detectors, the latter are
+superior for early detection of the initiationor extinction of such fires •
+Field results from monitoring a spontaneous combustion condition at the Somerset
+Mine in Colorado (1) support this conclu'sion and the need to obtain the ~as samples as close as possible to the fire
+source.
+
+0
+
+u
+
+0
+
+u
+
+.2
+
+Reopening
+
+FIGURE 20.. CO/CO 2, CO/LiD 2/ and JonesTrickett (JT) ratios in fire SCMF-4.
+As observed in laboratory experiments. the CO/C0 2 and CO/~02 ratios in
+these fires were sensitive to the coal bed
+temperature and increased almost linearly
+with time from the onset of i~nition to
+at least the time of sealin~. or when
+oxygen reduction became a lim1tin~ factor.
+Prior to sealing. both ratios rose
+steeply and were generally below 0.1
+except for the CO/C02. ratios of the
+SCMF-l and 4 fires. which yielded values
+/up to 0.15 and 0.17. respectively •. at the
+( time of sealing.
+After sealing. these
+ratios rose less steeply because of the
+increasing oxygen reduction.
+However.
+whereas the CO/~02'ratios leveled' off at
+a maximum. value, the CO/C0 2 ratios', continued to increase somewhat 'depending
+upon the size of the fire; this' is most
+evident in.comparing the data for'SCMF-2
+. (fig. 18) with those.. for SCMF-3 (fig. 19)'
+and SCMF-4 (fig. 20).
+
+The JT ratios are least meaningful
+during the early stage of a coal fire;
+therefore. they are not extrapolated to
+the time of ignition in the accompanying
+figures. The JT values were approximately 0.7 to 0.8 at the time of sealin~ and
+decreased or remained relatively constant
+during the sealing period; the decrease
+was slightly More noticeable in the larger fires (figs. 19 and 20).
+The, fact
+that the JT ratio was unusually high
+(0.74) at reopening of the SCMF-l fire
+was not
+unexpected
+since reignition
+occurred in this
+unextinguished fire
+scenario.
+Although the JT ratios decreased after sealing in most of the
+fires. they still reMained relatively
+high compared with those reported in the
+small-scale coal tunnel fires (2), where
+the ratios decreased to nearly zero after
+sealing.
+Obviously. the composition of
+the fire ~ases after sealing varied much
+more in the tunnel fires in which combustion conditions were
+supposedly more
+ideal before and after sealing. However.
+a near-zero JT ratio is unrealistic after
+sealing unless one assumes the CO 'and CO 2
+combustion products disappear
+or are
+small relative to the H2 formation (equation 13).
+Thus. the present data are
+more characteristic of what is expected
+in a real sealed mine fire situation.
+
+22
+Nevertheless, both sets of data indicate
+that the extinction of such fires occurs
+when the JT ratio falls below about 0.5.
+Snoke Particulate Formation
+Subnicrorneter smoke particulate sensors were denonstrated to be one of the
+nost reliable oeans of
+monitoring a
+sealed coal mine fire. Such sensors do
+not necessarily provide the earliest detection of CO emission by a coal mass,
+but they are sufficiently sensitive to
+detect snoldering combustion and are superior to gas-rnonitoring rnethods for deterrnining the status of a coal mine fire
+after it has been sealed.
+Figure 21 conpares the variation of
+smoke particulates and CO with time that
+was observed in the SCMF-4 fire at the S7
+station, 125 feet from the center of the
+coalbed and 1/2 foot frorn the roof.
+The
+
+CO data prior to sealing were obtained by
+an Ecolyzer monitor and those after sealing by GC analysis of grab samples.
+Three significant trends are refl~cted by
+the curves in this figure.
+Fi~st, it is
+apparent that both CO and smoke particulate formation were barely detectable
+during the initial 50 hours of heating;
+second, they increased exponentially during the combustion prior to sealing.
+Essentially, both conbustion product sensors used here were equally sensitive in
+detecting snoldering and flarning cornbustion.
+Third, peak CO and smoke particulate concentrations occurred shortly after the fire was sealed; subsequently,
+the snoke particulates decreased whereas
+the CO reoained relatively constant for
+the duration of the
+sealing period.
+Thus, a subnicrometer smoke particulate
+sensor should be nore reliable than a CO
+sensor for detecting extinction of a
+sealed coal mine fire.
+Data obtained at
+other monitoring stations gave similar
+trends, although CO enission was generally detectable before the onset of smoke
+emission.
+
+co
+
+FIGURE 21. - Variation of CO and smoke particulate concentrations with time in
+fi re 5CMF·4 at a station (57) 125
+feet from the center of coalbed.
+
+The snoke generation can be related
+to the tenperature of the reacting coal,
+but such correlations for sealed mine
+fires are complicated by the changing
+combustion conditions and their effect on
+the rate and nature of the particulate
+formation. 'In the SCMF-4 fire (fig. 21),
+the particulate concentration was not
+sensitive to temperature during most of
+the preheat period before ignition; the
+rnaximum temperature attained at any location
+in the
+coalbed
+after initial
+50 hours of heating was less than 150 0 C.
+Subsequently, the rate of particulate
+formation becarne sensitive to temperature
+as the temperature increased to produce
+flaming cornbustion, but the rate decreased after sealing since the temperature decreased. The semilog plot in figure 22 shows that the smoke particulate
+formation after sealing correlates roughly with the varying temperature of the
+coalbed.
+The decreased particulate concentration after sealing is not only a
+result of decreasing tenperature but also
+reflects
+the effect of any agglomeration of the submicrometer particulates;
+
+23
+
+9 r------r----,-----r---..--........,.----,--.....,...--r---r------, 1,'200
+
+8
+
+1,000
+
+7
+
+800
+
+10
+
+E
+
+u
+
+........
+
+en
+
+u
+
+~
+
+o
+
+,I"
+6 ~
+
+c.::>
+
+I
+
+ct:
+~
+
+, ,.... ,
+
+, -="' ... _
+
+.
+
+.
+
+""
+
+~ ..... '-........,
+"
+\
+
+"'--.""
+
+I.LJ
+ll.
+
+---r.../-~~~~"',
+
+400
+
+\ , ' \. \
+
+, "
+
+. Coal temperature/......
+(maximum) .
+
+4
+
+\. \
+
+\'Ol
+
+L . . . . - _ - - l -_ _- - ' -_ _- ' - -_ _. L . . . - _ - - l -_ _- - ' -_ _- ' - - _ ' - - -...........
+
+.40
+
+80
+
+120
+
+160
+
+200
+
+240
+
+280
+
+~
+
+I.LJ
+
+~
+
+~''''
+
+. \
+
+o
+
+~
+<{
+
+ct:
+
+~~.... _----~
+
+Particulates at 125 feet
+
+5
+
+3
+
+600
+
+.............
+
+..
+
+..
+
+I.LJ
+
+I",
+
+:I
+
+.
+z
+Q.
+
+o..J
+
+Particulates at 50 feet
+
+1-"":" " ".
+~'
+IN
+\ "
+..
+I .......
+
+Q)
+
+(.)
+0
+
+'320
+
+200
+
+--JO
+360
+
+TIME AFTER SEALING, hours
+FIGURE 22. - Semilog plot of smoke particulate concentrations and maximum coalbed temperature
+versus time in fire SCMF-4.
+furthe~ore,
+the size and/or number of
+smoke particles can vary when the chemical kinetics changes to produce
+smoke
+by char formation or other incomplete
+
+combustion reaction. The effects of these
+uncertainties are more fully discussed by
+Litton, Hertzberg, and Furno (~).
+
+CONCLUSIONS
+The simulated coal gob fires show
+that such fires have relatively low propagation rates and that the criteria for'
+their initiation, propagation, or extinction can vary with the ventilating and
+sealing conditions.
+Temperature data in
+the present fires 'indicate that the ther-:mal wave velocities are nominally less
+than 1 in/hr into the coalbed and about
+fourfold greater across the longitudinal
+surface of the bed.
+The main fire gases
+are CO, .C0 2 , CH 4 , and H2 , and their formation is a function of the_size and temperature of the coalbed, as well as the
+oxygen concentration or ventilating condition in the mine.
+Under a sealed condition, the 02 consumption rate tends to
+
+follow an exponential decay until the
+coal temperature becoI:les drastically reduced, but the corresponding rate of CO
+formation does not display the same dependency on time or. temperature.
+Generally, theCa/C02 ratio is a
+more sensitive indicator than the CO/602
+ratio for determining the state of a coal
+mine fire, since the former is more sensitive to temperature.
+However, the
+CO/602 ratio is more widely used for early detection of a coal fire in the incipient stage, largely because the sensitivity of available CO field sensors
+is greater than that of the CO 2 sensors. Neither ratio provides much useful
+
+24
+information after a mine fire has been
+sealed since the ratios vary little after
+most of the available oxygen in the
+sealed
+system has been consumed.
+In
+comparison t the Jones-Trickett ratio is a
+less meaningful value t although a value
+less than about 0.5 may be indicative of
+fire extinction.
+A submicrometer smoke partic~~ate
+sensor appears to be suitable for detecting a coal fire when the coal has been
+heated to at least about 150 0 C.
+This
+type of sensor is superior to any thermal
+or gaseous combustion product sensor in
+detecting extinction of a sealed mine
+fire at some remote distance from the
+fire zone.
+Its advantage is that the
+smoke particulate concentration
+in a
+sealed fire environment decreases. with
+decreasing temperature t whereas the gaseous combustion product concentration remains relatively constant throughout the
+sealing period.
+The response time of
+such detection systems depends upon their
+spatial location and proximity to the
+fire zone t the intensity and amount of
+
+combustion t and the convection produced
+by the fire t air leakage t or ventilating
+flow.
+Future research should be conducted
+to extend these mine fire data to conditions of greater oxygen depletion t before
+and after sealing t which would result in
+greater detectable changes in the mine
+gas compositions at various stations in
+the
+mine. These data would provide a
+better opportunity to calculate mass balances from gas-sampling data (ventilation
+condition) and to predict the variation
+of combustion product gas ratios and
+smoke particulate
+concentrations with
+oxygen depletion (ventilated
+and sealed
+conditions). The oxygen depletion effect
+should relate to the coal mass effect t
+which appeared to be noticeable in this
+work on the combustion product gas ratios
+after sealing.
+In addition t research is
+needed to exploit the cited advantage of
+CO 2 analyzers for predicting smoldering
+cocbustion and to investigate the practical merits of nitrogen-inerting systems
+in sealed coal mine fires.
+
+25
+REFERENCES
+1.
+
+Burgess, D. and H. H. Hayden. Carbon Monoxide Index Monitoring SysteM in an Underground Coal Mine.
+Trans. AIME, v. 260, 1976, p. 312.
+
+2.
+
+Chaiken, R. F., J. M; Singer, and
+C. K. Lee.
+Model Coal Tunnel
+Fires in Ventilation Flow. BuMines RI 8355, 1979, 32 pp.
+
+3.
+
+Dalverny, 1. E., Z. J. Fink, and
+J. P. WeinheiMer. Continuous Monitoring Using Tube Bundles at the
+Joanne Mine Fire. BuMines TPR 92,
+1975, 12 pp.
+
+4.
+
+Jones,
+J. H., and J; C. Trick~tt.
+SOMe Observations on the Examination of Gases Resulting FroM Explosions in Collieries.
+Trans.
+Inst. Min. Eng., v. 114, 1954-55,
+pp. 768-791.
+
+5.
+
+Kuchta,
+J.
+M.,
+M. Hertzberg,
+R. Cato, -C. D. Litton, D. Burgess,
+and R. W. Van Dolah. Criteria of
+Incipient
+Combustion
+in
+Coal
+Mines.
+15th Synp. (Internat.) on
+Combustion, The Combustion Institute, Toyko,
+Japan, Aug 25-31,
+1974, p. 127.
+
+6.
+
+Kuchta, J. M. , V. R. Rowe, and
+D. S. Burgess. Spontaneous Combustion
+Suscept i bili ty of U.S.
+Coals.
+BuMines RI 8474, 1980,
+37 pp.
+
+7.
+
+Lee,
+C. K.,
+R. F.
+Chaiken,
+J. M. Singer, and M. C. Harris.
+Behavior of Wood Fires in .Model
+Tunnels Under Forced Ventilation
+
+..:rU.S GOVERNMENT PRINTING OFFICE
+
+.1982·505·002/02
+
+Flow. Tests With Untreated Wood.
+BuMines RI 8450, 1980; 58 pp.
+8.
+
+Litton,
+C. D., L. Graybeal~ and
+M. Hertzherg. Submicrorneter Particle Detector and Size Analyzer.
+Pev. Sci.
+Instr., v. 50, July
+1979, p. 817.
+
+9.
+
+Litton, C. D., M. Hertzberg, and
+A. 1. Furno. The Gro~lth, Structure and
+Detectability of Fires
+in
+Mines and
+Tunnels.
+18th
+Symp. (Internat.)
+on
+Combustion, The Combustion
+Institute,
+Ontario, Canada, Aug. 19, 1980,
+pp. 633-639.
+
+10.
+
+Mitchell, D. W., and F. A. Burns.
+Interpreting the State of a Mine
+Fire. MSHA IR 1103, 1979, 18 pp.
+
+11.
+
+Monaghan, D. A. ,
+A. R. Guzdar,
+and D. R. Berry.
+Final Technical
+Report. Joanne Mine, ReMote Sealing Operation (Foster-MillerAssociates), BuMines Open File Report 55-77,
+contract HO 144044,
+1975, 169 pp.
+Copies available
+fron National Technical Informat ion Service.
+Springf ield, Va.,
+PB 265 545/AS. Available for reference at Bureau of Mines facilities in Denver, Colo., Twin Cities
+Minn., Bruceton and Pittsburgh,
+Pa., Spokane, Wash.; at the Department of Energy library in Morgantown,
+W. Va.; and
+at the
+National Library of Natural Resources, U.S. Department of the
+Interior, Washington, D.C •
+
+INT.-SU.OF MINE5,PGH.,P'A. 25857
+
+

@@ -52,8 +52,8 @@ export const U7L3_FLOW: FlowScreen[] = [
   {
     kind: "reveal",
     prompt: "Tap the stall zone: what does a stalling axial fan do?",
-    hotspot: { x: 100, y: 60, title: "Stall", body: "In stall an axial fan becomes unsteady: airflow surges in pulses, and noise and vibration climb. In rare cases fans have been damaged." },
-    src: ["reddy-wang-1992"],
+    hotspot: { x: 100, y: 60, title: "Stall", body: "Stall sets in when airflow gets too low for the air to follow the blade shape. The fan becomes unsteady: airflow surges in pulses, and noise and vibration climb. In rare cases fans have been damaged." },
+    src: ["reddy-wang-1992", "niosh-ri9689"],
   },
   {
     kind: "check",

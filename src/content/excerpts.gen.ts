@@ -167,6 +167,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "may form a buoyant layer",
         "location": "ch. 1, p. 6"
+      },
+      {
+        "excerpt": "The density of methane is roughly half that of air",
+        "location": "ch. 1, p. 12"
+      },
+      {
+        "excerpt": "Such layers have been the source of many mine explosions",
+        "location": "ch. 1, p. 12"
+      },
+      {
+        "excerpt": "measured at the roof was enough to prevent layering",
+        "location": "ch. 1, p. 12"
+      },
+      {
+        "excerpt": "Methane layers are removed by increasing the ventilation quantity",
+        "location": "ch. 1, p. 14"
+      },
+      {
+        "excerpt": "this gas readily mixes into the ventilation air stream",
+        "location": "ch. 1, p. 14"
       }
     ],
     "niosh-ic9486-ch10": [
@@ -201,6 +221,34 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "Fuel-rich or fuel-lean test mixtures will require a larger tube diameter",
         "location": "§1"
+      }
+    ],
+    "niosh-npg": [
+      {
+        "excerpt": "Colorless, odorless gas.",
+        "location": "npgd0105, Physical description"
+      },
+      {
+        "excerpt": "Relative Gas Density 0.97",
+        "location": "npgd0105"
+      },
+      {
+        "excerpt": "Relative Gas Density 1.53",
+        "location": "npgd0103"
+      },
+      {
+        "excerpt": "dizziness, confusion, hallucinations … angina, syncope",
+        "location": "npgd0105, Symptoms"
+      },
+      {
+        "excerpt": "Sense of smell becomes rapidly fatigued",
+        "location": "npgd0337, Physical description"
+      }
+    ],
+    "niosh-heat-2016": [
+      {
+        "excerpt": "atmospheric air usually average 20.90% and",
+        "location": "Ch. 4, metabolic heat measurement"
       }
     ]
   },
@@ -269,6 +317,18 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "conducive to large leakage losses",
         "location": "p. 20"
+      },
+      {
+        "excerpt": "is the perimeter of the airway feet",
+        "location": "p. 17, pressure-loss formula"
+      },
+      {
+        "excerpt": "adding the individual resistance factors of the",
+        "location": "Appendix, formula 4"
+      },
+      {
+        "excerpt": "total fan pressure (P)",
+        "location": "Fan power, p. 27"
       }
     ],
     "cmr-2017": [
@@ -393,6 +453,36 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the electrical supply or the other source of drive to any auxiliary fan",
         "location": "Installation and maintenance of mechanical ventilator, Gazette p. 247"
+      },
+      {
+        "excerpt": "shall decide about disconnecting electric supply to the mine",
+        "location": "Reg. 156(7), Gazette p. 247"
+      },
+      {
+        "excerpt": "withdrawal of persons from the mine or part thereof in the event of a stoppage",
+        "location": "Reg. 157(1)–(2)"
+      },
+      {
+        "excerpt": "found to be satisfactorily ventilated and in safe condition",
+        "location": "Reg. on examinations, sub-reg. (3)"
+      }
+    ],
+    "niosh-ri9689": [
+      {
+        "excerpt": "static pressure on the y-axis and airflow on the x-axis",
+        "location": "Ch. 1, Fan curves, p. 50"
+      },
+      {
+        "excerpt": "not in the stalling range of the curve",
+        "location": "Ch. 1, p. 50"
+      },
+      {
+        "excerpt": "not able to follow the designed contours of the fan blade",
+        "location": "Ch. 1, p. 51"
+      },
+      {
+        "excerpt": "the fan will operate noisily and with low efficiency",
+        "location": "Ch. 1, p. 51"
       }
     ]
   },
@@ -441,12 +531,28 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "acclimatization plan for new and returning workers",
         "location": "Executive summary"
+      },
+      {
+        "excerpt": "removing outer clothing and wetting or applying ice to the head, neck",
+        "location": "§4.2 Acute heat disorders"
+      },
+      {
+        "excerpt": "should not be sent home or be left unattended",
+        "location": "§4.2"
+      },
+      {
+        "excerpt": "By knowing any two of these five climatic factors",
+        "location": "§5.1.2"
       }
     ],
     "usbm-b385": [
       {
         "excerpt": "Virgin mine-rock temperatures increase with depth",
         "location": "Natural draft, p. 91"
+      },
+      {
+        "excerpt": "Virgin mine-rock temperatures increase with depth",
+        "location": "Natural draft, p. 91 (same line as claim 11)"
       }
     ],
     "cmr-2017": [
@@ -569,6 +675,38 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "shall be immediately withdrawn from the mine",
         "location": "Precautions after a fire has broken out, Gazette p. 233"
+      }
+    ],
+    "usbm-ri9553": [
+      {
+        "excerpt": "nitrogen [N2] plus argon [Ar]) ratio is 0.265",
+        "location": "Atmospheric status equations"
+      },
+      {
+        "excerpt": "its value rises with increasing temperature",
+        "location": "same"
+      },
+      {
+        "excerpt": "individually these numbers were worthless",
+        "location": "same"
+      },
+      {
+        "excerpt": "if three successive samples indicate a rise in either the ICO",
+        "location": "same"
+      }
+    ],
+    "usbm-ri8625": [
+      {
+        "excerpt": "whether methane or coal dust has been involved",
+        "location": "JT ratio"
+      },
+      {
+        "excerpt": "methane would' have a JT value of 0.5 … be 0.5 to 1.0 for coal",
+        "location": "JT ratio"
+      },
+      {
+        "excerpt": "less than about 0.5 may be indicative of fire extinction",
+        "location": "Summary"
       }
     ]
   },
