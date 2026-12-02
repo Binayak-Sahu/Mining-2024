@@ -1,6 +1,6 @@
 "use client";
 
-import { Fragment, useDeferredValue, useMemo, useState, type ReactNode } from "react";
+import { Fragment, useDeferredValue, useEffect, useMemo, useRef, useState, type ReactNode } from "react";
 import Link from "next/link";
 import * as Popover from "@radix-ui/react-popover";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
@@ -172,7 +172,7 @@ export function LawLibrary({
   const q = useDeferredValue(query.trim());
   return (
     <div data-family="teal" className="mt-6">
-      <div className="flex flex-wrap gap-2" role="group" aria-label="Law book">
+      <div className="grid grid-cols-2 sm:flex sm:flex-wrap gap-2" role="group" aria-label="Law book">
         {LIBRARY_BOOKS.map((id) => (
           <button
             key={id}
@@ -180,7 +180,7 @@ export function LawLibrary({
             onClick={() => go(id, null)}
             data-on={book === id && !q}
             aria-pressed={book === id}
-            className="tile-3d shrink-0 min-h-[44px] px-4 t-label text-fg data-[on=true]:text-unit-ink inline-flex items-center gap-2 whitespace-nowrap"
+            className="tile-3d shrink-0 min-h-[44px] px-4 t-label text-fg data-[on=true]:text-unit-ink inline-flex items-center gap-2 whitespace-nowrap justify-center"
           >
             {SHORT[id]}
           </button>
@@ -191,7 +191,7 @@ export function LawLibrary({
           data-on={lens}
           aria-pressed={lens}
           data-testid="law-lens"
-          className="tile-3d shrink-0 min-h-[44px] px-4 t-label text-fg data-[on=true]:text-unit-ink inline-flex items-center gap-2 whitespace-nowrap sm:ml-auto"
+          className="tile-3d shrink-0 min-h-[44px] px-4 t-label text-fg data-[on=true]:text-unit-ink inline-flex items-center gap-2 whitespace-nowrap justify-center sm:ml-auto"
         >
           <Pickaxe size={16} aria-hidden /> Mine lens
         </button>
@@ -268,6 +268,12 @@ function Index({ book: id, lens, go }: { book: LibraryBookId; lens: boolean; go:
       <p className="t-secondary">
         {lens ? `Mine lens: ${groups.total} of ${groups.all}` : `${groups.all}`} {WORD[id].toLowerCase()}s{lens ? " that law-tour cards mark as mine-specific" : ""}. Tap a number to read its exact
         Gazette text.
+        {Object.keys(flagsOf(id)).length > 0 && (
+          <span className="block t-label text-fg-2 mt-1">
+            <span className="inline-block w-1.5 h-1.5 rounded-full bg-energy align-middle mr-2" aria-hidden />
+            Contains reformatted text (not word for word).
+          </span>
+        )}
       </p>
       {groups.out.map((g, gi) => (
         <section key={`${g.key}-${gi}`} aria-label={`${g.eyebrow}${g.title ? `: ${g.title}` : ""}`}>
@@ -318,6 +324,12 @@ function Glossary({ book }: { book: LawBook }) {
 function Reader({ book: id, sec, go }: { book: LibraryBookId; sec: string; go: (book: LibraryBookId, sec: string | null) => void }) {
   const d = useBookAndText(id);
   const glossify = useGlossify(d.state === "ready" ? d.book.glossary : EMPTY);
+  const top = useRef<HTMLElement>(null);
+  const ready = d.state === "ready";
+  // Open on the section, not on the Codex header: the heading lands just under the stat bar.
+  useEffect(() => {
+    if (ready) top.current?.scrollIntoView({ block: "start" });
+  }, [ready]);
   if (d.state !== "ready") return <Loading state={d.state} />;
   const { book, text } = d;
   const paras = text.sections[sec] ?? text.extra[sec];
@@ -351,7 +363,7 @@ function Reader({ book: id, sec, go }: { book: LibraryBookId; sec: string; go: (
   const prev = at > 0 ? keys[at - 1] : null;
   const next = at >= 0 && at + 1 < keys.length ? keys[at + 1] : null;
   return (
-    <article className="mt-6" data-testid="law-reader" data-sec={sec}>
+    <article ref={top} className="mt-6 scroll-mt-20" data-testid="law-reader" data-sec={sec}>
       {back}
       <div className="t-eyebrow text-unit-ink mt-3">
         {SHORT[id]}
@@ -362,7 +374,7 @@ function Reader({ book: id, sec, go }: { book: LibraryBookId; sec: string; go: (
       {skipped && <p className="t-label text-fg-2 mt-2">Outside the mines scope of the law tour. {book.skipWhy}</p>}
 
       {Object.keys(flags).length > 0 && (
-        <p className="mt-6 rounded-[18px] bg-energy-tint text-energy-tint-text px-4 py-3 t-label">
+        <p className="mt-6 max-w-[640px] rounded-[18px] bg-energy-tint text-energy-tint-text px-4 py-3 t-label">
           Marked paragraphs are reformatted (often a table written out as text) and do not match the Gazette PDF word for word. Check the Gazette before quoting them.
         </p>
       )}
@@ -370,7 +382,7 @@ function Reader({ book: id, sec, go }: { book: LibraryBookId; sec: string; go: (
       <div className="mt-6 space-y-4 max-w-[640px]">
         {shown.map((nodes, k) => (
           <p key={k} className={`flow-body text-fg ${flags[k] ? "border-l-4 border-energy pl-3" : ""}`} data-para={k}>
-            {flags[k] && <span className="block t-label !font-bold text-energy-tint-text mb-1">Reformatted</span>}
+            {flags[k] && !flags[k - 1] && <span className="block t-label !font-bold text-energy-tint-text mb-1">Reformatted</span>}
             {nodes.map((n, j) => (
               <Fragment key={j}>{n}</Fragment>
             ))}

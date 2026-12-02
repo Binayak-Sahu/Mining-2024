@@ -1889,6 +1889,13 @@ a.press-card:active {
 .law-term:hover {
   background: var(--u-tint);
 }
+/* Inline in running text: the coarse-pointer 44 px button rule would open a gap in the paragraph. The index's term chips
+ * (.law-term-chip, 44 px) are the touch-size route to the same popovers. */
+@media (pointer: coarse) {
+  button.law-term {
+    min-height: 0;
+  }
+}
 /* Glossary chip in the index: a §4 pill with a 44 px touch height. */
 .law-term-chip {
   display: inline-flex;

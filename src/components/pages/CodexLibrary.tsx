@@ -115,7 +115,7 @@ export function CodexLibrary() {
       <div className="mt-8 flex flex-col md:flex-row gap-3">
         <label className="field-input flex-1 flex items-center gap-3 focus-within:border-action">
           <Search size={18} className="text-fg-3 shrink-0" aria-hidden />
-          <input value={q} onChange={(e) => setQ(e.target.value)} aria-label={tab === "law" ? "Search the law books" : "Search the Codex"} placeholder={tab === "law" ? "Search the law: canteen, shot firer, reg 111…" : "Search: Atkinson, Graham, RQD, CMR, flameproof…"} className="flex-1 min-w-0 bg-transparent outline-none text-fg placeholder:text-fg-3" style={{ fontWeight: 400 }} />
+          <input value={q} onChange={(e) => setQ(e.target.value)} aria-label={tab === "law" ? "Search the law books" : "Search the Codex"} placeholder={tab === "law" ? "Search the law (canteen, reg 111)" : "Search: Atkinson, Graham, RQD, CMR, flameproof…"} className="flex-1 min-w-0 bg-transparent outline-none text-fg placeholder:text-fg-3" style={{ fontWeight: 400 }} />
         </label>
         <div className="grid grid-cols-2 md:flex gap-2" aria-label="Codex sections" role="group">
           {tabs.map(({ t, label, Icon }) => (
