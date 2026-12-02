@@ -159,7 +159,7 @@ function NodeSheet({ book, node, open, onClose }: { book: LawBook; node: BoardNo
           Start
         </Link>
       );
-    if (law) read = () => law.open(cite, stop.secs.map(String));
+    if (law) read = () => law.open(cite, stop.secs.map(String), true);
   }
   return (
     <Dialog.Root open={open} onOpenChange={(o) => !o && onClose()}>

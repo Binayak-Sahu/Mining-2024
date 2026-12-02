@@ -1,8 +1,10 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useCallback, useMemo, useState } from "react";
 import Link from "next/link";
-import { Search, Lock, BookMarked, Sigma, Scale } from "lucide-react";
+import { useSearchParams } from "next/navigation";
+import { Search, Lock, BookMarked, Sigma, Scale, Landmark } from "lucide-react";
+import { LawLibrary, isLibraryBook, type LibraryBookId } from "@/components/law/LawLibrary";
 import { STATUTES, statusLabel } from "@/content/statutes";
 import { allCodex, allFormulas, getSim, UNITS } from "@/content";
 import { REFS } from "@/content/references";
@@ -19,7 +21,33 @@ export function CodexLibrary() {
   const master = usePrefs((p) => p.masterUnlock);
   const [q, setQ] = useState("");
   const [unit, setUnit] = useState<string>("all");
-  const [tab, setTab] = useState<"sheets" | "formulas" | "statutes">("sheets");
+  const params = useSearchParams();
+  // The tab, law book and section live in the URL (`?tab=law&book=cmr&sec=111`), so law boards can deep-link here and
+  // the browser's Back steps through sections. Shallow history updates: no router navigation, no RSC fetch.
+  type Tab = "sheets" | "formulas" | "statutes" | "law";
+  const urlTab = params.get("tab");
+  const tab: Tab = urlTab === "law" || urlTab === "formulas" || urlTab === "statutes" ? urlTab : "sheets";
+  const urlBook = params.get("book");
+  const lawBook: LibraryBookId = isLibraryBook(urlBook) ? urlBook : "osh";
+  const lawSec = params.get("sec");
+  const [lens, setLens] = useState(false);
+  const setUrl = useCallback((next: Record<string, string | null>, push: boolean) => {
+    const u = new URL(window.location.href);
+    for (const [k, v] of Object.entries(next)) {
+      if (v === null) u.searchParams.delete(k);
+      else u.searchParams.set(k, v);
+    }
+    window.history[push ? "pushState" : "replaceState"](null, "", u.pathname + u.search + u.hash);
+  }, []);
+  const setTab = (t: Tab) => setUrl(t === "law" ? { tab: "law" } : { tab: t === "sheets" ? null : t, book: null, sec: null }, false);
+  const goLaw = useCallback(
+    (book: LibraryBookId, sec: string | null) => {
+      setQ("");
+      setUrl({ tab: "law", book, sec }, true);
+      window.scrollTo({ top: 0 });
+    },
+    [setUrl],
+  );
 
   const entries = useMemo(() => allCodex(), []);
   const forms = useMemo(() => allFormulas(), []);
@@ -50,6 +78,7 @@ export function CodexLibrary() {
     { t: "sheets" as const, label: "Sheets", Icon: BookMarked },
     { t: "formulas" as const, label: "Formulas", Icon: Sigma },
     { t: "statutes" as const, label: "Statutes", Icon: Scale },
+    { t: "law" as const, label: "Law", Icon: Landmark },
   ];
   const chip = "tile-3d shrink-0 min-h-[44px] px-4 t-label text-fg data-[on=true]:text-unit-ink inline-flex items-center gap-2 whitespace-nowrap";
 
@@ -62,10 +91,14 @@ export function CodexLibrary() {
           </span>
           <div className="min-w-0">
             <h1 className="t-display text-fg">Field Codex</h1>
-            <p className="t-secondary mt-1 max-w-2xl">Swiss-style cheat sheets auto-filed when you finish a Field Theory briefing; verified formulas filed from the Equation Forge.</p>
+            <p className="t-secondary mt-1 max-w-2xl">
+              {tab === "law"
+                ? "The Law Library: exact Gazette text of the OSH Code 2020, the Coal Mines Regulations 2017 and the OSH (Central) Rules 2026."
+                : "Swiss-style cheat sheets auto-filed when you finish a Field Theory briefing; verified formulas filed from the Equation Forge."}
+            </p>
           </div>
         </div>
-        <div className="flex gap-3">
+        <div className={`flex gap-3 ${tab === "law" ? "hidden" : ""}`}>
           {[
             { k: "Sheets", v: `${hydrated ? Object.keys(codex).length : 0}/${entries.length}` },
             { k: "Formulas", v: `${hydrated ? Object.keys(formulas).length : 0}/${forms.length}` },
@@ -82,16 +115,17 @@ export function CodexLibrary() {
       <div className="mt-8 flex flex-col md:flex-row gap-3">
         <label className="field-input flex-1 flex items-center gap-3 focus-within:border-action">
           <Search size={18} className="text-fg-3 shrink-0" aria-hidden />
-          <input value={q} onChange={(e) => setQ(e.target.value)} aria-label="Search the Codex" placeholder="Search: Atkinson, Graham, RQD, CMR, flameproof…" className="flex-1 min-w-0 bg-transparent outline-none text-fg placeholder:text-fg-3" style={{ fontWeight: 400 }} />
+          <input value={q} onChange={(e) => setQ(e.target.value)} aria-label={tab === "law" ? "Search the law books" : "Search the Codex"} placeholder={tab === "law" ? "Search the law: canteen, shot firer, reg 111…" : "Search: Atkinson, Graham, RQD, CMR, flameproof…"} className="flex-1 min-w-0 bg-transparent outline-none text-fg placeholder:text-fg-3" style={{ fontWeight: 400 }} />
         </label>
-        <div className="flex gap-2" aria-label="Codex sections" role="group">
+        <div className="grid grid-cols-2 md:flex gap-2" aria-label="Codex sections" role="group">
           {tabs.map(({ t, label, Icon }) => (
-            <button key={t} type="button" onClick={() => setTab(t)} data-on={tab === t} aria-pressed={tab === t} className={`${chip} flex-1 md:flex-none justify-center`}>
+            <button key={t} type="button" onClick={() => setTab(t)} data-on={tab === t} aria-pressed={tab === t} className={`${chip} md:flex-none justify-center`}>
               <Icon size={16} aria-hidden /> {label}
             </button>
           ))}
         </div>
       </div>
+      {tab !== "law" && (
       <div className="flex gap-2 mt-4 overflow-x-auto no-scrollbar -mx-5 px-5 sm:mx-0 sm:px-0 sm:flex-wrap pb-1.5" aria-label="Filter by unit" role="group">
         <button type="button" onClick={() => setUnit("all")} data-on={unit === "all"} aria-pressed={unit === "all"} className={chip}>
           All units
@@ -102,8 +136,11 @@ export function CodexLibrary() {
           </button>
         ))}
       </div>
+      )}
 
-      {tab === "statutes" ? (
+      {tab === "law" ? (
+        <LawLibrary book={lawBook} sec={lawSec} query={q} lens={lens} onLens={setLens} go={goLaw} />
+      ) : tab === "statutes" ? (
         <div className="mt-8 grid grid-cols-[minmax(0,1fr)] md:grid-cols-2 gap-6 items-start">
           <p className="t-label text-fg-2 max-w-3xl" style={{ fontWeight: 400 }}>
             Every statutory rule STRATA teaches, with its citation. <b className="text-success-tint-text">Verified · text-checked</b> = wording checked against reproductions of the CMR 2017 text in the Phase 6 audit; <b className="text-success-tint-text">Verified · project owner</b> = value and citation confirmed by the project owner (Phase 7); <b className="text-action-tint-text">Standard</b> = long-established citation not re-checked. Regulations are amended — keep the official Gazette and DGMS circulars as the final authority.
