@@ -73,7 +73,7 @@ export const REFS: Record<string, Reference> = {
     accessed: "2026-11-28",
     tier: 1,
     licence: "govt-India",
-    where: "Fire precautions (Gazette pp. 232–233); dust control (Gazette pp. 239–242); Ch. XI inundation (Gazette pp. 242–245); Ch. XII Ventilation (Gazette pp. 245–249); Ch. XVI methane extraction (Gazette pp. 268–273)",
+    where: "Fire precautions (Gazette pp. 232–233); dust control (Gazette pp. 239–242); Ch. XI inundation (Gazette pp. 242–245); Ch. XII Ventilation (Gazette pp. 245–249); Ch. XIII lighting and safety lamps (Gazette pp. 253–256); Ch. XVI methane extraction (Gazette pp. 268–273)",
   },
   "niosh-npg": {
     title: "NIOSH Pocket Guide to Chemical Hazards: carbon monoxide, carbon dioxide, hydrogen sulfide",
@@ -144,6 +144,16 @@ export const REFS: Record<string, Reference> = {
     tier: 2,
     licence: "public-domain",
     where: "Ch. 1, pp. 3–6 (layering p. 6)",
+  },
+  "niosh-ic9486-ch2": {
+    title: "Handbook for Methane Control in Mining (IC 9486), ch. 2: Sampling for methane in mines and tunnels",
+    author: "F.N. Kissell (ed.), NIOSH",
+    publisher: "NIOSH / CDC, US Dept. of Health and Human Services, 2006",
+    url: "https://stacks.cdc.gov/view/cdc/6882/cdc_6882_DS1.pdf",
+    accessed: "2026-12-02",
+    tier: 2,
+    licence: "public-domain",
+    where: "Ch. 2, pp. 27–33: catalytic and infrared detectors, low-oxygen sampling, bump test, calibration",
   },
   "niosh-ic9486-ch6": {
     title: "Handbook for Methane Control in Mining (IC 9486), ch. 6: Coal seam degasification",

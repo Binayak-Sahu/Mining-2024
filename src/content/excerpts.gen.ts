@@ -252,6 +252,114 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u7-l10": {
+    "niosh-ic9486-ch2": [
+      {
+        "excerpt": "use a catalytic heat of combustion sensor to detect",
+        "location": "ch. 2, p. 27"
+      },
+      {
+        "excerpt": "requires both a methane concentration below 8% and an oxygen content above 10%",
+        "location": "ch. 2, p. 28"
+      },
+      {
+        "excerpt": "can measure accurately without oxygen",
+        "location": "ch. 2, p. 28"
+      },
+      {
+        "excerpt": "the gas in exploration boreholes often contains little",
+        "location": "ch. 2, restricted spaces"
+      },
+      {
+        "excerpt": "if 1 L of sample gas is added to 1 L of ambient air",
+        "location": "ch. 2, restricted spaces"
+      },
+      {
+        "excerpt": "A bump test is not a calibration",
+        "location": "ch. 2, The bump test"
+      },
+      {
+        "excerpt": "the error in the instrument reading can be considerable",
+        "location": "ch. 2, Calibration of catalytic detectors"
+      }
+    ],
+    "niosh-ic9486-ch1": [
+      {
+        "excerpt": "responding with a rapid upscale reading followed by a declining or erratic reading",
+        "location": "ch. 1, p. 13"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "no such person shall proceed or remain belowground without such light or lamp",
+        "location": "Reg. 177(1), Gazette p. 255"
+      },
+      {
+        "excerpt": "clean, trim, examine and lock securely all such lamps",
+        "location": "Reg. 179(2)"
+      },
+      {
+        "excerpt": "shall examine every safety lamp on its being returned after use",
+        "location": "Reg. 179(4)–(5)"
+      },
+      {
+        "excerpt": "unless he holds a Manager's, Overman's or Gas testing Certificate",
+        "location": "Reg. 179(7)"
+      },
+      {
+        "excerpt": "the number of the lamp issued to any person shall be entered against his name",
+        "location": "Reg. 180(1)–(2)"
+      },
+      {
+        "excerpt": "No person shall willfully damage or improperly use, or unlock or open",
+        "location": "Reg. 180(6), Gazette p. 256"
+      },
+      {
+        "excerpt": "carefully extinguish the flame, if any, and report the fact",
+        "location": "Reg. 180(7)"
+      },
+      {
+        "excerpt": "the gauge shall not be reconditioned for further use",
+        "location": "Reg. 181(2)"
+      },
+      {
+        "excerpt": "No repaired part shall be used in a safety lamp",
+        "location": "Reg. 181(4)–(5)"
+      },
+      {
+        "excerpt": "shall be hung or held by the cable",
+        "location": "Reg. 181(7)–(8)"
+      },
+      {
+        "excerpt": "at every place where any pillar is under extraction",
+        "location": "Reg. 175(1)(b)"
+      },
+      {
+        "excerpt": "so arranged as to prevent glare or eye strain",
+        "location": "Reg. 175(2)"
+      },
+      {
+        "excerpt": "an additional light or lamp having no connection with electric supply",
+        "location": "Reg. 175(4)"
+      },
+      {
+        "excerpt": "Fluorescent or luminescent path finder or indicator",
+        "location": "Reg. 175(6)"
+      },
+      {
+        "excerpt": "on any roadway or place ventilated by intake air",
+        "location": "Reg. 176(1), Gazette p. 254"
+      },
+      {
+        "excerpt": "the standard of lighting to be provided in specified areas",
+        "location": "Reg. 178(2)"
+      },
+      {
+        "excerpt": "shall be kept effectively whitewashed",
+        "location": "Reg. 174, Gazette pp. 253–254"
+      }
+    ]
+  },
   "u7-l2": {
     "usbm-b589": [
       {
@@ -1058,75 +1166,75 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
     "niosh-ic9486-ch6": [
       {
         "excerpt": "a small fraction is retained in the coal",
-        "location": "ch. 6, Origins of coalbed methane, p. 77"
+        "location": "ch. 6, Origins of coalbed methane, p. 78"
       },
       {
         "excerpt": "mainly adsorbed on the surface of the coal matrix",
-        "location": "ch. 6, p. 77"
+        "location": "ch. 6, p. 78"
       },
       {
         "excerpt": "comprising 80%–90% or more of the total gas volume",
-        "location": "ch. 6, p. 77"
+        "location": "ch. 6, p. 78"
       },
       {
         "excerpt": "it is a misnomer to call a coal seam nongassy",
-        "location": "ch. 6, p. 79"
+        "location": "ch. 6, p. 80"
       },
       {
         "excerpt": "methane emission from strata adjacent to the mined coalbed",
-        "location": "ch. 6, footnote 3, p. 80"
+        "location": "ch. 6, footnote 3, p. 81"
       },
       {
         "excerpt": "the ventilation air cannot dilute the methane",
-        "location": "ch. 6, Thresholds, p. 80"
+        "location": "ch. 6, Thresholds, p. 81"
       },
       {
         "excerpt": "Reduced air requirements and corresponding savings in ventilation costs.",
-        "location": "ch. 6, p. 81"
-      },
-      {
-        "excerpt": "Additional revenue from the sale of coal mine methane.",
-        "location": "ch. 6, p. 81"
-      },
-      {
-        "excerpt": "constitute a natural pressure sink",
-        "location": "ch. 6, Methane emissions in mines, p. 82"
-      },
-      {
-        "excerpt": "The gas emission space may extend to 270 ft below",
         "location": "ch. 6, p. 82"
       },
       {
-        "excerpt": "This is called premining methane drainage.",
-        "location": "ch. 6, p. 81"
+        "excerpt": "Additional revenue from the sale of coal mine methane.",
+        "location": "ch. 6, p. 82"
       },
       {
-        "excerpt": "Horizontal in-seam boreholes",
-        "location": "ch. 6, Methane drainage techniques, p. 83"
+        "excerpt": "constitute a natural pressure sink",
+        "location": "ch. 6, Methane emissions in mines, p. 83"
       },
       {
-        "excerpt": "after the area is completely mined out and sealed",
+        "excerpt": "The gas emission space may extend to 270 ft below",
         "location": "ch. 6, p. 83"
       },
       {
+        "excerpt": "This is called premining methane drainage.",
+        "location": "ch. 6, p. 82"
+      },
+      {
+        "excerpt": "Horizontal in-seam boreholes",
+        "location": "ch. 6, Methane drainage techniques, p. 84"
+      },
+      {
+        "excerpt": "after the area is completely mined out and sealed",
+        "location": "ch. 6, p. 84"
+      },
+      {
         "excerpt": "by far the most popular method of methane control",
-        "location": "ch. 6, p. 86"
+        "location": "ch. 6, p. 87"
       },
       {
         "excerpt": "drill vertical boreholes above the longwall",
-        "location": "ch. 6, Vertical gob well method, p. 88"
+        "location": "ch. 6, Vertical gob well method, p. 89"
       },
       {
         "excerpt": "no measurable methane production is realized until the longwall face mines past",
-        "location": "ch. 6, p. 88"
-      },
-      {
-        "excerpt": "The capture ratios vary from 30% to 80%",
         "location": "ch. 6, p. 89"
       },
       {
+        "excerpt": "The capture ratios vary from 30% to 80%",
+        "location": "ch. 6, p. 91"
+      },
+      {
         "excerpt": "Pipeline will be generally laid in the return airway",
-        "location": "ch. 6, pipeline guidelines"
+        "location": "ch. 6, pipeline guidelines, p. 91"
       }
     ],
     "cmr-2017": [
@@ -1152,7 +1260,7 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "Water separation and removal equipment shall be installed at each",
-        "location": "Reg. 228, Gazette pp. 271–272"
+        "location": "Reg. 228, Gazette p. 271"
       },
       {
         "excerpt": "the methane gas in the general body of the air gets diluted within the permissible limit",

@@ -8,6 +8,8 @@ import { U7L5_FLOW } from "../flows/u7-l5";
 import { U7L6_FLOW } from "../flows/u7-l6";
 import { U7L7_FLOW } from "../flows/u7-l7";
 import { U7L8_FLOW } from "../flows/u7-l8";
+import { U7L9_FLOW } from "../flows/u7-l9";
+import { U7L10_FLOW } from "../flows/u7-l10";
 
 export const U7: Unit = {
   id: "u7",
@@ -15,7 +17,7 @@ export const U7: Unit = {
   title: "Mine Ventilation, Thermodynamics & Subsurface Hazards",
   short: "Ventilation",
   shortTitle: "Mine Ventilation",
-  blurb: "Mine gases and Coward's triangle, Atkinson networks, fans and NVP, heat stress, spontaneous combustion, coal-dust explosions, mine pumping and inundation.",
+  blurb: "Mine gases and Coward's triangle, Atkinson networks, fans and NVP, heat stress, spontaneous combustion, coal-dust explosions, mine pumping, inundation, methane drainage, and lamps and gas detectors.",
   lessons: [
     /* ------------------------------------------------------------ 7.1 */
     {
@@ -917,6 +919,97 @@ export const U7: Unit = {
             "Surface water: entrances above the highest flood level, flood levels by actual survey, and withdrawal before water reaches the danger level.",
             "Old workings may not be where the plan says: near any not proved free of water, the face is advanced only with permission and boreholes ahead.",
             "Seepage that is not normal to the seam stops the working at once, and the inspectors are told.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 7.9 (Phase 16 gap lesson g-methane-drainage-cbm; no fitting sim) */
+    {
+      id: "u7-l9",
+      unitId: "u7",
+      title: "Methane Drainage & Coal Mine Methane",
+      subtitle: "Gas content, goaf wells and safe pipelines",
+      stages: [
+        {
+          kind: "theory",
+          title: "Catch the gas before it reaches the air",
+          lines: [
+            "Coal holds methane adsorbed on its surface; mining it, and breaking the strata around it, releases gas into the airways.",
+            "When ventilation can no longer keep the gas below the statutory limits, the gas is drained through boreholes before, during or after mining.",
+            "Drained gas runs in pipes through the mine, so CMR 2017 asks for approval, alarms, water separation and pipelines split by valves that fail closed.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Premining or postmining?", a: "Premining drainage works before or during development: holes along the seam, holes across into roof and floor, or hydraulically fractured wells from the surface. Postmining drainage works during and after extraction, draining the caved goaf; vertical goaf wells, drilled before mining, start flowing once the face passes them." },
+            { q: "Why drain, not just ventilate?", a: "Draining lowers methane in the mine air, cuts the air the mine needs, lets development advance faster, and the captured coal mine methane can be sold." },
+            { q: "What does the law ask for?", a: "Prior notice and the Chief Inspector's written approval for exploring or extracting methane from working or abandoned mines; no sparks inside gas boreholes; alarmed leak detectors at each collar; all methane exploration or extraction stopped whenever normal ventilation is disturbed; exploration holes sealed or plugged afterwards unless still needed." },
+          ],
+          codex: {
+            id: "u7-drainage",
+            title: "Methane drainage & CMM",
+            bullets: [
+              "Gas is mainly adsorbed on the coal; methane is 80–90 %+ of it",
+              "Emission per tonne > gas content: ribs, pillars and nearby strata emit too",
+              "Gassiness by emission per tonne: Degree III > 10 m³/t",
+              "Drain when ventilation cannot keep within the statutory limits",
+              "Premining: in-seam, cross-measure, fractured surface wells · Postmining (goaf): goaf wells, cross-measure and others",
+              "Goaf wells flow once the face passes; vacuum pumps often added",
+              "CMR 2017: Chief Inspector's approval; leak alarms at collars; water separation; sectionalised pipeline, fail-closed valves; exploration/extraction stops if ventilation is disturbed",
+            ],
+            tags: ["methane", "drainage", "CMM", "CMR"],
+            sims: ["u7-coward"],
+          },
+          flow: U7L9_FLOW,
+          flowSummary: [
+            "Gas reaches the airways from the whole disturbed zone, so emission per tonne exceeds the coal's own gas content.",
+            "When ventilation cannot hold methane within the statutory limits, it is drained: premining from the seam and strata, postmining from the goaf.",
+            "Drained gas needs approval, alarms and fail-closed sectional valves, and methane exploration or extraction stops when ventilation is disturbed.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 7.10 (Phase 16 gap lesson g-lamps-lighting; no fitting sim) */
+    {
+      id: "u7-l10",
+      unitId: "u7",
+      title: "Safety Lamps, Lighting & Gas Detectors",
+      subtitle: "Catalytic limits, lamp rooms and lux",
+      stages: [
+        {
+          kind: "theory",
+          title: "Trust the light and the reading, but know their limits",
+          lines: [
+            "A catalytic methane detector burns the gas on its sensor, so it misleads above about 8 % methane or below 10 % oxygen.",
+            "Every safety lamp is numbered, issued against a name, examined and locked by a certificated person, and never opened underground.",
+            "Fixed lighting avoids glare, and escape routes keep a non-electric light and path-finders for when the power fails.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Infrared or catalytic?", a: "Infrared detectors read without oxygen and up to 100 % methane, but water vapour and dust can trouble them, and ethane can exaggerate their reading. Catalytic detectors need methane below about 8 % and oxygen above 10 %." },
+            { q: "Bump test vs calibration?", a: "A bump test before each shift exposes the detector to gas strong enough to set off its alarm: a quick check of the key functions. Calibration uses a known methane–air mixture and is done periodically." },
+            { q: "Lamp-room rules?", a: "Lamps are cleaned, examined and locked before issue and examined on return; damage is recorded and countersigned by the manager. Burnt gauges are never reconditioned, no repaired part is used, and an electric safety lamp is never hung by its cable." },
+          ],
+          codex: {
+            id: "u7-lamps",
+            title: "Lamps, lighting & detectors",
+            bullets: [
+              "Catalytic sensor: valid with CH₄ < 8 % and O₂ > 10 %; above 8 % it can jump then fall",
+              "Infrared: works without O₂; ethane exaggerates it",
+              "Low-O₂ borehole gas: infrared, or dilute the sample with air",
+              "Bump test each shift ≠ calibration",
+              "Safety lamps: numbered, issued by name, examined and locked by a Manager's, Overman's or Gas-testing certificate holder",
+              "Defective lamp: put out the flame, report; never open a lamp",
+              "UG lighting: face 10 lux, haulage/travelling roads 5 lux, pit bottom 20 lux",
+              "Escape routes: non-electric light kept burning + luminous path-finders",
+            ],
+            tags: ["lamps", "lighting", "gas detection", "CMR"],
+            sims: ["u7-coward"],
+          },
+          flow: U7L10_FLOW,
+          flowSummary: [
+            "Catalytic detectors need methane below about 8 % and oxygen above 10 %; use infrared or dilute the sample otherwise, and a bump test is not a calibration.",
+            "Safety lamps are numbered, examined and locked by a certificated person; a damaged lamp is put out and reported, never opened.",
+            "Underground faces need 10 lux, and escape routes keep a non-electric light and path-finders.",
           ],
         },
       ],
