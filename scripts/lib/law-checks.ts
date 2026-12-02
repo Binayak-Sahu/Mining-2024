@@ -91,6 +91,13 @@ const squash = (t: string) =>
     .toLowerCase()
     .replace(/[^a-z0-9]+/g, "");
 
+/** true when every character of `a` occurs in `b` in order. */
+function subseq(a: string, b: string): boolean {
+  let j = 0;
+  for (let i = 0; i < b.length && j < a.length; i++) if (b[i] === a[j]) j++;
+  return j === a.length;
+}
+
 function sourceBooks() {
   const s = fs.readFileSync(path.join(ROOT, "sources/code-underground/code-underground.html"), "utf8");
   const a = s.indexOf("const BOOKS = ") + 14;
@@ -112,6 +119,7 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
     rewrites: { bookId: string; stopId: string; slot: string; i: number; from: string; to: string }[];
   };
   const lines: string[] = [];
+  const verbatim: Record<string, Record<string, Record<number, "start" | "none">>> = {};
   fs.mkdirSync(DOCS, { recursive: true });
 
   for (const id of ["osh", "cmr", "rules", "mgmt"] as const) {
@@ -206,6 +214,7 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
 
     // Gazette text verbatim against sources/*.txt
     const verb: string[] = [];
+    const flags: Record<string, Record<number, "start" | "none">> = {};
     let paras = 0;
     let exact = 0;
     let prefix = 0;
@@ -216,6 +225,11 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
           paras++;
           const sq = squash(p);
           if (!sq || hay.includes(sq)) return void exact++;
+          // Library label (17B2): a paragraph whose start is found and whose letters all follow in order within the next
+          // stretch of the PDF text differs only by PDF layout (margin notes, running heads); it is not labelled.
+          const at0 = hay.indexOf(sq.slice(0, 60));
+          if (at0 < 0) (flags[key] ??= {})[k] = "none";
+          else if (!subseq(sq, hay.slice(at0, at0 + sq.length * 2 + 400))) (flags[key] ??= {})[k] = "start";
           if (hay.includes(sq.slice(0, 60))) {
             prefix++;
             verb.push(`| ${key} | ${k + 1} | start found, rest differs | ${p.slice(0, 70).replace(/\|/g, "/")}… |`);
@@ -310,11 +324,21 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
       if (norm(shown.join(" ")) !== norm(st.cards.map((c) => c.p).join(" "))) fail(`${w}: shown card text differs from the cards`);
     }
 
+    if (text) verbatim[id] = flags;
     const docPath = path.join(DOCS, `${id}.md`);
     if (!fs.existsSync(docPath) || fs.readFileSync(docPath, "utf8") !== md) fs.writeFileSync(docPath, md);
     lines.push(
       `${id.padEnd(5)} stops ${book.stops.length} · screens ${screens} · checks ${qs} · unresolved cites ${unresolved.length} · number misses ${numMiss.length} cards / ${whyMiss.length} items · not verbatim ${verb.length} · long sentences ${longS.length} · slots ${slots.slice(0, 3).join("/")} · longest-correct ${longestAuthored}/${allItems}${book.sourced ? "" : " (hidden)"}`,
     );
   }
+  // Law Library (17B2) labels these paragraphs: generated here, never hand-edited.
+  const vPath = path.join(ROOT, "src/content/lawVerbatim.gen.json");
+  const vOut =
+    JSON.stringify(
+      { _generated: "npm run validate (scripts/lib/law-checks.ts): Gazette paragraphs not verbatim in sources/*.txt, by book → section → paragraph index; do not hand-edit", ...verbatim },
+      null,
+      2,
+    ) + "\n";
+  if (!fs.existsSync(vPath) || fs.readFileSync(vPath, "utf8") !== vOut) fs.writeFileSync(vPath, vOut);
   return { checks, summary: `law books (warnings listed in docs/law-check/):\n  ` + lines.join("\n  ") };
 }
