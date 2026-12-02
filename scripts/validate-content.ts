@@ -157,7 +157,17 @@ for (const u of UNITS) {
       };
       switch (s.kind) {
         case "theory": {
-          checkSim(s.sim, s.simParams);
+          if (s.sim) checkSim(s.sim, s.simParams);
+          else {
+            // Sim-less theory stage (Phase 16 gap lessons): needs a flow, and no screen may draw the stage's sim.
+            if (!s.flow?.length) fail(`${at}: theory stage without a sim needs a flow`);
+            if (s.hotspots.length) fail(`${at}: theory stage without a sim cannot have hotspots`);
+            if (!s.codex.sims?.length) fail(`${at}: theory stage without a sim needs codex.sims (Codex thumbnails read the first sim)`);
+            for (const [k, f] of (s.flow ?? []).entries()) {
+              if (f.kind === "reveal" && !f.visual?.sim) fail(`${at} screen ${k}: reveal needs a sim`);
+              if ("visual" in f && f.visual && !f.visual.sim) fail(`${at} screen ${k}: visual needs a sim`);
+            }
+          }
           if (s.lines.length < 1 || s.lines.length > 3) fail(`${at}: theory should have 1–3 lines`);
           s.hotspots.forEach((h) => {
             if (h.x < 0 || h.x > 400 || h.y < 0 || h.y > 240) fail(`${at}: hotspot out of bounds ${h.title}`);

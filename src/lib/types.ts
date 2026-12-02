@@ -113,7 +113,8 @@ export interface TheoryStage {
   title: string;
   /** 2–3 crisp sentences. */
   lines: string[];
-  sim: string;
+  /** The stage's sim. Optional (Phase 16): a gap lesson with no fitting sim has none, and then its flow may use no reveal, nudge or visual screens. */
+  sim?: string;
   simParams?: Vals;
   hotspots: Hotspot[];
   /** Causal chain, animated step by step. */

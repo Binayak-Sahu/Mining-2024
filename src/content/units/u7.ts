@@ -7,6 +7,7 @@ import { U7L4_FLOW } from "../flows/u7-l4";
 import { U7L5_FLOW } from "../flows/u7-l5";
 import { U7L6_FLOW } from "../flows/u7-l6";
 import { U7L7_FLOW } from "../flows/u7-l7";
+import { U7L8_FLOW } from "../flows/u7-l8";
 
 export const U7: Unit = {
   id: "u7",
@@ -14,7 +15,7 @@ export const U7: Unit = {
   title: "Mine Ventilation, Thermodynamics & Subsurface Hazards",
   short: "Ventilation",
   shortTitle: "Mine Ventilation",
-  blurb: "Mine gases and Coward's triangle, Atkinson networks, fans and NVP, heat stress, spontaneous combustion, coal-dust explosions and mine pumping.",
+  blurb: "Mine gases and Coward's triangle, Atkinson networks, fans and NVP, heat stress, spontaneous combustion, coal-dust explosions, mine pumping and inundation.",
   lessons: [
     /* ------------------------------------------------------------ 7.1 */
     {
@@ -871,6 +872,52 @@ export const U7: Unit = {
           ],
           debrief: "Standby pumping capacity is a life-safety system, not spare equipment.",
           concept: "Inundation & pumping",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 7.8 (Phase 16 gap lesson g-inrush-water; no fitting sim) */
+    {
+      id: "u7-l8",
+      unitId: "u7",
+      title: "Inrush & Inundation",
+      subtitle: "Flood levels, old workings and probe holes",
+      stages: [
+        {
+          kind: "theory",
+          title: "Keep the water out, or find it first",
+          lines: [
+            "Water reaches a mine from the surface, through openings or cracked strata, and from below ground, out of old flooded workings, faults and water-bearing beds.",
+            "Old plans can misplace abandoned workings, so the law asks for proof that they are free of water, or permission and boreholes kept ahead of the face.",
+            "At the surface, entrances sit above the highest flood level and everyone is withdrawn before water reaches the marked danger level.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why not mine under a river?", a: "Mining can crack the strata above it: in one study over longwall panels, streams ran dry above the panels, less so under thicker cover. Working below or near a river, canal, lake or tank needs the Chief Inspector's written permission, and the workings are marked out belowground." },
+            { q: "What if the face starts to weep?", a: "Seepage that is not normal to the seam, or even a suspicion of it, stops the working at once. The Chief Inspector and Regional Inspector are told, and the working is not extended again without written permission." },
+            { q: "Who runs a probed heading?", a: "An official holding a Manager's or Overman's certificate, specially authorised, supervises it directly. A bound book records the working's size and every borehole, countersigned daily by the manager." },
+          ],
+          codex: {
+            id: "u7-inrush",
+            title: "Inrush & inundation",
+            bullets: [
+              "Entrances above the highest flood level (HFL), with a margin",
+              "HFL by actual survey and permanent posts, never interpolated",
+              "Danger level marked below HFL: water rising toward it → withdraw everyone in advance",
+              "Upstream dams: arrange communication to learn release quantity and timing",
+              "Below or near rivers, lakes, tanks: Chief Inspector's written permission; depth from hard ground under sand",
+              "Near old workings not proved free of water: permission; centre, flank (above/below) boreholes ahead",
+              "Abnormal seepage → stop at once, inform Chief Inspector and Regional Inspector",
+              "Old plans can misplace abandoned workings",
+            ],
+            tags: ["inundation", "water", "boreholes", "CMR"],
+            sims: ["u7-pump"],
+          },
+          flow: U7L8_FLOW,
+          flowSummary: [
+            "Surface water: entrances above the highest flood level, flood levels by actual survey, and withdrawal before water reaches the danger level.",
+            "Old workings may not be where the plan says: near any not proved free of water, the face is advanced only with permission and boreholes ahead.",
+            "Seepage that is not normal to the seam stops the working at once, and the inspectors are told.",
+          ],
         },
       ],
     },

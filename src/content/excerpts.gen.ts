@@ -945,5 +945,235 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Lecture 2"
       }
     ]
+  },
+  "u7-l8": {
+    "cmr-2017": [
+      {
+        "excerpt": "adequate protection against such inrush shall be provided and maintained",
+        "location": "Reg. 149(1), Gazette p. 242"
+      },
+      {
+        "excerpt": "a body of rising water on surface can enter the mine",
+        "location": "Reg. 149(2)"
+      },
+      {
+        "excerpt": "such levels shall be marked by permanent posts along the edges of water",
+        "location": "Reg. 149(3)"
+      },
+      {
+        "excerpt": "shall not be plotted on plans by interpolations",
+        "location": "Reg. 149(3) proviso"
+      },
+      {
+        "excerpt": "quantity and timing of water released from the dams",
+        "location": "Reg. 149(4)"
+      },
+      {
+        "excerpt": "danger levels at least",
+        "location": "Reg. 149(5)"
+      },
+      {
+        "excerpt": "all persons shall be withdrawn from the mine sufficiently in advance",
+        "location": "Reg. 149(5)"
+      },
+      {
+        "excerpt": "No working shall be made in any mine vertically below",
+        "location": "Reg. 149(6), Gazette pp. 242–243"
+      },
+      {
+        "excerpt": "shall be reckoned from the surface of hard ground underlying such sand",
+        "location": "Reg. 149(7) Explanation"
+      },
+      {
+        "excerpt": "shall be clearly demarcated belowground",
+        "location": "Reg. 149(8)"
+      },
+      {
+        "excerpt": "any material that is likely to flow when wet from the workings",
+        "location": "Reg. 150(1), Gazette p. 243"
+      },
+      {
+        "excerpt": "a scheme of working designed to prevent eruption of water",
+        "location": "Reg. 150(2)"
+      },
+      {
+        "excerpt": "physically examined and found to be free from accumulation of water",
+        "location": "Reg. 150(3)"
+      },
+      {
+        "excerpt": "measured in any direction whether horizontal, vertical or inclined",
+        "location": "Reg. 150(3), explanation"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped and the Chief",
+        "location": "Reg. 150(6), Gazette p. 244"
+      },
+      {
+        "excerpt": "at least one bore-hole near the centre of the working face",
+        "location": "Reg. 150(7)"
+      },
+      {
+        "excerpt": "will not accidentally hole through into a working containing water",
+        "location": "Reg. 150(8)"
+      },
+      {
+        "excerpt": "having Manager's Certificate or Overman's Certificate specially authorised",
+        "location": "Reg. 150(9)"
+      },
+      {
+        "excerpt": "the number of bore-holes driven, the length of each bore-hole",
+        "location": "Reg. 150(10)"
+      },
+      {
+        "excerpt": "to flood any part of the workings of his mine",
+        "location": "Reg. 151(1), Gazette p. 244"
+      }
+    ],
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "As a result of the Quecreek Mine inundation incident",
+        "location": "Field studies, Site 1A"
+      },
+      {
+        "excerpt": "the outline of the mine does not accurately reflect the extent",
+        "location": "Site 1B"
+      },
+      {
+        "excerpt": "rates that varied in proportion to surface runoff",
+        "location": "Site 3"
+      }
+    ],
+    "usbm-ic9391": [
+      {
+        "excerpt": "went dr over the panel … streams began losing … water to subsidence-induced fractures",
+        "location": "Annotated bibliography, entries 21 (Duigon & Smiga) and 19 (Dixon & Rauch); OCR \"dr\" = \"dry\""
+      },
+      {
+        "excerpt": "was less at mines with thicker overburden",
+        "location": "Annotated bibliography, entry 19 (Dixon & Rauch)"
+      }
+    ]
+  },
+  "u7-l9": {
+    "niosh-ic9486-ch6": [
+      {
+        "excerpt": "a small fraction is retained in the coal",
+        "location": "ch. 6, Origins of coalbed methane, p. 77"
+      },
+      {
+        "excerpt": "mainly adsorbed on the surface of the coal matrix",
+        "location": "ch. 6, p. 77"
+      },
+      {
+        "excerpt": "comprising 80%–90% or more of the total gas volume",
+        "location": "ch. 6, p. 77"
+      },
+      {
+        "excerpt": "it is a misnomer to call a coal seam nongassy",
+        "location": "ch. 6, p. 79"
+      },
+      {
+        "excerpt": "methane emission from strata adjacent to the mined coalbed",
+        "location": "ch. 6, footnote 3, p. 80"
+      },
+      {
+        "excerpt": "the ventilation air cannot dilute the methane",
+        "location": "ch. 6, Thresholds, p. 80"
+      },
+      {
+        "excerpt": "Reduced air requirements and corresponding savings in ventilation costs.",
+        "location": "ch. 6, p. 81"
+      },
+      {
+        "excerpt": "Additional revenue from the sale of coal mine methane.",
+        "location": "ch. 6, p. 81"
+      },
+      {
+        "excerpt": "constitute a natural pressure sink",
+        "location": "ch. 6, Methane emissions in mines, p. 82"
+      },
+      {
+        "excerpt": "The gas emission space may extend to 270 ft below",
+        "location": "ch. 6, p. 82"
+      },
+      {
+        "excerpt": "This is called premining methane drainage.",
+        "location": "ch. 6, p. 81"
+      },
+      {
+        "excerpt": "Horizontal in-seam boreholes",
+        "location": "ch. 6, Methane drainage techniques, p. 83"
+      },
+      {
+        "excerpt": "after the area is completely mined out and sealed",
+        "location": "ch. 6, p. 83"
+      },
+      {
+        "excerpt": "by far the most popular method of methane control",
+        "location": "ch. 6, p. 86"
+      },
+      {
+        "excerpt": "drill vertical boreholes above the longwall",
+        "location": "ch. 6, Vertical gob well method, p. 88"
+      },
+      {
+        "excerpt": "no measurable methane production is realized until the longwall face mines past",
+        "location": "ch. 6, p. 88"
+      },
+      {
+        "excerpt": "The capture ratios vary from 30% to 80%",
+        "location": "ch. 6, p. 89"
+      },
+      {
+        "excerpt": "Pipeline will be generally laid in the return airway",
+        "location": "ch. 6, pipeline guidelines"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "unless a written order or approval in that respect is obtained from the Chief Inspector",
+        "location": "Regs 218(4), 220(4), Gazette pp. 268–269"
+      },
+      {
+        "excerpt": "No extraction of methane from coal seam and the coal measure strata",
+        "location": "Reg. 223(3), Gazette p. 270"
+      },
+      {
+        "excerpt": "no frictional or open spark occurs inside the borehole",
+        "location": "Reg. 226(1), Gazette p. 271"
+      },
+      {
+        "excerpt": "Automatic gas and leakage detectors fitted with audio-visual alarm",
+        "location": "Reg. 226(4)"
+      },
+      {
+        "excerpt": "all methane exploration or extraction activities shall be stopped forthwith",
+        "location": "Reg. 227(4)"
+      },
+      {
+        "excerpt": "Water separation and removal equipment shall be installed at each",
+        "location": "Reg. 228, Gazette pp. 271–272"
+      },
+      {
+        "excerpt": "the methane gas in the general body of the air gets diluted within the permissible limit",
+        "location": "Reg. 231(1), Gazette p. 272"
+      },
+      {
+        "excerpt": "pneumatic valves that fail close",
+        "location": "Reg. 231(2)"
+      },
+      {
+        "excerpt": "Methane monitors shall be inter-faced to the electrically actuated valves",
+        "location": "Reg. 232(1), (3), (4)"
+      },
+      {
+        "excerpt": "shall be effectively sealed or plugged so as to prevent any leakage",
+        "location": "Reg. 219(4), Gazette p. 269"
+      },
+      {
+        "excerpt": "abandoned mine methane or coal mine methane",
+        "location": "Reg. 236(1), (4)"
+      }
+    ]
   }
 };

@@ -19,7 +19,7 @@ import { nb } from "./ui";
 import { CardFrame, OptionKey, PrimaryButton, VerdictBar, optionClass, type CardProps } from "./ui";
 
 function Visual({ stage, v }: { stage: TheoryStage; v?: FlowVisual }) {
-  const def = getSim(v?.sim ?? stage.sim);
+  const def = getSim((v?.sim ?? stage.sim)!); // validator: a sim-less stage has no visual without its own sim
   const values = defaults(def, v?.params ?? stage.simParams);
   const pins = (v?.focus ?? []).map((i) => stage.hotspots[i]).filter(Boolean);
   const overlay = (
@@ -261,7 +261,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     footer = <PrimaryButton onClick={next}>Continue</PrimaryButton>;
   } else if (s.kind === "reveal") {
     label = "Look closer";
-    const def = getSim(s.visual?.sim ?? stage.sim);
+    const def = getSim((s.visual?.sim ?? stage.sim)!); // validator: a sim-less stage has no reveal screen
     const values = defaults(def, s.visual?.params ?? stage.simParams);
     const h = s.hotspot;
     const overlay = (
