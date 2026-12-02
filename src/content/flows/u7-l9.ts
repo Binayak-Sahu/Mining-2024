@@ -90,7 +90,7 @@ export const U7L9_FLOW: FlowScreen[] = [
     scene: "A main fan trips and the mine's normal ventilation is disturbed. In the return, a crew drilling a new hole to extract methane wants to finish it before shift change.",
     claimBy: "The drilling foreman",
     claim: "This hole will lower the gas, so keeping the drill running makes things safer.",
-    options: ["Let them finish the hole, then stop work", "Stop the methane exploration and extraction work", "Keep drilling, but double the gas checks", "Keep drilling, but slow the drill right down"],
+    options: ["Let them finish the hole, then stop work", "Stop methane exploration and extraction", "Keep drilling, but double the gas checks", "Keep drilling, but slow the drill right down"],
     answer: 1,
     why: [
       "Finishing the hole keeps methane extraction work going while ventilation is disturbed.",
@@ -107,7 +107,7 @@ export const U7L9_FLOW: FlowScreen[] = [
     scene: "A buyer offers to purchase gas drained from your company's abandoned, sealed mine next door. The contractor is ready to drill into the old workings next week.",
     claimBy: "The contractor",
     claim: "It is an abandoned mine, so no one's permission is needed.",
-    options: ["Drill next week; an abandoned mine needs no notice", "Drill now, then tell the Chief Inspector once gas flows", "Seek the Chief Inspector's written approval", "Drill only from the surface, which needs no notice"],
+    options: ["Drill next week; an abandoned mine needs no notice", "Drill now, then tell the Chief Inspector once gas flows", "Seek the Chief Inspector's written approval", "Use surface holes only, which need no notice"],
     answer: 2,
     why: [
       "Abandoned mines are covered too: methane from them needs the same approval.",

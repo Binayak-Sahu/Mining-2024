@@ -49,13 +49,13 @@ export const U7L8_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A seam runs under a river whose bed is thick sand. For the Chief Inspector's application, where is the depth of the workings measured from?",
-    options: ["The hard ground beneath the sand", "The top of the sand in the riverbed", "The deepest point of the river channel", "The highest flood level on the bank"],
-    answer: 0,
+    options: ["The top of the sand in the riverbed", "The deepest point of the river channel", "The highest flood level on the bank", "The hard ground beneath the sand"],
+    answer: 3,
     why: [
-      "Where sand or alluvium lies in the water course, the law counts depth from the hard ground beneath it, not from the loose bed above.",
       "The rule looks past the loose bed to what lies beneath it.",
       "The channel's deepest point may still be loose sand or alluvium.",
       "Flood levels set where entrances go, not how deep the workings are.",
+      "Where sand or alluvium lies in the water course, the law counts depth from the hard ground beneath it, not from the loose bed above.",
     ],
     concept: "Depth from hard ground",
     src: ["cmr-2017"],

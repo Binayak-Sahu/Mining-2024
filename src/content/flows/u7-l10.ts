@@ -5,11 +5,11 @@ export const U7L10_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "You raise a catalytic methane detector into a high roof cavity. It shoots upscale, then falls back and wanders. What should you take from that?",
-    options: ["The gas may be thinning out up there", "The gas may be above the sensor's range", "The detector may need a fresh bump test", "The cavity may be safe below 5 % methane"],
-    answer: 1,
+    options: ["The gas may be above the sensor's range", "The gas may be thinning out up there", "The detector may need a fresh bump test", "The cavity may be safe below 5 % methane"],
+    answer: 0,
     why: [
-      "The reading jumped before it fell, which is not what a steadily clearing pocket gives.",
       "Above about 8 % methane, catalytic sensors can read up fast and then decline or wander: a tip-off to possibly explosive gas.",
+      "The reading jumped before it fell, which is not what a steadily clearing pocket gives.",
       "A bump test is a routine pre-shift check; it does not explain this reading pattern.",
       "The falling number cannot be trusted here, so it says nothing about being below 5 %.",
     ],
@@ -24,13 +24,13 @@ export const U7L10_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "You must measure methane in gas drawn from an exploration borehole that holds almost no oxygen. Which approach gives a valid reading?",
-    options: ["A catalytic detector, held at the collar", "A catalytic detector, after a bump test", "An infrared detector on the sample", "A catalytic detector, readings averaged"],
-    answer: 2,
+    options: ["A catalytic detector, held at the collar", "A catalytic detector, after a bump test", "A catalytic detector, readings averaged", "An infrared detector on the sample"],
+    answer: 3,
     why: [
       "Without enough oxygen a catalytic sensor cannot burn the gas, wherever it is held.",
       "A bump test only confirms the detector alarms on a known gas; it does not supply oxygen to the borehole sample.",
-      "Infrared detectors work without oxygen. (Mixing the sample with a known amount of air is the other way, letting a catalytic sensor work.)",
       "Two invalid readings average to an invalid reading.",
+      "Infrared detectors work without oxygen. (Mixing the sample with a known amount of air is the other way, letting a catalytic sensor work.)",
     ],
     hint: "What does a catalytic sensor need in order to work?",
     concept: "Low oxygen: infrared or dilute",
