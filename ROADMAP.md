@@ -49,6 +49,17 @@ Finding for the owner (not a statute change): the `u7-dust` sim ties the higher 
 **Phase 17.0 (2026-11-29): proposed re-pointing of Mines Act and superseded-law citations, plus new entries** (full old → new table with file:line and sources in `docs/PHASE17_PLAN.md` §7). M1–M4: `statutes.ts` `act-17-18`, `act-22-23`, `act-hours` → OSH Code 2020 ss. 7, 10, 25, 38, 67, 70 and OSH (Central) Rules 2026 rr. 7, 64. M5–M9, M12: `u10.ts` text (applied in 17C with the U10 overview). M10–M11: the disclaimers in `RapidStatutorySwipeCard.tsx` and `Profile.tsx`. L1: CMR reg 121(2) boundary barrier (wording to be checked). L2: Rules 2026 r. 125 rescue room. L3: G.S.R. 640(E) 2025 assistant-manager scale: blocked, Gazette not in `sources/`. Open point: the Mines Act's "9 h/day above ground" has no OSH-regime equivalent in `sources/`. Nothing applied.
 **Owner answer (Q13, 2026-11-29):** approved M1, M2, M4–M12 and L2; M3 approved with "9 h/day above ground" dropped; L1 approved only after 17B3 verifies its wording against `sources/CMR 2017.txt`; L3 waits for the Gazette. All are applied in 17C (17B3 for L1), not before.
 
+**Phase 16 run 3 (2026-12-02): proposed NEW entries for `src/content/statutes.ts`** (none exist today). Not used in any flow yet; the lessons teach the rules without these values.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G15 | — | A coal barrier not less than 150 m thick is kept, in the same seam, between old boreholes and the present workings of a mine where methane exploration or extraction is in progress. | CMR 2017 Reg. 227(5), Gazette p. 271 | u7-l9 (research only) |
+| G16 | — | Methane monitors are placed along the main gas pipeline in the return airway at intervals of not more than 500 m (closer if the Regional Inspector requires), interfaced to the tracer-tube valves, on uninterrupted power, calibrated quarterly at an approved laboratory. | CMR 2017 Reg. 232(2)–(7), Gazette p. 272 | u7-l9 (no value used) |
+| G17 | — | Where inflammable gas may occur in dangerous quantity, electric lighting from a supply outside the lighting unit is used only on roadways ventilated by intake air, or more than 270 m from the nearest face. | CMR 2017 Reg. 176(1), Gazette p. 254 | u7-l10 (research only) |
+| G18 | — | The manager, assistant manager or a competent person thoroughly examines every safety lamp in use at least once in every seven days and records the result. | CMR 2017 Reg. 179(6), Gazette p. 255 | u7-l10 (research only) |
+
+Note for the owner: u7-l8 (inundation) would be much stronger with G11–G14 approved; today it says "a set margin" and "a set distance" where the regulations give 1.5 m, 1.2 m, 15 m, 60 m, 2.4 m, 5 m and 3 m.
+
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
   - The Sim Lab symptom is fixed without touching the SW: the picker no longer navigates.
@@ -171,7 +182,7 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): in progress (4/75 queue items done)
+### 16 — Deep theory (52 remaining theory stages): in progress (9/75 queue items done; U7 complete)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
@@ -188,9 +199,9 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] u7-l5 Spontaneous Combustion & Fire Gas Ratios
 - [x] u7-l6 Coal dust (theory stage)
 - [x] u7-l7 Mine pumping (theory stage)
-- [ ] g-inrush-water (#4, new lesson in u7). **Notes for the next run:** the lesson can be written now without numbers, but it is mostly CMR distances and heights, so an owner call on statute gate G11–G14 makes it far stronger. Phase 16 creates no sims, and no existing sim fits, so the lesson goes without one. `TheoryStage.sim` is a required field today, so that run must make it optional (type + theory renderer) first. Would benefit from a sim: flood-level section with danger level, and advance/flank boreholes ahead of a face.
-- [ ] g-methane-drainage-cbm (#7, new lesson in u7)
-- [ ] g-lamps-lighting (#8, new lesson in u7)
+- [x] g-inrush-water → **u7-l8** Inrush & Inundation (run 3, 2026-12-02). No sim (none fits; `TheoryStage.sim` is now optional). Taught without numbers: G11–G14 still pending. Would benefit from a sim: flood-level section with danger level, and centre/flank boreholes ahead of a face.
+- [x] g-methane-drainage-cbm → **u7-l9** Methane Drainage & Coal Mine Methane (run 3). No sim. Would benefit from a sim: gas emission space around a caving longwall with goaf wells and in-seam holes.
+- [x] g-lamps-lighting → **u7-l10** Safety Lamps, Lighting & Gas Detectors (run 3). No sim. Would benefit from a sim: catalytic vs infrared detector reading against CH₄ and O₂.
 
 **U6**
 - [ ] u6-l1 Bord & Pillar Depillaring & Goaf Behaviour
