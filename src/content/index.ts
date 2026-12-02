@@ -44,7 +44,7 @@ export function allCodex() {
   for (const u of UNITS)
     for (const l of u.lessons)
       for (const s of l.stages)
-        if (s.kind === "theory") out.push({ entry: s.codex, lesson: l, unit: u, sims: [s.sim, ...(s.codex.sims ?? [])], refs: [...new Set((s.flow ?? []).flatMap((f) => f.src))] });
+        if (s.kind === "theory") out.push({ entry: s.codex, lesson: l, unit: u, sims: [...(s.sim ? [s.sim] : []), ...(s.codex.sims ?? [])], refs: [...new Set((s.flow ?? []).flatMap((f) => f.src))] });
   return out;
 }
 

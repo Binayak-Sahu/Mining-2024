@@ -167,6 +167,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "may form a buoyant layer",
         "location": "ch. 1, p. 6"
+      },
+      {
+        "excerpt": "The density of methane is roughly half that of air",
+        "location": "ch. 1, p. 12"
+      },
+      {
+        "excerpt": "Such layers have been the source of many mine explosions",
+        "location": "ch. 1, p. 12"
+      },
+      {
+        "excerpt": "measured at the roof was enough to prevent layering",
+        "location": "ch. 1, p. 12"
+      },
+      {
+        "excerpt": "Methane layers are removed by increasing the ventilation quantity",
+        "location": "ch. 1, p. 14"
+      },
+      {
+        "excerpt": "this gas readily mixes into the ventilation air stream",
+        "location": "ch. 1, p. 14"
       }
     ],
     "niosh-ic9486-ch10": [
@@ -201,6 +221,142 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "Fuel-rich or fuel-lean test mixtures will require a larger tube diameter",
         "location": "§1"
+      }
+    ],
+    "niosh-npg": [
+      {
+        "excerpt": "Colorless, odorless gas.",
+        "location": "npgd0105, Physical description"
+      },
+      {
+        "excerpt": "Relative Gas Density 0.97",
+        "location": "npgd0105"
+      },
+      {
+        "excerpt": "Relative Gas Density 1.53",
+        "location": "npgd0103"
+      },
+      {
+        "excerpt": "dizziness, confusion, hallucinations … angina, syncope",
+        "location": "npgd0105, Symptoms"
+      },
+      {
+        "excerpt": "Sense of smell becomes rapidly fatigued",
+        "location": "npgd0337, Physical description"
+      }
+    ],
+    "niosh-heat-2016": [
+      {
+        "excerpt": "atmospheric air usually average 20.90% and",
+        "location": "Ch. 4, metabolic heat measurement"
+      }
+    ]
+  },
+  "u7-l10": {
+    "niosh-ic9486-ch2": [
+      {
+        "excerpt": "use a catalytic heat of combustion sensor to detect",
+        "location": "ch. 2, p. 27"
+      },
+      {
+        "excerpt": "requires both a methane concentration below 8% and an oxygen content above 10%",
+        "location": "ch. 2, p. 28"
+      },
+      {
+        "excerpt": "can measure accurately without oxygen",
+        "location": "ch. 2, p. 28"
+      },
+      {
+        "excerpt": "the gas in exploration boreholes often contains little",
+        "location": "ch. 2, restricted spaces"
+      },
+      {
+        "excerpt": "if 1 L of sample gas is added to 1 L of ambient air",
+        "location": "ch. 2, restricted spaces"
+      },
+      {
+        "excerpt": "A bump test is not a calibration",
+        "location": "ch. 2, The bump test"
+      },
+      {
+        "excerpt": "the error in the instrument reading can be considerable",
+        "location": "ch. 2, Calibration of catalytic detectors"
+      }
+    ],
+    "niosh-ic9486-ch1": [
+      {
+        "excerpt": "responding with a rapid upscale reading followed by a declining or erratic reading",
+        "location": "ch. 1, p. 13"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "no such person shall proceed or remain belowground without such light or lamp",
+        "location": "Reg. 177(1), Gazette p. 255"
+      },
+      {
+        "excerpt": "clean, trim, examine and lock securely all such lamps",
+        "location": "Reg. 179(2)"
+      },
+      {
+        "excerpt": "shall examine every safety lamp on its being returned after use",
+        "location": "Reg. 179(4)–(5)"
+      },
+      {
+        "excerpt": "unless he holds a Manager's, Overman's or Gas testing Certificate",
+        "location": "Reg. 179(7)"
+      },
+      {
+        "excerpt": "the number of the lamp issued to any person shall be entered against his name",
+        "location": "Reg. 180(1)–(2)"
+      },
+      {
+        "excerpt": "No person shall willfully damage or improperly use, or unlock or open",
+        "location": "Reg. 180(6), Gazette p. 256"
+      },
+      {
+        "excerpt": "carefully extinguish the flame, if any, and report the fact",
+        "location": "Reg. 180(7)"
+      },
+      {
+        "excerpt": "the gauge shall not be reconditioned for further use",
+        "location": "Reg. 181(2)"
+      },
+      {
+        "excerpt": "No repaired part shall be used in a safety lamp",
+        "location": "Reg. 181(4)–(5)"
+      },
+      {
+        "excerpt": "shall be hung or held by the cable",
+        "location": "Reg. 181(7)–(8)"
+      },
+      {
+        "excerpt": "at every place where any pillar is under extraction",
+        "location": "Reg. 175(1)(b)"
+      },
+      {
+        "excerpt": "so arranged as to prevent glare or eye strain",
+        "location": "Reg. 175(2)"
+      },
+      {
+        "excerpt": "an additional light or lamp having no connection with electric supply",
+        "location": "Reg. 175(4)"
+      },
+      {
+        "excerpt": "Fluorescent or luminescent path finder or indicator",
+        "location": "Reg. 175(6)"
+      },
+      {
+        "excerpt": "on any roadway or place ventilated by intake air",
+        "location": "Reg. 176(1), Gazette p. 254"
+      },
+      {
+        "excerpt": "the standard of lighting to be provided in specified areas",
+        "location": "Reg. 178(2)"
+      },
+      {
+        "excerpt": "shall be kept effectively whitewashed",
+        "location": "Reg. 174, Gazette pp. 253–254"
       }
     ]
   },
@@ -269,6 +425,18 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "conducive to large leakage losses",
         "location": "p. 20"
+      },
+      {
+        "excerpt": "is the perimeter of the airway feet",
+        "location": "p. 17, pressure-loss formula"
+      },
+      {
+        "excerpt": "adding the individual resistance factors of the",
+        "location": "Appendix, formula 4"
+      },
+      {
+        "excerpt": "total fan pressure (P)",
+        "location": "Fan power, p. 27"
       }
     ],
     "cmr-2017": [
@@ -393,6 +561,36 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the electrical supply or the other source of drive to any auxiliary fan",
         "location": "Installation and maintenance of mechanical ventilator, Gazette p. 247"
+      },
+      {
+        "excerpt": "shall decide about disconnecting electric supply to the mine",
+        "location": "Reg. 156(7), Gazette p. 247"
+      },
+      {
+        "excerpt": "withdrawal of persons from the mine or part thereof in the event of a stoppage",
+        "location": "Reg. 157(1)–(2)"
+      },
+      {
+        "excerpt": "found to be satisfactorily ventilated and in safe condition",
+        "location": "Reg. on examinations, sub-reg. (3)"
+      }
+    ],
+    "niosh-ri9689": [
+      {
+        "excerpt": "static pressure on the y-axis and airflow on the x-axis",
+        "location": "Ch. 1, Fan curves, p. 50"
+      },
+      {
+        "excerpt": "not in the stalling range of the curve",
+        "location": "Ch. 1, p. 50"
+      },
+      {
+        "excerpt": "not able to follow the designed contours of the fan blade",
+        "location": "Ch. 1, p. 51"
+      },
+      {
+        "excerpt": "the fan will operate noisily and with low efficiency",
+        "location": "Ch. 1, p. 51"
       }
     ]
   },
@@ -441,12 +639,28 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "acclimatization plan for new and returning workers",
         "location": "Executive summary"
+      },
+      {
+        "excerpt": "removing outer clothing and wetting or applying ice to the head, neck",
+        "location": "§4.2 Acute heat disorders"
+      },
+      {
+        "excerpt": "should not be sent home or be left unattended",
+        "location": "§4.2"
+      },
+      {
+        "excerpt": "By knowing any two of these five climatic factors",
+        "location": "§5.1.2"
       }
     ],
     "usbm-b385": [
       {
         "excerpt": "Virgin mine-rock temperatures increase with depth",
         "location": "Natural draft, p. 91"
+      },
+      {
+        "excerpt": "Virgin mine-rock temperatures increase with depth",
+        "location": "Natural draft, p. 91 (same line as claim 11)"
       }
     ],
     "cmr-2017": [
@@ -569,6 +783,38 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "shall be immediately withdrawn from the mine",
         "location": "Precautions after a fire has broken out, Gazette p. 233"
+      }
+    ],
+    "usbm-ri9553": [
+      {
+        "excerpt": "nitrogen [N2] plus argon [Ar]) ratio is 0.265",
+        "location": "Atmospheric status equations"
+      },
+      {
+        "excerpt": "its value rises with increasing temperature",
+        "location": "same"
+      },
+      {
+        "excerpt": "individually these numbers were worthless",
+        "location": "same"
+      },
+      {
+        "excerpt": "if three successive samples indicate a rise in either the ICO",
+        "location": "same"
+      }
+    ],
+    "usbm-ri8625": [
+      {
+        "excerpt": "whether methane or coal dust has been involved",
+        "location": "JT ratio"
+      },
+      {
+        "excerpt": "methane would' have a JT value of 0.5 … be 0.5 to 1.0 for coal",
+        "location": "JT ratio"
+      },
+      {
+        "excerpt": "less than about 0.5 may be indicative of fire extinction",
+        "location": "Summary"
       }
     ]
   },
@@ -805,6 +1051,236 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the total pressure impressed on its surface, the liquid starts boiling",
         "location": "Lecture 2"
+      }
+    ]
+  },
+  "u7-l8": {
+    "cmr-2017": [
+      {
+        "excerpt": "adequate protection against such inrush shall be provided and maintained",
+        "location": "Reg. 149(1), Gazette p. 242"
+      },
+      {
+        "excerpt": "a body of rising water on surface can enter the mine",
+        "location": "Reg. 149(2)"
+      },
+      {
+        "excerpt": "such levels shall be marked by permanent posts along the edges of water",
+        "location": "Reg. 149(3)"
+      },
+      {
+        "excerpt": "shall not be plotted on plans by interpolations",
+        "location": "Reg. 149(3) proviso"
+      },
+      {
+        "excerpt": "quantity and timing of water released from the dams",
+        "location": "Reg. 149(4)"
+      },
+      {
+        "excerpt": "danger levels at least",
+        "location": "Reg. 149(5)"
+      },
+      {
+        "excerpt": "all persons shall be withdrawn from the mine sufficiently in advance",
+        "location": "Reg. 149(5)"
+      },
+      {
+        "excerpt": "No working shall be made in any mine vertically below",
+        "location": "Reg. 149(6), Gazette pp. 242–243"
+      },
+      {
+        "excerpt": "shall be reckoned from the surface of hard ground underlying such sand",
+        "location": "Reg. 149(7) Explanation"
+      },
+      {
+        "excerpt": "shall be clearly demarcated belowground",
+        "location": "Reg. 149(8)"
+      },
+      {
+        "excerpt": "any material that is likely to flow when wet from the workings",
+        "location": "Reg. 150(1), Gazette p. 243"
+      },
+      {
+        "excerpt": "a scheme of working designed to prevent eruption of water",
+        "location": "Reg. 150(2)"
+      },
+      {
+        "excerpt": "physically examined and found to be free from accumulation of water",
+        "location": "Reg. 150(3)"
+      },
+      {
+        "excerpt": "measured in any direction whether horizontal, vertical or inclined",
+        "location": "Reg. 150(3), explanation"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped and the Chief",
+        "location": "Reg. 150(6), Gazette p. 244"
+      },
+      {
+        "excerpt": "at least one bore-hole near the centre of the working face",
+        "location": "Reg. 150(7)"
+      },
+      {
+        "excerpt": "will not accidentally hole through into a working containing water",
+        "location": "Reg. 150(8)"
+      },
+      {
+        "excerpt": "having Manager's Certificate or Overman's Certificate specially authorised",
+        "location": "Reg. 150(9)"
+      },
+      {
+        "excerpt": "the number of bore-holes driven, the length of each bore-hole",
+        "location": "Reg. 150(10)"
+      },
+      {
+        "excerpt": "to flood any part of the workings of his mine",
+        "location": "Reg. 151(1), Gazette p. 244"
+      }
+    ],
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "As a result of the Quecreek Mine inundation incident",
+        "location": "Field studies, Site 1A"
+      },
+      {
+        "excerpt": "the outline of the mine does not accurately reflect the extent",
+        "location": "Site 1B"
+      },
+      {
+        "excerpt": "rates that varied in proportion to surface runoff",
+        "location": "Site 3"
+      }
+    ],
+    "usbm-ic9391": [
+      {
+        "excerpt": "went dr over the panel … streams began losing … water to subsidence-induced fractures",
+        "location": "Annotated bibliography, entries 21 (Duigon & Smiga) and 19 (Dixon & Rauch); OCR \"dr\" = \"dry\""
+      },
+      {
+        "excerpt": "was less at mines with thicker overburden",
+        "location": "Annotated bibliography, entry 19 (Dixon & Rauch)"
+      }
+    ]
+  },
+  "u7-l9": {
+    "niosh-ic9486-ch6": [
+      {
+        "excerpt": "a small fraction is retained in the coal",
+        "location": "ch. 6, Origins of coalbed methane, p. 78"
+      },
+      {
+        "excerpt": "mainly adsorbed on the surface of the coal matrix",
+        "location": "ch. 6, p. 78"
+      },
+      {
+        "excerpt": "comprising 80%–90% or more of the total gas volume",
+        "location": "ch. 6, p. 78"
+      },
+      {
+        "excerpt": "it is a misnomer to call a coal seam nongassy",
+        "location": "ch. 6, p. 80"
+      },
+      {
+        "excerpt": "methane emission from strata adjacent to the mined coalbed",
+        "location": "ch. 6, footnote 3, p. 81"
+      },
+      {
+        "excerpt": "the ventilation air cannot dilute the methane",
+        "location": "ch. 6, Thresholds, p. 81"
+      },
+      {
+        "excerpt": "Reduced air requirements and corresponding savings in ventilation costs.",
+        "location": "ch. 6, p. 82"
+      },
+      {
+        "excerpt": "Additional revenue from the sale of coal mine methane.",
+        "location": "ch. 6, p. 82"
+      },
+      {
+        "excerpt": "constitute a natural pressure sink",
+        "location": "ch. 6, Methane emissions in mines, p. 83"
+      },
+      {
+        "excerpt": "The gas emission space may extend to 270 ft below",
+        "location": "ch. 6, p. 83"
+      },
+      {
+        "excerpt": "This is called premining methane drainage.",
+        "location": "ch. 6, p. 82"
+      },
+      {
+        "excerpt": "Horizontal in-seam boreholes",
+        "location": "ch. 6, Methane drainage techniques, p. 84"
+      },
+      {
+        "excerpt": "after the area is completely mined out and sealed",
+        "location": "ch. 6, p. 84"
+      },
+      {
+        "excerpt": "by far the most popular method of methane control",
+        "location": "ch. 6, p. 87"
+      },
+      {
+        "excerpt": "drill vertical boreholes above the longwall",
+        "location": "ch. 6, Vertical gob well method, p. 89"
+      },
+      {
+        "excerpt": "no measurable methane production is realized until the longwall face mines past",
+        "location": "ch. 6, p. 89"
+      },
+      {
+        "excerpt": "The capture ratios vary from 30% to 80%",
+        "location": "ch. 6, p. 91"
+      },
+      {
+        "excerpt": "Pipeline will be generally laid in the return airway",
+        "location": "ch. 6, pipeline guidelines, p. 91"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "unless a written order or approval in that respect is obtained from the Chief Inspector",
+        "location": "Regs 218(4), 220(4), Gazette pp. 268–269"
+      },
+      {
+        "excerpt": "No extraction of methane from coal seam and the coal measure strata",
+        "location": "Reg. 223(3), Gazette p. 270"
+      },
+      {
+        "excerpt": "no frictional or open spark occurs inside the borehole",
+        "location": "Reg. 226(1), Gazette p. 271"
+      },
+      {
+        "excerpt": "Automatic gas and leakage detectors fitted with audio-visual alarm",
+        "location": "Reg. 226(4)"
+      },
+      {
+        "excerpt": "all methane exploration or extraction activities shall be stopped forthwith",
+        "location": "Reg. 227(4)"
+      },
+      {
+        "excerpt": "Water separation and removal equipment shall be installed at each",
+        "location": "Reg. 228, Gazette p. 271"
+      },
+      {
+        "excerpt": "the methane gas in the general body of the air gets diluted within the permissible limit",
+        "location": "Reg. 231(1), Gazette p. 272"
+      },
+      {
+        "excerpt": "pneumatic valves that fail close",
+        "location": "Reg. 231(2)"
+      },
+      {
+        "excerpt": "Methane monitors shall be inter-faced to the electrically actuated valves",
+        "location": "Reg. 232(1), (3), (4)"
+      },
+      {
+        "excerpt": "shall be effectively sealed or plugged so as to prevent any leakage",
+        "location": "Reg. 219(4), Gazette p. 269"
+      },
+      {
+        "excerpt": "abandoned mine methane or coal mine methane",
+        "location": "Reg. 236(1), (4)"
       }
     ]
   }
