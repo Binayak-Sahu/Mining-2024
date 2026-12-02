@@ -41,7 +41,7 @@ Never apply a change to a statutory value or citation directly. That covers `src
 - In-app Source sheets show at most one quote per copyrighted source per lesson (public-domain and Gazette sources up to three).
 
 ## Do not touch
-- Generated files: regenerate, never hand-edit. `src/content/excerpts.gen.ts` (`npm run validate`), `src/content/law/*` (`npm run extract:law`, from `sources/code-underground/code-underground.html` plus the owner-approved `scripts/law/distractor-rewrites.json`), `docs/law-check/<book>.md` (`npm run validate`). If one shrinks unexpectedly versus `main`, stop and diff.
+- Generated files: regenerate, never hand-edit. `src/content/excerpts.gen.ts` (`npm run validate`), `src/content/law/*` (`npm run extract:law`, from `sources/code-underground/code-underground.html` plus the owner-approved `scripts/law/distractor-rewrites.json`), `docs/law-check/<book>.md` and `src/content/lawVerbatim.gen.json` (`npm run validate`). If one shrinks unexpectedly versus `main`, stop and diff.
 - Stage order or count in `src/content/units/*.ts` (SRS keys depend on it).
 - `statutes.ts` values (use the statute gate).
 - Progress store version and persist names (`strata-progress-v1` v2, `strata-prefs` v1). New, separate stores are allowed.

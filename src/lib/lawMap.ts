@@ -25,6 +25,9 @@ export interface LawLevel {
   lastOfChapter: boolean;
 }
 
+/** Deep link into the Law Library (Codex → Law, 17B2): `/codex/?tab=law&book=<id>&sec=<key>`. */
+export const libraryHref = (book: LawBookId, sec?: string) => `/codex/?tab=law&book=${book}${sec ? `&sec=${encodeURIComponent(sec)}` : ""}`;
+
 const ROMAN = /^[IVXLC]+$/;
 
 export function chapterLabel(ch: string): string {

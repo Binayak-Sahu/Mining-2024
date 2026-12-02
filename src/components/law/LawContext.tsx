@@ -1,7 +1,9 @@
 "use client";
 
 import { createContext, useCallback, useContext, useMemo, useState, type ReactNode } from "react";
-import { Scale } from "lucide-react";
+import Link from "next/link";
+import { Landmark, Scale } from "lucide-react";
+import { libraryHref } from "@/lib/lawMap";
 import type { LawScreenMeta } from "@/lib/types";
 import { citeKeys, type LawBookId, type LawText } from "@/lib/law";
 import { useLawText } from "@/lib/lawLoad";
@@ -13,7 +15,8 @@ import { Sheet } from "@/components/shell/LessonSheets";
  */
 interface LawCtx {
   book: LawBookId;
-  open: (cite: string, secs?: string[]) => void;
+  /** `library`: also offer a link into the Law Library (the board's node sheet; not mid-flow, which would leave the stop). */
+  open: (cite: string, secs?: string[], library?: boolean) => void;
 }
 
 const Ctx = createContext<LawCtx | null>(null);
@@ -22,14 +25,14 @@ export const useLawCtx = () => useContext(Ctx);
 const WORD: Record<LawBookId, string> = { osh: "Section", cmr: "Regulation", rules: "Rule", mgmt: "Topic" };
 
 export function LawProvider({ book, children }: { book: LawBookId; children: ReactNode }) {
-  const [req, setReq] = useState<{ cite: string; secs?: string[] } | null>(null);
-  const open = useCallback((cite: string, secs?: string[]) => setReq({ cite, secs }), []);
+  const [req, setReq] = useState<{ cite: string; secs?: string[]; library?: boolean } | null>(null);
+  const open = useCallback((cite: string, secs?: string[], library?: boolean) => setReq({ cite, secs, library }), []);
   const value = useMemo(() => ({ book, open }), [book, open]);
   return (
     <Ctx.Provider value={value}>
       {children}
       <Sheet open={!!req} onOpenChange={(v) => !v && setReq(null)} title="Read the law">
-        {req && <LawTextBody book={book} cite={req.cite} secs={req.secs} />}
+        {req && <LawTextBody book={book} cite={req.cite} secs={req.secs} library={req.library} />}
       </Sheet>
     </Ctx.Provider>
   );
@@ -40,7 +43,7 @@ function keysFor(text: LawText, cite: string, secs?: string[]): string[] {
   return keys.filter((k) => text.sections[k] || text.extra[k]);
 }
 
-function LawTextBody({ book, cite, secs }: { book: LawBookId; cite: string; secs?: string[] }) {
+function LawTextBody({ book, cite, secs, library }: { book: LawBookId; cite: string; secs?: string[]; library?: boolean }) {
   const t = useLawText(book);
   if (t.state === "loading") return <p className="t-secondary">Loading the Gazette text…</p>;
   if (t.state === "error" || !t.data) return <p className="t-secondary">The Gazette text for this book is not available.</p>;
@@ -55,7 +58,14 @@ function LawTextBody({ book, cite, secs }: { book: LawBookId; cite: string; secs
         const paras = t.data!.sections[k] ?? t.data!.extra[k] ?? [];
         return (
           <section key={k} className="rounded-[18px] hairline p-4">
-            <h3 className="t-label !font-bold text-action-tint-text mb-2">{t.data!.extra[k] ? k : `${WORD[book]} ${k}`}</h3>
+            <div className="flex items-center gap-2 mb-2">
+              <h3 className="flex-1 t-label !font-bold text-action-tint-text">{t.data!.extra[k] ? k : `${WORD[book]} ${k}`}</h3>
+              {library && book !== "mgmt" && (
+                <Link href={libraryHref(book, k)} className="ds-focus inline-flex items-center gap-1.5 min-h-[44px] -my-2 px-3 rounded-full t-label !font-bold text-action-tint-text hover:bg-action-tint" data-testid="law-open-library" aria-label={`Open ${t.data!.extra[k] ? k : `${WORD[book]} ${k}`} in the Law Library`}>
+                  <Landmark size={16} aria-hidden /> Library
+                </Link>
+              )}
+            </div>
             <div className="space-y-3">
               {paras.map((p, j) => (
                 <p key={j} className="t-secondary !text-fg">

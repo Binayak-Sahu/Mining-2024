@@ -1868,3 +1868,60 @@ a.press-card:active {
 .sim-stage[data-thumb] [data-tex],
 .sim-stage[data-thumb] [data-label] { display: none; }
 .sim-stage[data-thumb] { padding: 8px; border-radius: 18px; border-bottom-width: 4px; }
+
+/* ---------- §5.16 Law Library (Phase 17B2) ----------
+ * Glossary terms inside Gazette text: dotted underline in the family ink, no box (inline text; the popover is the target). */
+.law-term {
+  display: inline;
+  padding: 0;
+  margin: 0;
+  background: none;
+  border: 0;
+  font: inherit;
+  color: inherit;
+  text-align: inherit;
+  text-decoration: underline dotted var(--u-ink);
+  text-decoration-thickness: 2px;
+  text-underline-offset: 4px;
+  cursor: help;
+  border-radius: 4px;
+}
+.law-term:hover {
+  background: var(--u-tint);
+}
+/* Inline in running text: the coarse-pointer 44 px button rule would open a gap in the paragraph. The index's term chips
+ * (.law-term-chip, 44 px) are the touch-size route to the same popovers. */
+@media (pointer: coarse) {
+  button.law-term {
+    min-height: 0;
+  }
+}
+/* Glossary chip in the index: a §4 pill with a 44 px touch height. */
+.law-term-chip {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 0 16px;
+  border: 2px solid var(--edge-strong);
+  border-bottom-width: 4px;
+  border-radius: 9999px;
+  background: var(--surface);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 600;
+  text-decoration: none;
+}
+.law-term:has(.law-term-chip) {
+  text-decoration: none;
+}
+.law-term:has(.law-term-chip):hover {
+  background: none;
+}
+/* Search hit: the matched words in the family tint. */
+.law-mark {
+  background: var(--u-tint);
+  color: var(--u-ink);
+  font-weight: 700;
+  border-radius: 4px;
+  padding: 0 2px;
+}

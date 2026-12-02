@@ -1,0 +1,77 @@
+{
+  "_generated": "npm run validate (scripts/lib/law-checks.ts): Gazette paragraphs not verbatim in sources/*.txt, by book → section → paragraph index; do not hand-edit",
+  "osh": {
+    "2": {
+      "14": "none",
+      "49": "none",
+      "112": "none",
+      "203": "none"
+    },
+    "21": {
+      "0": "none"
+    },
+    "51": {
+      "1": "none"
+    },
+    "58": {
+      "0": "none"
+    },
+    "85": {
+      "1": "none"
+    },
+    "97": {
+      "0": "none"
+    },
+    "102": {
+      "1": "none"
+    },
+    "136": {
+      "1": "none"
+    },
+    "Sch III": {
+      "31": "none"
+    }
+  },
+  "cmr": {
+    "27": {
+      "3": "none",
+      "6": "none",
+      "7": "none"
+    },
+    "47": {
+      "27": "none"
+    },
+    "111": {
+      "4": "none",
+      "5": "none",
+      "6": "none",
+      "7": "none",
+      "8": "none",
+      "9": "none",
+      "10": "none"
+    },
+    "160": {
+      "1": "none",
+      "2": "none",
+      "3": "none",
+      "4": "none"
+    },
+    "Schedule": {
+      "0": "start",
+      "1": "start"
+    }
+  },
+  "rules": {
+    "107": {
+      "1": "none",
+      "2": "none",
+      "3": "none",
+      "4": "none",
+      "5": "none",
+      "6": "none"
+    },
+    "108": {
+      "9": "none"
+    }
+  }
+}
