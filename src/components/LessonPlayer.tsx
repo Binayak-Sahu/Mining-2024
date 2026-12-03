@@ -82,6 +82,7 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
   const [mistakesTotal, setMistakesTotal] = useState(0);
   const [finished, setFinished] = useState(false);
   const [unlocked, setUnlocked] = useState<string[]>([]);
+  const [lawAll, setLawAll] = useState(false);
   const [burst, setBurst] = useState<{ id: number; xp: number } | null>(null);
   const [jumped, setJumped] = useState(false);
   const [jumpSeq, setJumpSeq] = useState(0);
@@ -372,18 +373,23 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
                 <Scale size={16} aria-hidden /> Go deeper in the law books
               </h2>
               <ul className="space-y-2">
-                {lesson.lawLinks.map((l) => (
+                {(lawAll ? lesson.lawLinks : lesson.lawLinks.slice(0, 3)).map((l) => (
                   <li key={l.stop}>
-                    <Link href={`/law/${l.book}/${l.stop}/`} className="tile-3d w-full flex items-center gap-3 px-4 py-2 min-h-[52px] text-left" data-law-link={l.stop}>
+                    <Link href={`/law/${l.book}/${l.stop}/`} className="tile-3d w-full flex items-center gap-3 px-4 py-3 min-h-[52px] text-left" data-law-link={l.stop}>
                       <span className="min-w-0 flex-1">
-                        <span className="t-label block" style={{ color: "var(--u-ink)", fontWeight: 700 }}>{LAW_BOOK_META[l.book].short}</span>
-                        <span className="t-label block text-fg">{l.title}</span>
+                        <span className="t-eyebrow block" style={{ color: "var(--u-ink)" }}>{LAW_BOOK_META[l.book].short}</span>
+                        <span className="t-secondary block !text-fg">{l.title}</span>
                       </span>
                       <ArrowRight size={18} className="shrink-0 text-fg-2" aria-hidden />
                     </Link>
                   </li>
                 ))}
               </ul>
+              {!lawAll && lesson.lawLinks.length > 3 && (
+                <button type="button" onClick={() => setLawAll(true)} className="btn-3d tone-ghost btn-sm px-5 mt-3" data-testid="lesson-law-all">
+                  All {lesson.lawLinks.length} law stops
+                </button>
+              )}
             </motion.section>
           )}
         </div>
