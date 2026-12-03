@@ -4,6 +4,7 @@ import { U6L1_FLOW } from "../flows/u6-l1";
 import { U6L2_FLOW } from "../flows/u6-l2";
 import { U6L3_FLOW } from "../flows/u6-l3";
 import { U6L4_FLOW } from "../flows/u6-l4";
+import { U6L5_FLOW } from "../flows/u6-l5";
 
 export const U6: Unit = {
   id: "u6",
@@ -510,6 +511,52 @@ export const U6: Unit = {
           ],
           debrief: "In a caving mine, keeping water out and pumping it away is a hazard to manage alongside draw control.",
           concept: "Mudrush hazard",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 6.5 (Phase 16 gap lesson g-thick-multi-seam; no fitting sim) */
+    {
+      id: "u6-l5",
+      unitId: "u6",
+      title: "Thick & Multi-seam Working",
+      subtitle: "Slicing, top-coal caving, stacked seams and highwalls",
+      stages: [
+        {
+          kind: "theory",
+          title: "Thick seams waste coal; stacked seams pass load",
+          lines: [
+            "Worked with methods built for thin seams, a thick seam leaves most of its coal behind; slicing, top-coal caving and high-face longwalls can recover far more.",
+            "Seams worked one above another pass load and damage between them: ground under old goaf is largely destressed, a lone remnant pillar is the worst place to be near.",
+            "In India, working two seams close together, or two sections of one seam, needs the Chief Inspector's written permission.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Which thick-seam longwall recovers most?", a: "In the US Bureau of Mines review, for panels laid out alike, recovery ranked high-face longwall first, then longwall caving (coal lost in the goaf and over the roads), then multislice (a shorter lower face, kept clear of the upper pillars). In very gassy seams, multislice worked one slice after the other helps: the lower slice's gas bleeds into the goaf above." },
+            { q: "Why stack pillars between seams?", a: "Stacking pillars one above another is the traditional multi-seam approach, and Indian law asks for it as far as practicable. Interactions are local, so planners check each structure left in the other seam: goaf–solid edges are hard to cross, lone remnants far worse." },
+            { q: "What limits highwall mining?", a: "Highwall stability. Many highwall failures started with web pillars failing, so barrier pillars are sized as if all the webs between them had failed. Where methane is found, inert gas goes into each hole as it is mined." },
+          ],
+          codex: {
+            id: "u6-thickmulti",
+            title: "Thick & multi-seam working",
+            bullets: [
+              "Thick seam, ordinary method: much of the coal lost for good",
+              "Multislice: top slice first; lower slice under mesh, a parting or a coal layer; lower roads under the upper goaf",
+              "Longwall caving: bottom slice cut, top coal caves behind the supports and is drawn; needs friable coal, draw skill, dust control",
+              "Thick seams: generally the greatest self-heating hazard; keep goaf air stale",
+              "Undermining: load transfer. Overmining: load plus subsidence damage",
+              "Lone remnant pillars between goafs cause the worst interactions; undermined open roads are likely to be badly damaged",
+              "India: upper seam not over collapsible lower workings; close seams or sections need the Chief Inspector's permission; pillars superposed",
+              "Highwall mining: web pillar failure threatens the highwall; barriers sized without the webs",
+            ],
+            tags: ["thick seam", "multi-seam", "longwall caving", "highwall", "CMR"],
+            sims: ["u6-thick"],
+          },
+          flow: U6L5_FLOW,
+          flowSummary: [
+            "Thick seams: multislice, longwall caving or high-face longwall can recover far more than ordinary methods; caving needs friable coal and careful draw, and thick seams generally carry the greatest self-heating hazard.",
+            "Seams worked one above another interact: under old goaf is largely destressed, near a lone remnant pillar is worst, and undermined open roads are badly damaged.",
+            "Indian law: no upper working over collapsible lower workings; close seams or sections need the Chief Inspector's permission, with pillars one above the other.",
+          ],
         },
       ],
     },

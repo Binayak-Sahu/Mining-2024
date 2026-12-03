@@ -297,6 +297,86 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "withdraw all persons from such place",
         "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "afford separate means of ingress and egress to the persons employed therein",
+        "location": "Reg. 71(1)(a), Gazette p. 198"
+      },
+      {
+        "excerpt": "which do not have their surface openings in the same building",
+        "location": "Reg. 71(1)(b)–(c), Gazette p. 198"
+      },
+      {
+        "excerpt": "connected with the other by means of a walkable passage",
+        "location": "Reg. 71(6), Gazette p. 199"
+      },
+      {
+        "excerpt": "only such persons as are necessary to clear the obstruction",
+        "location": "Reg. 71(7), Gazette p. 199"
+      },
+      {
+        "excerpt": "the driving of roadways for the development of a seam before a second outlet",
+        "location": "Reg. 71(8) proviso, Gazette p. 199"
+      },
+      {
+        "excerpt": "Every part of a mine shall, where practicable, be provided with at least two",
+        "location": "Reg. 74, Gazette p. 200"
+      },
+      {
+        "excerpt": "during the period between such formation and extraction",
+        "location": "Reg. 111(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "no gallery in a seam or section shall exceed three meters in height",
+        "location": "Reg. 111(2), Gazette p. 219"
+      },
+      {
+        "excerpt": "pillars formed in any seam or section shall normally be rectangular in shape",
+        "location": "Reg. 111(3), Gazette p. 219"
+      },
+      {
+        "excerpt": "corresponding to the depth of the seam or section from the surface",
+        "location": "Reg. 111(4), Gazette pp. 219–220"
+      },
+      {
+        "excerpt": "exempt a mine or part thereof to form pillars in variance",
+        "location": "Reg. 111(5), Gazette p. 220"
+      },
+      {
+        "excerpt": "render that crushing of pillars or the premature collapse",
+        "location": "Reg. 111(7), Gazette p. 220"
+      },
+      {
+        "excerpt": "necessary for haulage, ventilation, drainage or any other purpose",
+        "location": "Reg. 114(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "such protective works as he may specify therein",
+        "location": "Reg. 114(2)–(3), Gazette p. 221"
+      },
+      {
+        "excerpt": "prohibit the extraction of coal in the part or parts of the mine",
+        "location": "Reg. 116, Gazette p. 221"
+      },
+      {
+        "excerpt": "of any public road or building",
+        "location": "Reg. 119(1), Gazette p. 222"
+      },
+      {
+        "excerpt": "in the case of a railway, to the railway administration concerned",
+        "location": "Reg. 119(3), Gazette p. 223"
+      },
+      {
+        "excerpt": "shall not be endangered until it has been dismantled, diverted or vacated",
+        "location": "Reg. 119(4), Gazette p. 223"
+      },
+      {
+        "excerpt": "shall have fixed boundaries of the mine",
+        "location": "Reg. 121(1), Gazette p. 223"
+      },
+      {
+        "excerpt": "until such time as a binding agreement has been reached",
+        "location": "Reg. 121(2), Gazette p. 223"
       }
     ],
     "dgms-circulars": [
@@ -737,6 +817,214 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "acquire land and we have to provide fencing",
         "location": "Lecture 56"
+      }
+    ]
+  },
+  "u6-l5": {
+    "usbm-ic8792": [
+      {
+        "excerpt": "methods that often recover less than 30 percent of the coal",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "The coal not recovered is lost forever.",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "multislice longwalling, longwall caving, and high-face longwalling",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "removed in slices parallel to the seam beginning at the top",
+        "location": "Description of methods, p. 1"
+      },
+      {
+        "excerpt": "lower longwall face lags behind the upper face at a fixed distance",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "may occur in the upper face if this lag distance is too small",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "The roof may be natural or artificial",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "prevent gob from flushing into the working areas in the lower slice",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "in a destressed area away from remnant pillar stresses of the upper slice",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "The coal above the longwall supports caves at the gob end of these supports",
+        "location": "Longwall caving, p. 4"
+      },
+      {
+        "excerpt": "draw too much gob with the coal",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Coal drawing is a dusty operation if remedial measures are not taken.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "large slabs and lumps of coal break loose along the longwall face",
+        "location": "High-face longwall mining, p. 6"
+      },
+      {
+        "excerpt": "thin layers of top coal often do not cave well",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "excessive dilution of the caved coal by waste rock can occur",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "Unacceptable safety hazards are introduced where the coal must be forced to cave",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "Coal recovery in a panel is greatest for high-face longwall mining",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "bleeds out of the coal and into the gob above",
+        "location": "General guidelines, p. 8"
+      },
+      {
+        "excerpt": "the spontaneous combustion hazard of coal is greatest in thick coalbeds",
+        "location": "Spontaneous combustion, p. 21"
+      },
+      {
+        "excerpt": "broken and crushed coal in gob areas and pillars",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "ventilated gob areas that contain coal prone to spontaneous combustion are extremely hazardous",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "caved coal lost in the gob and coal left in the roof over entries",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "locating the lower entries away from the chain pillars in the upper panel",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "potential for increasing underground recovery and productivity",
+        "location": "Abstract"
+      }
+    ],
+    "niosh-ic9495-mark": [
+      {
+        "excerpt": "the new developments may be subjected to excessive load transfer",
+        "location": "Introduction, p. 55"
+      },
+      {
+        "excerpt": "the ground may have been damaged by subsidence",
+        "location": "Introduction, p. 55"
+      },
+      {
+        "excerpt": "it may be possible to develop pillars, but not recover them",
+        "location": "Introduction, p. 55"
+      },
+      {
+        "excerpt": "is considered the traditional approach to multiseam mining",
+        "location": "p. 56 (citing Haycocks and Zhou)"
+      },
+      {
+        "excerpt": "Multiple-seam interactions are highly localized",
+        "location": "Conclusions, p. 59"
+      },
+      {
+        "excerpt": "mining beneath gob areas, where the ground has been largely destressed",
+        "location": "Conclusions, p. 59"
+      },
+      {
+        "excerpt": "they normally carry two stress abutments (one from each gob)",
+        "location": "Case 2, p. 57"
+      },
+      {
+        "excerpt": "too wide to have yielded, but too narrow to effectively distribute the load",
+        "location": "Conclusions, p. 60"
+      },
+      {
+        "excerpt": "control techniques including longer … pillars, narrower entries, and additional roof support",
+        "location": "Conclusions, pp. 59–60"
+      },
+      {
+        "excerpt": "may be no protection from the damage caused when an open entry is subsided",
+        "location": "Conclusions, p. 60"
+      },
+      {
+        "excerpt": "but whether the subsidence is complete",
+        "location": "Conclusions, p. 60"
+      },
+      {
+        "excerpt": "Numerous large roof falls resulted",
+        "location": "Case 4, p. 59"
+      },
+      {
+        "excerpt": "the entries removed the compressive confining pressure",
+        "location": "Case 4, p. 59"
+      },
+      {
+        "excerpt": "4 years may not have been enough",
+        "location": "Conclusions, p. 60"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "No work in a higher seam or section shall be done over",
+        "location": "Reg. 118(1), Gazette p. 222"
+      },
+      {
+        "excerpt": "No working shall be made in more than one section in any seam",
+        "location": "Reg. 118(2), Gazette p. 222"
+      },
+      {
+        "excerpt": "the thickness of the parting between the seams or sections",
+        "location": "Reg. 118(3), Gazette p. 222"
+      },
+      {
+        "excerpt": "vertically above or below the pillars in the other seam or section",
+        "location": "Reg. 118(4), Gazette p. 222"
+      },
+      {
+        "excerpt": "permit or require a smaller or greater thickness of parting",
+        "location": "Reg. 118(5), Gazette p. 222"
+      },
+      {
+        "excerpt": "barrier kept at the boundary shall, as far as practicable, be vertically coincident",
+        "location": "Reg. 121(2) proviso, Gazette p. 223"
+      },
+      {
+        "excerpt": "No development or extraction of coal by a system other than bord and pillar",
+        "location": "Reg. 113(1), Gazette p. 221"
+      }
+    ],
+    "niosh-ic9486-ch10": [
+      {
+        "excerpt": "enters the coal seam from a surface mine pit at the bottom of a highwall",
+        "location": "ch. 10, p. 135"
+      },
+      {
+        "excerpt": "injecting inert gas into each hole as it is mined",
+        "location": "ch. 10, p. 135"
+      }
+    ],
+    "zipf-hwm-2005": [
+      {
+        "excerpt": "numerous highwall failures have originated from web pillar failure",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "assuming that they have all failed",
+        "location": "Ground control analysis, p. 3"
       }
     ]
   },

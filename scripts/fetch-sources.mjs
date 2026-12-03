@@ -18,6 +18,7 @@ const PRIVATE = {
   "sapko-2006": "https://stacks.cdc.gov/view/cdc/226673/cdc_226673_DS1.pdf",
   "mark-karabin-2002": "https://stacks.cdc.gov/view/cdc/8729/cdc_8729_DS1.pdf",
   "barczak-shield": "https://stacks.cdc.gov/view/cdc/220346/cdc_220346_DS1.pdf",
+  "zipf-hwm-2005": "https://stacks.cdc.gov/view/cdc/220988/cdc_220988_DS1.pdf",
   "usbm-caving-1984": "https://stacks.cdc.gov/view/cdc/206749/cdc_206749_DS1.pdf",
 };
 
