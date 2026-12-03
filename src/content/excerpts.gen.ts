@@ -447,8 +447,30 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Reg. 63(1)(h), Gazette p. 192"
       },
       {
+        "excerpt": "not drive the machine under his charge too fast",
+        "location": "Reg. 63(1)(d), Gazette p. 192"
+      },
+      {
         "excerpt": "The driver shall ensure that the vehicle is not overloaded",
         "location": "Reg. 63(2), Gazette p. 192"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "revealed that 36% of them were caused by dumpers, tippers, trucks",
+        "location": "Circular No. 22 of 2024, para 1, compilation p. 27"
+      },
+      {
+        "excerpt": "46% were due to run-overs",
+        "location": "Circular No. 22 of 2024, para 1"
+      },
+      {
+        "excerpt": "If a separate road had been provided for Light Motor Vehicles",
+        "location": "Circular No. 22 of 2024, findings list, item 7"
+      },
+      {
+        "excerpt": "suitable blind spot mirrors or cameras to cover all blind",
+        "location": "Circular No. 22 of 2024, findings list, item 8"
       }
     ]
   },

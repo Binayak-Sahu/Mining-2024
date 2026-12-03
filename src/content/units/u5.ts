@@ -1,7 +1,8 @@
 import type { Unit } from "@/lib/types";
 import { U5L1_FLOW } from "../flows/u5-l1";
 import { U5L2_FLOW } from "../flows/u5-l2";
-import { dragline, dump, haul, truckShovel } from "../sims/u5";
+import { U5L3_FLOW } from "../flows/u5-l3";
+import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
   id: "u5",
@@ -254,28 +255,34 @@ export const U5: Unit = {
           kind: "theory",
           title: "Shovel and trucks are one machine",
           lines: [
-            "Buy one truck too many and it idles in the queue; one too few and a crore-rupee shovel waits.",
+            "One dumper too many and it waits in the queue; one too few and the shovel waits, and the shovel's output is what the plan rests on.",
             "The match factor compares the rate trucks arrive with the rate the shovel can load them: MF = 1 is a balanced fleet.",
-            "Below 1 the shovel waits (lost production); above 1 trucks queue (lost capital). Haul distance and passes per truck drive the balance.",
+            "Below 1 the shovel waits (lost production); above 1 trucks queue (idle capital). Haul distance and passes per truck drive the balance; mines run slightly above 1 on purpose.",
           ],
           sim: "u5-match",
           hotspots: [
-            { x: 55, y: 150, title: "Loading unit", body: "Loading time = passes × swing cycle. 3–5 passes is the classic optimum for truck/shovel sizing." },
-            { x: 200, y: 90, title: "Loaded haul", body: "Usually the longest part of the cycle — speed set by rimpull on ramps." },
-            { x: 347, y: 109, title: "Dump", body: "Dump + manoeuvre + spot at shovel time is roughly fixed per cycle." },
+            { x: 55, y: 150, title: "Loading unit", body: "Loading time = the shovel's cycle time × the number of buckets needed to fill the truck." },
+            { x: 200, y: 90, title: "Loaded haul", body: "Loaded travel time = lead distance ÷ loaded speed. In the lecture's 3 km example it is the longest single part of the round trip." },
+            { x: 347, y: 109, title: "Dump", body: "Spot, raise the body and unload. Any waiting here, or at the shovel, is unproductive time; dumpers meet traffic and dump-yard waits that a shovel does not face." },
             { x: 150, y: 24, title: "Match factor", body: "MF = (N trucks × loading time) / (N shovels × truck cycle time)." },
           ],
           drawers: [
-            { q: "Why not just add trucks?", a: "Beyond MF ≈ 1 every extra truck only waits in the queue: capital, fuel and operators idle. Dispatch (FMS) systems re-route trucks dynamically to keep each shovel near MF = 1." },
-            { q: "Why 3–5 passes?", a: "Fewer passes → spillage and overload risk from a huge bucket; more passes → long loading time and the truck spends too long at the shovel." },
+            { q: "Why not just add trucks?", a: "Past the balance point every extra truck only waits in the queue. Mines still add one beyond the balance (fraction dropped), because the shovel must not wait and dumper cycles are less predictable. Dispatch systems with GPS guide each dumper along the shortest route toward idle shovels." },
+            { q: "How many dumpers per shovel?", a: "Divide the dumper's round trip by its loading time, drop the fraction, and add one. For a 22.5 min round trip and 7 min loading: 3 + 1 = 4 dumpers." },
           ],
           codex: {
             id: "u5-match",
             title: "Truck–shovel matching",
-            bullets: ["MF = (Nt·tl)/(Ns·tc)", "MF < 1: shovel idle; MF > 1: truck queue", "Optimum 3–5 passes per truck", "Truck cycle = load + haul + dump + return + spot/queue", "FMS dispatch rebalances in real time"],
+            bullets: ["MF = (Nt·tl)/(Ns·tc)", "MF < 1: shovel idle; MF > 1: truck queue", "Trucks per shovel = trunc(tc/tl) + 1: the shovel must not wait", "Truck cycle = load + loaded haul + dump + empty return; waiting is extra and unproductive", "GPS dispatch finds shortest routes and idle shovels"],
             formulas: [{ expr: "MF = (Nt·tl) / (Ns·tc)", meaning: "Fleet match factor" }],
             tags: ["truck-shovel", "fleet", "productivity"],
           },
+          flow: U5L3_FLOW,
+          flowSummary: [
+            "A dumper's round trip is loading + loaded run + dumping + empty run; any waiting on top of that is unproductive.",
+            "The match factor compares dumpers on hand with round trip ÷ loading time: below 1 the shovel waits, above 1 dumpers queue; mines add one extra so the shovel never waits.",
+            "Longer hauls lower the match factor; dispatch reroutes dumpers, and dumper safety needs separate light-vehicle roads, cameras and proximity warning.",
+          ],
         },
         {
           kind: "sim",
@@ -320,9 +327,9 @@ export const U5: Unit = {
             { sym: "L", label: "haul", value: 3, unit: "km" },
           ],
           steps: [
-            { prompt: "Passes per truck (round up)", answer: 5, unit: "", hint: "ceil(cap/(bucket*0.9*1.8))", explain: "85/19.44 = 4.4 → 5 passes." },
-            { prompt: "Truck cycle time", answer: truckShovel({ N: 7, cap: 85, bucket: 12, cyc: 32, L: 3 }).tCycle, unit: "min", hint: "5*32/60 + L/20*60 + L/35*60 + 1.5", explain: "2.67 + 9 + 5.14 + 1.5 ≈ 18.3 min." },
-            { prompt: "Trucks needed for MF = 1 (round up)", answer: 7, unit: "", hint: "ceil(s2/(5*32/60))", explain: "18.3/2.67 = 6.9 → 7 trucks (MF ≈ 1.02)." },
+            { prompt: "Passes per truck (round down: never overload)", answer: 4, unit: "", hint: "trunc(cap/(bucket*0.9*1.8))", explain: "85/19.44 = 4.4 → 4 passes (77.8 t). A fifth pass would put 97 t in an 85 t truck." },
+            { prompt: "Truck cycle time", answer: (4 * 32) / 60 + (3 / 20) * 60 + (3 / 35) * 60 + 1.5, unit: "min", hint: "4*32/60 + L/20*60 + L/35*60 + 1.5", explain: "2.13 + 9 + 5.14 + 1.5 ≈ 17.8 min." },
+            { prompt: "Trucks per shovel (drop the fraction, add one)", answer: 9, unit: "", hint: "trunc(s2/(4*32/60)) + 1", explain: "17.8/2.13 = 8.3 → 8, plus 1 = 9 trucks (MF ≈ 1.08): the shovel never waits." },
           ],
           concept: "Fleet sizing",
         },
@@ -342,22 +349,22 @@ export const U5: Unit = {
               label: "Diagnosis",
               prompt: "System cause?",
               options: [
-                { text: "Over-trucking created a queue where large dumpers manoeuvre with blind spots near light vehicles", correct: true, why: "Queues multiply reversing interactions." },
-                { text: "Jeep driver was unlicensed", why: "Individual blame misses the system cause." },
-                { text: "Shovel too slow", why: "Partly, but the hazard is mixed traffic." },
+                { text: "Light vehicle in a dumper's blind area, no proximity warning", correct: true, why: "DGMS lists missing blind-spot mirrors or cameras and missing proximity warning among the gaps that, had they been closed, could have prevented dumper accidents." },
+                { text: "Jeep driver was unlicensed", why: "Licensing is one gap, but it does not explain how the dumper failed to see the jeep." },
+                { text: "Shovel too slow", why: "Not the hazard in this scene: a light vehicle was hit by a dumper." },
               ],
             },
             {
               label: "Corrective action",
               prompt: "Best control?",
               options: [
-                { text: "Segregate light vehicles from HEMM zones, fit proximity warning/rear cameras, enforce traffic rules, and right-size the fleet", correct: true, why: "Engineering controls first, consistent with DGMS emphasis on HEMM–LMV collision prevention." },
-                { text: "Ask drivers to be careful", why: "Lowest-order control." },
+                { text: "Segregate light vehicles from HEMM zones, fit proximity warning/rear cameras, enforce traffic rules, and right-size the fleet", correct: true, why: "DGMS asks for separate roads for light vehicles, blind-spot mirrors or cameras, and proximity warning or anti-collision devices on dumpers." },
+                { text: "Ask drivers to be careful", why: "Relies on behaviour alone; DGMS lists physical provisions: separate roads, mirrors or cameras, proximity warning." },
                 { text: "Add more trucks to clear the queue faster", why: "Makes the queue worse." },
               ],
             },
           ],
-          debrief: "Fleet matching is also a safety tool: queues are where collisions happen.",
+          debrief: "Dumpers caused over a third of opencast coal fatalities in 2023, and run-overs were the largest share of those. Separate light vehicles from HEMM and give dumpers eyes behind them.",
           concept: "HEMM–LMV interaction",
         },
       ],
