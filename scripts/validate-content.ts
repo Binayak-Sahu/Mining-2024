@@ -19,6 +19,7 @@ import type { FlowScreen } from "../src/lib/types";
 import { allMcItems, arrange } from "../src/lib/shuffle";
 import { unitCounts, lessonQuestions } from "../src/lib/questions";
 import { runLawChecks } from "./lib/law-checks";
+import { readFileSync } from "node:fs";
 
 let errors = 0;
 let flows = 0;
@@ -135,6 +136,15 @@ for (const u of UNITS) {
   for (const l of [...u.lessons, u.boss]) {
     const tag = `${l.id}`;
     if (l.unitId !== u.id) fail(`${tag}: unitId mismatch`);
+    // Phase 17C: lesson → law-book links resolve to a sourced stop and carry its title as written.
+    for (const ln of l.lawLinks ?? []) {
+      checks++;
+      const book = JSON.parse(readFileSync(`src/content/law/${ln.book}.json`, "utf8")) as { sourced?: boolean; stops: { id: string; t: string; sourced?: boolean }[] };
+      const st = book.stops.find((x) => x.id === ln.stop);
+      if (!st) fail(`${tag}: lawLinks stop ${ln.book}/${ln.stop} does not exist`);
+      else if (st.t !== ln.title) fail(`${tag}: lawLinks ${ln.stop} title "${ln.title}" ≠ stop title "${st.t}"`);
+      else if (book.sourced === false || st.sourced === false) fail(`${tag}: lawLinks ${ln.stop} is not a sourced stop`);
+    }
     l.stages.forEach((s, i) => {
       checks++;
       const at = `${tag}#${i} (${s.kind})`;

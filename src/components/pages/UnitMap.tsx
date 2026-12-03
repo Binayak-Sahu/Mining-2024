@@ -199,6 +199,11 @@ export function UnitMap({ unitId }: { unitId: string }) {
               </Link>
             )}
             </div>
+            {unit.id === "u10" && (
+              <p className="t-secondary mt-3 max-w-[420px]" data-testid="path-law-note">
+                This unit is the overview. Each lesson ends with links to the law-book stops that hold the full law.
+              </p>
+            )}
             {progress > 0 && (
               <div className="mt-3 max-w-[240px]">
                 <ProgressBar f={progress} label={`Unit ${unit.n} progress`} />
