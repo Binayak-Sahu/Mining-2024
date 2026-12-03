@@ -481,3 +481,8 @@ Run `npm run audit:svg` after any diagram change.
   - Stores, sync schema 2, `public/sw.js`, `build-sw.mjs`, basePath, sims and hotspot x/y.
   - Phase 16 files (`src/content/flows/`, u1–u9, research).
   - No new dependencies.
+
+## Phase 17D.1 — Management book: first four sourced stops (2026-12-03)
+- **Plumbing:** `src/content/mgmtFlows.ts` + `scripts/law/mgmt-sourced.json` decide which Management stops are visible; `lawFlow()` plays hand-written flows for them; `/law/mgmt/` board and stop pages are exported; validator keeps registry, extractor list and research files in step.
+- **Stops:** mg-dust-control, mg-accident-causes, mg-occupational-health, mg-rescue-apparatus (research files `research/mg-*.md`; refs niosh-ic9465, usbm-sanders-1988, niosh-cwhsp, osh-rules-2026).
+- **Unchanged:** stores, sync schema 2, `public/sw.js`, `build-sw.mjs`, basePath, sims, Phase 16 files, dependencies.

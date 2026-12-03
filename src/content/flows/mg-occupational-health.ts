@@ -66,7 +66,7 @@ export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
     },
     {
       kind: "situation",
-      role: "Manager",
+      role: "Safety Officer",
       scene: "A worker did not appear for a periodical medical examination and gave no reason. The overman wants the matter dropped.",
       claimBy: "The overman",
       claim: "They look fit enough, so we can simply skip the examination.",

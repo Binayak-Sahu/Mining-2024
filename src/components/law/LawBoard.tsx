@@ -268,7 +268,7 @@ function Board({ book }: { book: LawBook }) {
         const i = all.indexOf(stop);
         return { kind: "stop", stop, slot: slot++, n: i + 1, prev: i > 0 ? all[i - 1] : null, state: lawStopState(book, stop.id, doneNow, free, master, current) };
       });
-      if (lv.lastOfChapter) {
+      if (lv.lastOfChapter && book.id !== "mgmt") { // no review items for Management stops yet
         const chDone = all.filter((s) => s.ch === lv.ch).every((s) => !!doneNow[s.id]);
         nodes.push({ kind: "warmup", level: lv, slot: slot++, due, state: !chDone && !free ? "locked" : warmDone ? "done" : "open" });
       }

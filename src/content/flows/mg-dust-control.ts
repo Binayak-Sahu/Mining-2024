@@ -66,7 +66,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
     },
     {
       kind: "situation",
-      role: "Safety Officer",
+      role: "Ventilation Officer",
       scene: "Dust on a longwall shearer is above target. The sprays on the drum are few, with large nozzles. The section overman is planning the next change.",
       claimBy: "The overman",
       claim: "Let's fit more, smaller nozzles on the drum and keep the total water flow where it is.",
