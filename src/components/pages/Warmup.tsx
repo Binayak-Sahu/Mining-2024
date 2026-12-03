@@ -13,7 +13,8 @@ import { todayKey } from "@/lib/date";
 import { StageRenderer } from "@/components/cards/StageRenderer";
 import type { Stage } from "@/lib/types";
 import { useLaw, bookOfStop } from "@/lib/lawStore";
-import { loadLawBook } from "@/lib/lawLoad";
+import { loadLawBook, loadLawText } from "@/lib/lawLoad";
+import { drillItems, drillStage } from "@/lib/lawDrill";
 import { lawFlow } from "@/lib/lawFlow";
 import type { LawBookId } from "@/lib/law";
 import { LawProvider } from "@/components/law/LawContext";
@@ -41,20 +42,29 @@ function firstCheck(st: Stage): number | undefined {
 const WARMUP_SIZE = 5;
 const REVIEW_KINDS = new Set(["predict", "swipe", "equation", "numeric", "crisis"]);
 
-/** Due items in both stores (main progress and law), oldest first, most-missed first. Read only. */
+/** Due items in both stores (main progress; law checks and the law numbers drill), oldest first, most-missed first. Read only. */
 function dueItems(today: string) {
   const tag = (law: boolean) => (i: SrsItem) => ({ ...i, law });
-  return [...Object.values(useStrata.getState().srs).map(tag(false)), ...Object.values(useLaw.getState().srs).map(tag(true))]
+  const l = useLaw.getState();
+  return [...Object.values(useStrata.getState().srs).map(tag(false)), ...Object.values(l.srs).map(tag(true)), ...Object.values(l.drill).map(tag(true))]
     .filter((i) => i.due <= today)
     .sort((a, b) => a.due.localeCompare(b.due) || b.misses - a.misses);
 }
 
-/** A law SRS item replays its check screen from `lawFlow(stop)`. Null if the book or stop is gone. */
+/**
+ * A law SRS item replays its check screen from `lawFlow(stop)`; a numbers-drill item (`drill:…`) replays its drill
+ * question. Null if the book, stop or item is gone.
+ */
 async function lawItem(d: SrsItem): Promise<Item | null> {
   const id = bookOfStop(d.lessonId);
   if (!id) return null;
   try {
     const book = await loadLawBook(id);
+    if (d.key.startsWith("drill:")) {
+      const it = drillItems(book, await loadLawText(id)).find((x) => x.key === d.key);
+      if (!it) return null;
+      return { key: d.key, lessonId: d.lessonId, stageIndex: 0, stage: drillStage(book, it), srs: true, concept: d.concept, screen: 0, law: { book: id, title: `Numbers · ${it.stopTitle}` } };
+    }
     const stop = book.stops.find((x) => x.id === d.lessonId && x.sourced);
     if (!stop) return null;
     const f = lawFlow(book, stop);
@@ -105,7 +115,7 @@ export function Warmup() {
   const [i, setI] = useState(0);
   const [missed, setMissed] = useState(false);
   const [score, setScore] = useState(0);
-  const srsCount = useStrata((s) => Object.keys(s.srs).length) + useLaw((s) => Object.keys(s.srs).length);
+  const srsCount = useStrata((s) => Object.keys(s.srs).length) + useLaw((s) => Object.keys(s.srs).length + Object.keys(s.drill).length);
   const [busy, setBusy] = useState(false);
 
   const start = async () => {
