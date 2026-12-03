@@ -273,7 +273,7 @@ export const REFS: Record<string, Reference> = {
     accessed: "2026-12-03",
     tier: 1,
     licence: "govt-India",
-    where: "Rules 123–143 (rescue stations, rooms, equipment, rescue trained persons); rules 7, 44, 46, 47, 54, 75, 179 (reporting, water, lighting, latrines, first aid, inquiry)",
+    where: "Rules 123–143 (rescue stations, rooms, equipment, rescue trained persons); rules 49–58 (welfare), 157–167 (training); rules 7, 44, 46, 47, 54, 75, 179 (reporting, water, lighting, latrines, first aid, inquiry)",
   },
   "niosh-cwhsp": {
     title: "Black Lung Screenings (Coal Workers' Health Surveillance Program)",

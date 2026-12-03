@@ -43,7 +43,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
       kind: "check",
       q: "What does bounded rationality mean for managers facing complex issues?",
       options: [
-        "People cannot grasp every alternative or implication of a complex issue",
+        "We cannot grasp all alternatives or implications of a complex issue",
         "A manager's authority to decide is limited to the manager's own unit",
         "Company rules limit the options from which a manager may choose",
         "Decisions are limited to the information a manager has in writing",
@@ -76,7 +76,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
       claimBy: "A colleague",
       claim: "A back-up plan is wasted effort, because it will probably never be used.",
       options: [
-        "Prepare it anyway; if the plan is needed, it is of crucial importance",
+        "Prepare it anyway; it is crucial if the plan is ever disrupted",
         "Skip it, because a plan that is never used adds no value",
         "Wait for a failure, then plan the response with full information",
         "Write it as a rule that leaves the shift no discretion at all",
@@ -120,7 +120,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
       kind: "check",
       q: "How are an employee's goals set under management by objectives?",
       options: [
-        "Jointly, by manager and employee through a collaborative give-and-take",
+        "Jointly, by manager and employee in a collaborative give-and-take",
         "By the manager alone, who then hands the goals down to the employee",
         "By the employee alone, with no discussion with the manager at all",
         "By the top management team, uniformly for every employee in the unit",
@@ -153,10 +153,10 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
       claimBy: "A fellow overman",
       claim: "The words are clear, so there is nothing to confirm. Just do it.",
       options: [
-        "Reply with a question, asking what limit on cost the manager means",
-        "Take the words literally and spend whatever the job needs",
-        "Assume the message is clear, since it was said aloud",
-        "Pass it to the crew unchanged and let them interpret it",
+        "Reply with a question about what limit on cost the manager means",
+        "Take the words literally and spend whatever the job needs, as ordered",
+        "Assume the message is clear, since it was said aloud by the manager",
+        "Pass it to the crew unchanged and let them interpret it themselves",
       ],
       answer: 0,
       why: [
@@ -173,9 +173,9 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
       q: "A store-keeper answers an instruction by replying that checking the roof-bolt stock is not his responsibility. Which feedback type is this?",
       options: [
         "Corrective feedback, because he challenges the original message",
-        "Informational feedback, giving non-evaluative information",
-        "Reinforcing feedback, confirming the message was received",
-        "Noise, because it distorts the clarity of the message",
+        "Informational feedback, giving the manager non-evaluative information",
+        "Reinforcing feedback, confirming that the message was received",
+        "Noise, because it distorts the clarity of the original message",
       ],
       answer: 0,
       why: [

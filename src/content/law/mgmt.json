@@ -57,25 +57,13 @@
       "secs": [
         1
       ],
-      "tags": [
-        [
-          -0.4,
-          -0.6,
-          "plan → organise → staff → direct → control",
-          "solid"
-        ],
-        [
-          0.4,
-          0.6,
-          "Taylor · Fayol · Mayo · systems"
-        ]
-      ],
+      "tags": [],
       "cam": [
         150,
         34,
         58
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Functions",
@@ -190,32 +178,14 @@
       "secs": [
         2
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "line: direct chain of command",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "staff: advises, doesn’t command"
-        ],
-        [
-          0,
-          0.62,
-          "delegate authority, never accountability",
-          "no"
-        ]
-      ],
+      "tags": [],
       "cam": [
         146,
         34,
         52
       ],
       "fx": "hierarchy",
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Structures",
@@ -291,25 +261,13 @@
       "secs": [
         3
       ],
-      "tags": [
-        [
-          -0.4,
-          -0.6,
-          "SWOT: inside strengths/weaknesses, outside chances/threats",
-          "solid"
-        ],
-        [
-          0.4,
-          0.6,
-          "feedback closes the loop"
-        ]
-      ],
+      "tags": [],
       "cam": [
         150,
         32,
         58
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Planning",
@@ -404,25 +362,13 @@
       "secs": [
         4
       ],
-      "tags": [
-        [
-          -0.4,
-          -0.6,
-          "right person, right job, right time",
-          "solid"
-        ],
-        [
-          0.4,
-          0.62,
-          "training need = required − present skill"
-        ]
-      ],
+      "tags": [],
       "cam": [
         147,
         36,
         42
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Manpower",
@@ -527,31 +473,13 @@
       "secs": [
         5
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "hygiene factors stop dissatisfaction",
-          "no"
-        ],
-        [
-          0.45,
-          -0.6,
-          "motivators create satisfaction",
-          "yes"
-        ],
-        [
-          0,
-          0.62,
-          "safety is need level 2"
-        ]
-      ],
+      "tags": [],
       "cam": [
         128,
         38,
         40
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Maslow",
@@ -667,25 +595,13 @@
       "secs": [
         6
       ],
-      "tags": [
-        [
-          -0.4,
-          -0.6,
-          "9,9 team management",
-          "solid"
-        ],
-        [
-          0.4,
-          0.6,
-          "forming · storming · norming · performing"
-        ]
-      ],
+      "tags": [],
       "cam": [
         150,
         34,
         58
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Styles",
@@ -945,30 +861,13 @@
       "secs": [
         8
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "Halsey: 50% of time saved",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "Rowan: time saved ÷ standard"
-        ],
-        [
-          0,
-          0.62,
-          "welfare: beyond the pay packet"
-        ]
-      ],
+      "tags": [],
       "cam": [
         147,
         36,
         46
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Wages",
@@ -1193,30 +1092,13 @@
       "secs": [
         10
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "method study: the better way",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "time study: how long it should take"
-        ],
-        [
-          0,
-          0.62,
-          "standard time = normal + allowances"
-        ]
-      ],
+      "tags": [],
       "cam": [
         793,
         36,
         54
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Method study",
@@ -2421,25 +2303,13 @@
       "secs": [
         19
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "2% of average net profit",
-          "solid"
-        ],
-        [
-          0.45,
-          0.62,
-          "DMF: share of royalty for affected areas"
-        ]
-      ],
+      "tags": [],
       "cam": [
         434,
         34,
         64
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Economic impact",
