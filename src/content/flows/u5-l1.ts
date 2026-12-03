@@ -5,7 +5,7 @@ export const U5L1_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "Stripping ratios count the coal in tonnes but the overburden in cubic metres. Why measure the waste by volume?",
-    options: ["Volume is easier to survey on the dump", "Waste is sold by volume, coal by weight", "Waste earns nothing, but needs space to go", "Waste is too wet to weigh accurately"],
+    options: ["Volume is easier to survey on the dump", "Waste is sold by volume, coal by weight", "Waste earns no money but needs space", "Waste is too wet to weigh accurately"],
     answer: 2,
     why: [
       "Survey convenience is not the reason the course gives.",
@@ -24,7 +24,7 @@ export const U5L1_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "One ratio, several uses. Overall: all the waste over all the coal, at the end of the mine. Incremental: the extra waste for the extra coal from one more slice of depth. Before any coal is won, the ratio is infinite.",
+    text: "One ratio, several uses. Overall: all the waste over all the coal, at the end of the mine. Incremental: the extra waste for the extra coal from one more slice of depth.",
     src: ["nptel-smt"],
   },
   {
@@ -90,9 +90,9 @@ export const U5L1_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Sirdar",
-    scene: "A shovel is loading coal from a bench that is now taller than the shovel can reach. The top of the face is starting to hang out over the machine.",
+    scene: "A shovel loads coal from a bench taller than its reach. The top of the face hangs over the machine.",
     claimBy: "The shovel operator",
-    claim: "It'll come down into the bucket by itself. Keep loading.",
+    claim: "It'll fall into the bucket. Keep loading.",
     options: ["Keep loading: the face will fall into the bucket", "Stop: the bench exceeds the machine's reach", "Keep loading, but with a spotter watching the top", "Stop, then send someone up to pry it loose"],
     answer: 1,
     why: [

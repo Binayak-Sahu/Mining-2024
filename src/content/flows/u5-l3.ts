@@ -5,7 +5,7 @@ export const U5L3_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A shovel loads a dumper in 7 minutes; the dumper's round trip takes about 22.5 minutes. With three dumpers, what happens?",
-    options: ["The dumpers queue at the shovel", "The shovel stands idle part of the time", "Everything runs with no waiting", "The dumpers wait at the dump"],
+    options: ["The dumpers queue at the shovel", "The shovel sometimes stands idle", "Everything runs with no waiting", "The dumpers wait at the dump"],
     answer: 1,
     why: [
       "Three dumpers take 21 minutes to load, and the first is not back until 22.5. Nobody is queuing at the shovel.",
@@ -32,7 +32,7 @@ export const U5L3_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u5-match",
     start: { N: 3 },
-    ask: "Three trucks leave this shovel idle. Add trucks until the match factor reaches 1.",
+    ask: "Three dumpers leave this shovel idle. Add dumpers (the sim calls them trucks) until the match factor reaches 1.",
     goal: (_p, o) => o.mf >= 1,
     after: "Each extra truck cuts the shovel's idle time until the fleet balances. Past that point, every truck added only waits in the queue.",
     src: ["nptel-smt"],
@@ -84,7 +84,7 @@ export const U5L3_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "You are planning a new shovel's fleet. The round trip works out at 22.5 minutes and loading at 7. Three dumpers leave the shovel short; four leave dumpers waiting.",
+    scene: "You plan a new shovel's fleet. The round trip is 22.5 minutes and loading is 7. Three dumpers leave the shovel short.",
     claimBy: "The finance officer",
     claim: "Take three. A waiting dumper is money parked for nothing.",
     options: ["Take three: idle dumpers waste capital", "Take four: the shovel must not wait", "Take three, and run them faster", "Take four, then cut back to three later"],

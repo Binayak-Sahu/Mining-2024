@@ -34,7 +34,7 @@ export const U6L7_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why are mill tailings passed through hydrocyclones before they are sent down as fill?",
-    options: ["To grind the coarse grains finer", "To add cement to the slurry", "To recover the last of the metal", "To strip out the fine slime grains"],
+    options: ["To grind the coarse grains finer", "To add cement to the slurry", "To recover the last of the metal", "To strip out the slime fines"],
     answer: 3,
     why: [
       "Finer grains would make things worse: fine particles are what slow the water down.",
@@ -84,10 +84,10 @@ export const U6L7_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Sirdar",
-    scene: "Sand stowing behind a barricade in a depillaring district is nearly done. The top layer is hard to reach, and a gap is still showing under the roof along the barricade.",
+    scene: "Sand stowing in a depillaring district is nearly done. A gap still shows under the roof, and the top layer is hard to reach.",
     claimBy: "The stowing mazdoor",
-    claim: "Leave the gap. The sand will settle anyway, so topping up is wasted effort.",
-    options: ["Leave it: settling closes the gap later", "Pack it tight to the roof before moving on", "Leave it, and set props in the gap instead", "Leave it, and record the gap in the report"],
+    claim: "Leave the gap. Sand settles anyway.",
+    options: ["Move on: settling will close the gap later", "Pack it tight to the roof before moving on", "Prop the gap and carry on stowing", "Record the gap and start the next bay"],
     answer: 1,
     why: [
       "Settling does not bring the fill up to the roof, so the gap stays.",
@@ -115,9 +115,9 @@ export const U6L7_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "You run the fill plant for an underground metal mine. The stopes need more fill each month, and the hydrocyclones send part of the tailings away as overflow.",
+    scene: "You run an underground metal mine's fill plant. The hydrocyclones send part of the tailings away as overflow.",
     claimBy: "The production manager",
-    claim: "Bypass the cyclones and send all the tailings down. More tailings means more fill.",
+    claim: "Bypass the cyclones. More tailings means more fill.",
     options: ["Agree: the extra volume is worth it", "Agree, and add water so it flows better", "Refuse: whole tailings would overload the pumps", "Refuse: fines would slow drainage and settling"],
     answer: 3,
     why: [

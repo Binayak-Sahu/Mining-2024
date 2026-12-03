@@ -5,7 +5,7 @@ export const U5L2_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A dragline can move huge volumes of overburden. Why is it almost never used to load dumpers?",
-    options: ["Its bucket is too big for any dumper", "Its bucket swings on ropes, can't be placed", "Its boom is too high to reach a dumper", "It can only dig below its own level"],
+    options: ["Its bucket is too big for any dumper", "Ropes make its bucket hard to place", "Its boom is too high to reach a dumper", "It can only dig below its own level"],
     answer: 1,
     why: [
       "Bucket size is not the reason the course gives.",
@@ -104,7 +104,7 @@ export const U5L2_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Overman",
-    scene: "A shovel is loading dumpers on a coal bench. A loaded dumper is pulling away and the next one is reversing in while the operator swings round.",
+    scene: "A shovel is loading dumpers. One pulls away as the next reverses in, and the operator swings round.",
     claimBy: "The shovel operator",
     claim: "Swinging over the dumper's cab saves seconds. The driver's inside, he's safe.",
     options: ["Allow it while the driver stays in the cab", "Stop it: never swing over a unit's cab", "Allow it if the bucket is held high", "Stop it only while the dumper is moving"],
