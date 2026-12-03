@@ -1,0 +1,1910 @@
+Source: https://stacks.cdc.gov/view/cdc/220539/cdc_220539_DS1.pdf (fetched 2026-12-03; NIOSH IC 9446 paper, US public domain)
+A STATISTICAL OVERVIEW OF RETREAT MINING OF COAL
+PILLARS IN THE UNITED STATES
+
+By Christopher Mark, Ph.D.,' Frank E. McCall,' and Deno M. Pappas2
+
+ABSTRACT
+The demographics and safety record of the pillar retreat segment of the U.S. coal industry was analyzed
+using statistics collected by the Mine Safety and Health Administration. Pillar recovery is practiced primarily
+by mines in Appalachia and the Midwest. Using 1993 data, the accident rates and productivity of a large
+sample of pillar retreat mines were found to be similar to other room-and-pillar mines in the same geographic
+areas. Pillar recovery apparently accounts for about 10% of all U.S. underground production, but has been
+associated with about 25% of the roof and rib fatalities during 1989-96. However, of the 28 fatalities that were
+analyzed, only 4 occurred for which no citations were issued for violations of mining law. Nearly one-half of
+the fatal incidents occurred during the mining of the last lift or pushout. All four no-citation incidents occurred
+during the removal of the last lift during a "Christmas tree" extraction sequence.
+
+'Mining engineer.
+'Civil engineer.
+Pittsburgh Research Center, National Institute for Occupational Safety and Health, Pittsburgh, PA.
+
+INTRODUCTION
+Pillar recovery has always been an integral part of U.S.
+underground coal mining. It can be a less capital-intensive,
+more flexible alternative to longwall mining for small.
+irregular reserves [Blaiklock 19921. It'is often employed in
+deeper, high-value seams where recovery rates would be
+unacceptably low if only development room-and-pillar mining
+was conducted.
+The process of pillar recovery removes the main support to
+the overburden and allows the ground to cave. As a result, the
+pillar line is an extremely complex and high-stress rock
+mechanics environment. Historically, retreat mining has
+accounted for a large number of fatal roof fall accidents.
+During 1978-86, 67 roof fall fatalities were attributed to
+retreat mining, representing 29% of the total. Of the pillaring
+fatalities, 49% occurred during the mining of the final stump
+[Montague 19881. Nevertheless, there has apparently never
+been a detailed study of the demographics and safety record of
+pillar retreat mining. This study attempts to fill the gap.
+The overview presented here is based almost entirely on
+information collected by the Mine Safety and Health
+Administration (MSHA). Three primary sources were used:
+MSHA Accident and Employment Data Base: This data
+base contains information on the employment and production
+
+of all U.S. operating coal mines. It also contains information
+on all accidents reported to MSHA.
+Data Base of Retreat Mines: In 1993, M S H A formed the
+Mine Ventilation Bleeder and Gob Training Committee. Part
+of the committee's work was to survey the nine bituminous
+coal MSHA health and safety districts about the practices of
+their mines. The survey identified 186 nonlongwall mines that
+were maintaining an active gob and that produced more than
+4,500 t (5,000 st) in 1993 [Urosek et al. 19951. These mines
+were approximately evenly divided between those that
+practiced full-pillar recovery and those that were limited to
+partial pillar extraction. An additional 181 mines had
+ventilated, inactive gobs. Some had permanently ceased
+retreat mining, others were developing for pillar recovery
+operations when they were surveyed. Therefore, the 186
+active gob mines represent a large sample of the total retreat
+mine population. The identification numbers of these mines
+were the key to making comparisons using the MSHA
+Accident and Employment Data Base.
+Fatal Accident Reports: Since 1988, a total of 25 accidents resulting in 33 fatalities have occurred during pillar
+recovery operations. MSHA prepared detailed Reports of
+Investigation on all but the most recent of these fatal incidents,
+and the reports were subjected to in-depth analyses.
+
+DEMOGRAPHICS AND ACCIDENT RATES
+Table 1 compares basic statistics for 1993 for three
+segments of the U.S. underground coal industry: (1) longwall
+mines, (2) all room-and-pillar mines, and (3) the sample of
+186 room-and-pillar retreat mines.
+
+Table 1 and figures 1-2 show that the sample of retreat
+mines employed 9,129 miners and produced 56 million t (61.7
+million st) in 1993, representing 18% of the total underground
+production. The 56 million t (61.7 million st) includes both
+
+Table 1.- Demographics and accident statistics for U.S. underground coal mines by mine type'
+No. of
+em-
+
+Average
+mine
+size (em~lovees)
+
+Tons'
+thousand
+st
+
+Productivity,
+st/h
+
+Total
+accident
+rate
+
+Rooflrib
+accident
+rate
+
+Total
+days lost
+rate
+
+Rooflrib
+days lost
+rate
+
+Mine type
+
+No. of
+mines
+
+Room-and-pillar ' . . .
+
+1,014
+
+33,073
+
+33
+
+214,299
+
+3.45
+
+15.92
+
+1.44
+
+45 1
+
+41
+
+... . . . ....
+
+186
+
+9.129
+
+49
+
+61,701
+
+3.27
+
+15.58
+
+1.14
+
+432
+
+29
+
+Longwall . . . . . . . . . .
+
+69
+
+15,419
+
+223
+
+133,132
+
+4.16
+
+13.39
+
+1.OO
+
+410
+
+29
+
+Entire industry . . . . . 1,083
+48,491
+45
+347,430
+3.69
+15.06
+1.29
+'Excludes anthracite mines and mines producing less than 5,000 st.
+'Accident rates are calculated as the total number of injury accidents (severity 1-6) per 200,000 hours worked.
+3Days lost rates are calculated as the total number of days lost due to injury per 200,000 hours worked.
+'Room-and-pillar mines include all nonlongwall mines.
+'Retreat mines are the 186 nonlongwall mines with active gobs identified by Urosek et al. [1995].
+
+437
+
+37
+
+ployees
+Retreat
+
+Source: MSHA Accident and Employment Data Base for 1993.
+
+30000
+I-
+
+;25000
+
+*r
+
+9g 20000
+U1
+
+n
+Z
+
+0'II: 15000
+
+rgi 10000
+3
+
+5000
+
+0
+ALL ROOM
+8 PILLAR
+MINES
+
+LONGWALL
+MINES
+
+MlNE TYPE
+Figure 1.-Employment
+
+8 RETREAT MlNE
+SAMPLE
+
+at U.S. underground coal mines in 1993, by mine type.
+
+ALL ROOM 8 PILLAR
+MINES
+
+LONGWALL MINES
+
+MlNE TYPE
+SAMPLE
+
+Figure 2.-Production
+
+at U.S. underground coal mines in 1993, by mine type.
+
+~
+
+development and retreat tonnage. A reasonable estimate is
+that pillar recovery operations account for about one-third of
+coal production from retreat mines [Reese et al. 19781.
+Including some contribution from the mines with inactive
+ventilated gobs, it appears that pillar recovery may have
+accounted for about 10% of the 315 million t (347 million st)
+mined underground in 1993.
+An average of 49 miners were employed at each pillar
+retreat mine, slightly more than at the typical room-and-pillar
+mine, but much less than at a longwall mine. The accident
+statistics in figure 3 show that, overall, the injury record of
+retreat mines was similar to that of other mining methods.
+Surprisingly, roof and rib accident rates in figure 4 were 21%
+lower at retreat mines than at other room-and-pillar mines.
+One possible explanation is that roof bolting, which is a
+significant source of roof fall injuries, is seldom employed
+during retreat mining. The rates for days lost from all accidents closely paralleled the overall accident rates.
+Some regional trends are shown in table 2 and figures 5-6.
+It appears that retreat mining was widely practiced throughout
+the Appalachian and midwestern U.S. coal mining areas. The
+only MSHA districts with few active pillar recovery
+operations were District 3 (northern West Virginia), District
+9 (primarily Colorado, Wyoming, and Utah), and District 10
+(western Kentucky).
+
+ALL ROOM
+& PILLAR
+MINES
+
+The largest number of retreat mines were found in the
+southern Appalachian coalfields (MSHA District 4 in southern
+West Virginia; District 5 in Virginia; District 6 in eastern
+Kentucky; and District 7 in eastern Kentucky and Alabama).
+These four MSHA districts accounted for 156 mines, or 85%
+of the sample. The retreat mines in this region were typically
+smaller than those in other districts, averaging 4 0 employees
+each, compared with 83 in the average mine outside the
+region.
+Accident rates vary from MSHA district to district, as
+shown in figure 7. Within each district, they tend to be similar
+between the retreat mine sample and all room-and-pillar
+mines. Roof and rib accident rates were lower in 1993 at the
+retreat mines in six of the eight districts.
+Table 3 and figure 8 show that retreat mines tended to be
+larger than the average room-and-pillar mines. Only 15% of
+all small mines were conducting active pillar recovery
+operations, whereas about 40% of all medium and large mines
+were recovering p i l ~ a r s . ~Accident rates did not show any
+significant trends with regard to mine size.
+-
+
+RETREAT
+MlNE
+SAMPLE
+
+LONGWALL
+MINES
+
+MlNE TYPE
+Figure 3.-Accident
+
+-
+
+3~&ill mines are those employing fewer than 50 workers; medium mines
+employ 50 to 150 workers; large mines employ more than 150 workers.
+
+rate at U.S. underground coal mines in 1993, by mine type,
+
+ALL ROOM 8 PILLAR MINES
+
+RETREAT MINE SAMPLE
+
+LONGWALL MINES
+
+MINE TYPE
+
+Figure 4.-Rooflrib
+Table 2.-Demographics
+
+MSHA
+District No.
+
+No. of
+mines
+
+10 . . . . . . .
+
+0
+
+No. of
+employees
+
+0
+
+accident rates at U.S. underground coal mines in 1993, by mine type.
+
+and accident statistics for U.S. underground coal mines by MSHA district'
+
+Average
+mine
+Tons,
+Productivity'
+size
+thousand st
+st.
+(emplovees)
+RETREAT
+
+0
+
+Total
+accident
+rate
+
+'
+
+Rooflrib
+accident
+rate
+
+'
+
+0
+0
+0
+0
+ROOM-AND-PILLAR
+2 ........
+52
+2,122
+41
+11,134
+2.66
+26.34
+1.15
+60
+1,720
+29
+11,093
+3.38
+11.50
+0.85
+3 ........
+256
+7,490
+29
+49,797
+3.80
+16.31
+1.64
+4 ........
+164
+4,090
+25
+21,465
+2.82
+12.97
+1.24
+5 . .... .. .
+228
+5,447
+24
+34,356
+3.65
+16.42
+1.82
+6 ........
+192
+6,069
+32
+37,087
+3.08
+14.34
+1.11
+7 . .. .. .. .
+23
+3,443
+150
+25,435
+3.75
+17.27
+1.41
+8 ........
+20
+836
+42
+8,061
+4.37
+10.30
+1.08
+9 ........
+10 . . . . . . .
+19
+1,856
+98
+15,685
+4.07
+16.88
+2.29
+'Excludes anthracite mines and mines producing less than 5,000 st.
+'Accident rates are calculated as the total number of injury accidents (severity 1-6) per 200,000 hours worked.
+'Days lost rates are calculated as the total number of days lost due to injury per 200,000 hours worked.
+'%etreat mines are the 186 nonlongwall mines with active gobs identified by Urosek et al. [1995].
+5Room-and-pillarmines include all nonlongwall mines.
+
+Source: MSHA Accident and Employment Data Base for 1993.
+
+Total .
+days lost
+rate
+
+Rooflrib
+days lost
+rate
+
+0
+
+0
+
+785
+306
+564
+456
+400
+309
+466
+31 7
+41 3
+
+31
+33
+56
+37
+50
+20
+37
+36
+65
+
+2
+
+3
+
+5
+
+4
+
+6
+
+7
+
+10
+
+9
+
+8
+
+MSHA DISTRICT
+Figure 5.-Employment at sample retreat mines, by MSHA district.
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+MSHA DISTRICT
+Figure 6.-Number
+
+of sample retreat mines, by MSHA district.
+
+9
+
+10
+
+MEDIUM
+
+SMALL
+
+LARGE
+
+ROOM & PILLAR MINE SIZE
+
+I 8EFXf3FMlNE
+
+Figure 7.-Employment at retreat and all room-and-pillar mines, by mine size.
+
+2
+
+3
+
+4
+
+5
+
+6
+
+7
+
+8
+
+9
+
+MSHA DISTRICT
+
+Figure 8.-Rooflrib
+
+accident rates at retreat and all room-and pillar mines, by MSHA district.
+
+Table 3.-Demographics
+
+and accident statistics for U.S. underground coal mines by mine size'
+Average
+
+Mine size
+
+No. of
+mines
+
+No. of
+employees
+
+mine
+size (emplovees)
+
+Tons,
+thousand
+st
+
+Productivity'
+still
+
+Total
+accident
+rate
+
+Rooflrib
+accident
+rate
+
+RETREAT
+20,376
+3.50
+13.18
+1.20
+23,785
+3.25
+17.30
+1.04
+17,539
+3.06
+15.83
+1.22
+ROOM-AND-PILLAR
+Small . . . . . . . . .
+873
+17,253
+20
+103,912
+3.50
+14.76
+1.44
+Medium . . . . . . .
+113
+9,166
+81
+67,299
+3.57
+17.07
+1.45
+Large . . . . . . . . .
+28
+6,653
+238
+43,087
+3.17
+16.84
+i.43
+'Excludes anthracite mines and mines producing less than 5,000 st.
+'Accident rates are calculated as the total number of injury accidents (severity 1-6) per 200,000 hours worked.
+3Dayslost rates are calculated as the total number of days lost due to injury per 200,000 hours worked.
+4Retreatmines are the 186 nonlongwall mines with active gobs identified by Urosek el al. [1995].
+5Smalimines are those employing fewer than 50 workers.
+6Mediummines are those employing 50 to 150 workers
+' ~ a r g emines are those employing more than 150 workers.
+aRoom-and-pillarmines include all nonlongwall mines.
+Small . . . . . . . . .
+Medium . . . . . . .
+Large . . . . . . . . .
+
+'
+
+133
+41
+12
+
+2,892
+3,481
+2,756
+
+22
+85
+230
+
+'
+
+Total
+days lost
+rate
+
+Rooflrib
+days lost
+rate
+
+305
+466
+519
+
+27
+26
+35
+
+353
+54 1
+539
+
+37
+46
+41
+
+ANALYSIS OF FATAL INCIDENTS
+A total of 25 fatal incidents, resulting in 33 deaths, have
+been attributed to retreat mining during 1989-96. These
+fatalities represent 25% of the I 11 roof and rib fatalities that
+occurred during this period (figure 9). Four of the retreat
+mining fatal incidents (comprising five fatalities) occurred
+during room development with no apparent influence of a gob.
+A report by MSHA has not been completed on the most recent
+incident, a double fatality in Kentucky. The appendix to this
+paper summarizes the information collected on the 20 fatal
+incidents available for analysis.
+Figure 10 shows that, in four incidents, no citations were
+issued for violations of mining law or the mine's roof control
+plan. The remaining 16 fatal incidents were divided into 2
+categories, or classes. Class 1 includes eight incidents where
+gross violation of mining law (and often common sense) was
+deemed to be the chief factor. Class 2 incidents were those
+where a violation contributed to the fatality, but where other
+factors appeared to have played an important role as well.
+Class 3 incidents were those for which no citations were
+issued.
+Figure 11 shows that the States of Kentucky, Tennessee,
+and West Virginia have accounted for 92% of all pillaring
+fatalities. Every incident in Kentucky and Tennessee involved
+
+a violation. All four of the no-citation incidents occurred in
+West Virginia.
+Geologic factors were cited in eight instances as
+contributing to the fatal incidents. Roof slips and slickensides
+were the most common features. The no-citation incidents
+involved a first fall, a geologic feature, and a multiple-seam
+interaction (figure 12). High vertical stress was a factor in
+three of the class 2 fatal incidents. The types of violations
+cited in the other incidents are shown in figure 13. Mining
+sequence violations were most frequently cited in the class 2
+fatal incidents.
+The mining techniques employed to extract pillars are
+shown in figure 14. All five fatalities during slabbing
+operations occurred on conventional mining sections. Partial
+pillaring or "Christmas tree" methods were used in 82% of the
+incidents where continuous miners were employed.
+In 45% of the fatal incidents, the pushout or last lift was
+being extracted at the time of the fall (figure 15). All four of
+the no-citation fatal incidents had two significant factors
+in common. All employed the Christmas tree extraction
+sequence, and in every case the continuous miner was
+extracting the last lift.
+
+ROOF AND RIB FATALITIES BY YEAR
+
+1989
+
+1990
+
+1991
+
+1992
+
+1993
+
+1994
+
+1995
+
+1996
+
+YEAR
+Figure 9.-Rooflrib
+
+fatalities, 1989-96.
+
+NUMBER OF FATALI'TIES AND FATAL INCIDENTS
+
+CLASS 2
+
+FATALITIES
+
+FATAL INCIDENTS
+
+FATALITIES AND FATAL INCIDENTS
+Figure 10.-Fatal
+
+rooflrib incidents and fatalities associated with retreat mining, 1989-96.
+
+FATALITIES BY STATE
+
+1CLASS 3
+Ci CLASS 2
+IICLASS 1
+
+PA
+
+VA
+
+TN
+
+WV
+
+KY
+
+STATE
+Figure 11.-Retreat
+
+mining fatal incidents, by State.
+
+FACTORS INVOLVED IN FATAL INCIDENTS
+
+FACTORS
+Figure 12.-Contributing
+
+factors cited in the retreat mining fatal rooflrib incidents.
+
+1
+
+NUMBER OF VIOLATIONS BY TYPE
+
+TYPE OF VIOLATION
+Figure 13.-Types
+
+of violations cited in the retreat mining fatal rooflrib incidents.
+
+FATALITIES BY MINING TECHNIQUE
+
+CLASS 2
+
+MINING TECHNIQUE
+Figure 14.-Pillar extraction techniques employed in the retreat mining fatal rooflrib incidents.
+
+FATALITIES BY CUT
+
+PUSHOUTILAST
+Ll FT
+
+OTHER
+
+CUT
+Figure 15.-Lift
+
+being extracted when fatal roof fall occurred.
+
+CONCLUSIONS
+Pillar recovery is employed in many U.S. coal regions. It
+is practiced primarily at many medium and some small mines.
+The overall accident rates for retreat mines appear to be
+similar to those of other room-and-pillar mines. The number
+of fatalities that have occurred during pillar recovery
+operations seems disproportionately high relative to coal
+production. Many fatalities that have occurred during retreat
+
+operations can be largely attributed to violations of existing
+mining law. Nearly 50% of fatal incidents have occurred
+during the recovery of the final lift (or pushout). Other
+potential problem areas include high stressldeep cover, first
+falls, geologic factors, mining sequence, and multiple-seam
+interactions.
+
+REFERENCES
+Blaiklock J ~.
+[19921. A Kentuckian vote for continuous mining. Mining
+Magazine June:365-366.
+119881. Pillar recovery-the lost art? In: Proceedings of the
+Monwe
+American Mining Congress. Chicago, IL: pp. 531-548.
+
+Reese RC, Dash BB, Hamilton PA 119781. Coal recovew from
+underground bituminous coal mines in the united States, by mining method.
+Washington, DC: U.S. Department of the Interior, Bureau of Mines, IC 8785.
+Urosek JE, Zuchelli DR. Beiter DA [1995]. Gob ventilation and bleeder
+systems in U.S. coal mines. Soc Min Eng preprint 95-78.
+
+West Virginia:
+Pocahontas No. 3
+1995:
+West Virginia:
+Coalburg . . . . . .
+1996:
+West Virginia:
+
+Tennessee:
+Sewanee . . . . . .
+
+West Virginia:
+Upper Dorothy . .
+1993:
+Kentucky:
+Hazard No. 4 . . .
+
+Pond Creek . . . .
+West Virginia:
+Dorothy . . . . . . .
+Hernshaw . . . . . .
+1992:
+Tennessee:
+Sewanee . . . . . .
+
+I
+
+78
+52
+
+36
+
+Remote CM . . . . .
+Remote CM . . . . .
+Conventional . . .
+
+Partial . . . . . . . .
+Christmas tree
+
+Slabbing . . . . . .
+
+60
+
+72
+
+84
+
+Remote CM . . . . .
+Remote CM . . . . .
+
+Christmas tree
+
+Christmas tree
+
+36
+
+Cab CM . . . . . . . .
+
+Conventional . . . .
+
+Christmas tree
+
+Slabbing . . . . . .
+
+44
+
+56
+
+Remote CM . . . . .
+
+Partial . . . . . . . .
+
+Cab CM . . . . . . . .
+
+54
+
+Remote CM . . . . .
+
+Partial . . . . . . . .
+
+Partial . . . . . . . .
+
+60
+
+Cab CM . . . . . . . .
+
+Split-and-wing
+
+74
+
+40
+
+Remote CM . . . . .
+
+Other . . . . . . . .
+
+Cab CM . . . . . . . .
+
+120
+
+Cab CM . . . . . . . .
+
+Split-and-wing
+
+Christmas tree
+
+36
+60
+50
+
+Remote CM . . . . .
+Remote CM . . . . .
+Remote CM . . . . .
+
+Other . . . . . . . .
+Split-and-wing
+Partial . . . . . . . .
+
+54
+60
+
+84
+
+Conventional . . . .
+Cab CM . . . . . . . .
+
+Seam
+height,
+in
+
+Cab CM . . . . . . . .
+
+Kentucky:
+Haddix . . . . . . . .
+Upper Hignite . .
+
+Equipment
+
+Moderate
+
+Strong
+
+Weak
+
+Moderate
+
+Mod. -weak
+
+Strong
+
+Weak
+
+Weak
+Weak
+
+20
+
+Pushout
+
+Last cut
+
+Pushout
+
+Other
+
+Other
+
+Pushout
+
+Other
+
+Other
+Pushout
+
+Other
+
+Other
+
+Mod. -weak
+Weak
+
+Other
+
+CM operator
+
+MRS operator
+
+CM helper
+
+Foreman,
+roof bolter.
+
+Roof bolter,
+scoop operator.
+
+Foreman
+
+Roof bolter,
+utility man.
+
+No
+
+Yes
+
+Yes
+
+No
+Yes
+
+Foreman
+Foreman
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+No
+Yes
+
+Yes
+No
+
+Mining
+sequence
+violation
+
+Yes
+
+3
+
+Compliance
+class
+
+CM operator,
+CM helper.
+Timber setter
+
+Roof bolter
+
+CM operator
+
+Roof bolter
+
+Pushout
+Other
+
+Foreman
+Foreman
+CM helper
+
+Shuttle car oper.
+
+Cut. mach. oper.
+Roof bolters (2),
+supplyman.
+
+Fatality occupation
+
+Pushout
+Pushout
+Other
+
+Other
+
+Other
+Pushout
+
+Cut
+
+Weak
+
+Moderate
+
+Strong
+
+Moderate
+Weak
+Weak
+
+Moderate
+
+Mod. -weak
+Mod. -weak
+
+geology
+
+Entry
+width,
+R
+
+o n fatal plllar recovery lncldents (from MSHA Reports of InvesUgaUon)
+
+Partial . . . . . . . .
+
+Slabbing . . . . . .
+Christmas tree
+
+and seam
+
+Virginia:
+Jawbone . . . . . . .
+1990:
+Kentucky:
+Creech . . . . . . . .
+High Splint . . . . .
+Pond Creek . . . .
+Pennsylvania:
+Pittsburgh . . . . .
+Tennessee:
+Jellico . . . . . . . . .
+West Virginia:
+Middle Kittanning
+1991:
+Kentucky:
+Hazard No. 4 . . .
+
+Extraction
+technique
+
+Table A-1.-InformaUon
+
+APPENDIX.-INFORMATION ON FATAL PILLAR RECOVERY INCIDENTS
+
+No
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+
+Yes
+No
+
+Primary
+support
+violation
+
+No
+
+Yes
+
+Yes
+
+No
+Yes
+
+Yes
+
+Yes
+Yes
+No
+
+Yes
+Yes
+
+Secondary
+support
+violation
+
+.
+
+.
+
+/I
+
+Kentucky:
+Haddix . . . . . . .
+Upper Hignite . .
+Virginia:
+Jawbone . . . . . . .
+1990:
+Kentucky:
+Creech . . . . . . . .
+High Splint . . . . .
+Pond Creek . . . .
+Pennsylvania:
+Pittsburgh . . . . .
+Tennessee:
+Jellico . . . . . . . . .
+West Virginia:
+Middle Kittanning
+1991:
+Kentucky:
+Hazard No. 4 . . .
+Pond Creek . . . .
+West Virginia:
+Dorothy . . . . . .
+Hernshaw . . . . . .
+1992:
+Tennessee:
+Sewanee . . . . . .
+West Virginia:
+Upper Dorothy . .
+1993:
+Kentucky:
+Hazard No. 4 . . .
+Tennessee:
+Sewanee . . . . . .
+West Virginia:
+Pocahontas No. 3
+1995:
+West Virginia:
+Coalburg . . . . .
+1996:
+West Virginia:
+Beckley . . . . . . . .
+
+Year, State,
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+Yes
+
+Yes
+
+No
+No
+
+No
+No
+
+No
+
+No
+
+No
+No
+
+No
+No
+
+No
+
+Slickenslided slip
+
+No
+
+Yes
+
+No
+
+Roof fractures (cutters)
+Slickenslides
+
+Yes
+
+Yes
+
+No
+
+No
+No
+No
+
+Multiple seam
+
+Depth
+No
+No
+
+No
+Slickenslided slip
+
+No
+
+No
+
+Slickenslided horseback
+
+No
+
+No
+
+Yes
+
+No
+
+No
+
+No
+
+No
+No
+
+Depth
+No
+
+Hill seams; shale thickened
+No
+
+Intersection
+
+Other
+
+Other
+
+Intersection
+
+Intersection
+
+Intersection
+
+Other; intersection
+
+Intersection
+Other
+
+Other
+Intersection
+
+Other
+
+No
+
+Other
+
+No
+Other
+
+Intersection
+Intersection
+Other
+
+Yes
+No
+No
+
+No
+
+Other
+
+Intersection
+lntersection
+
+victim location
+
+No
+
+No
+No
+
+fall
+
+First
+
+No
+No
+
+Depth
+
+No
+No
+
+Excessive
+stress
+
+No
+No
+
+Slickenslided slip
+
+No
+
+No
+
+No
+
+No
+
+No
+Slickenslided slip
+
+Geological factor
+
+Yes
+No
+
+Excessive
+span
+
+No
+No
+
+Victim under
+unsupported
+
+No
+
+No
+
+Yes
+
+No
+
+No
+
+Yes
+
+No
+
+No
+No
+
+No
+No
+
+No
+
+No
+
+No
+
+No
+No
+Yes
+
+No
+
+No
+No
+
+Saved
+by
+canopy
+
+Table A-1.-lnformatlon on fatal pillar recovery Incidents (from MSHA Reports of Investlgatlon)-ConUnued
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+
+No
+No
+
+No
+No
+
+No
+
+No
+
+No
+
+No
+No
+No
+
+Yes
+
+Yes
+No
+
+Killed
+with
+no canopy
+
+50
+
+40
+
+50
+
+40
+
+30
+
+55
+50
+
+70
+
+40
+
+30
+
+40
+
+40
+
+30
+35
+
+40
+40
+
+-
+
+-
+
+40
+40
+
+35
+40
+
+Pillar
+width,
+fl
+
+35
+40
+
+Pillar
+length,
+fi
+
+..
+..
+
+...
+
+..
+
+. ..
+... .
+
+..
+
+.
+
+1996:
+West Virginia:
+Beckley . . .
+
+West Virginia:
+Pocahontas No. :
+1995:
+West Virginia:
+Coalburg . . . . .
+
+Tennessee:
+Sewanee . . . . .
+
+.
+
+. .
+
+West Virginia:
+Dorothy . . . . . . .
+Hernshaw . . . .
+1992:
+Tennessee:
+Sewanee . . . . .
+West Virginia:
+Upper Dorothy
+1992:
+Kentucky:
+Hazard No. 4 . . .
+
+.
+
+...
+
+. .
+
+.
+..
+
+Year, State,
+and seam
+1989:
+Kentucky:.
+Haddix . . . . . . .
+Upper Hignite
+Virginia:
+Jawbone . . . . .
+1990:
+Kentucky:
+.....
+Creech
+High Splint . .
+PondCreek
+.
+Pennsylvania:
+Pittsburgh . . .
+Tennessee:
+Jellico . . . . .
+West Virginia:
+Middle Kittanning
+1991:
+Kentucky:
+Hazard No. 4 .
+Pond Creek . .
+Remarks
+
+on fatal plllar recovery lncldents (from MSHA Reports of Investlgatlon)-J2ontlnued
+
+Some of the pillars were partially mined; others were fully mined in the same row due to poor roof conditions. There was minor floor heave in the immediate area of
+the accident, but not elsewhere on the section.
+
+The pressure gauges on the MRS units are small and located in positions requiring operators to stand close to the MRS units to observe the pressure readings. Pillars
+were being extracted 150 ft from the coal outcrop. The hydraulic gauges took a sudden rise of several hundred pounds immediately before the fall.
+
+There were no violations on the section. A large slickensided horseback fell, causing the accident. The miner operator was saved by a canopy.
+
+Instead of making splits and lifts, slabbing was done. Slabbing created a span of 30 by 50 ft in the intersection where the accident occurred. Turn and roadway posts
+were not set as required. Loader operator was inby permanent supports when loading lifts.
+
+High pressure was evident in the fall location. This resulted from stresses on the active pillar line and an adjacent pillar area. The size of the pillars on the active pillar
+line was not sufficient to prevent pressure from overriding the pillar line. Due to equipment design and pillar orientation, full and partial extraction were conducted on
+the same pillar line.
+
+Four coal seams had been mined underneath this mine. There were no violations. The shale below the sandstone concealed the cracks in the overlying sandstone.
+
+Slabbing created wide unsupported spans. A slickensided slip was not properly supported. Employees routinely traveled inby permanent support when loading.
+
+Accident area was developed 6 years earlier. A fatality and roof falls occurred previously with this system of mining. MSHA deemed the roof support plan inadequate
+Approved cut depths were exceeded. Several lifts had been extracted without any supports installed.
+
+The hill seams were not adequately supported. Not enough coal was left inby the cut in the NO. 2 pillar; the cut in the No. 3 pillar was started too close to the corner.
+The cut taken out of the right side of pillar No. 4 measured 23 ft wide and 39 ft deep. The approved roof control plan states that no cut will be more than 20 ft wide
+and 20 ft deep.
+
+The canopy over the controls was for another model of roof bolter. NO additional support was installed inby the edge of the slip.
+
+Five employees were positioned 10 to DO ft inby permanent roof support. Last cut extended 61 ft; only 20 ft was permitted by roof control plan.
+
+A sufficient amount of coal was not left in place to adequately support the roof or was not removed to allow the roof to fall in a controlled manner.
+
+Visible cracks in the mine roof in the intersection where the accident occurred prior to the day of the accident. Exceeded a f t cut by 18 ft at various locations.
+The victim was in a hazardous position while the continuous miner was being operated. The first pillar fall occurred 45 min before the fall that caused the accident.
+4ctual mining far exceeded the approval plan. The roof fell 5 to 6 ft to a plane of weakness above the roof line, which was above the anchorage of the 36-in roof bolts.
+
+3ib sloughing caused fatal injuries to the shuttle car operator. The shuttle car did not have a car or canopy, as required when the mining height exceeds 42 in.
+
+The cutting machine did not have a protective canopy. Slabbing created a span that was about 30 ft at the accident site.
+fictims in dangerous location during mining of pushout. No signs of weight on the section. Miner operator was 12 ft inby roof bolts during mining of pillar cuts.
+
+Table A-1.-lnformatlon
+
+I c 9446
+
+INFORMATION CIRCULAR/1997
+
+Proceedings: New Technology for Ground Control
+in Retreat Mining
+
+U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES
+Publ~cHealth Service
+Centers for Disease Control and Prevention
+National Institute for Occupational Saiety and Health
+
+C E N E R S FOR DISEASE CONTROL
+AND PREVENTlON
+
+Cover photo: Pillar extraction using mobile roof supports.
+
+Information Circular 9446
+
+Proceedings: New Technology for Ground Control
+in Retreat Mining
+
+Christopher Mark, Ph.D., and Robert J. Tuchman
+
+U.S. DEPARTMENT OF HEALTH AND HUMAN SERVICES
+Public Health Service
+Centers for Disease Control and Prevention
+National Institute for Occupational Safety and Health
+Pittsburgh, PA and Spokane, WA Research Centers
+March 1997
+
+International Standard Serial Number
+ISSN 1066-5552
+
+CONTENTS
+Page
+Abstract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A Statistical Overview of Retreat Mining of Coal Pillars in the United States, by C. Mark, Ph.D., F. E. McCall,
+andD.M.Pappas . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+PILLAR DESIGN
+Analysis of Retreat Mining Pillar Stability (ARMPS), by C. Mark, Ph.D., and F. E. Chase . . . . . . . . . . . . . . . . . . . . . .
+Preventing Massive Pillar Collapses in Coal Mines, by C. Mark, Ph.D., F. E. Chase, and R. K. Zipf, Jr., Ph.D. . . . . . .
+Pillar Design and Coal Strength, by C. Mark, Ph.D., and T. M. Barton . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+A New Laminated Overburden Model for Coal Mine Design, by K. A. Heasley . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+MOBILE ROOF SUPPORTS
+Retreat Mining With Mobile Roof Supports, by F. E. Chase, A. McComas, C. Mark, Ph.D., and C. D. Goble . . . . . . .
+Monitoring Mobile Roof Supports, by K. E. Hay, S. P. Signer, M. E. King, and J. K. Owens . . . . . . . . . . . . . . . . . . . .
+Full-scale Performance Evaluation of Mobile Roof Supports, by T. M. Barczak and D. F. Gearhart . . . . . . . . . . . . . .
+
+UNIT OF MEASURE ABBREVIATIONS USED IN THIS REPORT
+
+I
+
+I
+
+I
+
+I
+
+cm
+
+centimeter
+
+Ibf
+
+pound (force)
+
+ft
+
+foot
+
+m
+
+meter
+
+ft/min
+
+foot per minute
+
+dmin
+
+meter per minute
+
+ft2
+
+square foot
+
+m2
+
+square meter
+
+ft3
+
+cubic foot
+
+m3
+
+cubic meter
+
+GPa
+
+gigapascal
+
+min
+
+minute
+
+ha
+
+hectare
+
+mm
+
+millimeter
+
+in
+
+inch
+
+MPa
+
+megapascal
+
+in2
+
+square inch
+
+psi
+
+pound (force) per square inch
+
+kg
+
+kilogram
+
+st
+
+short ton
+
+kipdin
+
+kips per inch
+
+sth
+
+short ton per hour
+
+kN
+
+kilonewton
+
+t
+
+ton (metric)
+
+kN/cm
+
+kilonewton per centimeter
+
+%
+
+percent
+
+kPa
+
+kilopascal
+
+0
+
+degree
+
+lb
+
+pound
+
+Mention of any company name or product does not constitute endorsement by the National Institute for Occupational
+Safety and Health.
+
+To receive other information about occupational safety and health problems, call
+1-800-35-NOSH (1-800-356-4674), OK
+visit the NOSH Home Page on the World Wide Web at
+http://www.cdc.gov/niosNhomepage.html
+
+DISCLAIMER OF LIABILITY
+The National Institute for Occupational Safety and Health expressly declares that there are no warranties, express or implied, that
+apply to the software described herein. By acceptance and use of said software, which is conveyed to the user without
+consideration by the National Institute for Occupational Safety and Health, the user hereof expressly waives any and all claims
+for damage andlor suits for or by reason of personal injury or property damage, including special, consequential, or other similar
+damages arising out of or in any way connected with the use of the software described herein.
+
+

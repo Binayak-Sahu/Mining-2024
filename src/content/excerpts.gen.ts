@@ -130,6 +130,338 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u6-l1": {
+    "mark-karabin-2002": [
+      {
+        "excerpt": "they must carry the entire weight",
+        "location": "Rock mechanics of coal pillar recovery"
+      },
+      {
+        "excerpt": "Man-made supports cannot carry the full weight of the overburden.",
+        "location": "Rock mechanics of coal pillar recovery"
+      },
+      {
+        "excerpt": "The ground will cave in, the only question is when.",
+        "location": "Rock mechanics of coal pillar recovery"
+      },
+      {
+        "excerpt": "allowing gob pressures to override them",
+        "location": "Pillar design (fenders)"
+      },
+      {
+        "excerpt": "like a chair with one leg removed",
+        "location": "Final stump or pushout"
+      },
+      {
+        "excerpt": "leaves a final stump sized to provide roof support",
+        "location": "Final stump or pushout"
+      },
+      {
+        "excerpt": "pillar recovery was about 3 times that of miners on",
+        "location": "Introduction (safety record)"
+      },
+      {
+        "excerpt": "They have limited load-bearing capacity.",
+        "location": "Mobile roof supports vs. timbers"
+      }
+    ],
+    "mark-mccall-1997": [
+      {
+        "excerpt": "removes the main support to the overburden and allows the ground to cave",
+        "location": "Introduction, IC 9446 p. 1"
+      },
+      {
+        "excerpt": "49% occurred during the mining of the final stump",
+        "location": "Introduction"
+      }
+    ],
+    "chase-mark-1997": [
+      {
+        "excerpt": "abutment pressures that develop when gob areas are created during pillar extraction",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "The abutment angle value is dependent upon the caving conditions",
+        "location": "ARMPS, abutment angle"
+      },
+      {
+        "excerpt": "development, side abutment, and front abutment loads",
+        "location": "ARMPS loading conditions"
+      },
+      {
+        "excerpt": "the roof usually breaks directly inby the breaker posts",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "timely pillar line advancement was even more critical",
+        "location": "Rate of advance"
+      },
+      {
+        "excerpt": "massive and competent roof rock units are able to bridge relatively wide spans",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "most of the weight being carried by barriers surrounding the extracted area",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "can cause damaging airblasts",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "damaged the fan-house weak wall and 26 stoppings",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "caving can be induced through explosives",
+        "location": "Caving characteristics"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "wherefrom a pillar or part thereof",
+        "location": "Reg. 2(ze), Gazette p. 162"
+      },
+      {
+        "excerpt": "No extraction or reduction of pillars shall be commenced, conducted or",
+        "location": "Reg. 112(1), Gazette p. 220"
+      },
+      {
+        "excerpt": "the nature of the roof, and the rate and direction of dip",
+        "location": "Reg. 112(2), Gazette p. 220"
+      },
+      {
+        "excerpt": "extension of a collapse or subsidence of the goaf over pillars",
+        "location": "Reg. 112(3), Gazette p. 220"
+      },
+      {
+        "excerpt": "no splitting or reduction of pillars or heightening of galleries shall be effected",
+        "location": "Reg. 112(5), Gazette p. 221"
+      },
+      {
+        "excerpt": "leave as small an area of un-collapsed roof as possible",
+        "location": "Reg. 112(8), Gazette p. 221"
+      },
+      {
+        "excerpt": "bring down the goaf at regular intervals wherever possible",
+        "location": "Reg. 112(8), Gazette p. 221"
+      },
+      {
+        "excerpt": "quantity of sand or other material stowed in every district",
+        "location": "Reg. 112(9), Gazette p. 221"
+      },
+      {
+        "excerpt": "made as tight against the roof as practicable over its whole area",
+        "location": "Reg. 124(12), Gazette p. 225"
+      },
+      {
+        "excerpt": "No development or extraction of coal by a system other than bord and pillar",
+        "location": "Reg. 113(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "fourteen days' previous notice in writing",
+        "location": "Reg. 114(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "symptom of an impending collapse other than ordinarily caused by pillar extraction",
+        "location": "Reg. 115(3), Gazette p. 221"
+      },
+      {
+        "excerpt": "isolate, control or remedy any such collapse",
+        "location": "Reg. 115(2), Gazette p. 221"
+      },
+      {
+        "excerpt": "Strata Control and Monitoring Plan (SCAMP) based on scientific study",
+        "location": "Reg. 123(1), Gazette p. 224"
+      },
+      {
+        "excerpt": "measurement of strata behaviour",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "only four sides sawn sleepers shall be used for goaf edge supports",
+        "location": "Reg. 124(6), Gazette p. 225"
+      },
+      {
+        "excerpt": "props shall be erected at the corners of each cog",
+        "location": "Reg. 124(8), Gazette p. 225"
+      },
+      {
+        "excerpt": "withdrawal of a cog to precede withdrawal of its corner",
+        "location": "Reg. 125(2)(c), Gazette p. 226"
+      },
+      {
+        "excerpt": "pay particular attention to edges of the goaf",
+        "location": "Reg. 48(2)(b), Gazette p. 185"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "over the depillared panels and old workings for formation of cracks",
+        "location": "DGMS (Tech) circular 22-05-2024, item 9, compilation p. 28"
+      }
+    ]
+  },
+  "u6-l2": {
+    "barczak-shield": [
+      {
+        "excerpt": "the solid coal in front of the face",
+        "location": "Introduction (strata behaviour)"
+      },
+      {
+        "excerpt": "cave after the supports are advanced",
+        "location": "Introduction (strata behaviour)"
+      },
+      {
+        "excerpt": "produces convergence and lateral movements of the mine roof and floor",
+        "location": "Introduction (strata behaviour)"
+      },
+      {
+        "excerpt": "the shield has no influence on main roof convergence",
+        "location": "Support and strata interaction, main roof deformation"
+      },
+      {
+        "excerpt": "the setting pressure should be minimized to prevent excessive yielding",
+        "location": "Main roof deformation"
+      },
+      {
+        "excerpt": "should be considered in the yield capacity requirement for shields",
+        "location": "Periodic weighting"
+      },
+      {
+        "excerpt": "The front abutment pressure creates vertical fractures in the immediate roof",
+        "location": "Face-to-waste movement of the immediate roof"
+      },
+      {
+        "excerpt": "can have a big influence on the stability of the roof beam",
+        "location": "Face-to-waste movement"
+      },
+      {
+        "excerpt": "critical to the prevention of cavity formation",
+        "location": "Face-to-waste movement"
+      },
+      {
+        "excerpt": "increasing the frictional restraint between layers",
+        "location": "Deflection of the immediate roof beam"
+      },
+      {
+        "excerpt": "not supported by the coal face or caved gob material",
+        "location": "Shield design requirements, item 1"
+      },
+      {
+        "excerpt": "based on assessing the maximum caving height",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "caving height of four to six times the mining height",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "Caving heights of up to 12 times the mining height",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "the entire weight of the rock mass in the caving zone",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "maintain a set-to-yield r3tio in the 0.6 to 0.8 range",
+        "location": "Setting forces (OCR \"r3tio\")"
+      },
+      {
+        "excerpt": "push the canopy toward the coal face",
+        "location": "Two-leg vs four-leg, item 1"
+      },
+      {
+        "excerpt": "may act towards the gob",
+        "location": "Two-leg vs four-leg, item 1"
+      },
+      {
+        "excerpt": "arrests slippage along fracture planes",
+        "location": "Two-leg vs four-leg, item 1"
+      },
+      {
+        "excerpt": "loss of roof contact at the canopy tip",
+        "location": "Two-leg vs four-leg, item 3"
+      },
+      {
+        "excerpt": "higher contact pressure on the canopy and base",
+        "location": "Two-leg vs four-leg, item 4"
+      },
+      {
+        "excerpt": "the support will have no load carrying capability",
+        "location": "Hydraulic cylinder leakage"
+      },
+      {
+        "excerpt": "the bottom stage is consistently fully extended",
+        "location": "Hydraulic cylinder leakage"
+      },
+      {
+        "excerpt": "large difference in the bottom and top stage extensions",
+        "location": "Hydraulic cylinder leakage"
+      },
+      {
+        "excerpt": "maintains a constant tip-to-face",
+        "location": "Trends in shield design"
+      },
+      {
+        "excerpt": "automated shearer-initiated support advance",
+        "location": "Electro-hydraulic control"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "in the case of longwall workings, coal has been extracted",
+        "location": "Reg. 2(ze), Gazette p. 162"
+      },
+      {
+        "excerpt": "No development or extraction of coal by a system other than bord and pillar",
+        "location": "Reg. 113(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "until the newly exposed roof and sides in the vicinity thereof have been examined",
+        "location": "Reg. 124(15), Gazette p. 225"
+      },
+      {
+        "excerpt": "advanced as soon as practicable after a web",
+        "location": "Reg. 124(18), Gazette p. 226"
+      },
+      {
+        "excerpt": "shall be set securely and checked from time to time",
+        "location": "Reg. 124(19), Gazette p. 226"
+      },
+      {
+        "excerpt": "the same shall be attended to as soon as possible",
+        "location": "Reg. 124(20), Gazette p. 226"
+      },
+      {
+        "excerpt": "conventional supports in sufficient number shall be used",
+        "location": "Reg. 124(21), Gazette p. 226"
+      },
+      {
+        "excerpt": "a plan for the installation of powered supports and a plan for their withdrawal",
+        "location": "Reg. 125(3)–(4), Gazette p. 226"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "particularly by the Longwall caving",
+        "location": "Technical Circular, Feb 2020, para 1.0, compilation p. 92"
+      },
+      {
+        "excerpt": "very high air velocities at Longwall face",
+        "location": "Technical Circular, Feb 2020, para 3.2, compilation p. 93"
+      },
+      {
+        "excerpt": "pre-drainage of the coal seam to safe limits before mining the coal",
+        "location": "para 3.2"
+      }
+    ]
+  },
   "u7-l1": {
     "niosh-ic9486-ch1": [
       {
