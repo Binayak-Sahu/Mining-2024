@@ -1,0 +1,135 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 29, "Occupational diseases and health surveillance" (re-sourced in 17D.1). Every claim traces to research/mg-occupational-health.md. */
+export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
+  topic: "Dust disease and medical examinations",
+  summary: [
+    "Black lung is caused by inhaling coal mine dust (coal and respirable crystalline silica) and can be avoided through screening and dust control.",
+    "The Rules require initial and periodical medical examinations, by trained examiners, with records kept to show each person's dust exposure.",
+    "A person who misses an examination without good cause must show cause before any further step.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "Coal workers' pneumoconiosis, or black lung, is caused by which exposure?",
+      options: ["Breathing coal mine dust", "Repeated exposure to noise", "Working in high heat", "Handling wet coal"],
+      answer: 0,
+      why: [
+        "NIOSH says it is caused by inhaling coal mine dust, a mixture of particles and minerals that includes coal and respirable crystalline silica.",
+        "Noise harms hearing. It is not what causes black lung.",
+        "Heat causes heat stress, not black lung.",
+        "Wet coal is not the cause. Black lung comes from the dust people breathe in.",
+      ],
+      concept: "Black lung comes from breathing coal mine dust",
+      src: ["niosh-cwhsp"],
+    },
+    {
+      kind: "explain",
+      text: "Coal mine dust is a dangerous mixture of particles and minerals, including coal and respirable crystalline silica. When black lung is severe it can lead to lung impairment, disability and premature death. NIOSH says it can be avoided through screening and dust control.",
+      src: ["niosh-cwhsp"],
+    },
+    {
+      kind: "explain",
+      text: "Under the OSH (Central) Rules 2026 the employer of every mine arranges an initial medical examination for each person seeking employment, and periodical ones for those employed. Both follow Form IX. They may be held more often to confirm a suspected dust-related disease.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "When may periodical medical or X-ray examinations be held at shorter intervals?",
+      options: [
+        "When the examining authority judges it necessary to confirm a suspected dust-related disease",
+        "Only when the manager asks for a shorter interval in writing",
+        "Only after a fatal accident at the same mine",
+        "Whenever any worker in the section asks for one",
+      ],
+      answer: 0,
+      why: [
+        "The Rules give this reason, and the call is the medical examining authority's.",
+        "The Rules give the decision to the medical examining authority, not the manager.",
+        "The Rules tie shorter intervals to a suspected dust-related disease, not to an accident.",
+        "The Rules give the decision to the examining authority and tie it to a suspected dust-related disease.",
+      ],
+      hint: "Who is best placed to judge a suspected disease?",
+      concept: "The examining authority decides on extra checks",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "misconception",
+      claim: "Medical examinations matter only when a person is joining the mine.",
+      truth: "The Rules cover both: an initial examination of every person seeking employment and periodical examinations of those employed. The manager also keeps the records, which show each person's dust exposure profile.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "A qualified medical practitioner employed by the employer, or assigned by the employer of a group of mines, or any Government Medical Officer, examines. The examiner must be trained in occupational health, including the ILO classification of chest radiographs.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "situation",
+      role: "Manager",
+      scene: "A worker has missed their periodical medical examination twice, saying shifts were too busy. The overman wants the matter dropped.",
+      claimBy: "The overman",
+      claim: "They look fit enough, so we can simply skip the examination.",
+      options: [
+        "Have the worker show cause, and give another chance if it satisfies management",
+        "Agree: skip it, since the worker looks fit",
+        "Terminate the worker's service without asking for an explanation",
+        "Hand the worker's dismissal decision to the examining authority",
+      ],
+      answer: 0,
+      why: [
+        "The Rules make a worker who fails to appear without reasonable cause show cause. If management finds the explanation satisfactory the worker gets another chance.",
+        "The examination is required of persons employed, and looking fit is not a ground for skipping it.",
+        "The Rules first require the worker to show cause. Service is terminated only where the explanation is not found satisfactory.",
+        "The Rules give this step to the management. The examining authority only reports whether the person appeared.",
+      ],
+      concept: "Missing an examination leads to a show-cause step",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "For comparison, the US NIOSH coal miner program offers free screening: a chest X-ray, spirometry (a breathing test), blood pressure, work history and a health questionnaire. If lung disease is found, a follow-up exam is required. Employers do not receive results.",
+      src: ["niosh-cwhsp"],
+    },
+    {
+      kind: "check",
+      q: "Which set of tests does the NIOSH coal miner screening include?",
+      options: [
+        "Chest X-ray, spirometry and a health questionnaire, among others",
+        "Chest X-ray only, read by the employer's own doctor",
+        "A hearing test and an eye test, among others",
+        "A blood test for silica taken at the pit head",
+      ],
+      answer: 0,
+      why: [
+        "NIOSH lists a chest X-ray, spirometry, blood pressure screening, work history and a health questionnaire.",
+        "The screening is more than an X-ray, and NIOSH says employers do not receive the results.",
+        "NIOSH's list has no hearing or eye test.",
+        "NIOSH's list has no blood test for silica.",
+      ],
+      hint: "One of the tests is a breathing test.",
+      concept: "Black lung screening combines X-ray and breathing tests",
+      src: ["niosh-cwhsp"],
+    },
+    {
+      kind: "check",
+      q: "Under the Rules, who may carry out the medical examination of persons in a mine?",
+      options: [
+        "A qualified medical practitioner employed or assigned by the employer, or a Government Medical Officer",
+        "Any first-aid trained person the manager chooses",
+        "The mine's safety officer, using Form IX",
+        "Only a DGMS Inspector",
+      ],
+      answer: 0,
+      why: [
+        "The Rules name these examiners, who must also be trained in an occupational health course that includes the ILO chest radiograph classification.",
+        "The Rules require a qualified medical practitioner, not a first-aid trained person.",
+        "The Rules name medical examiners, not the safety officer. Form IX is the standard they examine to.",
+        "The Rules do not limit the examination to Inspectors.",
+      ],
+      hint: "The Rules name a medical qualification.",
+      concept: "Only qualified, trained medical examiners may examine",
+      src: ["osh-rules-2026"],
+    },
+  ],
+};

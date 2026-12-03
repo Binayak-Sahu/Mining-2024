@@ -1,0 +1,135 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 27, "Rescue, self-rescuers and emergency response" (re-sourced in 17D.1). Every claim traces to research/mg-rescue-apparatus.md. */
+export const MG_RESCUE_APPARATUS: MgmtFlow = {
+  topic: "Rescue stations, rooms and apparatus",
+  summary: [
+    "Rescue stations train and support rescue teams; a rescue room stores, assembles and tests apparatus near the mine entrance.",
+    "Breathing apparatus, self-rescuers and the like must be of an approved type and be tested; expired stock may not be kept for use.",
+    "Rescue trained persons must be medically fit, re-examined, and summonable at once.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "A below-ground mine employs over 100 persons underground and has no rescue station within 35 km. What must the employer set up near the mine entrance?",
+      options: ["A rescue room on the surface", "A full rescue station with its own brigade", "A second emergency shaft", "A first-aid post at the pit bottom"],
+      answer: 0,
+      why: [
+        "OSH (Central) Rules 2026, rule 125(1): the employer establishes a rescue room on the surface close to the mine entrance.",
+        "Rescue stations are set up where the Chief Inspector-cum-Facilitator permits or requires. This case calls for a rescue room.",
+        "The rule asks for a rescue room on the surface, not an extra shaft.",
+        "The rule asks for a rescue room on the surface close to the entrance, not a post underground.",
+      ],
+      concept: "A rescue room serves mines far from a station",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "A rescue station gives initial and refresher training in rescue work, and supports major accidents and long rescue operations with its own teams and equipment. A rescue room provides for storing, assembling and testing breathing apparatus and other equipment, and moving it quickly.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rescue equipment must be of a type or standard approved by the Chief Inspector-cum-Facilitator: breathing apparatus, smoke helmets and tube apparatus, reviving apparatus, safety lamps, gas detectors and self-rescuers. Breathing apparatus at a station and its rooms must be the same type and make.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "misconception",
+      claim: "Once a rescue station has breathing apparatus, testing it is up to whoever uses it.",
+      truth: "The Rules require all breathing apparatus and every flow meter to be adjusted and tested, and the purity of the oxygen to be tested, in the manner the Chief Inspector-cum-Facilitator specifies.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "What do the Rules say about absorbent charges, chemicals, self-rescuers and gas detector tubes that have passed their expiry date?",
+      options: [
+        "None may be kept for use beyond the marked expiry date",
+        "They may stay in use until they fail a test",
+        "They may be used in an emergency when nothing else is to hand",
+        "They may stay in use if the manager approves in writing",
+      ],
+      answer: 0,
+      why: [
+        "That is the rule: none may be kept at a rescue station, rescue room or below-ground mine for use beyond the expiry date, which must be legibly marked on the boxes.",
+        "The rule sets no exception for items that still pass a test.",
+        "The rule makes no emergency exception: items are not to be kept for use beyond the expiry date.",
+        "The rule gives the manager no power to extend an expiry date.",
+      ],
+      hint: "The rule is about what may be kept for use, not about testing.",
+      concept: "Expired rescue stock may not be kept for use",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "The manager must keep rescue trained persons readily available, and the employer must house them close to the station, room or mine entrance. The mine must also have an effective bell or other arrangement, approved by the Inspector-cum-Facilitator, to summon them at once.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "situation",
+      role: "Manager",
+      scene: "A safety audit asks how the mine's rescue trained persons would be called out in an emergency. Everyone carries a phone.",
+      claimBy: "The shift in-charge",
+      claim: "Phones are enough, so we do not need a separate arrangement for summoning them.",
+      options: [
+        "Provide an effective bell or other arrangement approved by the Inspector",
+        "Agree: phones are enough and nothing further is required",
+        "Leave the choice to the rescue station superintendent alone",
+        "Wait until a major accident shows what arrangement is needed",
+      ],
+      answer: 0,
+      why: [
+        "The Rules require an effective bell or other arrangements, approved by the Inspector-cum-Facilitator, for immediate summoning of rescue trained persons.",
+        "The rule requires an effective bell or other arrangement, approved by the Inspector-cum-Facilitator. It does not say phones suffice.",
+        "The rule has the Inspector-cum-Facilitator approve the arrangement. It is not left to one person at the station.",
+        "The provision is a standing requirement at the mine, not something to be decided after an accident.",
+      ],
+      concept: "Rescue trained persons must be summonable at once",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "Which of these must be met before a person is selected for training in rescue work?",
+      options: [
+        "A medical practitioner certifies the person free from organic disease or weakness and fit for rescue work",
+        "The person holds a degree in mining engineering",
+        "The person holds a Sirdar's certificate of competency",
+        "The DGMS Inspector has written to recommend the person",
+      ],
+      answer: 0,
+      why: [
+        "The Rules require this medical certification, among other conditions such as sufficient underground experience and the superintendent's judgement of suitability for breathing apparatus work.",
+        "The Rules set no degree requirement.",
+        "The Rules set no Sirdar's certificate requirement.",
+        "The Rules set no requirement for a recommendation from the DGMS.",
+      ],
+      hint: "Think about fitness for wearing breathing apparatus.",
+      concept: "Rescue trainees must be certified fit",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Fitness is not a one-off. A qualified medical practitioner re-examines every rescue trained person at regular intervals. Anyone declared unfit ceases to be rescue trained from that date. Each station keeps a record of the practices and instruction each person undertakes.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "A rescue trained person is declared medically unfit at a re-examination. What follows?",
+      options: [
+        "The person ceases to be rescue trained from the date of the declaration",
+        "The person stays on the roll until the next refresher course",
+        "The person stays rescue trained but may not wear apparatus",
+        "The person ceases to be rescue trained at the end of the year",
+      ],
+      answer: 0,
+      why: [
+        "The Rules: the person ceases to be a rescue trained person with effect from the date declared unfit.",
+        "The rule ties the loss of status to the declaration, not to a refresher course.",
+        "The rule removes the status itself, not just permission to wear apparatus.",
+        "The rule makes it effective from the date of the declaration, not a later date.",
+      ],
+      hint: "Look at when the rule says the status ends.",
+      concept: "Medical unfitness ends rescue trained status at once",
+      src: ["osh-rules-2026"],
+    },
+  ],
+};

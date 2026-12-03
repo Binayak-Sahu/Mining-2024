@@ -1,4 +1,7 @@
 import type { FlowScreen } from "@/lib/types";
+import { MG_ACCIDENT_CAUSES } from "./flows/mg-accident-causes";
+import { MG_OCCUPATIONAL_HEALTH } from "./flows/mg-occupational-health";
+import { MG_RESCUE_APPARATUS } from "./flows/mg-rescue-apparatus";
 import { MG_DUST_CONTROL } from "./flows/mg-dust-control";
 
 /**
@@ -15,5 +18,8 @@ export interface MgmtFlow {
 }
 
 export const MGMT_FLOWS: Record<string, MgmtFlow> = {
+  "mg-accident-causes": MG_ACCIDENT_CAUSES,
   "mg-dust-control": MG_DUST_CONTROL,
+  "mg-occupational-health": MG_OCCUPATIONAL_HEALTH,
+  "mg-rescue-apparatus": MG_RESCUE_APPARATUS,
 };

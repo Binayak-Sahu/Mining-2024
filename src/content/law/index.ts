@@ -790,9 +790,24 @@ export const LAW_BOOK_META: Record<(typeof LAW_BOOK_ORDER)[number], LawBookMeta>
     "short": "Management",
     "chapters": [
       {
+        "ch": "IX",
+        "name": "Accidents and safety management",
+        "stops": [
+          "mg-accident-causes"
+        ]
+      },
+      {
+        "ch": "XII",
+        "name": "Rescue, emergency and first aid",
+        "stops": [
+          "mg-rescue-apparatus"
+        ]
+      },
+      {
         "ch": "XIII",
         "name": "Occupational health and environment of work",
         "stops": [
+          "mg-occupational-health",
           "mg-dust-control"
         ]
       }
