@@ -16,6 +16,9 @@ const PRIVATE = {
   "reddy-wang-1992": "https://stacks.cdc.gov/view/cdc/215224/cdc_215224_DS1.pdf",
   "cashdollar-1996": "https://stacks.cdc.gov/view/cdc/220562/cdc_220562_DS1.pdf",
   "sapko-2006": "https://stacks.cdc.gov/view/cdc/226673/cdc_226673_DS1.pdf",
+  "mark-karabin-2002": "https://stacks.cdc.gov/view/cdc/8729/cdc_8729_DS1.pdf",
+  "barczak-shield": "https://stacks.cdc.gov/view/cdc/220346/cdc_220346_DS1.pdf",
+  "usbm-caving-1984": "https://stacks.cdc.gov/view/cdc/206749/cdc_206749_DS1.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");
@@ -63,6 +66,34 @@ for (const [id, urls] of Object.entries(HTML)) {
   }
   try {
     const parts = urls.map((u) => strip(execFileSync("curl", ["-sSL", "-m", "60", u], { encoding: "utf8" })));
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+
+// NPTEL lecture transcripts (WebVTT): cue timings and numbers dropped, cue text joined; one text per id, lectures in order.
+const VTT_BASE = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/noc25_mm69/Lec-";
+const VTT = {
+  "nptel-ugmetal": [10, 39, 41, 42, 49, 52, 57, 58, 56],
+};
+for (const [id, lecs] of Object.entries(VTT)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_BASE}${n}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
     writeFileSync(txt, parts.join("\n"));
     console.log(`fetched ${id}`);
   } catch (e) {

@@ -428,3 +428,25 @@ Run `npm run audit:svg` after any diagram change.
 - **Tools:** the Pillar FoS calculator links to reg 111 in the Law Library. The "Reg 30" assistant-manager calculator stays out (G.S.R. 640(E) still not in `sources/`); the reg 121(2) barrier line waits for L1 in 17C (wording verified this run, see ROADMAP statute gate).
 - **Validator:** every drill item (value and label equal to the card strip, 4 distinct same-shape options from this book's strips and other stops, card not on the numbers-check list, screen cited with no numbers strip), slot share ≤ 40 % per book, and 20 seeded Legislation papers (25 questions, no repeated stop, wording and answer unchanged). `docs/law-check/<book>.md` gains a "Numbers drill" line.
 - **Unchanged:** `strata-progress-v1`, `strata-prefs`, `strata-law-v1` shape and version (the `drill` and `exams` fields were already there from 17B1a), sync schema 2, law backup file, `public/sw.js`, `build-sw.mjs`, basePath, sims, units, `statutes.ts`, generated law JSON, existing exam modes. No new dependencies.
+## Phase 16 run 4 — U6 theory stages u6-l1…u6-l4 (2026-12-03)
+- **Sourced flows (stage 0 of each lesson; stage order/count unchanged):**
+  - **u6-l1 Depillaring & goaf behaviour.** Sources: CMR 2017 Regs 112–115, 123–125; DGMS circulars (surface cracks); NIOSH/USBM ARMPS papers (Chase & Mark 1997, Mark & McCall 1997, Mark & Karabin 2002). Roles: Sirdar, Manager.
+  - **u6-l2 Longwall abutments & powered supports.** Sources: Barczak (NIOSH) shield guidelines; CMR 2017 Regs 113, 124–125; DGMS Technical Circular Feb 2020. Roles: Overman, Ventilation Officer.
+  - **u6-l3 Metalliferous stoping & dilution.** Source: NPTEL 123105006 lectures 10, 39, 41, 42, 49, 52, 57. Roles: Surveyor, Safety Officer.
+  - **u6-l4 Block caving & draw control.** Sources: USBM caving support report 1984 (Engineers International), USBM IC 8679, NPTEL lectures 56–58. Roles: Shotfirer, DGMS Inspector.
+- **Legacy text (rule 4.A):** each lesson's lines, hotspot bodies (x/y frozen), drawers, codex, crisis and rapid-fire copy were reconciled; each research file has a "Legacy text reconciled" section.
+  - Removed for want of a reachable source:
+    - u6-l1 codex formulas and the thick-seam drawer;
+    - the ELOS term and formula (u6-l3);
+    - the draw-ellipsoid geometry (u6-l4);
+    - air gap/air blast in block caving;
+    - "shut-off grade".
+  - Bonus-maths sim/predict/equation/numeric stages that rest on unsourced formulas are left unchanged and flagged for the owner: u6-l1 beam span and bulking, u6-l2 caving height and shield load, u6-l3 ELOS, u6-l4 ellipsoid.
+- **Sources and tooling:**
+  - `references.ts`: eight new refs (accessed 2026-12-03).
+  - `Reference.accessed` now accepts 2026-12-03.
+  - `verify-quotes.ts` maps `dgms-circulars` to `sources/`.
+  - `fetch-sources.mjs`: three new private CDC Stacks PDFs, plus a WebVTT section that builds `research/cache/private/nptel-ugmetal.txt` from NPTEL transcripts.
+  - Public-domain caches committed: `chase-mark-1997`, `mark-mccall-1997`, `usbm-ic8679`.
+- **Statute gate:** G19–G24 proposed (CMR 2017 Regs 112, 113, 115, 124, 125); nothing applied.
+- **Unchanged:** `statutes.ts`, u10, sims, hotspot x/y, stores, sync schema 2, `public/sw.js`, `build-sw.mjs`, basePath. No new dependencies.

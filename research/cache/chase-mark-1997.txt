@@ -1,0 +1,852 @@
+Source: https://stacks.cdc.gov/view/cdc/227517/cdc_227517_DS1.pdf (fetched 2026-12-03; NIOSH IC 9446 paper, US public domain)
+PILLAR DESIGN AND STRATEGIES FOR RETREAT MINING
+
+By Frank E. c h a s e ' and Christopher
+
+ark*
+
+ABSTRACT
+One of the keys to miner safety and an efficient recovery of the reserves is to design sufficiently sized production pillars that will prevent pillar squeezes, excessive
+pillar spalling, severe floor heave, roof falls, and pillar
+bumps. Currently, few mine operators design sections that
+will be retreat mined using empirical formulas or numerical models that estimate abutment pressures generated
+by adjacent mined-out workings. The U.S. Bureau of
+
+Mines is in the process of field testing and refining a "user
+friendly" computer program called Analysis of Retreat
+Mining Pillar Stability (AKMPS) to estimate abutment
+pressures developed during pillaring. Analyses of 68 pillar
+design case histories using the ARMPS program indicate
+that it can be successfully employed to predict pillar line
+stability during retreat mining operations.
+
+INTRODUCTION
+Use of remote-control miners, extended-cut waivers
+up to 12 m (40 ft), and mobile roof supports have enabled
+room-and-pillar retreat mining (also referred to as pillaring, robbing, and second mining) to be competitive with
+longwall mining. While longwall mining can claim an admirable safety record (12); the same cannot be said of
+retreat mining. During the period between 1989 and 1993,
+29% of the roof fall fatalities occurred on retreat mining
+sections. One of the most hazardous underground operations during retreat or any other type of mining is the
+removal of the push-out stump. Over a recent 10 year
+period, 10% of the fatalities resulting from roof or rib falls
+occurred during the removal of the push-out stump (11).
+
+Roof fall accidents are not the only problem associated
+with retreat mining. Each year, considerable amounts of
+coal are lost because of squeezes, heave, pillar line roof
+falls, and pi!lar bumps. Yet few empirical formulas or numerical models are available that can estimate abutment
+pressures that develop when gob areas are created during pillar extraction. As part of its goal to reduce injuries
+and fatalities. the U.S. Bureau of Mines (USBM) is field
+testing and refining a method called Analysis of Retreat
+Mining Pillar Stability (ARMPS) to aid in the design of
+pillar retreat sections. This payer presents the findings
+thus far.
+
+ARMPS METHOD
+The ARMPS formula is based on the Analysis of Longwall Pillar Stability (ALPS) method that is widely used for
+'~eolo~ist.
+%lining
+engineer.
+P i t t s h l r g h Research Center, U . S . Bureauof Mines, Pi t t s h r g h , PA.
+3 ~ t a ~mi ct m s i n pmtheses refer to itm i n tfie l i s t of r e f e w
+a t t h e end o f t h i s paper.
+
+longwall pillar design (8-9). The ALPS method was originally developed from measurements of abutment loads in
+five longwalls and later validated by back analysis of more
+than 100 longwall mining case histbries. To be useful for
+pillar retreat mining, the ALPS method had to be modified
+t h e different extraction geometries that are created
+during pillar extraction.
+
+fOT
+
+...
+
+The goal of the ARMPS method is to help ensure that
+the pillars developed for eventual extraction (production
+pillars) are of adequate size for all anticipated loading
+conditions. The most severe loadings usually develop on
+the extraction front (or pillar line), particularly whcre
+older gob areas from previously extracted panels are
+nearby. The ARMPS method determines a stability factor
+(SF) asS F = LBC/LT,
+where
+
+LBC
+
+(1)
+
+more representative of conditions than an SF calculated
+for individual pillars.
+The load-bearing capacity of thc A M Z is calculated as
+the sum of the load-bearing capacities of the pillars within
+it. The strength of an individual pillar (SP) is dctcrmined
+using the Bieniawski forinula (3):
+SP = S1 [0.63 t (0.36 w/h)],
+where
+
+LT
+
+= in situ coal strength
+= 6.2 MPa (900 psi)],
+
+w
+
+=
+
+h
+
+= pillar height.
+
+[assumed value
+
+= estimated load-bearing capacity of pil-
+
+lars within active mining zonc (AMZ)
+and
+
+S1
+
+(2)
+
+= estimated load applied to pillars within
+
+and
+
+pills wiclt11,
+
+AMZ.
+Longwall studies have indicat~ciihat 6.2 MPa (900 psi)
+is normally the appropriate value for S, for use in this
+formula (8),and this value was used in all the case history
+analyses discussed. Current indications are that both coal
+strength and floor strength may be more important during
+pillar retreat than they are in longwall operations.
+
+The A M Z is defined as being the width of the extraction
+front and three pillars deep (fig. 1).
+Studies of longwall gate entries have indicated that
+three rows of pillars typically behave as a single system
+and that an S F calculated for the system as a whole is
+
+I--
+
+GL
+
+-
+
+AMZ
+
+I
+
+KEY
+AMZ Active mining zone
+6
+Abutment angle
+EFW Extraction front width
+GL Mined-out area
+
+H
+LA
+LD
+
+-I
+
+Depth of cover
+Abutment load
+Development load
+
+Figure 1.-Schematic of active mining zone.
+
+The loading applied to the AMZ (fig. 1) is the sum of-
+
+* Development loading present before pillar retreat
+and
+Abutment loads created by load transfers from adjacent gobbed-out areas.
+The development load (LD) is estimated using the tributary area formulaLD = (H) (7) (AT),
+where
+
+H
+
+= depth of cover,
+
+7 = unit weight of overburden,
+
+and
+
+AT
+
+=
+
+total area of AMZ.
+
+Abutment loads (LA'S) are determined using either equation 4 or equation 5, depending on the length of the
+mined-out area (GL):
+When GL 2 2 (H tan B),
+LA = H~ (tan B) (712) (EFW),
+
+(4)
+
+and when GL < 2 (H tan B),
+
+]
+
+LA = [(H)(GL) - a2
+2
+8 tan B (7)
+
+where
+and
+
+B
+EFW
+
+(5)
+
+= abutment angle
+
+= extraction front width.
+
+The abutment angle value is dependent upon the caving
+conditions in the mined-out area. Three possible caving
+conditions have been found to occur. If good caving has
+developed in the gob areas and few stumps have been left,
+then the abutment angle is assumed to be the same as that
+used for longwall mining, or 21". At the other extreme, if
+few stumps have been left, but caving has not occurred in
+the gob, then B = 90". A third case arises when caving
+has not occurred and significant remnant pillars (fenders
+or stumps) have been left in the gob. In the later case, it
+is assumed that the remnant pillars have yielded and their
+strength is assumed to be 50% of that calculated from
+equation 2. Then B is adjusted so that the remnant pillars
+carry only the load they are capable of and the remainder
+is transferred.
+In its current form, the program can analyze four
+loading configurations, as illustrated in figure 2. The
+simplest-loading condition 1-is development loading only.
+Loading condition 2 occurs where a panel is being fully
+retreated and no other mined-out areas are nearby. The
+total applied load is the sum of the development loads
+and the front abutment load. Loading condition 3 occurs
+where the AMZ is surrounded on two sides by mined-out
+areas and the pillars are subjected to development, side
+abutment, and front abutment loads. When the pillar line
+is surrounded by gob on three sides (sometimes referred
+to as bottleneckgg), an additional kde-abutment load
+results and loading condition 4 is produced.
+Unfortunately, the irregular mining geometries that
+sometimes occur in practice can be difficult to categorize
+into one of these four loading conditions. Efforts are currently underway to expand the number of available loading
+configurations with numerical modeling.
+
+VERIFICATION OF ARMPS METHOD
+Design criteria have been established for the ARMPS
+method through back analysis of 68 case historics of pillar design from 10 different States. The case histories
+were obtained from mine visits and from the literature.
+Case histories cover an extensive range of geographic locations, roof rock cavability characteristics, extraction
+methods, and loading conditions. In addition, overburden
+thicknesses ranged from 53 to 591 m (175 to 1,938 ft),
+coalbed heights ranged from 0.9 to 3.4 m (2.8 to 11 ft),
+and pillar width-to-height ratios varied from 1.0 to 11.1.
+Each case history was categorized as being either successful or unsuccessful. Unsuccessful cases (table 1) were
+deemed as being such because one or more of the following unfavorable conditions occurred:
+1. Squeezes.
+2. Massive pillar failure and resultant airblast.
+
+3. Severe sloughage.
+4. Exccssivc heave.
+5. Numerous roof falls.
+6. Coal pillar bump.
+Case history loading conditions were categorized as
+being successful abutment loading, unsuccessful abutment
+loading, and unsuccessful development loading. Figure 3
+clearly suggests that many failures, but few successes, have
+resulted when designs with ARMPS SF'S of less than 0.75
+were employed. Between SF'S of 0.75 and 1.50, there
+seems to be a "middle ground," where both successful and
+unsuccessful cases arefound. Based on figure 3, failure
+is unlikely when an ARMPS S F of 1.5 is employed.
+Bieniawski also recommends an SF of 1.5 for short-term
+pillars subjected to development loads only (3).
+
+Loading condition 1
+
+Loading condition 2
+
+Loading condition 3
+
+Loading condition 4
+
+Figure 2.-Retreat
+
+mining loading configurations.
+
+Table 1.-4RMPS values for unsuccessful pillar design case histories
+Location
+
+Coalbed
+
+Source
+
+Blue Creek . . . . . . . Mine visit . . . . . . .
+. . do. . . . . . . . . . . . . . do. . . . . . . . . . .
+
+Alabama
+
+...
+
+Colorado
+
+. . . Cameo " B . . . . . . .
+
+Abel (1) . . . . . . . .
+
+.....
+
+Herrin No. 6 . . . . . .
+
+Chugh (6)
+
+Kentucky . . .
+
+Coalburg . . . . . . . .
+
+Unrug (16) . . . . . .
+
+Harlan . . . . . . . . . .
+
+Mine visit . . . . . . .
+
+Illinois
+
+......
+
+. . do. . . . . . . . . . . . . . do. . . . . . . . . . .
+Hazard No. 4 . . . . .
+
+. . do. . . . . . . . . . .
+
+. . do. . . . . . . . . . . . . . do. . . . . . . . . . .
+Wallins . . . . . . . . . .
+
+. . do. . . . . . . . . . .
+
+.......
+
+Artler (2) . . . . . . . .
+
+Pennsylvania
+
+. . do. . . . . . . . . . . .
+
+Mishra (10) . . . . . .
+
+Tennessee . .
+
+Beech Grove
+
+.....
+
+Mine visit . . . . . . .
+
+Ohio
+
+......
+
+Pittsburgh
+
+. . do. . . . . . . . . . . . . . do.. . . . . . . . . .
+Utah
+
+......
+
+Gilson
+
+. . . . . . . . . . . . do. . . . . . . . . . .
+
+. . do. . . . . . . . . . . . . . do.. . . . . . . . . .
+....
+
+Pocahontas No. 3 . .
+
+Campoli (4) . . . . .
+
+West Virginia
+
+Beckley . . . . . . . . .
+
+Mine visit . . . . . . .
+
+Virginia
+
+. . do. . . . . . . . . . . . . . do. . . . . . . . . . .
+Coalburg . . . . . . . .
+
+. . do. . . . . . . . . . .
+
+. . do. . . . . . . .
+
+. . do. . . . . . . . .
+
+. . do. . . . . . . . . . . . . . do. . . . . . . . . . .
+
+. . do. . . . . . . . . . .
+Dorothy . . .
+Lewiston
+
+........
+
+. . do. . . . . . .
+Tang (15) . . . . . . .
+
+. . do. . . . . . . . . . . . . . do. . . . . . . . . . .
+No. 2 Gas
+
+.......
+
+See footnotes at end of table.
+
+Mine visit . . . . . . .
+
+Loading
+condition1
+
+ARMPS stability factor
+
+Comments
+
+1.27
+1.11
+
+Pillar squeeze caused panel to be abandoned.
+Squeeze conditions caused 20 pillars 21 by
+21 m (70 by 70 ft) to be lost.
+Arblast generated by sudden collapse of 204
+b y 402-m (670 by 1,320 ft) of 3 b y 24 m (10by 80-ft) fenders.
+Roof falls, 56 cm (22 in) of floor heave, and
+severe sloughage.
+Inability to break roof caused excessive pillar
+spalling and heave.
+Coal pillar bump fatally injured roof bolter
+operator.
+Squeeze conditions caused 14 rows of pillars
+to be lost. Most of main entries were closed
+entirely.
+Extensive pillar line heave, sloughage, and roof
+falls caused 9 rows of pillar to be lost.
+Squeeze conditions caused 10 rows of pillar to
+be lost. Numerous roof falls and continuous
+miner was buried.
+Severe pillar line weighting. Scores of fenders
+were lost after pillar splits.
+Squeeze conditions caused numerous pillars to
+be lost.
+152 m (500 ft) of pillars were lost in 3 days.
+Large-scale squeeze 1,600 ft outby pillar line.
+Squeeze conditions essentially closed 671 m
+(2,200 ft) of main entries.
+Section and barrier pillar abandoned because
+of squeeze conditions.
+Section abandoned because of violent coal
+pillar bump.
+Excessive roof slaking and subsequent bump
+due to idle pillar line.
+Numerous coal pillar bumps. 274- by 396-m
+(Wby 1,300-ft) area of pillars was abandoned because of squeeze.
+Continuous miner was buried for 2 weeks.
+Crushed out cribs due to 0.9 to 1.2 m (3 to
+4 ft) of heave.
+Coal pillar bump during pillar split fractured
+roof bolter operator's leg.
+Squeeze that occurred in partially pillared
+workings caused 2 rows of 12- by 15-m (40by 50-ft) pillars with SF of 1.37 to be lost.
+Arblast generated by approximately 100 fenders collapsing blew out 26 cinder-block stoppings and fan-house weak wall. 1 miner was
+injured.
+10 rows of 12- by 12-m (40- by 40-ft) pillars
+were lost because of squeeze conditions.
+Dangerous pillar sloughage caused scores of
+pillar to be lost. Barrier pillar was also lost.
+Arblast generated by massive pillar failure
+blew out 38 stoppings.
+Massive pillar failure, pillar squeeze, and
+severe spalling.
+
+Do.
+After losing several rows of pillars because of
+squeeze conditions, section was abandoned
+for fear of losing bleeders.
+
+Table 1.-ARMPS values for unsuccessful pillar design case histories--Continued
+Location
+West Virginia
+(cont.) . . . .
+
+Coalbed
+
+Source
+
+Loading
+condition'
+
+ARMPS stability factor
+
+Pocahontas No. 4 . .
+. . do. . . . . . . . . . . .
+Sewell . . . . . . . . . .
+
+Campoli (4) . . . . .
+Mine visit . . . . . . .
+Peng (13) . . . . . . .
+
+3
+1
+3
+
+0.32
+1.03
+1.45
+
+........
+
+Mine visit . . . . . . .
+
+1
+
+.74
+
+. . d o. . . . . . . . . . . .
+
+. . d o. . . . . . . . . . .
+
+1
+
+.72
+
+. . d o. . . . . . . . . . . .
+
+. . d o. . . . . . . . . . .
+
+1
+
+1.29
+
+. . d o. . . . . . . . . . . .
+
+. . d o. . . . . . . . . . .
+
+2
+
+1.17
+
+..
+
+Tang (14) . . . . . . .
+
+1
+
+(‘7
+
+. . . . . . . . . . .do. . . . . . . . . . .
+
+1
+
+1.14
+
+Stockton
+
+NI
+
+........
+
+Lower Kittanning
+
+NI
+
+........
+
+Taggart
+
+-
+
+Comments
+
+Crushed pillars and floor heave.
+Airblast generated by failure of 117 pillars.
+Section abandoned because of concern that
+floor heave [0.6to 0.8 m (2 to 2.5 ft)] might
+prevent equipment retrieval.
+Airblast generated by 140 fenders collapsing
+blew out 32 stoppings and fan-house weak
+wall.
+Airblast generated by 90 fenders collapsing
+blew out 40 stoppings.
+Airblast generated by 72 fenders [6 by 12 m
+(20 by 40 ft)] and 50 pillars [9 by 9 m (30 by
+30 ft)] blew out 70 stoppings.
+Squeeze conditions caused 22 pillars [12 by
+14 m (40 by 45 ft)] to be lost.
+A massive failure of pillars occurred when pillars to left of chain pillar " A were split.
+Severe entry roof falls occurred.
+Massive pillar failure 15 crosscuts outby pillar
+line.
+
+-
+
+Do. Same as above.
+NI
+Not indicated.
+'~oadingcondition 1 = development loading; 2 = development and front abutment loading; 3 = development, front abutment, and
+side abutment loading; 4 = development, front abutment, and loading from two side abutments.
+2~butmentangle = 90".
+3~illarsmeasuring 4.6 by 12 m (15 by 40 ft) had an SF of 0.45.
+4 ~ i l l a rmeasuring
+s
+6 by 6 m (20 by 20 ft) had an SF of 1.32; pillars measuring 3.8 by 13.7 m (12.5 by 45 ft) had an SF of 1.08.
+
+Successful abutment
+Unsuccessful abutment
+
+0
+
+0.5
+
+1.0 1.5 2.0 2.5
+
+3.0 3.5 4.0 4.5
+
+ARMPS STABILITY FACTOR
+Figure 3.-ARMPS
+
+stability factors for case histories.
+
+5.0 5.5 6.0 6.5
+
+ADDITIONAL FACTORS INFLUENCING PILLAR LINE STABILITY
+Abutment loads are not the only factor that should be
+considered in pillar design for retreat mining. Pillar line
+conditions are also markedly affected by multiple-seam
+interactions, the rate of pillar line advancement, and roof
+rock cavability characteristics. In the case of multipleseam interactions, the best case scenario is to begin with
+the uppermost seam and to extract it as cleanly as possible. Any barrier, production, or remnants of production
+pillars (miners refer to these as stumps or sprags) left in
+the upper seam gob can transfer loads to pillars in the
+lower seam. However, this is dependent on the thickness
+and the geology of the interburden and the depth of cover
+(5, 7). The load transfer is more intense if the pillars
+and/or stumps left in the upper seam gob are underdesigned. In one mine visited in southern West Virginia
+that had extremely competent roof, the only unintentiocal
+fall that ever occurred on the pillar line or in the mine
+happened directly beneath a barrier pillar. Ic room-acdpillar retreat mining, the mains, barrier pillars, and panels
+that are to be retreated should be superimposed for optimum ground conditions.
+In virtually every mine visited, operators indicated that
+the rate of pillar line advancement played a crucial role in
+overall pillar line conditions. When the pillar line moved
+slowly or remained idle over the weekend or during a
+miner's vacation, normally stable pillars began to take
+weight, as evidenced by sloughage, heave, and even
+squeeze conditions. Mine operators also remarked that
+timely pillar line advancement was even more critical when
+the coalbed thickened because high ribs taking weight
+caused large rib rolls, which are dangerous to the mine
+operator and helper.
+The caving characteristics of the roof also affect pillar
+line stability. The Pittsburgh Seam has gained the reputation of having very weak roof where the Pittsburgh Sandstone Member is absent. During pillar retreat, the roof
+usually breaks directly inby the breaker posts, providing
+excellent pillar line conditions.
+The other extreme roof condition, fairly common in
+portions of southern West Virginia and areas of eastern
+Kentucky, occurs where massive sandstones or siltstones
+[I2 m (40 ft) and thicker] are directly above the coalbed.
+Such roof conditions have been associated with sudden,
+widespread pillar collapses that, in turn, can cause damaging airblasts (fig. 4). Evidence indicates that massive
+and competent roof rock units are able to bridge relatively
+wide spans, particularly when they are aided by the support provided by the regularly spaced remnants of production pillars. When the extraction area is still small, the
+remnant pillars are not subjected to the full overburden
+
+load because of the stiffness of the roof. A pressure arch
+is created, with most of the weight being carried by
+barriers surrounding the extracted area. Eventually, the
+bridging capability of the main roof can be exceeded,
+either by overextending the extraction area or by the
+weakening of the roof and/or remnant pillars over time.
+Once the pressure arch breaks down, the structural characteristics of the system are such that sudden, massive pillar failures can occur (17). For example, at one of the
+mines visited during this study, production pillars measuring 12 by 12 m (40 by 40 ft) were split down the middle,
+leaving 3- by 12-m (10- by 40-ft) fenders in the gob.
+Shortly after one panel was completed, an area measuring
+152 by 152 m (500 by 500 ft) and containing approximately
+100 fecders ccllapsed suddenly. The resulting airblast
+damaged the fan-house weak wall and 26 stoppings, and
+closed the mine for days. Fortunately, because of the
+location of the blast, only one miner was injured.
+Underground observations and analysis suggest that two
+alternative strategies may be successful in preventing airblasts under competent roof conditions. One approach is
+to limit the partial pillaring conducted in a panel with the
+intention of designing for long-term stability. This can be
+accomplished either by increasing the size of the remnant
+pillars or by periodically leaving rows of unsplit pillars as
+barriers between smaller areas of split pillars. The latter
+was successfully employed in a southern West Virginia
+mine that experienced two moderate-to-severe blasts. The
+second strategy is to go to full pillar extraction. By removing the support provided by the fenders, the bridging
+capacity of the roof should be substantially reduced. If the
+roof does not break during full pillar extraction, caving can
+be induced through explosives (16).
+In another mine visited, pillar splitting was responsible
+for three significant airblasts. Wanting to arrest the situation, the "Virginia three-cut method" was employed (fig. 5).
+The sequence in which the lifts are extracted are numbered as shown in figure 5. In the collapsed areas where
+12 x 12 m (40 x 40 ft) pillars were split, the extraction
+percentage was 78% as opposed to 74% using the 3 cut
+method. However, the 3 cut method leaves non-uniformly
+spaced stumps that have an irregular geometry in the gob.
+According to the mine operator, these stumps routinely
+yielded and crushed out. Since the 3 cut method has been
+used in this mine, no airblasts have been recorded,
+Finally, it appears that massive pillar collapses may be
+more likely where the floor and roof are strong. Where
+the floor is weak, the pillars should be more prone to
+punch, resulting in a pillar line squeeze.
+
+-
+
+-
+
+Figure 4.--Concrete stopping damaged by airblast.
+
+0
+
+Scale
+
+40ft
+
+Figure 5.-Virginia three-cut pillar extraction method. A, First pillar mined; B, second pillar mined. (Numbers
+indicate sequence in which lifts are extracted.)
+
+CONCLUSIONS
+
+1. Properly sized production pillars that are designed
+considering the front and/or side abutment pressures
+generated by gob creation can result in better miner safety
+and more efficient recovery of reserves.
+2. Case histories analyzed using the ARMPS method
+examined an extensive range of geographic locations,
+depths of cover, width-to-height ratios, roof rock cavability
+characteristics, floor conditions, and extraction methods
+that are representative of the population as a whole. It
+appears that production pillars with an ARMPS SF of 1.50
+or greater have a high probability of being extracted
+without a problem.
+3. Multiple-seam interactions can have detrimental
+effects on pillar line stability. The effect is dependent
+
+upon the sequence in which the seams are mined, the
+thickness and geology of the interburden, overburden, and
+the presence of production pillars or stumps left in the
+gob.
+4. Normally stable pillar line conditions often deteriorate if the pillar line moves slowly or remains idle for an
+extended amount of time. This deterioration can manifest
+itself in the form of excessive sloughage, heave, and
+squeezes.
+5. Airblasts or squeezes have occurred in mines that
+have competent and massive roof rock units that will not
+cave. If partial pillaring is to be conducted under competent roof that will not cave, the long-term stability of the
+gobbed-out
+area should be considered. This can be accomplished either by increasing the size of the production
+pillar remnants or by leaving rows of unsplit pillars as
+barriers between smaller areas of split pillars.
+
+1. Abel, J. F. Soft Rock Pillars. Int. J. Min. and Geol. Eng., v. 6,
+1988, pp. 241-245.
+2. Artler, L. R Pillar Design-Continuous Miner Butt Section and
+Longwall Development Sections. Paper in Proceedings, Fourth Conference on Ground Control in Mining. WV Univ., Morgantown, WV,
+1985, pp. 160-16s.
+3. Bieniawski, Z T. Strata Control in Mineral Engineering. Wiley,
+1987,212 pp.
+4. Campoli, A. A., C. A. Kertis, and C A. Goode. Coal Mine
+Bumps: Five Case Studies in the Eastern United States. BuMines
+IC 9149,1987, 34 pp.
+5. Chekan, G. J., and R J. Matetic. Loading Characteristics of Pillars in MultipleSeam Mining Operations. BuMines RI 9173, 1988,
+19 PP.
+6. Chugh, Y. P., K V. K Prasad, and R Missavage. A Case Study
+of Geotechnical Studies for an Improved Room-and-Pillar Retreat
+Mining System in Illinois. Paper in Proceedings of the 27th U.S. Symposium on Rock Mechanics. Univ. AL, Tuscaloosa, AL, 1986, pp. 390-397.
+7. Haycocks, C., B. L. Ehgartner, M. Kannis, and E. Topuz. Pillar
+Load Transfer Mechanisms in MultipleSeam Mining. Soc. Min. Eng.
+AIME preprint 82-69, 1982, 6 pp.
+8. Mark, C. Analysis of Longwall Pillar Stability (ALPS): An U p
+date. Paper in Proceedings of the Workshop on Coal Pillar Mechanics
+and Design, BuMints IC 9315,1992, pp. 238-249.
+9.
+Pillar Design Methods for Longwall Mining. BuMines IC
+9247,1990,53 pp.
+10. Mishra, G., and R L. Grayson. An Engineering Analysis of
+"Squeeze" Failure of Pillars in the Pittsburgh Coalbed. Paper in
+
+Proceedii~gs,Rrst Conference on Ground Control in Mining. WV
+Univ., Morgantown, WV, 1981, pp. 144-153.
+11. Montague, P. G. Pillar Recovery. Paper in Proceedings of
+the American Mining Congress (Chicago, IL). Am. Min. Congr.,
+Washington, DC, 1988, pp. 531-548.
+12. Pappas, D. M. Roof and Rib Fall Accident and Cost Statistics:
+An In-Depth Study. BuMines IC 9lS1, 1987, U)pp.
+13. Peng, S. S., and P. Tsang. Mechanism and Control of Floor
+Heave-Development of a Model for Floor Stability Analysis. Paper in
+Proceedings of the Ninth Annual Workshop, Generic Mineral Technology Center, Mine Systems Design and Ground Control (Lexington,
+ICY, Nw. 10-12,1991). VA Polytech. Inst. and State Univ., Blacksburg,
+VA, 1991, pp. 21-25.
+14. Tang, D. H., and S. S. Peng. Mine Pillar Stability Analysis Using
+FEM Methods-% Case Studies. Paper in Proceedings, Ninth International Conference on Ground Control in Mining. WV Univ., Morgantown, WV, 1990, pp. 88-98.
+15. Tang, D. H., S. S. Peng, and C T. Holland. Massive Pillar
+Failure-Two Case Studies. Paper in Proceedings, Conference on
+Ground Control in Mining. WV Univ., Morgantown, WV, 1985,
+pp. 117-126.
+16. Unrug, K F., J. Tussey, and R Moore. Pillar Extraction With
+Application of Mobile Roof Support Eastern Kentucky. Soc. Min. Eng.
+AIME preprint 91-101,1991,8 pp.
+17. Zipf, R K, Jr. Analysis of Stable and Unstable Pillar Failure
+Using a Local Mine Stiffness Method. Paper in Proceedings of the
+Workshop on Coal Pillar Mechanics and Design. BuMines IC 9315,
+1992, pp. 128-143.
+
+Information gathered during this investigation lends
+credence to the following conclusions:
+
+-.
+
+SPECIAL PUBLICATION 18-94
+
+IMPROVING SAFETY AT SMALL UNDERGROUND MINES
+Proceedings: Bureau of Mines Technology Transfer Seminar
+
+Compiled by Robert H. Peters
+
+United States Department of the Interior
+Bureau of Mines
+1994
+
+U.S. Department of the Interior
+Mission Statement
+As the Nation's principal con2ervation agency, the Department of
+the Interior has responsibility for most of our nationally-owned
+public lands and natural resources. This includes fostering
+sound use of our land and water resources; protecting our fish,
+wildlife, and biological diversity; preserving the environmental
+and cultural values of our national parks and historical places; and
+providing for the enjoyment of life through outdoor recreation.
+The Department assesses our energy and mineral resources and
+works to ensure that their development is in the best interests of
+all our people by encouraging stewardship and citizen participation in their care. The Department also has a major responsibility
+for American Indian reservation communities and for people who
+live in island territories under U.S. administration.
+
+Special Publication 18-94
+
+Improving Safety at Small Underground Mines
+Compiled by Robert H. Peters
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+Bruce Babbitt, Secretary
+BUREAU OF MINES
+
+

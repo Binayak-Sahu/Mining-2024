@@ -130,6 +130,616 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u6-l1": {
+    "mark-karabin-2002": [
+      {
+        "excerpt": "they must carry the entire weight",
+        "location": "Rock mechanics of coal pillar recovery"
+      },
+      {
+        "excerpt": "Man-made supports cannot carry the full weight of the overburden.",
+        "location": "Rock mechanics of coal pillar recovery"
+      },
+      {
+        "excerpt": "The ground will cave in, the only question is when.",
+        "location": "Rock mechanics of coal pillar recovery"
+      },
+      {
+        "excerpt": "allowing gob pressures to override them",
+        "location": "Pillar design (fenders)"
+      },
+      {
+        "excerpt": "like a chair with one leg removed",
+        "location": "Final stump or pushout"
+      },
+      {
+        "excerpt": "leaves a final stump sized to provide roof support",
+        "location": "Final stump or pushout"
+      },
+      {
+        "excerpt": "pillar recovery was about 3 times that of miners on",
+        "location": "Introduction (safety record)"
+      },
+      {
+        "excerpt": "They have limited load-bearing capacity.",
+        "location": "Mobile roof supports vs. timbers"
+      }
+    ],
+    "mark-mccall-1997": [
+      {
+        "excerpt": "removes the main support to the overburden and allows the ground to cave",
+        "location": "Introduction, IC 9446 p. 1"
+      },
+      {
+        "excerpt": "49% occurred during the mining of the final stump",
+        "location": "Introduction"
+      }
+    ],
+    "chase-mark-1997": [
+      {
+        "excerpt": "abutment pressures that develop when gob areas are created during pillar extraction",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "The abutment angle value is dependent upon the caving conditions",
+        "location": "ARMPS, abutment angle"
+      },
+      {
+        "excerpt": "development, side abutment, and front abutment loads",
+        "location": "ARMPS loading conditions"
+      },
+      {
+        "excerpt": "the roof usually breaks directly inby the breaker posts",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "timely pillar line advancement was even more critical",
+        "location": "Rate of advance"
+      },
+      {
+        "excerpt": "massive and competent roof rock units are able to bridge relatively wide spans",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "most of the weight being carried by barriers surrounding the extracted area",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "can cause damaging airblasts",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "damaged the fan-house weak wall and 26 stoppings",
+        "location": "Caving characteristics"
+      },
+      {
+        "excerpt": "caving can be induced through explosives",
+        "location": "Caving characteristics"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "wherefrom a pillar or part thereof",
+        "location": "Reg. 2(ze), Gazette p. 162"
+      },
+      {
+        "excerpt": "No extraction or reduction of pillars shall be commenced, conducted or",
+        "location": "Reg. 112(1), Gazette p. 220"
+      },
+      {
+        "excerpt": "the nature of the roof, and the rate and direction of dip",
+        "location": "Reg. 112(2), Gazette p. 220"
+      },
+      {
+        "excerpt": "extension of a collapse or subsidence of the goaf over pillars",
+        "location": "Reg. 112(3), Gazette p. 220"
+      },
+      {
+        "excerpt": "no splitting or reduction of pillars or heightening of galleries shall be effected",
+        "location": "Reg. 112(5), Gazette p. 221"
+      },
+      {
+        "excerpt": "leave as small an area of un-collapsed roof as possible",
+        "location": "Reg. 112(8), Gazette p. 221"
+      },
+      {
+        "excerpt": "bring down the goaf at regular intervals wherever possible",
+        "location": "Reg. 112(8), Gazette p. 221"
+      },
+      {
+        "excerpt": "quantity of sand or other material stowed in every district",
+        "location": "Reg. 112(9), Gazette p. 221"
+      },
+      {
+        "excerpt": "made as tight against the roof as practicable over its whole area",
+        "location": "Reg. 124(12), Gazette p. 225"
+      },
+      {
+        "excerpt": "No development or extraction of coal by a system other than bord and pillar",
+        "location": "Reg. 113(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "fourteen days' previous notice in writing",
+        "location": "Reg. 114(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "symptom of an impending collapse other than ordinarily caused by pillar extraction",
+        "location": "Reg. 115(3), Gazette p. 221"
+      },
+      {
+        "excerpt": "isolate, control or remedy any such collapse",
+        "location": "Reg. 115(2), Gazette p. 221"
+      },
+      {
+        "excerpt": "Strata Control and Monitoring Plan (SCAMP) based on scientific study",
+        "location": "Reg. 123(1), Gazette p. 224"
+      },
+      {
+        "excerpt": "measurement of strata behaviour",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "only four sides sawn sleepers shall be used for goaf edge supports",
+        "location": "Reg. 124(6), Gazette p. 225"
+      },
+      {
+        "excerpt": "props shall be erected at the corners of each cog",
+        "location": "Reg. 124(8), Gazette p. 225"
+      },
+      {
+        "excerpt": "withdrawal of a cog to precede withdrawal of its corner",
+        "location": "Reg. 125(2)(c), Gazette p. 226"
+      },
+      {
+        "excerpt": "pay particular attention to edges of the goaf",
+        "location": "Reg. 48(2)(b), Gazette p. 185"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "over the depillared panels and old workings for formation of cracks",
+        "location": "DGMS (Tech) circular 22-05-2024, item 9, compilation p. 28"
+      }
+    ]
+  },
+  "u6-l2": {
+    "barczak-shield": [
+      {
+        "excerpt": "the solid coal in front of the face",
+        "location": "Introduction (strata behaviour)"
+      },
+      {
+        "excerpt": "cave after the supports are advanced",
+        "location": "Introduction (strata behaviour)"
+      },
+      {
+        "excerpt": "produces convergence and lateral movements of the mine roof and floor",
+        "location": "Introduction (strata behaviour)"
+      },
+      {
+        "excerpt": "the shield has no influence on main roof convergence",
+        "location": "Support and strata interaction, main roof deformation"
+      },
+      {
+        "excerpt": "the setting pressure should be minimized to prevent excessive yielding",
+        "location": "Main roof deformation"
+      },
+      {
+        "excerpt": "should be considered in the yield capacity requirement for shields",
+        "location": "Periodic weighting"
+      },
+      {
+        "excerpt": "The front abutment pressure creates vertical fractures in the immediate roof",
+        "location": "Face-to-waste movement of the immediate roof"
+      },
+      {
+        "excerpt": "can have a big influence on the stability of the roof beam",
+        "location": "Face-to-waste movement"
+      },
+      {
+        "excerpt": "critical to the prevention of cavity formation",
+        "location": "Face-to-waste movement"
+      },
+      {
+        "excerpt": "increasing the frictional restraint between layers",
+        "location": "Deflection of the immediate roof beam"
+      },
+      {
+        "excerpt": "not supported by the coal face or caved gob material",
+        "location": "Shield design requirements, item 1"
+      },
+      {
+        "excerpt": "based on assessing the maximum caving height",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "caving height of four to six times the mining height",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "Caving heights of up to 12 times the mining height",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "the entire weight of the rock mass in the caving zone",
+        "location": "Detached block models"
+      },
+      {
+        "excerpt": "maintain a set-to-yield r3tio in the 0.6 to 0.8 range",
+        "location": "Setting forces (OCR \"r3tio\")"
+      },
+      {
+        "excerpt": "push the canopy toward the coal face",
+        "location": "Two-leg vs four-leg, item 1"
+      },
+      {
+        "excerpt": "may act towards the gob",
+        "location": "Two-leg vs four-leg, item 1"
+      },
+      {
+        "excerpt": "arrests slippage along fracture planes",
+        "location": "Two-leg vs four-leg, item 1"
+      },
+      {
+        "excerpt": "loss of roof contact at the canopy tip",
+        "location": "Two-leg vs four-leg, item 3"
+      },
+      {
+        "excerpt": "higher contact pressure on the canopy and base",
+        "location": "Two-leg vs four-leg, item 4"
+      },
+      {
+        "excerpt": "the support will have no load carrying capability",
+        "location": "Hydraulic cylinder leakage"
+      },
+      {
+        "excerpt": "the bottom stage is consistently fully extended",
+        "location": "Hydraulic cylinder leakage"
+      },
+      {
+        "excerpt": "large difference in the bottom and top stage extensions",
+        "location": "Hydraulic cylinder leakage"
+      },
+      {
+        "excerpt": "maintains a constant tip-to-face",
+        "location": "Trends in shield design"
+      },
+      {
+        "excerpt": "automated shearer-initiated support advance",
+        "location": "Electro-hydraulic control"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "in the case of longwall workings, coal has been extracted",
+        "location": "Reg. 2(ze), Gazette p. 162"
+      },
+      {
+        "excerpt": "No development or extraction of coal by a system other than bord and pillar",
+        "location": "Reg. 113(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "until the newly exposed roof and sides in the vicinity thereof have been examined",
+        "location": "Reg. 124(15), Gazette p. 225"
+      },
+      {
+        "excerpt": "advanced as soon as practicable after a web",
+        "location": "Reg. 124(18), Gazette p. 226"
+      },
+      {
+        "excerpt": "shall be set securely and checked from time to time",
+        "location": "Reg. 124(19), Gazette p. 226"
+      },
+      {
+        "excerpt": "the same shall be attended to as soon as possible",
+        "location": "Reg. 124(20), Gazette p. 226"
+      },
+      {
+        "excerpt": "conventional supports in sufficient number shall be used",
+        "location": "Reg. 124(21), Gazette p. 226"
+      },
+      {
+        "excerpt": "a plan for the installation of powered supports and a plan for their withdrawal",
+        "location": "Reg. 125(3)–(4), Gazette p. 226"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "particularly by the Longwall caving",
+        "location": "Technical Circular, Feb 2020, para 1.0, compilation p. 92"
+      },
+      {
+        "excerpt": "very high air velocities at Longwall face",
+        "location": "Technical Circular, Feb 2020, para 3.2, compilation p. 93"
+      },
+      {
+        "excerpt": "pre-drainage of the coal seam to safe limits before mining the coal",
+        "location": "para 3.2"
+      }
+    ]
+  },
+  "u6-l3": {
+    "nptel-ugmetal": [
+      {
+        "excerpt": "waste material not separated from the ore in the stages of mining",
+        "location": "file 10 (Dilution), definition"
+      },
+      {
+        "excerpt": "divided by tonnage ore milled plus tonnage waste milled",
+        "location": "file 10, definition"
+      },
+      {
+        "excerpt": "than the cutoff grade within stope limits",
+        "location": "file 10, keywords"
+      },
+      {
+        "excerpt": "coming from beyond the planned stope limits",
+        "location": "file 10, keywords"
+      },
+      {
+        "excerpt": "that grade is called mill head grade",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "These are the pockets of waste, which we are unable to separate.",
+        "location": "file 10, internal and external dilution"
+      },
+      {
+        "excerpt": "the waste outside the ore body and that is mined within the block",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "you caused it, it does not automatically come",
+        "location": "file 10, primary and secondary dilution"
+      },
+      {
+        "excerpt": "drilling, and blasting control these things are extremely important",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "the methods with greater selectivity exhibit lower dilution",
+        "location": "file 10, major factors"
+      },
+      {
+        "excerpt": "more competent rock will be less susceptible",
+        "location": "file 10, major factors"
+      },
+      {
+        "excerpt": "you can separate the waste from the ore and do not hoist it",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "we can expect from 5 percent to 15 percent",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "the likelihood of wall slabbing and release of wedges",
+        "location": "file 10, additional factors"
+      },
+      {
+        "excerpt": "increasing risk of wall failure and unplanned dilution",
+        "location": "file 10, stope span"
+      },
+      {
+        "excerpt": "spread over the entire tonnage that we have mined",
+        "location": "file 10, worked example"
+      },
+      {
+        "excerpt": "classified on naturally supported method",
+        "location": "file 39, classification"
+      },
+      {
+        "excerpt": "subsequently filled by the waste materials or sands",
+        "location": "file 39, classification"
+      },
+      {
+        "excerpt": "fall down into the stope itself",
+        "location": "file 39, classification"
+      },
+      {
+        "excerpt": "broken ore act as the platform",
+        "location": "file 39, conditions"
+      },
+      {
+        "excerpt": "starts falling into the ore, broken ore that will degrade the ore grade",
+        "location": "file 39, conditions"
+      },
+      {
+        "excerpt": "around 20 to 30 percent blasted ore is excavated",
+        "location": "file 41 (shrinkage II), recap"
+      },
+      {
+        "excerpt": "this is a floor working floor",
+        "location": "file 42 (cut and fill), method"
+      },
+      {
+        "excerpt": "the host rock is supposed to be more strong even compared to the ore",
+        "location": "file 49, conditions"
+      },
+      {
+        "excerpt": "waste and ore cannot be shorted",
+        "location": "file 49, drilling (transcript \"shorted\" = sorted)"
+      },
+      {
+        "excerpt": "you can stitch the hang wall",
+        "location": "file 49, support"
+      },
+      {
+        "excerpt": "it can go up to 90 percent recovery",
+        "location": "file 49, backfill"
+      },
+      {
+        "excerpt": "adopted for a stand-up time less than a weak",
+        "location": "file 52 (transcript \"weak\" = week)"
+      },
+      {
+        "excerpt": "providing the selective mining facility",
+        "location": "file 52"
+      },
+      {
+        "excerpt": "What are the advantages? Mining cost is low",
+        "location": "file 57 (Block caving I), advantages; file 58 transcript section: \"without drilling and blasting except that undercut\""
+      }
+    ]
+  },
+  "u6-l4": {
+    "usbm-caving-1984": [
+      {
+        "excerpt": "a large area of ore is undercut so that it caves",
+        "location": "§3.1 Basic Description"
+      },
+      {
+        "excerpt": "must be weak enough to cave yet strong enough to be supported",
+        "location": "§3.1"
+      },
+      {
+        "excerpt": "An undercut horizon where caving is initiated",
+        "location": "§3.1, components 1–4"
+      },
+      {
+        "excerpt": "must be closely spaced, so that a high density of production workings",
+        "location": "§3.1, characteristics 1–2"
+      },
+      {
+        "excerpt": "draw is evenly distributed over the entire area",
+        "location": "§3.1 (after Tobie & Julin)"
+      },
+      {
+        "excerpt": "easy to overdraw from more freely-running drawpoints",
+        "location": "§3 slusher drawing scheme"
+      },
+      {
+        "excerpt": "draw control and flexibility, high production",
+        "location": "§3 LHD drawing scheme"
+      },
+      {
+        "excerpt": "abutment stresses pose the greatest potential for drift damage",
+        "location": "§4.2.1 Distance to Cave Line"
+      },
+      {
+        "excerpt": "wedged in place in the drawpoint without breaking up",
+        "location": "§8.2 Secondary Blasting"
+      },
+      {
+        "excerpt": "the hazard of climbing into the drawpoint to set charges",
+        "location": "§8.2"
+      },
+      {
+        "excerpt": "spacing of weak fractures and secondarily to the crushing strength",
+        "location": "§8.2"
+      },
+      {
+        "excerpt": "soft, wet, decomposed rock",
+        "location": "§8.2"
+      },
+      {
+        "excerpt": "determine the likelihood for good draw control",
+        "location": "§8.3 Draw Control"
+      },
+      {
+        "excerpt": "the coarser the fragmentation, the wider the drawpoint spacing",
+        "location": "§8.4 Drawpoint Spacing"
+      },
+      {
+        "excerpt": "presumably due to high clay content",
+        "location": "§5 mine case notes"
+      }
+    ],
+    "nptel-ugmetal": [
+      {
+        "excerpt": "it falls on its own and we collect",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "destroys its ability to support the overlaying",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "thickness greater than 30 meter",
+        "location": "Lecture 57, applicability"
+      },
+      {
+        "excerpt": "not sticky if wet",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "you cannot do block caving under a city",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "big boulders are not manageable, they gets in blocked",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "crossing 90 percent",
+        "location": "Lecture 57, advantages"
+      },
+      {
+        "excerpt": "The dilution may be as high as 10 to 25 percent.",
+        "location": "Lecture 57, disadvantages"
+      },
+      {
+        "excerpt": "then the draw control is critical",
+        "location": "Lecture 57, disadvantages"
+      },
+      {
+        "excerpt": "Careful supervision of ore drawing",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "adequate pumping capacity for dewatering",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "automated LHD also man less",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "Cast concrete and steel beneath the cave",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "it falls step by step and affects large areas of the surface",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "accident rate is fairly low",
+        "location": "Lecture 57, advantages"
+      },
+      {
+        "excerpt": "once the draw continues, the failure in the cave back continues to propagate",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "The hydraulic radius is a ratio of the area over the parameter",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "minimum span is a critical dimension in promoting caving",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "caving gives us the production",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "probes nowadays, that can measure where the waste has reached",
+        "location": "Lecture 56 (sublevel caving)"
+      },
+      {
+        "excerpt": "sudden in rush of mud",
+        "location": "Lecture 56 (sublevel caving), safety"
+      },
+      {
+        "excerpt": "acquire land and we have to provide fencing",
+        "location": "Lecture 56"
+      }
+    ]
+  },
   "u7-l1": {
     "niosh-ic9486-ch1": [
       {

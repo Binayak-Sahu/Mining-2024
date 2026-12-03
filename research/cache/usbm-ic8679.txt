@@ -1,0 +1,3238 @@
+Source: https://stacks.cdc.gov/view/cdc/206211/cdc_206211_DS1.pdf (fetched 2026-12-03; USBM IC 8679, US public domain)
+BuMines Ie 8679
+
+Information Circular 8679
+
+Ground Support Systems
+in Block-Cave Mining, A Survey
+By P. C. McWilliams and A. E. Gooch
+Spokane Mining Research Center, Spokane, Wash.
+
+•'
+
+,"TO" .Ii
+
+B
+q,'f:.
+
+1J;
+
+Q "
+
+~
+
+-
+
+....
+
+~
+
+,' !!
+
+~ .
+
+.
+
+-;:.,
+
+-
+
+,ii!!!
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+Rogers C . B. Morton, Secretary
+Jack W. Carlson, Assistant Secretary-Energy and Minerals
+BUREAU OF MINES
+
+Thomas V. Falkie. Director
+
+,0.,
+
+As the Nation's principal conservation agency , the Department of the Interior
+has re s ponsibility for most of our nationally owned public lands and natural
+res ources . This includes fostering the wisest use of our land and water resources, protecting our fish and wildlife, preserving t he environmental and
+cultural values of our national parks and historical places , and providing for
+the enjoyment of life through outdoor recreation. The Dep:utment assesses
+our energy and mineral resources and works to assure that their development is
+in the best interests of all our people. The Department also has a major responsibility for American Indian reservation communities and for people who
+live in Island Territories under U.S. administration.
+
+This publication has been cataloged as follows:
+
+Mc Willi ams, Paul C
+Ground s upport systems in block~ave mlnmg, a survey,
+by P . C. McWilliams and A. Eo Gooch . [Washington] U.S.
+Bureau of Mines [1975]
+46 p.
+
+illus., tables .
+
+(U.S. Bure au of Mines .
+
+Information cir-
+
+cui., 8679)
+Includes bibliography.
+1. Mining engineering. I. Gooch, Aldon E., jt. a uth. II. U.S.
+Bureau of Mines. III. Title. IV. Title: Bl oc k-cave mining.
+(Ser ie s)
+
+TN23 .U71
+
+no. 8679
+
+622.06173
+
+U.S. Dept. of the Int. Library
+
+For sale by the Superintendent of Documents, U.R Government Printing Office
+Washington , D.C. 20402
+Catalog No. 128.27:8679
+Stock No. 024-004-01761-9
+
+CONTENTS
+Abstr8.ct. . . . . . ... . . ... ... .. . . . .. . . . . ...... . . .. . ... ... .. .. ... . . . .....•....
+
+1
+
+Illtrod.uction. . .. . . . .. .. . .. .. . .. . . . . . . .. ... .. . . .. .. .. .. . .. .. .. ....... . . ...
+
+1
+
+Aekn",,·ledgments. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • . . . . . . . . . . . . . . . . . . . . . . . . . .
+Background. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • . . . . . . . . . . . . . . . . .
+(.enera l discussion............................... .. . .. ...... . . . . . .•.
+Applicability.............................. ........• . ..... . . ....... .
+Some h is tory of block caving............. . .. . .. ... ..................
+Potent ia 1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fi.e ld survey of block-cave mines... .. ............ . . . . .. ... .. .. . .. . . . . . ...
+Genera l discussion.. . ... . ... .. ...... .... ... . ...... .. .. . ..... .. ......
+~:ine 1 . ... . . . . .. .... ... . ...... .. . ....... .. ..... . .. .. ... . ............
+~ :ine 2..... . . ... . .... . .......... .. . . ........................... .. . ..
+M:ine 3 . .............................................................
+M:ine 4..... . ... . .. ........ .. .... ... ........ . . . . . . . . . . . . . . . . . . . . . . . • .
+De:tailed s tudy--mine 3................... .... .. . .. .......... ...... . ......
+Geology. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .•
+General description.................................................
+Ground support sys terns. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Gene ra 1. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Fresent support system............ . . .. ... . ............. ... . ...... . ..
+Supp ort innovations......................... .. ................. . . . ..
+Typical. crosscut support installation...............................
+Support prob 1em. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Repa i r. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. .
+Compa r a tive cost an a lysis. ... . .......... .... . .. ... .. ............... .
+Research recommendat ions. ..... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . ..
+Re:ference s . . . . . . . . . . . . . . . . . . . . . . • . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Bibliography ... . . . ........ .. .. ...... .. ..... . . . ............. . .............
+Appendix A.- -S afety regulations affec t ing block-cave operaticns..........
+Appendix B. --Block-cave mine injuries.... .. .. .. ... .. .... . ... . .......... . .
+
+2
+2
+2
+3
+3
+5
+5
+5
+8
+9
+10
+11
+12
+12
+13
+14
+14
+15
+17
+20
+23
+23
+29
+31
+33
+35
+36
+37
+
+ILLUSTRATIONS
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+11.
+12.
+13.
+
+Stratigraphic column of Precambri an Negaunee iron and related
+formations..... . ........................ . ...... . ................. .
+Typical crosscut set.............. ................................ .•.
+Typical top-timber and transfer se t..... .. ........... .. .. .. .........
+T:ipica 1 s lusher set.... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Tf pica1 inser t...... . .... ....... . .. . ....... . ............ . ...........
+Typica 1 knee brace. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . • . • . . . . . . . . .
+T:i pica 1 s ill plate.............. .. .............. ......... ... ... .....
+Present predominant development l ayout ..............................
+Crosscut sets showing distortion of sets and "basket " effec t of
+back spiling. ....... .. .. . .. .... . . ..... . ............................
+C:cosscut sets with yielding 'of sets apparent. .. . .. . ......... . .......
+T:rpica1 development prior to reorienta tion of slushe :c drifts .. . .. '"
+C :~ oss sec tion of typical crosscut:.... ... . . . .............. . ......... .
+F:lfty-e ight-pound wide-flange s t e:e 1 set in position prior to final
+assembly of post a nd cap......... ..... . ...........................
+
+.
+
+Ie;
+
+13
+15
+15
+16
+16
+16
+17
+17
+18
+18
+19
+20
+22
+
+ii
+
+ILLUSTRATIONS--Continued
+Page
+14.
+15.
+16.
+17.
+18 .
+19.
+20.
+21.
+22.
+23.
+24.
+25.
+
+Right-hand corner of set shown in figure 13: .. ..• ..... . .•.•...•.•. .
+COIIU1lon distortion of sets................................. . .... .. ..
+Twisting flanges................................. ..................
+Bending of caps due to back pressure . . ..• • ......•......... •... . . . . •
+Bending up of cap due to side pressure....... .. . . ................. .
+Local deformation at ends of knee braces •.. . ................•. .. .••
+"General" distortion of sets, hau1ageway. ... ........... . .... . ......
+Crosscut showing side pressure.................... .. .. .. ..... ......
+Slusher drift in late failure stage ••.....•...•.•.......•.•. . ....••
+Reopening an existing crosscut--right side view•.••.•.•.•. • ....•.•.
+Left rib of crosscut shown in figur e 23...................... .... ..
+Knee braces notched to permit train passage ............ . ..........•
+
+22
+24
+24
+25
+25
+26
+26
+27
+27
+28
+28
+29
+
+TABLES
+1.
+
+2.
+3.
+4.
+5.
+6.
+
+7.
+B-1.
+B- 2.
+B-3.
+B-4.
+B-5.
+B-6.
+B-7.
+B-8.
+B-9.
+
+Underc'u t leve 1 support •..•.•..•...•....•.• •. ..•.•.•..••.•......•.•.
+Fingers and draw points suppor t •.....•.......•......•..... . ...... .•
+Slusher and grizzly level s upport .•..•....•..•.... . ...•.•. . . ......•
+Ore pass and transfer r a ise support .• . ...............• ... .........•
+Crosscut support •...•.........•...•.... •. .•.••........• . .•.• .• .••••
+Main haulage support •.. . •....•.. • .•...•..•.. .... ... • ••.. .••.•.. ..••
+Task breakdown, crosscut advance •.............•.... •..• ...... .. ..••
+Mine 1: 1971 acc ident summary ............ ............. .......... ..
+Mine 1: 1972 acc ident s\Jlll!llary .. .. .......... ....... .......... .... ..
+Mine 2: 1971 acc ident summary • • .•.......•...............•..... •• ••
+Mine 2 : 1972 accident summary •....•... . . .. . .. •..•.....• . .• ..•. ... .
+Mine 3: 1971 accident summary .......... .. .............. ......... ..
+Mine 3: 1972 acc ident summary ........................... .... ..... .
+Distribution of underground injuries in three mines, 1971 •...•.•• . .
+Distribution of underground injuries in three mines, 1972 .• ••... ...
+Summary of total injuries, 1971 and 1972, by injury t y pe ••. ...• ••••
+
+6
+6
+7
+
+7
+7
+8
+21
+39
+39
+40 .
+40
+41
+41
+43
+43
+46
+
+/.
+GROUND SUPPORT SYSTEMS IN BLOCK·CAVE MINING, A SURVEY
+by
+P. C. McWilliams l and A. E. Gooch 2
+
+ABSTRACT
+The Bureau of Mines investigated ground support probl"ms in four major
+bloc k-cave mines to assess the current "state-of-the-art" Bnd to gelineate
+
+a. rea s for fut u re research. The most significant problem iH the inability of
+pre s ent support systems to hold moving ground. Further, aE: mining progresses
+t.o greater de p th, this problem becomes more serious. Providing adequate
+t.emp orar y supp ort capable of withstanding primary and secondary blasting is
+the next most significant problem. A detailed analysis of the effect of
+min:lng method s on support problems is also recommended for future resea r ch.
+INTRODUCTION
+Currently , productive block-cave mining in the United States is confined
+to s ix or s even mines. These mines produce a significant amount of ore--one
+bloek-c c.ve mine is the largest underground ore-producing miue in this country.
+Further , many mining engineers predict that block caving wi.ll be more prevalent in the future as ore is mined.
+The study was primarily concerned with ground support problems, a primary
+misHion of the Bureau of Mines Spokane :Mining Research Center. Four mines
+werE! surveyed ; the one with the most acute ground control problems was studied
+in detai 1. This mine is a Iso much deeper than any of the other mines; the
+complexi ty of supporting was compounded as the mine incurred more and more
+overburden. Looking ahead, it is reasonable to hypothesize similar problems
+for other deep caving operations.
+The objective of this study was to recommend research directions in
+ground support for block-caving mining. These recommendations are detailed
+in the concluding section of this report. The primary rec=endation--to
+install a sand-ba ckfill continuous-yielding support medium in moving ground-has been particularized to mine 3, the deep mine with ground control problems.
+Pre s ent support is a nalyze d, and a cost a na lysis for ins t a lling a continuousyielding support in a crosscut is included. This a nalysis indicates that such
+l :'lathematical sta tistician.
+engi ne er.
+
+2 :~ining
+
+2
+
+a system would be financially feasible if the continuous-support medium could
+be virtually maintenance free.
+Although a steel liner is presented here as the "support mechanism, other
+possibilities are also worthy of study--aluminum and concrete come to mind.
+The selection of support media is influenced by the local availability of
+natural resources.
+
+The very nature of block caving--requiring the ground to move freely in
+the cave area while it remains intact in the work areas--presents a
+complex engineering problem. Currently, every support imaginab1e--steel,
+concrete, wood, and yielding steel supports--has been tried, to varying
+degrees of success. The industry is now turning to shotcrete in attempts to
+increase the overall efficiency of the support installation system . Unfortunately,
+secondary blasting creates problems with all current supports.
+As part of this study, accident statistics--both fatal and nonfatal-were analyzed; the results are contained in appendix B. Not surprisingly,
+ground-support-related accidents make a major contribution to the total
+accident picture, accounting for 24 percent of the 1971-72 nonfatal accidents.
+It is apparent that a new support system in block-cave mining would be of
+great benefit. Hopefully, the " information reported here will aid in activating the necessary research.
+ACKNCMLEDGMENTS
+The authors wish to thank Webster Anderson of the Spokane Mining Research
+Center who provided technical assistance during the initial phases of this
+project. Also, the four mining companies were most generous in offering
+their assistance to the Bureau of Mines.
+BACKGROUND
+General Discussion
+Block caving is a mining method which utilizes gravitational forces to
+progressively stress and eventually fragment the ore body so that it may be
+drawn or mucked and removed <2, 14).3 Extensive development consists of
+haulageways, which, depending on the structure of the deposit, mayor may
+not be in the ore body; a network of transfer raises and grizzly or slusher
+drifts; a system of draw holes; and finally undercutting of the ore body
+itself to initiate caving. The term "block caving" originally referred to
+caving of isolated blocks, but in current usage of the term, all forms of
+mass, panel, and block caving are discussed under the general heading of
+block caving.
+
+3Underlined numbers in parentheses refer to items in the list of references
+preceding the appendixes.
+
+3
+Block caving is initiated from a single undercut lev"l, in contrast to
+sublev" l c aving in which caving actions is controlled by :retreat drilling and
+blasting along a series of relatively closely spaced inte 'rmediate drifts or
+"suble..'els" within the or.,. body Q). Caving action in sub level caving is
+genera lly induced by blasting, although in some older min',s, caving action
+was induced by simply removing sublev"l drift support.
+I:~ fact, many mines use a combination of mining methods to achieve the
+desired results--for example, shrinkage stapes (2.) are sometimes used to
+establish the boundaries of a block-cave area. For deep massive ore bodies,
+caving is achieved by dividing the or" body into several vertical levels or
+"lifts." Thus when a lower lift is worked, ore and other matter from the
+upper levels is also drawn. In mines with a relatively s h allow dipping are
+body, development usually follows the footwall.
+
+~.cability
+
+B lock caving is a low-cost-per-ton mining method particularly suited to
+massiv" low-grade ore bodies with suitable fracturing characteristics. Some
+desirable deposit characteristics are ore structure conta:lning joints, planes
+or riv'llets which reduce mass strength, thus rendering th" ore amenable to
+caving and crushing action; competent footwall rock for p" rmanent development
+openings such as haulageways or conveyor systems; and capping resistant to
+crushing to avoid excessive dilution. Thorough study of deposit characteristics a:~d careful engineering planning prior to commitment are essential to a
+succes 'ful operation, for extensive d"velopment is requir" d prior to
+production.
+Some History of Block Caving
+Th e following discussion is a bri.ef historical sketc:, of some highlights
+in b lo·:k caving mining in the United States.
+Block caving is reported to have started at the Pewa'bic iron mine in the
+Range, Michigan, in 1895 (2.) . Briefly, the mining process was as
+follow:;: Blocks were cut nearly free on the ends, with open stopes; then
+they w,'re undercut at the haulage lev"l, leaving random pillars sufficient
+for sa:Eety . Finally the pillars were blasted, and the block was allowed to
+settle for several months. When the ore was considered suffiCiently crushed,
+the block was reentered, and spiling and timber supports '",ere used to deve lop
+a syst"m of extraction drifts. Ore was mucked until wast" appeared, the
+ti'mber was blasted, and mucking was rE,sumed, retreating b .ock to two central
+extraction drifts.
+Menomi'.~ee
+
+The firs tins tance of caving into chutes in order to draw are as it
+caved, rather than reopening caved arE,as, is noted at the Mowry copper mine,
+Arizona, in 1907 (2.). To develop the block in this system, a square-set stope,
+two se t s high, was opened under the entire block. The up:per floor was lagged
+to form a series of pockets into which are caved; the are was then drawn
+through chutegates in the sill se ts.
+
+4
+
+Subsequent caving mines generally left a pillar of some form between the
+main haulage level and the undercut level. The first example of this method
+was the Tobin iron mine, Menominee Range, Michigan, in 1911 (9). More modern
+operations generally have a grizzly level between the main ha~lage level and
+the undercut level, providing both access to the block and draw control above
+the haulage level. Further, relatively closely spaced finger raises with
+chutes connect grizzly levels with the caving block; a network of branch
+raises provides ore passage to the haulage level below. This is current
+practice in all gravity draw systems. One of several early southwest caving
+mines was the Boston mine, Utah Copper Co., Bingham, Utah, where the techniques
+employed preceded block or' mass caving practices ~). In this system, after
+haulage and raise development, the ore body was mined with a succession of
+adjacent shrinkage stopes partitioned by pillars. When the stopes were mined
+to capping, the pillars were undercut and caved along with the drawing of the
+shrink-stope ore.
+Early practice at the Ray copper mine, Ariiona, about 1915 (~), was
+similar to the earlier Boston mine method. Evolution of this method to a
+block-caving method occurred at the Ray mine, which thus became the first
+mine in the Southwest to use caving on a large scale (2).
+Contemporary with the caving at the Ray mine, other southwest copper
+operations evolved caving methods, notably the Miami, Inspiration, and Ruth
+mines. The Inspiration mine was developed as a caving mine; however, at the
+Ruth and Miami mines, caving methods evolved from the prior method of shrinkage
+stoping and undercutting (thus caving) the remaining pillars.
+An interesting sidelight is the successful caving of a limestone deposit
+at the Crestmore limestone mine, California, in 1927-30 (!l). Mine development was basically the same as that used in the Arizona copper deposits;
+however, the mass strength of the ore was such that a block had to be freed by
+shrinkage stopes on all four sides prior to undercutting and subsequent caving.
+During caving, the entire rock mass was "rocked" by extreme Cjlre in ore
+drawing, providing the necessary stresses to fragment the bldck without allowing large cavities to form in the undercut. This "rocking the block" operation
+demonstrated that very competent ore may be successfully caved.
+The Climax molybdenum mine, Climax, Colo. (4), provided an innovation by
+omitting the transfer raises, made possible by replacing the grizzly level
+with ' a slusher drift; the ore was then scraped from a series of draw points
+through a drop point directly into cars in the haulageway below. This
+eliminates extensive ore pass development and provides the ability to handle
+larger boulders, thus reducing the amount of secondary blasting required.
+Another Climax advance was the use of concrete-supported drifts and finger
+raises. A recent change is the use of rubber-tired equipment in some of the
+slusher and undercut drifts. Load haul-dumps are now replacing slushers in
+undercut drift development. The Henderson Amax project, presently under
+development, is designed for all trackless equipment in the production areas.
+The preceding is a very brief sketch of the history of block caving.
+Many innovations are excluded as are the many overseas block-cave mines--that
+provide further examples of this mining technique.
+
+5
+Potential
+The following discussion is based on a paper by C. L. Pillar (!Q). Two
+points in Pillar's paper are of particular interest. One is the obvious need
+:Eor better and more economical ground support as caving ope rations go to
+greater depths. The other is the increasing importance of human factors-;:hat is, eff ort, working envirorunent , and training.
+At present the bulk of the world' 8 metal supply is from surface num.ng.
+As the ," conomic surface deposits are depleted, the only answer will be more
+underground mining. (By "surface" is meant deposits of a sufficiently low
+overburden-t o-ore ratio to be economically mined by opencut methods.) Block
+c:aving :omes closes t to approaching op<,n pit mining in cos t, but the deposits
+loUSt be ma s sive to be amenable to this mining method. Two other relatively
+low-cost methods are room-and-pillar and sublevel caving. The nature of the
+deposit may determine the basic mining method long before it becomes a question
+of cost tra de off between methods (say open pit versus block cave). As we go
+deeper for minerals and discover more massive deep deposit,; , we should see
+more utilization of the block cave method. Currently plan;:ted projects are
+down to 5,000 feet.
+Til<" design and successful operation of present block-c ave properties
+)Cemain largely an art. However, the seience of rock mechanics coupled with
+the dev,"lopment of modern computationa l tools will increas ,~ the soundness of
+block-cave mine design. Data are constantly being gathered concerning rockmass be:iavior, thus clarifying mass properties; however, t h is is still a very
+difficult problem in underground design.
+Of particular value is the development of the finite-,~lement analysis
+Hore recent capabilities are arwlysis of inelastic materials and threedimensi,)nal structures . We may be approaching the point wh ere we have a good
+8 01ution for any specific underground opening problem prov:tded we have the
+right m.ss properties, original stress, and boundary conditions. Pillar (10)
+lLmplies that block-cave mining will inerease in number manyfold over today's
+active b lock-cave mines.
+,~) .
+
+FIELD SURVEY OF BLOCK-CAVE MINES
+General Discussion
+Four of the six active block-cave mines in the United States were visited.
+The primary concern was analysis of ground support problems in these mines.
+It was hoped that any common problems "ould be revealed, bu t the first signif:Lcant finding is that the block-caving operations differ greatly from mine to
+mine'. The deposits range from porous friable hematite and martite to blocky
+altered schist and granite. In some ope rations, two or thr'~e lifts are mined-that is, caving occurs under previous ~Torkings--while othe:r mines employ
+hlock caving but follow an inclined ore body to its depth. Further, in two
+u ine s m)bile equipment has replaced the traditional slushe:c drift scraper
+(in one totally, in the other partially). As to support, ,~very conceivable
+eom1ent10nal support mechanism is being utilized to varying degrees in these
+
+6
+
+mines. Mining depth ranges from 600 to 3,500 feet, and in general, the
+problems compound as .mining goes deeper. In the following mine descriptions,
+no attempt is made to detail either the geology or the mining methods, for
+this information is voluminous and has been already presented in the literature of the mining industry. Ground support information pertinent to each of
+the visited mines is presented, and tables 1-6 summarize the ground support
+mechanism used in these four mines.
+TABLE 1. - Undercut level support
+Primary
+Supplementary
+Life
+Maintenance
+Round wood posts, 6- None .. ~ ...•. 1 month. None.
+by 8-inch caps, 6by 8-inch sills , 2by 12-inch back and
+side lagging.
+3 months Occasional
+2-inch
+5 or 7 foot bolts,
+2
+9- by 9-1/2
+spacing as required. shotcrete as to
+during
+foot subdrifts.
+required.
+1 year. adjacent
+drift
+advance.
+NAp
+NAp
+NAp
+All undercutting NAp
+3
+drilled from
+slusher drift.
+6 months. None.
+None •••••..•
+Occasional bolts if
+4
+7- by 9-foot
+required.
+drift.
+NAp Not appl~cable.
+'Width is the first d~mension; height is second.
+Mine
+Size '
+1
+5- by 7-foot
+undercut
+drifts.
+
+TABLE 2. - Fingers and draw points support
+Primary
+Mine
+Size '
+1
+Vertical, 5 to None ••. . .......••
+15 feet high.
+
+Supple1rentary
+Concrete mouth
+and H-beam
+brow.
+
+2
+
+Driven 11 by
+9 feet at
+45° pitch.
+
+Poured concrete in None ••....•••.
+lower 15 feet to
+give 4-1/2- by 9foot opening.
+
+3
+
+4-foot
+diameter.
+
+None .•.....• . ••••
+
+Life
+Maintenance
+1 year. Considerable,
+at draw
+points.
+1 to 3 Occasional from
+years. secondary
+blasting,
+drawpoint
+abrasion,
+or ground
+pressure.
+
+Wide-flange or
+yield steel
+brow reinforcement.
+None ......•...
+
+Poured concrete
+None (LHD
+units draw
+brows with widefrom undercut flange steel
+drift).
+sets.
+'Width ~s the f~rst dimens~on; height is second.
+4
+
+6
+Frequent due to
+months. ground
+pressure.
+Occasional from
+2-1/2
+years. secondary
+blasting.
+
+7
+
+TABLE 3. - ·Slusher a nd grizzly level support
+Mi lle
+1
+
+2
+
+Size '
+Driven 8 by
+9 feet .
+
+Primary
+2-foot-thick
+
+Supplementary
+Rock bolt during
+
+Life
+1 to 2
+
+poured concrete .
+
+advance prior to
+concreting.
+
+years.
+
+Driven 9 by
+12 feet .
+
+Poured c onere te
+
+Bolt and mesh
+whJ.le advancing
+if require d,
+
+1 to 3
+
+experimenta l
+
+and ground
+pres sure.
+6 months. Fre quent due t o
+ground pressure .
+
+to finished 7 by
+9 feet.
+
+shotcrete .
+
+3
+
+I-inch by 10-foot
+6 by 8 f eet. 40- and 58-pound
+wide-flange steel pipe spiling, 4sets.
+to 6-inch post
+lagging.
+
+No'ne ... • ••• None •• . .. ••••.••• None •..• . .. . ..•.•
+4
+NAp Not a pplicable .
+'Wtdth ls the first dimension; height is se cond.
+
+Mainte nance
+
+Variable .
+Considerable due
+to se condary and
+
+y ears.
+
+adj acent blas ting
+
+NAp ••••.
+
+NAp.
+
+TABLE 4. - Ore pass and transfe r rai se su~
+.MirLe
+1
+
+Size
+4 :foot square
+inside.
+
+2
+
+Dr:lven 10 by
+lO fe e t .
+
+3
+
+4 :Eeet s quare
+inside.
+lO .. foot
+
+4
+
+d:lameter.
+
+Primary
+Supplementary. Life
+Maintenance
+6- by 8-inch crib with 4- None •.•.... . . • 1 t o 2 Occ as iona l.
+years.
+by 3-inch angles on upper
+edges.
+Poured concrete i f
+Do.
+Bolts and mes::t Life of
+during advan,:e leve l.
+required.
+if required.
+Crib with angles on upper None ••... . .... 2
+Do.
+y e a rs.
+edges.
+Concrete ..... .. . . ..•.... .
+.. .. . do ....... 4 to 6
+Do.
+ye ars.
+TABLE 5. - Crosscut support
+
+]'lin e
+1
+
+2
+
+Size '
+Primarv
+11 by 8-1/2
+Poured--arched
+f"e t inside. concrete.
+Dri.ven 14 by
+l~. fee t .
+
+3
+
+Drl.v en 12 by
+1(1 feet.
+
+4
+
+12-1/2 by 10
+feet
+(finished) .
+
+Supplementa<rv
+Steel sets during
+advance prior to
+concreting.
+
+Life
+3 to 4
+years.
+
+,
+
+12- by l2-inch
+Pour ed concrete during
+timber with 3- by subsequent cutout
+l2 - inch lagging.
+development with rock
+bolts through finished
+concrete .
+58-pound wide 1- by 2-inch by 10-foot
+flange steel
+pipe spiling, 4- to 6set s.
+inch pole lagging.
+Poured concrete
+Occasional bolting.
+with wide - flange
+steel sets on
+
+5-foot centers.
+'Width is the first dimension; height is " econd.
+
+Maintenance
+Occas iona 1.
+
+5· years. Occa s iona l
+to extensive
+
+depending
+on a re a .
+
+•• do •••
+
+Exte nsive .
+
+1 to 3
+
+Occas iona 1.
+
+years .
+
+8
+
+TABLE 6. - Main haulage support
+Mine
+Primary
+Size 1
+1
+10 feet 10 inches by 12- by l2-inch
+8 feet 8 inches.
+timber.
+2
+14 by 12 feet. •...• 12- by l2-inch
+timber i f
+required.
+Driven 12 by 10
+Occasional rock
+3
+feet.
+bolting.
+
+Supplementary
+Concrete ... .. .. ..
+
+None ... . • .. ..• . • •
+
+Life
+Maintenance
+Life of Minor.
+level.
+•• do ••• Little.
+
+40-pound wide•. do ..• Practically
+flange steel sets
+none.
+when required.
+
+4
+
+12-1/2 by 10 feet .•
+
+Steel sets and
+poured concrete.
+
+Bolting and shotcreting during
+
+2-1/2
+years.
+
+advance.
+'W~dth ~s
+
+lO-percent
+probability
+of repair.
+
+the first d~mens~on; height is second.
+Mine 1
+
+Producing over 60,000 tons per day , this western mine employs around 2,000
+workers.
+
+The mine operates 3 shifts per day, 7 days per week.
+
+The mine has been
+
+productive for 18 years, with expectation of production for at leas t 40 more years.
+
+The mine uses a grizzly drift mining system. The ore body is mined in blocks, with
+caving heights of 300 to 600 feet. Undercutting (which is heavily timbered) is
+blasted; ore is then caved through vertical finger raises to the grizzly level.
+
+Here oversized rock is broken manually by sledge and dropped into inclined ore
+passes (60 feet vertically) above the main haulage. Trains collect the ore and
+haul it to the pocket from which skips hoist it from the mine. Current production
+is at 2,000-foot depth. The mine is almost classical in design; a typical caving
+level comprises haulage drifts, ore passes, a grizzly l evel, finger raises, and an
+
+.undercut leve 1.
+Concrete is extensively used for support; the main, panel, fringe, and grizzly
+
+drifts are concreted to varying degrees. Timber, though expensive, is used as both
+temporary (undercut drifts) and permanent supporting (main haulage, fringe drifts,
+etc.),
+
+The increased cost of timbering is quite a concern at the mine, as is the
+
+scarcity of iron for rock bolts, which are used primarily to support grizzly drifts
+prior to concreting. Many support mechanisms have been tried at the mine, including
+cushioning concrete with foam and felt; results have been variable.
+
+Concrete cr ib-
+
+bing is being considered for future work. Yielding sets have also" been tried, but
+were not deemed too successful. Some of the preceding ·ideas may warrant further
+consideration, for there is little or no information as to the completeness of past
+experiments.
+
+The ground varies from very competent to highly fractured rock. If much
+activity has been present in the a rea, the more difficult problems have existed at
+the physical center of the overall subsidence area, where drifts often collapse
+before extraction is completed. A typical grizzly drift should be maintained for
+about a year.
+
+Surface subsidence is of concern to the mine operators , and some
+
+surface facilities have already been affected by periphera l cracking. Facilities
+along the trace of a major fault have been affected by a slow differential movement
+caused by ground on One s ide moving towards the cave area. Support problems a re
+always present because of the dynamic activities at this mine; app roximately 4,000
+to 5,000 feet of drift is driven (and must be supported) each month. Five main
+shafts are currently functional to maintain this operation; two more will be added
+in 1975.
+
+9
+
+Ground support problems are less prevalent than at other mines. Maintenance c r ews r e present less than 10 percent of the work effort. Some typical
+points of conc ern are-1.
+
+Prediction of surface subsidence and cracking.
+
+2. Draw point destruction due to secondary blast dama ge and abrasion
+from running muck.
+3.
+
+Premature c losing of grizz 1y, panel, and fringe drifts.
+
+1'0 «laborate more on support problems, in concreted drifts there are two
+dis t inct: problem areas: A gradual but persisting closure (squeezing effect),
+and rapid cracking and destruction of the concrete, requiri.ng secondary steel
+sets to hold up large s labs of concrete.
+
+The, first type of failure has proved very difficult to combat; in incompetent ~; round this type of failure has shut down some produ ctive areas. The
+cra"kin~; failures tend to deform towards the actively mined. areas.
+Resupporting is often s uccessful for the time required to remove the ore.
+In grizz l y drifts, the troubles are usually related either to secondary
+blasting damage or to draw practices. Yielding supports may prove advantageous irL a slusher drift. A potential disadvantage ' of a continuous-support
+medi um . 'ou1d become manifest if there we re to be "lifts" below such installation. Drawing a long continuous liner (for example, 150 feet) through the
+next: lift leve l would be a paramount problem. Perhaps continuous liners can
+only be used on the bottom lift, or concrete. would have to be the continuous
+medium rather tha n steel. These problems must be considered realistically
+prior tc further experimentation with a continuous medium.
+Con.creting will continue to be the primary support medium if at all
+pos s ible. It is relatively inexpensive, and the mine production is geared to
+conc.rete support operations. As mention"d previously, cushioning behind concrete (back-pa cking) has been attempted with mixed results. By not concreting
+t he floor, the drifts have done better, with the floor taking the weight via
+floor heave. By mucking off the excess, the drift is left open; 1 to 2 years
+i s the average required time for maintaining the slusher drifts, panel drifts
+s h ould stay open for 3 to 4 years, and fringe drifts should be open for about
+10 years.
+In summary, this mine is productive and is capable of coping with current
+support problems. Surface subsidence is already irksome, and since several
+lower level lifts are proposed, increased ground pressure at depth is a future
+p:coblem of some magnitude.
+Mine 2
+Pr~iuction figures for mine 2 are impressive; the usual output is over
+40,000 tons per day. This western mine has little overburdell; current depth is
+600 feet below the surface. This mine has been productive for some 50 ye ars.
+
+10
+
+Currently, 2,200 employees are involved in a 3-shift-per-day, 7-day-per-week
+operation. A slusher drift arrangement is used.
+As to support problems, roof bolting is the first priority problem. For
+years the mine has experimented with a variety of innovations in roof bolting.
+Naturally, the bolting system must be both effective and cost-efficient. Cost
+has eliminated from routine use some of the alternatives--grouted, the hollow
+threaded rebar and the fiberglass volts cost approximately five times more
+than does the standard steel bolt. Bolts that emitted noxious odors (for
+example, liquid resin bolts), were unsatisfactory. The wooden ash dowels
+sometimes used in coal mines were used for a time with some success; they
+were more cost-competitive than the other alternatives. Wood blocks were
+tried under the bolts, but this idea was very poor because the shock from
+blasting caused the wood to give so that support became nonexistent. Bolting
+remains the number one support problem at this mine.
+Shotcreting is currently replacing poured concrete wherever possible.
+Some slusher and undercut drifts that were formerly lined with poured concrete
+are now being shotcreted; immediate support and enhanced stability of surrounding openings subject to blast effects are the motivations for this change.
+The proponents of shotcrete argue that either material (concrete or shotcrete)
+primarily maintains the integrity of the surface rock, rather than providing
+functional support. In shotcreting today, repairing cracks seems to be of
+concern.
+
+In summary, this mine is highly productive with some support problems.
+None of these is overwhelming, but the mine is interested in a better but
+cost-competitive rock bolt and in further information on shotcrete.
+Mine 3
+Mine 3' is a smaller mine, producing around 7,500 tons per day of ore.
+Total work force at this eastern mine is 740. Both a slusher and a transfer
+drift system (located immediately below the slusher drift) are required to
+move the ore to haulage. Blasting is done directly from the slusher drifts,
+requiring no undercut drifts. The ore body is massive and irregular in shape.
+The upper part dips 28°; thus mining follows the footwall down. There are
+few "lifts" at this mine. This mine has major problems in ground c0!1tro1;
+perhaps the current depth of mining (3,500 feet, deepest of the four mines) is
+the cause. Squeezing ground is the main problem, with the opening collapsing
+from all sides. Incidentally, for the initial 15 years of mining, ground
+support was not particularly troublesome.
+The primary support is steel, often complemented by wood lagging. Steel
+has been used in may ways; for example, in the hau1ageway square steel sets
+composed of 58-pound wide-flange H-beams, steel semiarch sets, and steel with
+knee braces are used. Depending on ground condition spacing is 5, 4, and 2
+feet. Cedar lagging of various diameters (3 to 6 inches) and lengths cut to
+conform with set spacing is used. Steel is used universally in both subdrifts
+and slusher drifts (piggyback system); steel posts and caps with cedar lagging
+are used. During the mid-1960's yielding arches were tried as a ground
+
+11
+!lUpport, but the results were not satisfactory.
+utility in this mine.
+
+Roof boltn are of little
+
+The subdrifts and slusher drifts in bad ground often "lose down in a few
+0:: months.
+Closure is not violent but is often suddl!O and causes both
+de lays Ilnd repair problems. Twenty percent of the working crews are assigned
+to maint enance, and nearly one-third of the total operating cost is devoted
+to ground control.
+
+~leeks
+
+In spite of the foregoing difficulties, the mine output is cO!llllensurate
+with the size of work force. Efficiency is favorable canpared with that of
+othar mi nes. This mine is discussed in more detail later ;~n this paper.
+Mine 4
+Th:Ls eastern mine produces in excess of 8,000 tons per day. The total
+.'or force (office, mill, etc.) involved in mining is about: 800, working 3
+shifts daily. This mine also works an inclined tabular deposit, and it uses
+mobile equipment exclusively. No complex maze system of raises, subdrifts,
+B.nd s lu!!her drifts is present; rather, the haulage drifts are developed in
+the footwall with a parallel access drift 50 feet below the ore contact. The
+heading!! are ring-drilled, drawing from 200 to 300 feet of good ore from each
+e,ntry. Drawpoints are approximately 50 feet apart.
+
+Lim (load-haul-dtDllp) diesel equipment of various sizell is used to muck,
+haul, and dtDllp the ore. The newest mode Is are Wagner 8-cuhic-yal'd-capacity
+machine!!. Ramps are used for the mobile eqUipment with Ii maximUIII grade of 10
+per.;ent for ore haulage.
+Conveyor belts transport the ore to the shaft. The ore is initially
+dtDllped into a bin with three access entries at different e J.evations and then
+passes to the underground crusher.
+Priority research probletn;l at the mine are-1. Mud created by mobile equipment during mucking cnates problems
+at t:ime!, .
+
+2.
+
+Underground support in relation to undercutting abutment pressures.
+
+3. Production sequencing--because the area is currently being mined,
+the re al'e problems with draw control. Sanetimes the bin ie: filled from above,
+bloeking access from lower fill points, etc.
+The, mine engineers are satisfied ' with their present support system. Concrete and steel are primary supports; roof bolting is used in potential rooffall are as. Shotcrete is utilized primarily to prevent wea.thering; for
+example, along the conveyor from crusher to skip. In regard to concreting,
+the seqt.encing of driving entries is being currently studied; the idea is to
+opti mize supporting to agree with passage of maximum pressu.re. For shotcreting
+to be effective as a primary support meditDll, it must be placed almost
+
+12
+immediately after mucking or driving entries. Then it can aid the rock in
+attaining a stable equilibrium. Another problem is that concrete is sometimes
+crushed in newly supported areas. In nonproduction areas, support is roof
+bolts (four across on 3-foot centers), shotcrete, or concrete, dependent on
+severity of the problem. In general, support is required only beneath the
+ore body itself. Between draw points there are pillars spread at 40- to
+50-foot intervals which are in the footwall, not in the ore.
+Square steel sets are used throughout the mine and have proved generally
+satisfactory. Although they are not as structurally sound as "braced sets,"
+cost and ease of handling, and of installation are felt to justify their use.
+Formed concrete is used both in the haulageway and at all drawpoint brows.
+Shotcrete is used to fill voids over drawpoint brows. Also, dry-process shotcrete is used--not primarily as a support, but to prevent weathering.
+In summary, many ground support problems exist at this mine. A particular
+problem is found at the brow of the draw points where secondary blasting
+weakens this point of division between ground that should be stable and ground
+that should cave. There are other support problems in the haulage area, and
+areas in fault zones. All fundamental medias of support are used at this
+mine--concrete, steel, timber, and rock bolts.
+
+DETAILED STUDY--MINE 3
+Since its ground control problems were the most difficult encountered,
+mine 3 was chosen for detailed study. This mine was visited a second time;
+both authors were on site for 2 weeks each . The mine ' s management was most
+cooperative in providing necessary information for the following summary. All
+cost information is coded, relative to 1974 expenses. Areas of investigation
+include geology, the mining plant and procedures, underground supports, and
+cost analysiS.
+Geology
+Figure 1 illustrates the stratigraphic column of Precambrian Negaunee
+iron and related formation of the cave area. The mine is located on the north
+limb of an E-W syncline which plunges slightly to the west. The north limb
+dips about 45° south, bottoming out at about 3,600 feet below the surface.
+This structure is cut by two sets of faults which trend E-W and SE-NW. Many
+of these fault zones have been subsequently intruded by diorite dikes which
+may be up to 60 fee t thick. The footwa 11 struc ture cons is ts princ ipa 11y of a
+hard massive graywacke; the upper hundred feet, or less, however, is composed
+of soft massive to bedded argillite, containing an occasional band of martite
+ore, lying 10 to 30 feet below the main ore body. The graywacke is somewhat
+jointed in places, and the argillite is often highly jointed and blocky with
+very little strength. The main ore is composed of massive to bedded, soft,
+friable, earthy hematite and martite. This ore occurs in thicknesses of up
+to 300 feet and is usually found above, or in conjunction with, the faults and
+dikes. The host or cap rock of the ore is a cherty hematite iron formation
+which is thinly bedded and generally hard and solid. This materials extends
+
+13
+
+Overburden
+Cap - Cherty hematitic iron formation,
+thinly bedded,hard,competent, about
+40% iron
+
+Major ore :Martitic hemotite,a soft
+friable earthy material of high specific
+gravity, sometimes almost plastic
+
+Argillite
+Martite
+Footwall argillite, sometimes massive,
+sometimes blocky, but with lillie
+strength
+
+Footwall graywacke, strong competent
+rock
+
+FIGURE 1. . Stratigraphic column of Pre·
+cambrian Negaunee iron and
+related formations,
+
+all the way to the surface and is cut by
+occasional diorite sills of up to 400
+feet in thickness.
+General Description
+Mine development began with the
+sinking of the No. 1 shaft; work began
+in January 1941 with first ore production in September 1943. The No.2
+shaft was begun in April 1947, and production started in October 1950. The
+surface plant was completed in December
+1950. The No. 2 shaft is now the only
+production shaft; the No. 1 shaft is
+maintained for ventilation and emergency
+escape. The shafts are about 1-1/2
+miles apart. Present production, scheduled for 2 million long tons per year,
+is from the mine's 11 and 12 levels,
+which are' at 3,250 and 3,500 feet,
+respectively; the shaft's bottom is at
+3,600 feet. The mine presently employs
+about 620 people.
+
+,
+
+The man and OTe hois ts are both of
+Nordberg4 manufacture; the drums are 12
+feet in diameter w:lth an B-foot face and
+a 1-7IB-inch rope. The main hoist is
+powered by three 1,500-hp dc motors,
+hoisting l4-l/2-toll skips at 2,800 fpm,
+resulting in a si~lle skip cycle of
+about 2 minutes. The man hoist is
+powered by a single 1,500-hp dc motor
+hoisting a two-deck 6- by 12-foot man
+cage at 1,625 fpm; capacity is 70 men.
+The ore hoist is automatic, with TV
+monitoring of loadi ng and dumping points.
+The man hoist is ~lnua11y operated.
+
+Compressed air is supplied by four
+Ingen-oll-Rand 2, 700-cfm compressors powered by 500-hp motors. No=lly two
+are in operation, one on standby, ·and one available for maintenance. Air
+pr essure is 100 psi at the compressor.
+The mine uses all-trolley haulage. Locomotives range from 5 to 15 tons
+and 2':' to 7B hp,respective1y, operating a tandem (master and slave units).
+4Reference to specific equipment does not imply endorsement by the Bureau of
+Mines .
+
+,
+14
+Cars per train range from 5 to 10 owing to varying ground conditions in the
+crosscuts. Cars are Sanford. ·Day bottom dump, 8-ton (133-cubic foot) capacity.
+Track is 60-pound, 30~inch gage, and maintained on crushed rock ballast.
+Ore is moved in slusher and transfer drifts with 30- and 40-hp slushers
+driving 42- and 48-inch box-type scrapers. An underground crushing plant
+reduces ore to minus 5 inches; however, due to the friable nature of the rock,
+a screen in series with the crusher (Blake-type jaw) bypasses the undersize,
+which is the bulk of the ore. Surface handling is by a conveyor belt s ystem
+from the shaft directly to rail dump or surge piles as required. Waste rock
+is transported from a shaft pocket by truck.
+Haulage headings are drilled with a two-arm hydraulic jumbo. Undercut
+development is drilled with a post-mounted CP-555 rotary. An RB-12 rotary
+air leg is used for secondary blasting.
+Primary ventilation is provided by two 150-hp and one 100-hp axial fans
+operating at 4-1/2 inches of water gage, exhausting 183,000 cfm through the
+No. 1 shaft.
+Economic priorities at this mine are somewhat different than those at
+nonferrous mines in the West. Except for some oversize material which is
+direct blast-furnace feed the mine "crude" is used as direct pelletizing
+plant feed. Production and grade are dictated by the plant. Grade is
+critical (60.1 percent), and the production schedule of 2 million long tons
+per year must be met. Cost considerations allow no increase in work force,
+and the ensuing production demands disallow some of the options usually
+available to the operation, such as a more flexible draw control plan·,
+Ground Support Systems
+General
+Ground control is the paramount problem in this mine. The main haulage,
+developed in a competent graywacke footwall rock, requires only occasional
+t .ock bolts; hCllo1ever, as the ore body is approached, a layer of unpredictable,
+sometimes troublesome argillite precedes the ore itself--a heavy friable
+martitic hematite.
+Heavy squeezing ground is typical in the ICllo1er levels.
+Support problems have increased with depth; the present lowest levet is at
+3,500 feet. This is probably the ultimate level with the present shaft and
+underground crus~er.
+The squeezing ground problem appears to be universal in all ore development, Variations in operations and development used in other mines--such as
+draw control, pillar dimensions and arrangements, development orientation,
+and block dimensions--have not alleviated the support problems of this mine.
+The heavy ground is troublesome when developed and remains so until abandoned;
+continuing operation is contingent upon continuous maintenance. Squeezing
+ground occurs in unmined areas and under caving blocks being drawn at a
+maximum rate. Direction as well as intensity of ground pressure is unpredictable. Instances were noted where a drift stood well, encountered heavy ground
+for 50 to 100 feet, and then was satisfactory again.
+
+15
+Ot:her nonnally used mining techniques, such as careful blocking of
+and re lieving squeezing ground, both of which mini.mize bending stress,
+are not: applicable; closely spaced l ong pipe spiting (10 j'eet) in the back and
+some spi ling in the side are prerequisite to safe installs.tion of sets. This
+support technique pX'ecludes using any of
+the other support me thods mentioned
+\0-- - - --..;, 9' - 0'
+above.
+co:rner~:
+
+Present Support System
+
+I
+
+/;u :
+'
+t
+:
+
+Binch by &inch
+IOsert set :
+
+w: H steel
+
+9foot cop, 9'!ootlegs 58'pound
+steel
+
+I
+I
+
+Z-8~' II--13'- 5%'
+
+I 14'-8%"
+
+FIGURE 2. - Typ ical crosscut set.
+
+•
+
+r
+
+f'f('48Y; I
+I
+
+I
+I &inch by 8-inch VF H
+
+8'-0"
+
+I sle'~1 inserl: sel
+I 6-f('01 or 8-fool co ps
+
+I 8-fool legs, I 58-pound
+I sle l~1
+
+tl_ ~ I:y
+
+.. -----1
+
+II lilP timber to 6 feet, transfer S feet
+
+e .. Top timber to Sfeet, transfer 10feel
+FIGUI~E 3. - Typical top·timber and
+
+trans fer set .
+
+Primary support presently installed
+consists of wide-flange CWF) H steel
+posts and caps. This includes crosscut
+'3ets, transfer drifts, top timber, and
+slusher drifts as illustrated in figures 2 through 4. Usually, 58-pound
+sec tion is used, altnough 40-pound is
+used if considered adequate. Steel is
+set with flanges parallel to the drift
+axis; the cap-point contact is beveled
+with inserts in the 'Neb (fig. 5). Knee
+braces are used when they are needed
+(fig. 6). Two 2-l/2 .. inch by 5-foot
+angle bridles located apprOXimately 18
+i.nches below the cap and at breast
+height maintain the haulageway set
+s pacing of 5 feet 4 :lnches, but the
+bridles are not stru<:turally important;
+i.n fact, the lower bridle may be removed
+and used in the instnllation of succeeding sets. Bridles are used the same
+way in s lusher drift" except as 4-foot
+lengths to maintain If-foot 4-inch set
+spacing. TWelve- by eighteen-inch sill
+plates are used undet: all posts except
+those resting on a fl.oor of timber
+(fig. 7). Top timber (over haulageways
+or transfer drifts) l.s bolted directly
+to the caps below through plates (fig. 3).
+Figure 8 shows a typi.cal block layout
+and relationship of d.ifferent types of
+sets.
+
+Spi1ing, the USUAl temporary roof
+support mechanism, precedes breaking in
+all advancing development in either ore
+or incompetent footwall. Spiling in
+crosscuts consists of closely spaced
+2-inch by 10-foot pipe in the back, and
+l-inch pipe in ribs; spacing is dependent
+ou ground conditions. In addition to
+
+16
+
+1--- + 6'-0"-1
+
+~40i
+
+o S\
+FIGURE 4 .• Typical slusher set.
+
+&inch by &inch VF H
+
+steel insert set
+
+I
+
+6·loot cop, 8ioot legs
+'5&pound steel
+
+I
+
+1--- - - - - ' - - ' 10' -10
+
+l2"
+
+I
+
+ItIt
+
+2"
+
+10"+
+
+I
+
+~
+
+I
+
+-C?-
+
+3/8- inch mild steel
+13/1&- inch holes
+
+-<rI
+
+li
+I~" ---j1l:=±eJ.:::=tI
+108"
+
+•
+
+%"inch mild steel insert for
+40-10 58-pound YF H section
+
+i;~
+
+.x--;~===\
+G-inch 25-pound
+
+VFH
+
+Va-i nch holes
+Present 4-hole pattern being
+replaced by 2- hole pattern
+
+FIGURE 5.• Typical insert.
+
+~~~~~- 18", 24", 34"
+
+1-1
+
+FIGURE 6 .• Typical knee brace.
+
+17
+
+I'
+
+Lip toward rib
+
+T
+
+18"
+
+, 1
+
+2~2'
+
+.~ V
+4'
+
+1_ ' -____
+
+~Il~
+
+______~
+
+318- by 12 - by 18- inch mild steel , 2 3 pounds ", och
+
+FIGURE 7.• Typical si II plate.
+250'
+
+--
+
+spiling , additional 2-inch
+pipe and round pole and 4to 6-in.ch lagging are
+installed in the back and
+ribs; again the amount of
+support required depends on
+ground conditions. This
+support scheme often results
+in a "yielding basket" in
+the back, due to increasing
+ground pressures compressing
+the lagging and spiling.
+The long spiling, though
+eventually distorted,
+prevents a complete collapse
+of support between sets
+(figs. 9-10).
+.
+Support Innovations
+
+I Milled -
+
+,I bJo<k
+""
+I
+
+scmplOc;J
+drill
+
+Mally types of steel
+support have been tried, as
+have val:iations in the mining
+method. The principal change
+in mining method was to
+change the block layout from
+para He I to the strike to
+perpendi cular (figs. 8 and
+H). Al though not strictly
+adhered to, particularly
+where the extra floor results
+in loss of are in areas of
+greatly reduced are height,
+the new layout appears to
+have re duced support problems
+by-1. Reducing asynmetry
+of stresses perpendicular to
+opening axis; thus reducing
+the tendency. of the drift to
+"rollover."
+
+Jr'~"~·:~~'.~~~~~"'~~~l~~'~ic::r'·]liw
+" ~~' 'r~.' " ~\,!,, ,'. r ,'j > • " ~ J.h., 1 ,,>l. '• ."', '~':'."~ SILIShe"undtrCUllinq
+
+t£:·· ~~~~tf~~:¥t~~~~~'§e~~f~ , ~ ~::~Sh~ scropinqdril,
+Section 8 -8
+
+FIGURE 8.. Present predominant development layout.
+
+2. Reducing the extent
+of two-floor opening development (compare figs. 8 and
+11), which is obviously more
+difficult to hold. Although
+not a support consideration,
+the oper.ltor I s opinion seems
+to be that an additional
+
+18
+
+FIGURE 9 .• Crosscut sets showing distortion of sets and "basket" effect of back spiling.
+
+FIGURE 10 .• Crosscut sets with yielding of sets apparent.
+
+19
+
+,I
+
+~
+
+,
+
+,
+
+I( P
+I( P
+I ( I:>
+I e I:>
+I e ' I:>
+I( P
+I e I:>
+Ic P
+I e p
+IC P
+I( P
+
+"I
+( 1:>1
+( 'I:>
+( pi
+( p I
+(
+pi
+PI
+(
+PI
+( ,p I
+(
+PI
+.! P.J
+
+L( p-
+
+-==
+
+I:>I ~
+
+(
+
+IC P
+
+,
+
+H
+,' ,
+
+,
+
+(
+
+I ( 'p
+
+To mainline
+hauluge drift
+
+r( ~, r-I
+
+( 01
+(
+01
+
+(
+
+''
+
+"'IT
+
+,
+
+-
+
+I--
+
+p'4J-c "l
+
+- (
+
+"-
+
+,
+
+I e P ( pi
+I ( P ( PI
+I e p ( ,p I I
+I ( 'P ( PI
+Ie p ( P
+e P ( pi
+I( P~(
+P I
+Ic p ~( P E
+plff
+Ic
+p i I
+I(
+I ( P ( pi
+I ( ' p ( 'P I
+IC P ( P I
+IC P ( P I
+I (
+P ( P
+Ic P ( p i
+J
+L - -
+
+~I:
+
+'""-
+
+F-
+
+Ie ~ 0"1
+Ie o e 0
+,
+I e 10 ( '0 I
+I ( p e 01
+(
+I:> ( p
+I ( p c 1:>1
+I C p ~ C 1:>1
+C P ~C p
+Ic
+b I~
+I:> "Ic
+pi
+p
+C
+,
+IC
+(
+,P ( PI
+I ( p ( 'p
+I C p C pi
+I ( p ( bl
+(
+P C PI
+Ic p C b
+L( p.. ...I. pJ
+
+~ I~
+
+b-, P-I
+
+1-(
+
+I e IP
+I( P
+
+I
+
+( P
+( Ip I
+
+I
+
+j
+
+I
+
+I
+I
+
+I
+
+.g-~
+
+I
+
+.=
+o <!
+
+c
+
+-
+
+I
+
+i!l0~
+J
+
+I
+
+I
+I
+I
+
+I
+
+I
+
+1
+
+I
+(
+
+Ic p (
+L( P-...I.
+
+10~
+
+1-24' - I- 28' - ~ 28'-1- 28'-
+
+---
+
+"0
+on
+
+I
+
+N
+
+I
+I
+
+PI
+
+~J
+
+1==
+
+'-.. /"- Hongingwoll conlclcl
+
+Service raise
+
+-- .~~~w~~~,w,~1 iVJi~~I~
+T(I mo in line
+
+hnuloge drift
+
+'-.---- Footwall contact
+
+I
+FIGU RE 11.· T ypical development prior to reorientation of slusher drifts.
+
+timber
+
+20
+benefit derived from the new system is the capability of storing muck in the
+transfer drifts, thus increasing loading and haulage efficiency.
+As previouslymentioned,yieldable steel horseshoe sets were used quite
+extensively in the upper mining levels, but were found to be completely
+inadequate in the present lower mining levels.
+In the short lengths of bored haulageway present at the mine, support
+was typical circular tunnel steel, l6-pound H section assembled in quadrants
+with butt plates at spring, invert, and back center lines. Although some
+failure was noted, this structure was not used in areas of heavy ground requiring extensive support; therefore, conclusive evaluation of its performance
+cannot be made.
+Prior to the present single H-beam support, posts and caps were fabricated from two 4_ by a-inch, 23 -pound H-beams welded at the flanges to form a
+box section of relatively equal modulus (2/3:1) in both directions. This was
+a satisfactory section, but is now replaced by the single H-beam owing to
+o
+
+costs.
+
+Two innovations tried at another mine in this area with very simi liar
+ground conditions were the West German-designed Toussaint-Heintzman (T-H)
+arches and a cap and hydraulic prop support.
+The T-H arches proved to be somewhat more difficult to install than the
+typical U.S. design. As is frequently the case in differences of opinion
+between a user and a manufacturer, the manufacturer felt the arch was the
+best possible heavy ground support and attributed difficulties to improper
+installation, plus lack of attention to bolt torque at installation and
+periodically during the life of the opening. We cannot determine the difficulties precisely but would assume, given this mine's serious concern with
+ground support, that every attempt was made to install and maintain the
+arches properly.
+Bosket effect of spiling ond
+logging in squeezing ground
+
+'linch by 100000t pipe
+spiting
+
+[
+
+'IF H 58-pound
+posts ond cops
+
+FIGURE 12. - Cross section of typical crosscut .
+
+Steel caps with hydraulic prop posts were installed
+in slusher drifts in hope
+that the support would yield
+to accommodate increasing
+ground pressure. Failure
+occurred when side pressures
+"locked" the cylinders, preventing movements in props.
+When this occurred, the
+props soon buckled inward.
+Typical Crosscut
+Support Installation
+Table 7 shows a job
+breakdown with typical task
+times for the installation
+
+21
+
+of a crosscut set. Figure 12 shows a cross section of support as presently
+installed. Although the temporary protection of back spiling is not always
+'required, it is used universally (in or e body development) because of its
+uti.lity in holding eventually squeezing ground. (Note the "basket effect. ")
+TABLE 7. - Task breakdown, crosscut advance
+_ Operation
+))rill. .....•...
+
+:;pile ......... .
+Shoot ....... .. .
+Bar dowCl .... ..•
+Huck • .• ........
+Bets .... .. . ... .
+lUsce ll .. neous •.
+
+Description
+40 to 42 holes, 6-foot round,S or
+more holes in each r i b (1- by 10inch spiling), 12 to 15 holes in
+back (2-inch by 10-foot spiling).
+Place back spiles with jumbo, side
+spiles by hand.
+Ventilate to clear smoke ••....••..
+Also lag over spiling . •..•....... •
+9 to 10 8-ton cars ... . .... . .... . . .
+Erect and install back lagging •••.
+Switching equipment, 8etup .... . .. .
+
+Time reguired
+3 hours if no prob lems.
+
+15 to 20 minutes.
+20 to 30 minutes.
+1 hou:c.
+3 to
+hours minimurn. 1
+1-1/2 to 2 hours.
+1 hour .
+10.1 ~ o 11.8 hours total.
+
+o'
+
+Periodi,: .... ...
+
+Vent and water line installation.
+Minor maintenance.
+Help electricians with trolley
+line installation.
+(Track crews install permanent
+track and ballast.).
+l.Frequent delays due to switching and main haulage train interference.
+Holes for the round and spiling are drilled with one !letup of a two-arm
+hydraul:lc jumbo. Spiling is placed prior to blasting; thu!l the miners ha ve
+the pro l:ection of a double layer of spiling at all times. Mucking is conventional, with a l-cubic-yard mucking machine. After barring down, supplementary 2-:lnch pipe and round lagging are placed as required.
+Hitches are located for the sill plates; then one post and cap are
+c.ompletl!ly assembled on the sill. The other post is temporarily left free
+to dang::e from the cap, held by a single bolt through the l.nsert (fig. 13).
+F'igure i.4 shows the assembled opposite corner set.. The three-piece set is
+then lUted into position with a bracket and chain attached to the lip of
+the loader. Longitudinal spacing is assured by attaching a lightweight
+angle "bridle " to adjacent sets. The last step after post" are properly
+pos :ltioned is to complete the assembly of the "dangling" post and cap. Pipe
+and timber back and side lagging complete the installation for the next cycle.
+In crosscut advance, the long-term average has been 1.1 feet per manshif t. However, in 1973 and 1974, due to short headings ar~ bad ground, this
+ratE' was reduced to 0.75 foot per man-shift. A good advance rate is 1.33
+feet per man- s hift--this represents a one-set (5 feet 4 inches) advance with
+two-man crews for two shifts. Blasting occurs as required rather than a t
+fixE>d time intervals, in contrast to the situation at most mines.
+
+22
+
+fiGURE 13. - fifty-eight-pound wide-flange steel set in position prior to final assembly of
+post and cap.
+
+fiGURE 14. - Right-hand corner of set shown in figure 13. Vertical misalinement is due to
+intentional lowering of track grade at this particu lor point.
+
+23
+Support Problems
+Wl.th six to eight four-man crews on main 1eve 1 repaiI', utilizing 16 to
+20 perc:ent of the underground work force, underground support maintenance is
+a tIIaj OI' cost item and could be the determining factor in t:he life of the
+mine. The primary concern is with the main 1eve 1 crosscut:s, which require
+a rathe,r long life of about 5 years. Further, a minimum c.ritica1 size IIlI1st
+be maintained in those crosscuts. The Federal mining code. requires a mini=
+trolley wire height, a 30-inch minimum manway clearance, B.nd no storage within
+24 inches of track clearance. Additonally, efficient haul.age depends· on good
+track c:onditions. Transfer and slusher drifts . a1so requiI'e extensive repair
+at time,s; however, because of their smaller size, less crl.tica1 operating
+conditl.ons, and relatively short life (6 months average), they are less of a
+ma:lntenance prob 1em.
+The heavy ground in this mine has amos t visib 1e effe,c t on the supports.
+A l:ypic:a1 COlmlon distortion is cOOlpression of the inner flanges of the
+H-nectl.ons at the juncture of the post and caps (figs. 15-·16). The bolts in
+thH iruerts have little structural value but simply hold t:he inserts in
+ponition and will frequently shear when deformation becanes apparent. The
+innerts. become "locked" in place as ground pressure distoI'ts the sets. FigurHS 17 and 18 show twis ting and bending of caps. Knee bI'aces, where used,
+fr(!quent1y failed in bolt shear. Other instances were not:ed where the braces
+held, but resulted in distortion of the adjoining cap (figs. 19-20).
+Gl'OSS deformation of openings was apparent both in crosscuts and in
+slusher drifts (figs. 20-22). This can result from any cClmbination of back
+pressure, side pressure, or heaving of sill. Track heave of up to 4 feet
+was obs.erved. The 3/8-inch sill plates are sometimes complete 1y penetrated
+by the posts. Tension cracks in inner flanges of slusher posts due to
+bendinE; from high side pressures were noted.
+Ne,ar the edges of the ore body, areas were observed l.n which the sets
+leaned longitudinally owing to differential ground movement between the sill
+and the, back.
+Repair
+To speak generally, repair consists of maintaining the continued
+utility of the opening. The ultimate "repair" is driving a new opening.
+OnE' are.a was observed in which a third section of parallel. crosscut was
+driven before it could be kept open. In spite of the c10Elure of
+thE! fiI'st two drifts, the final drift stood quite well, indicating a possible
+relaticrnship between the relief of adjacent ground and grc1und pressures in
+th(! usa.b1e drift. An only slightly less drastic procedurE' is the rather
+fr(,quent need to completely replace support in an existing drift
+(f:lgs. 23-24).
+
+24
+
+FIGURE 15 .• Common distortion of sets. Note pipe spiling at upper right.
+
+FIGURE 16 . • Twisting flanges.
+
+25
+
+FIGURE 17. - Bending of caps due to back pressure.
+
+FIGURE 18. - Bending up of cop due to side pressure.
+
+.
+26
+
+FIGURE 19. - Local deformation at ends of knee braces.
+
+FIGURE 20 . • "Gen'e ral" distortion of sets, haulageway .
+
+------ -~
+
+27
+
+FIGURE 21. - Crosscut showing side pressure .
+
+FIGURE 22. - Slusher drift in late loi lure stage .
+
+28
+
+FIGURE 23 .• Reopening an existing crosscut-right 'side view. New post visible in right
+foreground .
+A conunon "repair , II
+
+after deformation of sets
+has progressed to the point
+of impeding haulage, is to
+flame-cut out knee braces
+to allow car passage
+(fig. 25). This expedient
+weakens the support, but no
+subsequent buckling of the
+braces was observed in this
+case.
+
+Where extensive repairs
+are required in hopper areas,
+top timber, and slusher
+drifts, the procedure is
+typically to cut the member,
+and then to fit and
+strengthen as required with
+steel I's or H's in the same
+manner that wooden timber
+would be repaired.
+FIGURE 24 .• Left rib of crosscut shown in figure 23.
+New post visible in left foreground.
+
+In crosscuts driven in
+areas of apparently high
+ground pressure, helper sets
+may be installed between
+
+29
+
+FIGURE 25. - Knee braces notched to permit train pnssage.
+
+original sets. In areas of longitudinal ("leaning") differential ground
+movement, "raker " sets, girts, or single posts may be ins talled at an angle
+opposite to the leaning existing support.
+Attempts have been made to relieve ground behind bending caps or posts;
+howeve:r, this proved to be too costly and impractical.
+I:~
+
+area s of heaving ground, track mus t eventua lly be removed, the area
+and the track replaced.
+
+re grad,~ d,
+
+From the preceding discussion, it: is apparent that r ,' pair is an extensive
+integral part of this mine's operation. Any significant ,. lleviation of these
+problems would improve productivity and safety at the mine .
+Comparative Cost Analysis
+A continuous-yielding support system is an available but untried
+a lternitive to today's ground support systems. A logical initial installation
+would 'be in a crosscut, moving through bad ground adjacent to the ore body.
+Such openings are a current repair problem, requiring approximately 1 to 1-1/2
+times the initial installation expense for upkeep and maintenance.
+Tne costing to follow is based on installing a 200-foot-long sandbackfilled s teel liner (3/B-inch by l2-foot diameter) in a production area
+crosscut. The liner support system shall be required to nold the failing
+squeezing ground for 5 years without !najor repair. It is assumed that an
+advancing technique can be devised that will be as rapid and cost the same as
+t oday's me t hods. In order for a new Hupport system to be accepted, it must be
+c ost competitive with the current support system (over entire life of support).
+
+30
+Since a crosscut installation is proposed, the cost analysis is relative to
+the advancing and repairing of a typical crosscut drift. Items that are
+relative to mining but independent of the particular support--compressed air,
+water, ventilation, equipment maintenance, and depreciation are either
+included as indirect cost or omitted in this first approximation of costing.
+It is assumed that conventional drill and blasting will be the method used to
+advance the heading . Costing is coded, with the total present advancing
+mining cost being expressed in terms of a unit of cost.
+Present cos ts
+1.
+
+Driving and .mucking (cost per foot)
+Ma. np ()W'e r •• .•.••.•.•.••.•.•••••• •• ••••• • ••••••••••••
+
+Units
+--0.33
+
+Drilling and blasting materials • . ...•.•....•.•....•
+
+,02
+.25
+
+Ma.terials . . .. .. ...... . .......... . .... . .. . . . ....... .
+
+Indirect mining costs •••.•..• • •••• . . . ••. . .•.•..••••
+Tota 1 •.. •.... . .•. •..•.. . ••.•.. .. .. .. . . . • ••.• . •
+
+~
+
+1.00
+
+2. Cost of repair = 0.3 unit per year X 5 years (expected life of
+crosscut) = 1.50 units.
+3.
+
+Total cost of installing and maintaining crosscut = 2.5 units.
+
+Estimated cost--continuous-yielding support
+1.
+
+Driving and mucking (cost per foot)
+Manpower . .. ....••...•.......•... . .• . .•..•.
+Drill and blasting materials •..• .•.. ....••
+Support materials ••..••• . •..•......•.••.••
+Backfill materials . . . . ............... ... ..
+Indirect mining costs ................... ..
+Tota 1. ..•.. •. •.... . . . .. • . . . ........•.
+
+Units
+--0.33
+.02
+1.00
+Not estimated6
+
+2.
+
+Cost of repair = unknown.
+
+3.
+
+Total cost = 1.75 plus backfill plus maintenance .
+
+. 40
+
+6Backfill cost cannot be accurately es timated in a productive sense at this
+time because technique (transporting sand from surface , grading advance
+muck, etc.) is not yet firm.
+BAlthough the geometries of the openings are quite different- - the present opening is a parallelogram, while the new opening is a 13-foot-diameter circle-the volumes removed are equal. Any increase or decrease in volume of rock
+removed to drive an opening would, of course, affect the totals. Change of
+shape alone may increase costs ; however, in a practical operation,
+applicable appropriate equipment and procedures should offset this.
+
+31
+Thus to keep this system cost competitive, asswning all bnnefits are derived
+from the support system only, less tha.n 0.75 unit of cost can be spent for
+repair and maintenance. In addition, there should be morl! benefit than in
+support alone , for if the crosscut maintenance could be substantially reduced,
+productivity could be made more efficient by increased output/or by reduction
+of work forc e . No estimate is made for this important added benefit.
+The major added expense is the increased cost of support material by a
+factor of 4. Justification of this is very contingent on the support being
+relatively repair-free. This is obviously essential and nust be experimentally
+proven before any mining company would risk such an increase in capital
+investnent.
+
+RESEARCH RECOMMENDATIONS
+Future research that should help a lleviate today I s gJ:ound support
+in b lock-cave mining may be ordered as fo11ows:
+
+pr ,~blems
+
+1.
+Ins t a11 a sand-backfi11ed continuous-yielding liner in a working
+production dr ift of a block-cave mine with acute ground control problems.
+The go,. Is of this project would be--
+
+a. To solve the ground control problem at the particular mine,
+thereby providing a possible solution to problems at other block-cave mines
+and any othe r mines with simi liar support problems.
+b. To provide a conclusive field test in a production area, testing
+the fe, .sibility of this relatively unproven support techni.que.
+2. Inve stigate the temporary support problem in gre a ter detail--is
+there c. substitute for the conventional rock bolt that will better survive
+th" effects of near-vicinity blasting? Can shotcrete be made more pla s tic
+and not: fracture due to blastin g?
+3. Per f orm finite-element analysis (16) of artifici"l support systems.
+In part.icular, modify existing finite-e lement codes or USE' more recently
+developed codes to determine critical buckling loads and t:rue large-scale
+deformations during and after support failure (for small-s,train deformation
+thE!ory is not applicable).
+4. The need to do long-range research relating mine development a nd
+product ion technique to ground support should be apparent. For example, in
+considering the optimal size of an underground opening, a conveyor be It drift
+40 to 50 square feet in cross-sectional area may have the same materialshandling c apacity as a rail haulage drift requiring two or three times that
+area. Block-cave mining engineers are quite cognizant that production planning ha :; a very important effect on support, but further research in this area
+is needed.
+
+32
+
+Block-cave mining appears to be the method of choice for many future
+mining ventures, and the following specific suggestions for long-range
+research are offered:
+1. Detailed underground studies relating opening deformations to
+development and production.
+2. Finite-element analysis ~) of model underground development
+systems to determine best methods of development in relation to support
+requirements.
+3. Determination of large in situ mass material properties. One
+approach might be to "work backwards" with a finite-element analysis of
+producing mines whose deformation and loads are known and then fit the unknown
+material properties to these known values.
+4. Analysis of the effect of breaking rock on eventual support requirements; for example. diFect1y relating the effect of smooth wall b1astings
+or boring to supports.
+
+33
+
+REFERENCES
+1.
+
+B1ilcke, N. R. (comp.)
+
+2.
+
+B1"ckner, L. A. Underground Mining Systems of Ray Consolidated Copper
+Compa ny . Trans. AIME, v. 52 , 1915, pp . 381-422.
+
+3.
+
+Given,!. A. (ed .). Mining Engineering Handbook. So,:iety of Mining
+Engineers, New York, v. 1-2, 1973, pp. 12-162--12-222, 12-233.
+
+4.
+
+Henderson , R. A Comparison Between the Chute and Gri::z1y Sy~tem and
+':he Slusher System at the Climax Mine. Trans. AIME, v. 163, 1945,
+pp . 198-214.
+
+5.
+
+Ho"l, P. Introduction to Mathematical Statistics.
+Inc., New York, 3d ed . , 1962, pp. 252-255.
+
+6.
+
+McCutchan, V. C. (comp.).
+~;eptember 1972, 135 pp.
+
+7.
+
+McJ~han,
+
+8.
+
+Miller, D. N., Jr. (comp.).
+printed 1973, 298 pp.
+
+9.
+
+Peele, R. (ed.). Mining Engineer's Handbook.
+!lew York, 3d ed., 1941, pp. 10-339--10-392.
+
+10.
+
+PL1ar, C. L. Block-Caving Today . and Its Potential in Future Mining
+Operations. Pres. at Joint Meeting of MMIJ and AllIE:, Tokyo, May 24-27,
+l. 9 72, Print No . TIll., 7 pp.
+
+11.
+
+Redmond, D. E. and L. P. Larson. Historical Injury E>:perience in the
+Netallic Mineral Industries (in Two Parts). , 2. 1968-1969. BuMines
+IC 8590, 1973, pp. 2-9.
+
+12.
+
+U.~ .•
+
+13.
+
+Wi~;htman,
+
+Jan. 1, 1971, 138 pp.
+
+John Wiley & Sons,
+
+Mining Code of the State of Arizona.
+
+B. K., and R. F . Kendrick. Predicting the Bl ock-Caving Behavior
+of Ore-Bodies . AIME Preprint 69-AU-51, 1969, 15 pp .. Available upon
+request from Bureau of Mines Research Center, Spokane, Wash.
+Miner and Mining Laws of Wyoming.
+
+Title 30,
+
+John Wi. 1ey & Sons, Inc.,
+
+Code of Federal Regulations. Title 30--Minera1 Resources, Cha pter 1-I,ureau of Mines, Department of the Interior--Subchapter N-Meta1 and
+Nonmetallic Mine Safety; Part 5-7--Hea1th and Safety Standards, Metal
+c.nd Nonmetallic Underground Mines. July 1, 1973, pp. 301-334.
+
+Nine.
+14.
+
+Colorado Mtning Laws.
+
+R. H. A New Caving Procedure at the CrestrnClre Limestone
+Trans. AIME, v. 163, 1945, pp . 215-225.
+
+WOCldruff, S. D. Method of Working Coal and Metal MinES.
+v. 3, 1966, 571 pp.
+
+Pergamon Press,
+
+34
+
+15.
+
+Young, W. P. (comp.). Commonwealth of Pennsylvania--Regulations for
+Mines Other Than Coal Mines. 1964 edition, 51 pp.
+
+16.
+
+Zienkiewicz, P. C. The Finite Element Method in Structural and
+Continuum Mechanics. McGraw-Hill Publishing Co., Ltd., London,
+1967, 274 pp.
+
+35
+BIBLI <X;RA PRY
+A:.though not used as specific references in the text , the following
+bib liography is useful as general background source for those interested in
+block-eave mi ning.
+
+1.
+
+Bueky, P. B.
+
+2.
+
+Hardwick, W. R. Block-Caving Copper Mining Methods and Costs at the
+~~ami Mine.
+BuMines IC 8271, 1965, 96 pp.
+
+3.
+
+King, R. U. A Sutdy of Geologic Structure of Climax j,n Relation to
+~~ning and Block Caving.
+Trans. AllIE, v. 163, 1945 , pp. 145-155.
+
+4.
+
+Lehman , G. R. Ore Drawing Tests and the Resulting Min ing Methods of
+Inspira tion Consolidated Copper Co . Trans. AllIE, v. 55, 1916,
+pp. 218-231.
+
+5.
+
+Mac.Lennan, F. W. Subsidence From Block-Caving of Mialld Mine.
+1929 yea rbook , pp. 167-178.
+
+6.
+
+McNichols , F. S. Classification of Block-Caving and Draw Methods.
+Trans Aime, v. 190, 1951, pp. 33-38.
+
+7.
+
+McNichola s, F. S., V. C. Rogers, and M. S. Walker. An, Experimental Study
+c,f Cavi ng and Drawing Large Ore Bodies. Trans. AllIE, v. 163, 1956,
+pp. 156-197.
+
+8.
+
+Sisselman, R . Iron Ore in the U.S.: A Profile of Major Mining,
+Proces s ing Facilities. Min. Eng., September 1973 " pp. 45-65.
+
+9.
+
+Stoddard , A. C. History and Develo pment of Block Caving at the Mine s of
+the Ins piration Consolidated Copper Co. Trans. AllIE, v. 163, 1945,
+pp. 96- 120.
+
+Block Caving.
+
+Trans. AllIE, v. 163, 1945, pp. 121-144.
+
+AllIE,
+
+36
+
+APPENDIX A. --SAFETY REGUIATIONS AFFECTING BLOCK-CAVE OPERATIONS
+In general, Federal and State mining regulations make little or no
+specific reference to block-cave mining; however, some points should be made
+concerning pertinent regulations relative to underground support.
+Because of the small number of producing cave operations, individual
+State mining codes (referenced below) can only affect one or two mines:
+Arizona--San Manuel (~)l
+Colorado--Climax and Urad (1)
+Michigan--Mather
+
+Pennsylvania--Grace <.b?,)
+Wyoming--Sunrise @)
+
+However, State regulations generally parallel Federal regulations; in
+particular, the State of Michigan follows the Federal Code in lieu of having
+a State code.
+Federal and State regulations concerning underground support specify
+the use of t emporary or permanent support as required to maintain safe working
+conditions; specific support requirements are based on the characteristics of
+the property. Fire prevention must be considered in connection with artificial
+support since under conditions timber may contribute to the fire hazard. The
+Code of Federal Regulations (3, title 30, Chapter 1) states that fan housings
+and ducts must be fire resistant. Some regulations concerning work in grizzly
+and slusher drifts directly affect support design in these areas; for example,
+a mandatory regulation (57.9-103) states "Collars of open draw holes shall be
+kept free of muck and material."
+As the preceding examples illustrate, reference to support in blockcav.i ng is usually indirect rather than specific in content.
+
+1 Under lined
+
+numbers in parentheses refer to items in the list of references
+preceding the appendixes.
+
+37
+APPENDIX B. --BLOCK-CAVE MINE INJURIE:l
+The tables in this appendix clas sify underground injuries in four blockcave mlnes in a manner that should de lineate the safety p:coblem involved in
+underg:round artificial support. The data base is all reported lost-time
+injuri,~s occurring in 1971 and 1972 at four large block-cave mines.
+"Accident"
+or "injury" as subsequently used refers to the circwnstanc:es of a lost-time
+accidental injury as reported to the Bureau of Mines, Fon" 6-1435. Reports
+were mmually examined and catagorized . By definition th.!se injuries are
+temporarily disabling. Use of a standard time-loss charg" for pennanent
+partia l disability is noted in the tables (11).1 This provides a reasonably
+sized and recent data base for typical caving operations. The reporting
+method changed in 1973 and would not be consistent with pJ:evious reports.
+Each cave mine is unique in its mining method, sUPPOJ:t requirements,
+material availability, etc., and since there are only a few large cave mines
+in opeJ:a tion, there would be no point in summarizing or analyzing support
+problems in terms of a single "typical" operation.
+Accident Classification
+The best "guess" of accident locat ion is estimated from the accident
+ca'tegory and knowledge of the particul a r mine. Although i.t would be desirable
+to claHsify accidents by location and also to determine whether an incident
+concerne'd original installation or maintenance, the brevity of the reports'
+descriptions generally precludes this approach. It would also be desirable
+to iso:.a te maintenance accidents from the total accident base, but again
+this i!: not possible with the data base.
+The classifications used in the follOWing paragraphs suggested themselves
+du:dng reviel< of the accident descriptions and are inte nd€,d for the purposes
+of thi!: study only.
+Ground-Fall and Support Injuries (I)
+Classification I considers all lost-time underground injuries that are in
+any way related to falls of ground or ground support. Th€,se injuries a re
+suhclassified as follows:
+(a) Ground fall during support installation.--These injuries are a
+direct result of falls of ground in the immediate vicinity and during the
+inHtallation of any type of artificial support. The accidents usually resulted
+fr(nn disturbing the back (overhead rock) while installing a support member,
+but SOlle occurred while barring down in preparation for su.pport installation.
+(b) Ground fall in a working place, not during support installation.-These injuries were generally the result of falls of breast or back while
+dri.lling, but also includes all falls occurring while a man was working in the
+'1 Under lined
+
+numbers in parenthes es
+preceding the appendixes.
+
+ref,~ r
+
+to items in the list of references
+
+38
+
+area. Falls when barring down where support was not be be insta lled a re
+included.
+(c) Support installation--not ground fall.--These injuries generally
+occurred while handling or assembling members at the installation point,
+excluding the above. In concreting, this category includes cement burns.
+(d) Incidental to support.--These injuries usually occurred while
+handling support material other than at the time and place of actual installation. (Any injury, excluding (c) above, that could be identified with a
+specific support item was included.) Occasional accidents were included that
+appeared to be the result of a specific type of support (other than material
+handling) such as "struck head on broken lagging" or "arcing on steel post."
+Injuries that appeared to be independent of the nature of support are excluded.
+(e) Ground fall. undisturbed.--Injuries due to a truly undisturbed fa ~ l
+of ground are rare enough to be considered a "freak accident." Falls of ':;.
+ground in working places are shown in previous categories.
+Run of Ore (II)
+Although injuries in classifica tion II are predominantly the result of
+falling rock, this hazard is inherent to a caving method and is not a ground
+support consideration. In addition to injuries occurring directly from
+falling ore , injuries resulting from barring hangups, breaking boulders on
+grizzlies, etc., are included. Most injuries occur in grizzly or slusher
+drifts; and occasionally at car-loading points. Accidents occurring in
+grizzly or slusher areas not directly attributable to ore flow are excluded.
+Not Related to Ground FaIlor Support (III)
+All remaining underground injuries are included in classification III.
+The bulk of these involve rock breaking, underground utilities or haulage .
+Tables B-1 through B-6 and the discussion of mine 4 (p. 42) summarize
+accidents at four principal block-cave mines for 1971-72. Tables B-7, B-8, and
+B-9 are compilations of the previous tables; in table B-7 and B-8 entries
+are percentages , and in table B-9 they are accumulated totals.
+
+39
+TABLE B-1. - Mine 1:
+
+1971 accident summary
+
+(256 lost-time injuries, 222 underground injuries;
+total employment 1,900, 41,700 tpd)
+Classification
+
+No.
+
+A1 1 ground-fall and support injuries .•.•• .
+Ground fall during support inst a llation.
+b . Ground fall in a working place, not
+during support installa tion .••.....•••.
+c. Support insta llation--not ground fall. ••
+d. Incide nta l to support •...•...•..•.. • •..•
+e. Ground fa 11--undis turbed ••.•.•. • . ......•
+II. Run of or e . ... .............. . ... . ... . ....
+III. Not r e late d to ground f a ll or support1 ••
+
+57
+15
+
+1.
+
+a.
+
+T-::Ita 1 .. . . ... . .... . .. . ........... .. .... . ..
+
+11
+
+16
+15
+0
+59
+105
+221
+
+Lost time,
+days
+1,027
+295
+
+Av severity
+(days/No. )'
+18.0
+19.7
+
+128
+153
+451
+0
+1,449
+1 715
+4 191
+
+11.6
+9.6
+30.1
+0
+24.6
+16.3
+19.0
+
+1 1 fa t .. 1l.ty excluded.
+TABLE B-2. - Mine 1:
+
+1972 accident swmru~
+
+(255 lost-time injurie s , 187 underground injuries;
+total employment 2,000, 61,000 tpd)
+Classifica tion
+
+No.
+
+Al 1 ground-fa ll and support injuries •....•
+;round fall during support installation.
+h . ;round fall in a working place , not
+during support installation . • .. . ....•• •
+c . :uppor t insta 11ation--not ground fall. ••
+d.
+J:ncidenta1 to support .. . . . . ... ..... . ... .
+e. • ( :round fa1l--undisturbed • . .•.•... . •...••
+II. Rl m of ore 1 • • • . • . . . . . • . • • . • . • • • ••••••••••
+III. t lot related to ground £a 11 or support2 ••
+Te ,ta 1. . . ... . ..•................••••...•••
+12 f a t a. lities excluded.
+8 1 f a t a lity excluded.
+
+47
+13
+
+1.
+
+••
+
+11
+
+14
+9
+0
+54
+83
+184
+
+LOSi: time ,
+days
+915
+371
+
+Av severity
+(days/No. )
+19.5
+28.5
+
+116
+125
+303
+0
+436
+1 375
+2 726
+
+10 . 5
+8.9
+33.7
+0
+
+8.1
+16.6
+14.8
+
+40
+TABLE B-3. - Mine 2:
+
+1971 accident summary
+
+(82 lost-time injuries, 71 underground injuries;
+underground employment 1,188, 38,466 tpd)
+Classification
+
+No.
+
+Lost time ,
+days
+52
+12
+
+Av severity
+(days/No. )
+7.4
+6.0
+
+All ground-fall and support injuries •..•••
+7
+Ground fall during support installation.
+2
+Ground fall in a working place, not
+during support installation •.•..•.•••••
+0
+0
+0
+c. Support installation--~ ground fall. ••
+10
+2
+5.0
+d. Incidental to support ••.•.•.•..•...•..••
+30
+10.0
+3
+e. Ground fa ll--undis turbed •.•..•.•.•.•.•••
+0
+0
+0
+1357
+39.7
+II. Run of ore .... .. . ....... . ................
+9
+15 387
+97.9
+III. Not related to ground fall or support
+55
+81.6
+Tota 1. ••.•.•••....•••.••.•.•••. . •.••••.••
+5 796
+71
+lIncludes standard time loss charge for permanent-partial disability (11).
+I.
+
+a.
+b.
+
+TABLE B-4. - Mine 2:
+
+1972 accident summary
+
+(49 lost-time injuries, 41 underground injuries;
+underground employment 949, 38,168 tpd)
+Classification
+
+No.
+
+Lost time ,
+days
+148
+0
+
+Av severity
+(davs/No. )
+29.6
+0
+
+All ground-fall and support injuries .•..•.
+5
+0
+Ground fall :during support installation.
+Ground fall in a working place, not
+during support installation • • .....•.. ••
+7.8
+31
+4
+c. Support installation--~ ground fall. •.
+1
+117
+117.0
+0
+d. Incidental to support •....•.•.•.•.••.•••
+0
+0
+0
+0
+e. Ground fall--undis turbed •..•.•... .• ...••
+0
+1185
+II. Run of ore .. ...... ... ........ ...... ......
+6
+30.8
+1968
+30
+32.3
+III. Not related to ground fall or support •••
+Tota 1. •..•...............•........•...•••
+41
+1 301
+31. 7
+lIncludes standard time loss charge for permanent-partial disability (11).
+I.
+
+a.
+b.
+
+41
+TABLE B-5. - Mine 3:
+
+1971 accident summarj[
+
+(88 lost-time injuries, 86 underground injuries;
+total emplOyment 740, 7,555 1tpd)
+Cl as s iHca tion
+
+No.
+
+-1.
+
+~
+
+Lost time ,
+days
+!i66
+47
+
+Av severity
+(days/No. )22.6
+9.4
+
+All ground-fall and support injurie.s .•••••
+25
+Gl :ound f a ll during support ins ta lla tion.
+5
+b.
+Gl:ound f a ll in a working place, not
+124
+luring support installation •...•..... . .
+5
+6
+119
+c. SI Ipport insta11ation--not ground fall. • •
+1:~71
+d. 11 Icidenta 1 to support . .• " .•. •...... ..• •
+8
+e. G1 :ound f a 11--undisturbed •.........•...••
+1
+5
+1 :~71
+15
+II. RUl I of ore . .... ...... .. ..................
+III. N. lt rela ted to ground fall or support .•.
+46
+914
+86
+1,751
+Tol :a 1 ... . . . ..•.... . ...........•....•..•. .
+1 Includes standard time loss charge for permanent partial disability
+a.
+
+TABLE B-p. - Mine 3:
+
+24.8
+19.8
+33.9
+5.0
+18.1
+19.9
+20.4
+
+ill).
+
+1972 accident summal~
+
+(78 lost-time injuries, 77 underground injuries;
+total employment 740, 7 ,555 1tpd)
+
+L
+
+Classification
+
+No.
+
+All ground-fall and support injuries .•••••
+Gl :ound fall during support installation.
+Gl :ound fall in a working place, not
+( luring support instal l a tion •....... . ...
+C.
+SI Ipport insta11ation--not ground fall. . •
+d.
+II Icidenta 1 to support ..•..•.• _•.••....•.
+e. Gl :ound fa11--undisturbed •....•.•...•.. • •
+
+25
+6
+
+a.
+b.
+
+II.
+
+RUl 1 of ore .. . . .... ............. . .........
+
+III.
+
+N( It rela ted to ground fall or support .••
+
+5
+8
+6
+0
+14
+38
+
+TOI :a 1. . _.. _........ . .. . . . .... ..... ......•
+
+77
+
+Lost time ,
+days
+315
+58
+
+Av severity
+(days/No.)12.6
+9.7
+
+47
+83
+1.27
+0
+
+9.4
+10.4
+21.2
+0
+14.4
+9.7
+11.5
+
+~~Ol
+
+:170
+!l86
+
+42
+Mine 4:
+
+Accident summary
+
+In 1971 there were 12 lost-time injuries, including 9 underground
+injuries. There were 300 miners underground; production was 8,000 tpd.
+Four of the nine underground accidents are pertinent to thi s study.
+Three can be classed as "Ground fall in a working place, not during support
+installation." All three were serious injuries (multiple fractures), and
+the lost time was undetermined since the employee was not working at
+reporting time. The fourth accident is classed "run of ore" with standard
+time loss charge of 300 days for a permanent partial disabi1ity--partia1
+amputation of right thumb.
+In 1972 there were seven lost-time injuries, of which five were underground injuries. As in 1971, there were 300 miners underground and production
+was 8,000 tpd.
+Two of the five underground accidents are relevant to this study. One
+was a "support installation--not ground fall" accident with 14 days lost; the
+other was an "incidental to support" accident with 29 days lost.
+
+43
+
+- . - Distribution of underRround in1uries in three mines • 1971'
+
+T.\BLE B 7
+
+Classification
+I.
+
+a.
+
+b.
+c.
+d.
+
+e.
+
+Mine 1
+
+Groun :I fall and support as percent of total. . , , .. .• , , .. , .
+
+,25.B
+
+Gro und fall during support ins ta lla ti on as percent of
+gr ound f a ll and support total. , , , , , ..•.. . .......... ...
+
+,26.3
+
+Gro und fall, working p1ace--not during support insta11a tion as percent of ground fall and support tota 1. ..• .
+Sup:port insta 11ation--not ground fall as percent of
+gr :)Und fall a nd support total. • .. ...... . •. •...... .•..•
+Inc identa1 to support as percent of ground fall and
+su'pport total. ••........ . ........................•...•
+Gro llnd fall, undisturbed as percent of ground fall and
+su:?port total. ••.•.•.•• . ...•..........................
+
+24.5
+
+Mine 2
+9.9
+0,9
+
+Mine 3
+29.1
+32.3
+
+28.6
+23.1
+
+20.0
+8.3
+
+None
+
+1Q.:.Q
+
+2B.7
+,19.3
+12.5
+
+21.9
+
+28.1
+'14.9
+
+2B.6
+19.2
+
+2l.O
+
+.26.3
+·,3.9
+
+42.9
+57.7
+
+32.0
+47.9
+
+24.0
+
+4 .0
+0.9
+12.7
+17.4
+,26.7
+.)f
+total.
+..
+•.•.........•......•.••
+II. Run
+ore as percent of
+34.6
+6.2
+15.5
+77.5
+53.5
+~+7 .5
+III . Unr e lated injuries as percent of total. ....... '.' .......
+,.0.9
+92.9
+52.2
+'The nume " ator ~s ~ndica t~ve of the number of ~njuries, the denominator denotes days
+:~one
+
+None
+
+lost--both values are expressed as a percentage.
+
+Mine 4 had too few injuries for this type of summary.
+TABLE B-B
+
+- Distribution of underRround in 1uries in thrl'.e mines
+
+Classification
+Groun, I fall and support as percent of total. • ....•.••••••
+
+I.
+a.
+
+b.
+
+'0.
+
+d.
+
+Ie.
+
+II.
+
+Gr01 md fall during support installa tion as percent of
+gr ound f a ll and support tota 1 .. . . ... .... .... . .. . ......
+
+GrOl md fall, working p1ac e - -~ during support insta11a t10n as percent of ground fall and s upport total. ....
+SUPI lort insta11ation--not ground fall as percent of
+gr< lUnd f a ll and support tota 1. ....••.•••.....•.•.•.•••
+
+IncJ',dental to support as percent of ground fall and
+SUI 'port total. .....•.•..•.•.•. .• .•••.•• . • ......•.••.••
+
+• 1972 '
+
+M:ine 1
+25 .5
+'13.6
+
+Mine 2
+12 .2
+11.4
+
+Mine 3
+32.5
+35.6
+
+p.7
+
+None
+
+24.0
+18.4
+
+20 .5
+
+BO.O
+
+;13.4
+12.7
+
+20 .9
+
+;19 . B
+
+1Q:..Q.
+
+13 .7
+
+79.0
+
+;[9.1
+33.1
+
+None
+
+GrOt md fall, undisturbed as percent of ground fall and
+SUI 'port total. ...........................•.•...•••••••
+
+None
+
+Run of ore as percent of total. .. . .•.•...••• •••. ••.•••••
+
+;~9 .3
+
+16.0
+!~
+
+None
+14.6
+14.2
+
+20.0
+14.9
+32.0
+26.3
+24 . 0
+40.3
+
+None
+
+1B.2
+22.7
+
+49.4
+ll...l
+50.4
+74.4
+41.8
+'The numerator 1S indicative of the number of ~njuries, the denominator denotes day
+los t--both values are expressed as a percentage.
+Mine 4 h •.d too few injuries for this type of summary .
+III.
+
+Unn •1ated injuries as percent of total. •..... •• ..•••.••
+
+44
+Discussion of Injury Data
+Due to the brevity of the accident descriptions, a considerable amount of
+judgment was necessarily involved in classification. Note the number-ofinjuries distribution in tables B-7 and B-8 for the same mine, in 1971 and
+1972; similiarity of the percent distribution, between the 2 years, indicates
+a reasonable consistency in evaluating accidents . The mines varied considerably as to the completeness of detail in the accident and injury description,
+and this report has been conservative in assigning injuries to the ground
+support category; injuries of questionable description were not included.
+Note that the data base is only for 2 years; thus, caution must be exercised
+in drawing overall conclusions, particularly in regard to severity.
+The number of injuries appears to be a much more consistent basis for
+evaluating the hazards of a given situation than time lost. Factors comp licating "lost time" and "severity" evaluations are (1) the infrequency and thus
+unpredictability of extremely serious (much time off) injuries, and (2) the
+high time-lost values assigned (according to standard time-lost charges) to
+relatively infrequent injuries resulting in permanent partial disabilities.
+Fatal accidents were excluded from the tables due to the high time-lost
+charge of 6,000 days. To maintain consistency they were excluded from both
+number of injuries and time-lost tabula tions. Also, the rarity, seriousness,
+and generally unique nature of the fatal accidents suggested that they should
+be examined individually, and this was done.
+Another general conclusion is that support-related injuries are divided
+into approximately even groupings within subclassifications a through d. It
+becomes obvious, strictly from the safety aspect, that support problems do
+not result from the inadequacy of support presently used, but from all phases
+of its handling .. installation, and maintenance. The balance of suppor,trelated injuries result from an absence of support.
+Individual Mine Comments (see table B-7)
+A comparison of the underground hazard of the four mines concerned is
+shown below (1971 injuries):
+Injuries per
+man-shift
+Mine
+6. 2x 10-4
+Mine 2...... ...... .........
+2.8Xl0-4
+Mine 3. . . . . . . • . . . . . . . . . • • • •
+5. 7x 10-4
+Mine 4.....................
+.9x l0-4
+
+1................ .....
+
+Mine l.--The large number of injuries provided the most valid basis for
+accident classification. Although the total number of injuries in 1972 was
+considerably less than in 1971, the percentage distributions did not change
+significantly.
+
+45
+A 1969 fatality was the direct result of fall of support material
+(concrete slab) during drift repair. A contributing factoT was disregard of
+t:he nec" ssity of some temporary support during repair. This accident would
+he clas,;ified under I-c, "Support installation--not ground fall."
+A 1971 fatality was the direct result of fall of ground while drilling
+t:he bac:< for bolting without the use of temporary (stull) :;upport. This
+accident is classified under I-a, "Ground fall during supp'Jrt installation."
+In 1972, two fatalities were the result of drawing ort! where running
+rock pulled the men from the grizzly drift into the transf.!r raise. This
+is not actually a support problem but would be of serious eoncern to the
+designe:: of a support system in the ' grizz ly drifts of this mine. C lassification of these accidents would be under II, "Run of ore."
+!!!.lle 2. --Extreme brevity of accident descriptions made injuries in this
+mine the most difficult to classify. It was apparent, howt!ver, that the
+percentage of support-related accidents was much less than at the other
+operations. Percentage distribution of the different accident subclassifications o:E support-related accidents are shown, but due to inadequate descriptions and small number of injuries, they are of questionab l e value.
+In 1969 a fatal accident was the direct result of a fall of unsupported
+ground :~n unde rcut development. This would be classified under I-b, "Ground
+fall in a work ing place, not during support installation." The undercutting
+mining method used at the time has since been abandoned.
+Mine 3 .--Good accident descriptions made this the eas i~est of the mines to
+summari'~This mine definitely has support and ground-fall problems as
+d.escribed earlier in this report.
+Mine 4.--This mine has by far the best safety record of the four mines
+studied,--rr;: fact, the difference in number of accidents if! a very startling
+figure. Undoubtedly the safety program is very good, and the mine is also
+most: fortunate in having competent footwall rock.
+In 1968 a fatal accident was the direct result of the fall of a concrete
+(support: mater ial) slab during slusher drift rehabilitation; it would be
+classifl.ed under I-c, "Support installation--not ground fall."
+Statistical Analysis
+A t 'easonable hypothesis to test is whether the type oj' injury--ground
+support or fall, run or ore, injury not related to ' either (If these--is evenly
+dist:ributed among the three mines. To make this test, the X2 goodness-of-fit
+test: was applied to the data of table B-9 (~). The test rejected the hypothesis tha.t acci dents are proportionally distributed among the mines; there is
+defi nitely a different accident distribution dependent on the mine involved.
+The statistic a l values of interest are chi-square of data : , 36.65, degrees of
+freedon = 4, and the test (or critical) chi-square value = 9.49 at the 0.05
+significance l evel. Since the tabula r value greatly exceeds the test value,
+
+46
+the conclusion is that mines differ as to type of accident. Thus, ground
+support contributes differently in each mine to the mine's total accident
+picture.
+TABLE B-9. - Summary of total injuries, 1971 and 1972,
+by injury type
+Injury type
+Ground support. •.....•.••. • ..... ••••
+Run of ore ....................... . ..
+Other •...... .. .••• . • . •..•.•.•.....•.
+
+Mine 2
+12
+15
+85
+
+Mine 1
+104
+113
+188
+
+Mine 3
+50
+29
+84
+
+Concluding Remarks--Safety Analysis
+The preceding discussion indicates that ground control problems are a
+major contributor to accidents in block-cave mines. Mine 4 has an outstanding
+accident record relative to the group. As to the overall accident picture,
+some specific comments are-1. Two recent fatalities occurred when the miners were rehabilitating
+massive concrete support.
+2. Roughly one-fourth of support-related accidents were 'materials
+handling" accidents.
+3. More critical consideration should be given to the need for some
+immediate temporary protection in unsupported working places.
+It is apparent that improvement of ground control procedures will
+result in a safer working environment, accompanied by an increase in
+efficiency and reduction in costs in block-cave mines.
+
+,
+
+" u. S. GOVERNMENT PRINTING OFFICE:: 1975 0 - 579-851
+
+
