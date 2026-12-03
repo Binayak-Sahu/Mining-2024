@@ -23,7 +23,7 @@ Summary: 14 all found · 1 with a miss · 5 outside the three books.
 | ppv | DGMS Technical Circular No. 7 of 1997 | — | not in the three law books (CEA, MMDR or DGMS circular) | — |
 | danger-zone | Opencast blasting provisions of CMR/MMR (regulation number not re-confirmed) | — | not in the three law books (CEA, MMDR or DGMS circular) | — |
 | restricted-neutral | CEA Safety Regulations, 2023, Reg. 102 | — | not in the three law books (CEA, MMDR or DGMS circular) | — |
-| act-17-18 | OSH Code 2020, s. 67 (sole manager; manager responsible for overall management, control, supervision and direction) and s. 7 (owner and agent jointly and severally responsible) | osh 67 | 0 numbers | all found |
+| act-17-18 | OSH Code 2020, s. 67 (sole manager; manager responsible for overall management, control, supervision and direction) and s. 7 (owner and agent jointly and severally responsible) | osh 67, osh 7 | 0 numbers | all found |
 | act-22-23 | OSH Code 2020, s. 38(1)(B) (Inspector-cum-Facilitator may prohibit work where there is urgent and immediate danger to life or safety in a mine) and s. 10 (notice of accidents causing death or ≥ 48 h disability), with OSH (Central) Rules 2026, rule 7 (notice of accidents and dangerous occurrences) | osh 38, osh 10, rules 7 | 1 numbers | all found |
 | act-hours | OSH Code 2020, ss. 25(1) and 70; OSH (Central) Rules 2026, rule 64(1) | osh 25, osh 70, rules 64 | 4 numbers | all found |
 | rescue-room | OSH (Central) Rules 2026, rule 125(1) | rules 125 | 2 numbers | all found |

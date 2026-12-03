@@ -35,7 +35,7 @@ function cites(c: string): { book: string; secs: string[] }[] {
   const cmr = c.match(/CMR(?:\/MMR)?(?: 2017)?,?\s*(?:Regs?\.?|Regulations?)\s*([\d(),\sa-z.]+)/i);
   if (cmr) out.push({ book: "cmr", secs: nums(cmr[1]) });
   else if (/CMR 2017, Reg/.test(c)) out.push({ book: "cmr", secs: nums(c.split("Reg")[1] ?? "") });
-  const osh = c.match(/OSH Code 2020,\s*(ss?\.[^;]*)/);
+  const osh = c.replace(/\([^()]*\s[^()]*\)/g, "").match(/OSH Code 2020,\s*(ss?\..*?)(?:OSH \(Central\)|$)/);
   if (osh) out.push({ book: "osh", secs: [...osh[1].matchAll(/(?:ss?\.|and(?: s\.)?|,)\s*(\d{1,3})/g)].map((m) => m[1]) });
   const rules = c.match(/Rules 2026,\s*rule\s*(\d{1,3})/);
   if (rules) out.push({ book: "rules", secs: [rules[1]] });
