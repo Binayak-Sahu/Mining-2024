@@ -201,7 +201,7 @@ export function UnitMap({ unitId }: { unitId: string }) {
             </div>
             {unit.id === "u10" && (
               <p className="t-secondary mt-3 max-w-[420px]" data-testid="path-law-note">
-                This unit is the overview. Each lesson ends with links to the law-book stops that hold the full law.
+                This unit is the overview. Lessons that touch the law end with links to the law-book stops that hold the full text.
               </p>
             )}
             {progress > 0 && (
