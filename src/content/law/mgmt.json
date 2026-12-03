@@ -2555,31 +2555,14 @@
       "secs": [
         20
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "1 : 29 : 300",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "remove one domino, stop the chain"
-        ],
-        [
-          0,
-          0.62,
-          "slips · lapses · mistakes · violations"
-        ]
-      ],
+      "tags": [],
       "cam": [
         174,
         68,
         50
       ],
       "fx": "rooffall",
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Heinrich",
@@ -3497,31 +3480,13 @@
       "secs": [
         27
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "filter self-rescuer: needs oxygen in the air",
-          "no"
-        ],
-        [
-          0.45,
-          -0.6,
-          "self-contained: works in any air",
-          "yes"
-        ],
-        [
-          0,
-          0.62,
-          "count every person out"
-        ]
-      ],
+      "tags": [],
       "cam": [
         201,
         62,
         70
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Apparatus",
@@ -3763,32 +3728,14 @@
       "secs": [
         29
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "pneumoconiosis can’t be cured",
-          "no"
-        ],
-        [
-          0.45,
-          -0.6,
-          "prevent it: control dust",
-          "yes"
-        ],
-        [
-          0,
-          0.62,
-          "initial + periodical medical examinations"
-        ]
-      ],
+      "tags": [],
       "cam": [
         147,
         36,
         46
       ],
       "fx": "spray",
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Diseases",
@@ -3906,26 +3853,14 @@
       "secs": [
         30
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "respirable: below about 5 µm",
-          "solid"
-        ],
-        [
-          0.45,
-          0.62,
-          "suppress at source, dilute, extract"
-        ]
-      ],
+      "tags": [],
       "cam": [
         793,
         36,
         54
       ],
       "fx": "spray",
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Respirable dust",

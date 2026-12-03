@@ -130,14 +130,15 @@ function NodeSheet({ book, node, open, onClose }: { book: LawBook; node: BoardNo
   } else {
     const { stop } = node;
     const screens = flow ? flow.stage.flow!.length + 1 : 0;
-    const cite = secsLabel(book, stop.secs);
+    const isMgmt = book.id === "mgmt";
+    const cite = isMgmt ? book.short : secsLabel(book, stop.secs);
     eyebrow = `${cite} · ${screens}${NNBSP}screens · ~${flow ? lessonMinutes(flow.lesson) : 1}${NNBSP}min`;
     title = stop.t;
     const first = stop.cards[0];
     body = (
       <div className="mt-4 space-y-4">
         {stop.tags.length > 0 && <LawTags tags={stop.tags} />}
-        {first?.n?.length ? <NumbersStrip nums={first.n.slice(0, 2)} /> : null}
+        {book.id !== "mgmt" && first?.n?.length ? <NumbersStrip nums={first.n.slice(0, 2)} /> : null}
       </div>
     );
     const href = `/law/${book.id}/${stop.id}/`;
@@ -159,7 +160,7 @@ function NodeSheet({ book, node, open, onClose }: { book: LawBook; node: BoardNo
           Start
         </Link>
       );
-    if (law) read = () => law.open(cite, stop.secs.map(String), true);
+    if (law && !isMgmt) read = () => law.open(cite, stop.secs.map(String), true);
   }
   return (
     <Dialog.Root open={open} onOpenChange={(o) => !o && onClose()}>
@@ -267,7 +268,7 @@ function Board({ book }: { book: LawBook }) {
         const i = all.indexOf(stop);
         return { kind: "stop", stop, slot: slot++, n: i + 1, prev: i > 0 ? all[i - 1] : null, state: lawStopState(book, stop.id, doneNow, free, master, current) };
       });
-      if (lv.lastOfChapter) {
+      if (lv.lastOfChapter && book.id !== "mgmt") { // no review items for Management stops yet
         const chDone = all.filter((s) => s.ch === lv.ch).every((s) => !!doneNow[s.id]);
         nodes.push({ kind: "warmup", level: lv, slot: slot++, due, state: !chDone && !free ? "locked" : warmDone ? "done" : "open" });
       }

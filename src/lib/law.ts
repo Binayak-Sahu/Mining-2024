@@ -98,6 +98,8 @@ export interface LawMcRef {
 /** Every multiple-choice item of a book in book order (situation first, then checks, per stop). */
 export function lawItems(book: LawBook, includeUnsourced = false): LawMcRef[] {
   const out: LawMcRef[] = [];
+  // Management stops (17D) are hand-written flows with no SRS items; their old situations and checks are never used.
+  if (book.id === "mgmt") return out;
   for (const st of book.stops) {
     if (!st.sourced && !includeUnsourced) continue;
     out.push({ key: `law:${st.id}@sit`, stopId: st.id, slot: "sit", item: st.sit });

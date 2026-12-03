@@ -1,0 +1,130 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 20, "Why accidents happen" (re-sourced in 17D.1). Every claim traces to research/mg-accident-causes.md. */
+export const MG_ACCIDENT_CAUSES: MgmtFlow = {
+  topic: "Why accidents happen",
+  summary: [
+    "In a US Bureau of Mines study of 338 underground accidents, 88% had several causal factors.",
+    "The injured worker's own error was involved in 93% of cases, but management was involved in 73%.",
+    "Management's role centred on procedures, training and equipment provision, so a worker's slip is rarely the whole story.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "A US Bureau of Mines study rated the causes of 338 underground injury accidents. In how many cases did more than one factor play a part?",
+      options: ["Under a third of them", "About half of them", "88% of them", "Every single one"],
+      answer: 2,
+      why: [
+        "Far more cases than that had several factors at work.",
+        "It was well above half. Multiple causes were the norm, not the exception.",
+        "88% of cases involved some combination of multiple primary factors, or primary and secondary factors.",
+        "Not quite every case. Just 12% involved only a single factor.",
+      ],
+      concept: "Most accidents have more than one cause",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "explain",
+      text: "Expert raters scored each accident on ten factors, such as management, physical environment, work task, equipment, and the errors and characteristics of the injured worker and co-workers. Each case's ratings added to 100, so more weight on one factor meant less on the rest.",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "explain",
+      text: "Human error was common. The injured worker's perceptual-cognitive-motor error was involved in 93% of cases and the main cause in almost half. It covered accepting a high level of risk, misjudging risk, failing to see a visible hazard, forgetting a step, and inattention.",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "misconception",
+      claim: "If the injured worker made an error, the worker's error is the whole explanation.",
+      truth: "Even with worker error in 93% of cases, 88% of cases had several factors. Management was involved to some degree in 73% of cases and was the main factor in 22%.",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "explain",
+      text: "The study tied management to failing to set up, maintain or enforce formal safe work procedures, failing to support an adequate equipment maintenance system, and applying inadequate solutions to safety problems. These are conditions around the worker, not the worker's own slip.",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "check",
+      q: "In the study, management was involved to some degree in about what share of accidents?",
+      options: ["About 73%", "About 14%", "About 38%", "About 93%"],
+      answer: 0,
+      why: [
+        "Management was involved to some degree in 73% of cases.",
+        "That is not the management figure. It is nearer how often social climate played a part.",
+        "That is not the management figure. It is nearer how often the miscellaneous factors played a part.",
+        "That is the share for the injured worker's own error, not for management.",
+      ],
+      hint: "Its average share of causality was second only to the worker's own error.",
+      concept: "Management was involved in most cases",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "situation",
+      role: "Manager",
+      scene: "A worker was hurt by a falling object. The shift report closes the case quickly. You are the manager reading it before it is filed.",
+      claimBy: "The shift supervisor",
+      claim: "The worker was careless. That is the cause, so there is nothing more to record.",
+      options: [
+        "Keep looking: accidents usually have several causes, management's among them",
+        "Agree: the injured worker's error is the one cause worth recording",
+        "Agree: management is rarely involved, so skip the procedures",
+        "Disagree: the work task alone explains almost every accident",
+      ],
+      answer: 0,
+      why: [
+        "In the study 88% of cases had multiple factors, and management was involved in 73%. Procedures, equipment and the task deserve a look as well as the worker.",
+        "Worker error was involved in most cases, but with several factors in 88% of cases, one cause is rarely the whole story.",
+        "Management was involved to some degree in 73% of cases, so it is far from rare.",
+        "Work task was involved in 76% of cases, but with several factors in 88% of cases, no single factor explains almost every one.",
+      ],
+      concept: "Look past the person at the whole system",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "explain",
+      text: "Raters also suggested countermeasures. The main management-related one was to provide the proper equipment for the job or task (88 cases), with lifting aids the largest single group. Enforcing standard operating procedures came next (52 cases), most often roof control procedures.",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "check",
+      q: "Which was the main management-related countermeasure raters proposed?",
+      options: [
+        "Provide the proper equipment for the task",
+        "Enforce standard operating procedures",
+        "Hire workers with more experience",
+        "Revise job assignment and scheduling",
+      ],
+      answer: 0,
+      why: [
+        "Proper equipment for the job or task came up in 88 cases, more than any other management-related countermeasure.",
+        "Enforcement of SOPs was the next most common, in 52 cases, fewer than equipment.",
+        "That was not one of the countermeasures raters proposed. Their management-related suggestions centred on proper equipment, enforcing SOPs and personal equipment.",
+        "Job assignment and scheduling was a separate category of countermeasure from the management ones.",
+      ],
+      hint: "Lifting aids were the largest single group within it.",
+      concept: "Equipment and enforced procedures lead the countermeasures",
+      src: ["usbm-sanders-1988"],
+    },
+    {
+      kind: "check",
+      q: "Where was management more heavily implicated in accident causes?",
+      options: [
+        "Fixed facilities such as maintenance areas and haulageways",
+        "Working sections, where conditions keep changing",
+        "Low-seam mines more than high-seam mines",
+        "Workers in their first years on the job",
+      ],
+      answer: 0,
+      why: [
+        "Management was more heavily implicated in fixed facilities than in more transient areas.",
+        "Working sections are the transient areas. There, physical environment was implicated more heavily.",
+        "It was the other way round: management was rated a lower source of causation in low-seam accidents.",
+        "None of the causal factor ratings was significantly correlated with age or experience.",
+      ],
+      hint: "Think of places where conditions are better controlled.",
+      concept: "Management shows up most where conditions are fixed",
+      src: ["usbm-sanders-1988"],
+    },
+  ],
+};

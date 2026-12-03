@@ -404,8 +404,8 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
                   <span className="truncate">Next stop</span> <ArrowRight size={18} className="shrink-0" aria-hidden />
                 </Link>
               ) : (
-                <Link href="/" className="btn-3d tone-safe flex-[1.4] !px-4">
-                  Expedition <ArrowRight size={18} aria-hidden />
+                <Link href="/law/" className="btn-3d tone-safe flex-[1.4] !px-4">
+                  Law books <ArrowRight size={18} aria-hidden />
                 </Link>
               )
             ) : nxt ? (

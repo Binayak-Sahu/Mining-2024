@@ -8,6 +8,7 @@
  */
 import type { FlowScreen, LawScreenMeta, Lesson, SituationRole, TheoryStage } from "./types";
 import { lawArrange, type LawBook, type LawItem, type LawStop } from "./law";
+import { MGMT_FLOWS } from "../content/mgmtFlows";
 
 /** Icon role for the badge, picked from the role as written (the text itself is shown unchanged). */
 export function roleIcon(role: string): SituationRole {
@@ -58,7 +59,32 @@ function mcScreen(book: LawBook, stop: LawStop, key: string, item: LawItem, kind
   return { kind, q: item.q, options, answer, why, concept: stop.t, src: [], law: meta };
 }
 
+/**
+ * Management book (17D): a re-sourced stop plays a hand-written ConceptFlow from `src/content/mgmtFlows.ts` (the old card
+ * text is never shown). No SRS keys: its screens carry no law cite and the numbers drill and Legislation paper skip it.
+ */
+function mgmtFlow(book: LawBook, stop: LawStop): LawFlow {
+  const m = MGMT_FLOWS[stop.id];
+  if (!m) throw new Error(`mgmt stop ${stop.id} has no flow in mgmtFlows.ts`);
+  const flow = m.flow;
+  const stage: TheoryStage = {
+    kind: "theory",
+    title: stop.t,
+    lines: [],
+    sim: "",
+    hotspots: [],
+    drawers: [],
+    codex: { id: `law:${stop.id}`, title: stop.t, bullets: [] },
+    flow,
+    flowSummary: m.summary,
+  };
+  const lesson: Lesson = { id: stop.id, unitId: `law-${book.id}`, title: stop.t, subtitle: `${book.short} · ${m.topic}`, stages: [stage] };
+  const mc = flow.filter((f) => f.kind === "predict" || f.kind === "situation" || f.kind === "check").length;
+  return { lesson, stage, keys: flow.map(() => null), mc };
+}
+
 export function lawFlow(book: LawBook, stop: LawStop): LawFlow {
+  if (book.id === "mgmt") return mgmtFlow(book, stop);
   const flow: FlowScreen[] = [];
   const keys: (string | null)[] = [];
   const secs = stop.secs.map(String);
