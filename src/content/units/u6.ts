@@ -24,7 +24,7 @@ export const U6: Unit = {
           kind: "theory",
           title: "Depillaring hands the load to the goaf edge",
           lines: [
-            "Pull the last stook and the overburden's weight must find somewhere new to rest: no set of props can carry it.",
+            "Pull the last pillar and the overburden's weight must find somewhere new to rest: no set of props can carry it.",
             "In development, the pillars carry the overburden; in depillaring, each goaf throws an abutment load onto the pillars and solid around it.",
             "Weak roof usually breaks right at the breaker posts; a massive sandstone roof can bridge a wide span until the pressure arch breaks down and the remnants collapse at once, with an air blast.",
           ],
@@ -43,7 +43,7 @@ export const U6: Unit = {
             id: "u6-depillaring",
             sims: ["u6-thick"],
             title: "Depillaring & goaf behaviour",
-            bullets: ["Development: pillars carry the overburden; depillaring: abutment load on pillars and solid round the goaf", "Poor caving leaves more load on the pillar line", "Massive roof bridges, then can collapse at once: air blast", "Keep the un-collapsed area small; bring the goaf down regularly", "Goaf-edge supports: four-sides-sawn sleepers, corner props first", "Final stump guards the widest span (US research: leave one sized not to stop caving)"],
+            bullets: ["Development: pillars carry the overburden. Depillaring: abutment load falls on pillars and solid", "Poor caving leaves more load on the pillar line", "Massive roof bridges, then can collapse at once with air blast; keep the un-collapsed area small", "Goaf-edge supports: four-sides-sawn sleepers, corner props first", "Last stump guards the widest span; size it to hold the roof without stopping caving"],
             tags: ["depillaring", "goaf", "air blast"],
           },
           flow: U6L1_FLOW,
@@ -426,7 +426,7 @@ export const U6: Unit = {
           codex: {
             id: "u6-blockcave",
             title: "Block caving & draw",
-            bullets: ["Undercut → cave climbs as ore is drawn → withdraw at the extraction level", "Cavability: mining rock mass rating against undercut hydraulic radius (area ÷ perimeter) shows stable, transitional or caving", "Draw evenly: keeps the ore–waste contact at its original angle", "Drawpoint spacing tied to fragmentation: coarser → wider", "Hazards: hang-ups, packed drawpoints, water and mud inflow, subsidence"],
+            bullets: ["Undercut → cave climbs as ore is drawn → withdraw at the extraction level", "Cavability: rock mass rating against undercut hydraulic radius (area ÷ perimeter)", "Draw evenly: keeps the ore–waste contact at its original angle", "Drawpoint spacing tied to fragmentation: coarser → wider", "Hazards: hang-ups, packed drawpoints, water and mud inflow, subsidence"],
             tags: ["block caving", "draw control"],
           },
         },

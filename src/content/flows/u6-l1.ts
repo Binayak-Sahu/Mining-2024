@@ -54,7 +54,7 @@ export const U6L1_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "Weak roof usually breaks right at the breaker posts, on the goaf side, which gives good conditions on the line. In Indian depillaring panels, goaf-edge supports must be four-sides-sawn sleepers, with props set at each cog's corners before the cog is built.",
-    visual: { focus: [1, 3] },
+    visual: { focus: [3] },
     src: ["chase-mark-1997", "cmr-2017"],
   },
   {
@@ -96,7 +96,7 @@ export const U6L1_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Sirdar",
-    scene: "Night shift, depillaring district. The supportsman is building goaf-edge cogs from round props left over from development, and plans to set the corner props afterwards to save time.",
+    scene: "Night shift, depillaring district. The supportsman builds goaf-edge cogs from round props left from development, and will set the corner props afterwards.",
     claimBy: "The supportsman",
     claim: "A cog is a cog. Round timber holds as well, and the corner props can wait.",
     options: [

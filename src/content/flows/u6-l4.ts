@@ -73,7 +73,7 @@ export const U6L4_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "In true block caving the draw is spread evenly over the whole area. With slushers, the freer-running drawpoints are the ones most easily overdrawn; LHDs give more draw control and flexibility.",
-    visual: { focus: [1, 2] },
+    visual: { focus: [1] },
     src: ["usbm-caving-1984", "nptel-ugmetal"],
   },
   {
