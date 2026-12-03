@@ -12,7 +12,7 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
     {
       kind: "predict",
       q: "A fire breaks out in a below-ground mine but no one is injured. Does the employer have to report it?",
-      options: ["Yes, as a dangerous occurrence, even with no injury", "No, only injuries are reportable", "Only if the fire lasts a full shift", "Only if the Inspector asks"],
+      options: ["Yes, as a dangerous occurrence, even with no injury", "No, only accidents that injure someone are reportable", "Only if the fire burns for longer than a full shift", "Only if the Inspector asks for a report later"],
       answer: 0,
       why: [
         "OSH (Central) Rules 2026, rule 7(3) and (4): dangerous occurrences, including spontaneous heating or outbreak of fire or smoke in below-ground mines, are reported whether or not they cause injury.",
@@ -66,15 +66,15 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
     },
     {
       kind: "situation",
-      role: "Manager",
+      role: "Surveyor",
       scene: "Water breaks in from an old working into a district. The pumps cope and nobody is hurt. The shift in-charge wants to log it in the shift book only.",
       claimBy: "The shift in-charge",
       claim: "No one was hurt, so there is nothing to report outside the mine.",
       options: [
-        "Report it as a dangerous occurrence: an inrush of water is a listed class",
+        "Report it: an inrush of water is a listed dangerous occurrence",
         "Agree: no injury, so only the shift book is needed",
-        "Wait to see if the pumps fail before deciding",
-        "Report it only if production is lost",
+        "Wait and see whether the pumps keep coping before deciding",
+        "Report it only if production is lost for a full shift",
       ],
       answer: 0,
       why: [
@@ -90,10 +90,10 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
       kind: "check",
       q: "What must an inquiry report under rule 179 contain?",
       options: [
-        "Conclusive findings, with recommendations to prevent a recurrence",
-        "Only the names of the injured",
-        "A cost estimate for repairs",
-        "A statement of the employer's insurance cover",
+        "Conclusive findings and recommendations to prevent repeats",
+        "Only the names and addresses of the injured persons",
+        "A cost estimate for repairs and lost production",
+        "A statement of the employer's insurance cover and claims",
       ],
       answer: 0,
       why: [
@@ -110,10 +110,10 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
       kind: "check",
       q: "In its inquiry, what does the competent person identify alongside the persons believed responsible?",
       options: [
-        "The hazardous condition that caused the accident or dangerous occurrence",
-        "The weather on the day",
-        "The production target of the shift",
-        "The salary of those involved",
+        "The hazardous condition that caused the occurrence",
+        "The weather and visibility on the day of the accident",
+        "The production target set for the shift concerned",
+        "The salary grades of those who were involved",
       ],
       answer: 0,
       why: [

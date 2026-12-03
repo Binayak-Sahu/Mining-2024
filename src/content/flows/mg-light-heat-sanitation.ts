@@ -43,7 +43,7 @@ export const MG_LIGHT_HEAT_SANITATION: MgmtFlow = {
       kind: "check",
       q: "What does the rule on emergency lighting require of its energy source?",
       options: [
-        "It is independent of the general lighting installations",
+        "It is independent of the general lighting",
         "It is the same circuit as the general lighting",
         "It is a hand lamp kept by the shift in-charge",
         "It is switched on by hand when the lights fail",
@@ -71,7 +71,7 @@ export const MG_LIGHT_HEAT_SANITATION: MgmtFlow = {
       claimBy: "A loader",
       claim: "Water from a tap is water you can drink, so no sign is needed.",
       options: [
-        "Mark water that is unsafe to drink, or meant for other uses, as such",
+        "Mark water that is unsafe to drink or meant for other uses",
         "Agree: any tap on the site gives drinking water",
         "Leave it unmarked and tell workers once at the next meeting",
         "Mark only the drinking supply and say nothing about the rest",
@@ -95,10 +95,10 @@ export const MG_LIGHT_HEAT_SANITATION: MgmtFlow = {
       kind: "check",
       q: "Which of these is a requirement for a latrine under the Rules?",
       options: [
-        "It is under cover and partitioned off for privacy, with a proper door and fastenings",
-        "It is open to the sky so that it airs out",
-        "It is shared by all groups to save space",
-        "It is cleaned only when a supervisor complains",
+        "It is under cover and partitioned off for privacy",
+        "It is open to the sky so that it airs out well",
+        "It is shared by all groups of workers to save space",
+        "It is cleaned only when a supervisor complains about it",
       ],
       answer: 0,
       why: [

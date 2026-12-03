@@ -43,10 +43,10 @@ export const MG_RISK_ASSESSMENT_SMS: MgmtFlow = {
       kind: "check",
       q: "Which of these is the last step in regulation 104(2)'s order of measures?",
       options: [
-        "Personal protective equipment and monitoring, for the risk that remains",
-        "Controlling the risk at source",
-        "Eliminating the recorded risk",
-        "Minimising the risk",
+        "PPE and monitoring, for the risk that remains",
+        "Controlling the recorded risk at its source",
+        "Eliminating the recorded risk altogether",
+        "Minimising the risk to the extent possible",
       ],
       answer: 0,
       why: [
@@ -66,15 +66,15 @@ export const MG_RISK_ASSESSMENT_SMS: MgmtFlow = {
     },
     {
       kind: "situation",
-      role: "Manager",
+      role: "Engineer",
       scene: "A new haulage section opens. The risk register is filled in, but the manager plans to keep it in a locked drawer so it does not worry the workforce.",
       claimBy: "The mine owner",
       claim: "The risk records are management papers. Workers do not need to see them.",
       options: [
-        "Make the records available for inspection by the employees",
-        "Agree: keep them with management only",
-        "Share them only with the union leader",
-        "Show them only if the Inspector asks",
+        "Make the records available for employees to inspect",
+        "Agree: keep them with the management team only",
+        "Share them only with one union representative",
+        "Show them only when the Inspector asks to see them",
       ],
       answer: 0,
       why: [
@@ -90,10 +90,10 @@ export const MG_RISK_ASSESSMENT_SMS: MgmtFlow = {
       kind: "check",
       q: "Who receives a copy of the Safety Management Plan, and what may that person do?",
       options: [
-        "The Regional Inspector, who may order modifications in writing",
-        "The District Magistrate, who approves it",
-        "The workers' union, which signs it off",
-        "No one outside the mine",
+        "The Regional Inspector, who may order changes in writing",
+        "The District Magistrate, who must approve it in writing",
+        "The workers' union, which must sign the plan off",
+        "No one outside the mine unless an accident occurs",
       ],
       answer: 0,
       why: [
@@ -110,10 +110,10 @@ export const MG_RISK_ASSESSMENT_SMS: MgmtFlow = {
       kind: "check",
       q: "Hazards were assessed when the plan was written. What does regulation 104 require afterwards?",
       options: [
-        "Periodic review of the hazards and risks, consulting the safety committee",
-        "Nothing, unless an accident happens",
-        "A review only when the owner changes",
-        "A review only when the Inspector orders it",
+        "Periodic review of hazards and risks with the safety committee",
+        "Nothing further, unless a serious accident happens",
+        "A review only when the mine changes owner or agent",
+        "A review only when the Inspector orders one in writing",
       ],
       answer: 0,
       why: [

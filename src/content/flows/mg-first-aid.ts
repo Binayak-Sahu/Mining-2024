@@ -12,7 +12,7 @@ export const MG_FIRST_AID: MgmtFlow = {
     {
       kind: "predict",
       q: "A worker is hurt at a mine and is conscious. Under rule 54, who should the injury be reported to first?",
-      options: ["The worker or supervisor holding a first-aid certificate", "The mine manager only", "The Inspector-cum-Facilitator", "The worker's family"],
+      options: ["The worker or supervisor with a first-aid certificate", "The mine manager, who then calls a first aider", "The Inspector-cum-Facilitator for the area", "A family member or friend of the worker"],
       answer: 0,
       why: [
         "OSH (Central) Rules 2026, rule 54(vi): the injured employee reports to the worker or supervisor who holds a first-aid certificate, who arranges first aid.",
@@ -43,10 +43,10 @@ export const MG_FIRST_AID: MgmtFlow = {
       kind: "check",
       q: "Who is responsible for speedy transport of an injured employee to the nearest dispensary or hospital?",
       options: [
-        "The employer or their representative, preferably by a proper ambulance van",
-        "The injured employee's own family",
-        "The first aider alone, by any means available",
-        "The nearest police station",
+        "The employer, preferably by a proper ambulance van",
+        "The injured employee's own family or colleagues",
+        "The first aider alone, using any vehicle at hand",
+        "The nearest police station or panchayat office",
       ],
       answer: 0,
       why: [
@@ -71,10 +71,10 @@ export const MG_FIRST_AID: MgmtFlow = {
       claimBy: "The station in-charge",
       claim: "Restocking is not urgent. A station only has to exist on the plan.",
       options: [
-        "Keep the equipment in good order and replenish it whenever necessary",
-        "Agree: having a station listed is enough",
-        "Replenish only when the Inspector visits",
-        "Move the supplies to the manager's office",
+        "Keep the equipment in good order and replenish it",
+        "Agree: having a station on the plan is enough",
+        "Replenish only when the Inspector next visits",
+        "Move the supplies to the manager's office for safety",
       ],
       answer: 0,
       why: [
@@ -90,10 +90,10 @@ export const MG_FIRST_AID: MgmtFlow = {
       kind: "check",
       q: "Which record must be kept in the mine office under rule 54?",
       options: [
-        "An up-to-date list of all first-aid stations in the mine",
-        "A log of every dressing used",
-        "A list of all workers' blood groups",
-        "A copy of each first aider's training notes",
+        "An up-to-date list of all first-aid stations",
+        "A log of every dressing and bandage used",
+        "A list of the blood groups of all workers",
+        "A copy of each first aider's training certificate",
       ],
       answer: 0,
       why: [
@@ -110,10 +110,10 @@ export const MG_FIRST_AID: MgmtFlow = {
       kind: "check",
       q: "At a mine, a supervisor holds a valid first-aid certificate. What must they do while on duty?",
       options: [
-        "Carry a first-aid outfit, securely packed against dirt and water",
-        "Keep a first-aid box in the office only",
-        "Carry nothing unless working below ground",
-        "Wait for the station in-charge to bring supplies",
+        "Carry a first-aid outfit packed against dirt and water",
+        "Keep a full first-aid box in the supervisor's office only",
+        "Carry an outfit only when working below ground at night",
+        "Wait for the station in-charge to bring any supplies",
       ],
       answer: 0,
       why: [
