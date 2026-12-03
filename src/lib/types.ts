@@ -293,6 +293,16 @@ export type StageKind = Stage["kind"];
 /* Curriculum                                                           */
 /* ------------------------------------------------------------------ */
 
+/**
+ * Phase 17C: a link from a STRATA lesson to the law-book stop that holds the full law (U10 overview, owner decision 6).
+ * `title` is the stop's title as written in `src/content/law/<book>.json`; `npm run validate` checks both resolve.
+ */
+export interface LawLink {
+  book: "osh" | "cmr" | "rules";
+  stop: string;
+  title: string;
+}
+
 export interface Lesson {
   id: string;
   unitId: string;
@@ -300,6 +310,8 @@ export interface Lesson {
   subtitle: string;
   boss?: boolean;
   stages: Stage[];
+  /** Phase 17C: law-book stops shown as "Go deeper in the law books" links when the lesson ends. Never changes stages. */
+  lawLinks?: LawLink[];
 }
 
 export interface Unit {

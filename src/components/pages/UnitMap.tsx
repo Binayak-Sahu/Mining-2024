@@ -209,6 +209,11 @@ export function UnitMap({ unitId }: { unitId: string }) {
             <UnitArt unitId={unit.id} size={120} />
           </Link>
         </header>
+        {unit.id === "u10" && (
+          <p className="px-6 mt-4 t-secondary text-balance" data-testid="path-law-note">
+            This unit is the overview. Lessons that touch the law end with links to the law-book stops that hold the full text.
+          </p>
+        )}
 
         <div className="px-6 mt-10 space-y-10" style={{ visibility: hydrated ? "visible" : "hidden" }}>
           {levels.map((lv) => (

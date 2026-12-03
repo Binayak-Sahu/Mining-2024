@@ -5,7 +5,7 @@
  *  - "verified":    either checked against reproductions of the cited text in the Phase 6 audit (verifiedBy "text")
  *                   or supplied as verified by the project owner in Phase 7 (verifiedBy "owner")
  *  - "standard":    long-established citation not re-checked against primary text in this audit
- *  - "unconfirmed": widely taught figure whose current (CMR 2017 / OSH&WC) provision or number could NOT be confirmed
+ *  - "unconfirmed": widely taught figure whose current (CMR 2017 / OSH Code 2020) provision or number could NOT be confirmed
  */
 
 export type StatuteStatus = "verified" | "standard" | "unconfirmed";
@@ -187,24 +187,39 @@ export const STATUTES: Statute[] = [
   {
     id: "act-17-18",
     topic: "Duties & hours",
-    rule: "Every mine must be under a qualified manager (Sec. 17). Owner, agent and manager are each responsible for compliance and are liable for contraventions (Sec. 18).",
-    citation: "Mines Act 1952, Secs. 17 & 18 (now consolidated in the OSH&WC Code 2020)",
-    status: "standard",
+    rule: "Every mine is under a sole qualified manager appointed by the owner or agent (s. 67(1)); the manager is responsible for overall management, control, supervision and direction (s. 67(2)); owner and agent are jointly and severally responsible for compliance provisions (s. 7(1)).",
+    citation: "OSH Code 2020, s. 67 (sole manager; manager responsible for overall management, control, supervision and direction) and s. 7 (owner and agent jointly and severally responsible)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Replaces Mines Act 1952 Secs. 17 & 18; the OSH Code 2020 repealed the Mines Act (s. 143). Statute gate M1, approved 2026-11-29.",
   },
   {
     id: "act-22-23",
     topic: "Duties & hours",
-    rule: "Inspectors may prohibit work or require withdrawal where there is danger (Sec. 22). Notice of accidents to the authorities (Sec. 23).",
-    citation: "Mines Act 1952, Secs. 22 & 23",
-    status: "standard",
+    rule: "Where there is urgent and immediate danger to life or safety in a mine, an Inspector-cum-Facilitator may by written order prohibit the employment of persons not needed to remove the danger (s. 38(1)(B)). An accident causing death, or bodily injury that keeps the person from work for 48 hours or more, must be notified (s. 10; Rules 2026, rule 7).",
+    citation: "OSH Code 2020, s. 38(1)(B) (Inspector-cum-Facilitator may prohibit work where there is urgent and immediate danger to life or safety in a mine) and s. 10 (notice of accidents causing death or ≥ 48 h disability), with OSH (Central) Rules 2026, rule 7 (notice of accidents and dangerous occurrences)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Replaces Mines Act 1952 Secs. 22 & 23. Statute gate M2, approved 2026-11-29.",
   },
   {
     id: "act-hours",
     topic: "Duties & hours",
-    rule: "Weekly hours ≤ 48 (Sec. 28); above ground ≤ 9 h/day (Sec. 30); below ground ≤ 8 h/day (Sec. 31); no person below 18 to work in a mine (Sec. 40, apprentices/trainees excepted).",
-    citation: "Mines Act 1952, Secs. 28, 30, 31, 40",
-    status: "standard",
-    q: { prompt: "Maximum daily working hours below ground under the Mines Act 1952:", options: ["6 h", "8 h", "9 h", "10 h"], answer: 1, explain: "Sec. 31: 8 hours below ground; Sec. 30: 9 hours above ground; Sec. 28: 48 h/week." },
+    rule: "≤ 8 h in a day (Code s. 25(1)(a)); below-ground hours as notified by the Central Government (s. 25(1) proviso); ≤ 48 h in a week (Rules r. 64(1)); no person below 18 works in a mine; apprentices/trainees ≥ 16 under supervision (s. 70).",
+    citation: "OSH Code 2020, ss. 25(1) and 70; OSH (Central) Rules 2026, rule 64(1)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Replaces Mines Act 1952 Secs. 28, 30, 31, 40. The Act's 9 h/day above ground has no equivalent in the OSH Code or the 2026 Rules and is dropped (statute gate M3/M4, approved 2026-11-29).",
+    q: { prompt: "Under the OSH (Central) Rules 2026, the weekly limit on working hours is:", options: ["40 h", "44 h", "48 h", "54 h"], answer: 2, explain: "Rule 64(1): no worker works more than 48 hours in a week; the OSH Code s. 25(1)(a) caps the day at 8 hours." },
+  },
+  {
+    id: "rescue-room",
+    topic: "Duties & hours",
+    rule: "At every below-ground mine where more than 100 persons are ordinarily employed below ground and there is no rescue station within a radius of 35 km, the employer establishes a rescue room on the surface close to the mine entrance.",
+    citation: "OSH (Central) Rules 2026, rule 125(1)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Replaces the Mines Rescue Rules 1985 provision. Statute gate L2, approved 2026-11-29.",
   },
   {
     id: "levies",

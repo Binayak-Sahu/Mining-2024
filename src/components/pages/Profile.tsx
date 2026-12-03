@@ -196,7 +196,7 @@ export function Profile() {
       <div className="rounded-[20px] bg-energy-tint p-5 t-label text-fg flex gap-3" style={{ fontWeight: 400 }}>
         <Shield size={18} className="shrink-0 text-energy-tint-text mt-0.5" aria-hidden />
         <p>
-          STRATA is a study aid. Statutory figures reflect commonly examined provisions of the Mines Act 1952, Mines Rules 1955, CMR 2017, MMR 1961, Mines Rescue Rules 1985, CEA safety regulations and DGMS circulars, and the transition to the OSH&WC Code 2020. Always verify against the current gazette
+          STRATA is a study aid. Statutory figures reflect commonly examined provisions of the OSH Code 2020 and OSH (Central) Rules 2026 (which replaced the Mines Act 1952, Mines Rules 1955, Mines Rescue Rules 1985 and MVTR 1966), CMR 2017, MMR 1961, CEA safety regulations and DGMS circulars. Always verify against the current gazette
           text, DGMS circulars and your mine&apos;s approved Safety Management Plan before acting in the field.
         </p>
       </div>
