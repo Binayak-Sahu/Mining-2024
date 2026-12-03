@@ -1,5 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { U5L1_FLOW } from "../flows/u5-l1";
+import { U5L2_FLOW } from "../flows/u5-l2";
 import { dragline, dump, haul, truckShovel } from "../sims/u5";
 
 export const U5: Unit = {
@@ -46,13 +47,13 @@ export const U5: Unit = {
             ],
             tags: ["opencast", "stripping ratio", "BESR"],
           },
-        },
           flow: U5L1_FLOW,
           flowSummary: [
             "The stripping ratio is overburden (m³, it has no sale value but needs space) per tonne of coal; overall, incremental and mining ratios answer different questions.",
             "The break-even stripping ratio is the margin per tonne divided by the stripping cost; past it, deeper tonnes lose money. Depth alone never decides.",
             "Opencast mining slices the ground into benches; in mechanised opencast coal mines, bench height stays within the machine's reach and slopes come from a scientific study.",
           ],
+        },
         {
           kind: "sim",
           title: "Find the economic pit bottom",
@@ -148,29 +149,35 @@ export const U5: Unit = {
           kind: "theory",
           title: "A dragline digs and dumps in one swing",
           lines: [
-            "A dragline moves overburden without a single truck, but only if the spoil fits within its reach.",
-            "Standing on the highwall, a dragline digs the overburden cut and side-casts it into the previous void — no trucks needed.",
-            "Its reach must cover the spoil pile's centre; when the spoil geometry outgrows the reach, material must be rehandled (extended-bench methods).",
+            "A dragline digs and dumps in one swing, with no loading, hauling or trucks, but only while the spoil fits within its reach.",
+            "Standing on the blasted overburden, it side-casts the cut onto the overburden dump; the spoil must not land on the coal.",
+            "Its reach must cover the spoil pile; when overburden depth or panel width outgrows it, an extended bench buys reach at the price of rehandle.",
           ],
           sim: "u5-dragline",
           hotspots: [
-            { x: 237, y: 103, title: "Overburden cut", body: "Width × thickness of bank material removed per pass. Swells on excavation (s ≈ 1.2–1.4)." },
-            { x: 173, y: 100, title: "Spoil pile", body: "Loose material at its angle of repose (≈ 35–38°). Cross-section area = swell × cut area." },
-            { x: 288, y: 65, title: "Dragline", body: "Walks on the highwall bench, setback from the crest for stability. Operating radius is fixed by boom length and angle." },
-            { x: 300, y: 117, title: "Exposed coal", body: "Coal is mined after the cut is cleared; spoil falling back on it must be rehandled." },
+            { x: 237, y: 103, title: "Overburden cut", body: "Width × thickness of the bank material removed. Broken rock swells: the swell factor is always above 1." },
+            { x: 173, y: 100, title: "Spoil pile", body: "Loose material at its angle of repose. Cross-section area = swell × cut area, so the pile is bigger than the cut." },
+            { x: 288, y: 65, title: "Dragline", body: "Rated by bucket capacity and reach. The maker's range chart gives its digging depth, reach and dump height; the bucket hangs on ropes, so it dumps over an area." },
+            { x: 300, y: 117, title: "Exposed coal", body: "Spoil must not be dumped on the exposed coal; bridge material left on it must be rehandled." },
           ],
           drawers: [
-            { q: "Rope shovel vs hydraulic excavator?", a: "Electric rope shovels: very high availability and low cost/t, crowd-and-hoist digging from the bench floor, but immobile. Hydraulic excavators (face shovel or backhoe): selective, mobile, good for multiple-seam and bench-below digging." },
-            { q: "Bucket-wheel excavators and surface miners?", a: "BWEs dig continuously in soft overburden (lignite fields like Neyveli) feeding conveyors. Surface miners cut coal/limestone in thin layers without blasting — no blast vibration near villages and selective mining." },
-            { q: "Extended bench?", a: "When reach is short, the dragline builds a pad by side-casting part of the cut, then walks onto it to re-cast the material further — trading rehandle for reach." },
+            { q: "Rope shovel vs hydraulic excavator?", a: "A rope shovel's motions are driven mechanically, by ropes and gears; a hydraulic shovel's by boom, stick and bucket cylinders fed from a pump. Either can be electric or diesel. Hydraulic shovels wear more, and a dipper shovel can be converted to a backhoe, and back, with little change." },
+            { q: "Bucket-wheel excavators and surface miners?", a: "Both dig without blasting. Bucket wheels suit soft and semi-hard material; surface miners are used from soft to hard rock." },
+            { q: "Extended bench?", a: "When the overburden is too deep or the panel too wide to side-cast, the dragline forms a bridge of spoil between the bank and the spoil pile and works from it to cast further. The bridge material is then rehandled off the coal top: reach is bought with rehandle." },
           ],
           codex: {
             id: "u5-hemm",
             title: "HEMM & dragline geometry",
-            bullets: ["Spoil area = swell × cut area", "Spoil peak h = √(A_s·tanα)", "Reach must exceed distance to spoil peak", "Shortfall → rehandle (extended bench)", "Rope shovel: low cost/t; hydraulic: mobile/selective", "BWE: continuous soft ground; surface miner: blast-free cutting"],
+            bullets: ["Spoil area = swell × cut area", "Spoil peak h = √(A_s·tanα)", "Reach must exceed distance to spoil peak", "Shortfall → rehandle (extended bench)", "Rope shovel: ropes and gears; hydraulic: cylinders, more wear", "BWE: soft to semi-hard, blast-free; surface miner: blast-free cutting"],
             formulas: [{ expr: "h = √(s·H·W·tanα)", meaning: "Spoil pile height from cut geometry" }],
             tags: ["dragline", "HEMM", "surface miner"],
           },
+          flow: U5L2_FLOW,
+          flowSummary: [
+            "A dragline's bucket hangs on hoist and drag ropes: it digs and dumps in one swing, with no trucks, but dumps over an area and fills poorly.",
+            "Side casting puts the blasted overburden into the mined-out void; an extended bench buys reach with rehandle, and tandem draglines must be matched.",
+            "Stripping shovels place precisely but reach less; bucket wheels and surface miners dig without blasting; never swing a bucket over a cab.",
+          ],
         },
         {
           kind: "sim",
@@ -178,20 +185,20 @@ export const U5: Unit = {
           brief: "A 30 m overburden must be cast without rehandle. Choose cut width (≥ 30 m) and the dragline size.",
           sim: "u5-dragline",
           goal: { text: "H = 30 m, cut ≥ 30 m wide, 0 % rehandle", test: (p, o) => p.H === 30 && p.W >= 30 && o.reh === 0 },
-          insight: "Narrower cuts shrink the spoil pile and the reach needed — but more cuts mean more walking and coal exposure time. Machine size and cut width are designed together.",
+          insight: "Narrower cuts shrink the spoil pile and the reach needed, but mean more cuts. Machine size and cut width are designed together.",
           concept: "Dragline reach",
         },
         {
           kind: "predict",
           title: "Blockier overburden",
-          scenario: "The overburden changes to a massive sandstone that bulks more: swell rises from 1.2 to 1.45.",
+          scenario: "The overburden changes and the broken rock bulks more: swell rises from 1.2 to 1.45.",
           sim: "u5-dragline",
           before: { s: 1.2 },
           after: { s: 1.45 },
           question: "Rehandle will…",
           options: ["Decrease", "Increase — bigger spoil pile, further peak", "Stay the same", "Disappear"],
           answer: 1,
-          optionWhy: ["A larger cut means a larger spoil pile that reaches further, onto the coal.", "", "The bigger pile changes the geometry; rehandle cannot stay the same.", "Rehandle disappears only when spoil fits within reach, and this change makes it harder."],
+          optionWhy: ["A larger swell gives a larger spoil pile that reaches further, onto the coal.", "", "The bigger pile changes the geometry; rehandle cannot stay the same.", "Rehandle disappears only when spoil fits within reach, and this change makes it harder."],
           explain: "Spoil area grows 21 %; the pile's peak moves out of reach and more material lands on the coal.",
           concept: "Swell effect",
         },
@@ -226,10 +233,10 @@ export const U5: Unit = {
           title: "HEMM rapid-fire",
           seconds: 45,
           cards: [
-            { text: "A dragline side-casts overburden directly into the previous void.", truth: true, why: "Cut-and-cast without trucks." },
+            { text: "A dragline stands on blasted overburden and side-casts it onto the overburden dump.", truth: true, why: "Side casting: no trucks needed." },
             { text: "Surface miners require drilling and blasting.", truth: false, why: "They cut without blasting." },
-            { text: "Bucket-wheel excavators suit hard massive rock.", truth: false, why: "BWEs suit soft, diggable ground." },
-            { text: "No person should be within the swing radius of an operating excavator.", truth: true, why: "Swing/counterweight crush zone." },
+            { text: "Bucket-wheel excavators suit hard massive rock.", truth: false, why: "BWEs suit soft and semi-hard material." },
+            { text: "An excavator operator must not operate when people are close enough to be endangered.", truth: true, why: "A duty of dragline, shovel and excavator operators under the coal regulations." },
             { text: "Higher swell increases the spoil pile size.", truth: true, why: "Area = swell × bank area." },
           ],
           concept: "HEMM",

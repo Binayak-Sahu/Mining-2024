@@ -382,6 +382,76 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l3": {
+    "nptel-smt": [
+      {
+        "excerpt": "filling the bucket turning the bucket with raising then dumping onto the bucket",
+        "location": "Lecture 26, shovel cycle"
+      },
+      {
+        "excerpt": "P is equal to Bc into Ff into rho bulk",
+        "location": "Lecture 26, shovel output"
+      },
+      {
+        "excerpt": "the loading time is basically the shovel cycle time and the number of buckets",
+        "location": "Lecture 29, dumper cycle"
+      },
+      {
+        "excerpt": "Loaded travel time is the lead distance divided by the loaded speed",
+        "location": "Lecture 29, dumper cycle"
+      },
+      {
+        "excerpt": "these waiting times are unproductive times",
+        "location": "Lecture 29, dumper cycle"
+      },
+      {
+        "excerpt": "number of bucket required is 7, filling time 7",
+        "location": "Lecture 29, tutorial"
+      },
+      {
+        "excerpt": "if we are not providing the fourth dumper the shovel will be under waiting",
+        "location": "Lecture 30, matching"
+      },
+      {
+        "excerpt": "that is why this shovel waiting is not allowed",
+        "location": "Lecture 30, matching"
+      },
+      {
+        "excerpt": "it is having a more unpredictable cycle duration",
+        "location": "Lecture 30, matching"
+      },
+      {
+        "excerpt": "dumper may face traffic problems",
+        "location": "Lecture 30, matching"
+      },
+      {
+        "excerpt": "the truck cycle time divided by the truck loading time",
+        "location": "Lecture 30, number of trucks"
+      },
+      {
+        "excerpt": "can find out the shortest route",
+        "location": "Lecture 29, automation"
+      },
+      {
+        "excerpt": "fitted with the GPS",
+        "location": "Lecture 29, automation"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "when approaching a stripping or loading equipment, sound the audible warning signal",
+        "location": "Reg. 63(1)(e), Gazette p. 192"
+      },
+      {
+        "excerpt": "not operate the truck, tipper or dumper in reverse unless he has a clear view",
+        "location": "Reg. 63(1)(h), Gazette p. 192"
+      },
+      {
+        "excerpt": "The driver shall ensure that the vehicle is not overloaded",
+        "location": "Reg. 63(2), Gazette p. 192"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {
