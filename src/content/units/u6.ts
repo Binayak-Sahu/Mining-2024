@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { draw, goaf, shield, stope } from "../sims/u6";
 import { U6L1_FLOW } from "../flows/u6-l1";
+import { U6L1_S7_FLOW } from "../flows/u6-l1-s7";
 import { U6L2_FLOW } from "../flows/u6-l2";
 import { U6L3_FLOW } from "../flows/u6-l3";
 import { U6L4_FLOW } from "../flows/u6-l4";
@@ -145,6 +146,45 @@ export const U6: Unit = {
           ],
           debrief: "Keep un-collapsed roof to a minimum and bring the goaf down regularly; a long hang-up under massive roof is an airblast warning.",
           concept: "Air-blast precautions",
+        },
+        /* Phase 16 gap g-mine-working-statutory: appended stage (index 7); no fitting sim. */
+        {
+          kind: "theory",
+          title: "The rulebook for underground working",
+          lines: [
+            "Pillars and galleries must stay stable from formation until extraction; CMR 2017 also caps gallery size and sets minimum pillar centres by depth.",
+            "Apart from limited exceptions, no one works belowground without two outlets to the surface, with every working seam connected to both.",
+            "Railways, public roads, buildings and mine boundaries each keep a protective distance unless the Chief Inspector permits otherwise.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Can a gallery ever be wider?", a: "Yes. The Regional Inspector can permit more in writing. And where the manager judges it necessary for haulage, ventilation or drainage, a gallery can be driven through a pillar or widened after prior written notice with an offset plan; the Regional Inspector may require protective works first if the work is likely to endanger stability." },
+            { q: "What if the rules are broken?", a: "The Regional Inspector gives written notice to take protective measures within a set time. If that is ignored, the Inspector can prohibit coal extraction in that part of the mine until the notice is complied with." },
+            { q: "Which boundary counts if it is disputed?", a: "While a boundary is disputed, no working comes within the barrier distance of the boundary the adjacent owner claims, until a binding agreement is reached or a court decides." },
+          ],
+          codex: {
+            id: "u6-workingrules",
+            title: "Rules for underground working",
+            bullets: [
+              "Pillars and galleries stable while formed, while extracted, and in between",
+              "Galleries ≤ 3 m high and ≤ 4.8 m wide without the Regional Inspector's written permission; pillars normally rectangular",
+              "Minimum pillar centres by depth and gallery width (Reg. 111(4) table)",
+              "Saving clause: gallery through a pillar or widened for haulage, ventilation or drainage after written notice and offset plan",
+              "Non-compliance: Inspector's notice, then extraction can be prohibited",
+              "Two outlets; every working seam or section connected to both; blocked connection → only those restoring it or making a new outlet stay below",
+              "No seam development roadways before a second outlet exists",
+              "Near railways, public roads, buildings: Chief Inspector's permission; railway gets a copy",
+              "Disputed boundary: keep the distance from the neighbour's claimed line",
+            ],
+            tags: ["CMR", "pillars", "outlets", "boundaries"],
+            sims: ["u6-goaf"],
+          },
+          flow: U6L1_S7_FLOW,
+          flowSummary: [
+            "Development rules: galleries within 3 m high and 4.8 m wide unless permitted, and pillar centres that grow with depth and gallery width.",
+            "Two outlets to the surface, every working seam connected to both; if the connection is blocked, only those restoring it stay below.",
+            "Near railways, roads and buildings the Chief Inspector's permission is needed; a disputed boundary is measured from the neighbour's claim.",
+          ],
         },
       ],
     },
