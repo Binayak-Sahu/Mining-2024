@@ -405,17 +405,17 @@ export const U6: Unit = {
           lines: [
             "In a block cave, apart from the undercut and some secondary blasting, nobody drills the ore: broken rock is pulled from below and gravity does the rest.",
             "Undercut a large block and it caves and breaks itself up; the caved ore is withdrawn at drawpoints on the extraction level.",
-            "Caving cannot sort ore from waste, so the draw must be spread evenly to keep the ore–waste contact level, and drawpoint spacing must suit the fragmentation.",
+            "Caving cannot sort ore from waste, so the draw must be spread evenly to keep the ore–waste contact at its original angle, and drawpoint spacing must suit the fragmentation.",
           ],
           sim: "u6-cave",
           hotspots: [
-            { x: 200, y: 150, title: "Draw above a drawpoint", body: "Broken ore runs down to each drawpoint under gravity. Spacing is tied to fragmentation: the coarser the fragments, the wider the drawpoint spacing." },
-            { x: 200, y: 216, title: "Drawpoint", body: "LHDs load at drawpoints on the extraction level and give the best draw control. Spacing is chosen to keep hang-ups down." },
+            { x: 200, y: 150, title: "Draw above a drawpoint", body: "Broken ore runs down to each drawpoint under gravity. Spacing is tied to fragmentation: coarse rock needs drawpoints spaced further apart." },
+            { x: 200, y: 216, title: "Drawpoint", body: "LHDs load at drawpoints on the extraction level and give more draw control and flexibility. Spacing is chosen to keep hang-ups down." },
             { x: 300, y: 27, title: "Overlying waste", body: "Caved waste lies above the ore. Even draw keeps the ore–waste contact at its original angle; waste that reaches a drawpoint cannot be sorted out." },
           ],
           drawers: [
             { q: "Why draw evenly?", a: "In true block caving the draw is spread over the whole area, so the ore–waste contact keeps its original angle. Overdrawing the freely running drawpoints upsets that, and caving cannot leave waste behind." },
-            { q: "Draw control?", a: "Draw control is critical: ore drawing needs careful supervision and sequencing. Secondary blasting, cavability and how well drifts can be supported decide how easy it is. Probes can show where waste has reached." },
+            { q: "Draw control?", a: "Draw control is critical: ore drawing needs careful supervision and sequencing. Secondary blasting, cavability and how well drifts can be supported decide how easy it is." },
           ],
           flow: U6L4_FLOW,
           flowSummary: [
@@ -426,7 +426,7 @@ export const U6: Unit = {
           codex: {
             id: "u6-blockcave",
             title: "Block caving & draw",
-            bullets: ["Undercut → cave climbs as ore is drawn → withdraw at the extraction level", "Caves only if rock mass rating and undercut hydraulic radius (area ÷ perimeter) allow", "Draw evenly: keeps the ore–waste contact at its original angle", "Drawpoint spacing tied to fragmentation: coarser → wider", "Hazards: hang-ups, packed drawpoints, water and mud inflow, subsidence"],
+            bullets: ["Undercut → cave climbs as ore is drawn → withdraw at the extraction level", "Cavability: mining rock mass rating against undercut hydraulic radius (area ÷ perimeter) shows stable, transitional or caving", "Draw evenly: keeps the ore–waste contact at its original angle", "Drawpoint spacing tied to fragmentation: coarser → wider", "Hazards: hang-ups, packed drawpoints, water and mud inflow, subsidence"],
             tags: ["block caving", "draw control"],
           },
         },
@@ -481,7 +481,7 @@ export const U6: Unit = {
           kind: "crisis",
           title: "Wet muck at the drawpoint",
           alarm: "WET MUCK — DRAWPOINT 14N, MONSOON",
-          scenario: "During the monsoon, drawpoint 14N shows wet, fine muck and occasional slurry flow. The LHD operator is loading manually.",
+          scenario: "During the monsoon, drawpoint 14N shows wet, fine muck and a sudden surge of slurry. The LHD operator is loading manually.",
           seconds: 45,
           telemetry: [
             { label: "Moisture", value: "High", tone: "crit" },
@@ -493,22 +493,22 @@ export const U6: Unit = {
               label: "Diagnosis",
               prompt: "Hazard?",
               options: [
-                { text: "A sudden inrush of mud and water through the drawpoint", correct: true, why: "Soft ground and water, worst in the monsoon, can bring a sudden inrush of mud into caving workings." },
+                { text: "Water and mud coming through the drawpoint", correct: true, why: "Surface and ground water reach the drawpoints through the cave, worst in the monsoon; in caving, soft ground and water have brought sudden inrushes of mud." },
                 { text: "A hang-up wedged in the drawpoint", why: "A hang-up is rock wedged in place; this muck is running wet, not stuck." },
-                { text: "Normal monsoon muck, safe to load", why: "Water coming through the drawpoints is a hazard to manage, not normal muck." },
+                { text: "Ordinary wet muck, safe to keep loading", why: "Water coming through the drawpoints is a hazard to manage, not normal muck." },
               ],
             },
             {
               label: "Action",
               prompt: "Correct response?",
               options: [
-                { text: "Stop manual loading, withdraw people from the drawpoint, and control the water before drawing again", correct: true, why: "Mud inrush endangers whoever is near the drawpoint; water must be pumped and kept out, and unmanned LHDs keep operators clear." },
-                { text: "Load faster to empty it", why: "Draw has to be supervised and sequenced, not rushed, and loading faster keeps people at the drawpoint." },
-                { text: "Pump water into the drawpoint to wash it", why: "Water reaching the cave is the source of the problem; adding more makes it worse." },
+                { text: "Stop loading, clear people out, deal with the water", correct: true, why: "Mud inrush endangers whoever is near the drawpoint; water must be pumped and kept out, and unmanned LHDs keep operators clear." },
+                { text: "Load faster to empty the drawpoint quickly", why: "Draw has to be supervised and sequenced, not rushed, and loading faster keeps people at the drawpoint." },
+                { text: "Wash the drawpoint out with a water hose", why: "Water reaching the cave is the source of the problem; adding more makes it worse." },
               ],
             },
           ],
-          debrief: "In a caving mine, keeping water out and pumping it away matters as much as draw control.",
+          debrief: "In a caving mine, keeping water out and pumping it away is a hazard to manage alongside draw control.",
           concept: "Mudrush hazard",
         },
       ],

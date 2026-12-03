@@ -4,10 +4,10 @@ import type { FlowScreen } from "@/lib/types";
 export const U6L4_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A massive, fractured orebody is undercut: the slice beneath it is blasted and drawn out. What brings the rest of the block down?",
+    q: "A massive, fractured orebody is undercut, and the broken undercut is drawn out. What brings the rest of the block down?",
     options: [
       "Ring blasts fired up through the block, lift by lift",
-      "Its own weight, once nothing holds it up from below",
+      "Its own weight, with nothing left below it",
       "Nothing, until water is injected to weaken it",
       "Only the first blast; after that the cave stops",
     ],
@@ -15,7 +15,7 @@ export const U6L4_FLOW: FlowScreen[] = [
     why: [
       "Apart from the undercut and some secondary blasting, block caving uses no drilling and blasting in the block itself.",
       "Drawing out the undercut leaves the block above without support, and gravity breaks it up so it falls and can be drawn.",
-      "Water is a hazard in a cave, not a way of starting one.",
+      "Caving is started by the undercut; water reaching the drawpoints is a problem to be pumped away.",
       "Caving keeps going as ore keeps being drawn from below.",
     ],
     concept: "Gravity does the breaking",
@@ -36,7 +36,7 @@ export const U6L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The rock mass keeps failing until the broken rock fills the void. Draw more and the failure in the cave back climbs again. Whether a block caves at all depends on its rock mass rating and the undercut's hydraulic radius, its area divided by perimeter.",
+    text: "The rock mass keeps failing until the broken rock fills the void. Draw again and the failure climbs higher. Whether a block caves depends on several things; two key ones are its mining rock mass rating and the undercut's hydraulic radius, area divided by perimeter.",
     src: ["nptel-ugmetal"],
   },
   {
@@ -61,18 +61,18 @@ export const U6L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Caving ore must be weak enough to cave yet strong enough for supported openings, and it must break into manageable pieces. Lecture guidance: massive, fractured, at least about 30 m thick, steep or very thick, not sticky when wet, under a surface free to subside.",
+    text: "Caving ore must fail under its own weight yet let openings below be supported, and break into pieces small enough to handle. Lecture guidance: massive, fractured, at least about 30 m thick, steep or very thick, not sticky when wet, surface free to subside.",
     src: ["usbm-caving-1984", "nptel-ugmetal"],
   },
   {
     kind: "misconception",
     claim: "Once the cave is running, the ore looks after itself: just load whatever comes to each drawpoint.",
-    truth: "Draw control is critical. Caving cannot sort ore from waste, so everything in the block comes down, and dilution can reach 10 to 25 %. The draw needs careful supervision and sequencing, spread evenly so the ore–waste contact stays where it started.",
+    truth: "Draw control is critical. Caving cannot sort ore from waste, so everything in the block comes down, and dilution can reach 10 to 25 %. The draw needs careful supervision and sequencing, spread evenly so the ore–waste contact keeps its original angle as it sinks.",
     src: ["nptel-ugmetal", "usbm-caving-1984"],
   },
   {
     kind: "explain",
-    text: "In true block caving the draw is spread evenly over the whole area. With slushers it is easy to overdraw the freely running drawpoints; LHDs give the best draw control. In caving mines, probes can show where the waste has reached.",
+    text: "In true block caving the draw is spread evenly over the whole area. With slushers, the freer-running drawpoints are the ones most easily overdrawn; LHDs give more draw control and flexibility.",
     visual: { focus: [1, 2] },
     src: ["usbm-caving-1984", "nptel-ugmetal"],
   },
@@ -80,15 +80,15 @@ export const U6L4_FLOW: FlowScreen[] = [
     kind: "check",
     q: "Why is block-cave draw spread evenly over the whole area rather than pulled hardest where ore runs most freely?",
     options: [
-      "It keeps the ore–waste contact at its original angle",
-      "It lets each LHD carry a heavier bucket load",
+      "It keeps the ore–waste contact angle",
+      "It lets each LHD fill its bucket faster",
       "It stops the cave from reaching the surface",
-      "It makes secondary blasting unnecessary",
+      "It ends the need for secondary blasts",
     ],
     answer: 0,
     why: [
       "Even draw lowers the ore column as a whole; since caving cannot sort out waste, a distorted contact sends waste to some drawpoints while ore is left behind.",
-      "Bucket loads are not what even draw is about.",
+      "Loading speed is not what even draw protects.",
       "Subsidence of the surface is part of the method, whatever the draw pattern.",
       "Boulders and hang-ups still need secondary blasting with even draw.",
     ],
@@ -97,7 +97,7 @@ export const U6L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A hang-up is rock wedged in a drawpoint without breaking; packing is soft, clayey ore setting solid. Both stop production, attract stress and must be shot. Boulder size depends mainly on the spacing of weak fractures, and coarser fragmentation needs wider drawpoint spacing.",
+    text: "A hang-up is rock that jams across a drawpoint and will not break down; packing is very soft, clayey ore consolidating under stress. Both impede production, attract stress and call for secondary blasting. Block size depends mainly on the spacing of weak fractures.",
     visual: { focus: [1] },
     src: ["usbm-caving-1984"],
   },
@@ -110,14 +110,14 @@ export const U6L4_FLOW: FlowScreen[] = [
     options: [
       "Agree: secondary blasting is the fix",
       "Fire bigger charges to clear them faster",
-      "Report it: blocks too coarse for the spacing",
+      "Report the blocks as too coarse",
       "Pull the free-running drawpoints harder",
     ],
     answer: 2,
     why: [
       "Each shot adds blast shock to the rock and supports, and it does nothing about why the hang-ups keep coming.",
-      "Heavier shots only add more shock to the drift supports.",
-      "Spacing is chosen to keep hang-ups down and depends on fragmentation: coarser blocks need wider spacing, so a panel-wide pattern belongs in a report.",
+      "Every shot adds blast shock to rock and supports, and bigger shots do not address why blocks hang up.",
+      "Drawpoint spacing is chosen to keep hang-ups down and is tied to fragmentation; coarse rock needs drawpoints further apart, so a panel-wide pattern is a design question.",
       "Overdrawing the free-running points upsets even draw.",
     ],
     concept: "Repeated hang-ups point to fragmentation and spacing",
@@ -136,15 +136,15 @@ export const U6L4_FLOW: FlowScreen[] = [
     claim: "Subsidence will be minor. The village can stay where it is.",
     options: [
       "Accept: cave subsidence is slow and gentle",
-      "Accept, if the block is drawn slowly",
+      "Object only to the speed of the draw",
       "Accept, with a fence round the village",
       "Object: the surface must be free to subside",
     ],
     answer: 3,
     why: [
-      "Cave subsidence is usually not continuous; it drops step by step and affects large areas of surface.",
-      "As draw goes on, the cave keeps climbing; drawing slowly does not stop it reaching the surface.",
-      "Subsided ground is fenced off as a zone to keep out of, which does not make it safe to live on.",
+      "Cave subsidence is rarely smooth and can affect large areas of the surface, so it is not minor.",
+      "As ore is drawn the cave keeps climbing and the surface subsides; the sources offer no slower draw that protects it.",
+      "Fencing marks subsiding ground as land to keep people off, not a place to leave them living.",
       "Block caving needs an isolated surface that is allowed to subside; it cannot be worked beneath a town or village.",
     ],
     concept: "Caving needs a surface free to subside",
@@ -152,7 +152,7 @@ export const U6L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Water is the other enemy. Surface and ground water drain through the cave to the drawpoints, worst in the monsoon, so pumping capacity must be ample. Soft ground and water can bring a sudden inrush of mud. Unmanned, automated LHDs keep operators away from drawpoints.",
+    text: "Water is the other enemy. Surface and ground water drain through the cave to the drawpoints, worst in the monsoon, so pumping must be ample. In sublevel caving, soft ground and water have brought sudden mud inrushes. Unmanned LHDs keep operators away.",
     src: ["nptel-ugmetal"],
   },
 ];
