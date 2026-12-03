@@ -74,6 +74,14 @@ Note for the owner: u7-l8 (inundation) would be much stronger with G11–G14 app
 
 No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Metalliferous Mines Regulations are not in `sources/`.
 
+**Phase 16 run 5 (2026-12-03): proposed NEW entries for `src/content/statutes.ts`** (none exist today). All text is in `sources/CMR 2017.txt`. The flows teach these rules without the values or regulation numbers below.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G25 | — | No work in a higher seam or section over an area of a lower one that may collapse. Working more than one section in a seam, or two seams within 9 m of each other, needs the Chief Inspector's prior written permission (plan with layout, section, depth, dip, pillar and gallery sizes, parting thickness). Pillars vertically above or below each other as far as practicable unless the strata dip more than 30°. Parting not less than 3 m unless the Chief Inspector permits or requires otherwise. | CMR 2017 Reg. 118(1)–(5), Gazette p. 222 | u6-l5 explain, check + Manager situation |
+| G26 | — | Outlets: at least two to surface, every working seam or section connected to both, not in the same building, under the manager's sole control; ≥ 13.5 m apart and joined by a walkable passage ≥ 1.8 m high and 1.5 m wide; mechanical winding where a shaft is deeper than 30 m; if the connection is obstructed, only persons needed to restore it stay belowground (Reg. 71). Saving clause: fourteen days' prior written notice with an offset plan to drive or enlarge a gallery for haulage, ventilation or drainage (Reg. 114). No working or pillar extraction within 45 m of a railway, public road or building without the Chief Inspector's written permission (Reg. 119). | CMR 2017 Regs 71, 114, 119, Gazette pp. 198–199, 221–223 | u6-l1 stage 7 (taught as "a set distance", "written notice") |
+| G27 | — | The manager frames and enforces a code of transport rules (size and capacity of machinery, local conditions), submitted to the Regional Inspector, who may order changes; copies to all operators, drivers and officials, posted in languages the workers understand; no part of the mine worked in contravention. Before introducing any machinery or new operation, a code of practice (safe operating procedure, examination and testing schedule, records) is framed, enforced and submitted to the Regional Inspector. | CMR 2017 Regs 109, 110, Gazette p. 219 | u6-l1 stage 8 explain + Manager situation |
+
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
   - The Sim Lab symptom is fixed without touching the SW: the picker no longer navigates.
@@ -196,7 +204,7 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): in progress (13/75 queue items done; U7 complete; U6 4/9)
+### 16 — Deep theory (52 remaining theory stages): in progress (17/75 queue items done; U7 complete; U6 8/9)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
@@ -222,10 +230,10 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] u6-l2 Longwall: Abutments & Powered Supports (run 4, 2026-12-03)
 - [x] u6-l3 Metalliferous Stoping & Dilution (run 4, 2026-12-03)
 - [x] u6-l4 Block Caving & Draw Control (run 4, 2026-12-03)
-- [ ] g-thick-multi-seam (#3, new lesson in u6)
-- [ ] g-mine-working-statutory (#14, screens in u6-l1)
-- [ ] g-special-mining (#18, new lesson in u6)
-- [ ] g-coal-seam-development (#21, screens in u6-l1)
+- [x] g-thick-multi-seam → **u6-l5** Thick & Multi-seam Working (run 5, 2026-12-03). No new sim; reuses `u6-thick` for the Codex thumbnail only. Would benefit from a sim: top-coal caving face with a draw window, and two stacked seams with an interaction zone.
+- [x] g-mine-working-statutory → **u6-l1 stage 7** The rulebook for underground working (run 5). No sim. Values from G26 pending.
+- [x] g-special-mining → **u6-l6** Placer, Marine & Solution Mining (run 5). No sim. Hydraulicking/ground sluicing and underground coal gasification dropped: hosts blocked (dggs.alaska.gov `webpubs/usbm/ic/text/ic6786.PDF`, `ic6788.pdf`; osti.gov `servlets/purl/1368032`; osmre.gov LLNL UCG fact sheet). Would benefit from a sim: in situ leach well field with monitor and trend wells.
+- [x] g-coal-seam-development → **u6-l1 stage 8** From face to pit bottom (run 5). No sim. Mine capacity choice and pit-top/pit-bottom layouts not covered (no fetched source).
 - [ ] g-stowing-filling (#23, new lesson in u6)
 
 **U5**
