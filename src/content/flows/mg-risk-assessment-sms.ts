@@ -1,0 +1,130 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 22, "Risk assessment and safety management plans" (re-sourced in 17D.2). Regulation 104 duties; the deeper lesson is u10-l3. Every claim traces to research/mg-risk-assessment-sms.md. */
+export const MG_RISK_ASSESSMENT_SMS: MgmtFlow = {
+  topic: "Hazards, risks and the Safety Management Plan (coal mines)",
+  summary: [
+    "The owner, agent and manager identify hazards, assess and record the risks, and let employees inspect the records.",
+    "Measures follow an order: eliminate, control at source, minimise, then protective equipment and monitoring for what remains.",
+    "The Safety Management Plan is an auditable document, sent to the Regional Inspector, and the owner, agent and manager are responsible for implementing it.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "Under CMR 2017 regulation 104, which comes first when deciding how to deal with a recorded risk?",
+      options: ["Eliminate it", "Issue protective equipment", "Monitor exposure", "Train workers to avoid it"],
+      answer: 0,
+      why: [
+        "Regulation 104(2): measures are to eliminate any recorded risk, then control it at source, then minimise it, and only then provide protective equipment and monitoring for what remains.",
+        "Protective equipment comes last, for the risk that remains.",
+        "Monitoring comes last, for the risk that remains.",
+        "The regulation's order does not start with training.",
+      ],
+      concept: "Eliminate first, protective equipment last",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "explain",
+      text: "Regulation 104(1) of the Coal Mines Regulations 2017: the owner, agent and manager of every coal mine identify hazards to persons' health and safety, assess the risks, record the significant ones, and make the records available to employees for inspection.",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "explain",
+      text: "After consulting the safety committee and the Internal Safety Organisation, they determine the measures. In order: eliminate any recorded risk, control it at source, minimise it. Where risk remains, they provide personal protective equipment and a programme to monitor exposure.",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "misconception",
+      claim: "Issuing protective equipment is the first response to a recorded risk.",
+      truth: "The regulation lists elimination first, then control at source, then minimising the risk. Protective equipment and monitoring come last, for the risk that remains.",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "check",
+      q: "Which of these is the last step in regulation 104(2)'s order of measures?",
+      options: [
+        "PPE and monitoring, for the risk that remains",
+        "Controlling the recorded risk at its source",
+        "Eliminating the recorded risk altogether",
+        "Minimising the risk to the extent possible",
+      ],
+      answer: 0,
+      why: [
+        "Regulation 104(2)(d): in so far as the risk remains, provide PPE and institute a programme to monitor exposure.",
+        "Control at source is second in the order.",
+        "Elimination is first in the order.",
+        "Minimising the risk is third in the order, before the remaining risk is dealt with.",
+      ],
+      hint: "Think about what is left after the other measures.",
+      concept: "PPE and monitoring cover remaining risk",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "explain",
+      text: "The Safety Management Plan is an auditable document. It must contain, among other things, principal hazard management plans, standard operating procedures, ways to measure, monitor and evaluate its performance, and details of how mine workers were involved in developing and applying it.",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "situation",
+      role: "Engineer",
+      scene: "A new haulage section opens. The risk register is filled in, but the manager plans to keep it in a locked drawer so it does not worry the workforce.",
+      claimBy: "The mine owner",
+      claim: "The risk records are management papers. Workers do not need to see them.",
+      options: [
+        "Make the records available for employees to inspect",
+        "Agree: keep them with the management team only",
+        "Share them only with one union representative",
+        "Show them only when the Inspector asks to see them",
+      ],
+      answer: 0,
+      why: [
+        "Regulation 104(1)(d): the owner, agent and manager make the records of significant hazards and risks available for inspection by the employees.",
+        "The regulation requires the records to be available to the employees.",
+        "The regulation says employees, not one representative.",
+        "The regulation makes the records available to employees without waiting for an Inspector's request.",
+      ],
+      concept: "Risk records are open to employees",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "check",
+      q: "Who receives a copy of the Safety Management Plan, and what may that person do?",
+      options: [
+        "The Regional Inspector, who may order changes in writing",
+        "The District Magistrate, who must approve it in writing",
+        "The workers' union, which must sign the plan off",
+        "No one outside the mine unless an accident occurs",
+      ],
+      answer: 0,
+      why: [
+        "Regulation 104(7): a copy goes to the Regional Inspector, who may at any time by written order require modifications.",
+        "The regulation names the Regional Inspector, not the District Magistrate.",
+        "The regulation names the Regional Inspector, not the union.",
+        "The regulation requires a copy to be submitted to the Regional Inspector.",
+      ],
+      hint: "Think about who regulates the mine.",
+      concept: "The Regional Inspector can require plan changes",
+      src: ["cmr-2017"],
+    },
+    {
+      kind: "check",
+      q: "Hazards were assessed when the plan was written. What does regulation 104 require afterwards?",
+      options: [
+        "Periodic review of hazards and risks with the safety committee",
+        "Nothing further, unless a serious accident happens",
+        "A review only when the mine changes owner or agent",
+        "A review only when the Inspector orders one in writing",
+      ],
+      answer: 0,
+      why: [
+        "Regulation 104(6): they periodically review the hazards identified and risks assessed and consult the safety committee on the review.",
+        "The duty is periodic, not triggered only by an accident.",
+        "The duty is periodic, not triggered by a change of owner.",
+        "The duty is on the owner, agent and manager to review periodically.",
+      ],
+      hint: "The review is a standing duty.",
+      concept: "Hazards and risks are reviewed periodically",
+      src: ["cmr-2017"],
+    },
+  ],
+};

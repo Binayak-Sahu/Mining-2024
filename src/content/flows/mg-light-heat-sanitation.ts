@@ -1,0 +1,135 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 31, "Lighting, heat and sanitation" (re-sourced in 17D.2). Teaches lighting, drinking water and latrines; heat is dropped (no mining source). Every claim traces to research/mg-light-heat-sanitation.md. */
+export const MG_LIGHT_HEAT_SANITATION: MgmtFlow = {
+  topic: "Lighting, drinking water and latrines",
+  summary: [
+    "Every workplace needs adequate lighting suited to the work, and automatic emergency lighting where a lighting failure would expose people to risk.",
+    "Clean drinking water must be readily accessible, and water that is unsafe to drink must be marked.",
+    "Latrines are separate for each group, lit, ventilated, private and kept clean at all times.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "Daylight fades at a surface workplace of a mine where people are still working. What do the Rules require?",
+      options: ["Artificial lighting is provided or arranged", "Work continues by the light of cap lamps only", "The work stops until morning", "Lighting is optional if the work is routine"],
+      answer: 0,
+      why: [
+        "OSH (Central) Rules 2026, rule 46(ii): artificial lighting is provided or arranged when daylight fails, wherever possible.",
+        "The rule requires the workplace itself to be provided with lighting, so cap lamps alone are not what it describes.",
+        "The rule does not stop work. It requires lighting when daylight fails.",
+        "The rule makes lighting a duty of the employer. The rule makes no exception for routine work.",
+      ],
+      concept: "Artificial lighting when daylight fails",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rule 46 binds the employer of every mine. All places where employees work or pass, or may have to in emergencies, need adequate natural or artificial lighting, or both, suited to the operations. Natural lighting is arranged wherever possible.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Where employees would be exposed to risk if the artificial lighting failed, the workplace needs automatic emergency lighting of sufficient intensity. Its energy sources must be independent of the installations for the general lighting.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "misconception",
+      claim: "A standby light that shares the main lighting circuit meets the emergency lighting rule.",
+      truth: "The Rules require the emergency lighting's energy sources to be independent of the general lighting installations, so a failure of the main supply does not take it out too.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "What does the rule on emergency lighting require of its energy source?",
+      options: [
+        "It is independent of the general lighting",
+        "It is the same circuit as the general lighting",
+        "It is a hand lamp kept by the shift in-charge",
+        "It is switched on by hand when the lights fail",
+      ],
+      answer: 0,
+      why: [
+        "That is the rule: automatic emergency lighting, with energy sources independent of the general lighting systems.",
+        "The rule asks for independence from the general lighting, so a shared circuit does not meet it.",
+        "The rule asks for automatic emergency lighting of sufficient intensity, not a hand lamp.",
+        "The rule says the emergency lighting is automatic, not switched on by hand.",
+      ],
+      hint: "Think about what would still work when the main lights fail.",
+      concept: "Emergency lighting has an independent source",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rule 44 requires clean, wholesome and safe drinking water, readily accessible to all employees. Water that is not piped is kept in marked vessels, replenished daily and protected from contamination. Common drinking cups are prohibited unless the water is delivered by a rising jet.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "situation",
+      role: "Overman",
+      scene: "At a surface loading point, a tank is used for washing machinery. A water tap beside it has no sign. Workers drink from it.",
+      claimBy: "A loader",
+      claim: "Water from a tap is water you can drink, so no sign is needed.",
+      options: [
+        "Mark water that is unsafe to drink or meant for other uses",
+        "Agree: any tap on the site gives drinking water",
+        "Leave it unmarked and tell workers once at the next meeting",
+        "Mark only the drinking supply and say nothing about the rest",
+      ],
+      answer: 0,
+      why: [
+        "Rule 44(iv): where water is unsafe for drinking, or is provided for other uses, that must be indicated.",
+        "The rule requires water that is unsafe to drink or for other uses to be indicated.",
+        "The rule asks for an indication at the water, not a one-off briefing.",
+        "The rule asks for the unsafe or other-use water to be indicated, not only the drinking supply.",
+      ],
+      concept: "Unsafe or non-drinking water must be marked",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rule 47 requires sufficient latrines and urinals at conveniently accessible places, separately for men, women, transgender and disabled employees. They must be lighted, ventilated and kept clean and sanitary at all times, with non-slippery floors and a washbasin with tap water.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "Which of these is a requirement for a latrine under the Rules?",
+      options: [
+        "It is under cover and partitioned off for privacy",
+        "It is open to the sky so that it airs out well",
+        "It is shared by all groups of workers to save space",
+        "It is cleaned only when a supervisor complains about it",
+      ],
+      answer: 0,
+      why: [
+        "Rule 47(8): every latrine is kept under cover and so partitioned off as to secure privacy.",
+        "The rule requires the latrine to be under cover.",
+        "The rule requires separate accommodation for each group.",
+        "The rule requires accommodation maintained in a clean and sanitary condition at all times.",
+      ],
+      hint: "Think about privacy.",
+      concept: "Latrines are covered and private",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "What must happen to waste or sullage water from latrines and urinals?",
+      options: [
+        "It is treated and safely disposed of",
+        "It is run into the nearest drain untreated",
+        "It is stored until the monthly clean-up",
+        "It is reused to wash the mine road",
+      ],
+      answer: 0,
+      why: [
+        "Rule 47(10): waste or sullage water from latrines and urinals is treated and safely disposed of.",
+        "The rule requires treatment before safe disposal.",
+        "The rule requires treatment and safe disposal, not storage.",
+        "The rule requires treatment and safe disposal, not reuse.",
+      ],
+      hint: "The rule asks for treatment and safe disposal.",
+      concept: "Sullage is treated and disposed of safely",
+      src: ["osh-rules-2026"],
+    },
+  ],
+};

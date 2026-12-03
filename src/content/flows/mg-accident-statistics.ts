@@ -1,0 +1,130 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 21, "Accident statistics, costs and investigation" (re-sourced in 17D.2). Only reporting, recording and inquiry are taught; rate formulas have no source. Every claim traces to research/mg-accident-statistics.md. */
+export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
+  topic: "Reporting, recording and inquiry",
+  summary: [
+    "A fatal accident, or one that keeps a person off work for 48 hours or more, must be notified in Form XI.",
+    "Dangerous occurrences, such as spontaneous heating or an inrush of water, are reported even if nobody is hurt.",
+    "Accidents are recorded in a register, and an inquiry identifies the hazardous condition and recommends how to prevent a repeat.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "A fire breaks out in a below-ground mine but no one is injured. Does the employer have to report it?",
+      options: ["Yes, as a dangerous occurrence, even with no injury", "No, only accidents that injure someone are reportable", "Only if the fire burns for longer than a full shift", "Only if the Inspector asks for a report later"],
+      answer: 0,
+      why: [
+        "OSH (Central) Rules 2026, rule 7(3) and (4): dangerous occurrences, including spontaneous heating or outbreak of fire or smoke in below-ground mines, are reported whether or not they cause injury.",
+        "Dangerous occurrences are reportable whether or not they cause bodily injury.",
+        "The rule sets no duration condition for the listed occurrences.",
+        "The duty to report falls on the employer without being asked.",
+      ],
+      concept: "Dangerous occurrences are reported without injury",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rule 7: when an accident causes death, the employer informs the Inspector-cum-Facilitator forthwith in Form XI. The Chief Inspector-cum-Facilitator, the District Magistrate or Sub-divisional Officer, the police station and the victim's family or kin are also told.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "An accident that does not kill but prevents the injured person from working for forty-eight hours or more is also notified in Form XI. Dangerous occurrences are reported whether or not they cause any bodily injury or disability.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "misconception",
+      claim: "A dangerous occurrence only needs reporting if somebody is hurt.",
+      truth: "The Rules cover listed dangerous occurrences whether or not they result in bodily injury or disablement. They include a spontaneous heating or fire in a below-ground mine and an inrush of water in mines.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "A worker is hurt and cannot work for forty-eight hours or more immediately following the accident. What does the Rules' duty require?",
+      options: [
+        "The employer notifies it in Form XI",
+        "Nothing, unless the worker dies",
+        "The worker reports it on return to work",
+        "It is entered in the register only",
+      ],
+      answer: 0,
+      why: [
+        "Rule 7(2): an accident preventing the person from working for forty-eight hours or more is notified in Form XI.",
+        "The duty is not limited to deaths: rule 7(2) covers disabling injury too.",
+        "The rule puts the duty on the employer, not the injured worker.",
+        "The register is a separate record. The notice is required as well.",
+      ],
+      hint: "The trigger is the length of time off work.",
+      concept: "Disabling accidents are notified",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rule 75 requires registers of accidents and dangerous occurrences to be kept in Form XIX. After a death or serious bodily injury, a dangerous occurrence or a reported occupational disease, rule 179 provides for an inquiry by competent persons into the causes.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "situation",
+      role: "Surveyor",
+      scene: "Water breaks in from an old working into a district. The pumps cope and nobody is hurt. The shift in-charge wants to log it in the shift book only.",
+      claimBy: "The shift in-charge",
+      claim: "No one was hurt, so there is nothing to report outside the mine.",
+      options: [
+        "Report it: an inrush of water is a listed dangerous occurrence",
+        "Agree: no injury, so only the shift book is needed",
+        "Wait and see whether the pumps keep coping before deciding",
+        "Report it only if production is lost for a full shift",
+      ],
+      answer: 0,
+      why: [
+        "Rule 7(4)(ix) lists an eruption or inrush of water or other liquid matter in mines as a dangerous occurrence, reportable whether or not anyone is injured.",
+        "The Rules make the listed occurrences reportable regardless of injury.",
+        "The listed occurrence is reportable when it happens, whatever the pumps do afterwards.",
+        "The rule sets no production-loss condition.",
+      ],
+      concept: "An inrush of water is a reportable dangerous occurrence",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "What must an inquiry report under rule 179 contain?",
+      options: [
+        "Conclusive findings and recommendations to prevent repeats",
+        "Only the names and addresses of the injured persons",
+        "A cost estimate for repairs and lost production",
+        "A statement of the employer's insurance cover and claims",
+      ],
+      answer: 0,
+      why: [
+        "Rule 179(3): the report contains conclusive findings and recommendations for prevention, with suggestions for implementation.",
+        "The rule asks for findings and recommendations, not a list of names.",
+        "The rule asks for findings and recommendations, not costs.",
+        "The rule asks for findings and recommendations, not insurance details.",
+      ],
+      hint: "Think about what makes an inquiry useful.",
+      concept: "Inquiry reports recommend prevention",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "In its inquiry, what does the competent person identify alongside the persons believed responsible?",
+      options: [
+        "The hazardous condition that caused the occurrence",
+        "The weather and visibility on the day of the accident",
+        "The production target set for the shift concerned",
+        "The salary grades of those who were involved",
+      ],
+      answer: 0,
+      why: [
+        "Rule 179(2): the competent person identifies the hazardous condition that caused it, recorded in writing in the report.",
+        "The rule asks for the hazardous condition.",
+        "The rule asks for the hazardous condition, not the target.",
+        "The rule asks for the hazardous condition, not pay.",
+      ],
+      hint: "Look for the cause, not the context.",
+      concept: "Inquiry identifies the hazardous condition",
+      src: ["osh-rules-2026"],
+    },
+  ],
+};

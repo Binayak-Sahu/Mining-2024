@@ -92,6 +92,62 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "mg-accident-statistics": {
+    "osh-rules-2026": [
+      {
+        "excerpt": "inform to the Inspector-cum-Facilitator forthwith in a notice in FORM-XI",
+        "location": "r. 7(1)"
+      },
+      {
+        "excerpt": "the family members or kin of the victim",
+        "location": "r. 7(1)"
+      },
+      {
+        "excerpt": "prevented from working for a period of forty eight hours",
+        "location": "r. 7(2)"
+      },
+      {
+        "excerpt": "whether causing any bodily injury or disability or not",
+        "location": "r. 7(3)"
+      },
+      {
+        "excerpt": "have this information confirmed in writing",
+        "location": "r. 7 proviso"
+      },
+      {
+        "excerpt": "a spontaneous heating or outbreak of fire or appearance of smoke",
+        "location": "r. 7(4)(vi)"
+      },
+      {
+        "excerpt": "an eruption or inrush of water or other liquid matter in mines",
+        "location": "r. 7(4)(ix)"
+      },
+      {
+        "excerpt": "The registers of accident and dangerous",
+        "location": "r. 75"
+      },
+      {
+        "excerpt": "an accident causing death or serious bodily injury takes place",
+        "location": "r. 179(1)"
+      },
+      {
+        "excerpt": "to act as assessors or competent persons in such inquiry",
+        "location": "r. 179(1)"
+      },
+      {
+        "excerpt": "along with identification of the hazardous condition",
+        "location": "r. 179(2)"
+      },
+      {
+        "excerpt": "identify the persons which the competent",
+        "location": "r. 179(2)"
+      },
+      {
+        "excerpt": "recommendations",
+        "location": "r. 179(3)"
+      }
+    ]
+  },
   "mg-dust-control": {
     "niosh-ic9465": [
       {
@@ -193,6 +249,162 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "once the dust is airborne it is always harder to control",
         "location": "About this chapter"
+      }
+    ]
+  },
+  "mg-first-aid": {
+    "osh-rules-2026": [
+      {
+        "excerpt": "readily accessible during working hours",
+        "location": "r. 54(i)"
+      },
+      {
+        "excerpt": "name, contact detail of the person in-charge and the nearest hospitals",
+        "location": "r. 54(i)"
+      },
+      {
+        "excerpt": "holds a certificate in first-aid treatment",
+        "location": "r. 54(ii)"
+      },
+      {
+        "excerpt": "employer may add more items as per requirement",
+        "location": "r. 54(iii)"
+      },
+      {
+        "excerpt": "at least one-woman worker is trained",
+        "location": "r. 54(iv)"
+      },
+      {
+        "excerpt": "First Aid training is",
+        "location": "r. 54(iv)"
+      },
+      {
+        "excerpt": "for injury and illness surveillance",
+        "location": "r. 54(v)"
+      },
+      {
+        "excerpt": "speedy evacuation or referral of persons",
+        "location": "r. 54(v)"
+      },
+      {
+        "excerpt": "shall report the same to the worker",
+        "location": "r. 54(vi)"
+      },
+      {
+        "excerpt": "the person who first comes to know of it to report",
+        "location": "r. 54(vi)"
+      },
+      {
+        "excerpt": "immediate medical attention by the qualified medical",
+        "location": "r. 54(vii)"
+      },
+      {
+        "excerpt": "preferably by means of a proper ambulance van",
+        "location": "r. 54(viii)"
+      },
+      {
+        "excerpt": "first aid station equipped with first-aid equipment",
+        "location": "r. 54(ix)(B)"
+      },
+      {
+        "excerpt": "at the top of every shaft or incline",
+        "location": "r. 54(ix)(B)(a)(i)"
+      },
+      {
+        "excerpt": "near the drive end of every haulage",
+        "location": "r. 54(ix)(B)(c)(ii)"
+      },
+      {
+        "excerpt": "replenished whenever",
+        "location": "r. 54(ix)(B)(iv)"
+      },
+      {
+        "excerpt": "an up-to-date list of all first-aid stations",
+        "location": "r. 54(ix)(B)(vi)"
+      },
+      {
+        "excerpt": "shall carry, while on duty",
+        "location": "r. 54(ix)(B)(vii)"
+      },
+      {
+        "excerpt": "securely packed to protect it against dirt and water",
+        "location": "r. 54(ix)(B)(vii)"
+      },
+      {
+        "excerpt": "One stretcher with two blankets",
+        "location": "Annexure V list"
+      }
+    ]
+  },
+  "mg-light-heat-sanitation": {
+    "osh-rules-2026": [
+      {
+        "excerpt": "Employer of every factory, mine, building or other construction work",
+        "location": "r. 46"
+      },
+      {
+        "excerpt": "adequate natural or artificial lighting or both, suitable for the operations",
+        "location": "r. 46(i)"
+      },
+      {
+        "excerpt": "Natural lighting is arranged wherever possible",
+        "location": "r. 46(i)"
+      },
+      {
+        "excerpt": "artificial lighting is provided or arranged when daylight fails",
+        "location": "r. 46(ii)"
+      },
+      {
+        "excerpt": "automatic emergency lighting of sufficient intensity",
+        "location": "r. 46(iii)"
+      },
+      {
+        "excerpt": "energy sources independent of the installations for the general lighting systems",
+        "location": "r. 46(iii)"
+      },
+      {
+        "excerpt": "clean, wholesome and safe drinking water",
+        "location": "r. 44(i)"
+      },
+      {
+        "excerpt": "such supply is replenished daily",
+        "location": "r. 44(ii)"
+      },
+      {
+        "excerpt": "use of common drinking tumblers or cups",
+        "location": "r. 44(iii)"
+      },
+      {
+        "excerpt": "where water is unsafe for drinking purposes",
+        "location": "r. 44(iv)"
+      },
+      {
+        "excerpt": "sufficient latrine and urinal accommodation are provided at conveniently",
+        "location": "r. 47(1)(i)"
+      },
+      {
+        "excerpt": "sufficiently lighted and ventilated and maintained in a clean and sanitary",
+        "location": "r. 47(1)(ii)"
+      },
+      {
+        "excerpt": "maintained in non-slippery condition",
+        "location": "r. 47(2)(i)"
+      },
+      {
+        "excerpt": "washbasin facility with tap water is made available",
+        "location": "r. 47(5)"
+      },
+      {
+        "excerpt": "so partitioned off as to secure privacy",
+        "location": "r. 47(8)"
+      },
+      {
+        "excerpt": "treated and safely disposed of",
+        "location": "r. 47(10)"
+      },
+      {
+        "excerpt": "adequate signage of cleaning in progress",
+        "location": "r. 47(4)"
       }
     ]
   },
@@ -367,6 +579,78 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "A record shall be kept at every rescue station",
         "location": "r. 141(3)"
+      }
+    ]
+  },
+  "mg-risk-assessment-sms": {
+    "cmr-2017": [
+      {
+        "excerpt": "identify the hazards to health and safety of the persons",
+        "location": "reg. 104(1)(a)"
+      },
+      {
+        "excerpt": "assess the risks to health and safety",
+        "location": "reg. 104(1)(b)"
+      },
+      {
+        "excerpt": "record the significant hazards identified and risks assessed",
+        "location": "reg. 104(1)(c)"
+      },
+      {
+        "excerpt": "make those records available for inspection by the employees",
+        "location": "reg. 104(1)(d)"
+      },
+      {
+        "excerpt": "after consulting the safety committee of the mine",
+        "location": "reg. 104(2)"
+      },
+      {
+        "excerpt": "eliminate any recorded risk",
+        "location": "reg. 104(2)(a)"
+      },
+      {
+        "excerpt": "control the risk at source",
+        "location": "reg. 104(2)(b)"
+      },
+      {
+        "excerpt": "minimise the risk",
+        "location": "reg. 104(2)(c)"
+      },
+      {
+        "excerpt": "provide for personal protective equipment",
+        "location": "reg. 104(2)(d)"
+      },
+      {
+        "excerpt": "an auditable document called",
+        "location": "reg. 104(3)"
+      },
+      {
+        "excerpt": "in the order in which the measures are listed",
+        "location": "reg. 104(4)"
+      },
+      {
+        "excerpt": "principal hazard management plans",
+        "location": "reg. 104(5)(d)"
+      },
+      {
+        "excerpt": "standard operating procedures",
+        "location": "reg. 104(5)(e)"
+      },
+      {
+        "excerpt": "details of involvement of mine workers",
+        "location": "reg. 104(5)(i)"
+      },
+      {
+        "excerpt": "periodically review the hazards identified and",
+        "location": "reg. 104(6)"
+      },
+      {
+        "excerpt": "require such modifications in the plan",
+        "location": "reg. 104(7)"
+      },
+      {
+        "excerpt": "responsible for effective implementation of",
+        "location": "reg. 104(8)"
       }
     ]
   },
