@@ -497,3 +497,8 @@ Run `npm run audit:svg` after any diagram change.
 - **Plumbing:** `src/content/mgmtFlows.ts` + `scripts/law/mgmt-sourced.json` decide which Management stops are visible; `lawFlow()` plays hand-written flows for them; `/law/mgmt/` board and stop pages are exported; validator keeps registry, extractor list and research files in step.
 - **Stops:** mg-dust-control, mg-accident-causes, mg-occupational-health, mg-rescue-apparatus (research files `research/mg-*.md`; refs niosh-ic9465, usbm-sanders-1988, niosh-cwhsp, osh-rules-2026).
 - **Unchanged:** stores, sync schema 2, `public/sw.js`, `build-sw.mjs`, basePath, sims, Phase 16 files, dependencies.
+
+## Phase 17D.2 — Management book: four more sourced stops (2026-12-03)
+- **Stops:** mg-light-heat-sanitation, mg-first-aid, mg-accident-statistics, mg-risk-assessment-sms (OSH Rules 2026 rr. 7, 44, 46, 47, 54, 75, 179; CMR 2017 reg. 104). Management board now shows 8 of 31.
+- **Dropped for lack of a source:** heat (r. 25 is factory-only), clinical first-aid technique, accident frequency/severity formulas, risk-matrix methods.
+- **Unchanged:** stores, sync schema 2, `public/sw.js`, basePath, sims, Phase 16 files, statutes.ts, dependencies.

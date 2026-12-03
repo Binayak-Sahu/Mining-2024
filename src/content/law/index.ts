@@ -793,14 +793,17 @@ export const LAW_BOOK_META: Record<(typeof LAW_BOOK_ORDER)[number], LawBookMeta>
         "ch": "IX",
         "name": "Accidents and safety management",
         "stops": [
-          "mg-accident-causes"
+          "mg-accident-causes",
+          "mg-accident-statistics",
+          "mg-risk-assessment-sms"
         ]
       },
       {
         "ch": "XII",
         "name": "Rescue, emergency and first aid",
         "stops": [
-          "mg-rescue-apparatus"
+          "mg-rescue-apparatus",
+          "mg-first-aid"
         ]
       },
       {
@@ -808,7 +811,8 @@ export const LAW_BOOK_META: Record<(typeof LAW_BOOK_ORDER)[number], LawBookMeta>
         "name": "Occupational health and environment of work",
         "stops": [
           "mg-occupational-health",
-          "mg-dust-control"
+          "mg-dust-control",
+          "mg-light-heat-sanitation"
         ]
       }
     ]

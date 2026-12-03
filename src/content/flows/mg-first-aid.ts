@@ -1,0 +1,130 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop 28, "First aid for mine injuries" (re-sourced in 17D.2). Teaches the Rules' first-aid duties and arrangements, not clinical technique (no clinical source). Every claim traces to research/mg-first-aid.md. */
+export const MG_FIRST_AID: MgmtFlow = {
+  topic: "First-aid duties and stations",
+  summary: [
+    "Every injury is reported to a first-aid certificate holder, who arranges first aid and, where immediate medical attention is needed, has a medical practitioner called or tells the occupier.",
+    "The employer must provide first-aid boxes, trained persons, and speedy transport to a hospital, preferably by ambulance.",
+    "A mine needs first-aid stations at set places, kept stocked, under a certified person, and listed in the mine office.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "A worker is hurt at a mine and is conscious. Under rule 54, who should the injury be reported to first?",
+      options: ["The worker or supervisor holding a first-aid certificate", "The mine manager only", "The Inspector-cum-Facilitator", "The worker's family"],
+      answer: 0,
+      why: [
+        "OSH (Central) Rules 2026, rule 54(vi): the injured employee reports to the worker or supervisor who holds a first-aid certificate, who arranges first aid.",
+        "The rule sends the report to the certificate holder first, so first aid can start.",
+        "Reporting to an Inspector is a separate duty, not the first step of first aid.",
+        "The rule names the certificate holder, not family, as the person to report to.",
+      ],
+      concept: "Injuries are reported to the certified first aider",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Rule 54 requires first-aid boxes in adequate numbers, readily accessible during working hours. In each shift, every box is in the charge of a certified worker or supervisor. A notice shows the facilities, the person in charge and the nearest hospitals.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Every injury or illness at work is reported to the supervisor for injury and illness surveillance. If the injured person cannot report, whoever first comes to know of it must report it to the certified worker or supervisor.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "misconception",
+      claim: "If someone is badly hurt, the first aider should keep treating them and decide later about calling a doctor.",
+      truth: "If the first aider's opinion is that the injury needs immediate medical attention, the first aider must arrange for a qualified medical practitioner to be called, or bring it to the notice of the occupier or their representative.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "Who is responsible for speedy transport of an injured employee to the nearest dispensary or hospital?",
+      options: [
+        "The employer or their representative, preferably by a proper ambulance van",
+        "The injured employee's own family",
+        "The first aider alone, by any means available",
+        "The nearest police station",
+      ],
+      answer: 0,
+      why: [
+        "Rule 54(viii): it is the employer's duty to ensure speedy transport arrangements, preferably by a proper ambulance van.",
+        "The rule puts the duty on the employer, not the family.",
+        "The rule makes it the employer's duty, not the first aider's alone.",
+        "The rule names no police role in transporting the injured.",
+      ],
+      hint: "Think about who has the duty to arrange it.",
+      concept: "The employer arranges speedy transport",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "explain",
+      text: "Every mine has equipped first-aid stations at accessible places, such as the top of every shaft where men or material are normally wound. Below ground, they sit at shaft bottoms, haulage drive ends and district entrances, unless another station is close by.",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "situation",
+      role: "Safety Officer",
+      scene: "During an audit, a below-ground first-aid station is found with an empty dressing shelf. The in-charge says supplies are ordered when someone remembers.",
+      claimBy: "The station in-charge",
+      claim: "Restocking is not urgent. A station only has to exist on the plan.",
+      options: [
+        "Keep the equipment in good order and replenish it whenever necessary",
+        "Agree: having a station listed is enough",
+        "Replenish only when the Inspector visits",
+        "Move the supplies to the manager's office",
+      ],
+      answer: 0,
+      why: [
+        "Rule 54: the person in charge of a station must see that the equipment is kept in good order and replenished whenever necessary.",
+        "The rule makes the equipment, not just the station's existence, the duty.",
+        "The rule says replenish whenever necessary, not on an Inspector's visit.",
+        "The rule puts the equipment at the first-aid station where the injured can be treated.",
+      ],
+      concept: "Station equipment is kept stocked",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "Which record must be kept in the mine office under rule 54?",
+      options: [
+        "An up-to-date list of all first-aid stations in the mine",
+        "A log of every dressing used",
+        "A list of all workers' blood groups",
+        "A copy of each first aider's training notes",
+      ],
+      answer: 0,
+      why: [
+        "Rule 54: an up-to-date list of all first-aid stations provided in the mine is kept in the office of the mine.",
+        "The rule asks for the list of stations, not a dressing log.",
+        "The rule asks for the list of stations, not blood groups.",
+        "The rule asks for the list of stations, not training notes.",
+      ],
+      hint: "The record is about where the stations are.",
+      concept: "A list of first-aid stations is kept",
+      src: ["osh-rules-2026"],
+    },
+    {
+      kind: "check",
+      q: "At a mine, a supervisor holds a valid first-aid certificate. What must they do while on duty?",
+      options: [
+        "Carry a first-aid outfit, securely packed against dirt and water",
+        "Keep a first-aid box in the office only",
+        "Carry nothing unless working below ground",
+        "Wait for the station in-charge to bring supplies",
+      ],
+      answer: 0,
+      why: [
+        "Rule 54(ix)(B)(vii): such a supervisor or official carries a first-aid outfit on duty, securely packed to protect it against dirt and water.",
+        "The rule says the outfit is carried on duty, not left in an office.",
+        "The rule applies to every certified supervisor or official on duty, not only those below ground.",
+        "The rule has the certified person carry the outfit themselves.",
+      ],
+      hint: "The rule is about what a certified person carries.",
+      concept: "Certified officials carry a first-aid outfit",
+      src: ["osh-rules-2026"],
+    },
+  ],
+};

@@ -2668,32 +2668,14 @@
       "secs": [
         21
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "rates per million man-hours",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "DGMS: per 1,000 employed, per Mt, per 3 lakh man-shifts"
-        ],
-        [
-          0,
-          0.62,
-          "find the root cause, not a scapegoat",
-          "no"
-        ]
-      ],
+      "tags": [],
       "cam": [
         201,
         46,
         56
       ],
       "fx": "accident",
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Rates",
@@ -2814,31 +2796,13 @@
       "secs": [
         22
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "risk = likelihood × consequence",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "eliminate first, PPE last",
-          "no"
-        ],
-        [
-          0,
-          0.62,
-          "hazard → risk → control → review"
-        ]
-      ],
+      "tags": [],
       "cam": [
         232,
         88,
         62
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Risk",
@@ -3582,31 +3546,13 @@
       "secs": [
         28
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "danger first: don’t become a casualty",
-          "no"
-        ],
-        [
-          0.45,
-          -0.6,
-          "CPR: 30 compressions : 2 breaths",
-          "solid"
-        ],
-        [
-          0,
-          0.62,
-          "cool burns 20 min · splint above and below"
-        ]
-      ],
+      "tags": [],
       "cam": [
         201,
         40,
         56
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Priorities",
@@ -3962,30 +3908,13 @@
       "secs": [
         31
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "wet-bulb ≤ 33.5 °C (CMR 153)",
-          "solid"
-        ],
-        [
-          0.45,
-          -0.6,
-          "good light, fewer accidents"
-        ],
-        [
-          0,
-          0.62,
-          "clean water and latrines stop disease"
-        ]
-      ],
+      "tags": [],
       "cam": [
         186,
         64,
         62
       ],
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Lighting",
