@@ -94,7 +94,7 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
       checks++;
       if (ids.has(st.id)) fail(`${at}: duplicate stop id ${st.id}`);
       ids.add(st.id);
-      if (st.sourced !== book.sourced) fail(`${at} ${st.id}: stop sourced flag differs from book`);
+      if (id !== "mgmt" && st.sourced !== book.sourced) fail(`${at} ${st.id}: stop sourced flag differs from book`);
       if (!st.cards.length) fail(`${at} ${st.id}: no cards`);
       for (const it of [st.sit, ...st.qs]) {
         if (it.o.length < 2 || it.a < 0 || it.a >= it.o.length) fail(`${at} ${st.id}: answer out of range`);
@@ -236,7 +236,7 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
     // 17B1a: the run-time law flow (lawFlow) for every sourced stop: screen count, cite on every screen, wording and
     // answers unchanged by the display order, one SRS key per multiple-choice screen.
     for (const st of book.stops) {
-      if (!st.sourced) continue;
+      if (!st.sourced || id === "mgmt") continue; // Management stops are hand-written flows, checked in validate-content.ts
       checks++;
       const lf = lawFlow(book, st);
       const fl = lf.stage.flow ?? [];

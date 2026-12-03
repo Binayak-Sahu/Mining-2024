@@ -3906,26 +3906,14 @@
       "secs": [
         30
       ],
-      "tags": [
-        [
-          -0.45,
-          -0.6,
-          "respirable: below about 5 µm",
-          "solid"
-        ],
-        [
-          0.45,
-          0.62,
-          "suppress at source, dilute, extract"
-        ]
-      ],
+      "tags": [],
       "cam": [
         793,
         36,
         54
       ],
       "fx": "spray",
-      "sourced": false,
+      "sourced": true,
       "cards": [
         {
           "s": "Respirable dust",

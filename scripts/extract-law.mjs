@@ -40,6 +40,9 @@ const BOOK_ORDER = JSON.parse(orderMatch[1]);
 const rewrites = fs.existsSync(REWRITES) ? JSON.parse(fs.readFileSync(REWRITES, "utf8")) : {};
 
 const SOURCED = { osh: true, cmr: true, rules: true, mgmt: false };
+// Management book (17D): a stop is shown only once it has a re-sourced flow (src/content/mgmtFlows.ts) and is listed here.
+const MGMT_SOURCED_FILE = path.join(path.dirname(REWRITES), "mgmt-sourced.json");
+const MGMT_SOURCED = new Set(fs.existsSync(MGMT_SOURCED_FILE) ? JSON.parse(fs.readFileSync(MGMT_SOURCED_FILE, "utf8")).stops : []);
 const words = (t) => t.trim().split(/\s+/).filter(Boolean).length;
 
 /* ---------- sentence split (never rewords) ---------- */
@@ -137,18 +140,19 @@ function card(bookId, stopId, k, c) {
 }
 
 function stop(bookId, st) {
+  const mg = bookId === "mgmt" && MGMT_SOURCED.has(st.id);
   const out = {
     id: st.id,
     ch: st.ch,
     t: st.t,
     secs: st.secs,
-    tags: st.tags,
+    tags: mg ? [] : st.tags, // the old map labels are unsourced claims: a re-sourced stop shows none
     cam: st.cam,
   };
   if (st.fx) out.fx = st.fx;
   if (st.part) out.part = st.part;
   if (st.extra !== undefined) out.extra = st.extra;
-  out.sourced = SOURCED[bookId];
+  out.sourced = mg || SOURCED[bookId];
   out.cards = st.cards.map((c, k) => card(bookId, st.id, k, c));
   out.sit = item(bookId, st.id, "sit", st);
   out.qs = st.qs.map((q, k) => item(bookId, st.id, `q${k}`, q));

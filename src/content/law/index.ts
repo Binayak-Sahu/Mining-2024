@@ -788,6 +788,14 @@ export const LAW_BOOK_META: Record<(typeof LAW_BOOK_ORDER)[number], LawBookMeta>
   "mgmt": {
     "title": "Mine Management & General Safety",
     "short": "Management",
-    "chapters": []
+    "chapters": [
+      {
+        "ch": "XIII",
+        "name": "Occupational health and environment of work",
+        "stops": [
+          "mg-dust-control"
+        ]
+      }
+    ]
   }
 };

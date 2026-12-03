@@ -245,6 +245,16 @@ export const REFS: Record<string, Reference> = {
     licence: "copyright",
     where: "Abstract and introduction",
   },
+  "niosh-ic9465": {
+    title: "Handbook for Dust Control in Mining (IC 9465), chapter 1",
+    author: "F.N. Kissell (ed.), NIOSH",
+    publisher: "CDC, DHHS (NIOSH) Publication No. 2003-147, via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/220653/cdc_220653_DS1.pdf",
+    accessed: "2026-12-03",
+    tier: 2,
+    licence: "public-domain",
+    where: "About this handbook; ch. 1 ventilation, water sprays, wetting agents, dust collectors",
+  },
   "niosh-hoc": {
     title: "Hierarchy of Controls",
     author: "National Institute for Occupational Safety and Health (NIOSH)",

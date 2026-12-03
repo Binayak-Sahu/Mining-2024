@@ -19,7 +19,8 @@ import type { FlowScreen } from "../src/lib/types";
 import { allMcItems, arrange } from "../src/lib/shuffle";
 import { unitCounts, lessonQuestions } from "../src/lib/questions";
 import { runLawChecks } from "./lib/law-checks";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
+import { MGMT_FLOWS } from "../src/content/mgmtFlows";
 
 let errors = 0;
 let flows = 0;
@@ -276,6 +277,23 @@ for (const st of STATUTES) {
   if (st.q && (st.q.answer < 0 || st.q.answer >= st.q.options.length)) fail(`statute ${st.id}: bad answer`);
 }
 console.log(`exam bank: ${pool.length} questions · tools: ${TOOLS.length} · statutes: ${STATUTES.length}`);
+// ---- Management book (17D): a stop is shown only with a sourced flow + research file; registry and extractor list agree ----
+{
+  const listed: string[] = JSON.parse(readFileSync("scripts/law/mgmt-sourced.json", "utf8")).stops;
+  const book = JSON.parse(readFileSync("src/content/law/mgmt.json", "utf8")) as { stops: { id: string; sourced: boolean }[] };
+  const reg = Object.keys(MGMT_FLOWS);
+  if ([...listed].sort().join() !== [...reg].sort().join()) fail("mgmt: scripts/law/mgmt-sourced.json and MGMT_FLOWS differ");
+  for (const st of book.stops) if (st.sourced !== reg.includes(st.id)) fail(`mgmt ${st.id}: sourced flag (${st.sourced}) disagrees with MGMT_FLOWS (run npm run extract:law)`);
+  for (const [id, m] of Object.entries(MGMT_FLOWS)) {
+    if (!book.stops.some((x) => x.id === id)) fail(`mgmt ${id}: not a stop of the Management book`);
+    if (!existsSync(`research/${id}.md`)) fail(`mgmt ${id}: research/${id}.md missing`);
+    if (m.summary.length < 1 || m.summary.length > 3) fail(`mgmt ${id}: summary needs 1-3 bullets`);
+    if (m.flow.some((f) => f.kind === "nudge" || f.kind === "reveal" || ("visual" in f && f.visual))) fail(`mgmt ${id}: no sim screens in a Management flow`);
+    if (m.flow.some((f) => "law" in f && f.law)) fail(`mgmt ${id}: a Management flow carries no law cite`);
+    checkFlow(`mgmt ${id}`, m.flow, () => null);
+  }
+  console.log(`management stops sourced: ${reg.length} of ${book.stops.length}`);
+}
 console.log(`concept flows: ${flows}`);
 
 // ---- Answer-slot balance (after render-time shuffling) and correct-option length bias ----
