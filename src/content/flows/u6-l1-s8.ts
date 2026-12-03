@@ -1,0 +1,112 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u6-l1 stage 8 (gap g-coal-seam-development, appended stage). Every claim traces to research/u6-l1.md, "Stage 8". No sim: no reveal, nudge or visual screens. */
+export const U6L1_S8_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A continuous miner loads into shuttle cars that take turns running to the section belt. Roughly how much of the face cycle is lost to the car change?",
+    options: ["Almost none of it", "About a tenth", "About half", "Nearly all of it"],
+    answer: 2,
+    why: [
+      "In the Bureau of Mines study, cutting and loading time roughly matched the car-change time.",
+      "Cutting and loading time roughly matched the car-change time, which is far more than a tenth.",
+      "Cutting and loading take about as long as the unproductive car change, so about half the cycle is lost to it.",
+      "Cutting and loading time roughly matched the car-change time, so the miner was not idle for most of it.",
+    ],
+    concept: "Batch haulage halves the face cycle",
+    src: ["usbm-ic9282"],
+  },
+  {
+    kind: "explain",
+    text: "For thick seams, the choice of longwall method weighs dip, thickness, coal properties, recovery and productivity. Whatever the method, its coal must reach the pit bottom; and a continuous miner is only truly continuous if its face haulage is continuous too.",
+    src: ["usbm-ic8792", "usbm-ic9282"],
+  },
+  {
+    kind: "explain",
+    text: "With shuttle cars, coal moves from the miner to the section belt in batches. Continuous haulage keeps it moving; a successful system might lift output per shift to as much as twice the shuttle-car figure, with safer work and lower running costs expected too.",
+    src: ["usbm-ic9282"],
+  },
+  {
+    kind: "check",
+    q: "According to the Bureau of Mines study, which quality sets a continuous haulage system apart from a batch one?",
+    options: ["Its paint and its surface finish", "Colour-coded controls for its operators", "Its top speed when it is travelling", "Reliability, shift after shift"],
+    answer: 3,
+    why: [
+      "Finish is not among the study's criteria.",
+      "Control colours are not among the characteristics the study lists.",
+      "Speed is not among the characteristics the study lists.",
+      "A continuous system must be available for all production shifts and run without breakdowns.",
+    ],
+    concept: "Continuous means reliable",
+    src: ["usbm-ic9282"],
+  },
+  {
+    kind: "misconception",
+    claim: "The heavier and stronger the haulage equipment, the better it suits the mine.",
+    truth: "It must be tough, but not so heavy that it loads the floor and roof. Oversize lumps can choke the flow and harm the conveyor, and a system that spills little coal is the safer one.",
+    src: ["usbm-ic9282"],
+  },
+  {
+    kind: "explain",
+    text: "Rail haulage depends on a wheel gripping a rail, and that grip is low. On grades above about 3 %, its safety and efficiency suffer. Most track is single, with passing tracks, because grading and building double track costs too much.",
+    src: ["usbm-ic8506"],
+  },
+  {
+    kind: "check",
+    q: "A new drift will rise at a steady 1 in 12. Why is rail haulage a poor choice for it?",
+    options: ["Wheel-on-rail grip is too low", "Rails cannot be laid on a slope", "Locomotives cannot run on slopes", "Track on a slope cannot be lit"],
+    answer: 0,
+    why: [
+      "1 in 12 is about 8 %, well over the roughly 3 % at which rail haulage's safety and efficiency suffer, because a wheel on a rail has little traction.",
+      "Track is laid on grades in mines; laying it is not the limit the study gives.",
+      "Locomotives do run on grades; the study's limit is something else.",
+      "Lighting is not the limit the study gives.",
+    ],
+    concept: "Rail haulage and gradient",
+    src: ["usbm-ic8506"],
+  },
+  {
+    kind: "explain",
+    text: "Haulage is barely affected by ground stress, yet in US bituminous mines (1956–66) it caused nearly a fifth of deaths, second only to roof falls. On track, the commonest fatal accidents were collisions, people run over or squeezed, derailments and, as a major cause, runaways.",
+    src: ["usbm-ic8506"],
+  },
+  {
+    kind: "situation",
+    role: "Overman",
+    scene: "A haulage road has been widened for new cars, but a row of props now stands close to the track and the old shelter holes are blocked by stored rails.",
+    claimBy: "The haulage in-charge",
+    claim: "The cars still pass the props, so the road is fine.",
+    options: ["Agree: the cars still get past the props", "Clear the side room and shelter holes", "Agree, as long as the cars run slower", "Close the road for good and drive another"],
+    answer: 1,
+    why: [
+      "Cars passing is not the test; people on foot need somewhere to stand clear.",
+      "Haulage roads need clear side room and open shelter holes; obstructed side clearance was the commonest environmental cause in the study's fatal track-haulage table.",
+      "Slower cars leave the side room and shelter holes still blocked.",
+      "The source gives no basis for abandoning the road; the fix is to restore the clearance.",
+    ],
+    concept: "Clearance and shelter holes",
+    src: ["usbm-ic8506"],
+  },
+  {
+    kind: "explain",
+    text: "Indian law puts transport under written rules. The manager must draw up transport rules fitted to the machinery and local conditions, apply them, file a copy with the Regional Inspector, hand copies to drivers and officials, and post them in languages the workers understand.",
+    src: ["cmr-2017"],
+  },
+  {
+    kind: "situation",
+    role: "Manager",
+    scene: "Your mine is bringing in its first belt-and-monorail haulage system next month. The contractor's manual has arrived; the transport rules were written years ago for rope haulage.",
+    claimBy: "The project engineer",
+    claim: "The manual covers everything, so we just start it up.",
+    options: ["Agree: the maker's manual is enough", "Agree, once the crew has seen a demo", "Frame a code of practice before use", "Let the maker alone decide the rules"],
+    answer: 2,
+    why: [
+      "A manual describes the machine; the law asks the mine for something more.",
+      "A demonstration does not replace what the law requires before introduction.",
+      "Before introducing any machinery or new operation, the manager frames and enforces a code of practice for it: safe operation, examination and testing, and records. Transport rules must also have due regard to the machinery in use.",
+      "The duty to frame the code sits with the mine's manager, not the maker.",
+    ],
+    concept: "Code of practice before new machinery",
+    src: ["cmr-2017"],
+  },
+];

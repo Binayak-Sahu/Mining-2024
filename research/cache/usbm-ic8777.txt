@@ -1,0 +1,6526 @@
+. .
+REPORT DOCUMENTATION
+PAGE
+
+I BuMines IC 8777
+
+IP'H2m~73
+
+I~
+
+L REPORT NO.
+
+,
+
+4. TItre and SUbtltla
+
+5. Report Date
+
+Uranium In Situ Leach Mining in the United States \
+I.
+
+a. I'erfonnina Orsanlzatlan Rept. No.
+
+7. Author(s)
+
+Yi 1 11 am C. T,ars OD
+'9. Perfarmlna Oraanlzatlan Name and Address
+
+I(\. Pro/ect/Talk/Work Unit No.
+
+Twin Cities Mining Research Center
+Bureau of Mines', USDI
+P.O. Box 1660
+Twin Cities, MN 55111
+
+11. C<lntmct(C) or Gnlnt(GI No.
+(C)
+(01
+
+12. Spansarina Orsanlzlltlon Nlme and Addrass
+
+13. Type of Report & Period Covered
+
+Office of the Assistant Director--Mining
+Bureau of Mines, USDI
+2401 E Street, NW
+Washington, DC 20241
+
+InforJlation Circular
+14.
+
+15. SUpplementary Notes
+
+II. Abstract (Umlt: 200 ,",..reIS) ,/ This
+
+report discusses uranium in situ leach mining in the United
+States; the purpose of which is to acquaint the reader with an overview of this emerging
+mining technology. This report is not a technical discussion of the subject matter, but
+rather should De used as a reference source for information on in situ leaching. An'in
+situ leaching bibliography is included as well as engineering data tables for almost
+all of the active pilot-scale and commercial uranium in situ leaching operators. These
+tables represent a first attempt at consolidating operational data in one source, on a
+regional scale. Additional information is given which discusses the current Bureau of
+Mines uranium in situ leaching research program. Also included is a listing of various
+State and Federal permitting agencies, and a suuunary of the current uranium in situ
+leaching operators. Finally, a glossary of terms has been added, listing some of the
+more common terms used in uranium in situ leach mining.
+
+11. Document An.'yels
+
+a. Descriptors
+
+uranium ores, uranium are deposits, leaching, inj ection wells. solution mining
+
+b. Identifiers/Open·Ended Terms
+
+in situ leach mining
+uranium in situ mining
+08/09
+For sale by Superintendent of
+" Documents, GPO' Stock No.' 024-004-019298.
+'~¥ailable
+from NTIS in microfiche
+..''to:__
+c.. COS-'\'!! FI:fd/Graup
+
+1& Avallablllty Statement
+
+.
+
+-
+
+.
+'. '<.'t.Z39.18l
+
+21. No. of Paps
+
+20. Security Class <ThIs Paile)
+
+1% Price mPf6ll
+
+7lt
+
+r.AKJ~
+
+.
+
+Se. Instructions an Reverse
+
+.:~~
+
+.~~.-_.
+
+19. Security Class (ThIs Report)
+
+.
+
+OPTIONAL FORM 272 (4-77)
+(Formerly NTIs-3!i)
+
+Department of Camm..rce
+
+.. ,1- ...
+
+,.,._--__. . - -....,., ..,----.,--.-~~"'i-. -,,'~.:":~-'~":-"':"~,7_.:~. :-r':-' . ~'.-:-:;~~'"':::-: ':'~~~~~~'~~ ':"!~! ~~'II""
+
+I II I I III II 11I1 I!I II IIIII1
+
+I I
+
+II I
+
+J:ltll"11.nes
+
+Information Circular 8777
+
+lJranium In Situ Leach Mining
+in the United States
+'
+By William C. Larson
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+Cecil D. Andrus, Secretary
+BUREAU OF MINES
+
+.
+t. ..
+
+"
+
+Ie 8777
+
+As the Nation's principal conservation agency, the Department of the Interior
+hos responsibility for most of our notionally owned public lands and natural
+r6sources. This includes fostering the wisest use of our land and water resources, protecting our fish and wildlife, preserving the environmental and
+cultural values of our national parks and historical places, and providing for
+the enjoyment of Hfe through outdoor recreation. The Department assesses
+our energy and mineral resources and works to assure that their development is
+in the best interests of all our people. The Department also has a major responsibility for American Indian reservation communities and for people who
+live in Island Territories under U.S. administration.
+
+Th,; publication has been cataloged as follows:
+
+Larson, William C
+Uranium in situ leach mining in the United States / by
+William C. Larson. [Washington] : U.S. Dept. of the Interior,
+Bureau of Mines, 1978.
+6S p. : ill., diagrs., maps; 2i em. (Infnrmation circular· Bureau
+of Mines; Siii)
+Bibliography: p.·29·33.
+
+L
+Uranium mines and mining· United Stales. 2. Leaching.
+3. Solution Mining. L Uniled Stales. Bureau of Mines. II. Title,
+111. Series: United Stales. Bureau of Mines. Information circular·
+Bureau of Mines; Bin.
+
+TN23.U71
+
+no. 8777
+
+622.06173
+
+U.S. Dept. of the Int. Library
+
+For sale bl' tho Superintendent or Doeuments, U.S. Government t'rlntillg Offieo
+Washington, D.C. 20102
+Stoek Number 024-1l\}\-l)!029-S
+
+,
+
+..
+
+, I ,
+
+CONTENTS
+Abstrac,t
+,. . . .. . . ... . . .. .. .
+Introduction
+"
+~ . . . . . . . .. . . . . .
+Purpose. . .
+.. . . .
+.....
+...
+. .. . . .. .. .. . . . .. . .. . . . .. . . . .. . .
+Definition... ..
+.
+.
+.
+.
+.. .. ..
+.
+Background. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+General geology .•.•••••.••..••.•.•••..••..•...•..•••.•.•.•.•• · .•• ·.•...
+Process description .•...•.•...•..••..••.••.••..••..•...••..•• ·.••· •• ··•
+Time schedule for a pilot-scale operation..............................
+We 11 cons true tion methods. . • • • • • • • • . • . . • • • • • . . . . • • • • . • . • . . . • • • . . • • . • . . •
+Recent and current uranium in situ leach mining operations. ...•......•.
+Current Bureau of Mines in situ uranium leach mining research and
+other Government agency studies ..•..••....••••.•..•.•••.••• ·•·•••..••
+State and Federal permitting agencies for uranium in situ leach mining.
+SutllIllary ••••.••.•....•.••..•.•..•••.•.• .,,"
+
+•. " ...•....•.•••.•••.
+
+II
+
+••
+
+•
+
+•••
+
+1
+
+1
+1
+2
+2
+
+5
+7
+10
+12
+19
+24
+26
+28
+
+•
+
+Bibliography......... .•. .•••••. .•.. •• .. •• .• .•. •• .•••. ••. .••. .••. .••. . ••
+Appendix A.--Publications on in situ mining............. .••..•... •...••
+Appendix B.--Uraniu'm in sitt; leaching engineering dat.:l.................
+Appendix C.--G10ssa'7Y of common terms associated with uranium in situ
+
+29
+34
+54
+
+leach ml.u1.ng... . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . .
+
+67
+
+ILLUSTRATIONS
+1.
+
+4.
+5.
+
+A cross section showing configurations of the various types
+of ur,anium sandstone deposits...................................
+A crosE> section showing the characteristics of an idealized
+uranium roll-front depos it. • . • . . . . . • • . • • • • . . . . . . • • . • • . . . . . • . • • • •
+Diagrams showing plan views of the common injection-recovery
+we1l- patterns uRedin uranium in situ leach mining..............
+Block flow diagram for a uranium in situ leach mining operation. .•
+An example time schedule for a pilot-scale uranium in situ leaching
+
+6.
+
+Plan view of a hypothetical pilot-scale uranium in situ leach
+
+7.
+
+A cross section of an injection-recovery well using a screen or
+·..........
+
+15
+
+8.
+
+A cross section of an injection-recovery well using a retrievable
+screen and underreaming techniques............ •••• .••....•.•.••.
+A cross section of an injection-recovery well using the hydraulic
+
+16
+
+2.
+3.
+
+operation
+mining operation
+
+*.
+t,.'.
+
+II
+
+slotted casing
+
+9.
+
+jet perforator
+
+10.
+11.
+
+e
+
+.a
+
+., • • • • • • ;.
+
+•
+
+•
+
+..
+
+..
+
+•
+
+..
+
+•
+
+•
+
+..
+
+..
+
+..
+
+So.
+
+Map of Texas showing the locations ot the active uranium in situ
+leach mining opera t ions
+, ••. • •. • •. . ••. . •••. • •. •
+Hap of Wyoming showing the location/; of th<.: active uranium in situ
+leach mining operations............ • •• . . • • .•••• . .• • . • • •• . . .. • . . .
+
+iV
+
+5
+6
+7
+10
+11
+
+12
+
+18
+
+22
+23
+
+TABLES
+
+3.
+
+Summary of current uranium in situ leaching operatiops •••.•••••.••••
+Summary of recent Bureau of Mines in situ uranium leach mining
+research
+""""""""""""""""""""""", """"""""""""""""""""""""
+Summary of other agencies current in &itu uranium leach mining
+
+4.
+
+Summary of State permitting agencies for uranium in situ leach
+
+5.
+
+Summary of Federal permitting agencies for uranium in situi leach
+
+stud ie s """"""""""""""""""""'" """""""". """"""
+
+::'l "
+
+"
+
+"
+
+"
+
+'" "
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+mining" ""'" """"""""""""""""""""""",,'. " " " " " " ".' " " " '" " " " " " " " " " ~ •
+
+mining" """""""""""'" """"'" """"""""""""
+
+v
+
+10
+
+"
+
+"
+
+"
+
+'"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+D
+
+"
+
+~
+
+"
+
+"
+
+r
+
+24
+26
+
+"
+
+"
+
+.. "
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+"
+
+19
+
+27
+
+28
+
+URANIUM IN SITU LEACH MINING IN THE UNITED STATES
+
+by
+William C. Larson 1
+
+ABSTRACT
+lbis Bureau of Mines report discusses uranium in situ leach mining in the
+United States to acquaint the public with an overview of this emerging mining
+ter:hnology. This report is not ;!,ntended to be a technical discussion of the
+subject matter, but rather should be used as a reference source for information on in situ leaching.
+A list of in situ leaching publications is included as well as engineering data tables for almost all of the active pilot-scale and commercial uranium in situ leaching operators. These tables represent a first attempt at
+consolidating operational data in one source, on a regional basis.
+Additional information is given that discusses the current Bureau of
+Mines uranium in situ leaching research program. Also included is a listing
+of vari~ls State and ~ederal permitting agencies, and a sl~ary of the current
+uranium in situ leaching operators. Finally, a glossary of terms has been
+added, listing some of the more common te~ms used in uranium in situ leach
+mining.
+INTRODUCTION
+
+Purpose
+The purpose of this Bureau of Mines report is to discuss the various in
+situ uranium leaching operations that recently were or are now in operation in
+the United States. In situ uraniun leaching ~ethods, when used as a single
+commercial mining method, represent a technological breakthrough of which many
+people are not familiar. A discussion of the current in situ uranium leaching
+methods should be helpful to those individuals who want to be updated on this
+mining method in a short period of time. The engineering data presented in
+appendix B give data that can be compared on a more regional basis or from
+operator to operator depending upon the situation.
+IGeologist, Twin Cities Mining Research Center, Bureau of Mines, Twin Cities,
+Minn.
+
+2
+
+A list of in situ leaching publications, that covers both uranium and
+copper in situ leach 'mining, is also included. Although in situ copper leaching is not discussed, many of the articles listed describe both copper and
+uranium leaching in the same article. No attempt was made to single out these
+articles because many techniques that, have been used in the copper leaching
+field m&y be applicable to uranium in situ leaching. A computer program has
+been developed at the Bureau's ~~in Cities OMinn.) Mining Research Center to
+sort the listing by commodity and patent. ~l:~t program, SEARCH, and publication listing is available in printout form from the Center.
+Definition
+During the past several years the terms in situ and in-place leach mining
+have been used ~vi th increased frequency throughout the mining industry. A
+review of relevant literature over the past 6 years will show that many companies are in the process of or were involved with research and development
+(field and laboratory) programs for in situ leach mining (see appendix A).
+The term in situ leach mining can be defined as that selective mining
+technique whereby the ore mineral(s) that has not been transported from its
+geologic setting is preferentially leached (dissolved) from the surrounding
+host rock by the use of specific leach solutions and the mineral value(s)
+recovered. This defin;.tion can include the use of explosives or hydraulic
+fracturing techniques to fragment an ore body in preparation for in situ leaching. However, dump or heap leaching operations are not included because, in
+these systems, the material has been mechanically transported to prepared
+areas for leaching and thus removed from the original geologic setting. Consequently, in situ leach mining has a precise meaning in the context of this
+~eport.
+Uranium dump and heap leaching operations are not discussed.
+The terms in situ leach mining or in situ leaching will be used throughout this report. The term in-place leaching will not be used. Other terms
+such as solution mining or borehole mining that have been used synonomously in
+the literature with in situ leaching will be avoided. In addition to the preceding definition, other terms that are relatively new when used in the context of in situ leaching are included in a glossary at the end of this report
+(appendix C).
+Background
+As previously indicated, the literature covering uranium in situ leach
+mining has expanded significantly in the last several years. First, there are
+nl1merous articles on the general aspects of in situ uranium leaching covering
+the state-of-the-art, the general principles involved, and discussions of some
+of the techniques that are used. Some of the references are articles that
+would be useful to someone who wants to have a general background on uranium
+in situ leaching (~-~,,!!, 12-13, Q, g, 23, 29, 32, 37-38).a
+
+a Under lined numbers in parentheses refer to items in the bibliography preceding the appendixes.
+
+3
+
+In addition to the general articles, patent~ have clarified the more historical and technical aspects of in situ urRnium leaching, not only on the
+process in general, but on specific techniqueA that have been developed (~, i,
+14-15, ]&-20, 22, 25-26, ~, 34). By reviewing these patents, a better understanding of the evolutionary aspects of in situ uranium leaching can be
+obtained. Also, the more recent patents are becoming much more specific with
+regard to the methods used and the results reported.
+Probably the most detailed public information available on in situ uranhnn leaching is through the various State and Federal agencies that require
+environmental reports (covering proposed activities, the mine site, the well
+field and processes, environmental impacts, etc.) to obtain a source material
+license. These permits and their respective issuing agencies will be discussed in more dstail in a later section. These agencies have public document
+sections where anyone can review an environmental report for a specific operation. Some of the most recent references for source material permits describe
+in detail what the operator plans to do, the ?roposed time schedules, general
+process description, sHe ge01ogy, etc. Q1, 46, 50-60).
+Most of the reque::;ts fc,r uranium in nitu leach mi.ning information concern
+costs, and often very litt1.e published cost informat:l.'\J'l is available; however.
+there are 1:1 few arti.cles ava;Uable (!t, 9.• 1&., 27, ,33, 47).
+Only one article has beeu found on the legal aspects of in situ mining
+This article is f'aI:"dcull~rly interesting ~fith regard to some of the
+legal questions which might ari~; in t:he future.
+(12) .
+
+The references cited are not meant to be an exhaustive review of the past
+literature on in situ uranium leach mining. For example, many of the technical aspects of the uranium leach chemistry, hydrology, fluid flow, etc. , have
+not been included. However, the primary purpose of this publication is to
+u~date the interested or technical person in a fairly short period of time.
+For additional information appendix B should be reviewed.
+For a more complete discussion, a brief sununary of one of the first
+"modern" uranium in situ leach mines is discussed. Modern in this case refers
+to the injection-recovery well system, the design process such as an ion
+exchange extraction system. and the use of the ground water to control the
+leach solution flow.
+The first modern uranium in situ leaching operation that has been discussed in detail was conducted by Utah Construction and Mining Co., now Utah
+Int~rnational, Inc. (1, 11. 18).
+They used many of the same principles and
+techniques that are currently in use; for example, well completion techniques.
+continuous ion exchange systems, pattern drilling, etc.
+In 1960, Utah Construction and Mining Co. started uranium production from
+an underground mine near Shirley Basin, Wyo. However, ground conditions were
+very poor and the mining co~ts were high enough that alternate mining methods
+had ~o be considered. At that time, in situ leach mining was a relatively new
+and untried techniquE:..
+..
+
+4
+Du~ing 1961-63, the company experimented with many different well spacings, drilling and well development techniques, and several types of leach
+solutions, incluQing nitric and sulfuric acids. By 1963 the company had
+experimented with and tried five generations of well field designs and had
+drilled over 100 well field patterns in an attempt to optimize recoveries for
+its operation. The ~ompany was successful using these techniques and from
+1963 to 1969 the in situ mining method was the only method of uranium produc··
+tion at the Shirley Basin site. The old in situ leaching site was replaced by
+Utah International's Shirley Basin open pit mine, and the original in situ
+leaching area was stripped during 1974.
+
+The typical well field pattern consisted of three injection wells placed
+"upstream" from the production well with regard to the local ground wate): flOi'"
+Two side injection wells were placed on radii diverging at an angle of 8?prOXimately 75 0 to the production well. The injection-production well spaci.ug was
+approximately 25 feet with well depths ranging from 330 to 360 feet.
+The injection-recovery well drilling techniques were standardized in the
+early 1960's. The wells were first pilot drilled and probed, and then they
+were reamed out to accept the proper diameter casing. The injection wells
+used 3~in-diam stainless steel casing, while the production wells used 8-indiam steel casing with stainless steel on ·the bottom 40 feet of pipe within
+the ore zone. Cement baskets were placed above the are zone and later the
+natural clay layers swelled around the casing to seal off the wells within the
+ore zone. The wells were developed by using 50-psi water jets and standardized
+flushing procedures.
+The typical leach solution consisted of about 5 gpl HeS04 using sodium
+chlorate as an oxidizer and a f10cculant to enhance permeability. The usual
+practice was to inject the sulfuric acid leach solution in low concentrations
+ranging from 1.0 to 1.5 gpl ~S~ until acid was detected in the production
+well. By using this practice, the theoretical solubility of the CaS04 in the
+ground water was not attained until the lime in the formation had been neutralized (1). Th~ production flow rate averaged about 75 gpm and uranium concentrations in the pregnant leach solution ranged between 0.2 and 0.3 gp1.
+Usually three to five patterns (three recovery wells and one injection well
+per pattern) were in operation simultaneously.
+Control of the leach solution was obtained by noting changes of the water
+level in nearby monitor wells. A rise in the water level indicated a need to
+increase production rates to contain the leach solution within the pattern.
+In the early stages of in situ leach mining nitric acid was used as the
+leach solution. Generally, about 10 gpl nitric acid, I gpl sodium chlorate,
+and 10 ppm flocculant was the leaching agent ~) for producing uranium in
+concentrEticns up to 5 gpl. The company changed to using sulfuric acid primarily becau';e of. its lower cost and also because they could- control the precipitation 'of calcium sulfate to maintain pernreabillty. In situ leaching was
+discontinllild in the late sixties when the decision 'Colas made to open pit the
+remaining reserves.
+
+GENERAL GEOLOGY
+
+The Energy Research and Development Administration, now part of the
+Department of Energy, estimated that over 96 pet of the U.S. uranium reserves
+occur in sandstone and conglomerate deposits <.!t2.). Therefore, it is not surprising that all of the current uranium in situ leaching operations (commercial and pilot-scale as defined by the operators permits) are being conducted
+in tertiary sandstone deposits.
+To date, the uranium in situ leach mining activities have been concentrated in two States--Texas and Wyoming. However, several other States such
+as New Mexico, Colorado, South' Dakota, Ariz 'ana , Utah, arid Montana have
+received increased inquiries regarding the establishment of pilot-scale
+research and development operations. New Mexico· and Colorado have had limited
+in situ leaching activities at the pilot-scale.
+Uranium recovered by the in situ mining method occurs in the roll-type
+mineralized deposits. Roll-type, as used here, denotes the general case in
+which the uranium has precipitated out along the oxidation-reduction front in
+several configurations, such as the classic crescent shape, or more commonly,
+as tabular, dish-shaped, or irregular deposits. Such deposits, as shown in
+figure 1, describe the various types of ore body configurations. The deposits
+
+KEY
+. . Uranium ore
+.4 Roll deposits along chalonel margins
+8 Tabular deposits along permeability changes
+C Elliptical cr dish shaped deposits within scour pockets
+
+[==:J OMidized sandstone
+
+WEiil Reduced sandslone
+~:::3 Reduced siltstone and claystone
+
+o
+
+50
+
+100
+
+r50 C
+
+20
+
+40
+
+60
+
+~P"iil'IZIi-l"-_'-;~~;
+
+el5iiilil!-5iiiii:_~~
+
+Vertical scale, feet
+
+Horizontal scale, feet
+
+FIGURE 1. - A cross section showing configurations ot the various types of ufaniumsandstone
+deposits (24).
+'
+
+6
+
+that are amenable to in situ uranium leaching have been associated with relatively shallow ore bodies (less than 500 feet) beneath the water table which
+have been located within confined aquifers.
+In general, the sandstone hosts for the uranium deposits are ancient
+channel sands that have been covered by more recent sediments. These sands
+are usually bounded above and below by impermeable mudstones or shales and
+interspersed with clay stringers (fig. 2). The degree of consolidation of
+these deposits r~nges from unconsolidated to' very tightly cemented, consolidated sandstones.
+The uranium currently being mined by in situ methods was, in theory,
+originclly formed when the uranium was leached from a source material and
+transported in a dissolved state. The probable moving mechanism for the transportation of the uranium is the ground water. As long as ground water conditions are such that the uranium is kept in the oxidized state (+6 valence) no
+precipitation would occur; hm~ever, uranium deposition would occur when ground
+water c::onditions change from an oxidizing to a reducing environment. Typi··
+cally, in a roll-type deposit, uranium is distributed along various oxidationreduction interfaces producing the irregular deposits.
+The dominate uranium mineral associated with roll-type deposits is documented as uraninite; however, coffinite has also been identified as a minor
+
+~.I~~~t~7~1~'7?~;.~i:~':~.~<f
+.¥;~.IFf.~~~\~i~}ft.~?;'~)7~~iF.}FfI?~f@f.3
+. . .
+.'
+.' .. '
+._. _; _
+::..:..:..........:..._.....
+.,;,..~7:::.7'..:::.:-::::.:7"::.~.:=~.:~:.:..'::.~:.:..-..::.:.:.~::.:=:.~::-:..
+
+::.:':-:-.:': :.::::~ ..~..:.~:~7.'.:~'_~:::."-::.:.:..::::: .-=:::·~:::~<:;':~:~~~-:7~':'~.:·~:·7::·=·.··:=7::=
+
+.... . ... ...
+
+... .' .: ., ...
+
+_
+
+. . .. , . '
+_._... ...-.... - .. - . - ... _._._ ..- ...- -"'-'-'- -.. _.- _.. - .. _..._.. - .. -._... _.....~:~~22.~~~tl.~~~~~1::1f:27~~:=7.=:·:=::;~7-;-~::::=::·~:7:= :::::~~=~~==~:=:.;;=._ ...._.. -._....-._._.
+
+_
+
+_
+
+.
+
+KEY
+
+!;:'::::::"J Oxidized t.urren interior
+
+_
+
+Uranium mineraliZ\ltion
+
+[=:J
+
+Unaltered sandstone
+
+n;-::--,
+~
+
+Seienium
+} E
+t'
+molybdenum' rra IC
+
+~;;J
+
+Siltstone or claystone
+
+~
+
+Pyrite
+
+FIGURE 2~ - A cross section showing the characteristics of an idealized uranium roll-front
+deposit (24)~
+
+7
+
+uranium mineral in the ore deposits. Usually the uranium occurs as finely
+disseminated particles within the sandstone matrix or as a black coating on
+individual sand grains. The exact identification of these uranium minerals is
+often very difficult to determine even with sophisticated equipment.
+In the past, the physical characteristics of the host sandstones for in
+situ leaching have shown. a wide degree of variation, not only from deposit to
+deposit, but within the same ore bodies as well. For example, the sandstone
+grain size may range from very fine, to very coarse, to a conglomerate. The
+degrees of sorting of the sands are usually fair to poor, wi.th individual
+grain roundness ranging from angular to subangu1ar. Permeabilities of the
+sandstones range from essentially a to 5,000 md. Also the direction of permeabilities within the sandstone appears to be highly anisotropic, with ~orizon­
+t.al to vertical pen.leability ratios ranging in the order of 10:1.
+PROCESS DESCRIPrION
+
+In general, in situ uranium leach mining consists of injecting a suitable
+leHch solution (lixiviant) into the ore zone(s) below the water tuble; oxidizinE, complexing, and mobilizing the uranium; recovering the pregnant solution
+tht'.ough production (recovery) wells; and finally pumping the uranium-·bearing
+sol~tion to the surface for further processing.
+Various types of injectionrecQvery well configurations or patterns have been used in the past. The most
+cororr:,on patterns in plan view are shown in figure 3. More specifically, carefull:r constructed injection wells are used to inject a suitable leach solution,
+
+1
+
+Ground wal'ar flolY
+
+o
+
+o
+
+o
+
+o
+
+0
+
+o
+
+0
+
+o
+
+/~
+
++,
+
+--/
+
+o
+
+o
+
+o
+
+Seven spot pattern
+
+Five spot piJitern
+
+0
+
+o
+o '.
+
+~..L,"J
+'0
+
+"
+
+.,
+
+T)y \
+
+o
+
+o
+o
+
+0
+
+-
+
+•
+
+KEY
+o I njection well
+.. Production well
+
+0
+
+~---?"--i'
+
+•
+
+--
+
+0
+
+0
+0
+
+0
+
+I
+
+\!
+
+0
+
+Utah Construction and Mining Co.
+patlern
+
+0
+
+0
+
+Ore body con'iguration
+pattern
+
+: - I • I
+
+tj>'""--+--+--~
+
+: - : ., 1 • :
+
+~-~~--~--~--~--~
+
+: - : - I - I - I - ~
+
+?---+--~--~--+--~
+
+:-:-:-:-1-:
+..o----O
+
+b----~ ._-~---o--_
+
+Mull:pie five-spat pattern
+
+MUltiple seven-spot patlern
+
+FIGURE 3.- Diagram.'> showing plan views of the common injection-recovery well patterns
+used in uranium in situ leac~, mining.
+
+8
+
+usually di.1ute concentrations of anunonium carbonate-bicarbonate or sulfuric
+acid, and an appropriate oxidizing agent, usually hydrogen peroxide or oxygen,
+into the uranium are zone(s). The leach solution migrates through the permaable sandstone and comes in contact with the uranium minerals that are predominately uranium oxides and silicates, and the oxidizer oxidizes these
+mine~~ls from ~he +4- to +6-valence state dissolving the mineral values.
+lbe
+uranium is then mobilized as a soluble uranium carbonate complex if a carbonate leach solution is used, or as a uranium sulfate complex if a sulfuric acid
+leach sol~tion is used.
+The following series of formulas describe the' uranium minerals', and the
+alkaline-acid leach conditions previously described.
+Predominant uranium minerals (30):
+Uraninite := (ui:'>; , Ux +8 )Oz+x ideally UOa •
+Coffinite = U(Si04, h-x (OH).g,>;'
+Ammonium carbonate leach reactions:
+Oxidation = UO,a + Ha o.a ~ Uq. + Hg 0.
+Leaching
+
+::: Uq. + He
+UOs
+
+°+ 3
+
+(~ )., COa ~ (~)4 UOa (COa)a
+
++ 2N}4 HeOs
+
+~ (~)a Una (CO:!)2
+
++ 2N14 OR,
+
++ He a ,
+
+and
+Sodium carbonate leach reactions (29):
+Oxidation := 2UCk + Ck ~ 2U03 •
+Leaching
+
+= UOs + Na2 COa + 2NaHCOa ~ Na.g, UO;a (Cq.)3
+
+Sulfuric acid leach reactions (30):
+
+Leaching
+
+= UOs + 2It ... UO~+ + H:a0,
+UO~+ + SO~- ... U02 S04. ,
+UO;, S04
+
+and
+
++ SO~- -> [U02 (S04):a ] -- ,
+
+[U02 (804 )2 J-- + SO;- ... rUO:a (8°4 )3
+
+r4.
+
++ H:a 0.
+
+9
+
+Once the uranium minerals are complexed and mobilized, they follow the
+solution flow through the ore zone towards a production well where submergible
+pumps transfer the urani~-be~ring solution to the surface for processing.
+The uranium in this pregnant leach liquor is recovered by ion exchange techniques. The residual uranium barren solution from the ion exchange operation
+is regenerated with suitable leaching chemicals and recirculated to the well
+field. Ion exchange is a cyclic operation that consists of two steps; the
+loading or absorption step and the elution step. During the loading step, the
+pregnant leach solution contacts the ion exchange resin, and the uranium is
+selectively absorbed. When L-\ suitab'le uranium loading has been achieved, the
+resin is cycled to the elution step. During elution, the resin is contacted
+with a chemical solution that strips the ural.lium from the resin; the resulting
+product solution is termed the eluate, and the eluted resin is cycled back to
+the loading operation. Both concentration and purification take place during
+the ion exchangE', operation. Several types e,f ion exchange equipment arrangements have been used by in situ leaching opelrations: These include fixed-bed
+columns T,yhich use batch-type operational procedures, and multiple compartment
+column systems that, operate with semicontinuous countercurrent flow of both
+the solutions and the resin (29-30, 48).
+The uranium is recovered from the eluate by precipitation, and the recovery procedure is dependent upon the type of solution used for the elution· step.
+For example, if the uranium is eluted with an acidic salt solution, the precipitation can be made by direct neutralization with ammonia. The yellowcolored precipitate is primarily ammonium diuranate which is normally termed
+yellow cake. If an alkaline carbonate eluting solution is used, the precipitation technique must be modified. Before the uranium can be precipiiated with
+ammonia, the carbonate complex must be destroyed or the precipitation will be
+incomplete. This destruction can be accomplished by adding an acid such as
+Hel. Once the carbonate has been eliminated, the uranium can be precipitated
+by ammonia neutralization. The yellow cake precipitate is separated from the
+residual solution by thickening and filtrat:ion. The filter cake is then dried
+and packaged for shipment. A block flow diagram of one commercial-scale in
+situ solution process plant is shown in figure 4.
+Additional information on specific site processes are shown in the environmental reports that have been prepared by the various operators to meet
+requirements for obtaining a source material license <12,-46, 53, 55, 57,
+2,2.-60) •
+
+10
+
+"'.'"
+
+r--o
+
+I
+
+Bac~wash
+
+reservoir
+
+I
+
+Chemicals
+Pregnant
+solution
+from field
+
+Field
+gathering
+tonk
+
+Corban
+fi Iter
+column
+
+Process water for bockwash- - - - - J
+
+Leach solut i on
+to pattern area
+(lixiviantl
+Water6.vapor
+
+:
+
+Flue gas
+Sodium
+6.
+chloride
+r--Sodium hydroxide solution
+solution
+I
+for
+Reagents stripping
+uranium
+(elution)'
+Charcoal
+....
+,----,
+column
+
+-----------------
+
+Uranium
+solution
+storage
+
+Leaching
+solution
+tonk
+
+J
+
+Scrubber
+
+I
+
+Dried yellowcoke-=-
+
+I
+I
+,J
+
+I
+
+II
+
+Noel
+(Salt)
+
+AeClr.cu
+. I at'mg
+
+~r-olutlon
+
+Purge
+
+'I
+I
+I
+
+I
+
+Resin ~ :
+regeneration ~_ ...
+solution
+
+o To
+chemical
+reservoir
+
+...-J
+,
+
+,
+
+FIGURE 4•• Block flow diagram tor a uranium in situ fe,och mining operation t44).
+TIME SCHEDULE, FOR A PI.LOT-SCALE OPERATION
+
+The time schedule for the commissioning of,a pilot-s¢ale uranium in situ
+leaching operation varies with each operator. There.'are.many variables that
+influence the size and rate at which an operation' COl1les ·:on-s·tream.such as
+project funds. personnel expertise. geographic location. amount-of research
+and development (R&D) work, geology, hydrology. tim~.sc~edule, licensing procedures. etc. Keeping these variables in mind. an example time schedule for
+a research and development in situ project is shown in figure 5. This schedule should be regarded as an approximation and it is dependent upon what the
+operator wants to accomplish and the size of the pr9pos~d operation. A 2- to
+3-year testing and evaluation program is comman; however. operators have spent
+from 1 to 6 years conducting field feasibility tests before initiating plans
+for an expanded pilot-scale or full-scale operation. '
+In the past, operators have continued their R&D -tests, at more than one
+site to evaluate different parameters such as change~ in leach solution chemist.ry, different well completion technique$ •.Ot; ..ctIanges due to .local variations in the geology of the 'are body. Also. '()Jlera,t'orsQ,aveshortened their
+surface plant constructiontime by incorporatin'g ,po$ple ion exchange units
+mounted on flatbed tra~lers. Geographic consideratio~s' are also very important. For example. pi1~t-scale operations in Texas ·cim:function year-round.
+
+0
+
+j
+
+-
+
+I
+
+I
+
+I
+I
+
+Procure equipment and suppJ ies
+
+6
+
+4
+
+2
+
+I
+
+I
+Leaching tests
+
+Start surface piant
+operations
+
+I
+
+I
+8
+
+I
+Time, months
+
+10
+
+t
+12
+
+I
+
+14
+
+I
+
+18
+
+I
+
+1-----
+
+Restoration tests
+
+16
+
+I
+
+------
+
+Surface
+rec 1amat Ion
+
+I
+
+- - Sh~tdo~n-a-n-d--41
+clear site
+
+Evaluate results at various decision points
+
+Circulation tests
+
+Start
+pattern
+dri II ing
+
+1
+
+--1- - - - - -
+
+I
+
+FIGURE 5; - An example time schedule for a pilot-scale uranium in situ leaching operation.
+
+,
+
+I
+
+I
+
+I
+
+Start drilling and coring for
+laboratory and field tests
+
+- - -'construct R&D
+I
+surface facilities
+
+Basel Ine' ~!,:j gro~~d water sampling ana lyses
+
+I
+
+----1
+
+1---------
+
+Write and submit environmental-application
+material (R&D source material permit, pond
+construction permit, discharge permit,
+road construction permit, power right-ofway permit, etc.)
+
+I
+
+Design pilot system
+
+-,
+
+20
+
+....
+
+12
+o
+
+VAccess rood
+
+I
+I
+I
+
+o
+LEGEND
+Injection well
+Production wells
+Shallow monitor well
+Deep monitor well
+o Monitor wells
+- x - Fence line
+
+I I 0
+x-----~
+x
+x
+x-----x
+/ - - I - - - - : , - . - - - - - - - .....
+(
+I
+r?l8}1
+\
+c::::J5 I
+~ DO
+I
+x
+
+c::::J 4
+
+I
+
+•
+
+o
+o
+o
+
+I
+I
+
+0/01
+011
+0/2
+DJ3
+
+I
+o
+
+I
+
+x
+
+3
+
+/
+
+:
+
+./
+
+c=::::J :
+
+---------'
+I x
+x------x
+
+I
+
+x
+
+[El i '
+2
+
+)
+
+'-------"
+x------x
+
+)
+
+----x
+
+o
+
+o
+
+50
+
+100
+
+Scale, feet
+
+150 200
+
+/ Chemical loboratory trai lor
+Evaporation ,ponds
+Warehouse tra lIer
+Office trailer
+Ports traiier
+Process extraction buildlnq
+Generator building and storage
+8-9· Dies.el and gasoline fuel tanks
+10-/3 Leoch solution ond processing
+storage tanks
+
+2
+3
+4
+5
+6
+7
+
+FIGURE 6. - Plan view of a hypothetical pilot-scale uranium in situ leach mining operation.
+
+while in Wyoming special considerations must be given to drilling, freezing of
+surface pipes and processing solutions, etc. Finally, operators must allow
+sufficient time for the filing and processing of permits. Currently, the time
+schedule for obt~ining an R&D source material license from the U.S. Nuclear
+Regulatory Conunission is about 6 to 7 months, while a conunercial source material license takes approximately 12 to 18 months. In addition to the example
+time schedule, the plan view of a hypothetical pilot-scale uranium leaching
+operation is shown in figure 6 which would be considered a fairly ambitious
+llfirst attempt." The operation includes a semipermanent processing plant,
+all of the necessary test facilities, and enough well patterns (present and
+future) to evaluate variables such as the typ~ of leach solutions and oxidizers, well completion techniques, well spacing, fluid flow conditions, etc.
+To evaluate the feasibility of in situ leaching at a particular site, a plant
+of this size would be capable of handling R&D efforts for several years.
+WELL CONSTRUCTION METHODS
+Proper well construction and completion methods are one of the most important aspects of in situ uranium leaching in terms of bringing a well field
+into production. If a completed well does not function as it was intended and
+another well must be drilled, essentially the cost would be doubled. An
+inoperative recovery well may mean lower overall uranium recoveries.
+
+13
+In the past, injection wells, production wells, and monitor wells have
+not been constructed exactly alike. Companies have developed their own
+methods and techniques which depend upon previous experience, geology and
+hydrology of the formation, and to some extent budgeting requirements. However, the purpose for constructing and completing these wells is the same·
+The wells should function as they were intended and be constructed to isolate
+the various aquifers above and below the are zone so that intermingling of the
+natural ground water from more than one zone does not occur. Conversely,
+during actual leaching operations the wells should be constructed so that the
+leach solution is confined to the aquifer within the ore zone and does not
+travel up around or below the casing to other aquifers. These considerations
+have both environmental and economic implications and are of equal importance
+to both the regulator and the operator.
+As previously indicated, there are several methods used by industry to
+construct and complete in situ uranium leaching wells; some of the more common
+techniques are in the following discussion. It should be remembered that variations to these techniques are common and combinations of these construction
+methods have been used.
+One of the more common methods (procedure A) for constructing and com~
+pleting in situ uranium leaching wells is to drill a hole to a depth that is
+just below the ore zone or to the base of the ore~producing sandstone. Various drilling techniques have been usee; however, rotary drilling is the most
+commun. Also, many operators have experimented with drilling fluids, foam and
+air drilling, and reverse cir.culation techniques. Depending on the field or
+geologic conditions most of the techniques have been successful for a particular deposit, but field experimentation is very important. In addition to the
+different drilling techniques, various types of drilling fluids are needed.
+Water, bentonite, and guar gum base polymers have been tried with varying
+degrees of success. Usually onsite experimentation can determine the best
+combination of drilling techniques to use depending on the purpose and physical and hydrologic characteristics of the ore~bearing zone.
+After the hole has been drilled to total depth, it is usually flushed
+with formatLm water to remove any driJl cuttings and sidewall "cake" that has
+formed. Mechanical brushes, sidewall scrapers, and chemicals have been used
+to clean the hole in the ore-bearing zone, again with varying degrees of
+success, depending primarily on the geological and hydrological conditions.
+After the hole has been flushed, a string of polyvinyl chloride (PVC)
+pipe is lowered down the hole. Usually a PVC screen or slotted casing of the
+same diameter is attached to the ~ottom of the casing. The PVC pipe is lowered
+down the hole until the screen is opposite the ore zone. A subjoint is usu~
+ally attached above the screen that contains a plaster of paris plug and a
+wooden cap. The cap prevents foreign material, especially cement, from accumulating on the screen during the cementing operation. Weep holes are drilled
+above the plug through the casing to allow the cement to flow through the
+annulus between the outside of the casing and the drill hole. Just below the
+weep holes, a cement or shale basket is placed around the casing to pr0tect
+the screen from cloggi:'ig by preventing the dov.TtlWard flow of cement. In
+
+14
+addition, one or more centralizers are usually spaced at 20-foot intervals up
+the casing to insure a uniform cement flow and thickness around the casing.
+Finally, cement (usually type II construction or class A or B portland cement)
+is pumped through the casing displacing the water and drilling mud in the
+annulus until the cement is circulate~ to the surface. Various additives have
+been tried to insure a better cementing job such as the use of bentonite, mica
+and cellophane flakes, or even fiberglass. Usually water is pumped down
+through the casing and displaces the cement slurry except for about 10 to
+30 feet inside the casing above the plug. From 10 to 100 pct of additional
+cement is required to complete the cementing depending upon the site
+conditions.
+\
+\
+Before the cement reach~s maximum strength, which could be from 5 to
+10 hours, the cement coltmm ahd wooden plug are drilled ·out. The result of
+this method is that the casing is cemented through all of the o~~rlying formations and aquifers preventing vertical comn~nication between the'pre zone and
+the other aquifers. After the well has beer. completed, a variety'of develop'ment procedures have been used such as f1ushi~g, jetting, airlifting or surging, including gravel packing and the use of chemicals. Figure 7 is a cross
+section of a well constructed in the manner de£cribed.
+Another well construction method (procedure B) is to drill the initial
+hole several feet above the ore zone. The drill hole can be of the final
+diameter to accept the appropriate size casing or in some cases a smaller
+pilot size hole is first drilled and then the hole is reamed out to the proper
+diameter. The next step is to lower the casing down the hole to within a foot
+of the bottom. The casing is usually equipped with several centralizers
+spaced from 10 to 20 feet apart at the bottom of the casing. Usually, if the
+hole deviation is kept to a minimum «3 pct), the casi.ng will slide down the
+drill hole; however, in some cases it is necessary to wash the casing into the
+hole by circulating drilling mud or water down the casing and up ~he annulus
+between the casing and the sidewall of the drill hole.
+Cementing of the casing is accomplished by pumping cement down the inside
+of the casing under pressure. The cement flows through the opening at the
+bottom of the casing and up along the sidewall to the surface. After the
+cement hardens, the cement plug left in the casing is drilled out and the hole
+lengthened by drilling into the mineralized sandstone. Finally, the mineralized zone is drilled and underreamed from 3 to 6 inches. Depending upon the
+competency of the formation, a screen may not be needed in an injection well.
+For recovery wells, which use submersible pumps, a smaller diameter PVC screen
+or slotted pipe can be placed inside the casing and opposite or slightly above
+the are zone. In most cases a packer is used to seal off the junction between
+the casing and screen to prevent upward movement of sand during operation. In
+addition, an adaptor can be placed on the screen to allow it to be pulled for
+changing or periodic cleanup. A cross section of this well construction
+roethod is shown in figure 8.
+
+15
+
+Casing
+
+-_- _ _ --:...; :.:.:.
+
+- .,...
+
+. :-·_ . . ·~·7 ~.~~~_:...:: .
+,J
+
+Shale or mudstone
+
+Shale or mudstone
+
+FIGURE 7. - A cross section of on injection-recovery well using a screen or slotted casing.
+
+16
+
+'- ·.... ·7:
+
+~"
+
+~
+
+. -. - : - . ". :.... .. _:..J..:.."-. "_ .__ .-......
+'
+
+.-
+
+'-.:-
+
+'7"'."~
+
+• •-:
+
+Shale or mudstone
+
+FIGURE 8; - A cross section of an injection-recovery well using a retrievable screen and
+underreaming techniques.
+
+17
+Another well construction method that has shown great potential is to use
+COllmlon casing and cementing techniques in conjunction with a hydraulic jet well
+perforator developed by the Bureau of Mines. The jet perforator has been used
+successfully on an experimental basis in Texas and Wyoming field sites (36).
+The procedure (procedure C) used in this well construction method
+involves drilling a hole to the base of the mineralized zone and using cementing
+techniques, as previously described, to cement the casing from the hole bottom
+to the surface. The jet perforator is lowered down the "casing opposite the
+ore zone. The system uses a high-pressure jet to cut small diameter holes
+\(~O.l-in) or slots through the PVC casing, cement, and out into the orebearing formation. Tests have shown that the hydraulic jet penetrates out
+about 1 to 1-1/2 feet into the sandstone formation.
+A cross section of an in situ leaching well completed by the hydraulic
+jet perforator method is shown in figure 9.
+The perforator completion method has several advantages over the previous
+well construction methods which are as follows:
+1. The perforations through the casing and cement can be sized so that
+sand control is achieved; therefore, well screens are not needed.
+2. The water jet perforator has been used to stimulate injectivity in
+injection wells that indicate subpar flow rates and have not responded to
+acidizing.
+3. The water jet agitates the sands next to the drill hole, which can
+enhance permeability.
+4. The perforations can be placed in the casing wall of a recovery well
+so that the le~ch solution flows uniformly through the mineralized zone, thus
+channeling at the top of the mineralized zone can be avoided.
+5. This method permits the accurate placement of the perforations adjacent to the mineralized zones in the hole.
+6. Experiments have shown that the jet perforator can operate in wells
+as small as 2 inches in diamp.ter giving promise to a reduction in the size of
+the drill holes and casing required for injection wells7. The water jet cuts cavities into cemented sands, extending the well
+diameter. Two benefits are deri~ed from this technique; the redistribution of
+flow tends to reduce turbulence in the vicinity of the perforations minimizing
+turbulent losses that may cause precipitation of carbonate, and the reduction
+of flow velocity tends to reduce th~ amount of sand carried into the well.
+
+18
+
+Casing
+
+".
+
+FIGURE 9. - A cross section of an injection-recovery well using the hydraulic jet
+perforator;
+
+19
+
+RECE:NT AND CURRENT URANIUM IN SITU LEACH MINING OPERATIONS
+
+The number of new pilot-scale uranium in situ leaching operations is increasing
+almost monthly. Both new companies and operators that have completed pilot-scale or
+commercial operations are applying for new or expanded source material licenses.
+This activity is particularly true for Texas, Wyoming, and New Mexico. 'rable 1
+describes the recent and current uranium in situ leaching operators, including their
+locations as of January 1978. In addition'tv the table, figures 10 and 11 show the
+general locations of the operators in Texas and Wyoming.
+TABIE 1.
+
+~
+
+Sununary of current uranium in situ leaching .£E.erations
+
+Cperator
+NuBeth Joint Venture
+Nuclear Dynamics Inc.
+(operator)
+Bethlehem Steel Corp.
+
+Minerals E~ploration CO",
+
+Name, location, and description
+
+Reference
+Sundance Project, E 1/2, Sec. 18, T 53 N, R 67 W, 56
+Crook County, Wyo.
+Research and development scale initial tests will
+be conducted on a single five-spot pattern with
+plans to expand into ~ pilot~scale operation
+capable of throughput rates of 90 gpm to processing plant.
+Red Desert site (first site), Sec. 29, T 24 N,
+55
+R 93 W, Sweet:'l~ater County, nyo.
+Research and development scale initial tests conducted on a single five-spot pattern, site
+inactive.
+Red Desert site (second site), Sec. 20 and 29,
+T 24 N, R 93 W, Swe:etwater COUllty, Wyo.
+
+Research and development scale tests conducted on
+two five-spot patterns; plans are to expand into
+a pilot~scale operation.
+Cotter Corp. (previous 1y
+URANERZ, U.S.A., Inc.)
+
+Charlie site, Sec. 25 and 36, T 45 N, R 77 W,
+51
+Johnson County, Wyo.
+Research and development scale tests will be con'ducted on a series of five-spet patterns',
+
+Exxon Co., U.S.A
+
+Righland site, Sec. 20 and 21, T 36 N, R 72 n
+and Sec. 23 and 24, T 36 N, R 73 W, Converse
+County, Wyo.
+Research and development scale tests run from
+1972 to 1974. l'lans are to expa-ad into a
+ccmmercia17scale operation with a throughput
+rate of 1;200 gpm.
+
+Kerr-McGee Nuclear Corp.~ .. Double Eagle site, NW 1/4, Sec. 20, T 27 N,
+R 79 W, Carbon County, Wyo.
+Research and development scale tec~s run on a
+single five-spot pattern to demon~~rate feasibility of in situ mining.
+
+52-53
+
+54
+
+20
+TABLE 1. - Summary of current uranium in situ leaching operations--Continued
+Name, location, and description
+
+Operator
+
+North Rolling Pin site (first site),Sec. 14,
+Thunderbird Joint Venture
+Cleveland-CHffs Iron Co. T 43 N, R 76 W, Campbell County, W·yo.
+(operator)
+Research and development scale tests conducted
+Getty Oil Co.
+on two fivp.-spot patterns, site inactive.
+Skelly Oil Co.
+Thunderbird Petroleum Co. Collins Draw site (second site),Sec. 35,
+Pioneer Nuclear Co.
+T 43 N, R 76 W, Campbell County, Wyo.
+Texas Eastern Nuclear Co. Research and development scale tests conducted
+on several five-spot patterns; maximum throughput rates to processing plant will be 100 to
+150 gpm.
+
+Reference
+50
+
+Rocky Mountain EnergyBear Creek site (first siteh NW 1/4, Sec. 35,
+Halliburton Joint Venture
+T 39 N, R 73 W, Converse County, Wyo.
+Rocky Mountain EnE\rgy Co. Research and development scale. Initial tests
+(operator)
+conducted on a single five-spot pattern, site
+Halliburton Services
+inactive.
+Brown and Root, Inc.
+Nine-Mile Lake site (second site), Sec. 27 and
+34, T 35 N, R 79 W, Natrona County, Wyo.
+Research and development scale. Initial tests
+conducted on a single seven-spot pattern, with
+plans to expand into a pilot-scale operation
+capable of throughput rates of 100 gpm to processir.g plant.
+
+57
+
+Wold Nuclear Co. (operator) Red Desert site, Sec. 1, T 24 N, R 94 W,
+Cotter Corp.
+Sweetwater County, Wyo.
+Pilot-scale operation; tests will be conducted
+on from 4 L~ 10 five-spot patterns, with
+throughput rates of 100 gpm to the processing
+plant.
+
+58
+
+Wyoming Mineral Corp_ ... ;.
+
+Irigaray site, Numerous sections, T 45, 46, 47 N, 59
+R 77, 78 lIT, Johnson County, Wyo.
+Commercial scale operation to start in 1978 with
+throughput rates of 1,600 gpm to processing
+plant.
+
+Grace Nuclear Co.·········
+
+Site No.1, NE 1/4, Sec. 23, T 16 N, R 17 W,
+McKinley County, N. Mex.
+Pilot-scale operation used four-spot patterns,
+site' inactive.
+Site No.2, NW 1/4, Sec. 13, T 12 N, R 4 W,
+Sandoval County, N. Mcx.
+Pi1ot-scale operations used four-spot patterns,
+site inactive.
+
+I
+
+31
+
+21
+TABLE ··1. - Summary of current uranium in situ leaching operations--Continued
+Name, location, and description
+
+Oper~tor
+
+Wyoming Minert1 f,orp . •••••
+\,
+
+Grover site, E 1/2, Sec. 24, T 10 N, R 62 W,
+Weld County, Colo.
+Pilot-scale operation. Numerous five-spot
+patterns will be in operati.on for a throughput
+rate of 200 gpm to the processing plant. Plan
+calls for expansion to commercial scale
+operation.
+
+Reference
+7
+
+Union Carbide Corp. • . . . • ..
+
+Palangana Dome site, 0.5 mile west of County Road 39
+Benevidas-Rosita and 5.4 miles north of the town
+of Benavides, Duval County, Tex.
+Commercial scale operation undergoing expansion.
+
+Mobil Oil Corp
+
+O'Hern site, 2.8 miles southeast of Bruni, Tex.,
+and 600 yards south of State Highway 359, Webb
+I anc Duval Counties, Tex.
+Commercial scale operation undergoing expansion.
+
+40
+
+Wyoming Mineral Corp
+
+Bruni site, 7 miles north of Bruni, Tex., and
+2 miles west of Farm to Market Road 2050, Webb
+County, Tex.
+Commercial size operation.
+
+41
+
+Lamprecht site. 5 miles east of Ray Point, Tex., 42
+and 2,500 feet north of Farm to Market Road 1358,
+Live Oak County, Tex.
+Commercial size operation.
+Intercontinental Energy
+Corp.
+
+Pawnee site, 2.4 miles east of Pawnee, Tex., and 43
+0.25 mile north of Farm to Market Road 798,
+Bee County, Tex.
+Commercial scale operation with a throughput r~te
+of 200 gpm to the processing plant.
+Zamzow site, 5 miles east of Ray Point, Tex., and 44
+just south of Farm to Market Road 1358, Live ·Oak
+County, Tex.
+Commercial scale operation.
+
+United States Steel Corp •.• Clay West site,lOmiles southwest of George West,
+Tex., and just northwest of U.S. Highway 59,
+Live Oak County, Tex.
+Commercial size operation undergoing expansion.
+United States Steel Corp.
+(operator)
+~iagara-Mohawk Uranium,
+Inc.
+
+Burns site, 8 miles southwest of George West,
+Tex., and just south of U.S. Highway 59,
+Live Oak County, Tex.
+Commercial size operation undergoing expansion.
+
+NOTE.--Addit 4 onal information on particular sites is given in appendix B.
+
+45
+
+22
+
+KENDALL
+/COMAL COUNTY
+"
+IBANDERA COUNTY ',COUNTY
+',_..--'""'J-..,,,?
+/
+
+I
+
+;,
+
+__ -L_-,-_____ / IBEXAR
+g~e~~~
+
+i ~gB~~~
+
+I
+II,
+
+-......
+
+\
+
+I
+
+ZAVALA
+
+FRIO COUNTY
+
+I
+
+\1),
+/WILSON
+/
+'
+I
+COUNTY'~
+,.',
+
+/
+'-......
+
+I
+
+,
+
+''\
+
+",<,
+
+"
+
+I
+
+b----.,./
+r.
+I
+I 7\\
+
+L
+
+COUNTY
+
+\8
+
+,
+
+6
+
+'
+
+I,
+I
+
+L
+
+\
+
+~
+
+(-
+
+I
+
+-J------
+
+""
+
+"~,
+':
+
+I
+
+'I
+
+(,
+
+\
+
+20
+
+II
+
+I
+
+I
+
+~6~~~;G
+
+30
+
+Scale, miles
+
+r
+ICOUNTY
+
+\
+
+~~e~~~
+"1
+
+I
+
+\
+
+.,.; COUNTY
+
+:
+
+\----~,___
+
+r
+10
+
+I
+''-J"-----I
+'KLEBERG
+
+:,."
+"
+
+I
+
+Corpus Christi
+
+COUNTY
+
+/
+
+;'
+
+I
+
+~NEDY
+,COUNTY
+
+3 Union Carbide Corp.
+4 U.S. Steel-Niagara Mohawk
+Joint Venture
+
+\
+
+5 U.S. Steel Corp.
+(; Intercontinental energy
+Corp.
+T Wyoming Mineral Corp.
+8 Intercontinental energy
+Corp.
+
+I
+
+."'"'--,
+"-''''
+
+40
+
+50
+
+,
+
+-. ,
+
+TWILLACY-
+
+L. COUNTY
+I
+
+"~,.;'
+
+LEGEND
+I Mobil Oi ICe.
+2 Wyoming Mineral Corp.
+
+I
+,
+I
+ISTAf>R---........
+/'HIDALGOI
+
+\
+
+\,
+
+a
+
+I
+
+_~
+
+I
+
+I
+
+1\
+
+C
+
+I
+
+I
+
+3
+
+I
+
+N
+
+'.f"'-,
+
+J-'"'"'l-_l--l, .r--
+
+~~~~VY
+
+C"l
+
+~
+
+-
+
+(
+
+I
+I
+
+I
+
+1
+
+c;::-
+
+/
+
+----...1.....
+
+I
+
+I
+
+2
+
+/REFUGIO
+COUNTY
+
+/
+I
+
+JIM WELLS )SAN pATRICIO
+COUNTY " COUNTY
+
+I
+
+I
+I
+
+' , " Lare~o
+
+>-
+
+\ 45
+
+._------ I DUVAL COUNTY
+
+"\._,-
+
+\
+
+\
+./'
+
+l
+/'
+"CALHOUN
+,./k.-.'-....I,COUNTY
+
+'''''''/BEE COUNTY
+
+\
+
+ILiVE OAK
+COUNTY
+
+1
+
+S
+
+,,/
+
+COUNTY
+
+I
+I
+J,
+
+,
+/;/,WHI'RTON
+"",COUNTY
+'
+""'"
+'COUNTY
+VICTORIA ,
+COUNTY
+'-
+
+,/,;/'\c~"JACKSON
+
+,,-""'J
+
+/"..........
+
+j
+
+') /
+
+/DE WITT"
+,
+,.
+COUNTY
+' /
+
+<
+
+DIMM~-- 'ILASALLE----,MCMULLEN
+
+COUNTY
+
+"
+
+/"Y
+
+I
+
+,
+
+-WEBB
+
+(LAVACA " COUNTY
+',,-
+
+f
+
+'\ATASCOSA,
+/"
+COUNTY
+',,/KARNES,
+J
+COUNTY
+"/''--./
+,
+
+I
+COUNTY
+
+/GONZALES
+COUNTY
+
+/
+
+/COLORADO
+COUNTY
+
+'>- __ <
+
+.,./
+
+1
+
+I
+
+____-,-I
+COU~'TY
+
+',"",~OUNTY
+
+COUNTY
+
+L
+J
+
+~
+
+\'~ADALUPE
+
+I
+
+(..J
+
+\..CALDWlOLL /',[Al'FTTE
+',COUNTY J
+,~OUNTY
+
+( J
+
+I
+
+rc:~~-,I'"'
+
+ICOUNTY
+
+'""v-v----.. . . .
+I
+
+---',
+
+~---
+
+\~J
+
+FIGURE 10; • Map of Texas showing the locations of the active uranium in situ leach
+mining operations~
+
+4 Thu~derbird Joint Venture
+5 Minerols Exploration Ca.
+6 Cotter Corp.
+
+3 Kerr-McGee Corp.
+
+_ ,
+
+"-'" ~ , \
+
+""""'"
+
+J
+
+\".
+
+"--
+
+L,
+
+I
+:
+
+I
+
+,
+
+I
+
+1
+
+-
+
+i
+It6~TY
+
+I
+
+I
+
+L __
+
+I
+
+1.
+
+'.
+
+"\
+
+~i
+
+1:--.,.-
+
+- ii'
+
+i I ~i
+
+.....,-":,\:
+
+i
+
+o
+
+Greot Di.ide Bosi.7
+
+......_ •• _.
+
+•
+
+20
+
+2,5
+
+Scole, miles
+
+60
+
+IL__ 40
+
+.'
+
+I
+
+80
+
+100
+i
+
+~'----
+
+NATRONA
+f:
+<' COUNTY
+J ••..••
+
+r---
+
+,
+I
+
+!'..
+
+-
+
+6
+
+I
+
+I
+
+R'
+
+14
+
+CONVERSE
+COUNTY 8
+
+~~\\II/i1rj
+.~~~ Jil/I
+
+I
+
+.
+
+1
+
+~~
+
+\
+
+IT
+
+,'.
+
+1
+
+I
+
+\
+
+I
+
+COUNTY
+
+~~
+
+; Gl I
+
+:0
+
+~
+
+:
+
+I
+I
+
+'
+~
+
+I
+
+I'
+
+I
+
+I!
+
+rPC~EIGOS-H-E-N - - I
+ICOUNTY
+
+•
+
+i
+
+I
+
+I
+
+r
+
+I
+
+I
+
+.,
+
+NIOBRARA,
+COUNTY
+
+I
+
+I
+I
+
+I
+
+I
+I
+
+\
+
+I
+I
+I
+
+" I COUNTY
+
+\,
+
+.'. ~
+~ 1J
+
+4..- - --.
+('
+
+..... I
+
+I
+
+.
+
+.
+
+",
+
+",
+
+\.
+
+(u>
+
+-.l_~-_-
+
+I
+
+I
+
+I
+
+\COUNTY
+
+I WEST0!-l
+
+I \".' ,./ I
+'~''''-.:; r~RAM'E
+-L
+~I'
+,-"I ;~'
+I!
+i~ Ii
+__
+I
+
+'>"-'.
+
+~
+
+(
+
+~
+
+Cf.
+
+~
+
+b . ~----,
+
+%.
+
+('
+
+~S-' (ll •
+
+-~'='
+-;~
+.
+
+Basin
+
+7
+
+liver
+
+I
+
+1
+
+I
+
+-11L'
+I
+I
+
+1
+
+I
+
+f
+I
+
+'I
+
+,;,....... ' , .
+
+I
+
+1 , Ii-:-L.' ~
+
+liv", '",".
+
+'Powder
+
+tllt.O\l "-. .
+I
+"".?>1--~'
+-------,
+L
+JOHNSON
+.;"
+COUNTY
+
+.
+
+I COUNTY
+
+I
+
+FIGURE 11 •• Map of Wyoming showing the locations of the active uranium in situ leach
+mining operations.
+
+____ l
+
+'
+
+I
+
+:COUNTY
+
+I
+
+>.;,:/(,.
+
+r Itlts """" "'~
+>i~
+
+"%4:' Zl1t~ . ,.....,
+
+~\..
+
+~ ~t-,\... \.
+
+I
+
+-IsWEETWATER---
+
+bTA--- _J
+
+L,
+
+1
+
+I
+
+1
+
+I
+
+.,
+
+\ '"
+~ , '''\
+
+L-JSUBLETTE \
+LINCOLN 'COUNTY
+~0
+COUNTY
+~
+
+I
+
+I
+
+\
+
+"?-) \
+
+~ ~
+
+: -
+
+1-
+
+OWl. c. .
+
+COUNTY
+
+'.. ~ I
+
+_"/.'\
+
+·'MOo-J!C.f;k
+' , - ·.if
+_..... ~",--,J'A"·,,,,"....
+"" ......-~----*---V-.' / .
+
+II
+
+I
+
+' '1
+J "'~".fl/;....
+L".
+
+I
+
+r-~ ~tu~~~'E
+
+r..1r'
+
+" " ,..,
+
+'-", I. COUIITY
+
+'\V'/0'-_·\·
+....·..·1,·.... ~
+
+L,-~------------':--f"o
+\, L .•
+
+I
+
+I
+
+I
+I
+
+ICOUNTY
+
+\.'-1--' HOT SPRINGS le-_
+
+I
+
+1l'~
+
+c--
+
+\r,./
+
+FREMONT
+-\
+/ COUNTY,
+
+1
+
+I
+
+.--,
+
+•
+
+,
+
+I
+
+I
+
+I
+
+I
+
+I
+
+1 W
+'
+M'
+I C
+yomrng mero oro.
+
+2 Wold Nuclear Co.
+
+7 Exxon Corp.
+mON- B Rocky Mountain Energy Corp.
+COUNTY 9 RoCky Maunla;n Energy Corp.
+10 Nubelh Jolnl Venture
+
+I
+I
+
+I
+
+I
+
+.
+
+COUNTY
+
+I
+
+:
+
+';.;;-------~~~--------!BIGHO-;~-;c--~;u;'iM~---------~~;;L-L---I~Roo~,~.~.J!N.TY--
+
+1
+
+N
+
+("I)
+
+24
+CURRENT BUREAU OF MINES IN SITU URANIUM LEACH MINING RESEARCH
+AND OTHER GOVERNMENT AGENCY STUDIES
+A summary of the current Bureau of Mines research for in situ uranium leach
+mining is listed in table 2. For additional and updated information the appropriate
+project leaders or technical project officers should be contacted. Additional
+information on the scope of the Bureau's in situ leach mining research can be
+obtained from the Twin Cities Mining Research Center (32).
+~BLE
+
+2. - Summary of recent Bureau of Mines in situ
+uranium leach mining research
+
+Project or contract
+and ro'ect leader
+Survey of the State-of-the-Art of
+In Situ Leach Mining
+William C. Larson, (612) 725-3464
+
+Development of In Situ Leaching
+Technology for Uranium
+Daryl R. Tweeton, (612) 725-3468
+
+Computer Simulation and Modeling of
+Uranium In Situ Leaching Flow and
+Other Well and Hydrology Problems
+Donald I. Kurth, (612) 725-4549
+Water Jet Stimulation of Uranium
+Leaching Wells
+
+Objective
+Survey the state-of-the-art of in situ leach
+mining methods for extraction of a vari~ty
+of commodities. Collect data on m~n~ng
+methods used, problems that have developed,
+new techniques being applied, costs, predict
+future trends, and propose future resp-arch
+for in situ leach mining.
+Determine the best techniques to use in
+in situ uranium leaching. Field tests will
+be conducted to eval~ate and develop n~thods
+of completing injection ~.,el1s and to measure
+the changes in ground water chemistry as a
+function of position and time as leaching
+progresses. These data will be used in
+developing a model which will aid in optimizing the leach solution.
+Develop an expanded computer simulation model
+that has a multiple well analysis capability.
+Also develop a mass transport model as a
+means of computer simulation of the uranium
+leaching chemistry.
+
+George A. Savanick, (612) 725-4543
+
+Develop a water jet tool for enhancing permeabilities of uraniferous sands adjacent to
+uranium leaching wells. Also develop optimum operating p&rameters for this device.
+
+Transfer of Water Jet Perfllrator
+Technology to Industry
+
+Transfer the Bureau of Mines water jet perfor~tor technology to industry.
+
+George A.· Savanick, (612) 725-4543
+Field Permeability Te~:t Methods With
+Applications to Solut.:on Mining
+Peter G. Chamberlain, (612) 7:!S-4547
+
+Provide a survey of existing permeability
+measuring techniques, an evaluation of them
+for application to leaching, and the contractor's recommendations on which technique is
+best suited for incorporation into routine
+investigations of potential leaching sites.
+Contract awarded in October 1976, completion
+date was March 1977, at a cost of $44,838.
+
+25
+TABLE 2.
+
+~
+
+Summary of recent Bureau of Mines in situ
+uranium leach mining research--Continued
+
+Objective
+Project or contract
+and pro; ec-.::t~l:.::e:::a~d~e:.=r"-=-~~-:-__~...,.--:--:-:---:-_-:--:-_-:-__--:--:__-:-:-_
+Environmental Assessment of In Situ
+Establish mitigative methods and reconnnend
+Mining
+monitoring programs necessary to lessen
+detrimental environmental effects of both
+William H. Engelmann, (612) 725-4592
+in situ leaching and hydraulic borehole
+mining operations. Contract awarded in
+July 1~76, completion date is May 1978, at
+a cost of $113,000.
+Solution Mining of Sedimentary
+Uranium Deposits
+Daryl R. Tweeton, (612) 725-3468
+
+Restoration of Ground Water Quality
+After In Situ Uranium Leaching
+Daryl R. Tweeton, (612) 725-3468
+
+Develop Environmentally Attractive
+Leachants
+Daryl R. Tweeton, (612) 725-3468
+
+In Situ Leaching Studies on Uranium
+Ores
+Donald C. Seidel, (801) 524-5350
+
+Provide experimental and theoretical results
+needed to develop a computer simulation
+model of the chemical reactions involved in
+in'sivJ uranium leaching. Contract awarded
+in May 1977, completion date is May 1979, at
+a cost of $56,934.
+Evaluate existing methods of restoring the
+quality of ground water after in situ uranium leaching, to evaluate alternative
+methods, to rank the methods according to
+their effectiveness, and to identify technological deficiencies in the present stateof-the-art. Contract was awarded in October
+1977, completion date is October 1978, at a
+cpst of $99,825.
+Determine whether certain additives will permit potassium carbonate or sodium carbonate
+to be substituted for ammonium carbonatebicarbonate without excessive loss of perme~
+ability, and determine the best compositions
+of these leachants for extracting uranium
+from several types of sandstone uranium ores.
+Contract was awarded in February 1978, completion date is February 1980, at a cost of
+$98,7/f4.
+Development of a technique for laboratory
+simulation of in situ uranium leaching and
+the determination of the effects of leaching
+variables upon the pe~ability and uranium
+extraction from ores such as those found in
+Texas and Wyoming. Contract was awarded in
+March 1976, completion date is Feb~uary 1979,
+at a cost of $351,000.
+
+In addition to the Bureau of Mines work, several other Government agencies have
+let Contracts or grants to obtain specific inform~tion on in situ uranium leach mining. Table 3 presents information on these additional studies sponsored by Government agencies.
+
+26
+TABlE 3. - Sunnnary of other agencies current in situ
+uranium leach mining studies
+Contract or grant, project leader,
+and a enc
+Selective Assessment of In Situ
+Leach Mining of Uranium
+Glenn A. Terry, (301) 427-4211
+U.S. Nuclear Regulatory Commission
+Operations and Planning Branch
+Division of Fuel Cycle and Material
+Safety
+Washington, D.C. 20555
+Predicting Response of a Natural
+System to Uranium Extraction,
+Oakville Aquifer, Texas
+S. Jack Hubbard, (513) 684-4417
+U.S. Environmental Protection Agency
+Industrial Environmental Research
+Laboratory
+Extraction Technology Branch
+5555 Ridge Ave.
+Cincinnati, Ohio 45268
+
+Trace and Potentially Toxic Elements
+Associated With Uranium Deposits in
+South Texas
+S. Jack Hubbard, (513) 684-4417
+U.S. Environmental Protection Agency
+Industrial Environmental Research
+Laboratory
+Extraction Technology Branch
+5555 Ridge Ave.
+Cincinnati, Ohio 45268
+
+Objective
+Provide information for Nuclear Regulatory Commission (NRC) guidance in
+reviewing license application for in
+situ leach mining of uranium. Contract was awarded in September 1977,
+completion date is July 1978, at a
+cost of $112,570.
+
+Determine and document for one uraniumbearing aquifer system the interrelationships between aquifer geometry,
+hydrology, hydrochemistry, mineralogy,
+and uranium mineralization, and to
+determine how this natural system will
+respond to local chemical or physical
+stresses induced by uranium open pit
+mining and leaching. A model will be
+developed to determine the effect of
+extraction on ground water quality.
+Grant was awarded in August 1977, completion date is August 1979, at a cost
+to the Environmental Protection Agency
+(EPA) of $230,064.
+Ascertain whether or not there is a significant problem with toxic elements
+(molybdenum, arsenic, and selenium) in
+and around the uranium mining areas of
+south Texas. If found to exist, a
+determination of the source of the
+elements will be made. In addition,
+it will be determ5.ned whether there is
+significant uptake of toxic elements
+by vegetation. Grant was awarded in
+April 1977, completion date is April
+1978 at a cost to the EPA of $60,000.
+
+STATE AND FEDERAL PERMITTING AGENCIES FOR URANIUM IN SITU LEACH MINING
+A listing is provided (tables 4 and 5) for those potential operators who
+may not be familiar with the contacts for obtaining the various permits needed
+to conduct in situ uranium leach mining. There are many State and Federal
+agencies responsible for issuing licenses for uranium leach mining; for example,
+discharging of liquid and solid wastes, the possession and handling of source
+materials, mining permits, and water well permits.
+
+27
+TABLE 4. - Summary of State permitting agencies for uranium in situ leach mining
+Al!:encv
+Colorado Department of Health
+Division of Radiation and Hazardous
+Waste Control
+4210 East 11th Ave.
+Denver, Colo. 80220
+(303) 388-6111
+
+Tvpe. of permit
+Source Material License
+
+Colorado Department of Health
+Division of Water Quality Control
+4210 East 11th Ave.
+Denver, Colo. 80220
+(303) 388-6111
+
+Subsurface Discharge
+Permit.
+
+Department of Health and
+Environmental Sciences
+Water Quality Bureau
+Environmental Sciences Division
+Capital Station
+He lena, Mont. 59601
+(406) 449-2406
+Department of Health and' Environment
+Environmental Improvement Division
+Radiation Protection Bureau
+P.O. Box 2348
+Santa Fe, N. Mex. 87503
+(505) 827-5271
+Do .....••.•.•••..•..........•.....
+
+Discharge Permit
+
+South Dakota Department of
+Environmental Protection
+Office of Water Quality
+Foss Building
+Pierre, S. Dak. 57501
+(605) 224-3351
+
+Nondischarge Permit
+NPDES Permit
+
+Texas Department of Water Resources
+P.O. Box 13087
+Capital Station
+Austin, Tex. 78711
+
+Discharge Plan Approval
+
+I
+
+National Pollutant Discharge Elimination System
+(NPDES) Permit obtained
+through EPA. Source Material License obtained
+through the NRC.
+
+Nondischarge Permit
+
+Radioactive Material
+License.
+
+Department of Environmental Quality
+Land Quality Division
+Hathaway Building
+Cheyenne, Wyo. 82002
+(307) 777-7756
+
+Mining Permit
+
+Do................................
+
+Source Material License
+obtained through the NRC.
+
+Radioactive Material
+License
+
+Texas Depart~nt of HP.alth
+Radiation Control Branch
+1100 West 49th St.
+Austin, Tex. 78756
+(512) 458-7341
+
+Office of the State Engineer
+G~ound Water Section/Surface Water
+Section
+Barrett Building
+Cheyenne, Wyo. 82002
+(307) 777-7354
+
+Remarks
+
+Source Material License
+obtained through the NRC.
+
+Discharge Permit
+Ground Water Permit
+Reservoir Permit
+
+Ground Water Permit applied
+to the injection-recoverymonitor well system.
+
+28
+IABLE 5. - Summary of Federal permitting agencies for uranium
+in situ leach mining
+A2encv
+U.S. Nuclear Regulatory Commission
+Fuel Processing and Fabrication Branch
+Division of Fuel Cycle and Material
+Safety
+Washington, D.C. 20555
+(202) 427-4103
+
+Tvpe of permit
+Source Material
+License.
+
+Remarks
+
+U.S. Environmental Protection Agency,
+Region VII
+Enforcement Division
+1860 Li.ncoln St., Suite 900
+Denver, Colo. 80203
+(303) 837-3868
+
+Surface Discharge
+Permit.
+
+Region VII is
+defined by the
+following States:
+Colorado, Wyoming,
+Montana, Utah,
+North Dakota, and
+South Dakota.
+
+U.S. Environmental Protection Agency,
+Region VI
+Enforcement Division
+1st International Building
+1201 Elm Street
+Dallas, Tex. 75270
+(214) 749-1983
+
+..... do •.........
+
+Region VI is
+defined by the
+following States:
+Texas and New
+Mex.ico.
+
+The list is by no means exhaustive regarding all the permits necessary to
+conduct a uranium leach mining project. It is intended to serve as a "first
+contact" for the potential operator who is interested in initiating contacts
+to obtain information and guidance on permit requirements.
+SUMMARY
+The purpose of this report has been to give an overview of uranium in situ
+leach mining in the United States· Detailed technical information has been
+omitted so that the layperson can understand the basic principles of in situ
+leaching. For additional information and for a more indepth study, a list of
+in situ leaching publications (appendix A) is provided.
+The engineering data table (appendix B) attempts to consolidate basic
+data from most of the current uranium in situ leaching operators. As in situ
+leaching techniques become more standardized, plans are to tabulate additional
+data for the various operators. In this way comparisons of the operations can
+be made to increase the available data base. Finally, the public sh~uld contact the State and Federal agencies that are discussed in this report' to keep
+abreast of Government-sponsored research.
+
+2!
+BIBLIOGRAPHY S
+1.
+
+Anderson, J. S., and M. I. Ritcnie. Solution Mining of Uranium.
+Congo J., v. 54, No.1, January 1968, pp. 20-26.
+
+2.
+
+Berg, D. New Uranium Recovery Techniques. Pres. at Atomic Ind. Forum
+Internat. Conf. on Uranium, Geneva, Switzerland, Sept. 13-16, 1976,
+13 pp.; available for consultation at the ~vin Cities Mining Research
+Center, Bureau of Mines, Twin Cities, Minn.
+
+3.
+
+Bhappu, R. B. In Situ Extraction and Leaching Technology. Pres. at
+Interregional Seminar on the Economics of Mineral Engineering, Turkish
+Min. Inst., Ankara, Turkey, Apr. 5-16, 1976,39 pp.; available for
+consultation at Mountain States Research and Development, Tucson, Ariz.
+
+4.
+
+Min.
+
+In Situ Mining Technology -- Practical and Economic Aspects.
+
+~Interregional Seminar on the Economics of Mineral Engineering,
+
+Pres
+
+Turkish Min. Inst., Ankara, Turkey, Apr. 5-16,1976, 29 pp.; available
+for consultation at Mountain States Research and Development, Tucson,
+Ariz.
+5.
+
+Carnine, G. T., and L. R. Darbee (assigned to FMC Corp., New York).
+Stabilization of Hydrogen Peroxide. U.S. Pat. 3,383,174, May 14, 1968,
+8 pp.
+
+6.
+
+Chase, C. K., H. J. Winters, and R. B. Bhappu. Economic Evaluation of
+In Situ Extraction of Uranium. Pres. at Am. Nuclear Soc. Meeting,
+Golden, Colo., Apr. 12-14, 1977,12 pp.; available from C. Chase,
+Mountain States Research and Development, Tucson, Ariz.
+
+7.
+
+ColoJ~ado I:-epartment
+
+8.
+
+Crawford, E. Developers Eye Texas Potential for In Situ Uranium Leaching
+Eng. and Min. J., v· 176, No.7, July 1975, pp. 81-82.
+
+9.
+
+Dew, J. N., and W· L· Martin (assigned to Continental Oil Co., Ponca City
+Okla.). In Situ Roasting and Leaching of Uranium Ores. U.S. Pat.
+2,954,218, Sept. 27, 1960,3 pp.
+
+10.
+
+Dutrizac, J. E., and R. J. C. MacDonald. Ferric Ion as a Leaching MeditTIU.
+Miner. Sci· Eng., v. 6, No.2, April 1974, pp. 59-100.
+
+of Hea Ith. Source Material License Issued to Wyoming
+Mineral Corporation for a Pilot-Scale In Situ Uranium Leaching Operatil)n in Weld County, Colo. Permit issued for 1 year, October 1976October 1977.
+
+Spermits and supportive information issued by the various State and Federal
+agencies are available for consultation; addresses and telephone numbers
+are given in tables 4-5.
+
+30
+11.
+
+12.
+13.
+14.
+15.
+
+Engineering and Mining Journal. New Method Suggested for Leaching
+Uranium Ore In-Place. V. 168, No.5, May 1967, pp. 106-107; discussion
+of U.S. Patent 3,309,140, Leaching of Uranium Ore In Situ, byJ. Gardner
+and M. I. Ritchie.
+Solution Mining Opening New Reserves.
+.
+
+--pp: 62-71.
+
+V. 175, No.7, July 1974,
+
+Texas-Uranium Production by In Situ Leaching.
+June 1975,. p. 304.
+
+V. 176, No.6,
+
+Fitch, J. L., and B. 'G. Hurd (assigned to Mobil Oil Corp., Dallas, Tex.).
+In Situ Leaching Method. U.S. Pat. 3,278,232, Oct. 11, 1966, 5 pp.
+Method of Leaching Subsurface Minerals In Situ.
+U.S. Pat. 3,309,141, Mar. 14, 1967, 8 pp.
+
+16.
+
+Frank, J. N. Cost Model for Solution Mining of Ur.aniLm. Pres. at
+Uranium Industry Seminar, Grand Junction, Colo., Oct. 19-20,1976,
+25 pp.; available for consultation at the Twin Cities,Mining Research
+Center, Bureau of Mines, Twin Cities, Minn.
+
+17.
+
+In Situ Leaching of Uranium. Pres. at 1975 Uranium and Thorium
+Research and Resources Conf., U.S. Geological Survey, Denver, Colo.,
+Dec. 8-10, 1975, 8 pp.; available for consultation at the Twin Cities
+Mining Research Center, Bureau of Mines, Twin Cities, Minn.
+
+18.
+
+Gardner, J., and M. I. Ritchie (assigned to Utah Construction and Mining
+Co., San Francisco, Calif.). Leaching of Uranium Ore In Situ.
+U.S. Pat. 3,309,140, Mar. 14, 1967,8 pp.
+.
+
+19.
+
+Hard, R. A. (assigned to Kennecott Copper Corp., New York).
+In Situ Mining. U.S. Pat. 3,910,636, Oct. 7, 1975, 5 pp.
+
+20.
+
+Hard, R. A., and R. L. Ripley (assigned to Union Carbide Corp., New York).
+Process for Leaching Base Elements, Such as Uranium Ore In Situ.
+U.S. Pat. 3,708,206, Jan. 2, 1973, 10 pp.
+
+21.
+
+Hunkin, G. G. A Review of In Situ Leaching. Pres. at Ann. Meeting, Soc.
+of Min. Eng.,AIME, New York, N.Y., Feb. 26-Mar. 4,1971, AIME Preprint 7l-AS-88, 23 pp.
+
+22.
+
+Hurd, B. G., and J. L. Fitch (assigned to Mobil Oil Corp. , New York).
+In Situ Leaching of Subterranean Deposits. U.S. Pat. 3,278,233,
+Mar. 14, 1967, 10 pp.
+
+23.
+
+Lackey, J. A. Solution Mining (In Situ Leaching). A Literature Survey.
+Amdel Bull. (The Australian Mineral Development Laboratories, Frewville,
+South Australia), No. 19, April 1975, pp. 40-61.
+
+Process for
+
+31
+24.
+
+Langen, R. E., and A. L. Kidwell. Geology and Geochemistry of the Highland Uranium Deposit, Converse County, Wyo. The Mountain Geol., v· 11,
+No.2, April 1974, pp. 85-93.
+
+25.
+
+Learmont, R. P. (assigned to U.S. Steel Corp., Pittsburgh, Pa.). Process
+for Leaching Mineral Values From Underground Formations In Situ.
+U.S. Pat. 3,860,289, Jan. 14, 1975.
+
+26.
+
+Livingston, C. W. Method of Mining Ores In Situ by Leaching.
+U.S. Pat. 2,818,240, Dec. 31, 1957,14 pp.
+
+27.
+
+Lootens, D. T. Uranium Production Methods and Economic Considerations.
+Available through Dames and Moore Consulting Co. , Park Ridge, Ill.,
+1976, 11 pp.
+
+28.
+
+Menke, J. R. (as~igned to Nuclear Development Corp. of America, New York).
+Method of Recovering Uranium From Underground Deposit. U.S. Pat.
+2,896,930, July 28, 1959.
+
+29.
+
+Merritt, R. C. The Extractive Metallurgy of Uranium. Colorado School of
+Mines Research Inst., prepared under contract with U.S. Atomic Energy
+Commission. Johnson Publishing Co., Boulder, Colo., 1971,576 pp.
+
+30.
+
+The Metallurgy of Uranium Extraction.
+
+Proc. 1st Conf. on
+
+~nium Min. Technol., the Mackay School of Mines, University of Nevada,
+
+Reno, Nev., Apr. 25-29, 1977 (pub. as Uranium Mining Technology, ed. by
+Y. S. Kim). Conferences and Institutes, University of Nevada, Reno,
+Nev., ~977, 41 pp.
+31.
+
+New Mexico Depal"tment of Health and Environment. Radioactive Material
+License No. NM-GRA-UL-OO Issued to Michael P. Grace for Pilot-Scale
+In Situ Uranium Leaching Tests, McKinley and Sandoval Counties, N. Mex.
+Permit issued Mar. 5, 1976. Available for consultation at the New
+Mexico Department of Health and Environment.
+
+32.
+
+Olson, J. J. Bureau of Mines Research in In Situ Leaching and Borehole
+(or Slurry) Mining. Pres. at Ann. Fall Meeting, Soc. of Min. Eng.,
+AIME, St. Louis, Mo., Oct. 19-21,1977, AIME Preprint 77-AS-340, 58 pp.
+
+33.
+
+Phillips, P. E. A Comparison of Open Pit and In Situ Leach Economics.
+Proc. 1st Conf. on Uranium Min. Technol., the Mackay School of Mines,
+University of Nevada, Reno, Nev., Apr. 25-29, 1977 (pub. as Uranium
+Mining Technology, ed. by y. S. Kim). Conferences and Institutes,
+University of Nevada, Reno, Nev., 1977,12 pp.
+
+34.
+
+Rhoades, V. W. (assigned to Cities Service Oil Co" Tulsa, Okla.).
+Uranium Solution Mining Process. U.S. Pat. 3,713,698, Jan. 3D, 1973,
+4 pp.
+
+35.
+
+Root, T. Legal Aspects of Mining by the In Situ Leaching Method. Pres.
+at 22d Ann. Rocky Mountain Mineral Law Inst., Sun Valley, Idaho,
+July 22-24, 1976, 18 pp.
+
+32
+36.
+
+Savanick, G. A. Water Jet Perforator for Uran.ium Leaching Wells. Pres.
+at Uranium Min. Technol. Conf., the Mackay School of Mines, University
+of Nevada, Reno, Nev., Apr. 25-29,1977,24 pp.
+
+37.
+
+Shock, D. A. Developments in Solution Mining Portend Greatet Use for
+In Situ Leaching. Min. Eng. J:, v. 22, No.2, February 1970, p. 73.
+
+38.
+39.
+
+The Vail Conference on In Situ Leaching of Uranium.
+v· 1, No.1, 1977, pp. 103-113.
+
+In Situ,
+
+Texas Department of Water Resources. Nondischarge Permit No. 02051,
+January 1977. Issued to Union Carbide Corp. for a full-scale in situ
+uranium leaching operation in Duval County, Tex.; available for consultation at the Texas Department of Water Resources, Austin, Tex.
+
+40.
+
+Nondischarge Permit No. 01941, June 1975. Issued to Mobil Oil Co.
+for a full-scale in situ uranium leaching operation in Webb County,
+Tex.; available for consultation at the Texas Department of Water
+Resources, Austin, Tex.
+
+41.
+
+Nondischarge Permit No. 01942, June 1975. Issued to Wyoming
+Mineral Corp. for a full-scale in situ uranium leaching operation in
+Webb County, Tex.; available for consultation at the Texas Department
+of Water Resources, Austin, Tex.
+
+42.
+
+Nondischarge Permit No. 01949, August 1975. Issued to Wyoming
+Mineral Corp. for a full-scale in situ uranium leaching operation in
+Live Oak County, Tex.; available for consultation at the Texas Department of Water Resources, Austin, Tex.
+
+43.
+
+Nondischarge Permit No. 02050, January 1975. Issued to Intercontinental Energy Corp. for a full-scale in situ uranium leaching operation in Bee County, Tex.; available for consultation at the Texas
+Department of Water Resources, Austin, Tex.
+
+44.
+
+Nondischarge Permit No. 01890, January 1975. Issued to Atlantic
+Richfield Co. (operator now U.S. Steel Corp.) for a full-scale in situ
+uranium leaching operation in Live Oak County, Tex.; available for consultation at the Texas Department of Water Resources, Austin, Tex.
+
+45.
+
+Nondischarge Permit No. 02025, August 1976. Issued to U.S. Steel
+Corp. for a full-scale in situ uranium leaching operation in Live Oak
+County, Tex.; available for consultation at the Texas Department of
+Water Resources, Austin, Tex.
+
+46.
+
+Nandischarge Permit No. 02130, December 1977. Issued to U.S.
+Steel COlp. fJr a full-scale in situ uranium leaching operation in Live
+Oak County, Tex.; available for consultation at the Texas Department of
+Water Resources, Austin, Tex.
+
+47.
+
+Toth', G. W.
+
+Cost Estimating Technique for Uranium Solution Mining
+Pres. at Northwest 11in. Assoc. 83d Ann. Conv., Spokane,
+Wash. , Dec. ,2, 1977. Available from NUS Corp., Rockville, Md.
+Proje~ts.
+
+33
+
+48.
+
+Traut, D· E.,!. L. Nichols, and D. C. Seidel. Design Criteria for
+Uranium len Exchange in a Fluidized System. Tra·us. Soc. Min. Eng.,
+AIME, v. 260, March 1976, pp. 24-28.
+
+49.
+
+U.S. Energy Research and DevElopment Administration. Statistical Data of
+the Uranium Industry. Grand Junction Office, Grand Junction, Colo"
+Rept. No. GJO-lOO(77), Jan. 1, 1977 ,:07 pp.
+
+50.
+
+U.S. Nuclear Regulatory Commission. Application To Conduct R&D In Situ
+Uranium Leach Mining Tests, Campbe 11 County, Wyo. Docket No. 40-8200,
+Source Material License No. SUA-1l99, issued to Cleveland Cliffs ·Iron
+Co. , May 1974.
+
+51.
+
+_ _ Application To Conduct R&D In Si·tu Uranium Leach Mining Tests,
+Johnson County, Wyo. Docket No. 40-8511, Source Material License
+No. SUA-1273, issued to Cotter Corp. (formerly operated by URANERZ,
+U.S.A.), October 1976.
+
+52.
+
+Application To Conduct R&D In Situ Uranium Leach Mining Tests,
+Highland Uranium Operations, Converse County, Wyo. Docket No. 40-8064,
+Source Material License No. SUA-1064, issued to Humble Oil and Refining
+Co. (now Exxon Minerals Co., U.S.A.), November 1970.
+
+53.
+
+Amendment App1ication.To Conduct a Full-Scale In Situ Uranium
+--r:e;ch Mining Operation, Highland Uranium Operation, Converse County,
+Wyo. Docket No. 40-8102, Source Material License SUA-1l39, issued to
+Exxon Minerals Co., U.S.A., Oct. 5, 1972.
+
+54.
+
+Application To Conduct R&D In Situ Uranium Leach Mining Tests,
+--shirley Bas in, Wyo. Docket No. 40-8586, submitted by Kerr-McGee
+Nuclear Corp., November 1976.
+
+55.
+
+Application To Conduct R&D In Situ Uranium Leach Mining Tests,
+--sweetwater County, Wyo. Docket No. 40-8348, Source Material License
+No. SUA-1223, issued .to Minerals Exploration Co., December 1974.
+
+56.
+
+Application To Conduct R&D In Situ Uranium Leach Mining Tests,
+Crook County, Wyo. Docket No. 40-8663, submitted by Nuclear Dynamics,
+November 1977.
+
+57.
+
+Application To Conduct R&D In Situ Uranium Leach Hining Tests,
+Converse and Natrona Counties, Wyo. Docket No. 40-8380, Source Materia 1 License SUA-1228, issued to Rocky Mountain Ei'::eigy Corp. ,
+February 1975.
+
+58.
+
+Application To Conduct R&D In Situ Ura~ium Leach Mining Tests,
+Sweetwater County, Wyo. Docket No. 40-8636, submitted by Wold b-iuclear
+Co. , June 1977.
+
+59.
+
+_
+
+Application To Conduct R&D In Situ Uranium. Leach Mining Tests,
+Johnson County, Wyo. Docket No. 40-8304, Source Material License
+No. SUA-1204, issued to Wyoming Mineral Corp., submitted July 1974.
+
+60.
+
+_
+
+Application To Conduct a Full-Scale In Situ Uranium. Leach Mining
+Operation, Johnson County, Wyo. Docket No. 40-8502, submitted by
+Wyoming Mineral Corp., January 1976.
+
+34
+APPENDIX A.--PUBLICATIONS ON IN SITU MINING
+1.
+
+Adler, H. H. Concepts of Genesis of Sandstone-Type Uranium Ore Deposits.
+Eco~. Geo1. , v. 58, No.6, 1963, pp. 839-851.
+
+2.
+
+Anderson, A. E. , and F. K. Cameron. Recovery of Copper by Leaching.
+Ohio Copper Co. of Utah. Trans. AIME, v. 73, 1926, pp. 31-57.
+
+3.
+
+Anderson, J. S., and M. I. Ritchie. Solution Mining of Uranium.
+Congo J., v. 54, No.1, January 1968, pp. 20-26.
+
+4.
+
+Anderson, M. L. Improved Productivity Frc~ In Situ Leaching. Froc. of
+Productivity in Mining, ed. by J. J. c;cott, Univ. of Missouri, Rolla,
+Mo., May 13-15, 1974, pp. 82-83.
+
+5.
+
+(assigned to Mobil Oil Corp.).
+
+Min.
+
+Methods of Selectively Improving
+U.S. Pat. 3,565,173,
+
+~ Fluid Comrninication of Earth Formations.
+
+Feb. 23, 1971, 6 pp.
+6.. Arnold, W. D., and D. J. Crouse. Radioactive Contamination of Cop~er
+Recovered From are Fractured With Nuclear Explosions. Oak Ridge
+National Laboratory, Rept. ORNL-4677, September 1971, 55 pp.
+7.
+
+Austin, W. L. Process of Extracting Copper From Ore.
+Nov. 8, 1910, 2 pp.
+
+8.
+
+Ballard, J. K.
+p. 109.
+
+9.
+
+Becherkin, S. G., V. G. Bakhurov, and I. K. Lutsenko. Underground Leaching of Uranium From Low-Grade In Situ Ores. Trans. Atomic Energy,
+v. 21, No.2, February 1968, pp. 128-133.
+
+10.
+
+Berg, D. New Uranium Recovery Techniques. Pres. at Atomic Ind. Forum
+Internat. Conf. on Uranium, Geneva, SWitzerland, Sept. 13-16, 1976,
+13 pp.
+
+11.
+
+Bhappu, R. B. Economic Evaluation of In Place Leaching and Solution
+Mining Situations. Pres. at a short course in In Place Leaching and
+Solution Mining, the Mackay School of. Mines, Univ. of Nevada~ Reno,
+Nev., Nov. 10-1.4,1975,22 pp.
+
+12.
+
+In Situ Extraction and Leaching Technology. Pres. a.t Interregional Seminar on the Economics of Mineral ,Engineering, Ar~ara,
+Turkey, Apr. 5-16, 1976,39 pp.
+
+13.
+
+In Situ Mining Techno10gy--Practical and Economic Aspects. Pres.
+at the Turkish Mining Inst., Ankara, Turkey, Apr. 5-16, 1976, 29 pp.
+
+Solut~.onMining.
+
+U.S. Pat. 975 ,1~6,
+
+Hin. Eng., v. 23, No.2, February 1971,
+
+~.
+
+35
+14.
+
+Bhappu, R., and F. M. Lewis. Economic Evaluation of Available Processes
+for Treating Oxide Copper Ores. Pres. at Fall Meeting, Soc. of Min.
+Eng. , AIME, Acapulco, Mexico, Sept. 22-25, 1974, Prepri.nt 74-AS-334,
+20 pp.
+
+15.
+
+Braithwaite, J. W., and M. E. Wadsworth. Oxidation of Chalcopyrite Under
+Simulated Conditions of Deep Solution Mining. Proc. Internat. Symp.
+on Copper Extraction and Refining, Met. Soc., AIME, Las Vegas, Nev.,
+Feb. 22-26, 1976; pub. as Ext~active Metallurgy of Copper-Hydrometa1lurgy and Electrowinningl ed. by J. C. Yannopoulos and
+J. C. Agarwal. Port City Press, Baltimore, Md. ,v. 2, 1976, pp. 752-775.
+
+16.
+
+Braun, R. L., and A. E. Lewis. Nuclear Solution Mining: Part VIII-Oxygen Distribution. Lawrence Radiation Laboratory, Rept. UCrD-1600B,
+March 1972, 32 pp.
+
+17.
+
+Braun, R. L., A. E. Lewis, and M. E. Wadsworth. In-Place Leaching of
+Primary S~lfide Ores: Laboratory Leaching Data and Kinetics Model.
+Proc. Solution Mining Symp., AIME Ann. Meeting, Dallas, Tex., Feb. 25-27,
+1974, pp. 295-323.
+
+18.
+
+Rraun, R. L., and R. G. Mallon. Combined Leach-Circulation Calculation
+for Predicting In-Situ Copper Leaching of Primary Sulfide Ore. Trans.
+Soc. Min. Eng., AIME, v. 258, No.2, June 1975, pp. 103-110.
+
+19.
+
+Brown, M. R. Kerr Gets First Sales Contract for Uranium for Agnew Lake
+Mine Production. Northern Miner., v· 62, No. 18, July 15,1976, p. 1.
+
+20.
+
+Bruynesteyn, A., and D. W. Duncan. Effect of Particle Size on the Microbiological Leaching of Chalcopyrite Bearing Ore. Proc. Solution Mining
+Symp., AIME Ann. ~peting, Dallas, Tex., Feb. 25-27, 1974, pp. 324-337.
+
+21.
+
+Bunker, C. M., and J. A. Mackallon. Geology of the Oxidized Uranium Ore
+Deposits of the Tordilla Hill-Deweesville Area, Karnes County, Texas:
+A Study of a District Before Mining. U.S. Geol. Survey Paper 465, 1973,
+37 Pi?
+
+22.
+
+Cannon, K. J. Solvent Extraction--Electrowinning Technology for Copper.
+Austra1ian.Min.) v. 69. No. 3, Y~rch 1977, pp. 47-51.
+
+23.
+
+Carnahan, T. G., and H. J. Heinen (assigned to the U.S. Department of the
+Interior). Chemical Mining of Copper Porphyry Ores. U.S. Pat. 3,912,330,
+Oct. 14, 1974, 5 pp.
+\I
+
+24.
+25.
+
+.
+
+Simulated In Situ Leaching of Copper From a Porphyry Ore.
+BuMines TPR 69, 1973, 11 pp.
+Carnine, G. T., and L. R. Darbee (assigned to FMC Corp., New York).
+Stabili2ation of Hydrogen Peroxide. U.S. Pat. 3,383,174, May 14, 1968,.
+8 pp.
+
+36
+26.
+
+Catanach, C. B. Development and In Place Leaching of Mountain City
+Chalcocite Ore Body. Pr~c. Internat. Symp. on Copper Extraction and
+Refining, Met. Soc., AIME, Las Vegas, Nev., Feb. 22-26, 1976; pub. as
+Extractive Metallurgy of Copper--Hydrometallurgy and Electrowinning,
+ed. by J. C. Yannopoulos and J. C. Agarwal. Port City Press,
+Baltimore, Md., v. 2, 1976, pp. 849-872.
+
+27.
+
+Chamberlain, p. G. In-Place Leaching Research at the Seneca Mine, Mohawk,
+Mich. Pres. at Ann. Spring Technical Meeting of Upper Peninsula
+Section, AIME, Michigan Technological University, Houghton, Mich.,
+Apr. 21,1977,14 pp.; available from P. G. Chamberlain, Twin Cities
+Mining Research Center, Bureau of Mines, Twin Cities, Minn.
+
+28.
+
+Chase, C. K., H. J. Winters, and R. B. Bh~ppu. Economic Evaluation of
+In Situ Extraction j)f Uranium. Pres. at American Nuclear Soc. Meeting,
+Golden, Colo., Apr. 12-14,1977,12 pp.; available from C. Chase,
+Mountain States Research and Development, Tucson, Ariz.
+
+29.
+
+Chemical Week.
+pp. 13-14
+
+30.
+
+Clark, D. A. State-of-the-Art. Uranium Mining, Milling, and Refining
+Industry. U·S. Environmental Protection Agency Rept. EPA-660/2-74-038,
+June 1974, 113 pp.
+
+31.
+
+Colorado Department of Health. Source Material License Issued to Wyoming
+Mineral Corp. for a Pilot-Scale In Situ Uranium Leaching Operation in
+Weld County, Colo. Permit issued for 1 year, October 1976-0ctober 1977.
+
+32.
+
+Crawford, E. Developers Eye Texas Potential for In Situ Uranium Leaching.
+Eng. and Min. J., v. 176, No.7, July 1975, pp. 81-82.
+
+33.
+
+Dandrea, D. V" P. G. Chamberlain, and J. K. Ahlness. A Test Blast for
+In Situ Copper Leaching. Pres. at 1978 AIME Ann. Meeting, Denver,
+Colo., Feb. 28-Mar. 2, 1978, AIME Preprint 78-AS-112, 6 pp.
+
+34.
+
+Dandrea, D. V., R. A. Dick, R. C. Steckley, and W. C. Larson. A Fragmentation Experiment for In Situ Extraction. Proc. Solution Mining Symp.,
+AIME Ann. Meeting, Dallas, Tex., Feb. 25-27, 1974, pp. 148-161.
+
+35.
+
+Dandrea, D. V" W. C. Larson, P. G· Chamberlain, and J. J. Olson. Some
+Considerations in the Design of Blasts for In Situ Copper Leaching.
+Pres. at 17th U.S. Symp. on Rock Mech., Snowbird, Utah, Aug. 25-27,
+1976, 15 pp.
+
+36.
+
+Dandrea, D. V., W. C. Larson, L. R. Fletcher, p. G. Chamberlain, and
+W. C. Engelmann. In Situ Leaching Research in a Copper Deposit at the
+Eme~ald Isle Mine.
+BuMines RI 8236, 1977,43 pp.
+
+Scowl, Then a Smile for Solution Mining.
+
+Feb. 2, 1977,
+
+37
+37.
+
+Dandrea, D. V" ·and S. M. Runke. In Situ Copper Leaching Research at the
+Emerald Isle Mine. Proc. Joint Meeting of the Min. and Met. lnst. of
+Japan and the American Inst. of Min., Met., and Petrol. Eng., Denver,
+Co10.~ Sept. 1-3,1976 (pub. as World Mining and Metals Technology,
+ed. by A. Weiss), v. 1, 1976, pp. 409-419 .
+
+. 38.
+
+Davis) G. R., R. E. M~11er, and G. G. Swift. In-Situ Leach Mining for
+Uranium. Proc. Advisory Group Meeting, Internat. Atomic Energy Agency,
+Washington) D.C.) Nov. 24-26, 1975) Panel Proc. Ser.) 1976) pp. 193-202.
+
+39.
+
+Dew, J. N.) and W. L. Martin (assigned to Continental Oil Co., Ponca City,
+Okla.). In Situ Roasting and Leaching of Uranium Ores. U.S. Pat.
+2,954,218, Sept. 27, 1960,3 pp.
+
+40.
+
+Dick, R. A. In Situ Fragn~ntation for Solution Mining--A Research Need.
+Pres. at the2d Internat. Symp. on Drilling and Blasting, Phoenix)
+Ariz., Feb. 12-16, 1973) 25 pp.) available for consultation at Twin
+Cities Mining Research Center, Bureau of .Mines, Twin Cities, Minn.
+
+41.
+
+Dravo Corporation. Analysis of Large-Scale Non-Coal Underground Mining
+Methods (Research Contract No. S0122059). BuMines Open File Rept. 36-74,
+1974, pp. 455-464; available for consultation at Bureau of Mines facilities in Denver, Colo., Twin Cities, Minn., and Pittsburgh) Pa.) at the
+National Library of Natural Resources) U.S. Department of the Interior,
+Washington, D.C.; and from National Technical Information Service)
+Springfield, Va., PB 234 555!AS.
+
+42.
+
+Dudas, L.) H. Mass) and R. Bhappu. Role of Mineralogy in Heap and In
+Situ Leaching of Copper Ores. Proc. Solution Min. Symp., AIME Ann.
+Meeting, Dallas, Tex., Feb. 25-27, 1974, pp. 193-209.
+
+43.
+
+Duncan) D. W., and A. BruynestF'qn. Enhancing Bacterial Activity in a
+Uranium Mine. Can. Min. and Met. Bull., May 1971, .pp. 32-36.
+
+44.
+
+Microbiological Leaching of Uranium.
+
+Proc. 1970 Ann. Uranium
+
+Symp., Socorro, N. Mex." compo by R. J. Roman, 1970,PP' 55-61.
+
+45.
+
+Duncan, D. W., C. C. Walden) P. C. Trussell, and E. A. Lowe. Recent
+Advances in the Microbiological Leaching of Sulfides. Trans. Soc. Min.
+Eng., AIME, v. 238, June 1967, pp. 122-128.
+
+46.
+
+Dutrizac) J. E.) and R. J. C. MacDonald. Ferric Ion as a Leaching Medium.
+Miner. Sci. Eng., v· 6, No.2, April 1974, pp. 59-100.
+
+47.
+
+Eargle, D. H. Uranium in Texas.
+1970, pp. 18-27.
+
+48.
+
+Eargle, D. H., K. A. Dickinson, and B. O. Davis. South Texas Uranium
+Deposits. AAPG Bull., v. 59, No.5, May 1975, pp. 766-779.
+
+Houston Geol. Soc. Bull., v. 13, No.2,
+
+38
+49.
+
+Eargle, D. R., G. W. Hinds, and A. M. D. Weeks. Uranium Geology and
+Mines, South Texas. Texas Univ. Bur. Econ. Geol. Guidebook, No. 12,
+Austin, TElx. , 1971, 59 pp.
+
+50.
+
+Engineering and Mining Journal. AEC and KCC Will Jointly Study Potential
+of Nuclear Blasting To Mine Copper are. V. 174, No.4, April 1973,
+pp. 26-30.
+
+51.
+
+ASARCO and Dow Chemical To Leach Deep Copper Orebody In Situ in
+Arizona. V. 173, No.6, June 1972, p. 19.
+
+52.
+
+Copper Leaching With Cyanide--A Review of Five Inventions.
+---V-.-168, No.9, September 1967, pp. 123-127.
+
+53.
+
+T':le Cost of Leaching U:3 Os in Stapes and Pumping Solution to the
+Surfdce. V. 169, No.6, June 1968, p. 186.
+
+54.
+
+The Estimated Cost of a Nucle27 Leaching Experiment on Copper Ore.
+---V:--169, No.6, June 1968, p. 186.
+
+55.
+
+India Studies Possibility of Copper Mining by Nuclear Blasts.
+
+~171, No.7, July 1970, 33 pp.
+
+56.
+
+Kennecott Investigates solution Mining Potential of Deep Cu
+Deposit. V. 176, No.9, September 1975, pp. 37, 41.
+
+57.
+
+Kennecott Sets Sights on Nuclear Test for In Situ Recovery of
+Copper. V. 168, No. 11, November 1967, pp. 116-122.
+
+58.
+
+Mining In-Situ by Nature's Easy Way.
+--r967, pp. 75-80.
+
+V. 168, No. 10, October
+
+59.
+
+New Method Suggested for Leaching Uranium Ore In Place. V. 168,
+No.5, May 1967, pp. 106-107; discussion of U·S. Patent 3,309,140,
+Leaching of Uranium Ore In Situ, by J. Gardner and M. I. Ritchie.
+
+60.
+
+Ranchers Big Blast Shatters Copper Orebody for In-Situ Leaching.
+V. 173, No.4, April 1972, pp. 98-100.
+
+61.
+
+Solution Mining Opening New Reserves.
+pp. 62-71.
+
+62.
+
+Texas-Uranium Production by In Situ Leaching.
+June 1975, p. 304.
+
+V. 175, No.7, July 1974,
+V. 176, No.6,
+
+63.
+
+Felilner, F. P. Electrochemical Method of Mining.
+June 25, 1974, 8 pp.
+
+U.s. Pat. 3,819,231,
+
+64.
+
+Finlay, W. L. Molecular Mining of Keweenaw Copper, A Prime Candidate for
+the Enlargement of Non-Renewable Mineral Reserves Through Technology.
+Panel discussion at the Joint National Academy of Science~ and N~tional
+Academy of Engineering Meeting on National Policy, Washington, D.C.,
+Oct. 25, 1973, 15 pp.
+
+39
+65.
+
+Fisher, J. R. Bacterial Leaching of Elliot Lake Uranium Ore.
+and Met. Bull., v. 59, No. 649, May 1966, pp. 588-592.
+
+Can. Min.
+
+66.
+
+Fitch, J. L., and B. G. Hurd (assigned to Mobil Oil Corp., New York).
+In Situ Leaching Method. U.S. Pat. 3,278,232, Oct. 11, 1966, 5 pp.
+
+67.
+
+(assigned to Mobil Oil Corp., New Yor.k). Method of Leaching
+Subsurface Minerals In Situ. U.S. Pat. 3,309,141, Mar. 14, 1967,8 pp.
+
+68.
+
+Fletcher, D. A. (assigned to Ta11ey-Frac Corp., Pryor, Okla.). Well
+Fracturing Method Using Explosive Slurry. U.S. Pat. 3,561,532, Feb. 9,
+1971, 8 pp.
+
+69.
+
+Fletcher, J. B. In Place Leaching.
+No. 17, Apr. 27, 1974, pp. 7-10.
+
+70.
+
+In Place Leaching at Miami Mine, Miami, Arizona. Pres. at
+centennial Ann. M"Jo.ting;, Soc. of Min. Eng., AIME, New Yor~, March 1971,
+AIME Preprint 71 ,Ar';-40; Trans. Soc. of Min. Eng., AIME, v. 250, No.4,
+December 1971, pp. 310-314.
+
+Skillings' Mining Rev."
+
+v. 63,
+
+c
+
+71.
+
+72.
+
+Frank, J. N. Cost Model for Solution Mining of Uranium. Pres. at the
+Uranium Industry Seminar, Grand Junction, Colo., Oct. 19-20, 1976,
+25 pp. .
+.
+In Situ Leaching of Uranium. Pres. at the 1975 Uranium and
+Thorium Research and ~esources Conf., U.S. Geol. Survey, Denver, Colo.,
+Dec. 8-10, 1975, 8 pp.
+
+73.
+
+Galichon, P., R. S. Schechter, A. Cowley, and M. Breland. Chemical
+Factors in In-Situ Uranium Leach Mining. In Situ, v. 1, No.2, 1977,
+pp. 125 -146 •
+
+74.
+
+Gardner, J., and M. I. Ritchie (assigned to Utah Construction and Mining
+Co., San Francisco, Calif.). Leaching of Uranium Ore In Situ.
+U.S. Pat. 3,309,140, Mar. 14, 1967, 8 pp.
+
+75.
+
+George, D. R., and J. R. Ross. Recovery of Uranium From Uranium Mine
+Waters and Copper Ore Leaching Solutions, Processing of Low-Grade
+Uranium Ores. Proc. of a panel.held in Vienna, Austria, June 27July 1, 1966; pub. by Internat. Atomic Energy Agency, Vienna, Aust~ia,
+1967, pp. 227-234.
+
+76.
+
+George, D. R., J. R. Ross, and J. D. Prater. Byproduct Uranium Recovered
+With New Ion Exchange TechniC',ues. Min. Eng., v. 20, No.1, January
+1968, pp. 73-77.
+
+77.
+
+Girard, L., and R. A. Hard (assigned to Kennecott Copper Corp., New York).
+Stimulation of Production Well for In Situ Metal Mining. U.S. Pat.
+3,841,705, Oct. 15, 1974, 7 pp.
+
+40
+78.
+
+Greenwood, C· C. Underground Leaching at Cananea.
+v. 121, No. 13, March 1926, pp. 518-521.
+
+Eng. and Min. J.,
+
+79.
+
+Grimes,' M. E. Prediction of Uranium Extraction in In-Situ Stope Leaching.
+Proc. Solution Mining Symp., AIME Ann. Meeting, Dallas, Tex.,
+. Feb. 25-27, 1974, pp. 338-353.
+
+80.
+
+Griswold, G. B. Rock Fracturing Techniques for In Place Leaching. Pres.
+at Ann. Meeting, Soc. of Min. Eng., AINE, Washington, D.C., Feb. 16-20,
+1969, AIME Preprint 69-AS-74, 4 pp.
+
+81.
+
+Groves, R. D., T, H. Jeffers, and G. M. Potter. Leaching Coarse Native
+Copper Ore With Dilute Ammonium Carbonate Solution. Proc. Solution
+Mining Symp .• AIME Ann. Meeting, Dallas, Tex., Feb. 25-27, 1974,
+pp. 381-389.
+
+82.
+
+Gubkin. N. V" D. T. Desyatnikov, and 1. K. Rudneva. Advantage s of
+Mining Uranium in Inundatea Sheet Deposits by Underground Leaching.
+Soviet .Atomic Energy, Plenum Press, New York, No.6, June 1968,
+pp. 633-636.
+
+83.
+
+Hancock, W. A. Uranium In'Situ Leaching: Its Advantages, Practice,
+Problems, and Computer Simulation. Pres. at 107th Ann. Meeting, AIME,
+Atlanta, Ga., Mar. 6-10, 1977, AIME Preprint 77-AS-68, 20 pp.
+
+84.
+
+Hansen, S. M. ·Nuc1ear Blasting for Mining and Leaching.
+v. 1, No.1, September 1965, pp. 20-27.
+
+85.
+
+Hansen, S. M., and A. R. Jager. How To Make Ore From Marginal Deposits.
+Eng. and Min. J., v. 169, No. 12, December 1968, pp. 75-81.
+
+86.
+
+Hard, R. A. (assigned to Kennecott Copper Corp., New York).
+In-Situ Mining. U.S. Pat. 3,910,636, Oct. 7, 1975,5 pp.
+
+87.
+
+Hard, R. A., and R. L. Ripley (assigned to Union Carbide Corp., New York).
+Process for Leaching Base Elements, Such as Uranium Ore In Situ.
+U.S. Pat. 3,708.,206, Jan. 2, 1973,10 pp.
+
+88.
+
+Hardwick, W. R. Fracturing a Deposit With Nuclear Explosives and Recovering Copper by the In-Situ Leaching Method. BUMines RI 6996, 1967,
+48 pp.
+
+89.
+
+Harshman, E. N. Genetic Implications of Some Elements Associated With
+Uranium Deposits, Shirley Basin, Wyoming. U.S ~ Geol. Survey Prof.
+Paper 550-C, 1966, pp. C167-C173.
+
+90.
+
+Geology arid Uranium Deposits, Shirley Basin Area, Wyoming.
+U.S. Geo1. Survey Prof. Paper 745, 1972, 82 pp.
+
+,
+
+J
+
+World Min.,
+
+Process for
+
+41
+91.
+
+• Uranium Deposits of Wyoming and South Dakota. Ch. 40 in Ore
+Deposits v~ the United States, 1933-1967, ed. by J. D. Ridges.
+American Institute of Mining, Metallurgical, and Petroleum Engineers,
+New York, v. 1, pt. 7, 1968, pp. 815-831.
+
+92.
+
+Heinen, H. J., T. G. Carnahan, and J. A. Eisele (assigned to the
+U.S. Department of the Interior, Washington, D.C.). Chemical Mining
+of Copper Porphyry Ores. U.S. Pat. 3,890,C07, June 17,1975, 6 pp.
+
+93.
+
+Heinen, H. J., and B. Porter. Experimental Leaching of Gold From Mine
+Waste. BuMiues RI 7250, 1969, 5 pp ..
+
+94.
+
+Henderson, T. B., Jr. Variations in South Texas Uranium Hosts. Pres.
+at Uranium In Situ Symp., South Texas Minerals Sect., AIME, Corpu£:
+Christi, Tex., Sept. 25-28, 1977,3 pp.
+
+95.
+
+Hockings,W. A., a.ndW. L. Freyberger. Laboratory Studies of In Situ
+Ammonia Leaching of Michigan Copper Ores. Proc. Internat. Symp. on
+Copp,\r Extraction and Refining, Met. Soc., AIME, Las Vegas, Nev. ,
+Feb. 22-26, 1976; pub. as Extractive Metallurgy of Copper-Hydrometallurgy and E1ectrowinning, ed. by J. C. Yannopoulos and
+J. C. Agarwal. Port City Press, Baltimore, Md., v. 2,1976,
+pp. 873-906.
+
+96.
+
+Hogan, D. K. In-Situ Copper Leaching at the Old Reliable Mine.
+Mag., v. 24, No.5, May 1974, pp. 353-359.
+
+97.
+
+Hohne, F. C. Projections of the Impact of Solution Mining on Uranium
+Production in the United States. Proc. 1st Conf. on Uranium Min.
+Techno1., the Mackay School of Mines, Univ. of Nev., Reno, Nev.,
+Apr. 25-29, 1977 (pub. as Uranium Mining Technology, ed. by Y. S. Kim).
+Conferences and Institutes, University of Nevada, Reno, Nev., 1977,
+13 pp.
+
+98.
+
+Holderreed, F. L. Copper Extraction by the Acid Leaching of Broken Ore.
+Report of Pincock, Allen and Holt, Inc., 1975, 19 pp.
+
+99.
+
+Howell, E. P., and O. J. Gant, Jr. (assigned to Atlantic Richfield Co.,
+Los Angeles, Calif.). Method for the Production of Minerals.
+U.S. Pat. 4,032,194, June 28, 1977,3 pp.
+
+100.
+
+Hunkin, G· G. Concentration Processes for Uranium In Situ Leach Liquors.
+Pres. at l05th Ann. Meeting, AIME, Las Vegas, Nev., Feb. 22-26, 1976,
+AIME Preprint 76-B-77, 1977, 7 pp.
+
+Min.
+
+101.
+
+The Environmental Impact of Solution Mining for Uranium.
+Congo J., v. 61, No. 10, October 1975, pp. 24-27.
+
+Min.
+
+102.
+
+.' A Review of In .Situ Leaching. Pres. at Ann. Meeting, Soc. of
+Min. Eng., AIME, New York, Feb. 26-Mar. 4, 1971, AIME Preprint
+7l-AS-88, 23 pp.
+
+103.
+
+Hurd, B. G., and J. L. Fitch (assigned to M"bil Oil Corp., New York).
+In Situ Leaching of Subterranean Deposits. U.S. Pat. 3,278,233,
+Mar. 14, 1967, 10 pp.
+
+104.
+
+Ito, I. Present Status of Practice and Research Works on In-Place Leaching in Japan. Proc. Joint Meeting of the Min. and Met. Inst. of Japan
+and the American Inst. of Min. , Met., and Petrol. Eng. , Denver, Colo. ,
+Sept. 1-3, 1976 (pub. as World Mining and Metals Technology, ed. by
+A. Wei6s), v. 1, 1976, pp. 349-364.
+
+105.
+
+Johnson, P. H. Acid-Ferric Sulfate Solutions for Chemical Mining.
+Min. Eng., v· 17, No.8, August 1965, pp. 64-68.
+
+106.
+
+Johnson, P. H., and R. B. Bhappu. Chemical Mining--A Study of Leaching
+Agents. New Mexico Bureau of Mines and Mineral Resources, eire. 99,
+1969, 7 pp.
+
+107.
+
+Chemical Mining--Theoretical and Practical Aspects. Pres. at
+-Rocky Mountain Minerals Conf. , SME, Las Vegas, Nev., Sept. 6-8, 1967,
+20 pp.
+
+108.
+
+Kaczynski, D. A. , G. W. Lower, and W. A. Hockings. Kinetics of Leaching
+Metallic Copper in Aqueous Cupric Ammonium Nitrate Solutions. Proc.
+Solution Min. Symp., AIME Ann. Meeting, Dallas, Tex., Feb. 25-27,1974,
+pp. 390-400.
+
+109.
+
+Kalabin, A. I.
+Underground.
+
+110.
+
+Kallu~, M.
+
+Ill.
+
+Kelseaux, R. M. (assigned to Cities Service Oil Co., Tulsa, Okla.).
+Stimulation of Recovery From Underground Deposits. U.S. Pat. 3,593,793,
+Feb. 20, 1971, 8 pp.
+
+112.
+
+Keyes, H. E. Discussion of In Place Leaching at Miami Mine, Miami,
+Arizona, by J. B. Fletcher; pub. in Trans. Soc. of Min. Eng., v. 250,
+No.4, December 1971, pp. 310-314; Trans, Soc. of Min. Eng., v· 252,
+No.2, June 1972, pp. 186-187.
+
+113.
+
+Winning of Useful Elements From Minerals by Leaching
+Min. Mag., v. 118, February 1968, pp. 129-134.
+
+F. Environmental Aspects of Uranium Mining and Milling in
+South Texas. U.S. Environmental Protection Agency, EPA 906/9-75-004,
+October 1975, 86 pp.
+
+King. J. W., and S. R. Austin. Som~ Characteristics of Roll-Type Uranium Deposits at Gas Hill, Wyoming. Min. Eng., v. 18, No.5, 1966,
+pp. 78-80.
+
+~
+
+114.
+
+Ko1odney, M., and S. C. Hyman (assigned t~ Nuclear Development Corp. of
+America, New York). Recovery of Uranium and Vanadium Values From Ores.
+U.S. Pat. 2,964,380, Dec. 13, 1960, 4 pp.
+
+43
+115.
+
+Lackey, J. A. Solution Mining (In Situ Leaching). A Literature Survey.
+Amdel Bull. (The. !i.ustralian Mineral Development Laboratories,
+Frewville, South Australia), No. 19, April 1975, pp. 40-61.
+
+116.
+
+Lampard, W. J. (assigned to Kennecott Copper Corp., New York).
+Controlled In Situ Leaching of Ore Deposits Utilizing Pre-Split
+Blasting. U.S. Pat. 3,863,987, Feb. 4,1975,6 pp.
+
+117.
+
+La~,
+
+118.
+
+Lang, L. C" and W. B. Morrey. Scientific Blasting for In-Situ Leaching
+Proves Successful at Agnew Lake Mines. Eng. and Min. J., v. 177,
+No.1, January 1976, pp. 100-102.
+
+119.
+
+Langen, R. E., and A. L. Kidwell. Geology and Geochemistry of the
+Highland Uranium Deposit, Converse County, Wyoming. The Mountain
+Geol., v. 11, No.2, April 1974, pp. 85-93.
+
+120.
+
+Larson, D. R. A Report Comparing Open Pit Mining and Heap Leaching With
+an In Situ Leaching System for a Hypothetical Oxide Copper Deposit
+Based on the Characteristics of the Cactus Deposit, Miami, Arizona.
+M.S. Thesis, Univ. of Minn., Minneapolis, Miun., June 1973, 254 pp.
+
+121.
+
+Larson, W. C. Nomograph for Uranium In Situ Leaching.
+v. 178, No.9, 1977, p. 159.
+
+122.
+
+Laswell, G. W. Considerations Applicable to Utilization of Rotary Drilling for In-Place Recovery of Minerals and Hydrocarhons. Report for
+Pinc~ck, Allen and He1t, Inc., February 1975,7 pp.
+
+123.
+
+. Wanted: Rotary Drilling Technology for In Situ Mining Systems.
+Min. Eng., v. 27, No.1, January 1976, pp. 22-26.
+
+E. A., and W. R. Archibald. Innovative Systems for the RecOV'ery
+of Uranium. Pres. at the National Western Min. Conf., Denver, Colo.,
+Feb. 7,1975, pp. 1-13; Colorado Mining Association Mining Yearbook,
+1975, pp. 114-118.
+
+Eng. and Min. J.,
+
+124.
+
+Lawes, B· C. Effect of Sodium Silicate on Leaching Uranium Ores With
+Hydrogen Peroxide. Pres. at American Nuclear Soc. Meeting, Golden,
+Colo., Apr. 14, 1977, 12 pp.
+
+125.
+
+Learmont, R. P. (assigned to U.S. Steel Corp., Pittsburgh, Pa.).
+Process for Leaching Mineral Values From Underground Formations In Situ.
+U.S. Pat. 3,860,289. Jan. 14" 1975, 4 pp.
+
+126.
+
+Lewis, A. E. Chemical Mining of PrUnary Copper Ores by Use of Nuclear
+Technology. Prec, Symp. O~l Engineering With Nuclear Explosives,
+Las Vegas, Nev., Jan. 14-16,1970, v. 21, pp. 907-917.
+
+127.
+
+In Situ Pressure Leaching Method.
+--r972, 5 pp.
+
+U.S. Pat. 3,640,579, Feb. 8.
+
+44
+128.
+
+Lewi"s, A. E. (assigned to the U.S. Atomic Energy Commission, Washington,
+D.C.). In Situ Leaching Solvent Extraction Process. U.S. Pat.
+3,823,981, July 16, 1974. 6 pp.
+
+129.
+
+Lewis, A. E., and R. L. Braun. Nue lear Chemica 1 Mining of Primary
+Copper Sulfides. Pres. at the AIME Meeting, San Francisco, Calif.,
+Jan. 27, 1972,30 pp.
+
+130.
+
+L~wis, A.
+
+131.
+
+Lewis, F. M., and R. B. Bhappu. Evaluating Mining Ventures Via.Feasibility Studies. Min. Eng., v· 27, No. 10, October 1975, pp. 48-54.
+
+132.
+
+Lewis, F. M., C. K. Chase, and R. B. Bhappu. Economic Evaluation of
+In Situ Extraction for Copper, Gold, and Uranimn. Proc. Joint Meeting
+of the Min. and Met. lnst. of Japan and the American Inst. of Min.,
+Met.> and Petrol. Eng., Denver, Colo., Sept. 1-3,1976 (pub. as World
+Mining and Metals Technology, ed. by A. Weiss), v. I, 1976,pp, 333-348.
+
+133.
+
+Livingston, C. W. Method of: Mining Ores In Situ by Leaching.
+U.S. Pat. 2,818,240, Dec. 31, 1957, 14 pp.
+
+134.
+
+Longwell, R. L; In Place Leaching of a Mixed Copper Ore Body. Proc.
+Solution Min. Syn~" AIME Ann. Meeting, Dallas, Tex., Feb. 25-27,
+1974, pp. 233-242.
+
+135.
+
+Lootens, D. T. Uranium Production Methods and Economic Considerations.
+Available foi consultation at Dames and Moore Consulting Co" Park
+Ridge, Ill., 1976, 11 pp.
+
+136.
+
+MacGreeor, B.. A. The Bacterial Leaching of Uranium.
+tions, v. 6, January 1969, pp. 68-72.
+
+137.
+
+138.
+
+E., R. L. Braun, C. J. Sisemore, and R. G. Mallon. Nuclear
+Solution Mining-Breaking and Leaching Considerations. Proc. Solution
+Min. Symp., AIME Ann. Meeting, Dallas, Tex., Feb. 25-27, 1974,
+pp. 56-75.
+
+Nuclear Applica-
+
+Rel.::overy of Us Os by Underground Leaching. Pres. at Ann. General
+Meeting, Montreal, Canada, April 1964. Can. Min. and Met. Bull.,
+~~y 1966, pp. 583-587.
+Uranium Dividends From Bacterial Leaching.
+
+~ 3, Harch 1969, PP' 54-55.
+
+Min. Eng., v· 21,
+
+139.
+
+Mackay School of Mines, University of Nevada, Reno, Nev. Inplace Leacting and Solution Mining. Short course given at Incline Village, Nev.,
+Nov. 10-14, 1975, 225 pp.
+
+140.
+
+Malouf, E. E. Copper Leaching Practices. Pr~s. at Ann. Meeting, Soc.
+of Min. Eng., AIME, San Francisco, Calif., Feb. 20-24, 1972, AIME
+Preprint 72-AS-84, 7 pp.
+
+4
+
+141.
+142.
+
+Introduction to Dump Leaching Practice. Pt. I of 2d Tutorial
+Symp. on Extractive Metallurgy, Uni~ of Utah, Dec. 14-16, 1972, 26 pp
+The Role of Microorganisms in Chemical Mining.
+
+~ 11, November 1971, pp. 43-46.
+
+Min. Eng., v. 2:
+
+143.
+
+Marrs, L. F. Underground Leaching of Uranium at the Pitch Mine. Pres.
+at American Min. Congo Convention, Denver, Colo., Sept. 27-30, 1970,
+14 pp.; Min. Congo J., v. 56, No. 11, November 1970, pp. 35-43.
+
+144.
+
+Martin, J. W. (assigned to Oil Recovery Corp., New York). Recovery of
+Uranium by Carbonated Water and Surface Action Agents and Wetting
+Agents. U.S. Pat. 3,130,960, Apr. 28, 1964, 8 pp.
+
+145.
+
+McKinney, W. A. Solution Mining.
+1973, pp. 56-57.
+
+146.
+
+Menke, J. R. (assigned to Nuclear Development Corp. of America,
+New York). Method of Recove~ing Uranium From Underground Deposit.
+U.S. Pat. 2,896,930, July 28, 1959, 3 pp.
+
+147.
+
+Merritt, R. C. The Extractive Metallurgy of Uranium. Colo. School of
+Mines Research lust., prepared under contract with U.S. Atomic Energy
+Commission. Johnson Publishing Co. , Boulder, Colo., 1971., 576 pp.
+
+148.
+
+The Metallurgy of Uranium Extraction. Pres. at Uranium Min.
+Technol.Conf., the Mackay School of Mines, Univ. of Nevada, Reno,
+Nev., Apr. 25-29, 1977,41 pp.
+
+149.
+
+Miller, J. D. Processing of Leach Liquors Produced by Nuclear Solution
+.Mining. Lawrence Livermore Laboratory, Rept. UCRL-5l350, Feb. 15,
+1973, 18 pp.
+
+150.
+
+Mining Congress Journ~l. An Experimental In-Place Leaching Test.
+No.5, May 1973, p. 10.
+
+151.
+
+Mining Engineering. Kennecott Proposes Nuclear Mining Experiments at
+Safford Deposit. V. 19, No. 11, November 1967, pp. 66-67.
+
+152.
+
+Kerr-McGees Ambrosia Complex: From Mined Rock to Yellow Cake.
+--V:-26, No.8, August 1974, pp. 28-29.
+
+153.
+
+Oxymin Details Plans for In Situ Leach Project in Arizona.
+V. 29, No. 11, November 1977, pp. 13, 16.
+
+154.
+
+Ranchers Development Sets Off Blast, 1.Ji11 Leach at Big Mike.
+V. 25, No.8, August 1973, p. 10.
+
+155.
+
+Min. Eng. , v. 25, No.2, February
+
+Mining Magazine. In Situ Leaching--A Review.
+1971, pp. 213-215.
+
+V. 59,
+
+V. 125, No.3, September
+
+156.
+
+Mining Record (Uenver, Colo.). Ranchers Blasts Old Reliable To Test
+New Hining Technique. V. 83, No. 12, Mar. 22, 1972, p. 1.
+
+157.
+
+Solution Mining--Can It Speed Development of Uranium Reserves.
+--V:-87, No. 26, June 23, 1976, pp. 1, 7.
+
+158.
+
+Minobras (Dana Point, Calif.).
+Region. 1977,99 pp.
+
+159.
+
+Uranium Deposits of the Northern U.S.
+
+Uranium Guidebook for Wyoming.
+
+1976, 63 pp.
+
+160.
+
+Mrak, V. A. Uranium Deposits in the Eocene Sandstones of the Powder
+River Basin, Wyoming. Ch. 42 in Ore Deposits Clf the United States,
+1933-1967, ed. by J. D. Ridges. American Institute of Mining,
+Metallurgical, and Petroleum Engineers, New York, v. 1, pt. 7, 1968,
+pp. 838-848.
+
+161.
+
+Murphy, J. New Returns From Old Reliable. Available for consultation
+at Twin Cities Mining Research Center, Bureau of Mines, Twin Cities,
+Minn.
+
+162.
+
+Myers, D. L. Mining Copper In Situ.
+1941, pp. 255-263.
+
+163.
+
+Narayan, K., and P. J. Rand. Environmental Considerations in Uranium
+Solution Mining. Trans. Soc. Min. Eng., AIME, v. 262, June 1977,
+pp. 117-119 .
+
+. 164.
+
+Narayan, K., p. J. Rand, and R. B. Hill. Environmental Considerations
+in Uranium Solution Mining. Pres. at 105th Ann. Meeting, AIME,
+Las Vegas, Nev., Feb. 22-26, 1976, Preprint 76-AS-70, 12 pp.
+
+165.
+
+New Mexico Department of Health and Environment. Radioactive Material
+License No. NM-GRA-UL-OO Issued to Michael P. Grace for Pilot-Scale
+In Situ Uranium Leaching Tests, McKinley and Sandoval Counties.
+N. Mex., Sante Fe, N. Mex. Permit issued Mar. 5, 1976.
+
+166.
+
+Olson, J. J. Bureau of Mines Research in In Situ Leaching and Borehole
+(or Slurry) Mining. Pres. at Fall Meeting of Soc. of Min. Eng.,
+AIME, St. Louis, Mo., Oct. 19-21, AIME Preprint 77-AS-340, 1977,58 pp.
+
+167.
+
+Olson, J. J., W. C. Larson, and D. R. Tweeton. Mining Research for
+Improved In Situ Extraction of Uranium. Pres. at Uranium In Situ
+Leaching Conf., sponsored by AAPG, SME, and SPE, Vail, Colo.,
+Aug. 25-27,1976, BuMines Preprint, 37 pp.
+
+168.
+
+Ortloff, G. D., C. E. Cooke, Jr., and D. K. Atwood (assigned to Esso
+Production Research Co., Bellaire, Tex.). Mineral Recovery.
+U.S. Pat. 3,574,599, Apr. 13, 1971, 6 pp.
+
+Mines Mag., v. '31, No.6, June
+
+4',
+
+169.
+
+Phillips, P. E. A Comparison of Open Pit and In Situ Leach Economics.
+Pres. at Uranium Mining Technol. Conf., the Mackay School cf Mines,
+Univ. of Nevada, Reno, Nev., Apr. 25-29, 1977, 12 pp.
+
+170.
+
+Pings, W. B. Bacterial Leaching.
+May 1968, pp. 1-19.
+
+171.
+
+Pojar, M. In-Place Leaching of a Copper Sulfide Deposit. Pres. at 35th
+Ann. Meeting, Soc. of Min. Eng., AI}lli, Duluth, Minn., Jan. 16-18,1974
+9 pp.
+
+172.
+
+Popoff, D. R. Bacterial Leaching Means New Life for Mine.
+Technol., v. 5, No.4, July-August 1966, pp. 31-33.
+
+173.
+
+Porter, D. D. Blast Design for In Situ Leaching. Pres. at Southwest
+Mineral Industry Conf., PhoeniK, Ariz., Apr. 27,1973,7 pp.; available from E. I. DuPont de Nemours and Co" Inc., Wilmington, Del.
+
+174.
+
+Porter, D. D., and R. G. Carlevato. In Situ Leaching: A New Blasting
+Challenge. Proc. Solution Min. Symp., AIME Ann. Meeting, Dallas, Tex.,
+Feb. 25-27, 1974, pp. 33-43.
+
+175.
+
+Potter, G. M.
+pp. 68-69.
+
+176.
+
+Potter, R. W. Some Geochemical Parameters Effecting the In-Situ Leaching of Uranium. U.S. Geol. Survey Open File Rept. 76-835, 1976, 24 pp.
+
+177.
+
+Prescott Newspaper (Prescott, Ariz.).
+of Copper. Apr. 18, 1973, p. 1.
+
+178.
+
+Rabb, D. D. Leaching of Copper Ores and the Use of Bacteria. Lawrence
+Radiation Laboratory, Rept. UCID-4958, Jan. 22, 1965, 25 pp.
+
+179.
+
+180.
+
+Solution Mining.
+
+Mineral Industries Bull., v. 2, ~o. 3
+
+Can, Nuclear
+
+Min. Eng., v. 21, No.1, February 1969,
+
+Kirkland Blast Will Open New Body
+
+Penetration of Leach solution Into Rocks Fractured by a Nuclear
+Explosion. Pres. at Ann. Meeting of Soc. of Min. Eng., AIME,
+Washington, D.C., Feb. 16-20, 1969, v. 1, AIME Pre print 69-AS-4, 14 pp.
+Solution Mining.
+
+-pp:- 62-64.
+
+Min. Eng., v. 24, No.2, February 1972,
+
+181.
+
+Ranchers Exploration and Development Corp., Manm1oth, Ariz. The Old
+Reliable Project--A Test of New Technology. Company Report, 4 pp.
+
+182.
+
+Rhoades, V. W. (assigned to Cities Service Oil Co., Tulsa, Okla.).
+Uranium Solution Mining Process. U.S. Pat. 3,713,698, Jan. 30, 1973,
+4 pp.
+
+183.
+
+. (assigned to Daleo Oil Co. and U.S. Steel Corp.). Uranium Solution Mining Process. U.S. Pat. 3,792,903, Feb. 19, 1974, 4 pp.
+
+48
+184.
+
+Rickard, R. S. Chemical Constraints on In-Situ Leaching and Metal
+Recovery. Proc. Solution Min. Symp., AIME Ann. Meeting, Dallas, Tex.,
+Feb. 25-27, 1974, pp. 185-192.
+
+185.
+
+~oman, R.
+
+186.
+
+Re,ot, T. "'"egai Aspects of Mining by the In Situ Leaching Hethod.
+Pres. at 22d Ann. Rocky Mountain Mineral Law Inst., Sun Valley, Idaho,
+July 22-24, 1976, 18 pp.
+
+1137.
+
+Rosenbaum, J. B., and W. A. HcKinney. In Situ Recovery of Copper From
+Sulfide Orebodies Following Nuclear Fracturing. Proc. Symp. on
+Engineering With Nuclear Explosives, Las Vegas, Nev., Jan. 14-16,
+1970, v. 2, pp. 877-887.
+
+188.
+
+Rosenzweig, M. D. New Copper Technology Is Winning the are.
+v. 74, Dec. 4, 1967, pp. 88-90, 92.
+
+189...
+
+Rouse, J. V. Environmental Aspects of In Situ Mining and Dump Leaching.
+Proc. Solution Min. Symp., AIME Ann. Meeting, Dallas, Tex., Feb. 25-27,
+1974, pp. 3-14.
+
+190.
+
+Rowswe11, M. D. Solution Mining for Uranium Being Pioneered at Agnew
+Lake. Northern Miner., v. 63, No. 28, Sept. 22, 1977, pp. C-2, C-5·
+
+191.
+
+Rudershausen, C; G. Copper Solution Mining at Old Reliable. Pres. at
+National Meeting of American Inst. of Chemical Eng., Salt Lake City,
+Utah, Aug. 18-21, 1974, 11 pp.
+
+192.
+
+St. Peter, A. L. In Situ Leaching of Orebodies Design and Management.
+Report for Pincock, Allen and Holt, Inc., Tucson, Ariz., 1975,20 pp.
+
+193.
+
+In Situ Mining--A.Design for Positive Results. Pres. at 105th
+Aan. Meeting, AIME, Las Vegas, Nev., Feb. 22-26,1976, Preprint
+76-AS-36, ~3 pp.
+
+194.
+
+Sareen, S. S., L. Girard III, andR. A. Hard (assigned to Kennecott
+Copper Corp., New York). Stimulation of Recovery From Undbrground
+Deposits. U·S. Pat. 3,865,435, Feb. 11, 1975,5 pp.
+
+195.
+
+Savanick, G· A. Water Jet Perforator for ~ranil~ Leaching Wells. Pres.
+at Uranium Min. Techno1. Conf., the Mackay School of Mines, Univ. of
+Nevada, Reno, Nev., Apr. 25-29, 1977, 24 pp.
+I
+
+196.
+
+Scott, W. G. (assigned to Inspiration Consolidated Copper Co" Maine).
+Leaching Copper Ores. U.S. Pat. 2,563,623, Aug. 7, 1951, 14 pp.
+
+197.
+
+Selim, A. A. A Decision Analysis Approach to In Situ Extraction of
+Copper. Ph.D. Thesis, Univ. of Minnesota, Minneapolis, Minn., March
+1976, 659 pp.
+
+J.
+pp. 43-44.
+
+Solution Mining.
+
+Min~
+
+Eng., v. 26, No.2, February 1974,
+
+Chern. Eng.,
+
+49
+198.
+
+Selim, A. A., and D. H. Yardley. The Design and Cost of a Fragmentation
+System for In Situ Extraction of Copper. Pres. at 14th Internat. Symp.
+on the Application of Computer Methods in the Mineral Industry, Penn.
+State Univ., University Park, Pa., Oct. 14-16, 1976. Pub. in Application of Computer Methods in the Mineral Industry, ed. by R. V. Ramani,
+1977, pp. 792-807.
+
+199.
+
+In Situ Leaching of Copper--An Economic Simulation Approach.
+Pres· at 107th Ann. Meeting, AIME, Atlanta, Ga., Mar. 6-10, 1977,
+25 pp.; Preprint 77-AS-68.
+
+200.
+
+Sharp, W. N., and A. B. Gibbons. Geology and Uranium Deposits of the
+Southern Part of the Powder River Bas in, Wyoming. U.S. Geol.
+Bull. l147-D, 1964.
+
+201.
+
+Sheffer, H. W., and L. G· Evans. Copper Leaching Practices in the
+Western United States. BtiMines IC 8341, 1968, 57 pp.
+
+202.
+
+Shock, D. A. Developments in Solution Mi~ing Portend Greater Use for
+In Situ Leaching. Min. Eng., v. 22, No.2, February 1970, p. 73.
+
+203.
+
+The Vail Conference on In Situ Leaching of Uranium.
+
+--;:-1, No.1, 1977, pp. 103-113.
+
+In Situ,
+
+204.
+
+Shock, D. A. , and F. R. Conley. Solution Mining--Its Promise and Its
+Problems. Proc. Solution Min. Symp., AIME Ann. Meeting, Dallas, Tex.,
+Feb. 25-27, 1974, pp. 79-97.
+
+205.
+
+Shock, D. A., and J. G. Davis II. (assigned to Continental Oil Co.,
+Ponca City, Okla.). Fracturing Method in Solution Mining.
+U.S. Pat. 3,387,888, June 11, 1968,4 pp.
+
+206.
+
+Hydrofracing as a Mining Technique.
+
+Pres. at Ann. Meeting, Soc.
+
+of Min. Eng., AlME, Washington, D.C., Feb. 16-20, 1969, AIME Preprint
+
+69-AS-63, v· 30, No.1, 1978, pp. 57-62.
+207.
+
+Shoemaker, R. S. Annnonia Revival for the Keweenaw.
+No.5, May 1972, pp. 45-47.
+
+Min. Eng., v. 24,
+
+208.
+
+Sievert, J. A. (assigned to Continental Oil Co., Ponca City, Okla.).
+In Situ Mining Using Bacteria. U.S. Pat. 3,937,520, Feb. 10, 1976,
+4 pp.
+
+209.
+
+Sievert, J. A., W. L. Martin, and F. R. Conley. In Situ Leaching of
+Uranium. Pres. at Soc. of Min. Eng. Fall Meeting, St. Louis, Mo.,
+1970, 18 pp.
+
+210.
+
+Skillings ' Mining Review. E1 Paso Studying In Situ Leaching at Emerald
+Isle. V. 63, No. 52, Dec. 28, 1974, p. 8.
+.
+
+211.
+
+Skillings' Mining Review. Nuclear Dynamic~ Test Plant for Uranium
+Mining. V. 66, No. 22, ~1ay 28, 1977, p. 5.
+
+212.
+
+Oxymins In-Situ Copper Leaching Project at Miami, Ariz.
+No. 52, Dec. 24, 1977, pp. 1, 10-12.
+
+213.
+
+Ranchers Detonate Large Blast at Big Mike Mine in Nevada.
+V. 62, No. 29, July 21, 1973, p. 5.
+
+V. 66,
+
+214.
+
+Smith, R. B. The Theory of Multiple Oxidation and Reduction of Uranium
+Deposits in South Texas. Pres. at Uranium In Situ Symp., South Texas
+Minerals Sect., AIME, Corpus Christi, Tex· , Sept. 25-28, 1977,10 pp.
+
+215.
+
+Spedden, H. R., and E. E. Malouf (assigned to Kennecott Copper Corp.,
+New York). Controlled In-Situ Leaching of Mineral Values.
+U.S. Pat. 3,815,957, June 11, 1974, 3 pp.
+
+216.
+
+In-Situ Generation of Acid for In-Situ Leaching of Copper.
+U.S. Pat. ~,834,760, Sept. 10, 1974, 4 pp.
+
+217.
+
+Spedden, H. R., E. E. Malouf, and J. Davis. In Situ Leaching of Copper-Pilot Plant Test. Pres. at Ann. Meeting, AIME, New York, February
+1971, 21 pp.
+
+218.
+
+Steckley, R. C" W. C. Larson, and D. V. Dandrea. Blasting Tests in a
+Porphyry Copper Deposit in Preparation for In Situ Extraction.
+BuMines RI 8070, 1975, 47 pp.
+
+219.
+
+Stewart, R. M., and K.' E. Niermeyer. Nuclear Technology and Mineral
+Recovery. Proc. Symp. on Engineering With Nuclear Explosives, Las
+Vegas, Nev., Jan. 14-16, 1970, v. 2, pp. 864-876.
+
+220.
+
+Sundar, p. S. In Situ Leaching Studies of Uranimn Ores--Phases I Through
+III (Research Contract No. H0262004). BuMines Open File Rept. 140-77,
+1977,403 pp.; available for consultation at Bureau of Mines facilities in Tuscaloosa, Ala., College Park, Md., Twin Cities, Minn., Rolla,
+Mo. , Boulder City and Reno, Nev., Albany, Oreg., and Salt Lake City,
+Utah; the National Library of Natural Resources, U.S. Department of
+the Interior, Washington, D.C.; and frcm National Technical Information Service, Springfield, Va., PB 272 7l7/AS.
+
+221.
+
+Taylor, W. R. Regulation of the In Situ Uranimn Mining for Purposes of
+Protecting Ground-Water Quaiity. Pres. at Uranimn In Situ Symp.,
+South Texas Minerals Sect., AIME, Corpus Christi, Tex., Sept. 25-28,
+1977) 12 pp.
+
+222.
+
+Tewes, H. A., H. B. Levy, and L. L. Schwartz. Nuclear Chemical Copper
+Mining and Refining: Radiological Considerations. Lawrence Livermore
+Laboratory, Rept. UCRL-5l345, Rev. 1, June 3, 1974, 34 pp.
+
+51
+223.
+
+Texas Department of Water Resources, Austin, Tex. Nondischarge Permit
+No. 02051 issued to Union Carbide Corp. for a full-scale in situ
+uranium leaching operation in.Duval County, Tex. Permit issued
+January 1977.
+
+224.
+
+Nondischarge Permit No. 01941 issued to Mobil Oil Co. for a lu11scale in situ uranium leaching operation in Webb County, Tex. Permit
+issued June 1975.
+
+225.
+
+Nondischarge Permit No. 01942 issued to Wyoming Mineral Corp.
+for a.ful1-scale in situ uranium leaching operation in Webb County,
+Tex· Permit issued June 1975.
+
+226.
+
+Nondischarge Permit No. 01949 issued to Wyoming Mineral Corp.
+for a full-scale in situ uranium leaching operation in Live Oak County,
+Tex. Permit issued August 1975.
+
+227.
+
+Nondischarge Permit No. 02050 issued to Intercontinental Energy
+Corp. for a fUll-scale in situ uranium leaching operation in Bee
+County, Tex. Penuit issued January 1975.
+
+228.
+
+Nondischarge Permit No. 01890 issued to Atlantic Richfield Co.
+--coPeration now by U.S. Steel Corp.) for a full-scale in situ uranium
+leaching operation in Live Oak County, Tex. Permit issued January 1975.
+
+229.
+
+Ncndischarge Permit No. 02025 issued to U.S. Steel Corp. for a
+full-scale in situ uranium leaching operation in Live Oak County, Tex.
+Permit issued August 1976.
+
+230.
+
+Nondischarge Permit No. 02130 issued to U.S. Steel Corp. for a
+
+~l-scale in situ uranium leaching operation in Live Oak County, Tex.
+
+Permit issued December 1977.
+231.
+
+Thiede, D. M., and D. W. Walker. South Texas Uranium Leach Drilling and
+Completion Technology. Pres. at Uranium In Situ Syn~., South Texas
+Minerals Sect., AlME, Corpus Christi, Tex., Sept. 25-28, 1977, 17 pp.
+
+232.
+
+Thomas, R. W. Leaching Copper From Worked-Out Areas of the Ray Mines,
+Arizona. Min. and Met., v. 19, November 1938, pp. 481-485.
+
+233.
+
+Traut, D. E., I. L. Nichols, and D. C. Seidel. Design Criteria for
+Uranium Ion Exchange in a Fluidized System. Trans. Soc. of Min. Eng.,
+AIME. v. 260, March 1976, pp. 24-28.
+
+234.
+
+Trussell. P. C" D. W. Duncan, and C. C. Walden. Biological Mining.
+Can. Min. J., v. 85, No.3, March 1964, pp. 46-49.
+
+235.
+
+Tuovinen, O. H. Microbiological Aspects in the Leaching of Uranium by
+Thiobacil1us Ferrooxidans. Atomic Energy Review, v. 10, No.2, 1972,
+pp. 251-258.
+
+236.
+
+Tweet on, D. R., G. R. Anderson, and W. H. Engelmann. Bureau of Mines
+Research in Injection Well Construction and Environmental Aspects
+of Ir Situ Uranium Leaching. Pres. at 1978 AIME Ann. Meeting, Denver,
+Colo., Feb .. 26-Mar. 2, 1978,8 pp.
+
+237.
+
+U.S. Energy Research and Development Adm 4 nistration. In Situ Leaching
+of a Nuclear Rubblized Copper Ore Body (In ~~O Volumes). ERDA
+Rept. NVO-155, JunG 1975, 348 pp.
+
+238.
+
+National Uranium Resource Evaluation Preliminary Report. Grand
+Junction Office, Grand Junction, Colo., Rept. GJO-lll(76), June 1976,
+132 pp.
+
+239.
+
+Statistical Data of the Uranium Industry. Grand Junction Office,
+Grand Junction, Colo., Rept. GJO-IOO(76) , April 1976, 87 pp.
+
+240.
+
+Statistical Data of the Uranium Industry. Grand Junction Office,
+Grand Junction, Colo., Rept. GJO-IOO(77), Jan. 1, 1977, 107 pp.
+
+241.
+
+U.S. Nuclear Regulatory Commission, Washington, D.C. Application To
+Conduct Pilot Scale In Situ Uranium Leach Mining Tests, Campbell
+County, Wyo. Docket No. 40-8200, Source Material License No. SUA-1199.
+Issued to Cleveland Cliffs Iron Co. , May 1974.
+
+242.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Tests, Johnson County, Wyo. Docket No. 40-8511, Source Material
+License No. SUA-1273. Issued to Cotter Corp. (formerly operated by
+URANERZ, U. S .A.), June 1976.
+
+243.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Docket
+No. 40-8064, Source Material License No. SUA-I064. Issued to Humble
+Oil and Refining Co. (now Exxon Co" U.S.A.), November 1970.
+
+~ts, Highland Uranium Operations, Converse County, Wyo.
+
+244.
+
+Application To Conduct a Full Scale In Situ Uranium Leach Mining
+Operation, Highland Uranium Operation, Converse County, Wyo. Docket
+No. 40-8102, as amendment to Source Material License SUA-1139. Issued
+to Exxon Co" U.S.A., August 1977.
+
+245.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Tests, Shirley Basin, Wyo. Docket No. 40-8586, submitted by
+Kerr-McGee Nuclear Corp., November 1976.
+
+246.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Tests, Sweetwater County, Wyo. Docket No. 40-8348, Source Material
+License No. SUA-1223. Issued to Minerals Exploration Co" December
+1974.
+
+247.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Tests, Crook County, Wyo. Docket No. 40-8663, submitted by Nuclear
+Dynamics, November 1977.
+
+53
+248.,
+
+Application Xo Conduct Pilot Scal~ In Situ Uranium Leach Mining
+Tests, Converse and Natrona Counties, Wyo. Docket No. 40-8380, Source
+NRterial License No. SUA-1228. Issued to 'Rocky Mountain Energy Corp. ,
+February 1975.
+
+249.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Tests, Sweetwater County, Wyo. Docket No. 40-8636, submitted by Wold
+Nuclear Co., June 1977.
+
+250.
+
+Application To Conduct Pilot Scale In Situ Uranium Leach Mining
+Tests, Johnson County, Wyo. Docket No. 40-8304, Source Material
+License No. SUA-1204. Issued to Wyoming Mineral Corp., submitted
+July 1974.
+
+251.
+
+Application To Conduct a Full Scale In Situ Uranium Leach Mining
+--op;ration, Johnson CClunty, Wyo. Docket No. 40-8502, submitted by
+Wyoming Mineral Corp., Septe~ber 1977.
+
+252.
+
+Ward, M. H. Engineering for In Situ Leaching.
+No.1, January 1973, pp. 21-27.
+
+253.
+
+- 254.
+
+Min. Congo J., v. 59,
+
+Surface Blasting Followed by In Situ Leaching the Big Mike Mine.
+Proc. Solution Min. Symp., AIME Ann. Meeting, Dallas, Tex., Feb. 25-27,
+1974, pp. 2~3-25l.
+Weed, R. c· Cananeas Program for Leaching In Place.
+No.7, July 1; 1956, pp. 721-723.
+
+Min. Eng., v. 8,
+
+255.
+
+White, L. In Situ Leaching Opens New Uranium Reserves in Texas.
+and Min. J., v. 176, No.7, July 1975, pp. 73-80.
+
+Eng.
+
+256.
+
+Woole.ry, R. G., and D. J. Hansen. Heap Leaching of Uranium--A Case
+History. Pres. at 107th Ann. Meeting, AIME, Atlanta, Ga., March .1977,
+19 pp.
+
+257.
+
+Wormser, F. E. Leaching a Copper Mine.
+No. 16, October 1923, pp. 665-670.
+
+258.
+
+Wyrick, R. Solution Mining in Old Stopes. Pres. at Uranium Mining
+Technol. Conf., the Mackay School of Mines, Univ. of Nevada, Reno,
+Nev., Apr. 25-29, 1977,11 pp.
+
+259.
+
+Zimmer, P. F., and M. A. Lekas (cemp. and ed. by). Project Sloop
+(Nuclear Explosives--Peaceful Applications). U.S. Atomic Energy
+Commission Rept. PNE-1300, June 1, 1967,44 pp.
+
+Eng. and Min. J., v. 116,
+
+APPENDIX B.--URANIUM IN SITU LEACHING ENGINEERING DATA
+Cleveland-Cliffs Iron Co., North Rolling Pin Site, Campbell County, Wyo.
+Type of operation••.••.........•.• '" .•..•......••••••.
+Source material:
+Host rock •..•........••••••. ·· •• ·•·· .•.•.•• ··•.•·•··•
+Perrneab ility .•....•...••••••.•.....••••.••.•... md .•
+Porosity •.••.•..••......••.•.......•..•.••.•.. pct .•
+Density ••••...•...•..••.•.....•..••.••.•• tons/yd 3 ••
+Ground water flow, direction •.....••.•.....••.••.••
+Surface elevation, feet above sea level .......••.••
+Geologic name •.....••.••. · .. · ...•.••.•.. ·•.··.··••• •.
+Geologic age ••..•..•..•..••.••.••..•..••••.•.....•..•
+Ore characteristics:
+Uranium minerals •..•...••••••••..•..•....••.••..•....
+Average grade ..••.••••••••.••.....•.•••••••••••• pct ..
+Average depth •••••••.••......•..•••.••..•••......• ft •.
+Average thickness •.•••••..•...•..••••..•..•...... ft ••
+Well field characteristics:
+Total number of wells .••........•.••.•••......•..••..
+Injection •.• , .• , ......••...•. " .....••..••.• '..•....
+Recovery •••••..•....•.•.•••••......•.•••.•••......•
+Monitor •...•.•.•..••.•••.•••.•...•...•.••••••......
+Type of well pattern •••.••.••.••.... '" ..••••••..•...
+Well spacing .••.••••..•.•..•......•..•...•......•.•••
+Injection well casing diameter (ID) •••••••..•...• in ..
+Production well casing diameter (ID) ....••.•..••. in ..
+Average depth of injection-recovery wells ...•.••. ft •.
+Type of casing .•.••..••..•••••••..•..•....•..••...•..
+Type of screens •...••••••..••..•...•..•.....•..••..•.
+Leaching statistics:
+Type of leach solution .••..•.••..••.••••.••.........•
+Average concentration .•.••.••••••.•••••••• g/1iter ••
+Influent (injection):
+Average total flow rate .•••.•••........... gal/min ..
+Average flow rate per well ..•••••••..•.• gal/min •.
+pH••••••..••..•.•••••••.•...•....•••••.••.•......
+Effluent (production):
+Average total flow rate •••••..•..•..•.•... gal/min .•
+Average flow rate per well .•.•..•..••..• gal/min ••
+pH ...•.•••••••..•....••.•.••••••....•••.•••••..•.
+Average uranium content ..••••••........••..• ppm ..
+Type of oxidizer ••.•••..••.••.••.••..•.•......•••..••
+Average concentration•••..•.••.....•••••.. g/liter .•
+Uranium concentration operation:
+Type of system ..•...•.•.•.••••.......••.•••.•.......•
+Rated capacity
+:
+gal/min ••
+Fina 1 preduc t •••.••.•...•..••..•....•.....•••••..•.•.
+Average uranium production •.••..••••••...•..•.. lb/day ••
+Type of waste disposal .•••.••...••••••••.•••..•.•••••.•
+Average labor requirements onsite:
+Supervisory .••.•......••••••.•..•.....•••••••• number .•
+General labor •..••.••.••.••.•........•••.•••.• . Q.o ••••
+Miscellaneous •••••.••.••..•.••.••.•...•.••..••.•.....••
+NA--Not available.
+
+Pilot-scale, research and
+development
+Arkosic sandstone
+NA
+
+30
+
+1.562
+North
+""5,000
+Wasatch Formation.
+Tertiary
+Uraninite, coffini.te
+0.08
+
+125
+23
+8
+3
+1
+
+4
+Four-spot
+25 ft between injection and
+recovery well
+4
+4
+140-150
+PVC, 8ch. 40
+PVC, slotted, 3 in long, 3 in
+apart on opposite side of casing
+Ammonium carbonate-bicarbonate
+1.0-5.0
+
+6
+2
+NA
+
+7
+7
+
+7.3
+50-ISO
+
+Hydrogen peroxide
+0.5-1.0
+Liquid ion exchange
+25
+Granular yellowcake
+NA
+
+Post-test reclamation
+
+0.5
+2
+
+Total production did not exceed
+500 lb
+
+Exxon Co"
+
+U.S.A., Highland Property, Converse County, Wyo.
+
+Type of operation •..•..•..•••••••...........•.••••..••
+
+Pilot-scale, research and
+development
+
+Source material:
+Host rock •••••••.....•..•••..•...••.••••.••••.•••..• Sandstone
+Permeability ••• , •.••.••..•.......•.•••••.•....md .. 1,088
+Porosity •..•..••••••.••.••..••..•...••.• " .•• pct •• 29
+Density .••....•..••••••..•.•••••.• " •••• tons!ydS •• 1.5
+Ground water flow, direction.•.•••••••..••••.••••• Southeast
+Surface elevation, feet above sea level .••.••••••• "'='5,300
+Geologic name •....••..•.••.••..••••.•••...•.••..•••• Fort Union Formation
+Geologic age •••••.•..•..•..•..•••••••••.....•...•... Paleocene
+Ore characteristics:
+Uranium minerals ••.•.• '" •...•..•.•.•..•.••...••••.•
+Average grade •..•.••.•••••.••••••.•.....•.••••• pet •.
+Average depth •••..••••.•••••••••.•••...••••••••• ft .•
+Average thickness ...•.••.••••••••...•. · ..••.•••• ft ..
+Well field characteristics:
+Total number of wells ..•.•••••.••.••.•••• " .••.•..•• 13
+Injection •.••.•••.•••••••.•.•...••.••••••...•...•. 1
+Recovery .••.•...•••••••••.•..•..•..••.••..••.•..•. 6
+Monitor .•..••...••••••••.•.•....•.•..••..•••..•..• 6
+Type of well pattern•••••••.•..•..••••••.•..•.•••••. Seven-spot hexagonal
+Well spacing •...••..•••.•..•.••••••••••.••...••.•••• Production 90 ft from injection
+Injection well casing diameter (In) ••.•..• , .•... in •• 5
+Production well casing diameter (ID) ••••.•...... in ••. 7
+Average depth of injection-recovery wells ..••.•• ft •• 330
+Type of casing ••.•..•.••..•..••.•...•...••••..••.••. Steel
+Type of screens ••..•••...••••..•...•....•.•.•••••..• NA
+Leaching statistics:
+Type of leach solution .•..•..••.....••...•.••..•..•• Sodium carbonate-bicarbonate
+Average concentration •.•.••..•..•••.••.••. g/liter .. NA
+Influent (injection):
+Average total flow rate ••.•..•...•..•.••. gal/min .. 15
+Average flow rate per well •.•..••••.••• gal/min•• 15
+pR ••.••.••.•••••••••••••••.••.•••••••••••••••••• NA
+Effluent (production):
+Average total flow rate ..••••..•••••.•.•. gal/min •• 15
+Average flow rate per well ••••••••••... gal/min •. 2.5
+pH.·.···.· ••••..•........••.•••••••••..•.......• NA
+Average uranium content .••.•••.•.••••••.••• ppm •• NA
+Type of oxidizer •..•..•••.•.•••.•..••..•..•••••..•.. Oxygen
+Average concentration••••••...•.....•.• g/liter •. NA
+Uranium concentration operation:
+Type of system •.....•..•...•..•..••.•..••..•.•.••••• Solid resin ion exchange
+Rated capacity ••.•...•..•..•......••••••..• gal/min •. 15
+Final product ..•.•.••....••.•....•••••••••.....••..• Yellowcake slurry
+Average uranium production .•••.•...••.•••••.•• lb/day .• NA
+Type of waste disposal ••••••........•.••••.••..•..••.• ~vaporation
+Average labor requirements onsite:
+Supervisory •.•..••.•.........••••••......... number •• 1
+General labor ••..•..•..•..••..••••••...•....•• do .••• 2-4
+Misce llaneous .•.••••.•...•.....•••••.••..••.....••.•..
+NA--Not available.
+
+Intercontinental Energy Corp., Pawnee Deposit, Bee County, Tex.
+Type of operation •.••..••••••••..••..•..••••••••.....•
+Source material:
+Host rock.·••..•...•••••••••.••.••.••.••.••••••.•..•.
+Permeability •.••••••••••••••.••..•..••••..•..•md ••
+Porosity ••••••.•.•.••••.••.•••••••••••.•••..• pct .•
+Density ••.••.••••••••••••..••••.••.••.•• tons/yd3 ••
+Ground water flow, direction: •..••••••••••.•.•••••
+Surface elevation, feet above sea level •••••••••••
+Geologic name.· •••••• •··••••·••···••••• ••••• ·•••·•·•
+Geologic age ••••••••••••••••••.•••••••••.••. · •••••• •
+Ore characteristics:
+Uranium minerals •••.••.•••••••••••••••......••..••••
+Average grade •••••.••.••.••.••••••••.•...•...•• pc t ••
+J~verage depth •••••••••••.••••••••..••.••.••.••.• ft ••
+Average thickness •••••.•••••••••••••..•.•••••••• ft .•
+Well field ch~racteristics:
+Total number of wells •••••.•••.••..•.....••••••••••.
+Injection •••••.••.•••••.••.•.•••.•. , ., ••.• , •.•••••
+Recovery •••••.• _••••••••••••••.••..•...••••..•.....
+Monitor ••••••..•.••••••••..••.•••••.••.• , •.. " ..••
+Type of well pattern ••••••••.•...••••••••..• · .••.••.
+Well spacing .••.•••••••••.•...•.•••••••••.••••••.•.•
+Injection well casing diameter (ID) ••••••.••.••. in .•
+Production well casing diameter (ID) ••••••.••.•. in ••
+Average depth of injection-recovery wells ...•..• ft ••
+Type of cas ing •.•••.•.••..•..•.••••••.•.•••....••.••
+Type of screens •••••••...••..••••••••...•. · ..•••••••
+Leaching statistics:
+Type of leach solution .•.••..••••..•.••.•••••••••.••
+Average concentration••••••.•.•••.•.••.•. g/liter .•
+Influent (injection):
+Average total flow rate •••••.•••.....•••. gal/min ••
+Average flow rate per well •..••••..•.•• gal/min ••
+pH •••••••••.•...•.•••••.•.•••••.••••••••....•...
+Effluent (production):
+.
+Average total flow rate
+gal/min ••
+Average flow rate per well .•••••••••••• gal/min••
+pH •.•••....•••••••••.••.••..•••••••••.••.•••..••
+Average uranium content •..•.•••.•.•......•. ppm ••
+Type of oxidizer ••••..•.•..••.•••••.••••..•.•..•••••
+Average concentration ••••••••••••.••.•.• g/liter~.
+Uranium concentration operation:
+Type of system•••••••••.•.••• , ••••••••..•..•••.••.••
+
+Commercial-scale
+Tuffaceous sandstone
+5,000-10,000
+30
+1.54
+NA
+750
+Oakville sandstone
+Miocene
+Uraninite
+0.09
+240-255
+5-6
+NA
+27
+11
+
+NA
+Pod-shaped
+40 ft between injection--80 ft
+between injection-recovery
+4
+4
+NA
+PVC
+PVC
+
+Ammonium carbonate-bicarbonate
+NA
+400
+NA
+NA
+400
+NA
+NA
+75
+Hydrogen peroxide
+N.'\.
+
+Liquid ion exchange--steam
+precipitation
+NA
+
+Rated capacity ••.•••••••••••••••.••.•...••• gal/min ••
+Final product •••..•..••••••••••.•...••.•..••.•••.••. UCh 'ReO
+Average uranium production ••••••.•••.••.••.••• lb/day •• NA
+Type of waste disposal •••••••.•.•••.•••..••••••...•·..• Ponds
+Average labor requirements onsite:
+Supervisory •••.•.••. '" ••..••.••.•••••••••..• number .. .'3
+General labor •••••••.••...•.••..••••••••••...• do •... 12
+Miscellaneous •••• , •••••••••..••.••.•.••••••.•.••..• " •
+NA--Not available.
+
+57
+Klilrr-McGee Nuclear Corp., Double Eagle Claims, Shirley Basin, Wyo.
+Type of operation.......................................
+
+Pilot-scale, research and
+development
+
+Source material:
+Host rock
+
+.
+
+Permeability ••••..•••.•..••.• " ••••..., •••••••••• mel ••
+Poros i ty •••••••..•.••.••••••.••.••••••.•••••.•. pct ••
+Density •.••.••••••.•.•••• ·• •••.••••••••••• tons/yd 3 ••
+Ground water flow, direction ....••.•.•••.••••••.••..
+Surface elevation, feet abovE: ::ea level •.••..••..••••
+Geo logic name.· .• · .•.•••••• • ••• ·
+; •.•...
+Geologic age •..•••.•.•••••••.••.••.••...••.•••• ; .•.••.
+Ore characteristics:
+Uranium minerals ..•.••••••.••..•..••••••••••.••..•••••
+Average grade •••••.••.••••••....••••••••••••••.•• pct ••
+Average depth ..••••••••..•••••••••••••.••...•••••• ft ••
+Average thickness •••••••••.•••• • .••••••.••.•••.•.. ft ••
+Well field characteristics:
+Total number of wells •..•..•••••••••• , .••..•••• " •••••
+Injection •..••••.••• 0' •••••••• • ••••••••••• •••• •••••••
+Recovery ••••••.•..••..•..•.••.•••.••••••..•••••.•••.
+Monitor •••••••••.•••••..•..••.••..•••••.••••••••••••
+Type of well pattern ••..• ·· •• · ••..••..•• , ••..•••••••••
+Well spacing •..•...••••.••••••..•••••..••.••••.•••••••
+Injection well casing diameter (ID) ..•..•.•••••••• in ••
+Production well casing diameter (ID) ••.••.••••••.. in .•
+Average depth of injection-recovery wells •••.••..• ft ••
+Type of casing ..••••...•••••••••••••...•••••••••.•....
+Type of screens •••.•.•••••••.•. '••••••.•••.•••.•••....•
+Leaching statistics:
+Type of. leach solution •••••.••••..••••••••••.•••.••••.
+Average concentration ••..•..•.•••.•••••••••• g/liter •.
+Influent (injection):
+Average total flow rate ••••••••••••••••.••• gal/min ••
+Average flow rate per well ••..••••••.•••. gal/min ••
+pH •..••.•••••••••...••.•••••••••.••••..•......•..•
+Effluent (production):
+Average total flow rate ••.••.••••••••••••.• gal/min ••
+Average flow rate per well •••••..•.•••••• gal/min ..
+pH ...•.•••• ·. ...
+
+1
+
+••••••••
+
+'"
+
+•••••••••••••••••••••••
+
+Average uranium content ••••••.••..•.•••••••.• ppm ••
+Type of oxidizer •••••.••..••••••••••.••..••••••.••••••
+Average concentration ••••••••••••••.••••••• g/liter ••
+Uranium concentration operation:
+Type of system •••..•..•••••••••••.• " .•• " ••••.•••...•
+Rated capacity •.•..•• ,
+gal/min ••
+Final product ••.••.••..•••••.••.•••.•.•••••••••••...•.
+Average uranium production •.••..••..••••••••••.• lb/day ••
+Type of waste disposal ••.••.••••••.••••••••••••.••.•••••
+Average labor requirements onsite:
+Supervisory ..•••.•••••••••.••.••••••••••••••.• number •.
+General labor ••••••••••.•••• ,• .•••••••••••.••..•• do ••••
+Miscellc~neous••.•••••.••••••••..••.••••••••••..•••.•••••
+NA--Not available.
+
+Arkosic sandstone
+2,000-5,000
+30
+NA
+E,l~t~southeast
+
+:o':!] ,000-7 ,100
+
+Wind River Formation
+Eocene
+Uraninite (major), coffinite
+(minor)
+NA
+200
+10-30
+19
+4
+1
+
+14
+Five-spot square
+100 ft injection to injection
+2
+
+5
+
+245
+PVC, Sch. 40
+NA
+Sodium carbonate-bicarbonate
+~.5
+
+40
+10
+
+10
+50
+50
+9-10
+200
+Hydrogen peroxide
+1.0
+Liquid ion exchange
+50
+Yellowcake slurry
+100
+Solar evaporation ponds
+1
+9
+
+58
+Minerals Exploration Co.) 2d Test Site, Red Desert Area, Sweetwater County, Wyo.
+Type of operation.•.••.••.••.•.•••••.••.....• ·•• •••••
+Source material:
+Host rock •.••..•••••••.••.•...••••.••.••.••••••• · •.
+Permeabi Ii ty ....•••.•••.••..•••.....•..••••..md ..
+Porosity •••.•..•..•••••••••••.•...••..•••••• pct ••
+Density •.•••.•.•.•.•.•.•••••••••.••..•• tons/yd3 ••
+Ground water flow, direction ••.•••....••• ·•· ....•
+Surface elevation, feet above sea level .••..•..•.
+Geologic name •••• •••·•··• •.• ·•·.•.· ••.••• •··•····••
+Geologic age •.•••••••••••••.•••..•..••••••...••. · ••
+are charactertatics:
+Uranium minerals ••...•..•••••....•••••..•...•••••••
+Average grade •••.•...•..•••.••.•••.••.••..••.• pc t ••
+Average. depth •••.•••..•.••.••••••••.•......•.•• ft ••
+Average thickness ••.•...••.••.••.•.•••.....•••• ft ••
+Well field characteristics:
+Total number of wells ••••••••••.••..••.••••••..••..
+Injection .••.. '. ..•••••••••.••........•.••••.•••..
+Recovery .•.•.•.•••••••.•••.•..•••••.•.•......•••.
+Monitor .•••.••.•••••••..••••.••....•.•••..••••.••
+Type of well pattern••••.•.•••••••••..••.....•..•.•
+Well spacing ••••••••••••.••••...•..•••••..•..••.•••
+Injection well casing diameter (ID) •••••••..•.• in •.
+Production well casing diameter (ID) ••••••••••• in ••
+Average depth of injection-recovery wells .••••• ft •.
+Type of casing .••..•.••.••.••.•••••..••....•••••.•.
+Type of screens·.·· •. • •.••.•.••••••..•..•..••......
+Leaching statistics:
+Type of leach solution •.•••••.•...••. , •.••••••..•..
+Average concentration•.••••••.••.••.•••• g/liter ••
+Influent (injection):
+Average total flow rate •••••..•..••••••. gal/min..
+Average flow rate per well ••.•..•••••• gal/min ••
+pH ••••..•.••••••.••.•••••.•..•.•••••.•...••..••
+Effluent (production):
+Average total flow rate ••••••..•••••.••. gal/min ••
+Average flow rate per well .••••.••••.. gal/min ••
+pH..••.•••••.•••••.••.•••..•••••.••.....••.•..•
+Average uranium content ..•..•....•..••••.• ppm ..
+Type of oxid izer .•.••.•••••••.•..•...•..••.••••••..
+Average concentration••••••••••..•...••. g/liter ••
+Uranium concentration operation:
+Type of system••.••••••••••.•••••••..•••......••.••
+Rated capacity ••••••..••.•..•..•..•••.••.. gal/min •.
+Final product ..•••••••••••.••.•..••.•••.•••••..••.•
+Average uranium production.••.••.••.••••••••. lb/day ••
+Type of waste disposal •.••.••••.•.•••••.••.••.••••••.
+Avarage labor requirements onsite:
+SuperYisory ••••••.....•..••.•• " ••.....•... number ••
+General' labor ••.•...•.••••••••••.••••..•••••. do •..•
+Misce llaneo"Us ••.•••••••••.••.•••••..••.•••.••••...•.•
+NA--Not available.
+
+Pilot-scale, research and
+deve lopnIen t
+Arkosic sandstone
+NA
+30
+1.636
+Southwest
+6,600
+Battle Springs Formation
+Tertiary
+Uraninite, coffinite
+NA
+
+335-380
+10-50
+21
+10
+
+2-3
+8
+
+Five-spot (two patterns)
+35-50 ft injection to production
+6
+6
+
+360
+PVC, Sch. 40
+PVC
+Ammonium carbonate-bicarbonate
+1.0
+60-80
+8-10
+NA
+60-80
+8-10
+NA.
+
+0-100
+Oxygen
+0.2-0.5
+Resin ion exchange
+<80
+Yellowcake slurry
+NA
+
+Solar evaporation pond
+1
+
+2 per shift
+
+59
+Rocky Mountain Energy Joint Venture, 1st Test Site, Powder River Basin, Wyo.
+Type of operation .••.•..•.•.••..•........••........•..
+
+Pilot-scale, research and
+development
+
+Source material:
+Host rock ...••••..•..•.....•.••••• · ••.••. ··.·•·••··· Arkosic sandstone
+Permeability ...•..••..•. '" ••.••.•..........•.md •. 1,500 (air)
+Porosity •...•.......•.••.••..•..•••.....••.•. pct .. 28
+Density ••. , ... '" ••••••. , " •••..•..•.... tons/yd 3 •• 1·562
+Ground water flow, direction •.......•.••...•..•..• Northeast
+Surface elevation, feet above sea level ••...•..... 4,990
+Geologic name· ....• ··•·· ...•.............••..•...... Wasatch Formation
+Geologic age ...•••..•........• · ••• · ...•.. · ..• · •. ···· Tertiary
+Ore characteristics:
+Uranium minera Is .•..•....•..•....••••.•.•....•.•••.. Uraninite, coffinite
+Av~ ·cage grade ••.....••..•...•..•..•............ pet ..
+NA
+Average depth •.........•.•••.•...•..•...•..•.... ft .• 140-170
+Average thickness ...•..•.•••.••..•..•..••.••.... ft .. 30
+W,~ll field characteristics:
+Total number of wells •..•...•..•.••...•......•..••. · 11
+Injection .......••••.•..•......•.••..•.......••••• 4
+Recovery ....•.••.....•.••...•..•••••...........••• 1
+Monitor •.••..•.........••......•..••.•........••.. 6
+Type of \oTell pattern .......••••..••....•..••.•••••.• Five-spot square
+Well spacing ••••.•........••••.•......•..•...••..•.. Injection 30 ft from production
+Injection well casing diameter (ID)
+in.. 3, PVC Sch. 40
+Production well casing diameter (ID)
+in .. 8-5/8, steel
+Average depth of injection-recovery wells
+ft .• 165
+Type of casing ...•....•.......•..•••••.•..........•• Injection, PVC, production
+Type of screens •..••.•........•...••••••.....•..••.• Stainless steel
+Leaching statistics:
+Type of leach solution .....••••..•..........•.••.... Dilute sulfuric acid
+Average concentration •..•.•.•••.••.•...•• g/liter .• 5··12
+Influent (injection):
+Average total flow rate .........•..•...•. gal/min.. 12-25
+Average flow rate per well ••....••••... gal/min .• 3-6
+pH ....•.•...•.••..•..••..•..... '" ••..........•• 1.0-1.35
+Effluent (production):
+Average total flow rate .•••••.••..•...... gal/min .. 25
+Average flow rate per well ••.•.......•• gal/min .. 25
+pH .......•.••••••..•..•..••..••.......•••••..... 1.6-1.8
+Average uranium content ..•..•.......•...•.. ppm.. 50-80
+Type of oxidizer ..•.•••••••....•.......••..•...•...• Hydrogen peroxide
+Average concentration .•.••.... ·.·· •..••.. g/liter •• <1
+Uranium concentration operation:
+Type of system.••••...••.•...•.•...•..••..•.....•... Liquid ion exchange
+Rated capacity ••..•.....••..•.•...•........ ge.l/min .. 50
+Fina 1 produc t .•.•...•.•.••.....••..•.......••.•.••.. Yellowcake slurry
+Average uranium production•.•••......•......•• lb/day •. 7
+Type of waste disposal ••••••..•.............•.....•.•• Evaporation pond
+Average labor requirements onsite:
+Supervisory ..•..•..•..........••...••.•••.•• number •• 1 per shift
+Genera 1 labor •••••••.•.•.•..•..••.••.........• do •... 2 per shift
+Misce lla neous ..••.••..••.....••.•••.••....•...•••••••• 1 chemist, 1 project manager
+NA--Not available.
+
+Rocky Mountain Energy Joint Venture, 2d Test Site, North of Casper, Wyo.
+Type of operation •••••.•....•••.•.••..•.•••••.••••••.••.
+Source material:
+Host rock •.••••••••••.•••..•••••.••.•••.•••.••• •••••••
+Penneability..••••..•..•••••••..•.••••••••••••••md .•
+Porosity ••••. ",' •••...•.•••.••....•••.•••••••• ,pci"
+Density ••••.•••.•..•.••••••••.•.••.• · .•••• tons/yd .•
+Ground water flow, direction.•.. ,- •.•.•••••••••..••.•
+Surface elevation, feet above sea level ••••••••..•••
+Geologic name ••. • ••••••.•• • •••••• · •• ·••··••••·•••··••·
+Geologic age ..•••••.••.••.•••.•..•••.••••••••.• ••·•• •.
+Ore characteristics:
+Uranium minerals ..•..••..••.•. · •.. • •.••••. ••·· ••...•..
+Average grade •••••.••••..••••••..•..••.•••.••.••. pct ••
+Average depth ••••••.•••••••••.•..••.•..•••.••.•••. ft ..
+Average thickness •••••••••••••.•.•..•.••••••.••... ft •.
+Well field characteristics:
+Total number of wells .•••••••••••.••••••••••...•• " .•.
+Injection..•..••.•••.•••••..•..••••••••••••...••.•••
+Recovery •••••.•••.•..••..•.....•••.•••..••..••••••••
+Monitor ••••••.•...••.••..••..•.••••.•••..•••••••.•••
+Type of well pattern•.••••••..•.••••••••••••.••.•...••
+Well spacing ••••...•••••••.•..•..••.•••.•..••..•.. ft .•
+Injection well casing diameter (ID) ••.••.•••..•.•• in •.
+Production well casing diameter (ID) •••••. · •..•... in .•
+Average depth of injection-recovery wells ••..•.... ft ••
+Type of casing .....•••••.....••..•••••.•••.•••••.•••••
+Type of screens.· ••.•••••....•••.. · •••.••.•.•.••••.•••
+Leaching statistics:
+Type of leach solution ...•..•..•••••..••..•.••..••••••
+Average concentration .•••.•..••.••.••..•... g/liter ••
+Influent (injection):
+Average total flow rate ••••••.••••.••..•.•• gal/min ••
+Average flow rate per well •••••.••.••.••. gal/min•.
+pH ••.••.• '• •••••....••.••••.••.••.•••••.•••.•..••.•
+Effluent (production):
+Average total flow rate· .•• · •..•• " .•.•••.• ga l/min ••
+Average flow rate per well •.•.••.••••...• gal/min ••
+pH .•••••••••••••••••••••••.••.••.•...•••••.•••••• ,
+Average uranium content .••••..••.•.••...•..•• ppm ••
+Type of oxidizer ...•.••.•..•••.•...••.....•.•••.••••..
+Average concentration••.•••.••..•.•..•••••• g/liter ••
+Uranium concentration operation:
+Type of 'system••••.••..••.••.••...•.....•••••••.••.••.
+Rated capacity ••..•.....•••••••...••..••••••• gal/min .•
+Final product
+'" ., ••
+Average uranium production••••••••.•••••••••.••. lb/day .•
+Type of waste disposal •••••••• " .•••••..•••..••..••...•••
+Average labor requirements onsite:
+Supervis ory •.•••.•••..••••••••••.•••••••.••... number •.
+General labor •••..••.••••••••..•.•••••••••••.••• do ••..
+Misce llaneous
+.
+NA--Not available.
+
+Pilot-scale, research a:nd
+development
+Sandstone
+500
+28
+1.56
+Northeast
+5,280
+Tea Pot sandstone
+Tertiary
+NA
+NA
+500
+25
+
+13
+6
+1
+6
+
+Seven-spot
+50
+5
+5
+500
+PVC
+PVC and stainless steel
+Dilute sulfuric acid
+5
+
+35-40
+5-10
+1.5
+37-42
+37-42
+1.7-2.0
+NA
+Hydrogen peroxide
+<0.5
+Liquid ion e>:change
+100
+
+Yellowcake
+NA
+
+Evaporation pond
+1
+
+2 per shift
+1 chemist, 1 pr.oject manager,
+1 secretar.j-clerk
+
+61
+Union Carbide Corp., Palangana Dome Site, Benavides, Tex.
+Type of operation .....•..... " " •....•••.••• , •.•..••...
+Source material:
+Host rock ......••.•.......•.•.........•...••••••.....
+Permeability .....•..••• , •.•'•......• , .•..•...••.md ..
+Porosity •..•..•...••••.••.. '" ....• , • '" ••...• pct •.
+Density ..............••••••..•...•.•••... tons/yd a ..
+Ground water flow, direction ••.•...•.. · ......•....•
+Surface elevation, feet above sea level ..•...... '"
+Geologic name •.••• · •••••...••.•..•••• • •• ·•· •.......•.
+Geologic age .•.••.••..•.•........••••.•••...........•
+Ore characteristics:
+Uranium minerals ••..••..•••.....•••...........••..•••
+Average grade .•.••.•..•..••...•...•.•..•..•••.•• pet ••
+Average depth ..•••.•.•...••.....••••...,...•.....• ft ••
+Average thiC',kness .•...•....•.•..•••••.•....•...•• ft .•
+Well field characteristics:
+Total number of wells .. , .....••.....•••.•••.•••.. , •••
+Injection•.....••.•.•...•...•...•...•...••••••..•..
+Recovery ......•..•..•...•.•••............•••••.••..
+Monitor •......•..••..•..••.••.....•......••••••••••
+Type of well pattern ..•.•••••••.......•.....•••••.•••
+Well spacing .......•....•••••....•....•.•..•..•.. ft ..
+Injection well casing diameter (ID) ••••••..• · ..•. in ..
+Production well casing diameter (ID) •••••..••.... in ..
+Average depth of injection-recovery wells .••..•.. ft ..
+Type of casing .••••.•••.••........•...•.....•••...•.•
+Type of screens ..••••••.•••.....•.•.. · •. ··· •..••.•••.
+Leaching statistics:
+Type. of leach solution ......•........ · .........•..•••
+Average conc~ntration......••.•••...•....• g/liter ••
+Influent (injection):
+Average total flow rate ..•.••••...••..•..• gal/min ..
+Average flow rate per well ••...•.....•.• gal/min ..
+pH ••.•.....•..•.....•.•••.•......••.••.•••.••...•
+Effluent (production):
+Average total flow rate .••.•.......••...•• gal/min ..
+Average flow rate per well •..•...•.••... gal/min .•
+pH
+.
+Average uranium content .•.••.....••.....••.. ppm .•
+Type of oxidizer •••.••.•......•.••.••......•..••.•..•
+Average concentration ..•....• , .••.' •..•.... g/liter .•
+Uranium concentration operation:
+Type of system•••.•••.•.•...•.•..•... , .....••......••
+Rated capacity .••.••....•..••••.•...•....... gal/min ••
+Fina I produc t •...••...•...•••••.....•......•....•••••
+Average uranium production•..•.•••••..•.....••• lb/day ••
+Type of waste dispvsa 1 .••.....•..••••••..••. " •••••..••
+Average labor requirements onsite:
+Supervis ory .•..•.•••••..•..•.•••.•.•••••••••• numbe r ••
+General labor •••••••••.••••..•...•...•••••.••.• do •...
+Miscellaneous ••••.•••..•.•••••.•...•...••••••.••.. '" .•
+NA--Not available.
+
+Commercial-scale
+Sandstone
+0-1,500
+10-30
+1.823
+Southwest
+"'420
+
+Goliad Formation
+Pliocene
+Uraninite
+NA
+310
+
+3-5
+163-188
+60
+
+75-100
+28
+Five-spot
+40
+5
+5
+260
+PVC, Sch. 40
+PVC, perforated
+
+Ammonium carbona te-bicarbona te
+10
+
+550
+NA
+NA
+
+>550
+0-20
+9.2
+NA
+
+Hydrogen peroxide
+NA
+
+Liquid ion exchange
+NA
+
+Uranium press cake
+NA
+
+Evaporation ponds
+
+15
+70
+Deep disposal well, 04/01/78
+
+62
+
+U.S. Steel Corp., Burns Lease, George West, Tex.
+Type of operation•••••...•.••...•..•• ·•·•••·•• .. ••·•••·
+Source material:
+Host rock ••.••..•...•.••.•• ··•·•••··•··••·••·•••·•··
+Permeability •.••..•.•••••••••..•.••.••.••• , •••md ••
+Porosity. '" ••..•.•••.•••.•••••.. , •..••.•.••• pet ••
+Density ••••.•.•..•..•...•••..•.••.•...•• tolls/yd3 ••
+Ground water flow, direction .•••••••• ••••••·•.··•·
+Surface elevation, feet above sea level .•.•..• , .••
+Geologic name·· ••.•• ••••••··•···•···•••••••••·•··•·•
+Geologic age •..••.•••••••.. · •...•••••••••••••••. • •. ·
+Ore characteristics:
+Uranium minerals ••••••.•••••••••••••••••..•..•••••••
+Averall'.e grade
+pct ..
+;\verage depth •••••••••••••••.••••••••••••.•.••.• ft •.
+Average thickness ••.••.•.•.•••.•••••.••••.•••.•• ft ••
+Well field characteristics:
+Total number of wells •••••••••.•..•.••..•••••.••..••
+Injection .•.••.•..•..•••••••..••..•.••••••..••.••.
+Recovery •••.••.•••..•••••••••..•...••.•••..••.•••.
+Monitor
+
+"
+
+.
+
+Cummercial-scale
+Sandstone
+20,000
+30
+1.5
+Northeast
+300
+Oakville
+Miocene
+Coffinite(?)
+0.15
+575
+30
+255
+120
+62
+
+73
+Type of well pattern
+. Five-spot
+We 11 spacing •..••••••••..•••..•.•••••••••...•.•• ft •. 100
+Injection well casing diameter (ID) •.. , .••.•••.. in •• 4
+Production well casing diameter (ID) •...•••••.•• in•• 6
+Average depth of injection-recovery wells •.••••• ft •• 575
+Type of casing •••••.....•..••••••••••.. , .•••.••••••• PVC
+Type of screens ••••••..••..•••.••••••••• , •••.•.•.••. PVC
+Leacliing statistics:
+Type of leach solution••••••.••.•...•.•••.•••..•..•. Ammonium carbonate-bicarbonate
+Average concentration••••.•••.•..•.•••••• g/liter •• NA
+Influent (injection):
+Average total flow rate ..•••••••••••.•..• gal/min •• 4,000
+Average flow rate per wel1 ••••••..•..•. gal/min •• 45
+pH ......•.•••••.•.••.....••.••••.••.•••.•.•••••• NA
+Effluent (production):
+Average total flow rate .•••.••••••..••••• gal/min •• 4,0.40
+Average flow rate per well •••••..•••••• gal/min.: 70
+pH.•••••••.•••••.•..•••••••.••...•.••••••••••.•• NA
+Average uranium content •••••..•..•.•••••.•• ppm •• 30
+Type of oxidizer •.•••••••.•.••••.••.•••••••.•••••.•• Oxygen
+Average concentration ••••.••.••.••••••.•. g/1iter •• NA
+Uranium concentration operation:
+Type of system•••••••••••.••.••.•••••••••••.••.••••• Liquid ion exchange, Mg,
+o precipitation
+Rated capacity •••.••••••••••.•.••.••....•.••• lb/yr •• 400,000
+Final product ••••••••.••••••••••••••..•.•••.•••••.•• Yellowcake
+Average uranium production••••••••••.•.•••.••• lb/day •• 1,100
+Type of waste disposal ••••••••••.••••••••••••••..••.•• Injection
+Average labor requirements onsite:
+Supervisory .••••••••••••••••• , ••••••••••••.• number •• 6
+General labor ••.••••••••••••.••...••••••.••••• do .••• 60
+M:.scellaneous ••• '" '" •••••••••. " •.•••••...••••. " ••• Figures above include expans,ion
+to' go on-stream April L978
+NA--Not available.
+
+63
+
+U.S. Steel Corp., Clay West Operation (including Boots lease), George West, Tex.
+Type of operation .•••••••••••...•••.•.•..••.•..•. ··· Commercial-scale
+Source material:
+Host rock •..•.. ; ..•.•••••...•••.•••••••• ·•••·•.·•• Sandstone
+Permeability •.•..••••••.•..••.•••.••••••••.. md •. 2,000
+Porosity ..•.......• , ••..••..•••.•••••••••.. pct .• 30
+Density ••.•........•.••..•. " ...•..•.. tons/yd3 •• 1.562
+Ground wate~ flow, direction •...•.••..••..•....• Northeast
+Surface elevation, feet above sea leveL .•..•... 300
+Geologic name .•.. ·• •• • ••• · •• · ••• ··•·•••··•··••···• Oakville
+Geologic age ......••...•...•..•..•••.••..•...••... Miocene
+Ore characteristics:
+Uranium minerals •..••......•.•.••.•••••••.•••••.•• Coffinite(?)
+Average grade ••••••.•...•....•....•••.••....• pct •• 0.2
+Average depth .•.•.••.••..•...•.....•••..•.•••. ft •• 350
+Average thickness •.••.••.••.••.•.• · •.••.••...• ft •• 10
+Well field characteristics:
+Total number of wells ...•...••••••••••••..•...• , •• 275 per pattern (four patterns)
+Injection ••.••.•.....•••.•••••••••.•.•••.•.••.•• 125
+Recovery .••••.....•..•...•••••••.••.••..•..••.•• 75
+MOl:itor ••••••••••.••••...••.••.••.••..•...•••••• 75
+Type of well pattern ••.•••.••.••..•..••...•.•••••• Five-spot
+We 11 spacing .••.••..•••.•••.•••••••..•....•.•• ft •. 70
+Injection well casing diametel: (ID) •..••..•.•• in •. 4
+Production well casing diameter (ID) •••.•.••.. in.• 6
+Average depth of injection-recovery wells ..••• ft .. 350
+Type of casing ..•.••..••.•..••.....••••••••••••... PVC
+Type of screens •••.••.••.••.......•.••..•.•••.•.•• PVC
+Leaching statistics:
+Type of leach solution •••••......•..•.•••.•••.•..• Ammonium carbonate-bicarbonate
+Average concentration ••••••••.•....••.. g/liter .. NA
+Influent (injection):
+Average total flow rate •.•.• , ..••.••.•• gal/min .• 2,500 per pattern (four patterns)
+Average flow rate per well ..•...••••• gal/min .• 33
+pH ••••••••••••••••••••••••••••••••••••••••••••
+
+Effluent (production):
+Average total flow rate .•••••.•••••••.• gal/min ••
+Average flow rate per well •••••••••.. gal/min.•
+pH •••..•..•.••••.••.•••••••••••••.••.••..•• '"
+Average uranium content .•.•••••••••..•... ppm ••
+Type of oxidizer ••••..•.•..•••••••••••••••••••••••
+Average concentration .•..•.••..•..•..•• g/liter ••
+Uranium concentration operation:
+Type of system••.•••.••.•••••••••••••••••.•..•••••
+Rated capacity •••..•• , ••.••.••••••••.••• , •• lb/yr ••
+Final product ••••..•.•.•••••.•..••.•....•••••.••..
+Average uranium production •..•••.•...•.•..•• lb/day .•
+Type of was te disposal .•••••••.••.••.•..•..••.•.....
+Average labor requirements onsite:
+Supe rvis ory
+'.' ..•..•...•• numbe r .•
+General labor .........•••••..••.•.•••••••••• do ....
+Miscellaneous .•..•..•..• '" ..•.••.•...•••••.•••.•...•
+NA--Not available.
+
+NA
+
+2,275
+50
+NA
+
+20
+Oxygen
+NA
+
+Liquid ion exchange, ammonia
+precipitation
+1,000,000
+Yellowcake
+2,740
+Injection well
+20
+100
+
+Includes expansion to go
+on-stream February 1978
+
+Wyoming Mineral Corp., Irigaray Site, Johnson County, Wyo.
+Type of operation •••••.•••..•..••.••••.•••..•••..••• ", Resear,:h and development to
+eommer~ial~scale
+
+Source material:
+Rost rock: ....•.•••••••...•.••••••.•..•.•••••••••••.
+Permeability ••.•.••••••••••••.•....• " •••••••• md ••
+
+Arkosic sandstone
+200-400 horizontal
+lO~lOO vertical
+30
+
+Porosity•••••.•.•.•.•.••••••.•..•.•.•••••...• pet ••
+Density .•.•. '" ...........•.• " ..•...... tons/yd3 •• 1.562
+Ground, water flow, direction ....•••••••..•..•••.•. ::::Northwest
+Surface elevation, feet above sea level., .•..••••• 4,500
+Geologic name ..•.•.•••••..•.......••.•••••..•...•.•. Wasatch Formation
+Geo logic age .•...•..••••..•...•...••.••.•.••••••.••. Tertiary
+Ore characteristics:
+Uranium minerals •.•.......•••.• " .••...•....•..••••• Uraninite, coffinite
+Average grade •••••..••.•...•••••••..•..•...•••• pct •• NA
+Average depth •••••..•..•....•.•••.•••.....••••.. ft .• 25 ():'350
+Average thickness ......•...•.••....••••. " ..••• , ft .. 5-15
+Well field characteristics:
+Total number of wells .••.••... '" •......••••.•..•... NA
+Injection ..........•••••••..•.....••.•..•.... pct .. 50
+Recovery .•.........•.•.•.•.•....•.•.•.......• pet •. 40
+Monitor ..•. " ...••..•••.•..••••..•••....•.... pet •• 10
+Type of well pattern ..•.•.•.....••••••.•. " ...•..••• Modified five-spot
+Well spacing ...•••••••.•.•.......•....•..... " " •••• 25 ft from injection to
+production
+Injeel:ion well casing diameter (ID) .•..•..••••.• in.. /t-6
+Produ.:tion well casing diameter '(ID) ........•••• in •. 4-6
+Average depth of injection-recovery wells •...•.• ft .• 250-350
+Type of casing .••••••.•..••••.....•.••..••••.••. '••.. PVC
+Type of screens, •...••..••••••.•. ; ..••••.•••.•...••. PVC, perforated, open
+Leaching statistics:
+Type of leach solution.••.•••..•..•.. '. •••.•••...••.. Ammonium carbonate-bicarbonate
+Average concentration.•••••••••.•.•••••.. g/liter .. 0.5-2.0
+Influent (injection):
+Average total flow rate ••.•...•••••...•.. gal/min •. NA
+Average flow rate per well •..••••.•.... gal/min •• 5-10
+pH•...•.•.•••••••...•......••••••••..•..••.•..•• 7.8-8.2
+Effluent (production):
+Average total flow rate ..•....•...•.•..•• gal/min •• NA
+Average flow rate per well •.......••..• gal/min .• 5-10
+pH••.••..•...••...••••••••.•.•.......•••.••.•.•• 8.0
+Average uranium content •••.•...•.•.•.•.•••• ppm .• Nil.
+Type of oxidizer ..•.•.•.••••.••••••..•..•.•.•.•••• ;. Hydrogen peroxide
+Average concentration ..•. '.••..•.•••.••.•. g/liter •• 0.5-2.0
+Uranium concentration operation:
+Type of system.•..•••••••••.•.......•••.•.....•..•.• Liquid ion exchange
+Rated capacity•.••••••.••...••...•.......•• gal/min.• Nil.
+Final product ...•.•••••.••...•..••.•..•..•.•.•.•.• '•• Yellowcake
+Average uranium production .•..••.•...•.•.•.... lb/day .• NA
+Type of waste disposaL ......•.•••••..•...•.•...•••••• Solar evaporation pond
+Average labor requirements onsite:
+Supervisory•...•.••.•.....•..•.•......•....• number .• 25
+General labor .........•...•.......•.•••••••••• do .... 35
+Miscellaneous ........•.•••.•.••..•..•.•.•.••.••.......
+NA~-Not available.
+
+65
+Wyoming Mineral Corp., Lamprecht Site, Ray Point, Tex.
+Type of operation.••.••.•••••••••.•••.•..•• ••••·••·••·••··•••
+Source 1 .ateria1:
+Host rock., ••••.•..•.•.••••••••.••.•.•••••••••.•••.•.••••.•
+Permeability ••••••••••••••••..•.•.••...••••••.••••••• rod ••
+Porosity •••.•••••••••••••••.••.•••.•••••••..••.••••• pct ••
+Density ••••••.•••••••.•••••..••.•••••••••••.•.• tons/yd3 ••
+Ground water flow, direction ••••..•..•• ·•• •• ••.••·· •• ••••
+Surface elevation, feet above sea level •••..••.•.••..•••••
+Geologic name.·· •• ••••••·• •• •·•·•••·•••••·•••·•••••••••••••
+Geologic age..•.••• : •••••••••.•••••.•••••••••.••••••.•.•••••
+Ore characteristics:
+Uranium minerals ••••••••••••••••.•••••••••..••••.••••••••••
+Average grade •.•••••••••••.••••••.•••••• · •• ·••· •• • •• • .pct ••
+Average depth .••.••••••••••••.•..••.•••.••. · .. · •• · .•••• ft."
+Average thickness •••••••••••••.••.••••••••.• · ••. •• •• • •. ft .•
+Well field characteristics:
+Total number of wells. '" •..•..•••• " •••••••••••.• , •.••.•••.
+Injection •••••• , •.•••• " •••••••••••••••••••.••.••• , .pct ••
+Recovery •••••••••••.• , .• , .••.•••••••••.••••••••••••• pct •.
+Monitor •••••••••••••.••• , •..•.••.•• " •••.• ; ••••••••• pct ••
+Type of well pattern•••••••.••..••.••.•••.•••••••••••••••..
+We 11 spacing ••.•••••.••••••••••••••.•.••.•••••••.••••••••••
+Injection well casing diameter (ID) •••.•••••..•..••.•.. in •.
+Production well casing diameter (ID) •.••.••.••.•.•••••• in ••
+Average depth of injection-recovery wells .•••••.••....• ft ••
+Type of casing ••••••••••••••••••••••.•••.••••••.•••.•••.•• ".
+Type of screens •••••.••••••••••.•••.••••••••••••••••• · .••• •
+Leaching statistics:
+Type of leach solution•••••••.••.••. '" •••••..•••••••••••• ,
+Average concentration •••••••••••••••••••••.••..• g/liter ••
+Influent (injection):
+Average total flow rate ••••••••••••••••.•••.•••• gal/min ••
+Average flow rate per well •.••••••••••.•..••.• gal/min ••
+pH ••.•••••••••••••••••.••.••••••••••.••
+Effluent (production):
+Average total flow rate •.••••••••••••.•••.•••••• gal/min .•
+Average flow rate per well •••••••••.•••••••••• gal/min ••
+i •••••••••••••••
+
+pH.'..•.••••
+
+'to • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •
+
+Average uranium content ••••••••.•••.•.••••••••••.. ppm ••
+Type of oxidizer ••.•..••.••••••••••.••.••.••••••.••••••••••
+Average concentration•••••••••••••••.••.•••••..• g/liter ••
+Uranium concentration operation:
+Type of system •.••••••••.••••.••.•••••••••••••••.•..••••••.
+Rated capacity ••••••••••••.•••••••••..•••••••••••. gal/min ••
+Final product ••.••••••••••••••••.••.•••.••••••••.••••..•••••
+Average uranium production ••••••.••••••..•••••.•••••• lb/day ••
+TypE: of waste disposal ••••••••••••••..••.••.••..•••••••••••••
+Average labor requirements onsite:
+Supervisory•••••••.•••.••.••.••••••••••••.•..•••••• number ••
+General labor •••••••.•••.••..•••••••••••••••••••••••• do ••••
+Miscellap.eous ••••••••.•••..••.•••.•••••••••••••..•••••.•••.••
+NA--Not available.
+
+Commercial-scale
+Sandstone
+1,000-3,000
+30
+1.5
+Northeast
+1,000
+Oakville sandstone
+Miocene
+Uraninite, coffinite
+NA
+.
+230-275
+10
+
+NA
+45
+45
+10
+Variable
+Variable (35-75 ft)
+4-6
+4-6
+230-275
+PVC
+PVC and perforations
+Ammonium carbonate
+0.5-2.0
+NA
+
+5-50
+6-8
+NA
+5-50
+6-8
+NA
+
+Hydrogen peroxide
+0.5-2.0
+Liquid ion exchange
+NA
+
+Yellowcake
+NA
+
+Solar evaporation ponds,
+disposal wells
+25-
+
+30
+
+66
+Wyoming Mineral Corp., Bruni Site, Bruni, Tex.
+Type of operation •••••••••••••. • •.••••••.•••. ·••·· •••••
+Source ma te ria 1 :
+Host rock •••••••••••••••••••• · .••..•••. ·•• .••• ••••••·
+Permeability .••• ".•.••••••••••.•.•..••..••..••••md ••
+Porosity ••••.•..••.••••.••••••.•••.••.••• · .••• pct ••
+Density •••••••..••••••.•••••••••••••••••.• tons/yd3 ••
+Ground water flow, direction .••.••••••••••••..••..•
+Surface elevation, feet above sea level •••.•...•...
+Geologic name •.••• · •••••• •··••·•••• •••• •• ••• · •• · .•••.
+Geologic age ..•••••.•••••••.. • •.•.••••..••••..•••••••
+Ore characteristics:
+Uranium minerals ••..•••••••.• " ••••••..••••.•.•••••••
+Average grade ••••..••.•..••.•••.•••••.•••••••••• pct ..
+Average depth .•••••••••.•••••.•••.•.••••.•.•.•••• ft ..
+A.verage thickness •••.••.••.••.•...•••••.••.•••... ft •.
+Well field characteristics:
+Total number of wells •••••••••..•..•.•••••••••.••.•••
+Injection .••••.••••••••••••••.••..••.••••••••• pct .•
+Recovery ••••••••••••••.••..••.••.••••••.••...• pet ••
+Monitor •.••••••••.••••.•..•.••••.••.•..••.•.•• pct ••
+Type of well pattern •••••••••.•••••••••••...•.•••••••
+Well spacing •••••••••••..•..•••..••••••••.••••..•••.•
+Injection well casing diameter (ID) ..•••••••••..• in •.
+Production well casing diameter (ID) ••.••••••••.. in ••
+Average depth of injection-recovery wells •.••.••• ft •.
+Type of casing ••..••••.••..••••••••..••.•••.....•••••
+Type of screens •••••• •• ..•••.•. • ••••••••••• •.· ••.••••
+Leaching statistics:
+Type of leach solution••.•••.•..••••••.••.•••..•••••.
+Average concentration••..••••..•.••••••.•• g/liter •.
+Influent (injection):
+Average total flow rate ••••••••.••••••.••• gal/min •.
+Average flow rate per well •••..•••..•.•• gal/min .•
+pH •••••••••••••.•••••.••••••.•••.••••..••....••••
+Effluent (production):
+Average total flow rate ••••••••••••••••••• gal/min ••
+Average flow rate per well •••••.••••.••• gal/min ••
+pH•••••.••.••.••.••.••••••.•••.•••.•••••.•••••.••
+Average uranium content ••••••••••••••••••.•• ppm••
+Type of oxidizer •••.••.••••••••••••.••..••••.••••••••
+Average concentration .••••••••••••••..•..• g/liter ••
+Uranium concentration operation:
+'!'ype of system •..••.•••••••••••••••••••••••.••..•.•••
+Ra ted capacity ••••..•••••••.....•••.•••••••• gal/min ••
+Final product ••..•.••••••••.•••..••••••••••.•••..•••.
+Average uranium production •••••••••••.•••..••.. lb/day ••
+Type of waste disposal •••••••••••••••.•••.....•.•••••••
+Average labor requirements onsite:
+Supervis ory. : •••••.•...••.••.•••.•••••••••..• number ••
+General labor •.•••••••••.••• • ••..•.••••••.•••.• do •.•.
+Miscellaneous ••..••..••••••••• • ••.•••••••••••••••.•.. "
+NA--Not available,
+
+Commercial-scale
+Sandstone
+200-500
+30
+
+NA
+Northeast
+800
+Catahoula sandstone
+Miocene
+Uraninite, coffinite
+NA
+""120-160
+=10
+NA
+
+45
+:t,5
+
+10
+Five-spot modified
+25-30 ft from injection to
+production
+
+4-6
+4-6
+120-160
+PVC
+PVC, open, perforated
+Ammonium carbonate-bicarbonate
+0.5-2.0
+NA
+
+2-10
+7.5-8.8
+NA
+
+2-10
+7.5-8.8
+NA
+
+Hydrogen peroxide
+0.5-2.0
+Liquid ion exchange
+NA
+
+Yellowcake
+NA
+Solar evaporation pond
+25
+30
+
+67
+
+APPENDIX C. --GLOSSARY OF CoMMON TERMS ASSOCIATED WITH URANIUM
+IN SITU LEACH MINING
+Barrier Well.--Term has been used synonomously with monitor well.
+Deep Disposal Weil.--Well used to inject liquid wastes produced by uranium in situ mining into a deep aquifer.
+Deep Injection Well.--Term has been used synonomously with deep disposal
+welL
+Deep Monitor Well.--Function is the same as a.monitor well. but located
+in a lower stratigraphic horizon below the ore body and used to detect downward migration of lixiviant within or around the periphery of the well field.
+Excursion.--The movement of lixiviant away from the well field either
+laterally or vertically and shown to have been detected in the monito~ wells.
+The term usually denotes that corrective action must be taken to bring the
+lixiviant back to the well field.
+Guard Well.--Term has been used synonomously with monitor well; however,
+the term has also been used synonomously with trend well ..
+Huff and Puff Method.--Term used to describe a leaching method whereby a
+volume of·lea,ch solution is injected (injection well) into the ore body,
+allowed to leach the surrounding ore, and the pregnant solution pumped out of
+the ore body through the original injection welL
+Injection Well.--The term given to a well used to inject a leach solution
+and oxidizer, by gravity flmv, or under pressure, into the ore zone.
+Input Well.--Term has been used synonomously with injection well.
+\
+Leach Solution.--Term has been used synonomously with lixiviant.
+Lixiviant.--The teL~ given to the leach solution which is ready to be
+injected into an ore body.
+Migration.--The movement of lixiviant away from the well field either
+laterally or vertically. Measurement is usually accomplished by the increase
+or change in se lected parameters above previous ly established control limits·,
+as evidenced in the monitor wells or.trend wells.
+Mine Field.--Term has been used synonomously with well field.
+Monitor Well.--Surveillance wells usually located in the same ore-bearing
+zone as the well field, and used for indicating containment or migration of
+lixiviant around the periphery of the well field.
+Observation Well.--Term has been used synonomously with monitor well.
+
+68
+Output Well.--Term has been used synonomously with production well.
+(
+
+Production Field.--Well or mine field(s) which are actively being used to
+supply uranium-bearing solution to the processing plant.
+Productiott Well.--The term given to a well used to recover the uraniumbearing leach solution, accomplished by pumping the solution from the ore zone
+to the surface for processing.
+Push-Pull Method.--Term used synonomously with huff and puff method.
+Ray Well.--Monitor welles) in a line parallel with the direction of
+ground water flow and in line with a trend well, located within the same
+aquifer as the ore ZOne.
+Recovery Well.--Term has been used synonomously with production well.
+Shallow Monitor Well.--Function is the same as a monitor well but located
+in a higher stratigraphic horizon, above the ore body and used to detect
+upward migration of lixiviant within or around the periphery of the well field.
+Trend Well.--Surveillance welles) located between the well field and the
+monitor welles) to serve for operational purposes, as an early warning system
+for a potential lixiviant excursion. These wells are usually located in the
+same ore-bearing zone as the well field and used ~or indicating migration
+control and lixiviant detection.
+Well Completion.--Term used to describe the steps taken for drilling,
+casing, cementing, and developing a well so that the well will function as it
+was intended. Often well development is an integral part of the well completion program.
+Well Development.--Term used to denote those steps taken in completing an
+existing well which will make the well operational. These steps may include
+surging, jetting, backwashing, gravel packing, etc.
+Well Field.--Termused to designate a group of injection-recovery wells
+which when operational supply the solution feed to the processing plant.
+Well Field Pattern.--Term used to denote the basic injection-recovery
+well configuration used in the well field. Terms commonly used are five-spot
+or seven-spot patterns.
+Well Spacing.--Term used to describe the distance between an injection
+well and a recovery well. However, the term has been used to denote the
+distance between injection wells when describing a five-spot pattern.
+
+* u.s.
+
+GOVERNMENT PRINTING OFFICE: 1918 0-286-280
+
+

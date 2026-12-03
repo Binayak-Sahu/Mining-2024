@@ -297,12 +297,170 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "withdraw all persons from such place",
         "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "afford separate means of ingress and egress to the persons employed therein",
+        "location": "Reg. 71(1)(a), Gazette p. 198"
+      },
+      {
+        "excerpt": "which do not have their surface openings in the same building",
+        "location": "Reg. 71(1)(b)–(c), Gazette p. 198"
+      },
+      {
+        "excerpt": "connected with the other by means of a walkable passage",
+        "location": "Reg. 71(6), Gazette p. 199"
+      },
+      {
+        "excerpt": "only such persons as are necessary to clear the obstruction",
+        "location": "Reg. 71(7), Gazette p. 199"
+      },
+      {
+        "excerpt": "the driving of roadways for the development of a seam before a second outlet",
+        "location": "Reg. 71(8) proviso, Gazette p. 199"
+      },
+      {
+        "excerpt": "Every part of a mine shall, where practicable, be provided with at least two",
+        "location": "Reg. 74, Gazette p. 200"
+      },
+      {
+        "excerpt": "during the period between such formation and extraction",
+        "location": "Reg. 111(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "no gallery in a seam or section shall exceed three meters in height",
+        "location": "Reg. 111(2), Gazette p. 219"
+      },
+      {
+        "excerpt": "pillars formed in any seam or section shall normally be rectangular in shape",
+        "location": "Reg. 111(3), Gazette p. 219"
+      },
+      {
+        "excerpt": "corresponding to the depth of the seam or section from the surface",
+        "location": "Reg. 111(4), Gazette pp. 219–220"
+      },
+      {
+        "excerpt": "exempt a mine or part thereof to form pillars in variance",
+        "location": "Reg. 111(5), Gazette p. 220"
+      },
+      {
+        "excerpt": "render that crushing of pillars or the premature collapse",
+        "location": "Reg. 111(7), Gazette p. 220"
+      },
+      {
+        "excerpt": "necessary for haulage, ventilation, drainage or any other purpose",
+        "location": "Reg. 114(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "such protective works as he may specify therein",
+        "location": "Reg. 114(2)–(3), Gazette p. 221"
+      },
+      {
+        "excerpt": "prohibit the extraction of coal in the part or parts of the mine",
+        "location": "Reg. 116, Gazette p. 221"
+      },
+      {
+        "excerpt": "of any public road or building",
+        "location": "Reg. 119(1), Gazette p. 222"
+      },
+      {
+        "excerpt": "in the case of a railway, to the railway administration concerned",
+        "location": "Reg. 119(3), Gazette p. 223"
+      },
+      {
+        "excerpt": "shall not be endangered until it has been dismantled, diverted or vacated",
+        "location": "Reg. 119(4), Gazette p. 223"
+      },
+      {
+        "excerpt": "shall have fixed boundaries of the mine",
+        "location": "Reg. 121(1), Gazette p. 223"
+      },
+      {
+        "excerpt": "until such time as a binding agreement has been reached",
+        "location": "Reg. 121(2), Gazette p. 223"
+      },
+      {
+        "excerpt": "frame and enforce a code of transport rules",
+        "location": "Reg. 109(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "in languages comprehensible by the workers",
+        "location": "Reg. 109(2)–(3), Gazette p. 219"
+      },
+      {
+        "excerpt": "before introducing any machinery or new operation connected with his mine",
+        "location": "Reg. 110(1), (3), Gazette p. 219"
       }
     ],
     "dgms-circulars": [
       {
         "excerpt": "over the depillared panels and old workings for formation of cracks",
         "location": "DGMS (Tech) circular 22-05-2024, item 9, compilation p. 28"
+      }
+    ],
+    "usbm-ic8792": [
+      {
+        "excerpt": "seam dip, seam thickness, coal properties, percent of coal",
+        "location": "General guidelines, p. 6"
+      },
+      {
+        "excerpt": "developed for flat to slightly inclined",
+        "location": "General guidelines, p. 7"
+      }
+    ],
+    "usbm-ic9282": [
+      {
+        "excerpt": "Shuttle cars in the haulage system make the flow of coal",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "cycle time is lost because of this conventional haulage",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "up to two times that achieved with the intermittent shuttle car",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "Capacity-steady state and surge flow.",
+        "location": "Continuous haulage system characteristics, p. 3"
+      },
+      {
+        "excerpt": "is a criterion that differentiates a continuous system from the noncontinuous one",
+        "location": "Selection criteria, p. 3"
+      },
+      {
+        "excerpt": "light enough to prevent excessive pressure-related problems on the mine floor-roof",
+        "location": "Selection criteria, p. 3"
+      },
+      {
+        "excerpt": "A clean system is safe and productive.",
+        "location": "Characteristics, p. 3"
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "second only to roof in causing death",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "relatively low coefficient of traction",
+        "location": "Track haulage"
+      },
+      {
+        "excerpt": "single track with passing tracks remains the usual system",
+        "location": "Track haulage"
+      },
+      {
+        "excerpt": "Runaway vehicles caused 19 percent of the death toll",
+        "location": "Track haulage, accident experience"
+      },
+      {
+        "excerpt": "unrestricted, uniform overhead clearance, unobstructed side clearance, shelter holes",
+        "location": "Haulage roads"
+      },
+      {
+        "excerpt": "Obstructed side clearance (24), abrupt change of overhead",
+        "location": "Table 1, environment"
       }
     ]
   },
@@ -737,6 +895,348 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "acquire land and we have to provide fencing",
         "location": "Lecture 56"
+      }
+    ]
+  },
+  "u6-l5": {
+    "usbm-ic8792": [
+      {
+        "excerpt": "methods that often recover less than 30 percent of the coal",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "The coal not recovered is lost forever.",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "multislice longwalling, longwall caving, and high-face longwalling",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "removed in slices parallel to the seam beginning at the top",
+        "location": "Description of methods, p. 1"
+      },
+      {
+        "excerpt": "lower longwall face lags behind the upper face at a fixed distance",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "may occur in the upper face if this lag distance is too small",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "The roof may be natural or artificial",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "prevent gob from flushing into the working areas in the lower slice",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "in a destressed area away from remnant pillar stresses of the upper slice",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "The coal above the longwall supports caves at the gob end of these supports",
+        "location": "Longwall caving, p. 4"
+      },
+      {
+        "excerpt": "draw too much gob with the coal",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Coal drawing is a dusty operation if remedial measures are not taken.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "large slabs and lumps of coal break loose along the longwall face",
+        "location": "High-face longwall mining, p. 6"
+      },
+      {
+        "excerpt": "thin layers of top coal often do not cave well",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "excessive dilution of the caved coal by waste rock can occur",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "Unacceptable safety hazards are introduced where the coal must be forced to cave",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "Coal recovery in a panel is greatest for high-face longwall mining",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "bleeds out of the coal and into the gob above",
+        "location": "General guidelines, p. 8"
+      },
+      {
+        "excerpt": "the spontaneous combustion hazard of coal is greatest in thick coalbeds",
+        "location": "Spontaneous combustion, p. 21"
+      },
+      {
+        "excerpt": "broken and crushed coal in gob areas and pillars",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "ventilated gob areas that contain coal prone to spontaneous combustion are extremely hazardous",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "caved coal lost in the gob and coal left in the roof over entries",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "locating the lower entries away from the chain pillars in the upper panel",
+        "location": "General guidelines, p. 7"
+      },
+      {
+        "excerpt": "potential for increasing underground recovery and productivity",
+        "location": "Abstract"
+      }
+    ],
+    "niosh-ic9495-mark": [
+      {
+        "excerpt": "the new developments may be subjected to excessive load transfer",
+        "location": "Introduction, p. 55"
+      },
+      {
+        "excerpt": "the ground may have been damaged by subsidence",
+        "location": "Introduction, p. 55"
+      },
+      {
+        "excerpt": "it may be possible to develop pillars, but not recover them",
+        "location": "Introduction, p. 55"
+      },
+      {
+        "excerpt": "is considered the traditional approach to multiseam mining",
+        "location": "p. 56 (citing Haycocks and Zhou)"
+      },
+      {
+        "excerpt": "Multiple-seam interactions are highly localized",
+        "location": "Conclusions, p. 59"
+      },
+      {
+        "excerpt": "mining beneath gob areas, where the ground has been largely destressed",
+        "location": "Conclusions, p. 59"
+      },
+      {
+        "excerpt": "they normally carry two stress abutments (one from each gob)",
+        "location": "Case 2, p. 57"
+      },
+      {
+        "excerpt": "too wide to have yielded, but too narrow to effectively distribute the load",
+        "location": "Conclusions, p. 60"
+      },
+      {
+        "excerpt": "control techniques including longer … pillars, narrower entries, and additional roof support",
+        "location": "Conclusions, pp. 59–60"
+      },
+      {
+        "excerpt": "may be no protection from the damage caused when an open entry is subsided",
+        "location": "Conclusions, p. 60"
+      },
+      {
+        "excerpt": "but whether the subsidence is complete",
+        "location": "Conclusions, p. 60"
+      },
+      {
+        "excerpt": "Numerous large roof falls resulted",
+        "location": "Case 4, p. 59"
+      },
+      {
+        "excerpt": "the entries removed the compressive confining pressure",
+        "location": "Case 4, p. 59"
+      },
+      {
+        "excerpt": "4 years may not have been enough",
+        "location": "Conclusions, p. 60"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "No work in a higher seam or section shall be done over",
+        "location": "Reg. 118(1), Gazette p. 222"
+      },
+      {
+        "excerpt": "No working shall be made in more than one section in any seam",
+        "location": "Reg. 118(2), Gazette p. 222"
+      },
+      {
+        "excerpt": "the thickness of the parting between the seams or sections",
+        "location": "Reg. 118(3), Gazette p. 222"
+      },
+      {
+        "excerpt": "vertically above or below the pillars in the other seam or section",
+        "location": "Reg. 118(4), Gazette p. 222"
+      },
+      {
+        "excerpt": "permit or require a smaller or greater thickness of parting",
+        "location": "Reg. 118(5), Gazette p. 222"
+      },
+      {
+        "excerpt": "barrier kept at the boundary shall, as far as practicable, be vertically coincident",
+        "location": "Reg. 121(2) proviso, Gazette p. 223"
+      },
+      {
+        "excerpt": "No development or extraction of coal by a system other than bord and pillar",
+        "location": "Reg. 113(1), Gazette p. 221"
+      }
+    ],
+    "niosh-ic9486-ch10": [
+      {
+        "excerpt": "enters the coal seam from a surface mine pit at the bottom of a highwall",
+        "location": "ch. 10, p. 135"
+      },
+      {
+        "excerpt": "injecting inert gas into each hole as it is mined",
+        "location": "ch. 10, p. 135"
+      }
+    ],
+    "zipf-hwm-2005": [
+      {
+        "excerpt": "numerous highwall failures have originated from web pillar failure",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "assuming that they have all failed",
+        "location": "Ground control analysis, p. 3"
+      }
+    ]
+  },
+  "u6-l6": {
+    "usbm-ic8462": [
+      {
+        "excerpt": "risk involved can be reduced by a thorough exploration program",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "bucket-ladder, rotary-cutter, or bucket-wheel excavator",
+        "location": "Mechanical continuous system"
+      },
+      {
+        "excerpt": "transport velocities that must be increased relative to specific gravity",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "the velocity required for capturing the gold can cause excessive abrasion",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "gold particles trapped in bedrock crevices are more difficult to recover",
+        "location": "Hydraulic system, disadvantages"
+      },
+      {
+        "excerpt": "good bedrock cleanup, often so vital in gold placers",
+        "location": "Hydraulic system, disadvantage 6"
+      },
+      {
+        "excerpt": "has been the traditional placer-mining tool",
+        "location": "Mechanical continuous system"
+      },
+      {
+        "excerpt": "more efficient in capturing values that lie on bedrock",
+        "location": "Bucket-line dredge"
+      },
+      {
+        "excerpt": "It is common practice to dig",
+        "location": "Character and contour of bedrock"
+      },
+      {
+        "excerpt": "recovery drops as bedrock becomes more irregular",
+        "location": "Character and contour of bedrock"
+      },
+      {
+        "excerpt": "prospect holes had been drilled on 100-foot centers",
+        "location": "Character and contour of bedrock"
+      },
+      {
+        "excerpt": "has been a standard placer sampling tool since that time",
+        "location": "Churn drill"
+      },
+      {
+        "excerpt": "make sure that the casing is not resting on a boulder",
+        "location": "Churn drill, caution 5"
+      },
+      {
+        "excerpt": "any sample from a hole not cased as it progresses",
+        "location": "Churn drill"
+      },
+      {
+        "excerpt": "mounting interest around the world in offshore mining",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "Dredging the buried reef deposits of dead oyster shells is a simple",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "water saturated or lies wholly under water",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "hole drilling is standard procedure by engineers experienced in northern",
+        "location": "Churn drill, frozen ground"
+      },
+      {
+        "excerpt": "on or in which the gold is often concentrated",
+        "location": "Evaluation factors"
+      },
+      {
+        "excerpt": "Stripping overburden from offshore tin",
+        "location": "Hydraulic system"
+      }
+    ],
+    "usbm-ic8777": [
+      {
+        "excerpt": "is preferentially leached (dissolved) from the surrounding host rock",
+        "location": "Definition, p. 2"
+      },
+      {
+        "excerpt": "the material has been mechanically transported to prepared areas for leaching",
+        "location": "Definition, p. 2"
+      },
+      {
+        "excerpt": "recovering the pregnant solution",
+        "location": "Process description"
+      },
+      {
+        "excerpt": "beneath the water table which have been located within confined aquifers",
+        "location": "Geology, p. 6"
+      },
+      {
+        "excerpt": "bounded above and below by impermeable mudstones or shales",
+        "location": "Geology, p. 6"
+      },
+      {
+        "excerpt": "from an oxidizing to a reducing environment",
+        "location": "Geology, p. 6"
+      },
+      {
+        "excerpt": "leach solution is confined to the aquifer within the ore zone",
+        "location": "Well construction, p. 13"
+      },
+      {
+        "excerpt": "The movement of lixiviant away from the well field either laterally or vertically",
+        "location": "Appendix C, glossary"
+      },
+      {
+        "excerpt": "used to detect upward migration of lixiviant",
+        "location": "Appendix C, glossary"
+      },
+      {
+        "excerpt": "as an early warning system for a potential lixiviant excursion",
+        "location": "Appendix C, glossary"
+      },
+      {
+        "excerpt": "restoring the quality of ground water after in situ uranium leaching",
+        "location": "Table 2, research projects"
+      },
+      {
+        "excerpt": "inject liquid wastes produced by uranium in situ mining into a deep aquifer",
+        "location": "Appendix C, glossary"
       }
     ]
   },

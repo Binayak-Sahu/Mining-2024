@@ -1,9 +1,13 @@
 import type { Unit } from "@/lib/types";
 import { draw, goaf, shield, stope } from "../sims/u6";
 import { U6L1_FLOW } from "../flows/u6-l1";
+import { U6L1_S7_FLOW } from "../flows/u6-l1-s7";
+import { U6L1_S8_FLOW } from "../flows/u6-l1-s8";
 import { U6L2_FLOW } from "../flows/u6-l2";
 import { U6L3_FLOW } from "../flows/u6-l3";
 import { U6L4_FLOW } from "../flows/u6-l4";
+import { U6L5_FLOW } from "../flows/u6-l5";
+import { U6L6_FLOW } from "../flows/u6-l6";
 
 export const U6: Unit = {
   id: "u6",
@@ -144,6 +148,83 @@ export const U6: Unit = {
           ],
           debrief: "Keep un-collapsed roof to a minimum and bring the goaf down regularly; a long hang-up under massive roof is an airblast warning.",
           concept: "Air-blast precautions",
+        },
+        /* Phase 16 gap g-mine-working-statutory: appended stage (index 7); no fitting sim. */
+        {
+          kind: "theory",
+          title: "The rulebook for underground working",
+          lines: [
+            "Pillars and galleries must stay stable from formation until extraction; CMR 2017 also caps gallery size and sets minimum pillar centres by depth.",
+            "Apart from limited exceptions, no one works belowground without two outlets to the surface, with every working seam connected to both.",
+            "Railways, public roads, buildings and mine boundaries each keep a protective distance unless the Chief Inspector permits otherwise.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Can a gallery ever be wider?", a: "Yes. The Regional Inspector can permit more in writing. And where the manager judges it necessary for haulage, ventilation or drainage, a gallery can be driven through a pillar or widened after prior written notice with an offset plan; the Regional Inspector may require protective works first if the work is likely to endanger stability." },
+            { q: "What if the rules are broken?", a: "The Regional Inspector gives written notice to take protective measures within a set time. If that is ignored, the Inspector can prohibit coal extraction in that part of the mine until the notice is complied with." },
+            { q: "Which boundary counts if it is disputed?", a: "While a boundary is disputed, no working comes within the barrier distance of the boundary the adjacent owner claims, until a binding agreement is reached or a court decides." },
+          ],
+          codex: {
+            id: "u6-workingrules",
+            title: "Rules for underground working",
+            bullets: [
+              "Pillars and galleries stable while formed, while extracted, and in between",
+              "Galleries ≤ 3 m high and ≤ 4.8 m wide without the Regional Inspector's written permission; pillars normally rectangular",
+              "Minimum pillar centres by depth and gallery width (Reg. 111(4) table)",
+              "Saving clause: gallery through a pillar or widened for haulage, ventilation or drainage after written notice and offset plan",
+              "Non-compliance: Inspector's notice, then extraction can be prohibited",
+              "Two outlets; every working seam or section connected to both; blocked connection → only those restoring it or making a new outlet stay below",
+              "No seam development roadways before a second outlet exists",
+              "Near railways, public roads, buildings: Chief Inspector's permission; railway gets a copy",
+              "Disputed boundary: keep the distance from the neighbour's claimed line",
+            ],
+            tags: ["CMR", "pillars", "outlets", "boundaries"],
+            sims: ["u6-goaf"],
+          },
+          flow: U6L1_S7_FLOW,
+          flowSummary: [
+            "Development rules: galleries within 3 m high and 4.8 m wide unless permitted, and pillar centres that grow with depth and gallery width.",
+            "Two outlets to the surface, every working seam connected to both; if the connection is blocked, only those restoring it stay below.",
+            "Near railways, roads and buildings the Chief Inspector's permission is needed; a disputed boundary is measured from the neighbour's claim.",
+          ],
+        },
+        /* Phase 16 gap g-coal-seam-development: appended stage (index 8); no fitting sim. */
+        {
+          kind: "theory",
+          title: "From face to pit bottom",
+          lines: [
+            "For thick seams, the choice of longwall method weighs dip, thickness, coal properties, recovery and productivity.",
+            "Shuttle-car haulage loses about half of the continuous miner's face cycle to car changes.",
+            "In US coal mines, haulage deaths were second only to roof falls, so roads need clearance and shelter holes; in India the manager works to a written code of transport rules.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "How did the Bureau of Mines study judge continuous haulage?", a: "On reliability above all, then on how much coal it can take in steady running and in surges, how simple it is, how far it reaches and how well it fits the layout. Capital and running cost, toughness against weight on floor and roof, service life, lump size and spillage also count." },
+            { q: "Why not rails on a steep drift?", a: "A wheel on a rail has little traction. Above about 3 % grade, the safety and efficiency of rail haulage suffer, so steeper roads call for a different haulage system." },
+            { q: "What must the manager write down?", a: "A code of transport rules suited to the machines and local conditions, sent to the Regional Inspector (who can order changes), handed to every driver, operator and official and posted in languages the workers understand. Any new machinery or operation also gets its own code of practice before it starts." },
+          ],
+          codex: {
+            id: "u6-facehaulage",
+            title: "Method choice & haulage",
+            bullets: [
+              "Thick-seam longwall method choice: dip, thickness, coal properties, recovery, productivity",
+              "Shuttle cars: intermittent flow; about half the face cycle lost to car change",
+              "Continuous haulage: up to about double output per shift for a successful system",
+              "Haulage criteria: capacity (steady and surge), reach, flexibility, reliability, rugged but light, little spillage",
+              "Rail haulage: poor on grades above about 3 % (low wheel–rail traction); single track with passing tracks",
+              "Transport deaths second only to roof falls in the US study; track-haulage deaths: collisions, run over or crushed, derailments, runaways",
+              "Haulage roads: overhead and side clearance, shelter holes, smooth ribs, sound roof support",
+              "India: code of transport rules; code of practice before new machinery",
+            ],
+            tags: ["haulage", "method choice", "transport rules", "CMR"],
+            sims: ["u6-goaf"],
+          },
+          flow: U6L1_S8_FLOW,
+          flowSummary: [
+            "Thick-seam longwall method choice weighs dip, thickness, coal properties, recovery and productivity.",
+            "Shuttle cars cost about half the face cycle; continuous haulage could give up to double the output, and rail suffers on grades above about 3 %.",
+            "Haulage kills: clear roads and shelter holes, a written code of transport rules, and a code of practice before any new machinery.",
+          ],
         },
       ],
     },
@@ -510,6 +591,98 @@ export const U6: Unit = {
           ],
           debrief: "In a caving mine, keeping water out and pumping it away is a hazard to manage alongside draw control.",
           concept: "Mudrush hazard",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 6.5 (Phase 16 gap lesson g-thick-multi-seam; no fitting sim) */
+    {
+      id: "u6-l5",
+      unitId: "u6",
+      title: "Thick & Multi-seam Working",
+      subtitle: "Slicing, top-coal caving, stacked seams and highwalls",
+      stages: [
+        {
+          kind: "theory",
+          title: "Thick seams waste coal; stacked seams pass load",
+          lines: [
+            "Worked with methods built for thin seams, a thick seam leaves most of its coal behind; slicing, top-coal caving and high-face longwalls can recover far more.",
+            "Seams worked one above another pass load and damage between them: ground under old goaf is largely destressed, a lone remnant pillar is the worst place to be near.",
+            "In India, working two seams close together, or two sections of one seam, needs the Chief Inspector's written permission.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Which thick-seam longwall recovers most?", a: "In the US Bureau of Mines review, for panels laid out alike, recovery ranked high-face longwall first, then longwall caving (coal lost in the goaf and over the roads), then multislice (a shorter lower face, kept clear of the upper pillars). In very gassy seams, multislice worked one slice after the other helps: the lower slice's gas bleeds into the goaf above." },
+            { q: "Why stack pillars between seams?", a: "Stacking pillars one above another is the traditional multi-seam approach, and Indian law asks for it as far as practicable. Interactions are local, so planners check each structure left in the other seam: goaf–solid edges are hard to cross, lone remnants far worse." },
+            { q: "What limits highwall mining?", a: "Highwall stability. Many highwall failures started with web pillars failing, so barrier pillars are sized as if all the webs between them had failed. Where methane is found, inert gas goes into each hole as it is mined." },
+          ],
+          codex: {
+            id: "u6-thickmulti",
+            title: "Thick & multi-seam working",
+            bullets: [
+              "Thick seam, ordinary method: much of the coal lost for good",
+              "Multislice: top slice first; lower slice under mesh, a parting or a coal layer; lower roads under the upper goaf",
+              "Longwall caving: bottom slice cut, top coal caves behind the supports and is drawn; needs friable coal, draw skill, dust control",
+              "Thick seams: generally the greatest self-heating hazard; keep goaf air stale",
+              "Undermining: load transfer. Overmining: load plus subsidence damage",
+              "Lone remnant pillars between goafs cause the worst interactions; undermined open roads are likely to be badly damaged",
+              "India: upper seam not over collapsible lower workings; close seams or sections need the Chief Inspector's permission; pillars superposed",
+              "Highwall mining: web pillar failure threatens the highwall; barriers sized without the webs",
+            ],
+            tags: ["thick seam", "multi-seam", "longwall caving", "highwall", "CMR"],
+            sims: ["u6-thick"],
+          },
+          flow: U6L5_FLOW,
+          flowSummary: [
+            "Thick seams: multislice, longwall caving or high-face longwall can recover far more than ordinary methods; caving needs friable coal and careful draw, and thick seams generally carry the greatest self-heating hazard.",
+            "Seams worked one above another interact: under old goaf is largely destressed, near a lone remnant pillar is worst, and undermined open roads are badly damaged.",
+            "Indian law: no upper working over collapsible lower workings; close seams or sections need the Chief Inspector's permission, with pillars one above the other.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 6.6 (Phase 16 gap lesson g-special-mining; no fitting sim) */
+    {
+      id: "u6-l6",
+      unitId: "u6",
+      title: "Placer, Marine & Solution Mining",
+      subtitle: "Dredges, bedrock gold and in situ leaching",
+      stages: [
+        {
+          kind: "theory",
+          title: "Dig the gravel, or dissolve the ore in place",
+          lines: [
+            "Placer gold is often concentrated on and in the bedrock under loose gravel, so sampling and dredging both have to reach into it.",
+            "Bucket-line dredges dig bedrock well; suction dredges need fast flow for heavy particles and recover crevice gold less well, but suit cheap offshore work.",
+            "In situ leaching moves no rock: a solution dissolves the ore underground and wells pump it out, so keeping that solution confined matters to regulator and operator alike.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why case a placer drill hole as it goes?", a: "In unfrozen ground, an uncased hole gives samples that are hard to trust (frozen northern placers are drilled open-hole). Churn drilling drives casing to bedrock and bails out what is inside, then goes a few feet into bedrock to catch the gold there and check the casing stands on bedrock, not a boulder." },
+            { q: "What spoils a suction dredge's day?", a: "Large nuggets (the pick-up speed wears the system out), fine gold (lost in dewatering), gold in bedrock crevices, and sunken logs, bedrock pinnacles and oversize piling up at the face where they spoil the bedrock cleanup." },
+            { q: "What watches a leach well field?", a: "Monitor wells around the field in the ore sand, shallow and deep monitor wells in the beds above and below, and trend wells between the field and the monitors as an early warning. Solution shown to be leaving the field must be brought back by corrective action." },
+          ],
+          codex: {
+            id: "u6-specialmining",
+            title: "Placer, marine & solution mining",
+            bullets: [
+              "Placer gold: on and in the bedrock surface; bedrock cleanup is vital",
+              "Bucket-line dredge: traditional, flexible, best on bedrock",
+              "Suction dredge: pick-up speed rises with particle density and size; nuggets wear it, fine gold lost dewatering, crevice gold missed",
+              "Irregular, hard bedrock: slower mining, lower recovery",
+              "Churn drill (unfrozen ground): case as you go; finish a few feet into bedrock",
+              "Offshore: suction dredges mine shell reefs and strip water-logged overburden",
+              "In situ leaching: inject, dissolve, pump out; ore in a confined aquifer",
+              "Excursions caught by monitor and trend wells; groundwater restoration after leaching was a research topic",
+            ],
+            tags: ["placer", "dredging", "in situ leaching", "solution mining"],
+            sims: ["u7-pump"],
+          },
+          flow: U6L6_FLOW,
+          flowSummary: [
+            "Placer gold is often concentrated on and in the bedrock, so drill holes and dredges must reach into it; bucket-line dredges clean bedrock best.",
+            "Suction dredges need flow fast enough for heavy particles: nuggets wear them, fine and crevice gold escape, but they mine offshore shell cheaply.",
+            "In situ leaching dissolves ore in a confined aquifer; sealed wells, monitor wells and trend wells keep the solution from escaping.",
+          ],
         },
       ],
     },

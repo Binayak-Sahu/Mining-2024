@@ -1,0 +1,7175 @@
+Information Circular 9282
+
+Evaluation of Continuous Haulage
+Systems for Computer-Assisted
+Continuous Mining Machines
+By Suresh K. Bhatt
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+
+Manuel lujan, Jr., Secretary
+BUREAU OF MINES
+
+T S Ary, Director
+
+Library of Congress Cataloging in Publication Data:
+
+Bhatt, S. K. (Suresh K. )
+Evaluation of continuous haulage systems for computer-assisted continuous mining
+
+machines / by S. K Bhatt.
+p. cm. - (Information circular; 9282)
+
+Includes bibliographical references.
+
+1. Mine haulage-Evaluation. 2. Coal-mining machinery-Automation. i. Title.
+II. Series: Information circular (United States. Bureau of Mines); 9282.
+
+TN295.U4 (TN331) 622 s-dc20 (622'.6'0285) 90-22806 CIP
+
+CONTENTS
+Page
+
+Abstract. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+Selection criteria. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+
+Coal reserves .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+Computer-assisted ming machine .... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+Production forecast and ming trends .................................................. 2
+
+Continuous haulage system characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+Description of seven representative continuous haulage systems .................................. 4
+
+System A . . ... . . . .. . . . . .. . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+System B . . ... . . . .. . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+
+System C . . . . . . . . . . . . . . .. . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+System D . . .. . . . . .. . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+
+System E . . . .. . . ... . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+
+System F ................................................. . . . . . . . . . . . . . . . . . . . . . . . 10
+System G . . '" . . .. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .. . . . . . . .. . . . . . . . . . . . . . . . . . . . . . 10
+Comparative evaluation of representative continuous haulage systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+Economics of continuous haulage system scenarios ........................................... 11
+
+Basic principles ................................................................... 11
+Computer-assisted workig face ....................................................... 11
+Benefit-cost analysis of continuous haulage systems .................. . . . . . . . . . . . . . . . . . . . . . . . 11
+
+Cost of mining versus productivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+Proposed continuous haulage systems ..................................................... 13
+
+Conclusions ........................................................................ 13
+
+References. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+Appendix . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+ILLUSTRATIONS
+1. Kloeckner-Becorit mobile conveyor ................................................... 5
+2. Joy flexible conveyor train .......................................................... 6
+3. Westfalia curved conveyor .......................................................... 8
+
+4. DM Enterprises belt bender snake . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+5. Long-Airdox full-dimension haulage system ............................................. 9
+6. Conceptualization of targeted room-and-pillar mining scenario ............................... 12
+
+7. Relationship of productivity and cost of mining. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+TABLES
+
+1. Summary of salient data of representative continuous haulage systems . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2. Comparative ratings of representative continuous haulage systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+3. Summary of results of seven production and cost models compared with base case . . . . . . . . . . . . . . . . . 12
+
+UNIT OF MEASURE ABBREVIATIONS USED IN THIS REPORT
+ft
+
+foot
+
+s
+
+second
+
+ft/min
+
+foot per minute
+
+st
+
+short ton
+
+hp
+
+horsepower
+
+st/min
+
+short ton per minute
+
+II
+
+inch
+
+st/worker-day
+
+short ton per worker-day
+
+MHz
+
+megahertz
+
+$/ft
+
+dollar per foot
+
+min
+
+minute
+
+$/st
+
+dollar per short ton
+
+OTHER ABBREVIATIONS USED IN THIS REPORT
+c.R.
+
+continuous haulage
+
+S.c.
+
+shuttle car
+
+C/PTM
+
+clean and prepare to mine
+
+WTDAV
+
+weighted average
+
+CPU central processing unit
+
+EVALUATION OF CONTINUOUS HAULAGE SYSTEMS FOR
+COMPUTER-ASSISTED CONTINUOUS MINING MACHINES
+
+By Suresh K. Bhatt1
+
+ABSTRACT
+This U.S. Bureau of Mines report reviews major developments in continuous haulage technology for
+underground coal mines. Haulage systems, both in use and under development, were investigated
+
+through a comprehensive literature search and visits to mines and manufacturers. The systems include
+flexible conveyor trai, mobile conveyor, monorai bridge conveyor, multiple-unt continuous haulage,
+extensible, and belt turnig systems. Strengths and weakesses of the systems are assessed in light of
+their operating under remote control and their application to the computer-assisted continuous mining
+machie research being conducted by the Bureau. Through ming scenarios, candidate haulage systems
+are conceptualied to be consistent with the capabilities of the ming machie.
+
+¡Mining engineer, Pittsburgh Research Center, U.S. Bureau of Mines, Pittsburgh, PA.
+
+2
+
+INTRODUCTION
+In underground coal mining, continuous face haulage
+has been recognized for years as a major requirement to
+make the continuous ming machines truly "continuous."
+Shuttle cars in the haulage system make the flow of coal
+
+from the ming machie to the section belt intermittent.
+
+In a normal mining cycle at a workig face, the coal
+cutting-loading time is approxiately equal to the non-
+
+productive, but essential, "shuttle car change" time. In
+other words, hal of the face minng cycle time is lost
+because of this conventional haulage.
+A successful continuous haulage system offers a sign-
+
+icant increase in output per unit shit, potentialy up to two
+times that achieved with the intermittent shuttle car haul-
+
+(CAMM) research (2). The integration of the continuous
+haulage system with the mining machie is necessary; the
+positional inormation obtained by the extended haulage
+system could provide information for guidance of the
+continuous miner.
+
+Seven haulage systems, both in use and under devel-
+
+opment, were investigated through a comprehensive literature search and visits to various mines and manufacturers.
+The systems include flexible conveyor train, mobile conveyor, monorai bridge conveyor, multiple-unt continuous
+haulage, extensible, and belt turning systems. Strengths
+
+and weakesses of the systems are assessed in light of
+
+age system. Other advantages include increased worker
+
+their operating automatically or under remote control and
+
+safety and reduced operating costs. Some 90% of under-
+
+their application to the Bureau's CAMM. One or more
+
+ground coal mines in the United States use shuttle cars
+mainly in room-and-pilar mining or development panels
+
+candidate haulage systems are conceptualized, through
+
+of a longwall mine.
+
+The appendix includes relevant production and cost
+models to simulate an efficient mine. Pertinent criteria,
+parameters, and assumptions used in the simulations are
+
+Mines Information Circular
+(Ie) entitled "Cost-Benefit Analysis of Computer-Assisted
+
+provided in the U.S. Bureau of
+
+Mining Through Production and Cost Modeling" (1).2
+
+This Bureau report attempts to provide continuous
+
+haulage system(s) design and guidance technology consist-
+
+ming scenarios, that meet the required capabilities. An
+attempt is made to identify the technology needs to further
+the success of continuous mining haulage systems. Appendi B, which consists of backup computer printouts, showing the model output format, is included in this report to
+assist users in understanding the modeling technique and
+
+its application for their particular needs. This research
+wil help the Bureau to attain its goal of improving worker
+health and safety, as well as mine productivity.
+
+ent with the Bureau's computer-assisted minng machine
+
+SELECTION CRITERIA
+COAL RESERVES
+
+COMPUTER-ASSISTED MINING MACHINE
+
+The demonstrated reserve base (DRB) of coal is an
+
+The Bureau's CAMM for experiments, both on the sur-
+
+estimate of U.S. coal tonnage considered commercialy
+
+face and underground, is a Jot 14CM 9-10 D modeL. The
+model can cut coal seams of varng thicknesses, from 44
+
+minable. As of January 1, 1988, the Energy Information
+Administration (EIA) of the UoS. Department of Energy
+
+estimated the DRB at 475 bilion st, about hal being
+recoverable (3). Some 68% of the DRB or 321 bilion st
+is estimated to be underground minable. About 56% of
+
+to 126 in, covering the desired coalbed thickness group of
+4 to 6 ft. The technology, once it becomes evaluated for
+
+this model of mining machine, can be applied to other
+models and manufacturers.
+
+the underground minable reserves are located in the States
+
+east of the Mississippi River. Approxiately half of the
+DRB is bituminous coal, which is primarily in the Eastern
+United States coalfields. According to EIA, some 65% of
+
+PRODUCTION FORECAST AND MINING TRENDS
+
+DRI/McGraw-Hil Coal Review, in its spring 1989 issue
+(4), estimates that underground coal production from the
+
+these recoverable reserves are comprised of coal seams
+ranging between 4 and 6 ft in thickness. Reasonable minimum mining height for the continuous haulage system,
+
+Eastern United States will double, from the 1987 level of
+
+therefore, is about 48 in.
+
+This Eastern coal represents approximately 90% of the
+
+2Italic numbers in parentheses refer to items in the list of references
+
+preceding the appendix at the end of this report.
+
+346 million st to about 689 millon st, in the year 2010.
+3Reference to specific products does not imply endorsement by the
+U.S. Bureau of Mines.
+
+3
+
+total U.S. deep-mined coal projection (774 milon st in
+2010).
+Traditionaly, coal-producing States east of the Mis-
+
+sissippi River have been leaders in the underground
+production. In 1986 and 1987, for example, some 94% of
+
+the total underground production in the United States
+came from the East. Also, in recent years, some 62% of
+
+Flexibilty-adaptability to a wide range of mining layouts, from three-heading to eight-heading room-and-pilar
+sections (reach varng between 300 and 1,000 ft) with
+crosscuts at varng angles, is required.
+
+Both operating and capital costs need to be reasonable.
+Technoeconomic viability of a continuous haulage system
+only can justif its superiority over the noncontinuous
+
+the deep-mined coal cae from coal seams below 5-1/2-ft
+
+systems.
+
+thickness. In 1987, the 4- to 6-ft coalbed thickness group
+
+Reliabilty-availabilty is a criterion that differentiates a
+continuous system from the noncontinuous one. A system
+that is avaiable for all the production shifts and operates
+without breakdowns is desirable.
+The system should be tough or rugged to withstand the
+mine envionment, but also light enough to prevent excessive pressure-related problems on the mine floor-roof.
+The system's operating life, based on normal tonnage
+
+produced the highest tonnage of the various seam thick-
+
+ness groups, Le., 161 millon st or 43% of total underground production (3, p. 33). The 6- to 8-ft thickness
+group produced about 20% of the total production.
+
+CONTINUOUS HAULAGE SYSTEM
+CHARACTERISTICS
+
+handled or operating hours, is critical in achieving the
+Major characteristics for which the continuous haulage
+system is evaluated include the following:
+
+. Capacity-steady state and surge flow.
+. Simplicity in design and operation.
+
+· Dimensions-length (reach), height, and width.
+· Maneuverabilty-adaptability (flexibility) to various
+layouts.
+. Cost-capital and operating.
+. Reliabilty-availability.
+
+. Ruggedness and weight.
+. Operating lie.
+
+· Size of product handled, spillage, and carry back.
+
+long-term productivity gains. Frequent breakdowns, con-
+
+veyor or structure, are expensive both in terms of lost
+production and maitenance-supplies and overall operating
+costs.
+
+Large lumps of coal or rock can block the continuous
+coal flow and damage the conveyor structure. The system
+spilage and carry back of the coal handled should be
+
+minum. A clean system is safe and productive.
+Traction-tracking abilty is necessary for proper guid-
+
+ance, navigation, and maneuverability of a haulage system.
+High tram speed (advance and retreat) makes a mining
+cycle efficient and productive.
+Reducing dust and noise levels underground improves
+
+operations.
+Simple system design and operating capabilities are
+
+the health of mine workers underground.
+The degree to which a system can be automated and
+remotely operated with a minimum of direct human involvement determines the success of a computer-assisted
+continuous ming haulage system.
+The system should be safe to operate and maintain in
+a coal mine, meeting necessary regulatory requirements of
+the U.S. Mine Safety and Health Administration (MSHA)
+and respective State mine departments. An efficient
+section haulage is only acceptable when it incorporates
+high safety standards.
+Overall, the haulage system should be compatible with
+
+important for continuous production flow with minum
+
+the Bureau's CAMM. The compatibility is desired in
+
+interruptions.
+
+terms of capacity and ability to follow the mining machine,
+
+. Traction-tracking abilty.
+
+. Tram speed-advance and retract.
+. Dust and noise generation.
+
+· Automatic, remote operation and labor.
+. Inherent safety.
+
+Coal-handlig capacity, both steady and surge flow of a
+
+haulage system, should match the rates of the ming
+machine. Studies (5) have shown the surge flow of up to
+
+25 st/min for a period of 20 s in continuous ming
+
+Dimensions dictate seam minig height, maneuver-
+
+among others. To achieve total success, both the mining
+
+ability, and adaption to a mining layout. The system
+
+and haulage systems should be able to work productively
+
+should be capable of negotiating multiple 90° turns for
+
+and simultaneously, at their best, for sustaining time
+
+desired heading and crosscut widths without spilage and
+
+periods.
+
+breakdowns.
+
+4
+
+DESCRIPTION OF SEVEN REPRESENTATIVE CONTINUOUS HAULAGE SYSTEMS
+1. Designs where the mobile conveyor is able to move
+
+The haulage systems are described in two general cate-
+
+gories: Available (commercial) and under development.
+
+The specifcations of al systems were obtaied from
+manufacturers' brochures and literature. Salent data, for
+
+whie it is supported above the mai belt.
+2. Designs where the mobile conveyor trams parallel to
+
+the mai belt and is equipped with a side discharge.
+
+a quick comparative reference, are presented in table 1.
+
+This information was refiled for its contents based on
+
+The extreme flexibilty of the conveyor enables it to
+
+discussions with the representatives of the manufacturers
+or the mining companies (with operating system) as better
+data became avaiable.
+
+negotiate tight cures. Steering is via steering cylinders
+
+SYSTEM A
+
+the conveyig system follow this once-laid track without
+
+at each end of the conveyor. These cylin-
+
+mounted only
+
+ders force that end of the conveyor, facing into the
+
+tramming direction, into a cure whie remaig pans of
+any deviations.
+
+The Kloeckner-Becorit (KE) development of the intermediate drives concept for chain conveyors is the basis of
+this haulage system (fig. 1). The mai features are as
+follows:
+
+This high flexibilty of the mobile conveyor is achieved
+
+by the pined pan connection on the central axs of the
+conveyor, the relatively short length of the pans, and the
+
+small chai forces. The tightest achievable horizontal
+curve radius is approxiately 14 ft, measured at the inside
+
+1. The mobile conveyor is self-tramming.
+
+edge of the conveyor.
+
+2. The mined material is hauled continuously when not
+tramming.
+3. Negotiation of corners and curves is possible.
+
+By being able to achieve concave and convex curves of
+approxiately 50-ft radius, the mobile conveyor is able to
+follow the continuous miner in a vertical plane.
+A master control station is located at the discharge end
+
+For tramming, the mobile conveyor utiles its bottom
+is covered by a flexible cover-plate assembly, providing
+
+of the conveyor. The station communicates with local control units, located at intervals along the conveyor length,
+and the inby control station with a serial data bus. Single-
+
+good force transfer to the floor, enabling inclies to be
+
+board computers are used to monitor and control gear box
+
+chain strand as a track. Like a caterpilar track, the chai
+
+speed, diection, cylider position, and drive motor
+
+negotiated without the conveyors losing their grip.
+
+conditions. Component failures stop conveyor operation,
+and the problem and location is indicated at the master
+control station. The conveyor can also be controlled, for
+
+For conveying, the mobile conveyor is raised on
+
+pneumatic legs so that the bottom chai strand comes free
+off the floor. The material is then conveyed along the
+
+same path as previously trammed by the conveyor. Depending on the width and height restrictions of the road-
+
+troubleshooting, at the local control units with a plug-in
+
+umbilcal control.
+
+ways, for transferring the conveyed material on the section
+belt, two designs are possible:
+Table 1.-Summary of salient data of representative continuous haulage systems
+Width, Height, Length,
+
+System
+
+Manufacturer
+
+Model
+
+in
+
+in
+
+Available:
+
+A.... .. Kloeckner-Becorit. . Mobile conveyor. . . .
+B.... .. Joy .......... . 3FCT ............
+C...... Untertage-Westfalia UFC 2.3 . . . .......
+0.... .. OM Enterprises . . Belt bender snake . .
+E..... . Long-Airdox . . . . . Full dimension, 36B,
+
+ft
+
+Power,
+hp
+
+Capacity, Weight,
+st
+st/min
+
+Speed,
+ft/min
+Convey
+
+Tram
+
+60
+
+400
+
+197
+
+71
+
+196
+175
+
+500
+
+250
+230
+
+620
+
+60
+60
+60
+54
+
+8
+20
+
+37
+
+402
+820
+600
+183
+
+44
+
+276
+
+105
+
+276
+
+78
+56
+Not available.
+NAp Not applicable.
+Piggyback.
+PB
+RFM Rigid-frame modular.
+
+250
+
+245
+
+280
+
+43
+36
+25
+75
+90
+
+41
+
+36
+51
+61
+
+150
+500
+
+Cost,
+
+$/ft
+
+NA
+
+3,600
+
+100
+
+3,00
+
+NA
+
+11
+
+70
+40
+
+3,000
+3,200
+2,000
+
+50
+
+12
+
+88
+
+NAp
+
+80
+
+12
+
+58
+
+NAp
+
+13
+12
+
+2 MBCs+, 3PBs+,
+RFM.
+
+Under devel-
+
+opment:
+
+F..... . Bureau, Foster-
+
+ABCT........... .
+
+92
+
+Miler, LongAirdox.
+
+G...... Bureau, Jeffrey. . . MUCH .......... .
+ABCT Automated bridge conveyor train.
+FCT
+Flexible conveyor train.
+MBC
+Mobile bridge carrier.
+MUCH Multiple-unit continuous haulage.
+
+NA
+
+5
+
+Figure 1.-Kloeckner-Becorit mobile conveyor.
+
+An operator at the loading end of the vehicle controls
+
+steering, direction, and mode of operation (i.e., tram or
+convey) with a plug-in umbilical or radio control station.
+
+Currently, there are four units operating underground-
+
+two in trona mines in Wyoming and two in coal mines of
+Australia. One highwall unit (250 ft) is operating in West
+
+the chain as a track; thereby, guidance of the intermediate
+
+Virginia, and two underground coal haulage systems are
+being built-one for a Kentucky mine and the other for a
+
+units is accomplished mechanically while tramming.
+
+Canadian mine (600 ft).
+
+The computer intiates, controls, and interlocks the
+functional relationships of conveyor operation. For the
+tram mode, the units are lowered, low speed is engaged on
+the gear boxes, and steering and tram direction are
+
+a continuous miner and shuttle car haulage. The KB con-
+
+The operator steers the nosepiece, and the conveyor uses
+
+enabled. For the convey mode, the units are raised, high
+speed is engaged on the gear boxes, and conveyor direc-
+
+tion inby or outby is selected. The motors also have a
+manually selected neutral position such that one motor or
+drive sprocket can be set to free wheel without stopping
+
+production until the motor can be repaired or replaced.
+Automation of this system is possible by extending the
+guidance of the continuous miner such that the steering
+and direction control commands are communicated between the systems. Since the conveyor follows the track of
+the lead unit and is essentially autonomous, this system
+
+would appear to need little additional computer control
+other than the communications with the mining machine
+and docking-type control, mechanical
+linkage, or both.
+A specially designed overlap of all moving parts ensures
+that the conveyor is sealed against any spilage of materiaL.
+
+In a tyical mine, three headings were developed with
+
+tinuous haulage system was installed along with a boring
+machine to drive 60° rooms approximately 200 ft long on
+
+both sides of the developed section, retreating one side at
+
+a time. The continuous miner operator uses lasers to
+guide the mining machine.
+A jack leg module is mounted on the continuous haulage system for roof bolting. A single row of roof bolts is
+placed in the center of the heading for roof support.
+
+Therefore, the haulage system is placed in the left side
+of the heading to facilitate roof bolting during mining
+operations.
+
+The system discharges its output to a feeder breaker
+prior to the section belt. The belt consists of DM
+Enterprises (DME) movable stands with a 1,200-ft belt
+
+takeup unit located beyond the discharge point to the
+main-line belt. The haulage system movement is coordinated between the feeder breaker and haulage system.
+
+The power cable and water supply to the boring machine
+
+6
+
+are in a separate heading. The haulage system can,
+
+a longwall conveyor chain, but with detachable flghts
+
+therefore, be moved without tramming the borer.
+
+mounted on it. This flexible crawler carries a prestretched
+
+The present control system is an analog input system
+with the computer and display located at the discharge
+
+flexible conveyor. Steering is provided by rubber tires
+mounted on the inby and outby units. Angles between
+
+end. The system is good at indicating errors and faults;
+
+cars for articulation varies between 5° for horizontal and
+
+however, the coded error and diagnostic messages are
+
+6° for vertical. The train can be roof hung on monorail or
+
+sometimes dicult to interpret. The plug-in controller
+and programmer is usefu in setting conveyor fuctions
+and parameters at the work area.
+A major U.S. coal producer has developed a continuous
+haulage system on a principle similar to that of the KB.
+The system has successfuy operated for about 2 years in
+
+floor mounted.
+Guidance of the system is provided by wheeled steering
+with crawlers acting as a track for the remainder of the
+
+underground coal mines and is currently being installed in
+
+a highwall operation.
+
+trai. The system can be designed for top or side
+
+discharge of the section belt.
+
+The FCT needs one operator, and either radio
+(standard) remote or cable remote control is used. An
+important feature of this system is that conveying of
+
+material and tramming of the FCT can be performed
+simultaneously. In the United States, there are currently
+
+SYSTEM B
+
+three units operating-two in coal (West Virginia and
+
+The flexible conveyor train (FCT) by Joy Technologies
+(Joy) is a flexible, crawler-mounted belt conveyor that can
+negotiate 90° turns, side pitches, and swag due to the
+innovative design of its belt conveyor. This concept permits the FCT (fig. 2) to be used in longwall development
+
+Ilinois), and one in trona (Wyoming). The West Virginia
+unit is 550 ft long and a cable remote operation.
+
+entries, as well as room-and-pilar mining.
+
+grammable controllers are located at the discharge, center,
+
+The system is composed of an inby and outby unit
+joined together by a series of standard crawler and traction
+units. The traction units power a crawler chain similar to
+
+In a standard system, the operator at the inby end
+
+controls and steers the unit (3FCT model) with a handheld, battery-powered radio remote control station. Proand inby end. The number of controllers is determined by
+
+the length of the train. An 8- by 12-in lighted display is
+located at the inby operator station.
+
+Figure 2.-Joy flexible conveyor train.
+
+7
+
+Identica computers housed in explosion-proof enclosures are used at each of the controller locations. Each
+computer has a personalty module caed a "tag" that de-
+
+fines its function and location withi the system. The
+computers ca be interchanged, but the tags must remai
+
+SYSTEM C
+
+Untertage-Westfalia (Westfalia) has developed a continuous haulage or self-propelled curved conveyor (UFC
+
+at their locations. Each computer location is equipped
+
+2.30 model) (fig. 3). The concept is considered as one of
+the latest developments in curved-chain conveyors that can
+
+with a radio receiver to enable control of the haulage
+
+be made up to 800 ft long.
+
+system with the radio transmitter from any of the computer stations. A fiber-optics bidiectional transceiver and
+fiber-optics cable are used for communcation and control
+
+with a drive unit at the receivig end, alowig the
+
+of the system. To reduce the possibilty of production loss
+due to a damaged fiber-optics cable, the computers are
+connected in a loop. If one leg of the communications
+
+loop is severed, this condition is reported to the operator
+control panel, and the communication is automatically es-
+
+tablished through the remaig connection. However, if
+two legs of the loop are severed, the computer wi shut
+down operations.
+The computer is a Matrix Microboard with a 10-MHz
+68HCOOCPU. The boards are equipped with auxar
+
+The UFC 2.30 is so designed that it can be equipped
+
+conveyor to follow the mining machine under its own
+power. If not fitted with a drive unit, the conveyor is
+coupled to the mining machie for being pulled forward.
+
+It is made up of short-length pans so that it can negotiate
+up to 1O-ft radius curves. A hydraulic supporting structure, movable along the conveyor, provides the necessary
+stability for the curved section. The supporting elements
+can be stored at the end, where the haulage unit is
+attached. The unit providing power to the conveyor chain
+
+is fitted at the discharge end of the system. It rides on a
+platform over the subsequent belt or chai conveyor. A
+
+connections of RS-422, RS-485, Serial I/O, and four RS-
+
+set of wheels, connected to every third pan, alows the con-
+
+232 ports. The computer ca support C, Basic, Pascal,
+
+veyor to travel on the floor and on the platform of the
+
+and Forth programming languages.
+The display at the front of the 3FCT ca be used to
+
+subsequent conveyor. This conveyor is designed to negotiate 90° turns.
+
+display conveyor belt and tram unt activity and error and
+
+The pulls requied for movig the conveyor are intro-
+
+diagnostic inormation. The last eight messages are re-
+
+duced into the pans by a specially arranged haulage chain
+in order not to subject the conveyor chain to any undue
+stresses and strains when the system is moved. This ensures that material can be transported even when the
+
+tained and can also be displayed. An auxar readout
+and printer unit ca be connected to the system to retrieve
+stored conveyor and drive unit operating data. However,
+
+operating and default parameters can only be changed by
+replacing the tag module.
+Automation of the system is possible by extending the
+
+conveyor system is tramming. The pans are connected by
+
+bolts, allowig the assemblies to articulate. The gaps
+formed between the pans when curves are negotiated are
+
+guidance of the continuous miner such that conveyig,
+
+closed by overlapping spil plates. The deck plates are also
+
+steering, and direction control commands are commun-
+
+made to overlap. Transport of any spilage to the return
+
+cated between the systems. Since the conveyor rides on
+
+unt is in the closed bottom section.
+
+a crawler track and follows the lead unt, this system
+
+would appear to need little additional computer control
+
+other than communcations with the ming machine and
+docking-tye control, mechanical
+
+linage, or both.
+
+The mine visited has a mine plan similar to the one
+with the KB system. The 400-ft Joy 3FCT is installed with
+a mine belt structure slightly longer than the 3FCT, enabling the haulage system to ride over and discharge the
+
+mined product onto the section belt. The boring ma-
+
+The haulage drive unit is normally crawler mounted.
+Hinged elements at the inlet end allow the size of the
+hopper to be varied for any tye of continuous miner. For
+setting the hydraulic supporting structure, a connection is
+made to the main hydraulic power supply unit.
+The system is operated by remote control, employing
+one person. At present, there is one operating system in
+
+the Federal Republic of Germany. Westfalia is in the
+process of designing the first system for a U.S. coal mine.
+
+chine's power cable and water hose are attached and
+carried along the conveyor trai.
+
+SYSTEM D
+
+Changig operating parameters of the haulage system
+box and replacig the
+
+The DME belt-bending principle, first tested in 1985,
+
+personalty module. The diagnostics of the system are
+
+is the key to its continuous haulage systems. It is a tech-
+
+requires openig the explosion-proof
+
+good. The haulage system is easy to operate.
+The Joy 2FCT system was instaled and operated in an
+
+Australan coal mine for 18 months in 1985-87 (6). The
+demonstration proved the practicalty and benefits of the
+concept. Also, plans were indicated for installng a 3FCT
+floor-mounted version in the near future.
+
+nique for changing the horizontal direction of a conveyor
+
+belt, replacing the need for separate conveyor drives and
+associated equipment. The required change in horizontal
+direction is achieved by stepping the conveyor belt verti-
+
+cally between two rollers and rotating the bend rollers
+relative to each other. Standard conveyor belt material
+
+8
+
+Figure 3.-Westfalia curved conveyor.
+
+and splices can be twsted in this manner by up to 30° with
+
+SYSTEM E
+
+no adverse effect. Greater angles are achieved by putting
+
+The belt bender "snake" was developed in 1988; this
+
+A Long-Aidox (LA) full-dimension system (fig. 5)
+consists of three different units-mobile bridge carrier
+
+system is better suited than other DME haulage systems,
+especially where many corners have to be negotiated. It
+
+(MBC), piggback (pig) bridge conveyor, and rigid-frame
+modular (RPM) taipiece as described below.
+
+multiple pais of bend rollers in a series in a frame.
+
+is a mobile, flexible conveyor, which consists of lied cars
+
+of between 12- and 2O-ft length each as shown in figue 4.
+It is fully self-propelled, with individual cars having a single
+
+powered axs. Articulation of up to 30° is achieved between cars by a simple liage system. A single conveyor
+
+belt runs the length of the snake conveyor; bend rollers at
+car intersections handle the change in direction of the belt.
+In addition to its anticipated application in room-and-pilar
+mining, this system wi be capable of performing the "predevelopment" work commonly done using shuttle cars.
+DME has also developed several concepts to achieve the
+interface between the snake conveyor and the section
+
+panel belt; however, these concepts need to be tested.
+
+The MBC is the "heart" of the full-dimension contin-
+
+uous haulage system. It provides the mean to articulate
+the system around corners and move it in concert with the
+ming machie. The MBC-36B is a belted model that is
+crawler mounted and designed to work effciently in seam
+
+heights as low as 42 in. It is the supporting unit for the
+pig bridge conveyor of the full-dimension system. The dis-
+
+charge end of an inby pig is connected to a movig dolly
+on the MBC. The receivig end of an outby pig is connected to the MBC's discharge boom.
+
+The receivig end of the first inby pig attaches to a
+yoke on the tail of a continuous miner and connects to the
+discharge boom of the MBC in every subsequent unit. The
+
+discharge end of the last outby pig moves on an RFM
+
+Belt bender rollers, employed in deflecting the belt, mean
+absence of transfer points along the length of snake and,
+
+tailpiece.
+
+therefore, minize spilage.
+
+system, including continuous miner, to retract alongside
+
+A tyical 600-ft belt snake can be operated by one
+person. Prototyes of the system have been tried in
+
+potash mines in Canada. At present, there is no operating
+
+The RPM tailpiece, in 9-ft length, permits the entire
+
+when movig from one heading or crosscut to another.
+The tailpiece length equals that of a full system plus the
+mining machine, with two additional lengths (18 ft) for
+
+system; however, one is proposed for a coal mine in the
+
+overrun on retracting. The sections are pinned together
+
+United States and one for a potash mine in Canada in the
+
+through male and female connections at each end. These
+
+near future.
+
+pinned joints act as hinges in a vertical plane to allow the
+
+9
+
+Figure 4.-DM Enterprises belt bender snake.
+
+Figure 5.-Long-Airdox full-dimension haulage system.
+
+10
+
+sections to conform to undulations in the mine floor. A
+standard five-headig system consists of three pigs, two
+
+long can track precisely along a guidance cable laid down
+
+MBC's, and one RPM taipiece.
+
+by the inby carrier. As the trai travels, each successive
+
+A standard pig has 41 ft of effective length, and the
+MBC about 30 ft. A three-headig system (one MBC and
+
+carrier centers itself about the cable through the use of
+
+two pigs), therefore has an effective reach of 112 ft plus
+the length of the continuous miner, or 145 ft. This figue
+
+gudance system. The cable can be laid down and retrieved automaticaly by the lead vehicle as it follows
+
+in a five-headig system becomes 183 ft plus continuous
+
+behid the continuous miner. The system is capable of
+
+miner length, or approxiately 215 ft.
+
+contract. With only one operator, an ABCT up to 500 ft
+
+cable sensors and an onboard microprocessor-controlled
+
+operating with only one operator located at the inby
+
+To obtai maxum effectiveness, the "breaks" should
+
+vehicle. Thi chai haulage system can negotiate 90° turns
+
+be driven at 60° angle, since the complete system wi artic-
+
+and employs proven hardware for the bridge and conveyor
+
+ulate into a 60° tur, faster than a 90° turn. It is to be em-
+
+mechanms.
+
+phasized, however, that speed and facilty are sacrifced to
+varyg degrees on the tighter angles. For narrow widths,
+in the 16-ft range, it is necessary to shorten the bridges or
+piggbacks.
+
+The ABCT system is under development, with two unts
+and a bridge (some 130 ft long) available, compared with
+the planed system of five units and a bridge (276 ft). The
+
+system needs to be completed and field tested.
+
+The electrical control system consists of breakers, lie
+
+starter, overloads, and emergency stop. LA uses hydraulc
+drives and controls for the carriers and gear-reduced electric drives for the conveyors. Rubber-tire vehicles are not
+
+SYSTEM G
+
+normally used because the crawlers are more maneuver-
+
+The multiple-unt continuous haulage (MUCH) system
+was designed and manufactured by Jeffrey Manufacturing
+
+able and provide better tractive effort. The standard
+
+under a Bureau contract (7, pp. 40-46). Each MUCH
+
+conveyor is a chain.
+
+vehicle has a chai conveyor mounted on a transporting
+vehicle that has four-wheel steering and two-wheel drive.
+The vehicles are connected by a unque mechanical self-
+
+For every 70-ft length of the system, one operator is
+needed, or for this standard (183 ft) system, about four
+
+persons are needed. Over 70 of these systems (chai and
+
+trackig steering system, which connects adjacent vehicles
+
+belt) are currently operating in the U.S. coal-mining in-
+
+into a trai with automatic mechanical tracking and
+
+dustry, makig this system the most prevalent (also least
+expensive) of the commercialy avaiable systems. This
+
+retrackig. Coal cascades from conveyor to conveyor
+
+system, however, may require substantial effort to
+
+down the vehicle train from the face. The train of vehicles
+is steered by the operator in the lead vehicle, which fol-
+
+automate.
+The automation of this system would requie selecting
+
+bilty is also provided on the discharge vehicle to keep the
+
+a workable gudance and control scheme, transducers,
+computers, and interface hardware. The control system
+would have to be retrofitted to the haulage system and
+tested.
+
+lows the continuous ming machie; liited steering capa-
+
+vehicles paralel to the panel belt.
+
+The MUCH system includes three tyes of vehicles:
+lead vehicle, intermediate vehicles (10 currently available),
+
+and discharge vehicle with a bridge conveyor. The length
+SYSTEM F
+
+The automated bridge conveyor train (ABeT) is a
+
+of the 12-unit system is 250 ft and can turn 90° angle
+
+crosscuts. Two operators are required-one in the lead vehicle and the other in a discharge vehicle.
+
+series of mobile bridge cariers and bridge conveyors
+
+A prototye of the system is currently being tested in
+
+equipped with an automatic guidance system (7, pp. 4648). It was designed and partialy fabricated by FosterMiler Associates, Inc., and Long-Aidox under a Bureau
+
+a West Virgia highwall ming operation, employig
+remote control with one operator. The system is under
+
+development; it needs to be thoroughly field tested.
+
+COMPARATIVE EVALUATION OF REPRESENTATIVE
+CONTINUOUS HAULAGE SYSTEMS
+Selection criteria-system characteristics were evaluated
+for each commericaly avaiable system and are shown in
+
+lack of data, no ratings are provided. As can be seen from
+
+table 2.
+
+Selection of a system depends on the parameters desired
+for a particular mine.
+
+For characteristics that generaly meet the requirements
+or which canot be comparatively evaluated because of
+
+table 2, each system has strengths and weaknesses.
+
+11
+
+Table 2.-Comparatlve ratings! of representative continuous haulage systems
+System A
+
+System B
+
+System C
+
+System 0
+
+System E
+
+E
+E
+E
+E
+E
+E
+G
+E
+
+E
+
+G
+G
+G
+G
+
+F
+G
+G
+G
+E
+G
+E
+G
+G
+G
+
+E
+G
+G
+G
+P
+E
+G
+G
+G
+E
+
+System characteristics:
+
+Low-seam adaptabilty . . . . . . . . . . . . . . . . . . . .
+
+Capacity, steady state and surge . . . . . . . . . . . .
+Availability and reliabilty
+
+................. .
+
+Adaptabilty to varying room-and-pillar layouts . .
+Automation, remote operation and labor
+Cost, capital and operating
+
+..... .
+
+............... .
+
+Dust and noise generation . . . . . . . . . . . . . . . . .
+
+Operating life . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Abilty to handle large pieces . . . . . . . . . . . . . .'.
+Industry acceptance . . . . . . . . . . . . . . . . . . . . . . . .
+
+lE-excellent, ~ood, F-fair, P-poor.
+
+E
+E
+
+E
+G
+E
+E
+G
+E
+G
+G
+G
+
+E
+G
+G
+G
+G
+F
+
+ECONOMICS OF CONTINUOUS HAULAGE SYSTEM SCENARIOS
+BASIC PRINCIPLES
+
+Typical improvement models-production and costwere generated to approxiate a computer-assisted mining
+
+The minng scenarios for a CAMM-continuous haulage
+system include an effcient, automated (teleoperated) roof
+bolting machie. All the coal extracted ca only be transported out of the mine properly when the three major activities occur with minal delays as plared: (1) ming
+
+a place (20 ft), (2) bolting a place (cut), and (3) haulig
+the mined coaL.
+
+The principle of an effcient, automated section is that
+roof bolting is not a bottleneck or place bolting cycle time
+is less than place ming cycle time. Equaly important is
+the fact that the mined coal should be moved out of the
+
+section continuously as it is being mined. Activities such
+as machine tramming (including backing out from a cut)
+can be coordinated minmizing any delays; equipment
+
+maintenance can be scheduled in idle time as are other
+auxliary activities lie rock dusting, ventilation extension,
+
+belt moves, and power center moves, which can be performed optimally. These activities wi have to be made
+more effcient to keep up with the fast coal extraction rate.
+A section is stil not envisioned to be completely auto-
+
+mated and human free; however, the minng, bolting, and
+
+haulage machines are operated remotely from a safe,
+secure, and pleasant control chamber near the section belt
+tailpiece in fresh intake ai. The operator(s) has television
+contact with each machie; operations are under computer
+control. Figure 6 conceptuales the "target" section.
+
+COMPUTER-ASSISTED WORKING FACE
+Mining scenarios were developed for a hypothetical
+mine with continuous and shuttle car haulage mix. During
+
+the base year, about 55% of total mine unit shits were
+continuous haulage unts (1,518 of 2,780) in the first three
+
+mining sections.
+
+section, Le., computer-assisted continuous miner supported
+
+by computer-assisted continuous haulage and roof bolting
+
+machie. To realize full advantage of fast mining machies, both effcient haulage and roof bolting systems are
+
+very important.
+Base production and cost models and seven improve-
+
+ment models are provided in the appendix. The criteria,
+
+parameters, and relevant detais pertaig to computerassisted mining are included in ie 9281 (1).
+BENEFIT-COST ANALYSIS OF CONTINUOUS
+HAULAGE SYSTEMS
+In the example mine, scenarios were developed showing
+
+the effect of continuous haulage on the mine by eliminating the shuttle car haulage delays from the place cycle
+
+time for the first three mining sections. In the production
+model, this line item is shown as "Misc. Haulage," which is
+the same as shuttle car change time or time lost in any
+haulage system (continuous haulage). In an effcient continuous haulage system, the mining of coal and its hauling
+out to the section belt conveyor is simultaneous as there is
+minum delay because of face haulage. The efficiency of
+such a system takes time before being fully achievable;
+therefore, it is done in steps, by improving the miscellaneous haulage by 25%, 50%, 75%, and 100%, as shown
+by the appendix. A section with automated-computer-
+
+assisted mining, bolting, and haulage is a long-term realiztion, 10 to 15 years, and these models reflect the fiial
+achievable production improvement. Computer-assisted
+ming results in increased minng rate or efficiency
+(reduced ming time per cut) and overall increase in shift
+"uptie." Contiuous haule fuer improves productivity
+by reducing haulage delays. Table 3 summarizes the
+
+results of seven production and cost models as compared
+with the base case.
+
+12
+
+Figure a.-Conceptualization of targeted room-and-pilar mining scenario.
+
+Table 3.-Summary of results of seven production and cost models compared with base case
+Mine model
+
+Existing technology (base case)
+
+Uptime increase,
+
+Haulage delay
+reduction, %
+
+Annual production,
+
+min
+
+clean st
+
+$/st
+
+0
+
+0
+
+504,458
+
+28.56
+
+60
+75
+75
+90
+90
+60
+90
+
+100
+75
+50
+75
+100
+100
+100
+
+985,553
+1,060,222
+1,046,838
+1,207,804
+1,353,565
+1,294,813
+1,531,723
+
+16.92
+16.13
+16.26
+14.85
+13.86
+14.23
+
+Cost of mining,
+
+Computer-assisted mining:
+
+Normal efficiency. . . . . . . . . . .
+Increase efficiency by 25% . . . .
+Increase efficiency by 50% . . . .
+Do
+Do
+
+.................. .
+.................. .
+
+Increase efficiency by 75% . . . .
+Increase efficiency by 100% . . .
+
+12.91
+
+Comparing the highest production and corresponding
+
+Considering 75% attainment of the projected results, it
+
+cost figures, 1,531,723 st and $12.91 to the base figures,
+504,458 st and $28.56, the resultant improvements are
+
+can be assumed that the new mining and haulage system
+can potentially improve mine production by 153%, resulting in a cost-of-mining reduction of 41%.
+
+204% and 55% for production and cost, respectively.
+
+13
+
+These results are projected on a regular cut (20 ft)
+
+40
+
+mining sequence where, after a cut is mined out, the
+
+mining machine trams to another location so that this
+
+35
+
+place can be bolted. This "tramming time" is an essential
+
+loss of production time and its miniztion wi further
+
+..
+30
+'"
+
+improve mine productivity. Indepth investigations are
+required to study the deep-cut ming (40 to 80 ft) with
+
+~..
+
+continuous haulage systems.
+
+(f
+
+i- 25
+
+o
+u 20
+
+COST OF MINING VERSUS PRODUCTIVITY
+
+Cost of ming (in dollars per short ton) was plotted
+against productivity (in short tons per worker-day) for
+seven improvement models and the base model; the
+relationship is shown in figure 7. As the productivity in-
+
+creases, from 9.55 to 34.88 st, the cost of ming decreases, from $28.56 to $12.91. It is a very signficant
+
+15
+10
+
+5
+
+10 15 20 25 30 35
+
+40
+
+PRODUCTIVITY, sf/worker-day
+Figure 7.-Relationship of productivity and cost of mining.
+
+potential, which even makes a partially successful continuous mining-haulage system attractive.
+
+PROPOSED CONTINUOUS HAULAGE SYSTEMS
+The candidate haulage systems for the Bureau's CAMM
+
+The indepth scenarios wi consider complete mining,
+
+can be either a chai conveyor-based system or a belt-
+
+bolting, and haulig cycles, including effective section
+
+type system. Both these systems have to be futher
+
+predevelopment plan, deep cuts, and varng pilar and
+
+evaluated for the two minig layouts: (1) three-heading
+
+openig sizes. Alo, auxliar activities such as ventilation
+
+longwall development section with 90° crosscuts, and
+
+extension, power center moves, belt moves, handling
+
+(2) five-heading submais-room-and-pilar section with
+right-angled crosscuts.
+
+supplies, and rock dusting need to be investigated in light
+
+of a continuous haulage system.
+
+CONCLUSIONS
+Continuous haulage systems appear promising for the
+Bureau's CAMM. These systems, however, need further
+evaluation based on experience gaied in foreign countries
+and additional U.S. mines, before a particular system can
+be selected.
+
+A longwall development scenario with a 50-50 mix of
+continuous and noncontinuous face haulage systems shows
+a potential productivity increase of up to 153%, resulting
+in a 41% improvement in the cost of mining, as compared
+with an all-conventional haulage mine.
+Indepth mine scenarios should be developed to include
+
+the followig:
+
+. Deep cut ming (40 to 80 ft).
+
+. Varg pilar and openig sizes.
+. Presection development.
+
+· Coordination of functions such as ventilation
+extension, belt and power center moves, handling supplies,
+and rock dusting.
+· Interface of continuous haulage with the mining
+
+machie and section belt conveyor.
+· Coordination of bolting machine and continuous
+
+haulage drive.
+
+14
+
+REFERENCES
+1. Bhatt, S. K Cost-Benefit Analysis of Computer-Asisted Mining
+Through Production and Cost Modeling. BuMines IC 9281, 1991,41 pp.
+
+2. Schiffbauer, W. H. Automating Continuous Mining Machines.
+Soc. Min. Eng. AlME preprint 90-9, 1990, 9 pp.
+3. U.S. Energy Information Administration (Dep. Energy). Coal
+Production, 1987 Rep., 1989, 240 pp.
+
+4. McGraw-HilI. DRI/McGraw-Hil Coal Review. Appendix, spring
+1989,91 pp.
+
+5. Cowan, D. M. Study of Pace Haulage Systems (contract
+
+H0242025, Joy Manufacturing Co.). BuMines OPR 86-76, 1975,221 pp.;
+NTS PB 255 841.
+6. O'Beime, T., and A. Napper. Joy Flexible Conveyor Train
+
+Demonstration at Box Flat Collery. Aust. Coal Ind. Res. Lab. Ltd. Rep.
+88-1, May 1988, 39 pp.
+7. Evans, R J., and W. D. Mayercheck. Coal Exraction, Transport
+and Logistics Technology for Underground Mining. BuMines IC 9181,
+1988,81 pp.
+
+15
+
+APPENDIX
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINER SECTION
+
+SECTION 1
+
+SECTION 2
+
+SECTION 3
+
+SECTION 4
+
+SECTION 5
+
+Minutes Per Shift
+Travel Time
+Lunch Time
+Service Time
+
+480.0
+60.0
+30.0
+
+480.0
+65.0
+30.0
+
+390.0
+
+0.0
+
+480.0
+58.0
+30.0
+
+Remaininq Opratinq Time
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+0.0
+392.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+64.0
+30.0
+0.0
+386.0
+
+480.0
+61.7
+30.0
+0.0
+388.3
+
+59.4
+15.5
+18.5
+
+203.9
+186.1
+
+213.7
+178.3
+
+40.0
+12.0
+21.0
+8.0
+5.0
+65.0
+2.8
+5.3
+4.2
+17.0
+15.0
+0.0
+195.3
+192.7
+
+60.0
+18.2
+19.5
+4.6
+6.8
+68.0
+1.9
+3.0
+2.8
+15.1
+19.5
+0.0
+219.4
+166.6
+
+52.9
+13.7
+
+1.0
+2.9
+5.8
+15.5
+18.5
+0.0
+200.9
+187.1
+
+48.0
+12.0
+28.0
+6.0
+4.2
+52.0
+2.0
+3.0
+6.0
+16.8
+17.8
+0.0
+195.8
+189.2
+
+5.7
+4.3
+60.2
+2.0
+3.5
+4.5
+17.2
+19.0
+0.0
+204.7
+183.6
+
+1,710.7
+
+1,731. 7
+
+1,857.4
+
+1,880.0
+
+1,642.8
+
+1,409.4
+
+1,724.9
+
+ITEM IDENTIFICATION
+
+0.0
+
+385.0
+
+SECTION 6 TOTAL/WTD AV
+
+Downtime
+
+Miner
+S.C.
+
+Belt
+Bolter
+
+Feeder
+C/PTM
+
+Power
+Timber & Rail
+
+Conditions
+Safety
+Model Adjust Delays
+Other
+Total Downtime
+Remaininq Uptime
+
+52.8
+15.0
+21. 0
+
+4.8
+3.0
+60.5
+1. 8
+
+2.0
+5.0
+18.0
+20.0
+0.0
+
+55.0
+10.2
+22.2
+5.0
+3.8
+61. 0
+
+5.9
+3.6
+
+58.8
+
+2.5
+5.0
+2.5
+20.0
+22.0
+0.0
+
+21. 9
+
+- - - - - - - - - - - - - - - - - - - - - - - - - - - - - -- - - - - - - - - - - - - -- - - - - --- - - - - - - - - - - - - - - - - - -- - - - - - - - - - - - - - - - --- -- - - - - - - --- --- - - - -- ---502
+480
+536
+528
+354
+380
+2,780
+
+Unit Shifts/Year
+Cubic Feet/Place
+
+Density
+
+7.0
+11.5
+22.80
+5.40
+
+94.50
+81.8
+7.0
+11.7
+22.80
+5.40
+
+Total Place Time
+
+22.52
+3.46
+20.68
+2.00
+8.60
+5.80
+63.06
+
+Roof Boltinq Place Time
+
+Places/Unit Shift
+
+94.50
+80.8
+
+94.50
+87.8
+
+94.50
+88.8
+
+94.50
+77.6
+
+7.0
+12.5
+22.80
+5.40
+
+7.0
+12.7
+22.80
+5.40
+
+7.0
+11.1
+22.80
+5.40
+
+94.50
+66.6
+7.0
+9.5
+22.80
+5.40
+
+22.79
+3.51
+20.90
+2.00
+8.60
+6.20
+64.00
+
+24.45
+3.76
+25.20
+2.00
+8.60
+6.38
+70.39
+
+24.75
+3.81
+19.44
+2.00
+8.60
+7.80
+66.39
+
+21.62
+3.33
+16.50
+2.00
+8.60
+5.30
+57.35
+
+18.55
+2.85
+18.00
+2.00
+8.60
+6.85
+56.86
+
+22.70
+3.49
+20.46
+2.00
+8.60
+6.44
+63.69
+
+53.06
+
+54.00
+
+60.39
+
+56.39
+
+47.35
+
+46.86
+
+53.69
+
+2.951
+
+2.923
+
+2.688
+
+2.686
+
+3.360
+
+2.930
+
+2.92
+
+Tons/Unit Shift
+Tons/Hour
+Tons/Minute
+
+184.2
+59.4
+0.990
+
+184.7
+59.2
+0.987
+
+182.1
+57.8
+0.963
+
+184.2
+62.0
+1.033
+
+201.3
+62.7
+1.045
+
+150.6
+54.3
+0.904
+
+181.5
+59.3
+0.988
+
+Annual Production, st
+
+92,445
+
+88,638
+
+97,613
+
+97.240
+
+71,277
+
+57,245
+
+504,458
+
+Raw Tons/Place
+
+Raw Tons/S.C.
+No. S.C. /P1ace
+
+Reject %
+
+Clean Tons/S. C.
+
+94.50
+81.5
+
+7.0
+11.6
+22.80
+5.40
+
+Place Time
+
+Mininq
+Maneuverinq
+S.C. Chanqe
+Gas Test & Safety
+Ventilation & Posts
+
+Tram
+
+Productivity - Clean Coal
+
+16
+
+COST OF MINING STATENT
+Base Year 1988
+
+Basis of Estimtes
+
+240
+
+Days of Opration
+Total Production (Clean st) (000)
+
+Daily Production (Clean st)
+
+Approx. st Iworker-day
+
+Cost basis
+A. Direct Opratinq Costs
+* 1. Labor - Salaried
+* 2. Labor - Hourly
+* 3. Benefits - Salaried
+* 4. Benefits - Hourly
+
+5. Supplies - Opratinq
+
+* 6. Supplies - Maintenance
+
+* 7. Power
+* 8. FICA , Uneloymnt Taxes
+* 9. Workmn's Comnsation Insurance
+
+* 10. Black Lunq Comnsation Insurance
+
+* 11. Welfare - Hourly
+12. Welfare - Tonnaqe
+
+* 13. Safety Bxses
+
+* 14. Production , Safety Incentives
+* 15. Accident Costs
+
+16. Reclamtion Fee
+
+17. Federal Black Lun Fee
+* 18. Other Costs
+
+Total
+B.
+*
+
+*
+*
+*
+
+Other Cash Costs
+1. Overhead
+2. Royalties
+3. Miscellaneous Taxes
+
+4. Eqipmt Leasinq Costs
+
+5. Interest Exnse
+
+6. Miscellaneous Incom
+
+Total
+
+C. Other Costs
+* 1. Depreciation
+2. Amrtization of Developmnt Costs
+3. Depletion
+
+Adj. Time St. Data
+
+Total
+
+Total Cost of Mininq
+
+* Fixed Dollars Per Year
+
+504.458
+2,102
+9.550
+Dollars (000)
+
+$/st
+
+11,954.062
+
+1.982
+6.938
+0.091
+1.784
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+14,406.737
+
+28.559
+
+1.000.000
+3,500.000
+
+46.000
+900.000
+
+1.513.374
+1,800.000
+
+340.000
+400.000
+175.000
+340.000
+300.000
+711.790
+150.000
+250.000
+200.000
+75.669
+252.229
+0.000
+
+17
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINE SECTION
+IMPROVED lJTlME BY 60 MINUTES
+
+MISC. HAULE ENTRY ELIMINATED - PARTIA MINE
+ITEM IDENTIFICATION
+
+SECTION 1
+
+SECTION 2
+
+SECTION 3
+
+SECTION 4
+
+SECTION 5
+
+SECTION 6
+
+TOTAL/W'D AV
+
+Minutes Per Shift
+Travel Time
+Lunch Time
+Service Time
+
+480.0
+60.0
+30.0
+
+480.0
+62.0
+30.0
+
+Remaining Oprating Time
+
+388.0
+
+0.0
+385.0
+
+480.0
+58.0
+30.0
+0.0
+392.0
+
+480.0
+62.0
+30.0
+
+390.0
+
+0.0
+
+480.0
+65.0
+30.0
+
+388.0
+
+480.0
+64.0
+30.0
+0.0
+386.0
+
+480.0
+61.7
+30.0
+0.0
+388.3
+
+25.0
+10.2
+22.2
+
+15.5
+18.5
+0.0
+140.9
+247.1
+
+18.0
+12.0
+28.0
+6.0
+4.2
+22.0
+2.0
+3.0
+6.0
+16.8
+17.8
+0.0
+135.8
+249.2
+
+29.4
+15.5
+18.5
+
+Total Downtime
+Remaining Uptime
+
+22.8
+15.0
+21.0
+4.8
+3.0
+30.5
+1.8
+2.0
+5.0
+18.0
+20.0
+0.0
+143.9
+246.1
+
+20.0
+22.0
+0.0
+153.7
+238.3
+
+10.0
+12.0
+21.0
+8.0
+5.0
+35.0
+2.8
+5.3
+4.2
+17.0
+15.0
+0.0
+135.3
+252.7
+
+30.0
+18.2
+19.5
+4.6
+6.8
+38.0
+1.9
+3.0
+2.8
+15.1
+19.5
+0.0
+159.4
+226.6
+
+22.9
+13.7
+21.9
+5.7
+4.3
+30.2
+2.0
+3.5
+4.5
+17.2
+19.0
+0.0
+144.7
+243.6
+
+Unit Shifts/Year
+
+502
+
+480
+
+536
+
+528
+
+354
+
+380
+
+2,780
+
+Cubic Feet/place
+
+1,710.7
+
+1,731.7
+
+1,857.4
+
+1,880.0
+
+1,642.8
+
+1,409.4
+
+1,724.9
+
+7.0
+
+7.0
+12.5
+22.80
+5.40
+
+7.0
+12.7
+22.80
+5.40
+
+7.0
+11.1
+22.80
+5.40
+
+94.50
+66.6
+7.0
+9.5
+22.80
+5.40
+
+24.75
+1.90
+19.44
+0.00
+8.60
+4.68
+59.37
+
+21.62
+1.66
+16.50
+0.00
+8.60
+3.18
+51.57
+
+18.55
+1.43
+18.00
+0.00
+8.60
+4.11
+50.69
+
+22.70
+1.75
+8.25
+0.00
+8.60
+3.86
+45.17
+
+Downtime
+
+Miner
+
+s.C./C.B.
+Belt
+Bolter
+Feeder
+C/PTM
+
+Power
+
+Timbr , Rail
+
+Conditions
+Safety
+
+Model Adjust Delays
+
+Other
+
+Density
+
+Raw Tons/Place
+
+0.0
+
+94.50
+80.8
+
+5.0
+3.8
+
+31.0
+1.0
+
+2.9
+5.8
+
+94.50
+81.8
+
+94.50
+87.8
+
+5.9
+3.6
+28.8
+2.5
+5.0
+2.5
+
+94.50
+88.8
+
+0.0
+
+94.50
+77.6
+
+94.50
+81.5
+7.0
+11.6
+22.80
+5.40
+
+7.0
+11.5
+22.80
+5.40
+
+22.80
+5.40
+
+22.52
+
+22.79
+
+1. 73
+
+1. 75
+
+Total Place Time
+
+0.00
+0.00
+8.60
+3.48
+36.33
+
+0.00
+0.00
+8.60
+3.72
+36.87
+
+24.45
+1.88
+0.00
+0.00
+8.60
+3.83
+38.76
+
+Roof Bolting Place Time
+
+36.00
+
+36.00
+
+38.00
+
+39.00
+
+35.00
+
+32.00
+
+36.28
+
+Places/Unit Shift
+
+6.774
+
+6.703
+
+6.430
+
+4.014
+
+4.901
+
+4.470
+
+5.67
+
+422.7
+103.1
+1.718
+
+423.4
+102.8
+1.713
+
+435.6
+104.9
+1.748
+
+275.3
+69.3
+1.155
+
+293.7
+69.7
+1.162
+
+229.8
+60.9
+1.014
+
+354.5
+86.9
+1.449
+
+212,204
+
+203,220
+
+233,504
+
+145,337
+
+103,953
+
+87,335
+
+985,553
+
+Raw Tons/S.C.
+No.
+
+S.C./Place
+
+Reject '"
+
+Clean Tons/S. C.
+
+11. 7
+
+Place Time
+
+Mining
+Maneuvering
+Misc. Baulaq
+Gas Test , Safety
+Ventilation , Posts
+
+Tram
+
+Productivity - Clean Coal
+
+Tons/Unit Shift
+Tons/Hour
+Tons/Minute
+
+Annual Production, st
+
+18
+
+COST OF MINING STATENT
+Base Year 1988
+Basis of Estimates
+
+Days of Opration
+Total Production (Clean st) (000)
+
+Daily Production (Clean st)
+Approx. st/worker-day
+
+Adj. Time St. Data
+
+Uptime by 60 Minutes
+Without Mine Haulage
+Partial Mine
+
+240
+
+240
+
+504.458
+2,102
+9.550
+
+985.553
+4,106
+22.440
+
+Cost basis
+
+Dollars (000)
+
+$/st
+
+Dollars (000)
+
+A. Direct Oprating Costs
+· 1. Labr - Salaried
+· 2. Labr - Hourly
+· 3. Benefits - Salaried
+· 4. Benetits - Hourly
+
+$/st
+
+1,000.000
+3,500.000
+46.000
+
+1,000.000
+2,800.000
+46.000
+
+· 6. Supplies - Maintenance
+
+1,513.374
+1,800.000
+
+1.982
+6.938
+0.091
+1.784
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+1.015
+2.841
+0.047
+0.731
+3.000
+1.826
+0.345
+0.406
+0.178
+0.345
+0.244
+1.411
+0.152
+0.254
+0.203
+0.150
+0.500
+0.000
+13.646
+
+5. Supplies - Oprating
+
+900.000
+
+340.000
+400.000
+175.000
+· 10. Black Lung Compnsation Insurance
+340.000
+· 11. Welfare - Hourly
+300.000
+12. Weltare - Tonnage
+711.790
+· 13. Safety Exnses
+150.000
+· 14. Prodction , Safety Incentives
+250.000
+· 15. Accident Costs
+200.000
+16. Reclamtion Fee
+75.669
+17. Federal Black Lung F..
+252.229
+· 18. other Costs
+0.000
+Total
+11,954.062
+· 7. Power
+· 8. FICA , Uneloymnt Taxes
+· 9. Workmn's Compnsation Insurance
+
+720.000
+
+2,956.659
+1,800.000
+
+340.000
+400.000
+175.000
+340.000
+240.000
+
+1,390.615
+
+150.000
+250.000
+200.000
+147.834
+492.776
+0.000
+13,448.884
+
+B.
+
+Cash Costs
+. 1.other
+Overhead
+2. Royalties
+3. Miscellaneous Taxes
+
+. 4. Equipmt Leasing Costs
+. 5. Interest Exnse
+. 6. Miscellaneous Income
+Total
+C. other Costs
+· 1. Depreciation
+2. Amrtization of Developnt Cost.
+3. Depletion
+
+Total
+Total Cost of Mining
+
+· Fixed Dollars Per Year
+
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+2,391. 332
+
+0.507
+0.600
+0.000
+0.609
+0.710
+0.000
+2.426
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+835.720
+0.000
+0.000
+835.720
+
+0.848
+0.000
+0.000
+0.848
+
+14,406.737
+
+28.559
+
+16,675.936
+
+16.920
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+
+500.000
+591. 332
+
+0.000
+600.000
+700.000
+0.000
+
+19
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINER SECTION
+IMPROV UPTIM BY 75 MINUTES FOR 25% EFFICIENCY
+
+MISC. HAULAE REDUCED BY 75% - PARTIA MINE
+ITEM IDENTIFICATION
+Minutes Per Shift
+Travel Time
+Lunch Time
+Service Time
+Remaininq Opratinq Time
+
+SECTION 1
+
+SECTION 2
+
+SECTION 3
+
+SECTION 4
+
+SECTION 5
+
+SECTION 6
+
+TOTAL/1 JiV
+
+480.0
+60.0
+30.0
+
+480.0
+62.0
+30.0
+
+480.0
+65.0
+30.0
+0.0
+385.0
+
+480.0
+58.0
+30.0
+0.0
+392.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+64.0
+30.0
+
+480.0
+61.7
+30.0
+0.0
+388.3
+
+8.0
+12.0
+28.0
+6.0
+4.2
+22.0
+2.0
+3.0
+6.0
+
+0.0
+12.0
+21.0
+8.0
+5.0
+35.0
+2.8
+5.3
+4.2
+12.0
+15.0
+0.0
+120.3
+267.7
+
+1.9
+3.0
+2.8
+
+10.1
+19.5
+0.0
+144.4
+241.6
+
+12.9
+13.7
+21.9
+5.7
+4.3
+30.2
+2.0
+3.5
+4.5
+12.2
+19.0
+0.0
+129.7
+258.6
+
+0.0
+390.0
+
+388.0
+
+Total Downtime
+Remaininq Uptime
+
+12.8
+15.0
+21.0
+4.8
+3.0
+30.5
+1.8
+2.0
+5.0
+13.0
+20.0
+0.0
+128.9
+261.1
+
+15.0
+10.2
+22.2
+5.0
+3.8
+31.0
+1.0
+2.9
+5.8
+10.5
+18.5
+0.0
+125.9
+262.1
+
+17.8
+0.0
+120.8
+264.2
+
+19.4
+15.5
+18.5
+5.9
+3.6
+28.8
+2.5
+5.0
+2.5
+15.0
+22.0
+0.0
+138.7
+253.3
+
+Unit Shifts/Year
+
+502
+
+480
+
+536
+
+528
+
+354
+
+380
+
+2,780
+
+Cuic Feet/p1ace
+
+1,710.7
+
+1,731. 7
+
+1,857.4
+
+1,880.0
+
+1,642.8
+
+1,409.4
+
+1,724.9
+
+14.84
+1.43
+18.00
+0.00
+8.60
+
+18.16
+1.75
+
+0.0
+
+0.0
+
+386.0
+
+Downtime
+
+Miner
+
+S.C./C.H.
+
+Belt
+Bolter
+Feeder
+C/P'l
+Power
+Timbr , Rail
+Conditions
+Safety
+Model Adjust
+
+Other
+
+Delays
+
+Denaity
+
+1l.8
+
+94.50
+80.8
+7.0
+
+94.50
+81.8
+
+18.01
+
+Total Place Time
+
+19.56
+1.88
+6.36
+0.00
+8.60
+3.83
+40.23
+
+19.80
+1.90
+19.44
+0.00
+8.60
+4.68
+54.42
+
+17.30
+
+5.17
+0.00
+8.60
+3.48
+37.00
+
+18.23
+1.75
+5.28
+0.00
+8.60
+3.72
+37.59
+
+Roof Boltinq Place Time
+
+20.00
+
+20.00
+
+20.00
+
+20.00
+
+Placea/Unit Shift
+
+7.058
+
+6.973
+
+6.568
+
+440.4
+101.2
+
+440.5
+100.8
+
+445.0
+101.1
+
+1. 680
+
+2ll,419
+
+20.0
+18.2
+19.5
+4.6
+6.8
+38.0
+
+94.50
+94.50
+94.50
+94.50
+88.8
+77.6
+66.6
+81.5
+7.0
+7.0
+7.0
+7.0
+7.0
+7.0
+No. S.C./P1ace
+1l.5
+11. 7
+12.5
+12.7
+11.1
+9.5
+1l.6
+Reject %
+22.80
+22.80
+22.80
+22.80
+22.80
+22.80
+22.80
+Clean Tons/S.C.
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+- - - - -- - - - --- - - - - - - - - - - - - - - -- - -- - - - - - - --- - - - - - - - - - -- - - -- - -- - - - --- --- - --- --- - -- - ---- - -- - -- --- -- - - -- -- --- --- --- ---Raw Tona/P1ace
+Raw Tona/S.C.
+
+94.50
+87.8
+
+Place Time
+
+Mininq
+Maneuverinq
+Misc. Hau1aqe
+Gas Teat , Safety
+
+Ventilation , Poata
+Tram
+
+1. 73
+
+1. "
+
+16.50
+0.00
+8.60
+3.18
+47.24
+
+1l.33
+
+46.98
+
+4.ll
+
+0.00
+8.60
+3.86
+43.70
+
+20.00
+
+20.00
+
+20.00
+
+4.655
+
+5.667
+
+5.143
+
+6.ll
+
+1. 684
+
+319.2
+75.6
+1.260
+
+339.6
+76.1
+1.268
+
+264.4
+65.7
+1.094
+
+381.4
+88.2
+1.470
+
+238,511
+
+168,534
+
+120,204
+
+Productivity - Clean Coal
+
+TonS/Unit Shift
+Tons/Hour
+Tona/Minute
+
+Annual Production, at
+
+1. 687
+
+221,082
+
+100,471 1,060,222
+
+20
+
+COST OF MINING STATEMNT
+Base Year 1988
+Basia of Eatimatea
+
+Total Production (Clean at) (000)
+
+Daily Production (Clean at)
+Approx. at/worker-day
+Cost basia
+A. Direct Opratinq Coata
+* 1. Labor - Salaried
+* 2. Labr - Hourly
+* 3. Benefits - Salaried
+* 4. Benefits - Hourly
+
+5. Suppliea - Opratinq
+
+* 6. Supplies - Mantenance
+* 7. Power
+
+* 8. FICA , Uneloymnt Taxes
+* 9. Workmn' a Compnsation Inaurance
+
+* 10. Black Lunq Comnaation Inaurance
+* 11. Welfare - Hourly
+
+12. Welfare - Tonnge
+
+* 13. Safety Exnaea
+
+* 14. Production , Safety Incentivea
+* 15. Accident Costa
+16. Reclamtion Fee
+17. Fedral Black Lunq Fe.
+* 18. other Costs
+
+Total
+
+B. Other Cash Costa
+* 1. Overhead
+2. Royalties
+3. Miscellaneoua Taxes
+
+* 4. Equipmnt Leaainq Coats
+
+* 5. Interest Exna.
+
+* 6. Miacellaneous Income
+
+Total
+*
+
+Other Coata
+1. Depreciation
+
+2. Amrtization of Developmnt Costa
+3. Depletion
+
+Total
+Total Coat of Mininq
+* Fixed Dollars Per Year
+
+1,060.222
+
+504.458
+2,102
+
+4,418
+24.140
+
+11.550
+Dollara (000)
+
+1,000.000
+3,500.000
+
+46.000
+900.000
+
+1,513.374
+1,800.000
+
+340.000
+400.000
+175.000
+340.000
+300.000
+711.790
+150.000
+250.000
+200.000
+75.6611
+
+252.229
+0.000
+11,1154.062
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+
+Uptime by 75 Minutes for 25% Efficiency
+Mine Haulage Reduced by 75%
+Partial Mine
+
+240
+
+240
+
+Days of Opration
+
+C.
+
+Adj. Time St. Data
+
+$/at
+1.1182
+6.1138
+
+o. on
+
+1. 784
+
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.5115
+
+1.411
+0.2117
+0.4116
+
+0.396
+0.150
+0.500
+0.000
+23.697
+0.1191
+
+0.600
+0.000
+1.189
+0.1191
+
+Dollars (000)
+
+1,000.000
+2,800.000
+46.000
+720.000
+
+3,180.666
+1,800.000
+340.000
+400.000
+175.000
+340.000
+240.000
+
+1,4115.973
+
+150.000
+250.000
+200.000
+
+$/at
+0.1143
+
+2.641
+0.043
+0.679
+3.000
+1.698
+0.321
+0.377
+0.165
+0.321
+0.226
+1.411
+0.141
+0.236
+0.1811
+
+1511.034
+
+530.111
+0.000
+13,826,784
+
+0.150
+0.500
+0.000
+13.041
+
+500.000
+636.134
+0.000
+600.000
+700.000
+0.000
+
+0.472
+0.600
+0.000
+0.566
+0.660
+0.000
+
+0.000
+3.772
+
+2,436.134
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.0110
+
+835.720
+0.000
+0.000
+835.720
+
+0.788
+0.000
+0.000
+0.788
+
+14,406.737
+
+28.5511
+
+17,0118.637
+
+16.127
+
+1,1102.675
+
+2.2118
+
+21
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINE SECTION
+
+IMPROV UPTIME BY 75 MINUTES FOR 50% EFICIENCY
+MISC. HAULE REDUCED BY 50% - PARTIA MINE
+ITEM IDENTIFICATION
+Minutes Per Shift
+Travel Time
+Lunch Time
+Service Time
+Remaining Oprating Time
+
+SECTION 1
+
+SECTION 2
+
+SECTION 3
+
+SECTION 4
+
+SECTION 5
+
+SECTION 6
+
+TOTAL/WTD AV
+
+480.0
+60.0
+30.0
+0.0
+390.0
+
+480.0
+62.0
+30.0
+
+480.0
+65.0
+30.0
+
+385.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+64.0
+30.0
+
+388.0
+
+480.0
+58.0
+30.0
+0.0
+392.0
+
+480.0
+61.7
+30.0
+0.0
+388.3
+
+0.0
+
+0.0
+
+0.0
+
+386.0
+
+Downtime
+
+0.0
+12.8
+8.0
+19.4
+20.0
+15.0
+12.9
+12.0
+18.2
+15.0
+10.2
+12.0
+15.5
+13.7
+Belt
+21.0
+18.5
+19.5
+21.0
+22.2
+28.0
+21.9
+Bolter
+5.9
+8.0
+4.6
+4.8
+5.0
+6.0
+5.7
+Feeder
+5.0
+4.2
+3.6
+6.8
+3.0
+3.8
+4.3
+C/PTM
+28.8
+35.0
+30.5
+31.0
+22.0
+38.0
+30.2
+Power
+1.0
+2.0
+2.5
+2.8
+1. 9
+1.8
+2.0
+Timbr , Rail
+5.0
+5.3
+2.0
+2.9
+3.0
+3.0
+3.5
+Conditions
+6.0
+2.5
+4.2
+5.0
+5.8
+2.8
+4.5
+Safety
+15.0
+13.0
+10.5
+11.8
+12.0
+10.1
+12.2
+Model Adjust Delays
+22.0
+15.0
+20.0
+18.5
+17.8
+19.5
+19.0
+Other
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+Total Downtime
+120.8
+138.7
+120.3
+128.9
+125.9
+144.4
+129.7
+Remaining Uptime
+253.3
+261.1
+264.2
+267.7
+258.6
+262.1
+241.6
+- - - - - - - -- -- - - - - - - -- ---- - - - -- - -- - - -- - -- - - - - - - - - - - --------- ---- -- -- - - ---- - - --- - -- -- -- - --- - - --- -- -- ---- -----------Unit Shifts/Year
+502
+480
+536
+528
+354
+380
+2,780
+Miner
+
+S.C./C.H.
+
+Cuic Feet/p1aces
+
+Density
+
+Raw Tons/Place
+Raw Tons/S.C.
+No. S.C./P1ace
+Reject %
+
+Clean Tons/S. C.
+
+1,880.0
+
+1,710.7
+
+1,731. 7
+
+7.0
+11.5
+22.80
+5.40
+
+7.0
+11.7
+22.80
+5.40
+
+7.0
+12.5
+22.80
+5.40
+
+94.50
+88.8
+7.0
+12.7
+22.80
+5.40
+
+15.01
+
+15.20
+
+1. 73
+
+1. 75
+
+16.50
+1.90
+19.44
+0.00
+8.60
+4.68
+51.12
+
+94.50
+80.8
+
+94.50
+11.8
+
+1,857.4
+
+94.50
+87.8
+
+1,642.8
+
+1,409.4
+
+1,724.9
+
+7.0
+
+7.0
+9.5
+22.80
+5.40
+
+11.6
+22.80
+5.40
+
+14.42
+
+16.50
+0.00
+8.60
+3.18
+44.36
+
+12.37
+1.43
+18.00
+0.00
+8.60
+4.11
+44.50
+
+15.14
+1.75
+14.28
+0.00
+8.60
+3.86
+43.62
+
+94.50
+77.6
+
+11.1
+22.80
+5.40
+
+94.50
+66.6
+
+94.50
+11.5
+7.0
+
+Place Time
+
+Mining
+Maneuvering
+Misc. Haulage
+
+Total Place Time
+
+9.90
+0.00
+8.60
+3.48
+38.72
+
+10.45
+0.00
+8.60
+3.72
+39.72
+
+16.30
+1.88
+12.60
+0.00
+8.60
+3.83
+43.21
+
+Roof Bolting Place Time
+
+38.00
+
+38.00
+
+40.00
+
+40.00
+
+35.00
+
+35.00
+
+37.97
+
+Places/Unit Shift
+
+6.743
+
+6.599
+
+6.115
+
+4.955
+
+6.035
+
+5.429
+
+6.04
+
+420.8
+96.7
+1.611
+
+416.8
+95.4
+1.590
+
+414.3
+94.1
+1.568
+
+339.8
+80.5
+1.341
+
+361. 6
+
+81.1
+1.351
+
+279.1
+69.3
+1.155
+
+376.6
+87.2
+1.453
+
+211,219
+
+200,076
+
+222,060
+
+179,412
+
+128,017
+
+106,055
+
+1,046,838
+
+Gas Test , Safety
+Ventilation , Posts
+
+Tram
+
+1. 66
+
+Productivity - Clean Coal
+
+Tons/Unit Shift
+Tons/Hour
+Tons/Minute
+
+Annual Production, st
+
+22
+
+COST OF MINING STATENT
+Base Year 1988
+
+Basis of Batimatea
+
+Adj. Time St. Data
+
+240
+
+240
+
+Days of Opration
+Total Production (Clean at) (000)
+
+Daily Production (Clean at)
+Approx. at/worker-day
+
+1,046.838
+4,362
+23.835
+
+504.458
+2,102
+9.550
+
+$/st
+
+Coat basia
+
+Dollars (000)
+
+A. Direct Opratinq Costa
+* 1. Labor - Salaried
+* 2. Labor - Hourly
+* 3. Benefits - Salaried
+* 4. Benefits - Hourly
+
+1,000.000
+3,500.000
+46.000
+
+1.982
+6.938
+0.091
+
+900.000
+
+1. 784
+
+* 6. Supplies - Maintenance
+
+1,513.374
+1,800.000
+340.000
+
+5. Suppliea - Opratinq
+
+* 7. Power
+* 8. FICA , Uneloymnt Taxes
+* 9. Workmn' a Comnaation Insurance
+* 10. Black Lunq Compnsation Insurance
+* 11. Welfare - Hourly
+12. Welfare - Tonnage
+* 13. Safety Expenaea
+* 14. Production , Safety Incentives
+* 15. Accident Coata
+
+16. Reclamtion F_
+
+17. Federal Black Lunq F_
+* 18. Other Costa
+
+B. Other Cash Coat
+
+Total
+
+2. Royalties
+3. Miscellaneoua Taxes
+
+* 4. Equipmt Leaainq Coata
+
+* 5. Interest Exnae
+
+* 6. Miacellaneoua Income
+
+Total
+
+C. Other Costa
+* 1. Depreciation
+2. Amrtization of Developmnt Coata
+3. Depletion
+
+Total
+
+Total Coat of Mininq
+
+* Fixed Dollars Per Year
+
+Dollars (000)
+
+$/at
+
+400.000
+175.000
+340.000
+300.000
+711.790
+150.000
+250.000
+200.000
+75.669
+252.229
+0.000
+11,954.062
+
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+200.000
+157.026
+523.419
+0.000
+13,759.047
+
+0.955
+2.675
+0.044
+0.688
+3.000
+1.719
+0.325
+0.382
+0.167
+0.325
+0.229
+1.411
+0.143
+0.239
+0.191
+0.150
+0.500
+0.000
+13.143
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+500.000
+628.103
+0.000
+600.000
+700.000
+0.000
+2,428.103
+
+0.478
+0.600
+0.000
+0.573
+0.669
+0.000
+2.319
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+835.720
+0.000
+0.000
+835.720
+
+0.798
+0.000
+0.000
+0.798
+
+14,406.737
+
+28.559
+
+17,022.870
+
+16.261
+
+a
+
+* 1. Overhead
+
+Uptime by 75 Minutes for 50' Efficiency
+Mine Haulage Reduced by 50'
+Partial Mine
+
+1,000.000
+2,800.000
+46.000
+720.000
+
+3,140.514
+1,800.000
+340.000
+400.000
+175.000
+340.000
+240.000
+
+1,477.088
+150.000
+250.000
+
+23
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINER SECTION
+IMPROV UPTIME BY 510 MINUTES FOR 50' EFICIENCY
+
+MISC. HAULE REDUCED BY 75' - PARTIA MINE
+ITEM IDENTIFICATION
+
+Minutes Per Shift
+Travel Time
+Lunch Time
+Service Time
+Remaining Oprating Time
+
+SECTION 1
+
+SECTION 2
+
+SECTION 3
+
+SECTION 4
+
+SECTION 5
+
+SBCfION 6
+
+TOTAL/fD AV
+
+480.0
+60.0
+30.0
+0.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+65.0
+30.0
+
+480.0
+58.0
+30.0
+0.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+64.0
+30.0
+
+480.0
+
+3510.0
+
+0.0
+385.0
+
+3512.0
+
+0.0
+386.0
+
+61. 7
+
+30.0
+0.0
+388.3
+
+Downtime
+
+Miner
+
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+15.0
+12.0
+18.2
+10.2
+12.0
+15.5
+13.7
+21.0
+21.0
+18.5
+l!.5
+22.2
+28.0
+21.51
+Bolter
+4.8
+8.0
+5.0
+6.0
+5.51
+4.6
+5.7
+Feeder
+3.0
+5.0
+3.6
+6.8
+3.8
+4.2
+4.3
+C/PTM
+30.5
+35.0
+38.0
+31.0
+22.0
+28.8
+30.2
+Power
+2.8
+1.8
+1.0
+2.5
+1. 51
+2.0
+2.0
+Timbr , Rail
+2.0
+5.0
+5.3
+3.0
+2.51
+3.0
+3.5
+Conditions
+4.2
+5.0
+5.8
+2.5
+2.8
+4.5
+6.0
+Safety
+11.0
+13.0
+10.0
+8.1
+8.5
+51.8
+10.2
+Model Adjust Delays
+15.0
+20.0
+18.5
+22.0
+l!.5
+17.8
+l!.O
+Other
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+0.0
+Total Downtime
+114.1
+108.51
+117.3
+118.3
+122.4
+110.8
+114.8
+Remaining Uptime
+275.51
+2651.7
+2751.1
+274.2
+274.7
+263.6
+273.4
+- - - - - - - - - -- - - - - - - - - -- - - - - - - - --- - --- -- -- -- - - - ---- - --- - -------- -- - - - -- - --- ---- - - - - -- --- --- ------ -- -- - - --- -- - -----Unit Shifts/Year
+502
+528
+354
+480
+536
+380
+2,780
+
+S.C./C.H.
+Belt
+
+Cuic Feet/Place
+Density
+
+1,710.7
+
+1,731.7
+
+514.50
+
+514.50
+
+1,857.4
+'4.50
+
+1,880.0
+'4.50
+
+1,642.8
+514.50
+
+1,4051.4
+
+14.50
+66.6
+
+1,724.'
+
+'4.50
+
+80.8
+88.8
+77.6
+81.8
+87.8
+81.5
+Raw Tons/S.C.
+7.0
+7.0
+7.0
+7.0
+7.0
+7.0
+7.0
+No. S.C./Place
+11.5
+11. 7
+12.7
+11.1
+51.5
+12.5
+11.6
+Reject ,
+22.80
+22.80
+22.80
+22.80
+22.80
+22.80
+22.80
+Clean Tons/S.C.
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+- - - - - - - - - -- - - - - - - - - - -- - -- - - - --- --- - - - - - - -- -- - -- - --- --- ----- --- --- - --- --- ---- - - - - --- - - ------ - - ---- --- - - -- --------
+
+Raw Tons/Place
+
+Place Time
+
+Mining
+Maneuvering
+Misc. Haulage
+
+15.01
+
+15.20
+
+1. 73
+
+1. 75
+
+Places/Unit Shift
+
+8.116
+
+8.078
+
+7.417
+
+5.374
+
+6.080
+
+5.5123
+
+6. '6
+
+506.5
+110.1
+
+510.3
+
+368.5
+80.5
+1.341
+
+364.3
+81.1
+1.351
+
+304.5
+
+434.5
+
+l!4,5651
+
+128,5173
+
+16.50
+14.42
+12.37
+16.30
+15.14
+1. 510
+1.66
+1.43
+1.88
+1.75
+5.17
+151.44
+16.50
+5.28
+6.36
+18.00
+11.33
+Gas Test , Safety
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+0.00
+Ventilation , Posts
+8.60
+8.60
+8.60
+8.60
+8.60
+8.60
+8.60
+Tram
+3.48
+4.68
+3.18
+4.11
+3.72
+3.83
+3.86
+Total Place Time
+33.5151
+51.12
+44.36
+44.50
+34.55
+36.t7
+40.67
+- - - - - - - - - -- - - - - - - - - - -- --- - - - - --- - - - - - ---- - - - --- - - ---- -- - - -------- - - -- --- ---- - - - - --- -- ------ ------ --- - ----------Roof Bolting Place Till
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+20.00
+
+Productivity - Clean Coal
+
+Tons/Unit Shift
+Tons/Hour
+Tons/Minute
+
+Annual Production, st
+
+1. 836
+
+1.828
+
+502.5
+110.0
+1.833
+
+254,247
+
+244,5136
+
+2651,367
+
+1051.7
+
+651.3
+
+1.155
+
+'5.1
+
+1.585
+
+115,7121,207,804
+
+24
+
+COST OF MINING STATEMENT
+Base Year 1988
+
+Basis of Estimates
+
+Adj. Time St. Data
+
+Days of Opration
+
+240
+
+Total Production (Clean st) (000)
+
+504.458
+2,102
+9.550
+
+Daily Production (Clean st)
+Approx. st/worker-day
+
+Uptime by 90 Minutes for 50% Efficiency
+Mine Haulage Reduce by 75%
+Partial Mine
+
+240
+
+1,207.804
+5,033
+27.500
+
+Cost basis
+
+Dollars (000)
+
+$/st
+
+Dollars (000)
+
+$/st
+
+A. Direct Opratinq Costs
+* 1. Labor - Salaried
+* 2. Labor - Hourly
+* 3. Benefits - Salaried
+* 4. Benefits - Hourly
+
+1,000.000
+3,500.000
+46.000
+
+1.982
+6.938
+0.091
+1.784
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+1,000.000
+2,800.000
+46.000
+
+0.828
+2.318
+0.038
+0.596
+3.000
+1.490
+0.282
+0.331
+0.145
+0.282
+0.199
+1.411
+0.124
+0.207
+0.166
+0.150
+0.500
+0.000
+12.066
+
+5. Supplies - Opratinq
+
+* 6. Supplies - Maintenance
+
+* 7. Power
+* 8. FICA , Unemloymnt Taxes
+* 9. Workmn's Compnsation Insurance
+* 10. Black Lunq Compnsation Insurance
+* 11. Welfare - Hourly
+12. Welfare - Tonnaqe
+* 13. Safety Expenses
+* 14. Production , Safety Incentives
+* 15. Accident Costs
+
+16. Reclamtion Fee
+17. Federal Black Lunq Fee
+* 18. Other Costs
+
+Total
+B.
+*
+
+*
+*
+*
+
+Other Cash Costs
+1. Overhead
+2. Royalties
+3. Miscellaneous Taxes
+4. Equipmnt Leasinq Costs
+
+5. Interest Exnse
+
+6. Miscellaneous Income
+
+Total
+C.
+*
+
+Other Costs
+1. Depreciation
+
+2. Amrtization of Developmnt Costs
+3. Depletion
+
+Total
+Total Cost of Mininq
+
+* Fixed Dollars Per Year
+
+900.000
+
+1,513.374
+1,800.000
+
+340.000
+400.000
+175.000
+340.000
+300.000
+711.790
+150.000
+250.000
+200.000
+75.669
+252.229
+0.000
+11,954.062
+
+720.000
+
+3,623.412
+1,800.000
+340.000
+400.000
+175.000
+340.000
+240.000
+1,704.211
+150.000
+250.000
+200.000
+181.171
+603.902
+0.000
+
+14,573.696
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+
+500.000
+724.683
+0.000
+600.000
+700.000
+0.000
+
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+2,524.683
+
+0.414
+0.600
+0.000
+0.497
+0.580
+0.000
+2.090
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+835.720
+0.000
+0.000
+835.720
+
+0.692
+0.000
+0.000
+0.692
+
+14,406.737
+
+28.559
+
+17,934.099
+
+14.849
+
+25
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINE SECTION
+
+IMPROV UPTIM BY 90 MINUTES FOR 50% EFICIENCY
+
+MISC. BAUL ENTRY ELIMINATED - PARTIA MI
+ITEM IDENTIFICATION
+
+SECTION 1
+
+SBCTION 2
+
+SBCTION 3
+
+SBCTION 4
+
+SBCTION 5
+
+SECTION 6
+
+TOTAL/fD AV
+
+Minutes Per Shift
+Travel Time
+Lunch Till
+Service Time
+
+480.0
+60.0
+30.0
+
+480.0
+65.0
+30.0
+0.0
+385.0
+
+480.0
+58.0
+30.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+64.0
+30.0
+
+480.0
+
+0.0
+390.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+0.0
+15.0
+21.0
+4.8
+3.0
+30.5
+1.8
+
+0.0
+10.2
+22.2
+5.0
+3.8
+31.0
+1.0
+
+0.0
+12.0
+28.0
+6.0
+4.2
+22.0
+2.0
+3.0
+6.0
+
+0.0
+12.0
+21.0
+8.0
+
+0.0
+18.2
+19.5
+
+Reining Oprating Till
+Downtill
+
+Miner
+
+S.C./C.H.
+
+Belt
+Bolter
+Feeder
+
+C/PTM
+
+Power
+
+Timbr , Rail
+
+Conditions
+Safety
+
+2.0
+5.0
+11.0
+20.0
+0.0
+
+2.11
+
+5.8
+8.5
+18.5
+0.0
+
+11.8
+
+0.0
+392.0
+0.0
+15.5
+18.5
+
+5.9
+3.6
+28.8
+2.5
+5.0
+2.5
+13.0
+
+5.0
+
+22.0
+0.0
+117.3
+274.7
+
+35.0
+2.8
+5.3
+4.2
+10.0
+15.0
+0.0
+118.3
+269.7
+
+0.0
+
+386.0
+
+61. 7
+
+30.0
+0.0
+388.3
+
+4.6
+6.8
+38.0
+loll
+3.0
+2.8
+8.1
+19.5
+0.0
+
+122.4
+263.6
+
+0.0
+13.7
+21.9
+5.7
+4.3
+30.2
+2.0
+3.5
+4.5
+10.2
+19.0
+0.0
+114.8
+273.4
+
+Remining Uptill
+
+114.1
+275.9
+
+108.11
+
+279.1
+
+17.8
+0.0
+110.8
+274.2
+
+Unit Shifts/Year
+
+502
+
+480
+
+536
+
+528
+
+354
+
+380
+
+2,780
+
+15.20
+
+211.27
+
+16.30
+1.88
+0.00
+0.00
+8.60
+3.83
+30.61
+
+16.50
+
+Total Place Time
+
+15.01
+1.73
+0.00
+0.00
+8.60
+3.48
+28.82
+
+19.44
+0.00
+8.60
+4.68
+51.12
+
+14.42
+1.66
+16.50
+0.00
+8.60
+3.18
+44.36
+
+12.37
+1.43
+18.00
+0.00
+8.60
+4.11
+44.50
+
+15.14
+1.75
+8.25
+0.00
+8.60
+3.86
+37.60
+
+Roof Bolting Place Time
+
+28.00
+
+211.00
+
+30.00
+
+31.00
+
+27.00
+
+26.00
+
+28.73
+
+5.923
+
+7.78
+
+304.5
+69.3
+1.155
+
+486.9
+106.5
+1.775
+
+Model Adjust Delays
+
+Other
+
+Total Downtime
+
+- - - - -- - - - ------ - --- - --- - - -- - --- ---- -- -- - - -- - ----- ---- ---- -- ---- - -- - - --- - ---- ---- - -- - ------------ ---- ---- -- --- --1,642.8
+1,880.0
+1,4011.4
+Cuic Feet/Place
+1,857.4
+1,724.11
+1,710.7
+1,731. 7
+94.50
+94.50
+Density
+114.50
+94.50
+114.50
+94.50
+114.50
+88.8
+77.6
+66.6
+Raw Tons/Place
+87.8
+81.5
+80.8
+81.8
+7.0
+7.0
+Raw Tons/S.C.
+7.0
+7.0
+7.0
+7.0
+7.0
+12.7
+11.1
+No. S.C./Place
+11.5
+12.5
+11.6
+11.5
+11.7
+22.80
+22.80
+Reject %
+22.80
+22.80
+22.80
+22.80
+22.80
+Clean Tons/S.C.
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+Place Till
+
+Mining
+Maneuverinq
+Misc. Haulage
+Gas Test , Safety
+Ventilation , Post.
+
+Tram
+
+Places/Unit Shift
+
+1. 75
+
+0.00
+0.00
+8.60
+3.72
+
+1. 90
+
+9.572
+
+11.536
+
+8.959
+
+5.374
+
+6.080
+
+597.3
+129.11
+
+2.165
+
+602.3
+129.5
+2.158
+
+607.0
+132.8
+2.214
+
+368.5
+80.5
+1.341
+
+364.3
+81.1
+1.351
+
+299,850
+
+28!,122
+
+325,339
+
+194,5611
+
+128,973
+
+Productivity - Clean Coal
+
+Tons/Unit Shift
+Tons/Hour
+Tons/Minute
+
+Anual Production, st
+
+115,712 1,353,565
+
+26
+
+COSf OF MINING STATEMENT
+Baae Year 1988
+
+Baaia of Eatimatea
+
+fotal Production (Clean at) (000)
+
+Daily Production (Clean at)
+Approx. at/worker-day
+Coat baaia
+A. Direct Opratinq Coata
+* 1. Labr - Salaried
+* 2. Labr - Hourly
+* 3. Benefita - Salaried
+* 4. Benefita - Hourly
+
+5. Suppliea - Opratinq
+
+* 6. Suppliea - Maintenance
+
+* 7. Power
+* 8. FICA , Uneloymnt faxea
+* 9. Wor~n' a Compnaation Inauranoe
+* 10. Black Lunq Compnaation Inaurance
+* 11. Welfare - Hourly
+12. Welfare - fonnaqe
+* 13. Safety Expenaea
+* 14. Prodction , Safety Incentivea
+* 15. Accd8nt Coata
+
+16. Reclamtion F_
+17. Fed8ral Black Lunq F_
+
+fota1
+
+B. Other Caah Coata
+* 1. OVerhead
+2. Royaltiea
+3. Miace1laneoua Taxea
+
+* 4. Equ~t Leaainq Coata
+
+* 5. Intereat Exnae
+
+* 6. Miace11aneoua Income
+
+Total
+C. Other Coata
+* 1. Depreciation
+2. Amrtization of Developmnt Coata
+3. Depletion
+
+Total
+Total Coat of Mininq
+
+* Fixed Do11ara Per Year
+
+1,353.565
+5,640
+30.819
+
+504.458
+2,102
+9.550
+Dollara (000)
+
+Uptime by 90 Minutea for 50' Efficiency
+Mine Haulage Eliminated
+Partial Mine
+
+240
+
+240
+
+Daya of Opration
+
+* 18. Other Coata
+
+Adj. Time St. Data
+
+$/at
+
+Dollara (000)
+
+1,000.000
+2,800.000
+46.000
+
+$/at
+
+400.000
+175.000
+340.000
+300.000
+711.790
+150.000
+250.000
+200.000
+75.669
+252.229
+0.000
+11,954.062
+
+1.982
+6.938
+0.091
+1.784
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+15,311.393
+
+0.739
+2.069
+0.034
+0.532
+3.000
+1.330
+0.251
+0.296
+0.129
+0.251
+0.177
+1.411
+0.111
+0.185
+0.148
+0.150
+0.500
+0.000
+11.312
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+500.000
+812.140
+0.000
+600.000
+700.000
+0.000
+2,612.140
+
+0.369
+0.600
+0.000
+0.443
+0.517
+0.000
+1.930
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+835.720
+0.000
+0.000
+835.720
+
+0.617
+0.000
+0.000
+0.617
+
+14,406.737
+
+28.559
+
+18,759.252
+
+13.859
+
+1,000.000
+3,500.000
+46.000
+900.000
+1,513.374
+1,800.000
+340.000
+
+720.000
+4,060.695
+1,800.000
+340.000
+400.000
+175.000
+340.000
+240.000
+l,90!L880
+150.000
+250.000
+200.000
+203.036
+
+676.783
+0.000
+
+27
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINE SBCTION
+IMPROVD UPTIME BY 60 MINUTES FOR 75' ErICIBNCY
+
+MISC. HAUL ENTRY ELIMINATED - PARTIA MINE
+ITE IDBNTIFICATION
+
+SECTION 1
+
+SBCTION 2
+
+SECTION 3
+
+SBCTION 4
+
+SBCTION 5
+
+S~ION 6
+
+TOTAL/WD AV
+
+Minutea Per Shi ft
+
+480.0
+60.0
+30.0
+0.0
+
+480.0
+65.0
+30.0
+
+HO.O
+
+480.0
+58.0
+30.0
+0.0
+392.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+64.0
+30.0
+
+Raininq Opratinq Time
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+
+Travel Time
+Lunch Time
+Service Time
+
+29.4
+15.5
+18.5
+
+30.0
+18.2
+19.5
+4.6
+6.8
+38.0
+
+15.1
+19.5
+0.0
+159.4
+226.6
+
+144.7
+243.6
+
+Downtime
+
+15.5
+18.5
+0.0
+140.9
+247.1
+
+28.8
+2.5
+5.0
+2.5
+20.0
+22.0
+0.0
+153.7
+238.3
+
+10.0
+12.0
+21.0
+8.0
+5.0
+35.0
+2.8
+5.3
+4.2
+17.0
+15.0
+0.0
+135.3
+252.7
+
+502
+
+480
+
+536
+
+528
+
+354
+
+380
+
+2,780
+
+1,710.7
+
+1,731.7
+
+1,857.4
+
+1,880.0
+
+1,642.8
+
+1,409.4
+
+1,724.9
+
+Remaininq Upti_
+Unit Shifta/Year
+
+Cuic Feet/p1ace
+
+S.C./C.B.
+Belt
+
+Bolter
+Feeder
+C/PTM
+
+Power
+
+Timbr , Rail
+Conditiona
+Safety
+
+Model Adjuat De1aya
+
+Other
+
+Total Downti_
+
+25.0
+10.2
+22.2
+5.0
+3.8
+31.0
+1.0
+
+2.9
+5.8
+
+0.00
+0.00
+8.60
+3.72
+27.05
+
+10.56
+1.43
+18.00
+0.00
+8.60
+4.11
+42.70
+
+12.92
+1.75
+8.25
+0.00
+8.60
+3.86
+35.39
+
+26.00
+
+27.00
+
+28.00
+
+29.00
+
+25.00
+
+24.00
+
+26.73
+
+9.242
+
+9.136
+
+8.829
+
+4.892
+
+5.981
+
+5.307
+
+7.44
+
+576.7
+140.6
+2.343
+
+577.1
+140.1
+2.335
+
+598.2
+144.0
+2.400
+
+335.5
+84.5
+1.408
+
+358.4
+85.1
+1.418
+
+272.8
+72.2
+1.204
+
+465.8
+114.1
+1.902
+
+289,499
+
+276,990
+
+320,630
+
+177,142
+
+126,869
+
+Total Place Time
+
+0.00
+0.00
+8.60
+3.48
+26.63
+
+Roof Bo1tinq Place Time
+P1acea/Unit Shift
+
+Mininq
+
+Maeuverinq
+Miac.
+
+Baulaq
+
+Gaa Teat , Safety
+Ventilation , Poata
+
+Tram
+
+Productivity - Clean Coal
+Tona/Unit Shift
+
+Tona/Hour
+Tona/Minute
+
+Annual Production, at
+
+2.0
+3.5
+4.5
+17.2
+19.0
+0.0
+
+12.31
+1.66
+16.50
+0.00
+8.60
+3.18
+42.25
+
+1. 75
+
+Place Ti_
+
+30.2
+
+14.09
+1.90
+19.44
+0.00
+8.60
+4.68
+48.71
+
+12.97
+
+1. 73
+
+Clean Tona/S. C.
+
+94.50
+66.6
+
+5.7
+4.3
+
+13.92
+1.88
+0.00
+0.00
+8.60
+3.83
+28.23
+
+12.82
+
+Reject'
+
+94.50
+77.6
+7.0
+11.1
+22.80
+5.40
+
+1.9
+3.0
+2.8
+
+21. 9
+
+7.0
+12.5
+22.80
+5.40
+
+7.0
+11.5
+22.80
+5.40
+
+Raw Tona/P1ace
+Raw Tona/S.C.
+No. S.C./P1ace
+
+5.9
+3.6
+
+22.9
+13.7
+
+94.50
+88.8
+7.0
+12.7
+22.80
+5.40
+
+94.50
+81.8
+7.0
+11.7
+22.80
+5.40
+
+Denaity
+
+0.0
+
+386.0
+
+18.0
+12.0
+28.0.
+6.0
+4.2
+22.0
+2.0
+3.0
+6.0
+16.8
+17.8
+0.0
+135.8
+249.2
+
+22.8
+15.0
+21.0
+4.8
+3.0
+30.5
+1.8
+2.0
+5.0
+18.0
+20.0
+0.0
+143.9
+246.1
+
+Miner
+
+0.0
+
+385.0
+
+61. 7
+
+30.0
+0.0
+388.3
+
+94.50
+80.8
+
+94.50
+87.8
+
+7.0
+9.5
+22.80
+5.40
+
+94.50
+81.5
+
+7.0
+11.6
+22.80
+5.40
+
+103,681 1,294,813
+
+28
+
+COST OF MINING STATENT
+Base Year 1988
+
+Basis of Estimates
+
+Adj. Tim St. Data
+
+Opti_ by 60 Minutes for 75' Efficiency
+Mine Haulaqø Eliminated
+Partial Mine
+
+Total Production (Clean st) (000)
+
+Daily Production (Clean st)
+
+Approx. st Iworker-day
+
+Cost basis
+A. Direct Opratinq Costs
+* 1. Labor - Salaried
+*
+
+*
+*
+
+2. Labor - Hourly
+3. Benefits - Salaried
+4. Benefits - Hourly
+
+5. Supplies - Opratinq
+* 6. Supplies - Maintenance
+
+* 7. Power
+* 8. FICA , Oneloymnt Taxes
+* 9. Workmn's Compnsation Insurance
+* 10. Black Lunq Compnsation Insurance
+* 11. Welfare - Hourly
+12. Welfare - Tonnaqe
+
+* 13. Safety Exnses
+
+* 14. Production , Safety Incentives
+* 15. Accident Costs
+
+16. Reclamtion Fee
+
+17. Federal Black Lun Fee
+* 18. Other Costs
+
+B.
+*
+
+*
+*
+*
+
+240
+
+240
+
+Days of Opration
+
+Total
+
+Other Cash Costs
+1. Overhead
+2. Royalties
+
+3. Miscellaneous Taxs
+4. Equipmt Leasinq Costs
+5. Interest Expense
+6. Miscellaneous Incom.
+
+Total
+C. Other Costs
+* 1. Depreciation
+2. Amrtization of Developmnt Costs
+3. Depletion
+
+Total
+Total Cost of Mininq
+
+* Fixed Dollars Per Year
+
+1,294.813
+
+504.458
+2,102
+9.550
+
+5,395
+29.481
+
+fIst
+
+Dollars (000)
+
+$/st
+
+Dollars (000)
+
+1,000.000
+3,500.000
+
+1,000.000
+2,800.000
+
+340.000
+400.000
+175.000
+340.000
+300.000
+711.790
+150.000
+250.000
+200.000
+75.669
+252.229
+0.000
+11,954.062
+
+1.982
+6.938
+0.091
+1.784
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+500.000
+776.888
+0.000
+600.000
+700.000
+0.000
+
+2.576.888
+
+0.386
+0.600
+0.000
+0.463
+0.541
+0.000
+1.990
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+835.720
+0.000
+0.000
+835.720
+
+0.645
+0.000
+0.000
+0.645
+
+14,406.737
+
+28.559
+
+18,426.657
+
+14.231
+
+46.000
+900.000
+
+1,513.374
+1,800.000
+
+46.000
+720.000
+
+3,884.439
+1,800.000
+
+340.000
+400.000
+175.000
+340.000
+240.000
+
+1,826.981
+150.000
+250.000
+
+200.000
+194.223
+647.407
+0.000
+
+15,014.049
+
+0.772
+2.162
+0.036
+0.556
+3.000
+1.390
+0.263
+0.309
+0.135
+0.263
+0.185
+1.411
+0.116
+0.193
+0.154
+0.150
+0.500
+0.000
+11.596
+
+29
+
+MINE PRODUCTION MODEL
+BY CONTINUOUS MINE SECTION
+
+IMPROV UPTIM BY 90 MINUTES FOR 100% EFICIENCY
+MISC. HAULE ENTRY ELIMINATED - PARTIA MINE
+
+ITE IDENTIFICATION
+Minutes Per Shift
+Travel Time
+Lunch Time
+Service Time
+
+Remining Oprating Time
+
+Downtime
+
+Miner
+
+S.C./C.H.
+
+Belt
+Bolter
+
+SECTION 1
+
+SECUON 2
+
+SECTION 3
+
+SECTION 4
+
+SECTION 5
+
+SECTION 6
+
+TOTAL/WD AV
+
+480.0
+60.0
+30.0
+0.0
+390.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+480.0
+65.0
+30.0
+0.0
+385.0
+
+480.0
+58.0
+30.0
+
+480.0
+64.0
+30.0
+
+480.0
+
+0.0
+392.0
+
+480.0
+62.0
+30.0
+0.0
+388.0
+
+0.0
+15.0
+21.0
+4.8
+3.0
+30.5
+
+0.0
+10.2
+22.2
+5.0
+3.8
+31.0
+1.0
+
+0.0
+12.0
+28.0
+6.0
+4.2
+22.0
+2.0
+3.0
+6.0
+9.8
+17.8
+0.0
+110.8
+274.2
+
+0.0
+15.5
+18.5
+5.9
+3.6
+28.8
+2.5
+5.0
+2.5
+13.0
+22.0
+0.0
+117.3
+274.7
+
+0.0
+12.0
+21.0
+8.0
+5.0
+35.0
+2.8
+
+61. 7
+
+0.0
+
+30.0
+0.0
+388.3
+
+0.0
+
+0.0
+13.7
+
+386.0
+
+18.2
+19.5
+
+4.6
+6.8
+38.0
+
+21. 9
+
+26S1.7
+
+122.4
+263.6
+
+5.7
+4.3
+30.2
+2.0
+3.5
+4.5
+10.2
+19.0
+0.0
+114.8
+273.4
+
+528
+
+354
+
+380
+
+2,780
+
+1,857.4
+
+1,880.0
+
+1,642.8
+
+1,409.4
+
+1,724.9
+
+46. Sl3
+
+1.43
+18.00
+0.00
+8.60
+4.11
+41.37
+
+11.2S1
+
+19.44
+0.00
+8.60
+4.68
+
+10.76
+1.66
+16.50
+0.00
+8.60
+3.18
+40.70
+
+SI.23
+
+Total Place Time
+
+12.16
+1.88
+0.00
+0.00
+8.60
+3.83
+26.47
+
+12.31
+
+0.00
+0.00
+8.60
+3.48
+25.01
+
+11.34
+1.75
+0.00
+0.00
+8.60
+3.72
+25.41
+
+Roof Bolting Place Time
+
+25.00
+
+25.00
+
+26.00
+
+27.00
+
+24.00
+
+23.00
+
+25.17
+
+Places/Unit Shift
+
+11.030
+
+10. Sl83
+
+10.359
+
+5.853
+
+6.627
+
+6.373
+
+8.80
+
+2.486
+
+701.8
+153.6
+2.560
+
+401.4
+87.7
+1.461
+
+397.1
+88.3
+1.472
+
+327.6
+74.6
+1.243
+
+551.0
+120.5
+2.008
+
+333,008
+
+376,191
+
+211, Sl30
+
+140,569
+
+Feeder
+C/PTM
+
+Power
+
+Timbr ~ Rail
+
+Conditions
+Safety
+
+Delays
+
+1.8
+2.0
+5.0
+11.0
+20.0
+0.0
+
+2.9
+5.8
+8.5
+
+Remining Uptime
+
+114.1
+275.9
+
+18.5
+0.0
+108.9
+279.1
+
+Unit Shifts/Year
+
+502
+
+480
+
+536
+
+CUic Feet/Place
+
+1,710.7
+
+1,731. 7
+
+94.50
+80.8
+
+94.50
+81.8
+
+11.20
+
+Model Adjust
+
+other
+
+Total Downtime
+
+Density
+
+5.3
+4.2
+10.0
+15.0
+0.0
+
+118.3
+
+1. 9
+
+3.0
+2.8
+8.1
+19.5
+0.0
+
+94.50
+94.50
+94.50
+Sl4.50
+Sl4.50
+Raw Tona/P1ace
+87.8
+88.8
+77.6
+66.6
+81.5
+Raw Tons/S. C.
+7.0
+7.0
+7.0
+7.0
+7.0
+7.0
+7.0
+No. S.C. /P1ace
+11.5
+11. 7
+12.5
+12.7
+11.1
+SI.5
+11. 6
+Reject "
+22.80
+22.80
+22.80
+22.80
+22.80
+22.80
+22.80
+Clean Tona/S. C.
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+5.40
+-- - - - - - - - -- - -- - --- - - - --- - --- --- - - -- -- -- - -- -- -- ------- -- ---- ---- -- - - -- -- -- -- - - -- - - - - - - -- ----- - ---- --- --- - - ---- --Place Time
+
+Mining
+
+Maeuverinq
+Misc. Haulag
+Gaa Test ~ Safety
+Ventilation ~ Posts
+Tram
+
+1. 73
+
+1. SLO
+
+1. 75
+
+8.25
+0.00
+8.60
+3.86
+33.76
+
+Productivity - Clean Coal
+
+Tons/Unit Shift
+Tons/Hour
+Tons/Minute
+
+Annual Production, st
+
+688.3
+14S1.7
+
+2.495
+345,531
+
+6S13.8
+14S1.1
+
+124,494 1,531,723
+
+30
+
+COST OF MINING STATENT
+Base Year 1988
+
+Basis of Estimates
+
+Total Production (Clean st) (000)
+
+Daily Production (Clean st)
+
+Approx. st 'worker-day
+
+Cost basis
+
+A. Direct Oprating Costs
+* 1. Labor - Salaried
+* 2. Labor - Hourly
+* 3. Benefits - Salaried
+* 4. Benefits - Hourly
+
+5. Supplies - Oprating
+
+* 6. Supplies - Maintenance
+
+* 7. Power
+* 8. FICA , Uneloymnt Taxes
+* 9. Workmn's Compnsation Insurance
+* 10. Black Lung Compnsation Insurance
+* 11. Welfare - Hourly
+12. Welfare - Tonnage
+* 13. Safety Expenses
+* 14. Production' Safety Incentives
+* 15. Accident Costs
+16. Reclamtion Fee
+17. Federal Black Lung Fee
+* 18. other Costs
+
+Total
+*
+
+*
+*
+*
+
+other Cash Costs
+1. Overhead
+2. Royalties
+3. Miscellaneous Taxes
+
+4. Equipmt Leasing Costs
+
+5. Interest Exnse
+
+6. Miace11aneoua Income
+
+Total
+C.
+*
+
+other Costs
+1. Depreciation
+
+2. Amrtization of Developmnt Coata
+3. Depletion
+
+'rotal
+Total Coat of Mining
+
+Uptime by 90 Minutes for 100% Efficiency
+Without Mine Haulage
+Partial Mine
+
+240
+
+240
+
+Days of Opration
+
+B.
+
+Adj. Time St. Data
+
+1,531.723
+
+504.458
+2,102
+9.550
+
+6,382
+34.875
+
+Dollars (000)
+
+S/at
+
+Dollars (000)
+
+S/at
+
+1,000.000
+3,500.000
+46.000
+
+1,000.000
+2,800.000
+
+150.000
+250.000
+200.000
+75.669
+252.229
+0.000
+11,954.062
+
+1.982
+6.938
+0.091
+1.784
+3.000
+3.568
+0.674
+0.793
+0.347
+0.674
+0.595
+1.411
+0.297
+0.496
+0.396
+0.150
+0.500
+0.000
+23.697
+
+0.653
+1.828
+0.030
+0.470
+3.000
+1.175
+0.222
+0.261
+0.114
+0.222
+0.157
+1.411
+0.098
+0.163
+0.131
+0.150
+0.500
+0.000
+10.585
+
+500.000
+302.675
+0.000
+600.000
+500.000
+0.000
+1,902.675
+
+0.991
+0.600
+0.000
+1.189
+0.991
+0.000
+3.772
+
+500.000
+919.034
+0.000
+600.000
+700.000
+0.000
+
+2,719.034
+
+0.326
+0.600
+0.000
+0.392
+0.457
+0.000
+1.775
+
+550.000
+0.000
+0.000
+550.000
+
+1.090
+0.000
+0.000
+1.090
+
+835.720
+0.000
+0.000
+835.720
+
+0.546
+0.000
+0.000
+0.546
+
+14,406.737
+
+28.559
+
+19,767.805
+
+12.906
+
+900.000
+
+1,513.374
+1,800.000
+
+340.000
+400.000
+175.000
+340.000
+300.000
+
+7ll.nO
+
+46.000
+720.000
+
+4,595.169
+1,800.000
+340.000
+400.000
+175.000
+340.000
+240.000
+
+2,161. 260
+
+150.000
+250.000
+200.000
+229.759
+765.861
+0.000
+16,213.050
+
+* Fixed Dollars Per Year
+
+INT.BU.OF MINES,PGH.,PA 29323
+
+
