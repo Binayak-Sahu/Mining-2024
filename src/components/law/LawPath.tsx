@@ -126,7 +126,7 @@ export function LawPath() {
               <li>
                 <Link href="/exam/law/" className="tile-3d w-full flex items-center gap-3 px-4 min-h-[56px] text-left" data-testid="law-exam-link">
                   <GraduationCap size={20} className="text-action-tint-text shrink-0" aria-hidden />
-                  <span className="flex-1 t-label text-fg">Legislation paper · 25 questions, 30 min</span>
+                  <span className="flex-1 t-label text-fg">Legislation paper</span>
                   <ChevronRight size={18} className="text-fg-2 shrink-0" aria-hidden />
                 </Link>
               </li>

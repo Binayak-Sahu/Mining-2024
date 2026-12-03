@@ -120,7 +120,8 @@ function Drill({ book, items }: { book: LawBook; items: DrillItem[] }) {
             </div>
           </div>
           <p className="t-secondary">
-            {ROUND} questions on the numbers in this book: limits, periods and headcounts from each card’s key numbers. Every number has been checked against the Gazette text. A number you miss comes back in the Daily Warmup.
+            {ROUND} questions on the numbers in this book: limits, periods and headcounts from each card’s key numbers. Every number has been checked against the Gazette text. A number you miss comes
+            back in the Daily Warmup.
           </p>
           <div className="grid grid-cols-2 gap-3">
             <div className="rounded-[12px] bg-surface-2 p-4">
@@ -170,7 +171,13 @@ function Drill({ book, items }: { book: LawBook; items: DrillItem[] }) {
     return (
       <div className="max-w-xl mx-auto px-5 py-8" data-family={fam}>
         <div className="card p-5 sm:p-6 text-center space-y-4">
-          <motion.span initial={{ scale: 0.6 }} animate={{ scale: 1 }} transition={tactilePress} className="mx-auto w-[88px] h-[88px] rounded-full bg-success text-[var(--success-on)] flex items-center justify-center" aria-hidden>
+          <motion.span
+            initial={{ scale: 0.6 }}
+            animate={{ scale: 1 }}
+            transition={tactilePress}
+            className="mx-auto w-[88px] h-[88px] rounded-full bg-success text-[var(--success-on)] flex items-center justify-center"
+            aria-hidden
+          >
             <CheckCircle2 size={44} />
           </motion.span>
           <h1 className="t-display text-fg">Drill complete</h1>
@@ -193,22 +200,17 @@ function Drill({ book, items }: { book: LawBook; items: DrillItem[] }) {
 
   return (
     <div className="max-w-2xl mx-auto px-5 sm:px-6 py-4" data-family={fam}>
-      <div className="flex items-center gap-3 mb-3">
+      <div className="flex items-center gap-3 mb-4">
         <button type="button" onClick={() => setRound(null)} aria-label="Leave the drill" className="w-11 h-11 -ml-2 rounded-full flex items-center justify-center text-fg-2 hover:text-fg">
           <X size={24} strokeWidth={2.4} />
         </button>
-        <div className="flex-1 flex gap-1" aria-hidden>
-          {round.map((q, k) => (
-            <div key={q.key} className="ds-progress flex-1">
-              <motion.div className="ds-progress-fill" initial={false} animate={{ width: k < i ? "100%" : k === i ? "40%" : "0%" }} transition={stageSlide} />
-            </div>
-          ))}
+        <div className="ds-progress flex-1" aria-hidden>
+          <motion.div className="ds-progress-fill" initial={false} animate={{ width: `${(100 * i) / round.length}%` }} transition={stageSlide} />
         </div>
         <span className="readout t-label text-fg-2" aria-label={`Question ${i + 1} of ${round.length}`}>
           {i + 1}/{round.length}
         </span>
       </div>
-      <div className="t-label text-fg-2 mb-4 truncate">Numbers drill · {cur.stopTitle}</div>
       <AnimatePresence mode="wait" initial={false}>
         <motion.div key={`${cur.key}-${i}`} initial={{ opacity: 0, x: 24 }} animate={{ opacity: 1, x: 0 }} exit={{ opacity: 0, x: -24 }} transition={stageSlide}>
           <StageRenderer stage={stage!} onMistake={onMistake} onDone={onDone} seed={`${cur.key}#0`} screen={0} />

@@ -33,7 +33,11 @@ export function LawExam() {
   const [flags, setFlags] = useState<Set<number>>(new Set());
   const [i, setI] = useState(0);
   const [left, setLeft] = useState(0);
-  const [done, setDone] = useState<null | { score: number; byBook: Record<string, [number, number]>; used: number }>(null);
+  const [done, setDone] = useState<null | {
+    score: number;
+    byBook: Record<string, [number, number]>;
+    used: number;
+  }>(null);
 
   useEffect(() => {
     let live = true;
@@ -68,7 +72,13 @@ export function LawExam() {
     });
     const used = paper.seconds - left;
     setDone({ score, byBook, used });
-    law.recordExam({ at: todayKey(), score, total: paper.questions.length, seconds: used, byBook });
+    law.recordExam({
+      at: todayKey(),
+      score,
+      total: paper.questions.length,
+      seconds: used,
+      byBook,
+    });
     useStrata.getState().addXp(score * 8);
     window.scrollTo({ top: 0 });
   };
@@ -124,7 +134,8 @@ export function LawExam() {
             ))}
           </div>
           <p className="t-secondary mt-4">
-            Questions come from the three law books (OSH Code 2020, CMR 2017 and the OSH (Central) Rules 2026), in proportion to each book’s questions, one per stop at most. The pass mark is the DGMS one: at least 50 % in each subject (G.S.R. 555(E), 2021). Anything you miss is added to your Daily Warmup.
+            Questions come from the three law books (OSH Code 2020, CMR 2017 and the OSH (Central) Rules 2026), in proportion to each book’s questions, one per stop at most. The pass mark is the DGMS
+            one: at least 50 % in each subject (G.S.R. 555(E), 2021). Anything you miss is added to your Daily Warmup.
           </p>
           {failed && <p className="t-secondary mt-4 text-danger-tint-text">The law books could not be loaded. Check your connection and try again.</p>}
           <button type="button" onClick={start} disabled={!books} className="btn-3d tone-tech w-full mt-6">
@@ -169,7 +180,7 @@ export function LawExam() {
                         </span>
                       </div>
                       <div className="ds-progress mt-2" aria-hidden>
-                        <div className={`ds-progress-fill ${pct < 50 ? "!bg-danger" : pct < 75 ? "!bg-energy" : ""}`} style={{ width: `${pct}%` }} />
+                        <div className={`ds-progress-fill ${pct < 50 ? "!bg-danger" : ""}`} style={{ width: `${pct}%` }} />
                       </div>
                     </div>
                   );
@@ -216,37 +227,44 @@ export function LawExam() {
               New paper
             </button>
             <button type="button" onClick={() => setPaper(null)} className="btn-3d tone-ghost flex-1">
-              Results by book
+              Back to start
             </button>
           </div>
         </div>
-        {paper.questions.map((q, k) => {
-          const r = resp[k];
-          const ok = r === q.answer;
-          return (
-            <div key={q.key} className="card p-5 sm:p-6">
-              <div className="t-eyebrow flex items-center gap-2">
-                {ok ? <CheckCircle2 size={16} className="text-success-tint-text shrink-0" aria-label="Correct" /> : <XCircle size={16} className="text-danger-tint-text shrink-0" aria-label="Wrong" />}
-                <span className="min-w-0">
-                  Q{k + 1} · {bookShort(q.book)} · {q.cite}
-                </span>
+        {paper.questions
+          .map((q, k) => ({ q, k }))
+          .sort((x, y) => Number(resp[x.k] === x.q.answer) - Number(resp[y.k] === y.q.answer) || x.k - y.k)
+          .map(({ q, k }) => {
+            const r = resp[k];
+            const ok = r === q.answer;
+            return (
+              <div key={q.key} className="card p-5 sm:p-6">
+                <div className="t-eyebrow flex items-center gap-2">
+                  {ok ? (
+                    <CheckCircle2 size={16} className="text-success-tint-text shrink-0" aria-label="Correct" />
+                  ) : (
+                    <XCircle size={16} className="text-danger-tint-text shrink-0" aria-label="Wrong" />
+                  )}
+                  <span className="min-w-0">
+                    Q{k + 1} · {bookShort(q.book)} · {q.cite}
+                  </span>
+                </div>
+                <p className="t-label text-fg-2 mt-2">{q.role}</p>
+                <p className="t-body text-fg mt-1" style={{ fontWeight: 700 }}>
+                  {q.prompt}
+                </p>
+                <p className="t-secondary !text-fg mt-2">
+                  Your answer: <b>{r === undefined ? "—" : q.options[r]}</b> · Correct: <b>{q.options[q.answer]}</b>
+                </p>
+                <p className="t-label mt-3 rounded-[12px] bg-surface-2 text-fg px-4 py-3" style={{ fontWeight: 400 }}>
+                  {q.why}
+                </p>
+                <Link href={`/law/${q.book}/${q.stopId}/`} className="mt-2 inline-flex items-center gap-2 min-h-[44px] t-label text-action-tint-text" style={{ fontWeight: 700 }}>
+                  Open the stop: {q.stopTitle} <ChevronRight size={16} aria-hidden />
+                </Link>
               </div>
-              <p className="t-label text-fg-2 mt-2">{q.role}</p>
-              <p className="t-body text-fg mt-1" style={{ fontWeight: 700 }}>
-                {q.prompt}
-              </p>
-              <p className="t-secondary !text-fg mt-2">
-                Your answer: <b>{r === undefined ? "—" : q.options[r]}</b> · Correct: <b className="text-success-tint-text">{q.options[q.answer]}</b>
-              </p>
-              <p className="t-label mt-3 rounded-[12px] bg-surface-2 text-fg px-4 py-3" style={{ fontWeight: 400 }}>
-                {q.why}
-              </p>
-              <Link href={`/law/${q.book}/${q.stopId}/`} className="mt-2 inline-flex items-center gap-2 min-h-[44px] t-label text-action-tint-text" style={{ fontWeight: 700 }}>
-                Open the stop: {q.stopTitle} <ChevronRight size={16} aria-hidden />
-              </Link>
-            </div>
-          );
-        })}
+            );
+          })}
       </div>
     );
   }
@@ -320,8 +338,20 @@ export function LawExam() {
         </div>
         <div className="grid gap-3">
           {q.options.map((o, k) => (
-            <button key={k} type="button" onClick={() => setResp((p) => ({ ...p, [i]: k }))} data-on={r === k} aria-pressed={r === k} className="tile-3d w-full flex items-center text-left px-4 py-3 t-secondary !text-fg" style={{ fontWeight: 600 }}>
-              <span className={`readout t-label mr-3 inline-flex w-8 h-8 shrink-0 items-center justify-center rounded-[8px] border-2 ${r === k ? "bg-action border-action text-[var(--action-on)]" : "border-line-strong text-fg-2"}`} style={{ fontWeight: 800 }} aria-hidden>
+            <button
+              key={k}
+              type="button"
+              onClick={() => setResp((p) => ({ ...p, [i]: k }))}
+              data-on={r === k}
+              aria-pressed={r === k}
+              className="tile-3d w-full flex items-center text-left px-4 py-3 t-secondary !text-fg"
+              style={{ fontWeight: 600 }}
+            >
+              <span
+                className={`readout t-label mr-3 inline-flex w-8 h-8 shrink-0 items-center justify-center rounded-[8px] border-2 ${r === k ? "bg-action border-action text-[var(--action-on)]" : "border-line-strong text-fg-2"}`}
+                style={{ fontWeight: 800 }}
+                aria-hidden
+              >
                 {String.fromCharCode(65 + k)}
               </span>
               <span>{o}</span>
