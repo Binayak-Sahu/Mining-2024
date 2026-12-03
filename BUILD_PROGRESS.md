@@ -450,3 +450,28 @@ Run `npm run audit:svg` after any diagram change.
   - Public-domain caches committed: `chase-mark-1997`, `mark-mccall-1997`, `usbm-ic8679`.
 - **Statute gate:** G19–G24 proposed (CMR 2017 Regs 112, 113, 115, 124, 125); nothing applied.
 - **Unchanged:** `statutes.ts`, u10, sims, hotspot x/y, stores, sync schema 2, `public/sw.js`, `build-sw.mjs`, basePath. No new dependencies.
+
+## Phase 17C — statutes + U10 overview (2026-12-03)
+- **Statute gate applied (owner approvals of 2026-11-29):**
+  - `statutes.ts`: `act-17-18` → OSH Code ss. 67, 7 (M1); `act-22-23` → ss. 38(1)(B), 10 + Rules r. 7 (M2); `act-hours` → ss. 25(1), 70 + Rules r. 64(1), with "9 h/day above ground" dropped (M3) and the question rewritten to r. 64(1), 48 h (M4).
+  - New `rescue-room` entry: Rules r. 125(1) (L2).
+  - Ids kept, so SRS keys `statute:<id>` are unchanged. All of these are now `verified · text`, re-checked against `sources/`.
+  - L1 and L3 are not applied.
+- **U10 text:**
+  - M5–M9 and M12 applied in u10-l1 and u10-l5 (theory line, hotspot, drawers, codex bullets and tags).
+  - Under M3, the "9 h above ground" figure also left u10-l1's equation stage; the roster numeric now cites the 8 h daily limit (s. 25) and the 48 h weekly limit (r. 64).
+  - Disclaimers updated in `RapidStatutorySwipeCard.tsx` (M10) and `Profile.tsx` (M11).
+- **U10 is the overview:**
+  - New optional `Lesson.lawLinks` in `src/lib/types.ts`: book, stop and the stop's title as written.
+  - 17 links across u10-l1 (6), l2 (4), l3 (1), l5 (4) and the boss (2). u10-l4 (fault trees) has none.
+  - When a lesson ends, the player shows them under "Go deeper in the law books" (teal family, 52 px `tile-3d` rows; not shown in law mode).
+  - The U10 Path header has a one-line overview note under the "Law books" pill.
+  - New `npm run validate` rule: each link's stop exists, is sourced, and its title matches.
+  - Stage order and count are unchanged.
+- **Reconciliation:**
+  - New `scripts/reconcile-statutes.ts` (`npm run reconcile:statutes`) writes `docs/law-check/statutes.md`.
+  - Result: 14 entries have every number found in the cited Gazette text. 5 entries cite instruments outside the three books. `lighting` is partial (its lux values come from DGMS circulars). Report only.
+- **Unchanged:**
+  - Stores, sync schema 2, `public/sw.js`, `build-sw.mjs`, basePath, sims and hotspot x/y.
+  - Phase 16 files (`src/content/flows/`, u1–u9, research).
+  - No new dependencies.
