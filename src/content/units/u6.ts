@@ -3,6 +3,7 @@ import { draw, goaf, shield, stope } from "../sims/u6";
 import { U6L1_FLOW } from "../flows/u6-l1";
 import { U6L2_FLOW } from "../flows/u6-l2";
 import { U6L3_FLOW } from "../flows/u6-l3";
+import { U6L4_FLOW } from "../flows/u6-l4";
 
 export const U6: Unit = {
   id: "u6",
@@ -396,34 +397,36 @@ export const U6: Unit = {
       id: "u6-l4",
       unitId: "u6",
       title: "Block Caving & Draw Control",
-      subtitle: "The draw-ellipsoid theory",
+      subtitle: "Undercut, cave and draw control",
       stages: [
         {
           kind: "theory",
-          title: "Ore flows to a drawpoint in an ellipsoid",
+          title: "Gravity breaks the ore; the draw controls it",
           lines: [
-            "In a block cave you never touch the ore with a drill; you just keep pulling broken rock from below and gravity does the rest.",
-            "Undercut a large block and it caves under gravity; broken ore is pulled from drawpoints at the extraction level.",
-            "Material reporting to one drawpoint comes from an elongated ellipsoid. If neighbouring ellipsoids overlap, the column lowers evenly; if not, waste races down early and ore is left behind.",
+            "In a block cave, apart from the undercut and some secondary blasting, nobody drills the ore: broken rock is pulled from below and gravity does the rest.",
+            "Undercut a large block and it caves and breaks itself up; the caved ore is withdrawn at drawpoints on the extraction level.",
+            "Caving cannot sort ore from waste, so the draw must be spread evenly to keep the ore–waste contact level, and drawpoint spacing must suit the fragmentation.",
           ],
           sim: "u6-cave",
           hotspots: [
-            { x: 200, y: 150, title: "Isolated draw zone", body: "Height h, width b. Eccentricity e relates them: b = h√(1 − e²). Coarser fragmentation → wider zones." },
-            { x: 200, y: 216, title: "Drawpoint", body: "LHDs load at drawpoints on the extraction level. Spacing is the key design choice." },
-            { x: 300, y: 27, title: "Overlying waste", body: "Caved waste above the ore column — dilution enters when draw is uneven." },
+            { x: 200, y: 150, title: "Draw above a drawpoint", body: "Broken ore runs down to each drawpoint under gravity. Spacing is tied to fragmentation: the coarser the fragments, the wider the drawpoint spacing." },
+            { x: 200, y: 216, title: "Drawpoint", body: "LHDs load at drawpoints on the extraction level and give the best draw control. Spacing is chosen to keep hang-ups down." },
+            { x: 300, y: 27, title: "Overlying waste", body: "Caved waste lies above the ore. Even draw keeps the ore–waste contact at its original angle; waste that reaches a drawpoint cannot be sorted out." },
           ],
           drawers: [
-            { q: "Why interactive draw?", a: "When drawpoint spacing is less than the isolated draw-zone width, the zones interact and the whole column moves down like a piston — less dilution and higher recovery." },
-            { q: "Draw control?", a: "Pull each drawpoint to a planned tonnage schedule; monitor grade; stop drawpoints when dilution exceeds the shut-off grade." },
+            { q: "Why draw evenly?", a: "In true block caving the draw is spread over the whole area, so the ore–waste contact keeps its original angle. Overdrawing the freely running drawpoints upsets that, and caving cannot leave waste behind." },
+            { q: "Draw control?", a: "Draw control is critical: ore drawing needs careful supervision and sequencing. Secondary blasting, cavability and how well drifts can be supported decide how easy it is. Probes can show where waste has reached." },
+          ],
+          flow: U6L4_FLOW,
+          flowSummary: [
+            "Undercut a fractured block and gravity breaks it; the cave climbs only as ore is drawn.",
+            "Caving cannot sort waste, so draw must be even, supervised and sequenced.",
+            "Hang-ups, water and subsidence are the method's hazards to plan for.",
           ],
           codex: {
             id: "u6-blockcave",
             title: "Block caving & draw",
-            bullets: ["Undercut → cave propagates → draw from extraction level", "IDZ width b = h√(1 − e²)", "Spacing < IDZ width → interactive draw", "Uneven draw → early dilution, stranded ore", "Hazards: mudrush, air gap/air blast, hang-ups"],
-            formulas: [
-              { expr: "V = π·h·b² / 6", meaning: "Volume of a draw ellipsoid" },
-              { expr: "b = h·√(1 − e²)", meaning: "Width of the isolated draw zone" },
-            ],
+            bullets: ["Undercut → cave climbs as ore is drawn → withdraw at the extraction level", "Caves only if rock mass rating and undercut hydraulic radius (area ÷ perimeter) allow", "Draw evenly: keeps the ore–waste contact at its original angle", "Drawpoint spacing tied to fragmentation: coarser → wider", "Hazards: hang-ups, packed drawpoints, water and mud inflow, subsidence"],
             tags: ["block caving", "draw control"],
           },
         },
@@ -482,7 +485,7 @@ export const U6: Unit = {
           seconds: 45,
           telemetry: [
             { label: "Moisture", value: "High", tone: "crit" },
-            { label: "Fines", value: "> 40 %", tone: "crit" },
+            { label: "Fines", value: "High", tone: "crit" },
             { label: "Loading", value: "Manual LHD", tone: "warn" },
           ],
           phases: [
@@ -490,22 +493,22 @@ export const U6: Unit = {
               label: "Diagnosis",
               prompt: "Hazard?",
               options: [
-                { text: "Mudrush: wet fines can liquefy and flood the extraction level suddenly", correct: true, why: "Water + fines + drawpoint opening = mudrush." },
-                { text: "Air blast from an air gap", why: "Different hazard (air gap above the cave)." },
-                { text: "Hang-up only", why: "Wet fines flow rather than hang." },
+                { text: "A sudden inrush of mud and water through the drawpoint", correct: true, why: "Soft ground and water, worst in the monsoon, can bring a sudden inrush of mud into caving workings." },
+                { text: "A hang-up wedged in the drawpoint", why: "A hang-up is rock wedged in place; this muck is running wet, not stuck." },
+                { text: "Normal monsoon muck, safe to load", why: "Water coming through the drawpoints is a hazard to manage, not normal muck." },
               ],
             },
             {
               label: "Action",
               prompt: "Correct response?",
               options: [
-                { text: "Stop manual loading, classify the drawpoint as wet-muck, withdraw persons from the line of flow, and resume only with remote/tele-remote loading under wet-muck rules and draw control", correct: true, why: "Remove people from the flow path." },
-                { text: "Load faster to empty it", why: "Destabilises the wet column." },
-                { text: "Pump water into the drawpoint to wash it", why: "Adds water — triggers a mudrush." },
+                { text: "Stop manual loading, withdraw people from the drawpoint, and control the water before drawing again", correct: true, why: "Mud inrush endangers whoever is near the drawpoint; water must be pumped and kept out, and unmanned LHDs keep operators clear." },
+                { text: "Load faster to empty it", why: "Draw has to be supervised and sequenced, not rushed, and loading faster keeps people at the drawpoint." },
+                { text: "Pump water into the drawpoint to wash it", why: "Water reaching the cave is the source of the problem; adding more makes it worse." },
               ],
             },
           ],
-          debrief: "Water management above caves is as important as draw control.",
+          debrief: "In a caving mine, keeping water out and pumping it away matters as much as draw control.",
           concept: "Mudrush hazard",
         },
       ],

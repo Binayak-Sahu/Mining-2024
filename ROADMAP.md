@@ -60,6 +60,19 @@ Finding for the owner (not a statute change): the `u7-dust` sim ties the higher 
 
 Note for the owner: u7-l8 (inundation) would be much stronger with G11–G14 approved; today it says "a set margin" and "a set distance" where the regulations give 1.5 m, 1.2 m, 15 m, 60 m, 2.4 m, 5 m and 3 m.
 
+**Phase 16 run 4 (2026-12-03): proposed NEW entries for `src/content/statutes.ts`** (none exist today). All text is in `sources/CMR 2017.txt`. The U6 flows teach these rules without regulation numbers or values.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G19 | — | No extraction or reduction of pillars without the Regional Inspector's prior written permission, with a plan showing extent, manner, seam thickness and depth, nature of roof and dip; extraction prevents, as far as possible, goaf collapse extending over unextracted pillars; with caving, as small an area of un-collapsed roof as possible is left (air blast, weighting), and the goaf is brought down at regular intervals. | CMR 2017 Reg. 112(1)–(3), (8), Gazette pp. 220–221 | u6-l1 check + misconception (no reg. number) |
+| G20 | — | During pillar extraction, no splitting, reduction or heightening more than two pillars ahead of the pillar being extracted (four where extraction is about to begin in a district). | CMR 2017 Reg. 112(5), Gazette p. 221 | u6-l1 (research only) |
+| G21 | — | Goaf-edge supports in depillaring panels use only four-sides-sawn sleepers; props are set at each cog's corners before the cog is built; a cog is withdrawn before its corner props. | CMR 2017 Regs 124(6), (8), 125(2)(c), Gazette pp. 225–226 | u6-l1 explain + Sirdar situation |
+| G22 | — | Crush of pillars or any symptom of impending collapse other than that ordinarily caused by pillar extraction: the manager informs the Regional Inspector forthwith and takes steps to isolate or control it. | CMR 2017 Reg. 115(3), Gazette p. 221 | u6-l1 Manager situation |
+| G23 | — | Powered supports are advanced as soon as practicable after each web, set securely and checked, with defects attended to at once; an ineffective powered support is backed by sufficient conventional supports; installation and withdrawal plans for powered supports are approved by the Regional Inspector. | CMR 2017 Regs 124(18)–(21), 125(3)–(4), Gazette p. 226 | u6-l2 check + Overman situation |
+| G24 | — | No development or extraction by a system other than bord and pillar without the Chief Inspector's prior written permission. | CMR 2017 Reg. 113(1), Gazette p. 221 | u6-l2 check |
+
+No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Metalliferous Mines Regulations are not in `sources/`.
+
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
   - The Sim Lab symptom is fixed without touching the SW: the picker no longer navigates.
@@ -182,7 +195,7 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): in progress (9/75 queue items done; U7 complete)
+### 16 — Deep theory (52 remaining theory stages): in progress (13/75 queue items done; U7 complete; U6 4/9)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
@@ -204,10 +217,10 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] g-lamps-lighting → **u7-l10** Safety Lamps, Lighting & Gas Detectors (run 3). No sim. Would benefit from a sim: catalytic vs infrared detector reading against CH₄ and O₂.
 
 **U6**
-- [ ] u6-l1 Bord & Pillar Depillaring & Goaf Behaviour
-- [ ] u6-l2 Longwall: Abutments & Powered Supports
-- [ ] u6-l3 Metalliferous Stoping & Dilution
-- [ ] u6-l4 Block Caving & Draw Control
+- [x] u6-l1 Bord & Pillar Depillaring & Goaf Behaviour (run 4, 2026-12-03)
+- [x] u6-l2 Longwall: Abutments & Powered Supports (run 4, 2026-12-03)
+- [x] u6-l3 Metalliferous Stoping & Dilution (run 4, 2026-12-03)
+- [x] u6-l4 Block Caving & Draw Control (run 4, 2026-12-03)
 - [ ] g-thick-multi-seam (#3, new lesson in u6)
 - [ ] g-mine-working-statutory (#14, screens in u6-l1)
 - [ ] g-special-mining (#18, new lesson in u6)

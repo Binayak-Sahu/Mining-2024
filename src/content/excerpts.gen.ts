@@ -586,6 +586,160 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u6-l4": {
+    "usbm-caving-1984": [
+      {
+        "excerpt": "a large area of ore is undercut so that it caves",
+        "location": "§3.1 Basic Description"
+      },
+      {
+        "excerpt": "must be weak enough to cave yet strong enough to be supported",
+        "location": "§3.1"
+      },
+      {
+        "excerpt": "An undercut horizon where caving is initiated",
+        "location": "§3.1, components 1–4"
+      },
+      {
+        "excerpt": "must be closely spaced, so that a high density of production workings",
+        "location": "§3.1, characteristics 1–2"
+      },
+      {
+        "excerpt": "draw is evenly distributed over the entire area",
+        "location": "§3.1 (after Tobie & Julin)"
+      },
+      {
+        "excerpt": "easy to overdraw from more freely-running drawpoints",
+        "location": "§3 slusher drawing scheme"
+      },
+      {
+        "excerpt": "draw control and flexibility, high production",
+        "location": "§3 LHD drawing scheme"
+      },
+      {
+        "excerpt": "abutment stresses pose the greatest potential for drift damage",
+        "location": "§4.2.1 Distance to Cave Line"
+      },
+      {
+        "excerpt": "wedged in place in the drawpoint without breaking up",
+        "location": "§8.2 Secondary Blasting"
+      },
+      {
+        "excerpt": "the hazard of climbing into the drawpoint to set charges",
+        "location": "§8.2"
+      },
+      {
+        "excerpt": "spacing of weak fractures and secondarily to the crushing strength",
+        "location": "§8.2"
+      },
+      {
+        "excerpt": "soft, wet, decomposed rock",
+        "location": "§8.2"
+      },
+      {
+        "excerpt": "determine the likelihood for good draw control",
+        "location": "§8.3 Draw Control"
+      },
+      {
+        "excerpt": "the coarser the fragmentation, the wider the drawpoint spacing",
+        "location": "§8.4 Drawpoint Spacing"
+      },
+      {
+        "excerpt": "presumably due to high clay content",
+        "location": "§5 mine case notes"
+      }
+    ],
+    "nptel-ugmetal": [
+      {
+        "excerpt": "it falls on its own and we collect",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "destroys its ability to support the overlaying",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "thickness greater than 30 meter",
+        "location": "Lecture 57, applicability"
+      },
+      {
+        "excerpt": "not sticky if wet",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "you cannot do block caving under a city",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "big boulders are not manageable, they gets in blocked",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "crossing 90 percent",
+        "location": "Lecture 57, advantages"
+      },
+      {
+        "excerpt": "The dilution may be as high as 10 to 25 percent.",
+        "location": "Lecture 57, disadvantages"
+      },
+      {
+        "excerpt": "then the draw control is critical",
+        "location": "Lecture 57, disadvantages"
+      },
+      {
+        "excerpt": "Careful supervision of ore drawing",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "adequate pumping capacity for dewatering",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "automated LHD also man less",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "Cast concrete and steel beneath the cave",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "it falls step by step and affects large areas of the surface",
+        "location": "Lecture 57"
+      },
+      {
+        "excerpt": "accident rate is fairly low",
+        "location": "Lecture 57, advantages"
+      },
+      {
+        "excerpt": "once the draw continues, the failure in the cave back continues to propagate",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "The hydraulic radius is a ratio of the area over the parameter",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "minimum span is a critical dimension in promoting caving",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "caving gives us the production",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "probes nowadays, that can measure where the waste has reached",
+        "location": "Lecture 56 (sublevel caving)"
+      },
+      {
+        "excerpt": "sudden in rush of mud",
+        "location": "Lecture 56 (sublevel caving), safety"
+      },
+      {
+        "excerpt": "acquire land and we have to provide fencing",
+        "location": "Lecture 56"
+      }
+    ]
+  },
   "u7-l1": {
     "niosh-ic9486-ch1": [
       {
