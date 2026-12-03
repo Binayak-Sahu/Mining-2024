@@ -358,7 +358,7 @@
     {
       "id": "mg-personnel",
       "ch": "II",
-      "t": "Personnel management: manpower, selection, training, appraisal",
+      "t": "Personnel: training, performance management and development",
       "secs": [
         4
       ],
@@ -469,7 +469,7 @@
     {
       "id": "mg-motivation",
       "ch": "II",
-      "t": "Motivation: Maslow, Herzberg, McGregor and the rest",
+      "t": "Motivation: Maslow, Alderfer, Herzberg, McClelland, goals, equity and expectancy",
       "secs": [
         5
       ],
@@ -857,7 +857,7 @@
     {
       "id": "mg-wages-welfare",
       "ch": "III",
-      "t": "Wages, incentives and welfare",
+      "t": "Welfare facilities at the mine",
       "secs": [
         8
       ],
@@ -1088,7 +1088,7 @@
     {
       "id": "mg-work-study",
       "ch": "IV",
-      "t": "Work study and quality control",
+      "t": "Work study: Taylor's time study and the Gilbreths' motion study",
       "secs": [
         10
       ],
@@ -2299,7 +2299,7 @@
     {
       "id": "mg-csr-economic",
       "ch": "VIII",
-      "t": "Economic impact, CSR and the DMF",
+      "t": "Corporate social responsibility",
       "secs": [
         19
       ],
@@ -2534,7 +2534,7 @@
     {
       "id": "mg-accident-statistics",
       "ch": "IX",
-      "t": "Accident statistics, costs and investigation",
+      "t": "Accident reporting, registers and inquiry",
       "secs": [
         21
       ],
@@ -3412,7 +3412,7 @@
     {
       "id": "mg-first-aid",
       "ch": "XII",
-      "t": "First aid for mine injuries",
+      "t": "First-aid duties and stations",
       "secs": [
         28
       ],
@@ -3774,7 +3774,7 @@
     {
       "id": "mg-light-heat-sanitation",
       "ch": "XIII",
-      "t": "Lighting, heat and sanitation",
+      "t": "Lighting, drinking water and sanitation",
       "secs": [
         31
       ],

@@ -6,7 +6,7 @@ export const MG_MOTIVATION: MgmtFlow = {
   summary: [
     "Motivation has direction and intensity; content theories (Maslow, Alderfer, Herzberg, McClelland) ask what people need, process theories ask how motivation arises.",
     "Herzberg: pay and conditions only prevent dissatisfaction; achievement, recognition and responsibility create satisfaction.",
-    "Difficult, specific, accepted goals, perceived fairness and the belief that effort pays off all drive effort; rewards systems work through four drives.",
+    "Difficult, specific, accepted goals, perceived fairness and the belief that effort pays off all drive effort; rewards systems link performance to reward, and four drives are met through different levers.",
   ],
   flow: [
     {
@@ -41,7 +41,7 @@ export const MG_MOTIVATION: MgmtFlow = {
     {
       kind: "misconception",
       claim: "Research has shown that everyone climbs Maslow's five levels in a fixed order.",
-      truth: "Organizational behavior researchers found that people do not go through the five levels in a fixed fashion. There is some evidence that people satisfy lower-order needs before attempting higher-order ones.",
+      truth: "Organizational behavior researchers say the results do not support Maslow's hierarchy, because people apparently do not go through the five levels in a fixed fashion. There is some evidence that people satisfy lower-order needs before attempting higher-order ones.",
       src: ["openstax-pom-ch14"],
     },
     {
@@ -125,7 +125,7 @@ export const MG_MOTIVATION: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Employers prevent needless inequity by measuring performance as accurately as possible, and by telling employees the minimum and maximum pay for their jobs, which gives a factual basis for judging equity.",
+        "Employers try to prevent unnecessary perceptions of inequity by measuring performance as accurately as possible and by telling employees the minimum and maximum pay for their jobs.",
         "Most people overestimate the pay of others, so secrecy tends to keep unjustified perceptions of inequity alive.",
         "The source presents lowering another person's pay as one tactic an aggrieved employee might try, not a recommended fix.",
         "Employees engage in ineffective behaviours when they perceive inequity, so it does affect behaviour.",

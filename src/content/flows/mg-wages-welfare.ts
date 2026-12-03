@@ -4,7 +4,7 @@ import type { MgmtFlow } from "../mgmtFlows";
 export const MG_WAGES_WELFARE: MgmtFlow = {
   topic: "Welfare facilities at the mine",
   summary: [
-    "The OSH (Central) Rules 2026 require washing, bathing and changing facilities, a lunchroom or canteen, a welfare officer and a crèche.",
+    "The OSH (Central) Rules 2026 require washing, bathing and changing facilities and seating, and a canteen, lunchroom, welfare officer and crèche where the Rules' worker-number conditions are met.",
     "A canteen serves nutritious food on a no profit, no loss basis, run with a committee of equal worker and employer members.",
     "A crèche must be free, accessible, away from fumes, dust and noise, and a child is never left alone.",
   ],
@@ -15,10 +15,10 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       options: ["On a no profit, no loss basis", "At cost plus a margin for welfare", "At the going rate of nearby shops", "Free to every employee"],
       answer: 0,
       why: [
-        "Rule 53: items are sold on a no profit no loss basis, with rates fixed by the canteen managing committee.",
+        "The Rules: items are sold on a no profit no loss basis, with rates fixed by the canteen managing committee.",
         "The Rules do not allow the canteen to build in a margin.",
         "The Rules tie the rates to a no profit, no loss basis set by a committee, not to outside shops.",
-        "Free provision is not what the canteen rule says. Another welfare facility has its own rule on cost.",
+        "Free provision is not what the canteen rule says.",
       ],
       concept: "Canteens run on a no profit, no loss basis",
       src: ["osh-rules-2026"],
@@ -30,7 +30,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "A canteen provides nutritious, wholesome and healthy food. It sits at an appropriate distance from latrines, urinals and process areas, and its dining hall is kept apart from places where hazardous substances could contaminate food.",
+      text: "Where the Rules call for one, a canteen provides nutritious, wholesome and healthy food. It sits at an appropriate distance from latrines, urinals and process areas, and its dining hall is kept apart from places where hazardous substances could contaminate food.",
       src: ["osh-rules-2026"],
     },
     {
@@ -41,7 +41,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
     {
       kind: "misconception",
       claim: "A mine that already runs a canteen must still build a separate lunchroom.",
-      truth: "The Rules require a suitable lunchroom with drinking water and washing facilities, but a canteen maintained under the canteen rule is regarded as compliance with it.",
+      truth: "Where the Rules call for a lunchroom, it needs drinking water and washing facilities, but a canteen maintained under the canteen rule is regarded as compliance with it.",
       src: ["osh-rules-2026"],
     },
     {
@@ -60,24 +60,24 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 53: the committee has an equal number of representatives of workers and of the employer.",
+        "The Rules: the committee has an equal number of representatives of workers and of the employer.",
         "The Rules give workers seats on the committee itself, not a yearly consultation.",
         "The Rules give the employer seats on the committee too.",
         "The Rules describe worker and employer representatives, not a contractor.",
       ],
-      hint: "Think about balance between the two sides.",
+      hint: "Recall who is represented on the committee.",
       concept: "A canteen committee balances workers and employer",
       src: ["osh-rules-2026"],
     },
     {
       kind: "explain",
-      text: "A crèche is provided for the young children of employees, with a mobile crèche where required. It is free and accessible to all employees, located within the workplace as far as possible or nearby, and run by a person preferably a woman.",
+      text: "Where the Rules call for one, a crèche is provided for the young children of employees, with a mobile crèche where required. It is free and accessible to all employees, located within or near the workplace, and run by a person preferably a woman.",
       src: ["osh-rules-2026"],
     },
     {
       kind: "situation",
       role: "Manager",
-      scene: "A crèche is planned. The only vacant space is beside the crusher house, which is noisy and dusty. The works engineer says it is close and cheap.",
+      scene: "A crèche is planned. The only vacant space is beside a noisy, dusty construction site on the mine premises. The works engineer says it is close and cheap.",
       claimBy: "The works engineer",
       claim: "It is next to the workplace, and that is all the Rules ask for.",
       options: [
@@ -88,7 +88,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 58: the crèche must not be close to any part of the worksite where obnoxious fumes, dust or odours are given off or where excessively noisy processes are carried on.",
+        "The Rules: the crèche must not be close to any part of a building or construction worksite where obnoxious fumes, dust or odours are given off or where excessively noisy processes are carried on.",
         "The rule is about where the crèche is sited, so indoor measures do not meet it.",
         "The rule on siting is not met by a fee, and the Rules say a crèche is free to employees.",
         "The Rules set the siting condition up front, not as something to fix after an objection.",
@@ -107,12 +107,12 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 58: each crèche facility is free and accessible to all employees.",
+        "The Rules: each crèche facility is free and accessible to all employees.",
         "The Rules attach no written-application condition.",
         "The Rules do not provide for charging employees.",
         "The Rules do not limit access to one shift.",
       ],
-      hint: "Look for the words on cost and access.",
+      hint: "Recall what the crèche rule says about use.",
       concept: "A crèche is free and open to all employees",
       src: ["osh-rules-2026"],
     },
@@ -135,7 +135,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 57: welfare officers shall not deal with disciplinary cases or appear for management against workers.",
+        "The Rules: welfare officers shall not deal with disciplinary cases or appear for management against workers.",
         "The rule bars the role whatever the officer knows of the workers.",
         "The rule makes no exception for consent.",
         "The rule makes no exception for the type of case.",
@@ -154,7 +154,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 53: no person suffering from a communicable disease is allowed to work as a food handler.",
+        "The Rules: no person suffering from a communicable disease is allowed to work as a food handler.",
         "The rule says nothing about underground experience.",
         "The rule says nothing about how the person is employed.",
         "The rule says nothing about shifts.",

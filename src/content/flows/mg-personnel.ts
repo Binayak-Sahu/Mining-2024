@@ -15,7 +15,7 @@ export const MG_PERSONNEL: MgmtFlow = {
       options: ["The employer of the mine", "The Chief Inspector-cum-Facilitator", "The mine's training officer", "Each shift supervisor"],
       answer: 0,
       why: [
-        "Rule 157(1): the employer of every mine ensures a training scheme, following the guidelines the Chief Inspector-cum-Facilitator specifies.",
+        "The Rules: the employer of every mine ensures a training scheme, following the guidelines the Chief Inspector-cum-Facilitator specifies.",
         "This authority has another role in the Rules: guidelines, and the power to order changes to a scheme.",
         "The training officer has duties inside the scheme, such as records and supervision. The duty to ensure the scheme sits higher.",
         "Supervisors are not named for this duty in the Rules.",
@@ -35,7 +35,7 @@ export const MG_PERSONNEL: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Training comes before employment in a mine. Refresher training happens in normal working hours on full day release. For new technology the employer submits a training module in advance. A person back after a long absence, a serious accident or a job change trains first.",
+      text: "Training comes before employment in a mine. Refresher training is in working hours on full day release, unless exempted. For new technology the employer submits a training module in advance. After a long absence, a serious accident or a job change, a person trains first.",
       src: ["osh-rules-2026"],
     },
     {
@@ -58,9 +58,9 @@ export const MG_PERSONNEL: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 162: a person who returns to work after being involved in a serious accident undergoes training before employment, as per the training scheme.",
-        "The Rules put the training before the return to work, not at a later cycle.",
-        "The Rules do not allow training to follow the return to work, even on lighter duties.",
+        "The Rules: a person who returns to work after being involved in a serious accident undergoes training before employment, as per the training scheme.",
+        "That option delays training until after the return to work.",
+        "That option allows the return to work before training.",
         "The rule rests on the training scheme, not on the person's own assessment.",
       ],
       concept: "Training comes before work after a serious accident",
@@ -70,7 +70,7 @@ export const MG_PERSONNEL: MgmtFlow = {
       kind: "check",
       q: "In a performance management process, how should HR and line management share the work?",
       options: [
-        "HR facilitates it; managers partner on it and drive results",
+        "HR creates and facilitates it; managers strongly support it and link it to goals",
         "HR alone runs it, and managers only supply the ratings at year end",
         "Managers alone run it, and HR only keeps the files and forms",
         "It is an annual form that each employee completes on their own",
@@ -103,9 +103,9 @@ export const MG_PERSONNEL: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 161: when new technology, equipment or a new system of work is introduced, the employer prepares and submits the training module in advance to the Chief Inspector-cum-Facilitator.",
-        "The Rules call for a module submitted before introduction, and training based on it.",
-        "The Rules call for training under the scheme, based on a module that has been submitted.",
+        "The Rules: when new technology, equipment or a new system of work is introduced, the employer prepares and submits the training module in advance to the Chief Inspector-cum-Facilitator.",
+        "That option does not match what the Rules require of a new-technology introduction.",
+        "That option leaves out a step the Rules require before introduction.",
         "The duty to prepare and submit the module rests with the employer, not with the Inspector.",
       ],
       concept: "New technology needs a training module in advance",
@@ -113,7 +113,7 @@ export const MG_PERSONNEL: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Every mine provides a training centre, in the charge of a training officer, with enough qualified instructors. The officer recognises current competency and prior learning, records the training each person has had, and reports progress to the mine manager.",
+      text: "Every mine employer provides a training centre (a common or approved one can serve), under a training officer, with enough qualified instructors. The officer recognises competency and prior learning, records each person's training, and reports to the mine manager.",
       src: ["osh-rules-2026"],
     },
     {
@@ -127,12 +127,12 @@ export const MG_PERSONNEL: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Rule 165: every training centre is placed under the charge of a training officer with the qualification and experience specified by the Chief Inspector-cum-Facilitator.",
+        "The Rules: every training centre is placed under the charge of a training officer with the qualification and experience specified by the Chief Inspector-cum-Facilitator.",
         "The manager receives the training officer's reports, but is not named as the person in charge.",
         "The Rules do not make charge of the centre a matter of seniority among instructors.",
         "The welfare officer's duties in the Rules are different.",
       ],
-      hint: "The Rules name a post for the role.",
+      hint: "Recall the rule on who leads the training centre.",
       concept: "A training officer runs the training centre",
       src: ["osh-rules-2026"],
     },

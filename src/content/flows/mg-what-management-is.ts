@@ -30,7 +30,7 @@ export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Managers are involved in planning, organizing, directing and controlling. Fayol, a French mining executive, listed five functions: planning, organizing, staffing, controlling and directing. He sought an approach that would aid top managers in setting the direction of their company.",
+      text: "Managers carry out four kinds of work: planning, organizing, directing and controlling. Fayol, a French mining executive, listed five functions: planning, organizing, staffing, controlling and directing. He wanted to help top managers decide where their company is headed.",
       src: ["openstax-pom-ch1", "openstax-pom-ch3"],
     },
     {
@@ -71,7 +71,7 @@ export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Scientific management tended to downplay social pressures. The human relations movement, drawing on the Hawthorne studies, added that attitudes and social factors matter. Work motivation was found to depend on pay, social relationships, meaning, interests and attitudes.",
+      text: "Scientific management gave little weight to social pressures. The human relations movement, drawing on the Hawthorne studies, added that attitudes and social factors matter. Work motivation was found to depend on pay, social relationships, meaning, interests and attitudes.",
       src: ["openstax-pom-ch3"],
     },
     {
@@ -114,7 +114,7 @@ export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
       answer: 0,
       why: [
         "The contingency school proposed that there are no universal rules in management; external and internal factors create unique situations.",
-        "That was the aim of scholars before the contingency school arrived; check what that school proposed.",
+        "Before the contingency school, scholars sought one best way of managing; that school changed this view.",
         "The source ties the right response to the situation, not to a fixed rule set.",
         "The source mentions technology as one contingency among others, not the only one.",
       ],

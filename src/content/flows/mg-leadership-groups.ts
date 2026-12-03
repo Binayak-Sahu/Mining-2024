@@ -168,7 +168,7 @@ export const MG_LEADERSHIP_GROUPS: MgmtFlow = {
       answer: 0,
       why: [
         "The text says employees tend to resist when they had no hand in shaping the plans, and that more complex change calls for more involvement.",
-        "The text names resistance as a weakness of purely top-down approaches, so firmer orders are not shown to solve it.",
+        "The text says that in Kotter's top-down model many employees may resist if they had no hand in shaping the plans, so firmer orders are not shown to solve it.",
         "The text does not require unanimity. It describes involving employees in planning, and no veto.",
         "The text does not treat resistance as evidence about whether the change is right.",
       ],

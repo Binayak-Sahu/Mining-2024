@@ -30,7 +30,7 @@ export const MG_ORGANISATION: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "An organisational structure is a system for accomplishing and connecting the activities in a work organisation. A formal structure delegates duties, sets up oversight and reporting on performance, and defines the responsibility and accountability that go with each duty.",
+      text: "An organisational structure is the system that gets a work organisation's activities done and links them together. A formal structure hands out duties, sets up supervision and performance reporting, and pins down who is responsible and accountable for each duty.",
       src: ["openstax-pom-ch10"],
     },
     {
@@ -83,7 +83,7 @@ export const MG_ORGANISATION: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Mechanistic structures assume efficiency comes from centralised flows; organic ones assume it comes from users deciding. Either may work, depending on the circumstances.",
+        "Mechanistic structures assume efficiency comes from centralised flows; organic ones assume it comes from users deciding. Neither approach is right everywhere; it depends on circumstances.",
         "The text does not say central control always wins; it describes that as one assumption among two.",
         "The text does not say that central control never works.",
         "The text ties structure to the organisation's own objectives and environment, not to what another organisation does.",
@@ -104,7 +104,7 @@ export const MG_ORGANISATION: MgmtFlow = {
       why: [
         "Functional structures give high specialisation but tend to form silos, with slower coordination across departments.",
         "Dual reporting belongs to matrix structures, not functional ones.",
-        "Decentralised control and weaker headquarters oversight is a concern of divisional and geographic forms, not functional ones.",
+        "Divisional structures decentralise decisions so headquarters need not micromanage; that is a feature of divisional forms, not a weakness of functional ones.",
         "Functional structures give a simple reporting system within departments, so this is the opposite of the case.",
       ],
       hint: "Think of walls between departments.",
@@ -130,7 +130,7 @@ export const MG_ORGANISATION: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "The text names this as a known risk of accountability to two or more managers, with alignment between them as the remedy. It also lists a benefit.",
+        "The text names this as a known risk of accountability to two or more managers, The source says conflict arises if the managers are not aligned, and asks for good communication and conflict-management skills. It also lists a benefit.",
         "The text lists conflict as a risk built into the form, not as something a well-built matrix avoids.",
         "The text gives no rule that one reporting line wins. It stresses that the managers need to align.",
         "The text expects communication and conflict-management skills from all parties, not from the employee alone.",
@@ -151,7 +151,7 @@ export const MG_ORGANISATION: MgmtFlow = {
       why: [
         "The text links reliability to mechanistic structure, where routines and standards deliver consistent, predictable results.",
         "The text pairs the organic form with a different aim.",
-        "Matrix structure is a way to cope with uncertainty and complexity, not a route to reliability.",
+        "The source ties matrix structure to responding to uncertainty and complexity, not to reliability.",
         "The text says the organisation's objectives drive its structure.",
       ],
       hint: "The structure should serve the organisation's overall objectives.",

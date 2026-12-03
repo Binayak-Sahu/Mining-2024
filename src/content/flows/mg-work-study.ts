@@ -35,13 +35,13 @@ export const MG_WORK_STUDY: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Taylor broke each job into its smallest parts, watched the best workers and timed each action with a stopwatch. He rebuilt the job from the quickest ways only, then trained workers to do it. Rest periods let workers work faster and better without tiring.",
+      text: "Taylor broke each job into its smallest parts, watched the best workers and timed each action with a stopwatch. He rebuilt the job from the quickest ways, then trained workers. Rest periods let workers keep up a quicker, better pace and stay fresh.",
       src: ["openstax-pom-ch3"],
     },
     {
       kind: "misconception",
       claim: "Rest breaks only slow output, so a time study should cut them out.",
-      truth: "Many people did believe breaks limit work, but Taylor's research showed the benefits of breaks. With rest periods he got workers to work faster and better without making them tired.",
+      truth: "Many people did believe breaks limit work, but Taylor's research showed the benefits of breaks. With rest periods he got workers to keep a quicker, better pace and stay fresh.",
       src: ["openstax-pom-ch3"],
     },
     {
@@ -60,7 +60,7 @@ export const MG_WORK_STUDY: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "The first principle: develop a rule of science for each aspect of a job, based on objective data gathered through research.",
+        "The first principle: develop a rule of science for each aspect of a job, built on research data, not custom.",
         "That is not one of Taylor's four principles as the source gives them.",
         "That is not one of Taylor's four principles as the source gives them.",
         "That is not one of Taylor's four principles as the source gives them.",
@@ -71,7 +71,7 @@ export const MG_WORK_STUDY: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Frank Gilbreth studied motion. He filmed workers on the job and reduced all hand motions to combinations of 17 basic motions, then calculated the most efficient way to do the job. Lillian Gilbreth added a human element: to work better, understand the worker.",
+      text: "Frank Gilbreth studied motion. He filmed workers on the job and broke every hand movement down into mixes of 17 basic motions, then calculated the most efficient way to do the job. Lillian Gilbreth added a human element: to work better, understand the worker.",
       src: ["openstax-pom-ch3"],
     },
     {
@@ -91,7 +91,7 @@ export const MG_WORK_STUDY: MgmtFlow = {
         "Taylor replaced rules of thumb with study: he watched the best workers, timed each part of the job, then rebuilt it from the quickest ways.",
         "Established habit is not an objective measure of the quickest way.",
         "Setting a target without examining the work does not establish the quickest method.",
-        "Choosing a trainer is not a study of the task itself.",
+        "Taylor studied and timed the job itself, then rebuilt it; naming a trainer does not do that.",
       ],
       concept: "Study and time the job rather than rely on habit",
       src: ["openstax-pom-ch3"],
@@ -107,7 +107,7 @@ export const MG_WORK_STUDY: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Gilbreth filmed motions on the job and reduced all hand motions to combinations of 17 basic motions.",
+        "Gilbreth filmed motions on the job and broke every hand movement down into mixes of 17 basic motions.",
         "A stopwatch timing is the method the source credits to Taylor.",
         "The source does not describe Gilbreth's motion study this way.",
         "The source does not describe Gilbreth's motion study this way.",
@@ -118,7 +118,7 @@ export const MG_WORK_STUDY: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Taylor's associates added tools. Barth studied worker fatigue, and his slide rule cut errors and costs in cutting steel. Gantt's chart tracked what was supposed to be done versus what was actually done. Taylor also stressed piecework, paying workers for how much they produced.",
+      text: "Taylor's associates added tools. Barth studied worker fatigue, and his slide rule cut errors and costs in cutting steel. Gantt's chart compared planned work with finished work. Taylor also stressed piecework, so that pay rose with output.",
       src: ["openstax-pom-ch3"],
     },
     {

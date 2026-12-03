@@ -6,7 +6,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
   summary: [
     "Repeated decisions can follow rules; novel ones need a systematic process, and bounded rationality and escalation of commitment get in the way.",
     "A plan has goal and action statements; standing, single-use and contingency plans serve different needs, and MBO sets goals jointly.",
-    "Communication is encode, decode, feedback; noise can distort a message at any point, so feedback checks it.",
+    "Communication is encode, decode, feedback; noise can distort a message at any point, and feedback can take the form of a request for more information.",
   ],
   flow: [
     {
@@ -18,7 +18,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
         "A decision that repeats over time and has known criteria, such as how much material to order, is a programmed decision.",
         "Nonprogrammed decisions are novel, with criteria that are not well defined. This one repeats with known criteria.",
         "High-involvement is another name for nonprogrammed decisions, which are novel rather than routine.",
-        "Nothing in the case concerns harm to others, so ethics is not what defines this decision.",
+        "Ethics concerns our impact on others, and nothing in the case involves that, so it does not define this decision.",
       ],
       concept: "Routine, rule-based decisions are programmed",
       src: ["openstax-pom-ch2"],
@@ -61,7 +61,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Planning is how managers establish goals and specify how to attain them. A plan has two parts: outcome or goal statements, the end state sought, and action statements, the means. Plans should be continually monitored and modified as conditions change.",
+      text: "Planning is how managers establish goals and specify how to attain them. A plan has two parts: outcome or goal statements, the end state sought, and action statements, the means. Plans should be checked regularly and changed as conditions change as conditions change.",
       src: ["openstax-pom-ch17"],
     },
     {
@@ -113,7 +113,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "In management by objectives (MBO), managers and employees together define common goals and the results expected from each person. Employees help build the action plan, monitor their own performance and recommend corrections. MBO requires top management commitment.",
+      text: "In management by objectives (MBO), goals, plans and controls are worked out jointly by manager and employee. Each employee helps build the action plan, tracks their own results and suggests corrections. MBO also depends on commitment from top management.",
       src: ["openstax-pom-ch17"],
     },
     {
@@ -160,7 +160,7 @@ export const MG_PLANNING_DECISIONS: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "Feedback completes a communication episode and can be a response asking for more information. It lets the sender correct a message distorted by pressure.",
+        "Feedback completes a communication episode and can take the form of a response asking for more information. Here that would test whether the pressured directive says what the manager means.",
         "Decoding is shaped by the receiver's own frame of reference, so a literal reading can miss the sender's intent.",
         "Noise can occur at any point, including decoding, so a spoken message is not shown to be clear.",
         "Passing it on unchanged adds another stage where the message can be distorted, and gives the sender no feedback.",

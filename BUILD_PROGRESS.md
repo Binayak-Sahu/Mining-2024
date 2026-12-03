@@ -502,3 +502,9 @@ Run `npm run audit:svg` after any diagram change.
 - **Stops:** mg-light-heat-sanitation, mg-first-aid, mg-accident-statistics, mg-risk-assessment-sms (OSH Rules 2026 rr. 7, 44, 46, 47, 54, 75, 179; CMR 2017 reg. 104). Management board now shows 8 of 31.
 - **Dropped for lack of a source:** heat (r. 25 is factory-only), clinical first-aid technique, accident frequency/severity formulas, risk-matrix methods.
 - **Unchanged:** stores, sync schema 2, `public/sw.js`, basePath, sims, Phase 16 files, statutes.ts, dependencies.
+
+## Phase 17D.3 — Management book: nine stops from OpenStax (2026-12-03)
+- `scripts/fetch-sources.mjs` builds `research/cache/private/openstax-pom-ch*.txt` (gitignored); refs `openstax-pom-ch1…17`.
+- Stops: what-management-is, organisation, planning-decisions, personnel, motivation, leadership-groups, wages-welfare, work-study, csr-economic. 17 of 31 visible.
+- `extract-law.mjs` reads optional `titles` in `mgmt-sourced.json` so narrowed stops carry honest titles.
+- 14 stops remain hidden (no source or link-only); see ROADMAP 17D.
