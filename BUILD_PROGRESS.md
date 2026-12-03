@@ -428,6 +428,12 @@ Run `npm run audit:svg` after any diagram change.
 - **Tools:** the Pillar FoS calculator links to reg 111 in the Law Library. The "Reg 30" assistant-manager calculator stays out (G.S.R. 640(E) still not in `sources/`); the reg 121(2) barrier line waits for L1 in 17C (wording verified this run, see ROADMAP statute gate).
 - **Validator:** every drill item (value and label equal to the card strip, 4 distinct same-shape options from this book's strips and other stops, card not on the numbers-check list, screen cited with no numbers strip), slot share ≤ 40 % per book, and 20 seeded Legislation papers (25 questions, no repeated stop, wording and answer unchanged). `docs/law-check/<book>.md` gains a "Numbers drill" line.
 - **Unchanged:** `strata-progress-v1`, `strata-prefs`, `strata-law-v1` shape and version (the `drill` and `exams` fields were already there from 17B1a), sync schema 2, law backup file, `public/sw.js`, `build-sw.mjs`, basePath, sims, units, `statutes.ts`, generated law JSON, existing exam modes. No new dependencies.
+## Phase 16 run 5 — U6 gap items (2026-12-03)
+- New lessons appended to U6: `u6-l5` Thick & Multi-seam Working (`src/content/flows/u6-l5.ts`, Codex `u6-thickmulti`), `u6-l6` Placer, Marine & Solution Mining (`u6-l6.ts`, Codex `u6-specialmining`). Each is one sim-less theory stage.
+- u6-l1 appended stages 7 (`u6-l1-s7.ts`, Codex `u6-workingrules`) and 8 (`u6-l1-s8.ts`, Codex `u6-facehaulage`); stages 0–6 untouched.
+- Research: `research/u6-l5.md`, `research/u6-l6.md`, `research/u6-l1.md` (Stage 7, Stage 8 sections). Caches: usbm-ic8792, niosh-ic9495-mark, usbm-ic8462, usbm-ic8777, usbm-ic9282, usbm-ic8506 (public domain, committed); zipf-hwm-2005 private (`fetch-sources.mjs`).
+- Statute gate G25–G27 proposed (ROADMAP). Queue 17/75.
+
 ## Phase 16 run 4 — U6 theory stages u6-l1…u6-l4 (2026-12-03)
 - **Sourced flows (stage 0 of each lesson; stage order/count unchanged):**
   - **u6-l1 Depillaring & goaf behaviour.** Sources: CMR 2017 Regs 112–115, 123–125; DGMS circulars (surface cracks); NIOSH/USBM ARMPS papers (Chase & Mark 1997, Mark & McCall 1997, Mark & Karabin 2002). Roles: Sirdar, Manager.
