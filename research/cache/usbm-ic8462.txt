@@ -1,0 +1,3142 @@
+GOLD PLACER MINING
+Placer Evaluation and Dredge Selection
+By C. M. Romanowitz, H. J. Bennett, and W. L. Dare
+
+UNITED STATES DEPARTMENT O F THE INTERIOR
+BUREAU OF MINES
+
+Thls publicat~onhas been cataloged as follows:
+
+Romanowitz, Charles M
+
+Gold placer mining: placer evaluation and dredge selection,
+by C. M. Romanowitz, H. J. Bennett, and W. L. Dare. [Washington) U.S. Dept. of the Interior, Bureau of Mines [I9701
+5 6 p. illus., t a b l e s . ( C . S. Rureau of Mines. Information c i r c u l u
+8462)
+
+Includes bibliography.
+
+J.,
+
+I
+
+1. Gold mines and mining. 1. Gold dredeina. I. Bennett, Ilarold
+it. auth. 11. Dare, Wilbert L., jt. u c h . 111. Ticlc. ( S e r i c c )
+
+TN23.U71
+
+no. 8462
+
+622.06173
+
+LA. Depc. of the Inc. Library
+
+--
+
+For s a l e by rhe Superlncendent o f D o c u m e n t s , [;A. covernrncnt Printmg O f f i c e
+Washington, D.C. 20102 P r i c e w e n c h
+
+-
+
+CONTENTS
+
+Page
+
+................................................................. 1
+..........................................................
+......................................... 12
+
+Abstract
+Introduction
+History of equipment development
+Dredging systems
+Hydraulic system
+.
+Mechanical continuous system
+Mechanical repetitive system
+Deposit appraisal
+Value. character. and distribution of gold
+Physical characteristics of formation
+Character and contour of bedrock
+Availability of water and problems inherent in stream operations
+Topography
+Power
+Labor
+Land acquisition
+Adverse climate
+Local and national regulations
+Determining suitable dredge size
+Dredge capacity
+Principal treating plant systems
+Cost of dredging
+Specific cost data
+Generalized relations between direct costs and production
+Sumary
+Bibliography
+Appendix
+
+......................................................... 3
+.................................................... 3
+........................................ 7
+........................................ 10
+........................................................
+11
+.......................... 15
+............................... 15
+.................................... 18
+.... 19
+.......................................................... 20
+............................................................. 20
+
+............................................................ 21
+................................................... 22
+.................................................... 22
+...................................... 23
+......................................... 24
+.......................................................... 25
+......................................... 29
+......................................................... 33
+.................................................. 33
+........... 41
+.................................................................. 44
+............................................................. 47
+................................................................. 5 5
+ILLUSTRATIONS
+
+1
+2
+
+. Last 18-cubic-foot dredge to operate in California before being
+
+.
+
+.
+4.
+3
+
+5.
+
+.
+7.
+
+6
+
+moved to its Yuba River operation where it often dug to 107
+feet below water level
+Elevation of 18-cubic-foot Yuba Manufacturing Division No 110
+dredge designed to dig 85 feet below water
+A 3-cubic-foot dredge equipped for winter operation with heating
+system and enclosure
+General relation of average monthly production to size and speed
+of bucket line and approximate percentage effect of speed change
+Treatment-plant flowsheet of the 18-cubic-fooc Yuba Consolidated
+dredge No . 21
+Envelopes of direct operating costs versus annual production
+for various size dredges with standard speed bucket lines
+Least squares fit of direct costs versus annual production
+for all dredge data regardless of bucket size
+
+............................................. 4
+.
+......................... 8
+.............................................. 23
+... 28
+...................................................... 32
+.......... 41
+
+...................... 43
+
+TABLES
+
+Page
+1.
+2.
+3.
+
+.. 37
+
+Operational data for 6-cubic-foot standard-speed portable dredge.
+Operational data for 8-cubic-foot standard-speed dredges
+Operational data for 9-cubic-foot standard-speed dredges
+4. Operational data for 10-cubic-foot standard- and high-speed dredges
+5 . Operational data for 18-cubic-foot standard-speed dredge
+A-1. Index based on metal mining production workers' average weekly
+earnings
+A-2. Cammodity wholesale price index of industrial commodities..........
+A-3. Comaodity wholesale price index of fuels and related products
+and power........................................................
+A-4. Cammodity wholesale price index of all commodities...............
+
+.....,..... 39
+........... 4390
+........... 40
+....................................................... 55
+55
+56
+
+.. 56
+
+GOLD PLACER MINING
+Placer Evaluation and Dredge Selection
+
+ABSTRACT
+T h i s r e p o r t d e a l s with the f a c t o r s which should be considered i n evaluating a p l a c e r d e p o s i t and s e l e c t i n g a dredging system f o r mineral recovery.
+Overall dredging f e a s i b i l i t y and t h e design of dredging systems a r e reviewed.
+Excavation methods, each with i t s advantages and disadvantages, a r e compared.
+D i r e c t o p e r a t i n g c o s t s , both o r i g i n a l and updated, of gold dredges with
+bucket c a p a c i t i e s of 6 t o 18 cubic f e e t a r e included. Costs vary with digging
+depth, changes i n environmental c o n d i t i o n s , and p h y s i c a l c h a r a c t e r i s t i c s of
+the p l a c e r , a l l of which a f f e c t excavation r a t e and recovery. The c o s t s ,
+updated with a p p r o p r i a t e indexes, should b e used only a s g u i d e l i n e s t o evalua t e p o t e n t i a l dredging p r o j e c t s w i t h s i m i l a r c h a r a c t e r i s t i c s . The r e l a t i o n of
+d i r e c t dredging c o s t s t o annual production i s g r a p h i c a l l y i l l u s t r a t e d by a
+family of curved envelopes t h a t span dredge s i z e s from 2-112 t o 18 cubic f e e t .
+A curve f i t t e d t o t h e d a t a expresses t h e r e l a t i o n of d i r e c t c o s t s t o annual
+production f o r 151 dredge-years.
+IrnRODUCTI ON
+A t p r e s e n t dredge mining i n t h i s c o u n t r y i s a t a low l e v e l . The l a s t
+gold dredge i n C a l i f o r n i a stopped o p e r a t i n g i n October 1968. Gold dredging i n
+t h e a d j a c e n t S t a t e s had already ceased because of i n c r e a s i n g operating c o s t s ,
+d e c r e a s i n g p l a c e r v a l u e s , and t h e f i x e d p r i c e of gold.3 Two gold dredges and
+one platinum dredge were s t i l l o p e r a t i n g i n Alaska i n September 1969.
+
+'Consultant,
+
+Marine Minerals Technology C e n t e r , BureauofMines, Tiburon, C a l i f .
+
+ti in in^ e n g i n e e r , Denver O f f i c e of Mineral Resources, Bureau of Xines, Denver,
+
+Colo.
+3 ~ o l d ' sp o s i t i o n a s a monetary metal changed i n March 1968 when a two-tier
+p r i c e system was e s t a b l i s h e d by a seven-nation "Gold Pool" (Belgium, West
+Germany, I t a l y , The Netherlands, S w i t z e r l a n d , United Kingdom, and United
+S t a t e s ) . I n t e r n a t i o n a l monetary t r a n s a c t i o n s remained a t the o f f i c i a l
+p r i c e of $35 p e r ounce; purchases and s a l e s by the "Gold Pool" c o u n t r i e s i n
+the p r i v a t e market were terminated; and a f l o a t i n g p r i c e f o r a l l p r i v a t e
+t r a n s a c t i o n s began. As a r e s u l t t h e f r e e p r i c e i n t h e United S t a t e s averaged approximately 16 percent h i g h e r than t h e $35 monetary p r i c e through
+December 1969. A decided drop i n t h e p r i c e of gold began i n June 1969; the
+December average was approximately S35.60.
+
+Because of the i n c r e a s i n g n a t i o n a l requirements f o r gold t h e Bureau of
+Mines i n 1966 i n i t i a t e d a Heavy Metals s t u d y t o i n v e s t i g a t e and a p p r a i s e
+p o t e n t i a l gold-bearing d e p o s i t s t h a t might c o n t r i b u t e t o domestic gold production. Emphasis was given t o l a r g e d e p o s i t s which would permit b e economies
+of l a r g e - s c a l e production methods.
+This r e p o r t i s focused on p l a c e r mining by dredging. I t b r i n g s t o g e t h e r
+t h e o l d and proven dredging concepts w i t h newer and more c u r r e n t techniques
+i n t e g r a t i n g these ideas with a c t u a l c o s t experience standardized t o 1967. L t
+provides d a t a concerning c u r r e n t a p p l i c a t i o n and i d e n t i f i c a t i o n of the n a t u r a l
+and unchangeable environmental c o n d i t i o n s t o b e considered i n s e l e c t i n g a system. Like any mineral d e p o s i t , a p l a c e r d e p o s i t should be evaluated on t h e
+b a s i s of t h e most p r a c t i c a l and e f f i c i e n t system s u i t e d t o i t . The r i s k
+involved can b e reduced by a thorough e x p l o r a t i o n program balanced with a
+sound engineering study. There a r e no c u r r e n t p u b l i c a t i o n s t h a t d e s c r i b e
+modern design and o p e r a t i o n of dredges. Charles J a n i n ' s "Gold Dredging i n the
+United S t a t e s " ( E ) i ~
+s a n e x c e l l e n t g e n e r a l r e f e r e n c e although w r i t t e n 50
+i s another general r e f e r y e a r s ago. Peele ' s Mining Engineers ' Handbook (2)
+ence of considerable value. Two of t h e more c u r r e n t papers t h a t cover f o r e i g n
+and
+gold dredging a r e McFarland's paper on dredging i n the Yukon, Canada (g),
+O ' N e i l l ' s paper on dredging i n Colombia and B o l i v i a , South America (28). The
+bibliography i n t h i s r e p o r t was prepared p r i m a r i l y a s a source of r e z r e n c e s
+f o r p l a c e r e x p l o r a t i o n and dredging.
+HISTORY OF EQUIPXXT DEVELOPMENT
+The f i r s t f l o a t i n g b u c k e t - l i n e dredges were developed i n Europe d u r i n g
+the 16th century t o excavate h a r b o r s . Over time t h e i r design and e f f i c i e n c y
+improved. Their a d a p t a t i o n t o p l a c e r mining began i n New Zealand i n 1882 when
+gold-saving equipment was added behind t h e excavators. The f i r s t s u c c e s s f u l
+dredging o p e r a t i o n i n t h e United S t a t e s s t a r t e d a t Bannock, Mont., i n 1895.
+The dredge design incorporated t h e b u c k e t - l i n e equipment a l r e a d y found successf u l i n t h e Eastern United S t a t e s . To i t was added a washing and t r e a t i n g system s i m i l a r t o t h a t used i n New Zealand. The f i r s t gold dredge t o o p e r a t e i n
+C a l i f o r n i a was a New Zealand type a t O r o v i l i e i n 1898. Not v e r s c t i l e enough
+t o o p e r a t e under t h e v a r i e d and o f t e n rugged dredging c o n d i t i o n s i n C a l i f o r n i a ,
+i t was soon discarded and a v a r i a t i o n c a l l e d the C a l i f o r n i a type was developed
+a f t e r t h e Montana design.
+The California-type dredge, because o f t h e need t o d i g i n gravel containing l a r g e boulders and i n cemented, c l a y e y , o r t i g h t l y compacted formations,
+was s t r o n g l y b u i l t and was equipped w i t h spuds, heavy v e r t i c a l movable p i l e s ,
+to hold t h e dredge f i r m l y i n p l a c e . I t had s h o r t t a i l s l u i c e s and r e l a t i v e l y
+long s t a c k e r s t o dispose of o v e r s i z e g r a v e l , u s u a l l y plus 5 / 8 inch. The New
+Zealand dredges, which were l i g h t e r i n c o n s t r u c t i o n , were designed p r i m a r i l y
+t o excavate s o f t e r formations. They used h e a d l i n e s instead of spuds because
+of t h e e a s i e r digging and because t h e r e were no high banks ahead t o h i n d e r
+t h e i r use. Often long s l u i c e s were used t o d i s p o s e of the waste. Ln
+4Underlined numbers i n parentheses r e f e r t o items i n the bibliography precedi n g t h e appendix.
+
+C a l i f o r n i a s t a c k e r s combined w i t h s l u i c e s were found more p r a c t i c a l . The
+C a l i f o r n i a dredge produced more y a r d a g e and o p e r a t e d more e f f i c i e n t l y cons i d e r i n g a l l types of f o r m a t i o n s . Long s t a c k e r s f o r g r a v e l d i s p o s a l made i t
+p o s s i b l e t o dredge r e l a t i v e l y deep p l a c e r s and t o work a g a i n s t high banks n o t
+p o s s i b l e w i t h a h e a d l i n e system.
+' A f t e r a very s u c c e s s f u l and p r o f i t a b l e p e r i o d of mining from 1895 t o 1942,
+most g o l d - p l a c e r o p e r a t i o n s i n t h e United S t a t e s were c l o s e d down by Government Order L-208 i s s u e d d u r i n g World War 11. The d r e d g i n g i n d u s t r y continued
+t o produce war-needed s c h e e l i t e i n Montana ( g j , p l a t i n u m i n Alaska, and
+columbium i n Idaho. Some g o l d d r e d g i n g o p e r a t i o n s were resumed a f t e r t h e war,
+b u t most remained c l o s e d because of t h e widening gap between mining c o s t s and
+t h e f i x e d p r i c e of gold. The l a s t g o l d d r e d g e of t h e more than 60 o p e r a t i n g
+i n C a l i f o r n i a i n t h e 1930's was s h u t down on October 1, 1968 ( 2 7 ) . I t s e a r l i e r v e r s i o n i s shown i n f i g u r e l. I n September 1969, two g o l d d r e d g e s and
+one p l a t i n u m dredge were o p e r a t i n g i n Alaska. One g o l d dredge was on Bear
+Creek, Hogatzu R i v e r , and t h e o t h e r on t h e Ungalik R i v e r , and t h e platinum
+dredge was i n che Goodnews Bay d i s t r i c t .
+DREDGING SYSTEMS
+(r
+
+Dredging systems a r e c l a s s i f i e d a s h y d r a u l i c o r mechanical depending on
+t h e method of d i g g i n g ; both a r e c a p a b l e of l a r g e p r o d u c t i o n . A f l o a t i n g
+d r e d g e c o n s i s t s of a s u p p o r t i n g h u l l w i t h a m i n i n g - c o n t r o l system, e x c a v a t i n g
+and l i f t i n g mechanism, b e n e f i c i a t i o n c i r c u i t s , and w a s t e - d i s p o s a l systems a l l
+designed t o work a s a u n i t t o d i g , c l a s s i f y , r e c o v e r v a l u e s , and d i s p o s e of
+waste. Design and o p e r a t i o n of a d r e d g e w i l l n o t be d i s c u s s e d except a s they
+i n f l u e n c e t h e c h o i c e of system.
+H y d r a u l i c System
+H y d r a u l i c dredging systems, whether t h e l i f t i n g f o r c e i s s u c t i o n , s u c t i o n
+w i t h h y d r o j e t a s s i s t a n c e , o r e n t i r e l y h y d r o j e t , have been used much l e s s i n
+p l a c e r mining t h a n mechanical systems. However, i n d i g g i n g o p e r a t i o n s where
+m i n e r a l r e c o v e r y i s n o t t h e o b j e c t i v e , t h e h y d r a u l i c o r s u c t i o n dredge has
+g r e a t e r c a p a c i t y p e r d o l l a r of i n v e s t e d c a p i t a l t h a n any mechanical system
+because t h e h y d r a u l i c system b o t h e x c a v a t e s and t r a n s p o r t s . Thus t h e hydraul i c dredge i s s u p e r i o r when t h e dredged m a t e r i a l must b e noved some d i s t a n c e
+t o t h e p o i n t of p r o c e s s i n g . Because i t i s much more economical t o t r e a t t h e
+p l a c e r g r a v e l s aboard t h e dredge t h e h y d r a u l i c systems w i t h t h e i r i n h e r e n t
+d e w a t e r i n g problems a r e a t a d i s a d v a n t a g e .
+Hydraulic digging i s b e s t s u i t e d t o r e l a t i v e l y small-size loose material.
+I t h a s t h e advantages over mechanical systems i n such ground when the m a t e r i a l
+
+must be t r a n s p o r t e d from t h e dredge whether by p i p e l i n e o r barge, I n easy
+d i g g i n g , e x c a v a t i o n by h y d r a u l i c systems h a s r e a c h e d d e p t h s of about 225 f e e t ,
+b u t e x c a v a t i o n f o r m i n e r a l r e c o v e r y t o d a t e h a s been much l e s s , only about
+o n e - q u a r t e r of t h a t d e p t h . I n t h e same way a s equi?ment developments benef i t e d open-pit mining, h y d r a u l i c n i n i n g d r e d g e s h a v e b e n e f i t e d g r e a t l y from
+t h e developments brought about by t h e need t o s o l v e c i v i l - e n g i n e e r i n g problems.
+The mounting i n t e r e s t around t h e world i n o f f s h o r e mining h a s s ~ u r r e dr e s e a r c h
+and development of h y d r a u l i c d r e d g i n g equipment c o n s i d e r a b l y .
+
+Even with e f f i c i e n t l y designed u n i t s and powerful pumps, t h e s i z e of the
+gold t h a t can be captured by h y d r a u l i c dredging i s l i m i t e d . The a b i l i t y of a
+h y d r a u l i c system t o p i c k up m a t e r i a l i n l a r g e p a r t depends upon i n t a k e and
+t r a n s p o r t v e l o c i t i e s t h a t must b e increased r e l a t i v e t o s p e c i f i c g r a v i t y and
+s i z e of t h e p a r t i c l e s . I f t h e gold occurs a s nuggets, e s p e c i a l l y l a r g e nugg e t s , t h e v e l o c i t y required f o r c a p t u r i n g t h e gold can cause excessive abras i o n . i n the er.tire system. I n a d d i t i o n , higher v e l o c i t i e s r e q u i r e more horsepower. On t h e o t h e r hand, when t h e f l a k e s i z e of t h e gold i s very f i n e ,
+h i g h e r v e l o c i t i e s make gold recovery very d i f f i c u l t d u r i n g dewatering.
+The digging power of h y d r a u l i c systems has been g r e a t l y increased with
+u n d e w a t e r c u t t i n g heads. One disadvantage of a c u t t e r h e a d i s t h a t i t must be
+designed with e i t h e r r i g h t - o r left-hand c u t t i n g r o t a t i o n , which r e s u l t s i n
+Less e f f i c i e n t digging when t h e dredge i s swung i n one d i r e c t i o n , e s p e c i a l l y
+i n tough formations. As d i g g i n g becomes more d i f f i c u l t and the c u t t e r h e a d i s
+swung a c r o s s the f a c e i n t h e direction s o t h a t i t s b l a d e s a r e c u t t i n g from the
+o l d f a c e t o t h e new, the c u t t e r h e a d t r i e s t o climb o n t o and r i d e t h e scarp.
+T h i s produces considerable impact s t r e s s through t h e power-delivery system and
+reduces t h e c a p a c i t y of t h e c u t t e r . Davis and McKay i n a c r e d i t a b l e up-tod a t e paper on p o t e n t i a l dredge a p p l i c a t i o n s (55) d i s c u s s t h i s d i f f i c u l t y .
+Because h y d r a u l i c dredges, even w i t h c u t t e r h e a d s , d i g l e s s e f f e c t i v e l y than
+mechanical dredges, gold p a r t i c l e s trapped i n bedrock c r e v i c e s a r e more d i f f i c u l t t o recover. Disadvantages include-1.
+
+High wear when endeavoring t o c a p t u r e large-nugget gold.
+
+2.
+
+Dewatering problems when t r y i n g t o c a p t u r e s m a l l - f r a c t i o n gold.
+
+3.
+
+Less digging c a p a c i t y when swinging i n one d i r e c t i o n .
+
+4.
+
+Less hard digging a b i l i t y e s p e c i a l l y where needed on bedrock.
+
+5. R e l a t i v e l y low power e f f i c i e n c y because of t h e l a r g e volume of the
+w a t e r t h a t must a l s o be t r a n s p o r t e d .
+
+6. The problem of moving and mining around sunken l o g s , bedrock pinn a c l e s , and oversize m a t e r i a l . The l a t t e r tends t o c o l l e c t along the face,
+i n t e r f e r i n g with good bedrock cleanup, o f t e n so v i t a l i n gold placers.
+
+7. Loss of some m a t e r i a l l e f t a s a r i d g e on t h e bottom each time the
+dredge i s stepped forward t o s t a r t a new c u t .
+8. Detrimental e f f e c t i n t h e t r e a t i n g p l a n t caused by mud-ladened water
+pumped o f f t h e bottom of t h e pond.
+9.
+
+F l u c t u a t i o n s i n t h e feed t o t h e t r e a t i n g p l a n t .
+
+The p r i n c i p a l uses of h y d r a u l i c dredges have been f o r nonmining jobs such
+a s i n d i g g i n g , deepening, r e s h a p i c g , and maintaining h a r b o r s , r i v e r s , r e s e r v o i r s , and c a n a l s ; i n b u i l d i n g dazls and l e v e e s ; and i n l a n d f i l l and reclamat i o n p r o j e c t s . Hydraulic systems i n mining have been used t o produce sand and
+
+z),
+
+(z),
+
+gravel (39,
+t o mine marine s h e l l d e p o s i t s f o r cement and aggregate
+t o reclaim m i l l t a i l i n g s f o r a d d i t i o n a l mineral recovery ( 4 2 ) , t o recover c o a l
+and t o mine d e p o s i t s containing diamonds (40) and minerals
+from streams (9,
+of t i n (35, E ) ,tungsten
+columbium-tantalum, titanium (34), monazite
+A
+n
+i
+n
+t
+e
+r
+e
+s t i n g example of everyday dredge mining i n
+(37),and r a r e e a r t h s .
+t h i s country i s t h e o f f s h o r e s h e l l i n d u s t r y , concentrated mainly along t h e
+gulf c o a s t although some i s being done o f f C a l i f o r n i a and the mid-east c o a s t .
+Dredging t h e b u r i e d r e e f d e p o s i t s of dead o y s t e r s h e l l s i s a simple and inexpensive method of mining, and barging t h e s h e l l s t o c o a s t a l market a r e a s i s an
+. inexpensive and f l e x i b l e method of t r a n s p o r t a t i o n . From Texas t o F l o r i d a , an
+average of 25 small h y d r a u l i c c u t t e r h e a d dredges have been recovering an average of over 25 m i l l i o n cubic yards of s h e l l annually over the l a s t 5 years.
+Using s u c t i o n pumps up t o 18 inches i n s i z e , a few of which a r e equipped t o go
+a s deep a s 50 f e e t , t h e s e dredges a r e t h e prime s u p p l i e r s of high-grade c a l cium carbonate f o r a number of cement and lime p l a n t s along t h e c o a s t , and of
+roadstone and aggregate t o c o a s t a l a r e a s t h a t l a c k stone.
+
+(s),
+
+I n r e c e n t y e a r s h y d r a u l i c systems have been used t o s t r i p unconsolidated
+overburden--(I) o f t e n more cheaply, (2) o f t e n with considerably l e s s e f f o r t ,
+and (3) of t e n a s t h e only l o g i c a l method when t h e m a t e r i a l t o be s t r i p p e d i s
+water s a t u r a t e d o r l i e s wholly under water--from o r e , c o a l , and aggregate
+d e p o s i t s i n North and South America and Europe i n p r e p a r a t i o n f o r conventional
+open-pit mining systems. Dredge s t r i p p i n g i s n o t new. I t was f i r s t t r i e d i n
+1914 (61) when a method cheaper than s t e a m - s h o v ~ l s t r i p p i n g had t o be found t o
+u n c o v e r a marginal iron-ore d e p o s i t on t h e Xesabi Range. S t r i p p i n g overburden
+from o f f s h o r e t i n . d e p o s i t s has been done u s i n g both h y d r a u l i c (2)and bucketl i n e systems (=).
+Some examples of how h y d r a u l i c dredges have performed mine s t r i p p i n g seem
+i n order. I n Surinam (formerly Dutch Guiana) a 24-inch cutterhead dredge was
+used t o s t r i p t h e overlying s i l t , sand, and c l a y from a 2,200- by 4,000-foot
+b a u x i t e o r e body a t an average two-shift r a t e of about 300,000 cubic yards p e r
+month and pumped a maximum of about 2 m i l e s t o t h e s p o i l a r e a ( 2 ) .On t h e
+Steep Rock i r o n range i n Ontario, Canada, a l a r g e r i v e r was d i v e r t e d , a l a r g e
+l a k e drained, and up t o 400 f e e t of overburden removed from three o r e bodies
+l a y i n g beneath Steep Rock Lake. The A and G , o r Hogarth and Roberts, o r e
+bodies were t o g e t h e r s t r i p p e d of about 106 m i l l i o n cubic yards of s i l t up t o
+300 f e e t t h i c k with two 900-ton c u t t e r h e a d dredges (55, 7 2 ) . A t t h e C , o r
+Caland, o r e body 162 m i l l i o n c u b i c yards of s i l t , sand, gravel, and c l a y overburden were s t r i p p e d by two 36-inch h y d r a u l i c dredges and pumped a maximum of
+about 6 m i l e s a g a i n s t s t a t i c heads t o t a l i n g about 780' f e e t (65, 67). Again a
+r i v e r was d i v e r t e d and a l a k e d r a i n e d a t the Black Lake p r o j e c t i n Quebec,
+Canada, where 35 m i l l i o n cubic y a r d s of s i l t , sand, g r a v e l , and g l a c i a l till
+were s t r i p p e d from a t o p an a s b e s t o s d e p o s i t by a 30-inch hydraulic dredge and
+pumped over 3 m i l e s a g a i n s t a s t a t i c head of 200 f e e t (55, 64). About 15 m i l l i o n cubic yards of muskeg, s i l t , and c l a y w i l l be s t r i p p e d from an a r e a 3,700
+by 2,000 f e e t t o expose
+n i c k e l o r e d e p o s i t i n northern Xanitoba (2).
+In
+Scotland the National Coal Board s t r i p p e d up t o 40 f e e t of peat and sand cover
+to expose f o u r c o a l seams a c r o s s some 270 a c r e s with a hydraulic dredge t h a t
+averaged 90,000 cubic yards p e r week (54). Two general papers t h a t cover
+h y d r a u l i c dredging developments a r e by Kaufmann (73) and Giroux (2).The
+
+proceedings of the f i r s t World Dredging Conference, h e l d i n New York i n 1967
+(89), cover a v a r i e t y of t e c h n i c a l s u b j e c t s p r i m a r i l y on h y d r a u l i c dredging.
+Mechanical Continuous System
+, ~ i g g i n gsystems on continuous mechanical dredges can be a bucket-ladder,
+r o t a r y - c u t t e r , o r bucket-wheel excavator, each with advantages p e c u l i a r t o
+s p e c i f i c s i t u a t i o n s . The bucket-ladder o r b u c k e t - l i n e dredge has been the
+t r a d i t i o n a l placer-mining t o o l , and i s s t i l l t h e most f l e x i b l e method where
+P l a c e r dredges, r a t e d according t o bucket s i z e ,
+dredging c o n d i t i o n s vary.
+have ranged from 1-112 t o 20 c u b i c f e e t , although l a r g e r equipment has been
+used i n harbor work. Lines of 34- and 54-cubic-foot buckets on t h e dredge
+Corozal were used i n d i g g i n g t h e Panama Canal i n 1913-15 ( 5 7 ) . Excavation
+equipment c o n s i s t s of a c h a i n of tandem digging buckets t h z t r a v e l continuo u s l y around a t r u s s o r p l a t e - g i r d e r ladder, scooping a load a s they a r e
+forced a g a i n s t the mining f a c e while p i v o t i n g around t h e lower tumbler, and
+then dumping a s they p i v o t around t h e upper tumbler. The l a d d e r i s r a i s e d o r
+lowered a s required by a l a r g e h o i s t i n g winch through a system of c a b l e s and
+sheaves. Before t h e development of the deep digging dredges, t h e maximum
+angle of the ladder when i n i t s lowest digging p o s i t i o n was u s u a l l y 45" below
+t h e h o r i z o n t a l . During the l a s t few years i n Malaysia, 18-cubic-foot dredges
+digging from 130 t o 158 f e e t below water l e v e l have o f t e n been o p e r a t i n g a t
+angles of 55" and sometimes more. A t i t s upper p o s i t i o n t h e l a d d e r i n c l i n e s
+about 15" below the h o r i z o n t a l . Figure 2 i s a s i d e e l e v a t i o n of the 18-cubicf o o t Yuba Manufacturing D i v i s i o n , Yuba I n d u s t r i e s , I n c . , No. 110 dredge t h a t
+was designed t o d i g 85 f e e t below water l e v e l .
+
+Compared with any h y d r a u l i c system the b u c k e t - l i n e dredge i s more e f f i c i e n t i n c a p t u r i n g v a l u e s t h a t l i e on bedrock o r i n scooping up t h e m a t e r i a l
+which sloughs o r f a l l s from t h e underwater face. I t i s more e f f i c i e n t when
+d i g g i n g i n hard formations, because i t s heavy l a d d e r can be made t o r e s t on
+t h e buckets providing them w i t h more r i p p i n g force. Bucket s i z e and speed can
+be v a r i e d with formation changes i n the d e p o s i t according t o the volume of
+m a t e r i a l t h a t can be processed through the gold-saving p l a n t . Most bucketl i n e dredges used i n p l a c e r i n g have compact gravity-system processing p l a n t s
+mounted on t h e same h u l l a s t h e excavating equipment. The waste s t a c k i n g u n i t ,
+a l s o mounted on the same h u l l , combines with o t h e r dredge f u n c t i o n s t o make
+the dredge a complete and e f f i c i e n t mining u n i t . The advantages of an i n t e g r a l waste d i s t r i b u t i n g system t r a i l i n g behind the excavator become r e a d i l y
+apparent because up t o 10,000 c u b i c yards of o v e r s i z e waste must be disposed
+of each day on a l a r g e dredge. To a s s u r e a high percentage of running time,
+dredge components must b e designed f o r long l i f e and r e l a t i v e l y easy and quick
+replacement of p a r t s . Dredging experience has shown t h a t n o s t p a r t s need t o
+be l a r g e r and heavier t h a n t h e o r e t i c a l engineering designs i n d i c a t e , and t h e
+simpler t h e i r design, t h e l e s s t h e i r replacement and i n s t a l l a t i o n c o s t s .
+Summing up, the advantages of t h e bucket-line dredge a s compared t o t h e
+h y d r a u l i c dredge a r e a s f o l l o w s :
+1. I t l i f t s only payload m a t e r i a l , whereas a h y d r a u l i c svstem expends
+c o n s i d e r a b l e energy l i f t i n g w a t e r .
+
+2. I t loses fewer f i n e s , which c o n t a i n most of the f i n e o r small f r a c t i o n gold.
+3.
+
+I t can d i g more campact m a t e r i a l s .
+
+4.
+
+I t can clean bedrock more e f f i c i e n t l y .
+
+5.
+
+I t allows more p o s i t i v e c o n t r o l of t h e mining p a t t e r n .
+
+6. I t has a simpler waste d i s p o s a l system a s canpared t o a h y d r a u l i c
+system with an onshore t r e a t m e n t p l a n t .
+
+7.
+
+I t requires l e s s horsepower.
+
+The disadvantages with r e s p e c t t o h y d r a u l i c systems a r e a s follows:
+
+1.
+
+I t requires more i n i t i a l investment c a p i t a l p e r u n i t of c a p a c i t y .
+
+2. I t r e q u i r e s a secondary pumping system i f t h e excavated m a t e r i a l must
+be t r a n s f e r r e d t o a t r e a t i n g p l a n t d i s t a n t from t h e dredge.
+
+The main and i n t e r r e l a t e d reasons why bucket c a p a c i t y h a s n o t increased
+during t h e l a s t h a l f c e n t u r y a r e
+a s follows:
+
+c)
+
+1. Larger p l a c e r d e p o s i t s , which could j u s t i f y t h e added expense of
+l a r g e r equipment, have n o t been found.
+
+2 . Treatment-plant c a p a c i t y and recovery need t o b e b e t t e r e d t o deal
+with the more complex t r e a t m e n t problems, which have developed a s p l a c e r
+values have decreased.
+
+3 , New equipment development h a s been r e t a r d e d by t h e lower c o s t of
+a v a i l a b l e secondhand equipment.
+To d a t e a bucket-wheel e x c a v a t o r h a s not been used a s p a r t of a mining
+dredge, b u t conceivably i f i n t e g r a l l y designed i n t o t h e t o t a l u n i t i t could
+have d i s t i n c t advantages. Bucket-wheel c o n t r o l would b e s i m i l a r t o t h a t of a
+bucket l i n e , i t s l a d d e r maneuvered v e r t i c a l l y by a winch-cable-sheave system.
+~ t outstanding
+s
+advantage on l a n d , t o d i s c h a r g e d i r e c t l y o n t o i t s l a d d e r conveyor, cannot be f u l l y u t i l i z e d t o d i g undewater. u n l e s s t h e diameter of t h e
+bucket wheel i s s u f f i c i e n t l y l a r g e with r e s p e c t t o t h e depth of t h e g r a v e l and
+p o s s i b l y unless the bucket t r a n s f e r and conveying systems a r e modified. The
+bucket wheel would seem t o have i t s g r e a t e s t promise on a h y d r a u l i c dredge t o
+r e p l a c e t h e cutterhead. With h y d r a u l i c l i f t and t r a n s p o r t i t should compare
+f a v o r a b l y with the b u c k e t - l i n e system. Capable of working i n e i t h e r d i r e c t i o n ,
+i t could overcame t h e weakness of t h e c u t t e r h e a d , which c a n o p e r a t e e f f i c i e n t l y i n only one d i r e c t i o n , and i n tough formations i t should i n c r e a s e
+output.
+
+Mechanical R e p e t i t i v e System
+R e p e t i t i v e mechanical e x c a v a t o r s such a s shovels, d r a g l i n e s , and clams h e l l s have a p l a c e i n p l a c e r mining p r i m a r i l y i n small o p e r a t i o n s where the
+conditions a r e l e s s f a v o r a b l e f o r continuousmachines. The p r i n c i p a l disadvant a g e of r e p e t i t i v e d i g g i n g i s l a c k of mining c o n t r o l . A dual clamshell
+mounted on a ship-type h u l l was used t o mine o f f s h o r e t i n d e p o s i t s i n Thailand,
+but a f t e r 9 y e a r s i t was r e p l a c e d by a much more e f f i c i e n t bucket-line dredge.
+Even i n i t s b e s t y e a r , 1962, i t proved more expensive and l e s s e f f i c i e n t than
+i t s replacement. I n t h a t y e a r i t recovered only 65 p e r c e n t of t h e yardage
+a v a i l a b l e on t h e s e a bottom w h i l e t h e bucket l i n e made n e a r l y complete recovery. Working u n d e w a t e r , p a r t i c u l a r l y where c o n d i t i o n s a r e not uniform, the
+o p e r a t o r of a r e p e t i t i v e e x c a v a t o r i s unable t o s e e how w e l l h i s excavator i s
+performing o r how t o r e p o s i t i o n h i s excavator f o r maximum recovery.
+Onshore p l a c e r d e p o s i t s have been e x p l o i t e d using d r a g l i n e excavators,
+shovels, and c l a m s h e l l s . T r e a t i n g p l a n t s , s e p a r a t e from the excavating equipment, can be e i t h e r f l o a t e d on a pond o r placed onshore, b u t i n almost every
+i n s t a n c e t h e t r e a t i n g p l a n t is p o r t a b l e . The onshore d r a g l i n e excavator feeding a f l o a t i n g t r e a t m e n t p l a n t w a s very popular i n C a l i f o r n i a during the
+depression a f t e r t h e p r i c e of g o l d was i n c r e a s e d t o $35 p e r ounce (23). I t
+was reported t h a t a v e r 150 of t h e s e d r a g l i n e dredges were o p e r a t i n g i n goldbearing g r a v e l s i n t h e United S t a t e s during t h e l a t e 1930's. T h e i r p r i n c i p a l
+drawback was a g e n e r a l i n e f f i c i e n c y .
+Advantages of a d r a g l i n e excavator o p e r a t i o n a r e a s follows:
+
+1. Less s e t u p and moving time, f a c t o r s p a r t i c u l a r l y s u i t a b l e t o mining
+small and s c a t t e r e d p l a c e r s .
+2.
+
+More u t i l i t y i n narrow, shallow, o r bouldery d e p o s i t s .
+
+3. Ready a d a p t a b i l i t y t o i r r e g u l a r d e p o s i t s where t h e v a r i a b l e length of
+c a s t can be advantageous.
+4.
+
+More a d a p t a b i l i t y t o i r r e g u l a r and s t e e p topography.
+
+5 . Generally advantageous t o t h e smaller miner because of lower c a p i t a l
+c o s t s and t h e p o s s i b i l i t y of buying used equipment,
+
+Disadvantages a r e a s follows:
+
+1.
+
+I n e f f i c i e n c y i n gold recovery introduced by surges i n feed.
+
+2.
+
+Higher u n i t o p e r a t i n g c o s t s than f o r continuous systems.
+
+3. More d i f f i c u l t t o f u l l y recover the g r a v e l because of l e s s c o n t r o l i n
+bucket p o s i t i o n i n g , e s p e c i a l l y a s depth increases-the maximum depth of e f f i c i e n t digging with a d r a g l i n e i s approximately 60 f e e t .
+
+power shovels, because of their relatively low capital cost and proven
+design as an excavating tool, were often mounted on floating dredges to mechanize placer operations between 1890 and 1910. Primarily because of their
+relatively low and intermittent capacity to supply the treating plant, their
+high energy consumption per unit of capacity, and their lack of control to
+effectively clean up bottom gravel, shovels havk not proven successful. In
+the 1930's G. E. Becker and H. H. Hopkins of San Francisco, Calif., invented
+and patented a modified.shove1 excavator (86)which, mounted on a floating
+hull, had its bucket at the end of a pivoting flume instead of a conventional
+dipper stick. Moving vertically, the bucket emptied its load at its elevated
+position into the tilted flume from where it was sluiced to the trommel. One
+of the first units was worked in Alaska and reported very successful. The
+Yuba Manufacturing Co. then obtained the manufacturing rights and an operation
+was started on Butte Creek, Tehama County, Calif. It proved unsuccessful
+because intermittent feed to the hopper and screen adversely affected the
+treating system, which in turn resulted in poor recovery and high operating
+costs. The power shovel, however, does have distinct advantages in tight and
+bouldery formations where its greater digging capabilities can be put to maximum use.
+DEPOSIT APPRAISAL
+The functioning and capacity of a dredging system must be keyed to the
+environmental and natural conditions of climate, water availability, location,
+and the physical and geologic characteristics of the deposit. The investigation of a placer deposit should be made by or be in charge of an experienced
+person or organization famixiar with how these factors affect placer evaluation and successful dredging. In sampling to determine gold content the engineer must be aware of the differences between his calculated content, the
+actual content, and that recoverable. While the engineer strives to achieve
+an estimate approaching the actual content, his appraisal must consider the
+recoverable, for on this depends the success of the dredging that follows.
+Most dredging companies do not contract exploration drilling. They have
+found that they get more accurate results and can better determine depths of
+values and types of formation if they can keep drilling crews under direct
+supervision. The experience and judgment of the engineer on the job is
+extremely important.
+Preliminary holes should be sampled very carefully to determine the lateral and vertical distribution of the gold, whether the gold occurs in wide or
+narrow channels and whether distribution is fairly uniform or in irregular pay
+streaks. Ground that shows a spotty or irregular gold distribution will obviously need more tests than ground yielding fairly uniform samples. Where sampling discloses a channel or narrow belt having a higher value than that of
+the whole, its outline should be determined as closely as econoaically purposeful. Rows of holes normal to the channel best do this job. It might prove
+desirable to concentrate later mining only within it and avoid working the
+whole deposit. Usually it is feasible to segregate certain parts of a property and eliminate low-grade areas. When a tract is large and the time for
+examination is limited, tests to confirm the results of preliminary
+
+prospecting may be c o n c e n t r a t e d i n an a r e a l a r g e enough t o determine t h e advisa b i l i t y of purchasing t h e property and i n s t a l l i n g a t l e a s t one dredge.
+Properly o b t a i n e d samples from adequately spaced s h a f t s g i v e the most
+a c c u r a t e r e s u l t s , b u t t h e technique i s s o slow and c o s t l y t h a t i t i s u s u a l l y
+used only t o check t h e r e s u l t s , o f s p e c i f i c c h u r n - d r i l l samples and t o g i v e
+a d d i t i o n a l d e t a i l s on s t r a t i f i c a t i o n and gold d i s t r i b u t i o n throughout t h e
+depth of the p l a c e r . S h a f t s i n k i n g i s b e s t a p p l i e d t o t e r r a c e s o r benches
+above t h e stream beds o r t o l a r g e l e v e l d e p o s i t s where heavy flows of underground water w i l l n o t cause trouble.
+
+-
+
+The use of t h e churn d r i l l f o r p l a c e r e v a l u a t i o n was f i r s t t r i e d i n 1898
+a t t h e Boise Basin o p e r a t i o n of t h e Boston and Idaho Gold Dredging Co. (2) and
+has been a standard p l a c e r sampling t o o l s i n c e t h a t time; i t i s t h e q u i c k e s t
+and cheapest method, and t h e b e s t t o use i n water-saturated gravel. A s a gene r a l c a u t i o n , any sample from a h o l e not cased a s i t progresses i s s u b j e c t t o
+considerable doubt. A method u s i n g n o n c i r c u l a t i n g water, churn d r i l l i n g i s
+t h e technique of d r i v i n g heavy d r i l l c a s i n g t o bedrock c a r e f u l l y recovering
+t h e m a t e r i a l from w i t h i n on predetermined i n t e r v a l s , u s u a l l y 1 t o 2 f e e t , o r
+a t formation changes by a b a i l e r o f t e n c a l l e d a sand pump. Water, normally
+supplied by t h a t i n t h e formation, sometimes must be added t o increase f l u i d i t y f o r b a i l i n g . Much of t h e time a heavy churn o r cable b i t i s necessary t o
+break o r churn up t h e "core" of m a t e r i a l s t a n d i n g w i t h i n the casing and sometimes t h e l a r g e m a t e r i a l ahead of t h e casing. R e s u l t s can be erroneous even
+w i t h c o n s t a n t care. The o b j e c t i s t o o b t a i n a l l of t h e c o r e m a t e r i a l repres e n t a t i v e of the o u t s i d e diameter of t h e c a s i n g and t h e depth i n t e r v a l t h a t i s
+being t e s t e d . I n g e n e r a l , t h e t i g h t e r t h e formation the b e t t e r t h e sampling
+r e s u l t s . A c a r e l e s s d r i l l e r ( I ) may n e g l e c t t o keep t h e c a s i n g shoe s l i g h t l y
+ahead of the b i t o r b a i l and thus recover more m a t e r i a l from a caving h o l e
+below t h e shoe than is r e p r e s e n t a t i v e ; (2) may d r i v e t h e c a s i n g too f a r ahead
+i n l o o s e ground s o t h a t i t becomes plugged and subsequently f o r c e s t h e underl y i n g m a t e r i a l o u t i n t o t h e w a l l s such t h a t l e s s m a t e r i a l i s recovered than i s
+r e p r e s e n t a t i v e ; (3) may n e g l e c t i f i n very loose, water-saturated and running
+ground t o purposely d r i v e t h e c a s i n g f a r t h e r ahead of the b i t than usual t o
+reach f i r m e r ground and thus prevent t a k i n g a sample t h a t is excessive and not
+r e p r e s e n t a t i v e ; (4) may n o t follow d r i v i n g with b a i l i n g i f i n f i n e loose
+ground where t h e b i t can pound t h e c o r e down and o u t of t h e c a s i n g s o t h a t t h e
+sample is l e s s than r e p r e s e n t a t i v e ; and (5) may n o t d r i l l a few f e e t i n t o bedrock t o recover t h e gold on bedrock and t o make s u r e t h a t the casing i s not
+r e s t i n g on a boulder. Sometimes t h e b i t can s t r i k e a f r a c t u r e i n bedrock cont a i n i n g gold t h a t should b e kept s e p a r a t e from t h e gold i n t h e gravel. f n
+bouldery ground where t h e b i t might f o r c e t h e boulders downward and outward,
+t h e sample may be l e s s than r e p r e s e n t a t i v e , d e s p i t e a l l precautions. Knowing
+t h e exact depth of t h e c a s i n g shoe r e l a t i v e t o t h e top of t h e c o r e w i t h i n t h e
+c a s i n g a t a l l times, and t h e volume of t h e sample c o l l e c t e d with r e s p e c t t o
+i t s t h e o r e t i c a l in-place volume i s a must i n any a l l u v i a l d r i l l i n g p r o j e c t .
+P o s s i b l y two of t h e b e t t e r papers t h a t cover t h e assignment of various compens a t i o n f a c t o r s f o r core-value c a l c u l a t i o n s , i n one case a s a f e t y allowance f o r
+excess sample m a t e r i a l and i n t h e o t h e r f o r an a n t i c i p a t e d l o s s of gold
+because of i t s s e t t l i n g t o t h e L o t t o s of t h e h o l e , a r e by Jackson and Knaebel
+
+(2) and Avery (2). Avery f i r s t suggested t h a t compensation be based on
+in-place measurements of c o r e r i s e r a t h e r than on a r b i t r a r y f a c t o r s .
+I n frozen ground i n Alaska and t h e Yukon T e r r i t o r y , Canada, e x p l o r a t i o n
+engineers o f t e n d r i l l t h e i r h o l e s uncased, except f o r s e t t i n g one l e n g t h of
+c a s i n g t o s e a l ovt s u r f a c e w a t e r , and claim r e s u l t s t o be more r e l i a b l e than
+fr- cased holes d r i l l e d i n unfrozen ground. Advantages of d r i l l i n g i n f r o z e n
+ground are-
+
+1. The mechanics of d r i l l i n g without casing a r e considerably l e s s
+involved
+
+.
+
+2. There i s l e s s s l o u g h i n g s o t h e r e i s l e s s chance of i n a d v e r t e n t s a l t ing of samples.
+
+3.
+
+1n-place'sample volumes can be determined more c o r r e c t l y .
+
+P a t t y r e p o r t s t h a t an experienced d r i l l e r can put down a h o l e i n f r o z e n ground
+a s smooth a s a r i f l e b o r e w i t h minor r a v e l i n g only i f t h e h o l e i n t e r s e c t s
+g r a v e l t h a t was dry when f r o z e n (2).Sample r e l i a b i l i t y i s r e p o r t e d l y
+i n c r e a s e d i n "open-hole" d r i l l i n g because water-displacement measurements can
+be made t o c o r r e c t f o r v a r i a t i o n s of in-place "core" volumes, a p o i n t sometimes of considerable c o n t r o v e r s y when i n unfrozen ground. Engineers unfamili a r with frozen ground might b e r e l u c t a n t t o d r i l l without c a s i n g , b u t openh o l e d r i l l i n g i s standard procedure by engineers experienced i n n o r t h e r n
+placers.
+Mechanized panning equipment i s a v a i l a b l e t o concentrate the heavy mine r a l s i n the samples. For a s i n g l e d r i l l o p e r a t i o n , one man s k i l l e d i n t h e
+use of t h e pan can o f t e n e v a l u a t e probable recovery and keep up with t h e d r i l l .
+T o t a l o r a c t u a l gold c o n t e n t w i l l a l s o r e q u i r e checking t h e gold c o n t e n t of
+the t a i l i n g s . Normal procedure i s t o e v a l u a t e e x p l o r a t i o n r e s u l t s u t i l i z i n g
+low-cost g r a v i t y - c o n c e n t r a t i o n techniques comparable t o those used on a dredge.
+I t should be remembered t h a t gold p l a c e r s as a whole a r e nonuniformly
+d i s t r i b u t e d Low-grade d e p o s i t s and t h a t 25-cent gravel, o r g r a v e l t h a t averages 25 cents worth of gold ( a t $35 per ounce) per cubic yard contains by
+weight j u s t 1 p a r t gold i n a b o u t 6.5 m i l l i o n p a r t s waste. Churn d r i l l i n g i s
+n o t a n exact procedure and t h e r e a r e no mathematical processes t o p r e c i s e l y
+determine the a c t u a l gold c o n t e n t of most p l a c e r s from churn d r i l l i n g r e s u l t s .
+~ l t h o u g hl a r g e bulk samples from s h a f t s i n k i n g w i l l give more a c c u r a t e r e s u l t s ,
+they a r e slower and c o s t l i e r t o o b t a i n . I t i s recomended, however, t h a t a
+s h a f t be sunk o c c a s i o n a l l y i f ground water does not p r o h i b i t i t both t o check
+d r i l l - h o l e r e s u l t s and t o examine t h e g r a v e l , p a r t i c u l a r l y the s i z e and number
+of b o u l d e r s , and bedrock i n p l a c e . Sinking should go a few f e e t i n t o bedrock
+t o determine the depth of w e a t h e r i n g and t h e gold i t might contain. Even then,
+p l a c e r estimates from sample v a l u e s should be considered a s e s t i m a t e s .
+
+Case h i s t o r i e s t h a t p o i n t up t h e sometimes i n c o n s i s t e n t r e s u l t s of p l a c e r
+v a l u e s , when t e s t e d by both c h u r n d r i l l i n g and s h a f t s i n k i n g , a r e covered i n a
+two-part paper w r i t t e n by C . W . Gardner (1-9. The methods a r e compared
+
+a g a i n s t one another and a g a i n s t a c t u a l recovery by dredging. Two o t h e r papers,
+and t h e o t h e r by Smith
+s i m i l a r l y cover the problems i n
+one by Hutton
+Smith's paper, i f conp l a c e r sampling and t h e i r r e l a t i o n t o dredge recovery.
+s i d e r e d on the b a s i s of modern dredge t r e a t i n g systems, e s p e c i a l l y i n washing
+and jigging, i s thought t o b e Qne of t h e b e t t e r papers f o r e v a l u a t i n g p l a c e r s ,
+f o r i t a l s o covers t h e c o n d i t i o n s t h a t e f f e c t u l t i m a t e recovery.
+
+(z),
+
+(i)
+
+The proper l o c a t i o n of h o l e s and the i n t e r v a l a t which samples should be
+taken can be determined o n l y a f t e r a preliminary study of the ground h a s been
+completed. There a r e no hard and f a s t r u l e s t o follow. Some a r e a s have been
+considered s u f f i c i e n t l y prospected with one d r i l l h o l e t o a s much a s 10 a c r e s ,
+while i n other a r e a s the e n g i n e e r has not been f u l l y s a t i s f i e d with one h o l e
+t o an acre.
+A s p a r t of t h e p l a c e r a p p r a i s a l , t h e engineer must be aware of t h e followi n g o p e r a t i o n a l problems t h a t c a n a f f e c t gold recovery, b u t which can be overcome o r g r e a t l y reduced i f f u l l y understood and planned f o r :
+
+1.
+
+Gold l e f t i n d e p r e s s i o n s and c r e v i c e s i n bedrock.
+
+2.
+
+Gold l e f t a s a r e s u l t of a poor mining p a t t e r n .
+
+3.
+
+Cold l o s t because of a caving bank.
+
+4. Gold l o s t due t o h i g h d e n s i t y of muddy water i n the pond, which,
+t o g e t h e r with the turbulence set up by the digging a c t i o n , hinders s e t t l i n g
+and permits some f i n e gold t o b e c a r r i e d away from t h e face.
+I
+
+5. Gold l o s t because of m a t e r i a l dropping from the bucket a s i t moves up
+t h e ladder.
+6. Gold l o s t i n t h e t r e a t i n g p l a n t when not washed f r e e of the o v e r s i z e
+o r when i t adher,es t o c l a y .
+
+7.
+
+Gold l o s t a s an o c c a s i o n a l nugget too l a r g e t o go through t h e screen.
+
+8.
+
+Some coated gold l o s t i f mercury i s used i n conjunction with t a b l e s .
+
+More o r l e s s i n t h e o r d e r of importance, e v a l u a t i o n of a dredging prospect should consider:
+1.
+
+Value, c h a r a c t e r , and d i s t r i b u t i o n of gold.
+
+2.
+
+Physical c h a r a c t e r i s t i c s of t h e formation.
+
+3.
+
+Character and contour of bedrock.
+
+4.
+
+A v a i l a b i l i t y of water and problems i n h e r e n t i n stream operations.
+
+5.
+
+Topography.
+
+6.
+
+Power.
+
+7.
+
+Labor.
+
+8.
+
+Land a c q u i s i t i o n .
+
+9.
+
+Adverse c l i m a t e .
+
+10.
+
+Local and n a t i o n a l r e g u l a t i o n s .
+Value, C h a r a c t e r , and D i s t r i b u t i o n of Gold
+
+To r e p e a t , gold v a l u e s assigned t o a d e p o s i t should be based on t h a t
+recoverable by the mining and t r e a t i n g methods t o be used. The gold w r s t be
+f r e e t o be e f f e c t i v e l y processed i n modern g r a v i t y c o n c e n t r a t i n g equipment.
+The s i z e and occurrence of t h e gold p a r t i c l e s and o t h e r m i n e r a l s t o be recovered should be noted i n any e n g i n e e r i n g evaluation. I f t h e p a r t i c l e s a r e
+coated o r r u s t y , a b a l l m i l l i n s e r i e s ahead of the amalgamator i s needed t o
+p o l i s h t h e gold p a r t i c l e s , o r a modern j i g g i n g system i s necessary. Extremely
+f i n e f l a k y p a r t i c l e s can a f f e c t t h e design of the j i g system. Processing time
+can i n c r e a s e a s t h e f l a k e s i z e of t h e gold decreases, which could mean an
+enlarged gold saving c i r c u i t o r a decrease i n the production r a t e . P i l o t
+evaluacion becomes more c r i t i c a l a s t h e s i z e of the gold f l a k e s decreases.
+P h y s i c a l C h a r a c t e r i s t i c s of Formation
+Gold dredging i s most a p p l i c a b l e t o l a r g e , f l a t - l y i n g d e p o s i t s . Dredging
+i s most a p p l i c a b l e on s u r f a c e grades up t o 2 percent although t h e r e have been
+i s o l a t e d i n s t a n c e s where grades up t o 6 percent have been t r a v e r s e d (26). The
+q u a n t i t y of m a t e r i a l i n a d e p o s i t o r i n a group of d e p o s i t s t o b e dredged
+i n f l u e n c e s not only t h e c a p a c i t y of t h e dredge t o be s e l e c t e d , b u t whether t h e
+dredge should be p o r t a b l e . As t h e s i z e of a deposit d e c r e a s e s , p o r t a b i l i t y
+should i n c r e a s e . The i n i t i a l c a p i t a l c o s t of p o r t a b l e equipment, however, i s
+somewhat higher than f o r n o u p o r t a b l e equipment. A 6-cubic-foot-capacity p o r t a b l e dredge has been dismantled i n 30 t o 35 days and reassembled i n 40 t o
+45 days. This type of dredge, i f used on some of the C a l i f o r n i a p r o p e r t i e s
+d u r i n g t h e 193O1s, would have been more p r o f i t a b l e than t h e shore-mounted
+d r a g l i n e dredge a c t u a l l y used.
+The depth, c h a r a c t e r , and q u a n t i t y of gravel to be mined i n f l u e n c e s the
+shape and s i z e of t h e buckets which i n t u r n influences t h e d e s i g n and c a p a c i t y
+of t h e processing equipment. Depths t h a t should be determined a r e those from
+water o r pond l e v e l , whether n a t u r a l o r developed, t o bedrock and from water
+l e v e l t o t h e ground s u r f a c e . Within c e r t a i n ranges, bucket c a p a c i t y i s
+increased a s the thickness of t h e m a t e r i a l from water l e v e l t o bedrock
+i n c r e a s e s . The r e l a t i o n of bucket c a p a c i t y t o digging depth i s g e n e r a l l y a s
+follows:
+
+Bucket c a p a c i t y ,
+cubic f e e t
+
+3
+
+Depth below w a t e r
+level, feet
+C30
+
+There a r e near l i n e a l r e l a t i o n s h i p s between t h e above maximum and minimum
+digging depths and t h e i r r e s p e c t i v e bucket s i z e s . As t h e dredging depth
+i n c r e a s e s the ladder d e s i g n must be changed t o support t h e increased weight of
+t h e buckets and t h e i n c r e a s e d s t r a i n of digging. The maximum digging depth to
+d a t e has been 162 f e e t . F u t u r e depth w i l l be increased a s demand and designs
+t a k e advantage of t h e m e t a l l u r g i c a l improvements i n l i g h t w e i g h t metals. Also,
+a c a t e n a r y l e s s b u c k e t - l i n e d e s i g n should extend digging depths. The shape of
+t h e bucket i s a l s o i n f l u e n c e d by the c h a r a c t e r of the bank above water l e v e l .
+Where a bank s t a n d s f i r m and i t must be dug t o t h e top o r t o a predetermined
+s h e l f h e i g h t , t h e f a c e of each bucket i s a t a high a n g l e and a l l m a t e r i a l i n
+excess of i t s n a t u r a l repose i n t h e bucket w i l l s p i l l o u t onto and over the
+s i d e of the l a d d e r . T h i s c a n reduce recovery.
+A high bank can reduce digging depth which i n t u r n can reduce c a p i t a l
+equipment c o s t by reason of a s h o r t e r ladder. X high bank, however, r e q u i r e s
+a longer s t a c k e r and t a i l s l u i c e s . Bank h e i g h t depends upon the type of
+ground, t h e ' t h i c k n e s s r a t i o of t h a t above water t o the t o t a l being worked, and
+the length and d r a f t of t h e h u l l . Water depth must be s u f f i c i e n t t o i n s u r e
+maneuverability and t o p r e c l u d e shoaling of t h e s t e r n of t h e h u l l on the
+r e j e c t s . The optimum bank i s one i n which t h e upper p a r t of a high bank
+s p a l l s r e l a t i v e l y e a s i l y and continuously a s i t i s undercut by t h e buckets,
+while the l a d d e r i s w e l l below the top. Usually i f t h e bank i s over 15 t o
+20 f e e t high, monitoring t o a 15- t o 20-foot s h e l f some 25 f e e t ahead of t h e
+main digging f a c e i s r e q u i r e d . Banks a s high a s 50 f e e t above pond l e v e l have
+been handled t h i s way t o keep them from caving i n l a r g e chunks onto the ladder.
+Serious a c c i d e n t s , however, have been caused by a caving bank.
+I n the deep
+digging o p e r a t i o n s a t Hamonton, C a l i f . , i n t e r m i t t e n t 36-foot banks were monib u t t h i s was i n t a i l i n g s of a previous operatored ahead of t h e l a d d e r (g),
+t i o n r a t h e r than i n v i r g i n ground and t h e prsblems of waste d i s p o s a l i n
+regards t o swell were n o t present.
+I n frozen g r a v e l , r e c o r d s t e l l of broken
+l a d d e r s and near swamping of t h e dredge by waves i n i t i a t e d by l a r g e caves of
+frozen bank. An i n t e r e s t i n g r e v e r s a l of t h i s s i t u a t i o n developed a t an opera t i o n near Fairbanks where a h i g h bank of n a t u r s l l y thawed s i l t y overburden
+had t o be p a r t i a l l y f r o z e n by p i p i n g a r e f r i g e r a n t through a system of v e r t i c a l h o l e s d r i l l e d i n t h e bank s o a s t o keep i t o u t of the pond (2).
+
+Bank h e i g h t should a l s o b e considered on t h e b a s i s of c l a y content. With
+high q u a n t i t i e s of c l a y , bank h e i g h t should be limited. As the s l o p i n g p i l e
+of f i n e s from t h e t a i l s l u i c e s b u i l d up on the bottom of t h e pond behind the
+dredge, the superimposed weight of the overlying o v e r s i z e can s l i d e the
+
+whole p i l e forward and downward on mud slickened shear planes toward t h e s t e r n
+of the dredge. Excessive amounts of f i n e s , together with heavy amounts of
+c l a y slime, can worsen t h i s c o n d i t i o n . Large amounts of f i n e s , u s u a l l y from a
+t h i c k l a y e r of overburden, c a n a l s o s l i d e forward on t h e bottom of t h e pond t o
+crowd t h e digging l i n e . There have been i n s t a n c e s where i t was found t h a t t h e
+buckets were bringing up some m a t e r i a l t h a t had already been p u t through the
+t r e a t i n g p l a n t , a problem p r i m a r i l y one of deeper digging dredges. Length of
+h u l l should be s u f f i c i e n t t o i n s u r e t h a t digging i s forward of t h e n a t u r a l toe
+of t h e t a i l s . S l i d e s o n t o t h e s t e m can b e more s e r i o u s than a caving bank
+ahead.
+Bucket design i s a l s o i n f l u e n c e d by t h e s i z e of t h e b o u l d e r s and t h e
+cohesiveness o f the formation. Buckets of standard design can jam and become
+damaged i f boulders l a r g e r than t h e p i t c h become wedged between them a s they
+s t r a i g h t e n out when l e a v i n g t h e lower tumbler. Large boulders cramped between
+buckets can t e a r off o r damage bucket l i p s , t e a r o r crush t h e hoods, o r cause
+o t h e r t r o u b l e . S p e c i a l rock buckets have been developed by i n c r e a s i n g t h e
+bucket p i t c h o r the d i s t a n c e between buckets, and s e t t i n g t h e c u t t i n g o r leadi n g edge of t h e l i p below o r lower than i t s normal p o s i t i o n . This a l s o allows
+e a s i e r dumping. On a dredge i n T r i n i t y County, C a l i f . , l a r g e boulders were
+handled with 12-cubic-foot c a p a c i t y buckets which had t h e bucket p i t c h of a
+standard 18-cubic-foot bucket l i n e . Yuba b u i l t s e v e r a l dredges of v a r i o u s
+c a p a c i t i e s using t h i s design. The e x t r a c o s t t o move o r n i n e around o v e r s i z e
+boulders o r t o handle them aboard a dredge can become an important f a c t o r i n
+near marginal d e p o s i t s . Large s u r f a c e boulders a r e u s u a l l y broken w i t h
+explosives.
+When l e n s e s o r i s l a n d s of cemented g r a v e l s a r e encountered, i t i s o f t e n
+b e t t e r t o grind through t h e s e i f p o s s i b l e , r a t h e r than break them up by b l a s t ing. I n a d d i t i o n t o t h e e x t r a c o s t , b l a s t i n g o f t e n breaks such rock t o a s i z e
+too l a r g e t o be handled by t h e b u c k e t s , but too small f o r t h e buckets t o break
+them down f u r t h e r . I f t h e cemented g r a v e l s a r e too t h i c k o r t o o l a r g e t o
+g r i n d through, they must b e bypassed. I f extensive, they might r u l e o u t
+dredging a l t o g e t h e r . Large b o u l d e r s w i t h i n t h e cemented mass can complicate
+t h e problem even more.
+I n permafrost a r e a s f r o z e n ground i s generally thawed p r i o r t o dredging.
+Cold-water thawing, the most economical method f o r l a r g e s c a l e thawing because
+a r t i f i c i a l h e a t i s not s u p p l i e d t o t h e ground
+was f i r s t t r i e d about
+1915-17 i n both Alaska and Yukon by a number of experimenters (45). Thawing
+i s accomplished by c i r c u l a t i n g water from 40' t o 55' F through a system or'
+d r i v e p o i n t s driven t o bedrock. Steam thawing i n the United S t a t e s was d i s continued because of i t s cost--only high-grade d e p o s i t s could s t a n d the
+expense--but r e p o r t e d l y i s s t i l l being done i n the U.S.S.R.
+The deepest
+g r a v e l thawed has been 110 f e e t , accomplished through c h u m - d r i l l h o l e s (49).
+About two summers a r e i d e a l t o thaw and properly season t h e g r a v e l i n Alaska,
+b u t a t some mines i n shallow g r a v e l i t was comon t o dredge t h e same season
+t h e ground was thawed. T h i s , however, was not the general p r a c t i c e . A system
+of n a t u r a l l y cnawing 1 2 t o 20 f e e t of g r a v e l was developed by s t r i p p i n g off
+t h e overlying barren muck, and allowing t h r e e seasons f c r the thaw t o penet r a t e 2 t o 3 f e e t of bedrock ( 2 ) .The general r u l e of thumb n e a r Fairbanks
+
+(s),
+
+i s t h a t each f o o t of depth r e q u i r e s 1.25 t o 1.50 days t o thaw (49). U n t i l
+r e c e n t y e a r s when dredges were s t a r t e d l a t e i n t h e season, s t e ~ t h a w i n gwas
+sometimes used t o break up a n average of 4 t o 5 f e e t of s e a s o n a l s u r f a c e f r o s t
+which l a t e r i n t h e summer was discontinued when
+j u s t ahead of t h e dredge
+s o l a r thawing could t a k e over.
+
+e),
+
+Clay content a l s o a f f e c t s t h e design of t h e bucket a s w e l l a s t h a t of the
+t r e a t i n g p l a n t . Clay i s o f t e n found a s b a r r e n overburden o r a s l e n s e s o r
+l a y e r s w i t h i n t h e d e p o s i t . Disseminated throughout the d e p o s i t , i t causes the
+l e a s t t r o u b l e . To f a c i l i t a t e dumping c l a y e y m a t e r i a l , some buckets have holes
+a t t h e back of t h e i r hoods t o r e l i e v e t h e p a r t i a l vacuum a s they dump. I n
+a d d i t i o n , high-pressure w a t e r j e t s can be applied t o c u t between the c l a y and
+back of t h e bucket. Operators o f t e n f i n d t h a t when i n c l a y , s m a l l e r bucket
+l o a d s , which a r e e a s i e r t o empty, a c t u a l l y i n c r e a s e digging r a t e . Some mechani c a l c l a y e x t r a c t o r s t r i g g e r e d by t h e t r a v e l of t h e bucket l i n e a r e used i n
+Malaysia t o p u l l t h e c l a y f r e e . Some c l a y s a r e c a l l e d "gold robbers." S l i d ing along with t h e f i n e s i n t h e screen o r r o l l i n g a c r o s s t h e t a b l e s o r j i g s ,
+small b a l l s of c l a y c a n p i c k up t h e gold p a r t i c l e s which a r e consequently l o s t
+a s t a i l i n g s . Most c l a y must b e d i s i n t e g r a t e d o r s l u r r i e d p r i o r t o t a b l i n g o r
+j i g g i n g u s i n g e i t h e r a harrnner m i l l o r a l o g washer. The problem becomes more
+a c u t e i f t h e c l a y i s from f a l s e bedrock l a y e r s o r from t h e bottom of a d e p o s i t
+where t h e gold i s r i c h e s t . A s t h e s i z e of t h e gold f l a k e s d e c r e a s e s , a more
+complete job of s l u r r y i n g becomes necessary. Sometimes t h e c l a y can be part i a l l y broken down b e f o r e i t i s s e n t t o t h e hammer m i l l o r l o g washer with
+t h r a s h i n g c h a i n s , high-pressure j e t s of water, o r puddle knives placed within
+t h e revolving screen. Other times, m a t e r i a l s such a s s e a s h e l l s occurring
+n a t u r a l l y w i t h i n the c l a y can h e l p break i t down. I n extreme c o n d i t i o n s , some
+clayey formations cannot b e dredged p r o f i t a b l y . Often t h e upper s h e l l - p l a t e
+a r e a o r i n t a k e end of t h e s c r e e n has been used e f f e c t i v e l y a s a g r i n d i n g m i l l .
+I n one c a s e very hard a n g u l a r b l o c k s of g r a n i t e were added and r e t a i n e d within
+t h e t r m e l a s an a i d i n scrubbing. The Olson patented lower s h e l l - p l a t e a r e a
+a t t h e d i s c h a r g e end of t h e s c r e e n was a l s o used f o r an a d d i t i o n a l washing
+and s c r e e n i n g area.
+Redredging p l a c e r ground c a n b e economical when one o r more of t h e following hold:
+1. Undisturbed p l a c e r ground remains a t depth, p o s s i b l y even an enriched
+bedrock zone, t h a t can b e reached w i t h deeper digging equipment.
+
+2. S u f f i c i e n t gold remains i n previously dredged g r a v e l t h a t can be
+recovered w i t h improved t r e a t i n g equipment.
+
+3 . Gravel and c l a y m a t e r i a l loosened and broken down by previous operat i o n can i n c r e a s e p r o d u c t i v i t y and lower o p e r a t i n g c o s t s of redredging.
+Because of e a s i e r digging, l a r g e r dredges can o f t e n be used.
+C h a r a c t e r and Contour of Bedrock
+The c h a r a c t e r of bedrock and t h e manner i n which gold i s concentrated o r
+trapped t h e r e can a f f e c t n o t o n l y the d e s i g n of the buckets but a l s o t h a t of
+
+many of t h e dredge components. Bedrock t h a t i s s o f t o r so f r a c t u r e d and
+weathered t h a t i t c a n e a s i l y be dug o f f e r s a d i s t i n c t advantage toward maximum
+recovery. S i m i l a r l y , recovery i s b e t t e r i f bedrock i s f l a t . Where t h e bedr o c k i s h a r d , blocky, and uneven, a h e a v i e r l a d d e r , h e a v i e r spuds, s t u r d i e r
+d e s i g n of t h e d r i v i n g mechanism, and heavy wear p l a t e s placed on t h e bottom of
+t h e l a d d e r where i t r i d e s t h e b u c k e t s a r e t h e n u s u a l l y n e c e s s a r y . Change i n
+b u c k e t d e s i g n i s toward s m a l l e r and h e a v i e r c o n s t r u c t i o n w i t h d e c r e a s e d capaci t y . S m a l l e r b u c k e t s provide g r e a t e r d i g g i n g c a p a b i l i t y w i t h lower energy
+r e q u i r e m e n t s because t h e l i p a l t e r n a t e l y wedges, compresses, and s h e a r s t h e
+r o c k l o o s e . I t i s common p r a c t i c e t o d i g 112 t o I f o o t of bedrock, b u t i n one
+extreme s i t u a t i o n i t was r e p o r t e d (47) t h a t 10 f e e t of blocky and s l a b b y bedrock was removed t o r e c o v e r t h e g o l d . Knowledge of t h e f r a c t u r e p a t t e r n on
+bedrock, i t s c o n t o u r , and i t s s l o p e may i n f l u e n c e t h e d i r e c t i o n and p a t t e r n of
+d r e d g i n g a s w e l l a s t h e h e i g h t of t h e pond l e v e l and t h e bank. Mining slows
+down and r e c o v e r y d r o p s a s bedrock becomes more i r r e g u l a r . The f i n a l swing of
+t h e l a d d e r a c r o s s t h e bottom i s slowed down de2ending upon t h e i r r e g u l a r i t y of
+bedrock and t h e d i f f i c u l t y of c l e a n u p , t h e v a l u e of i t s g o l d , and t h e amount
+of m a t e r i a l t h a t h a s sloughed from t h e f a c e and h a s s p i l l e d from t h e b u c k e t s .
+B l a s t i n g c h a n n e l s through hidden p r o t r u s i o n s of h a r d bedrock f o r t h e n e c e s s a r y
+d e p t h t o f l o a t t h e dredge h a s caused c o s t l y d e l a y s . T h i s happened a t one
+f o r e i g n o p e r a t i o n i n shallow g r a v e l where p r o s p e c t h o l e s had been d r i l l e d on
+1 0 0 - f o o t c e n t e r s . B l a s t i n g through b u r i e d d i k e s of h a r d r o c k was one of t h e
+c a u s e s t h a t c l o s e d down a 9-cubic-foot o p e r a t i o n i n F e a t h e r v i l l e , Idaho. Buri e d f a u l t escarpments have a l s o been t h e s o u r c e of c o s t l y d e l a y s .
+A v a i l a b i l i t y of Water and P r o b l e m I n h e r e n t i n Stream O p e r a t i o n s
+The q u a n t i t y of w a t e r r e q u i r e d v a r i e s w i t h t h e s i z e and t y p e of dredge
+and w i t h t h e c h a r a c t e r of t h e f o r m a t i o n t o b e dredged and t r e a t e d . The f r e s h
+w a t e r t h a t r u n s i n t o t h e dredging pond does n o t n e c e s s a r i l y i n d i c a t e t h e quant i t y of w a t e r needed i n t h e o p e r a t i o n , because t h e w a t e r from t h s dredge pond
+i s c o n s t a n t l y reused. Dredges of t h e 9-cubic-foot c l a s s o f t e n use about
+75 g a l l o n s of w a t e r p e r minute and t h o s e i n t h e 18-cubic-foot c l a s s about
+150 g a l l o n s p e r minute. T h i s , however, depends on t h e c o n d i t i o n s mentioned
+previously.
+
+a
+
+.
+&
+
+Of primary importance i n t h e r e c o v e r y system i s t h e c o n d i t i m of t h e
+w a t e r - - t h e c l e a n e r , t h e b e t t e r . Heavy c l a y sediments a r e d e t r i m m t a l t o most
+t r e a t i n g systems. Slimes a r e m o s t l y a p r o d u c t of t h e t r e a t i n g p l a n t b u t cons i d e r a b l e amounts c a n come from t h e d i g g i n g o p e r a t i o n , e s p e c i a l l y i n d e p o s i t s
+w i t h t h i c k l a y e r s of f i n e overburden. I f t h e w a t e r becomes t o o contaminated
+w i t h c l a y , i t i s u s u a l l y cycled t o a s e t t l i n g pond f o r c l a r i f i c a t i o n . I n
+Malaysia where muddy water c o n d i t i o n s have been s e v e r e , t h e t r e a t i n g w a t e r i s
+t a k e n o f f t h e t o p of t h e pond where i t i s c l e a r e s t . I n t h e ponds of t h e deep
+d i g g i n g d r e d g e s a t Hamnonton, C a l i f . , a l t h o u g h l i t t l e c l a y was p r e s e n t , t h e
+accumulation of sediments was s o g r e a t t h a t a pump had t o b e s e t t o remove t h e
+t h i c k e n e d s l u d g e o f f t h e bottom of t h e pond. The pump s u c t i o n was dropped
+overboard a t t h e bow of t h e d r e d g e , where i t d i d not i n t e r f e r e w i t h o p e r a t i o n s ,
+t o a d e p t h of a t l e a s t 90 f e e t . The s l u d g e was pumped through a l i n e f i x e d t o
+t h e s t a c k e r t o d i s c h a r g e i t a t some d i s t a n c e t o t h e r e a r on t h e rock t a i l i n g s
+p i l e where t h e w a t e r could f i l t e r back t o t h e pond.
+
+Dredging i n r i v e r s r e q u i r e s modifications i n t h e d e s i g n of the dredge
+h u l l a s w e l l a s i n t h e d e s i g n of t h e dredging p a t t e r n . River dredging requires
+that:
+
+1. The h u l l be e n l a r g e 4 t o a s s u r e more freeboard-as
+sometimes necessary.
+
+much a s 5 f e e t i s
+
+2. The h u l l be c u t back on the bottom a t the bow and t h e s t e m t o allow
+s w i f t water t o flow e a s i l y under t h e bow and out again a t t h e s t e r n .
+
+3. The dimensions of t h e h u l l be properly balanced f o r s t a b i l i t y when
+maneuvering i n r a p i d water.
+4 . Headlines be used t o h o l d t h e dredge i n i t s digging p o s i t i o n i n
+waters t h a t a r e swift o r subject t o rapid r i s e s .
+5.
+
+The course of dredging be upstream.
+
+6 . Care be e x e r c i s e d t o s e e t h a t l o g s o r other f l o a t i n g m a t e r i a l s do not
+damage t h e h u l l i n r a p i d w a t e r s .
+7. S i d e l i n e s b e a s high a s p o s s i b l e t o prevent entanglement with f l o a t ing debris.
+
+I £ the r i v e r i s n a v i g a b l e , arrangements must be ready t o a l l a w o t h e r boats t o
+pass. I f t h e c u r r e n t i s not s w i f t , passing can b e accomplished by dropping
+t h e s i d e l i n e s . Most dredge h u l l s have a v e r t i c a l bow w a l l s e t square with t h e
+deck t o i n c r e a s e bow support under the forward gantry, which i n t u r n supports
+most of t h e digging ladder. I n s w i f t water, however, a beveled o r raked bow
+w a l l w i l l minimize t h e h e i g h t of t h e " p i l i n g up" e f f e c t of t h e water and i t s
+f r o n t a l o r downstream t h r u s t , and t h e s t r a i n on the s h o r e l i n e s . Rake a t the
+c o r n e r s of t h e s t e m , i n a d d i t i o n t o t h a t a c r o s s the s t e m , w i l l permit t h e
+flow t o be d i s p l a c e d i n t o t h e law-pressure zone a s t e r n t o l e s s e n i t s downstream p u l l .
+
+Topography
+The s u r f a c e of a d e p o s i t should be mapped and contoured. This i s most
+important with r e s p e c t t o bedrock contours t o o b t a i n maxinun recovery. Surf a c e contours w i l l a s s i s t when p l o t t i n g t h e course of the dredge t o make s u r e
+t h a t a l l of t h e gold-bearing g r a v e l i s reached. I n a South American p r o j e c t
+t h e undredged yardage l o s t because of inadequate planning might have been the
+d i f f e r e n c e between l o s s and p r o f i t . I f the p l a c e r i s shallow, a contaur map
+of bedrock can be c r i t i c a l i n c h a r t i n g t h e dredge course. Contours of the
+s u r f a c e a r e needed t o determine where dams should be placed t o make ponds suff i c i e n t l y deep t o dredge and t o advance upgrade.
+Power
+I f p u b l i c power i s economically a v a i l a b l e i t can be t r a n s m i t t e d aboard
+the dredge by t h e standard f l e x i b l e power c a b l e e s p e c i a l l y designed f o r dredge
+
+s e r v i c e . When not a v a i l a b l e , then t h e type and l o c a t i o n of the g e n e r a t i n g
+p l a n t must be determined. For a s m a l l o p e r a t i o n i t may be more economical t o
+g e n e r a t e power aboard t h e dredge w i t h a d i e s e l - e l e c t r i c s e t o r i n some c a s e s
+use d i e s e l power d i r e c t . The d e c i s i o n w i l l depend upon t h e needs, economics,
+and time t o complete mining. I f t h e p r o j e c t r e q u i r e s a l a r g e dredge o r more
+t h a n . o n e small dredge, t h e g e n e r a t i n g p l a n t should be onshore and c e n t r a l l y
+l o c a t e d . I n each of the above c a s e s t h e one thing t h a t must be kept i n mind
+i s dredge e f f i c i e n c y and o p e r a t i n g time. The o b j e c t i s t o provide enough
+power t o cover the unusual c o n d i t i o n s s o a s not t o overload the equipment.
+Demand power loads w i l l vary p r i m a r i l y a s t h e d i f f i c u l t y i n digging v a r i e s .
+Labor
+As a mining u n i t , the l a b o r r e q u i r e d t o operate a dredge i n terms of
+yards excavated i s no doubt t h e l e a s t of a l l types of mining. A dredge i s a
+completely mechanized, large-volume, s e l f - c o n t a i n e d , mine-mill u n i t t h a t d i g s ,
+t r e a t s , and b a c k f i l l s i t s waste i n a m a t t e r of minutes. Dredging crews a r e
+u s u a l l y t h e minimum e s s e n t i a l t o m a i n t a i n an e f f i c i e n t operation and i t seldom
+pays t o t r y t o reduce l a b o r c o s t s by f u r t h e r reducing the crew. The p e r c e n t age of l a b o r c o s t s i n unit-dredging c o s t s b e a r s t h i s out. O v e r a l l , a s dredge
+s i z e and production i n c r e a s e , t h e r a t i o of d i r e c t labor c o s t s t o t o t a l d i r e c t
+c o s t s decreases. S t a t e d d i f f e r e n t l y , t h e more a dredge has produced and t h e
+lower i t s d i r e c t c o s t s , t h e lower i n t u r n h a s been the percentage of l a b o r i n
+those c o s t s . While the r a t i o of l a b o r t o t o t a l c o s t s increased f o r a l l
+dredges d u r i n g 1930-60, t h e amount of i n c r e a s e v a r i e d depending upon t h e s i z e - t h e s m a l l e r the dredge, the g r e a t e r t h e change; the l a r g e r t h e dredge, t h e
+l e s s t h e change. I n 1930, t h e average r a t i o s of labor t o t o t a l c o s t going
+from t h e 3-112-cubic-foot s i z e t o t h e 18-cubic-foot s i z e were about 42 and
+28 p e r c e n t . By 1960 t h e s e averages had increased t o about 65 and 43 p e r c e n t .
+The s m a l l e r dredges r e q u i r e a crew of t h r e e p e r s h i f t - - a winchman-dredge
+master combination, an o i l e r , and a shoreman. As t h e dredge s i z e i n c r e a s e s
+more men a r e required, b u t even f o r t h e l a r g e s t dredge the number need seldom
+exceed f i v e t o s i x men p e r s h i f t , c o n s i s t i n g of a dredge master who i s on c a l l
+24 hours, a winchman, two o i l e r s , a s p a r e man f o r j i g a t t e n t i o n , and one o r
+two shoremen. Additional h e l p must be provided f o r swing-shift d u t i e s s o a s
+n o t t o work t h e men more than 40 o r 48 hours per week. However, i n Alaska and
+i s o l a t e d short-season a r e a s , i t i s customary t o work 12-hour s h i f t s . A r e p a i r
+crew i s r e q u i r e d when more than one dredge i s operated. The r e p a i r crew c a n
+s t a r t with one man who has a combination of s k i l l s a s an e l e c t r i c i a n , s u r veyor, and welder, and b e increased when necessary. i n many single-dredge
+o p e r a t i o n s i t has been t h e p r a c t i c e t o u s e t h e regular crews on overtime t o
+make almost a l l r e p a i r s , l a r g e and s m a l l , whether of maintenance o r emergency.
+Usually t h e dredge master i s busy w i t h surveying and l i m i t e d o f f i c e work.
+Generally, the b e s t dredge crews a r e those t r a i n e d on t h e job.
+
+However,
+
+i t i s w e l l t o s t a r t with an experienced winchman i f p o s s i b l e , b u t t h a t i s n o t
+necessary f o r t h e smaller o p e r a t i o n s . I t h a s been found t h a t men who have
+
+b u i l t dredges u s u a l l y become e f f i c i e n t workers on a dredge. I n the p a s t i t
+was customary t o look f o r an a l e r t , mechanically o r i e n t e d man and deveiop him
+i n t o a winchman and possibly i n t o a dredge master, and o c c a s i o n a l l y i n t o a
+
+superintendent. With a l i m i t e d crew, labor turnover should be minimal, and
+companies t h a t have fewer Labor problems have t h e b e t t e r o p e r a t i n g records.
+Land A c q u i s i t i o n
+Where t h e economics d i c t a t e , i t i s u s u a l l y b e t t e r t o mine the land on a
+r o y a l t y b a s i s f o r t h e c o s t of t h e land i n e f f e c t i s paid f o r a s t h e p r o j e c t
+proceeds. This u s u a l l y s u i t s the o p e r a t o r with small working c a p i t a l . The
+usual r o y a l t y i s LO p e r c e n t , b u t i f high values a r e p r e s e n t , t h e landowner may
+want h i s r o y a l t y paid on a s l i d i n g s c a l e p r o p r t i o n a l t o t h e gross recovered.
+Prospecting p l a c e r ground under an o p t i o n t o buy i f s u f f i c i e n t v a l u e s a r e
+found can prove t o be t h e b e s t p l a n t o follow i f t h e r e i s reason t o suspect
+t h a t t h e d e p o s i t might c o n t a i n h i g h e r than average v a l u e s . Mining on claims
+i s i n order i f a p r o p e r l y secured c o n t r a c t i s negotiated. I t i s assumed t h a t
+c a r e w i l l be taken t o i n s u r e t h a t the claims a r e v a l i d and negotiable.
+Adverse Climate
+Climate can determine t h e l e n g t h of the working season, the number of
+yards produced p e r season, and t h e r e t u r n on invested c a p i t a l . I n g e n e r a l ,
+t h e minimum gold c o n t e n t of a p l a c e r must i n c r e a s e a s t h e working season
+decreases. Cold weather may r e q u i r e t h a t t h e dredge, except f o r t h e l a d d e r ,
+be completely c l o s e d i n and h e a t e d ( f i g . 3). To prevent t h e l a d d e r from f r e e z i n g , steam pipes can b e placed under i t s pan. Steam d i r e c t e d i n t o t h e hopper
+w i l l keep the g r a v e l f r e e . Operating c o s t s i n c r e a s e because of t h e s e h e a t i n g
+c o s t s and the need t o f r e q u e n t l y remove t h e i c e t h a t forms on the d i g g i n g ladd e r , h u l l , and s t a c k e r . The s t a c k e r i s the most v u l n e r a b l e p l a c e on t h e
+dredge and h e a t i n g i t begins b e f o r e i t does on any o t h e r dredge component.
+Freezing of s p i l l m a t e r i a l and i c e buildup on t h e head p u l l e y and u n d e r s i d e of
+t h e b e l t r e q u i r e prompt and s t e a d y a t t e n t i o n . O ' N e i l l ' s paper (SO) i s one of
+t h e b e t t e r accounts of a r c t i c dredging conditions.
+Some o p e r a t i o n s i n Alaska, Canada, and t h e Northwestern S t a t e s a r e usua l l y suspended i n s e v e r e c o l d weather. Operations i n Alaska and t h e Yukon
+T e r r i t o r y a r e normally down f o r a t l e a s t 5 months. I n most p a r t s of i n t e r i o r
+Alaska the average temperature by t h e middle of A p r i l i s u s u a l l y above f r e e z ing;but
+the i c e and w i n t e r f r o s t a r e n o t o f t e n thawed u n t i l t h e middle of Xay.
+The season can b e increased by a s much a s 2 months by removing t h e 2-112 t o
+5 f e e t of pond i c e and t h e l a s t w i n t e r ' s f r o s t ahead of t h e dredge (50). Opera t i o n s i n Xontana o r e q u a l l y c o l d a r e a s c l o s e down f o r a p p r o x i m a t e l y ~month.
+Suspension of o p e r a t i o n s d u r i n g c o l d periods a l s o i n c r e a s e s y e a r l y opera t i n g c o s t s , but experience h a s shown i t t o be l e s s c o s t l y than running. Some
+companies, l i k e t h e Goodnews Bay Mining Company of Platinum, Alaska., which
+s h u t s down f o r about 5 months, have proven t h a t p r e v e n t a t i v e maintenance a f t e r
+closedown i n t h e f a l l and b e f o r e r e s t a r t i n g i n t h e s p r i n g y i e l d s a much h i g h e r
+t r o u b l e - f r e e period of o p e r a t i o n . Goodnews Bay has compiled a 97-percent running time f o r i t s 7-month o p e r a t i n g period. One advantage of w i n t e r downtime
+i s t h a t dredges can be moved i n l a r g e r s e c t i o n s on s l e d s ; t h i s reduces t h e
+c o s t of dismantling and e r e c t i o n compared with r a i l o r t r u c k f r e i g h t c o s t s .
+The Fairbanks Department of U.S. Smelting, Refining and Xining Co. d i d t h i s on
+
+-
+
+FIGURE 3. A 3-Cubic-FootDredge Equipped for Winter Operation With Heating System
+and Enclosure.
+several occasions in the Fairbanks area. Ludwig's (g)account of how a 1,200ton dredge was sledded across 7 miles of frozen ground in three sections, the
+largest weighing 680 tons, by 18 large diesel tractors over grades up to
+11 percent is fascinathg reading.
+G
+
+To have a good crew return when dredging is restarted, some special
+arrangements may be necessary. In Montana one com9any during downtime kept
+part of its crew on maintenance while the rest took their annual paid vacation.
+Local and National ~egulations"
+State mining laws, fish and game laws, and Federal regulations and tax
+statutes should be investigated. In addition, all existing or prospective
+:In foreign countries, other factors to be considered would be taxes, duties,
+and stability of the Government. These items again are legal matters and
+suitable advice should be obtained. This generally should come from attorneys experienced in the country, as well as attorneys who have foreign
+practice. Often excellent advice is available from domestic banks having
+foreign branches.
+
+l e g i s l a t i o n governing p o l l u t i o n of streams and r e s t o r a t i o n of land s u r f a c e s
+should be f u l l y understood and e v a l u a t e d from the viewpoint both of c o s t and
+p u b l i c r e l a t i o n s . This i s g e n e r a l l y a t a s k t h a t r e q u i r e s l e g a l advice.
+The .importance of p l a c e r d e p o s i t s a s a primary source of gold w i l l i n
+some c a s e s cause land-use c o n f f i c t s t h a t must be e q u i t a b l y resolved.
+Romanowitz and Cruickshank (g)
+go i n t o t h e problems of s u r f a c e d i s t u r b a n c e
+and f u t u r e dredging. I n sane a r e a s , e s p e c i a l l y i n a g r i c u l t u r a l land, t h e
+exposure of rocks and g r a v e l i n t h e waste p i l e s has caused s e r i o u s o b j e c t i o n s .
+I n ' C a l i f o r n i a , the " r e s o i l i n g dredge" was developed, which reversed t h e d i s posal methods and made p o s s i b l e a g r i c u l t u r a l r e u s e of t h e lands. The New
+Zealand-type dredge, by v i r t u e of i t s n a t u r a l d i s p o s a l methods, l e f t t h e
+dredged a r e a s i n a c o n d i t i o n somewhat s i m i l a r t o predredging. This dredge has
+been used with a l i m i t e d bank where t h e formation c o n s i s t e d of mostly f i n e s
+with g r a v e l s i z e s g e n e r a l l y l i m i t e d t o l e s s than l-inch diameter. Where
+c o a r s e g r a v e l s were encountered, t h e C a l i f o r n i a dredge i s t h e more p r a c t i c a l .
+When dredging i n t h e United S t a t e s i s renewed, most of t h e o p e r a t i o n s w i l l
+have t o use t h e r e s o i l i n g type i n o r d e r t o conform where S t a t e laws a r e more
+s t r i n g e n t on t h e u s e of land resources. The added c o s t of o p e r a t i n g t h e
+r e s o i l i n g - t y p e dredge i s of no r e a l consequence t o t h e p r o f i t a b l e o p e r a t i o n ,
+b u t t h e i r c a p i t a l c o s t s i n many c a s e s w i l l b e a s much a s 20 percent more.
+DETEbtlINING SUITABLE DREDGE SIZE
+A f t e r t h e p l a c e r d e p o s i t i s p r o p e r l y prospected t h e miner h a s a reasona b l e knowledge of t h e volume and grade of t h e p l a c e r t o g e t h e r with i n f o n n a t i o n
+on i t 3 geometry, formation, and the d i s t r i b u t i o n of values by s i z e and locat i o n a s w e l l a s information on bedrock topography, s u r f a c e topography, water
+supply, and a h o s t of o t h e r i n f o n n a t i o n t h a t i s p e r t i n e n t t o f u t u r e d e c i s i o n s .
+I f t h e r e s u l t s a r e g e n e r a l l y f a v o r a b l e and suggest t h e p r o b a b i l i t y of a
+p r o f i t a b l e o p e r a t i o n , then t h e n e x t s t e p i s t o t e s t t h a t t h e s i s by a c o s t
+a n a l y s i s t o determine the optimum type and s i z e dredge. I t i s b e s t n o t t o
+assume t h a t a dredge of standard d e s i g n w i l l s u i t a l l d e p o s i t s . I n g e n e r a l ,
+i f t h e ground i s deep, i f t h e g r a v e l i s not' cemented, and i f the property is
+l a r g e , t h e l a r g e r t h e dredge t h e lower t h e u n i t c o s t of mining. I f t h e ground
+i s shallow, 30 f e e t o r l e s s , a l a r g e dredge w i l l have d i f f i c u l t y o r cannot
+o p e r a t e . With a h u l l depth of 10 t o 12 f e e t t h e pond beneath the dredge can
+cause f l o t a t i o n trouble. For t h e same r e a s o n , i f the ground i s shallow, t h e
+s l o p e of bedrock becomes a very important f a c t o r i n pond depth and thereby i n
+t h e s i z e of the dredge. I n one,shallow r e l a t i v e l y high value dredging operat i o n i n t h e Western United S t a t e s , 52 i n c h e s of p l a c e r m a t e r i a l was being
+excavated with a 3-cubic-foot dredge t h a t drew 50 inches of water. Coarse
+g r a v e l t h a t contained l i t t l e f i n e s , a good waste-disposal system, and c a r e f u l
+advance made dredging possible. High-surface g r a d i e n t s might r e q u i r e addit i o n a l bedrock t o be dug o r pond dams t o be b u i l t . I f the ground i s t i g h t l y
+cemented t h e buckets should n o t be t o o l a r g e , b u t should be smaller and
+s t r o n g l y b u i l t . Emphasis should be g i v e n t o a smaller bucket l i n e such a s a
+9-cubic-foot l i n e designed f o r h a r d d i g g i n g and equipped with e x t r a horsepower.
+Where boulders a r e present and rock-type buckets a r e necessary, bucket s i z e
+might a c t u a l l y have t o be increased o v e r t h a t f i r s t a n t i c i p a t e d . Larger
+
+buckets i n t h i s c a s e designed with a longer than normal p i t c h and running a t a
+somewhat reduced bucket speed w i l l p o s s i b l y n o t m a t e r i a l l y change t h e product i o n r a t e o r t h e need t o r e d e s i g n t h e c a p a c i t y of t h e t r e a t i n g p l a n t .
+The c a p i t a l and o p e r a t i n g c o s t s of continuous mechanical dredges should
+be compared with those of h y d r a u l i c o r o t h e r t y p e s t h a t have t h e i r t r e a t i n g
+p l a n t s s e p a r a t e from t h e excavator and which have lower c a p i t a l c o s t s b u t
+higher o p e r a t i n g c o s t s . The study should a p p r a i s e t h e purchase of used
+dredges a v a i l a b l e a t lower c o s t s , even though they may be somewhat l e s s
+efficient.
+S i z e and type of h u l l , whether standard o r p o r t a b l e , f o r a proposed
+dredging p r o j e c t r e q u i r e c o n s i d e r a b l e study. The judgment of a q u a l i f i e d
+engineer experienced i n dredging w i l l be p a r t i c u l a r l y valuable.
+
+DREDGE CAPACITY
+
+'
+D , where
+equals bucket c a p a c i t y i n cubic f e e t ; f e q u a l s aver27
+
+The estimated annual c a p a c i t y of a dredge i n cubic yards of bank i s
+Cfs
+
+C
+
+age estimated f i l l f a c t o r ; s e q u a l s average estimated swell f a c t o r ; S e q u a l s
+average bucket-line speed i n buckets per minute; M equals estimated average
+minutes of running time per day; and D equals estimated days of o p e r a t i o n p e r
+year.
+The f i l l f a c t o r might drop t o a s low a s 0.50 when dredging a flowing sand
+and the l a d d e r i s e l e v a t e d . Usual l i m i t s a r e 0.75 t o 1.25, t h e l a t t e r b e i n g
+heaped l o a d s when digging i n cohesive clay. When e s t i m a t i n g dredge c a p a c i t y
+i n new ground, a u n i t y f i l l f a c t o r might be t h e b e s t t o u s e u n t i l e x p e r i e n c e
+i s gained. The s w e l l f a c t o r , t h e r e c i p r o c a l of one plus t h e decimal equival e n t of p e r c e n t s w e l l , can v a r y from 0.72 f o r a c l a y and g r a v e l m i x t u r e t o
+0.89 f o r a l o o s e sand. I n new ground an average of 0.80 might be used f o r a
+25-percent s w e l l u n t i l more experience i s gained.
+m e running time of a dredge i s the time when g r a v e l i s being dug and
+t r e a t e d . The y e a r l y average based on a t h r e e - s h i f t , round-the-clock o p e r a t i o n
+w i l l vary a s t h e time r e q u i r e d f o r moving ahead, g r e a s i n g and o i l i n g , r e p a i r ing and cleanup, recovery from power f a i l u r e s , and t h e more unusual d i s r u p t i o n s brought on by adverse weather and water c o n d i t i o n s c u t t i n g i n t o o p e r a t ing time. A p l a c e r dredge i s u s u a l l y s h u t down f o r cleanup, the c o l l e c t i n g of
+c o n c e n t r a t e s , once each week. Taking advantage of t h i s 5 t o 8 hours of downtime, r e p a i r s a r e made t o keep t h e dredge o p e r a t i n g a s continuously a s poss i b l e between cleanup days. For many dredges, digging i s hard and i t r e q u i r e s
+a l l the e f f o r t t h a t t h e dredge i s capable of producing. Running under t h e s e
+conditions u s u a l l y r e q u i r e s a g e n e r a l overhauling every 3 o r 4 y e a r s n o t poss i b l e d u r i n g r e g u l a r cleanup days. Actual yearlong digging time has ranged
+from 75 p e r c e n t o r l e s s when d i g g i n g c o n d i t i o n s a r e d i f f i c u l t t o about 93 percent when digging c o n d i t i o n s a r e v e r y favorable. The aim of most p r o j e c t s i s
+t o a t t a i n a y e a r l y average of approximately 21.5 digging hours per day, o r
+approximately 90 p e r c e n t of a v a i l a b l e time. However, dredges have been c a l l e d
+upon to d i g ground so d i f f i c u l t t h a t a running time of 18 hours per day was
+
+considered s a t i s f a c t o r y . A s r e p o r t e d e a r l i e r , dredging i n t h e f a r n o r t h
+r e q u i r e s t h a t t h e dredge be p u t i n top o p e r a t i n g c o n d i t i o n during t h e down
+months t o minimize r e p a i r time d u r i n g t h e 7- t o 8-month operating season.
+Breakdowns t h a t r e q u i r e more than a few hours of r e p a i r time a r e i n t o l e r a b l e .
+P a t t y (5J r e p o r t s t h a t meticuLous preseason c a r e has r e s u l t e d i n some dredges
+compiling running times of a s much a s 99 percent excepting cleanup time.
+Winter weather c o n d i t i o n s p e r m i t t i n g , a dredge normally operates 365 days p e r
+year w i t h downtime only on Christmas and Independence Days and then dredges
+c l o s e down f o r only two of t h e t h r e e s h i f t s . Design c a p a c i t y of a gold-saving
+c i r c u i t depends upon t h e estimated percentage of f i n e s a t t h e o r e t i c a l c a p a c i t y
+of t h e excavator with an added s a f e t y allowance, the percentage of b l a c k s
+w i t h i n t h e heavy p o r t i o n , and t h e s i z e of t h e gold p a r t i c l e s .
+The s t r e s s t o minimize downtime i n c r e a s e s with t h e s i z e of the dredge.
+~ o otn l y a r e t h e i r d i r e c t and i n d i r e c t c o s t s h i g h e r , e s p e c i a l l y c a p i t a l - c o s t
+recovery, b u t t h e l a r g e r dredges a r e o f t e n working i n lower grade g r a v e l .
+
+There have been c a s e s where an o p e r a t o r mistakenly thought he was exceedi n g t h e r a t e d c a p a c i t y of h i s dredge when digging i n very sandy o r loamy overburden, b u t a c t u a l l y a l a r g e percentage of t h e m a t e r i a l was sloughing i n t o t h e
+pond and not going through t h e dredge. When i n some clayey formations where
+dumping i s n o t a problem, heaped buckets c a n g r e a t l y boost dredge o u t p u t , b u t
+where a c l a y seam i s s t i c k y , decreased bucket Loads t h a t l e s s e n a dumping
+problem can i n e f f e c t maximize a drop i n output. Any time when digging i s
+tough and power i s i n s u f f i c i e n t , o u t p u t w i l l drop. Digging should slow down
+when c r o s s i n g a high-grade s t r e a k o r channel t o make s u r e t h a t the t r e a t i n g
+p l a n t c a n make maximum recovery.
+Bucket speed w i l l d e f i n i t e l y v a r y a s t h e c h a r a c t e r i s t i c s of the formation
+vary. High-speed bucket l i n e s w i t h b u c k e t s up t o 9-cubic-foot c a p a c i t y w i l l
+t r a v e l from 28 t o 40 buckets per minute. For high-speed l i n e s of l a r g e r bucke t s t h i s becomes 28 t o 35 buckets o r more p e r minute. Often when bucket
+speeds a r e increased smoother running c o n d i t i o n s r e s u l t .
+I n determining o p e r a t i n g e f f i c i e n c y , t h e r e f o r e , the following c o n d i t i o n s
+a r e t o be considered:
+
+1.
+
+Lost time t o s e r v i c e and r e p a i r .
+
+2.
+
+Lost time t o maneuver dredge.
+
+3.
+
+Lost output when buckets n o t f i l l e d t o capacity.
+
+4. Lost time due t o c o n d i t i o n s beyond c o n t r o l such as weather, a c c i d e n t s ,
+and power f a i l u r e s .
+
+When formations can be dug without undue d i f f i c u l t i e s , the productive
+c a p a c i t y f o r v a r i o u s s i z e buckets g e n e r a l l y considered standard a r e a s follows:
+
+Bucket c a p a c i t y ,
+cubic f e e t -
+
+3
+
+I
+
+Monthly p r o d u c t i o n ,
+cubic yards
+Slow speed 1 High speed
+85.000
+60.000 1
+
+Dredges w i t h 54-cubic-foot b u c k e t s have been used f o r h a r b o r e x c a v a t i o n s b u t
+have n o t been adapted t o p l a c e r i n g . The monthly p r o d u c t i o n e s t i m a t e s shown
+f o r t h i s s i z e dredge a r e b e l i e v e d c o n s e r v a t i v e . P r o d u c t i o n w i l l v a r y from
+t h a t shown above when v a r i a t i o n s a r e n e c e s s a r y t o meet s p e c i a l d i g g i n g
+conditions.
+The above monthly p r o d u c t i o n a v e r a g e s p l o t t e d a g a i n s t bucket s i z e s
+a c c o r d i n g t o l i n e speeds i n f i g u r e 4 show a n o n p r o p o r t i o n a l r e l a t i o n s h i p i n
+t h e form of r e l a t i v e l y smooth and somewhat s i m i l a r ' 5 " shaped curves. The
+a v e r a g e s used a r e j u s t t h a t , a v e r a g e s , and s p e c i f i c r e l a t i o n s h i p s can d i f f e r .
+Monthly p r o d u c t i o n p e r c u b i c f o o t o f bucket c a p a c i t y i n c r e a s e s almost proport i o n a t e l y w i t h b u c k e t s i z e up t o t h e 9- t o 10-cubic-foot c l a s s . The maximum
+p r o d u c t i o n p e r u n i t of c a p a c i t y o c c u r s a t a b c u t t h e 10-cubic-foot s i z e on t h e
+slow-speed c u r v e and a t about t h e 9-cubic-foot s i z e on t h e high-speed curve.
+Beyond t h e s e , t h e r a t e of change d e c r e a s e s . T h i s d e c r e a s i n g r a t e i s i n some
+c o n s i d e r a b l e p a r t due t o t h e g r e a t e r d e p t h a: which d r e d g e s equipped w i t h
+l a r g e r b u c k e t s o p e r a t e . Slower r e l a t i v e l i n e speeds and l o n g e r p i t c h d i s t a n c e s t h a t come w i t h h e a v i e r and l a r g e r b u c k e t s r u n n i n g on l o n g e r and more
+ponderous l a d d e r s , which must b e supported on l a r g e r and l e s s maneuverable
+h u l l s , i n p a r t exemplify t h e sequence i n d e s i g n problems t h a t o v e r a l l have t h e
+d e c e l e r a t i n g e f f e c t on p r o d u c t i o n a s dredge s i z e exceeds t h e 9- t o 10-cubicfoot class.
+I n o p e r a t i o n , t h e d e e p e r d i g g i n g dredges have n o t produced a s much i n
+p r o p o r t i o n t o t h e i r b u c k e t c a p a c i t y a s have t h e s m a l l e r s i z e dredges working
+i n s h a l l o w e r d e p t h s mainly because t h e o p e r a t o r does n o t have t h e c o n t r o l h e
+does a t t h e s h a l l o w e r d e p t h , h i s l i n e speeds a r e u s u a l l y s l o w e r , i t t a k e s
+longer t o r a i s e t h e l a d d e r , and downtime t o s e r v i c e and r e p a i r i s longer.
+Other t h i n g s b e i n g e q u a l , t h e deeper d i g g i n g dredge h a s produced l e s s p e r
+cubic f o o t of i t s c a p a c i t y because of t h e i n c r e a s e d l a g time b e f o r e c o r r e c t i o n s can b e made f o r p a r t i a l l y f i l l e d b u c k e t s . As more modern e l e c t r i c a l
+c o n t r o l s t a k e o v e r t h e r e s p o n s i b i l i t y of keeping t h e b u c k e t s f u l l , t h e e f f e c t
+of l a g time w i l l l e s s e n .
+The approximate p e r c e n t a g e i n c r e a s e i n p r o d u c t i o n t h a t comes w i t h the
+change i n l i n e speeds i s shown by t h e upper c u r v e i n f i g u r e 3 . T h i s curve
+i n d i c a t e s t h a t w i t h p r e s e n t dredging technoiogy f a s t e r l i n e speeds produce t h e
+g r ? a t e r g a i n f o r t h e m i d d l e - s i z e d r e d g e s . T h i s c u r v e t o g e t h e r w i t h t h e lower
+
+two p o i n t s up t h e d i f f i c u l t i e s i n
+l i n e a l l y s c a l i n g production with
+bucket c a p a c i t y and a t t h e same time
+designing f o r g r e a t e r depth.
+
+::
+
+A'"-'*
+
+$
+
+t m-
+
+3 a.
+C
+
+5
+
+d
+
+I"'
+
+L- /
+
+/
+
+Y
+
+n
+W
+
+a
+
+U
+
+5 '06
+
+5
+
+5
+
+b
+
+-
+
+.
+)
+
+-
+
+Q
+
+*
+
+Z2 3.
+
+z
+
+0
+*
+7
+
+B
+w
+
+E 20
+
+2
+
+I
+
+0'
+
+-
+
+s
+
+F ~ G U R E4. -
+
+7
+'\
+b
+
+-
+
+\
+
+One of the i n i t i a l a d a p t a t i o n s
+t o automation was the use of e l e c t r i c a l s i d e l i n e winch c o n t r o l s e a k l y
+i n t h e 1930's (2).As more automatic and p r e c i s e c o n t r o l s can b e
+b u i l t i n t o dredge systems, production,
+e s p e c i a l l y f o r the l a r g e r dredges,
+w i l l increase.
+
+Experience has proven t h a t t h e
+dredge with 9- t o 10-cubic-foot buck\
+e t s i s g e n e r a l l y the most economical
+9
+a
+8
+i,
+s i z e , b u t digging depth should n o t
+I5
+a WCULT SIZE. 0'
+exceed 80 f e e t . I n Malaysia a
+9-cubic-foot bucket dredge i s digging
+t o 125 f e e t , but i t s e f f i c i e n c y i s
+probably l e s s than i f l a r g e r buckets
+were,used. Care must be taken t o b e
+s u r e t h a t demand f o r increased prod u c t i o n does not r e s u l t i n decreased
+recovery. I n one case where t h e opera t i o n was under good management, t h e
+d e c i s i o n was made t o g r e a t l y i n c r e a s e
+t h e yardage with the accepted l o s s of
+approximately 5 percent i n gold recovery. The end r e s u l t was an annual
+i n c r e a s e i n t h e t o t a l ounces of gold
+produced a t lower u n i t o p e r a t i n g
+c o s t s . Opposite t o t h i s i s t h e c a s e
+of a l a r g e dredge t h a t was digging i n
+a clayey formation. The dredge was
+averaging about l25,OOO cubic yards
+weekly, b u t without the expected
+recovery. When the yardage was c u t
+t o 90,000 c u b i c yards, the l o s s e s
+were reduced. The manager explained
+t h a t he was mining f o r gold and n o t
+t r y i n g t o make highOyardage records.
+Maximum yardage t h a t can be e f f i ,
+c i e n t l y t r e a t e d with minimum l o s s i s
+IZ
+19
+la
+WKCT
+~ Z C .t f s
+t h e prime o b j e c t i v e , not maximum d i g ging. I n s t i l l another case where
+General Relatm of Average Monthly management's policy was high yardage,
+Production to Size and Speed of t h e dredging crew under p r e s s u r e t o
+Bucket Line and Approximate Per- produce d i d not go t o bedrock, especentage Effect of Speed Change.
+c i a l l y t h e crew on the t h i r d o r
+
+\
+
+f
+
+graveyard shift. Later, when the same area was redug in crossing to an
+unmined section, it was found that approximately 3 feet above bedrock had not
+been dug. Gold recovery on this second pass equaled that on the first. In
+some foreign dredging fields, inefficient equipment first used and lack of
+attention to mining patterns have warranted redredging a second and sometimes
+a third time.
+PRINC IPAL TREATING PLANT SYSTENS
+Once aboard the dredge, the dredged material is classified, its valuable
+portion recovered, and its waste portion disposed in a coordinated recoverydisposal system designed to handle the capacity of the digging system. Also
+on board are the dredging-support equipment of the spuds, winches, and controls, and the water-supply systems. The recovery equipment consists of a
+hopper, revolving screen, distributor systems, and gold-saving equipment.
+The first bucket-line dredges used deck-type shaking screens, some single
+and others double in tandem. These were inefficient and were soon replaced by
+inclined revolving screens or trommels that have the dual capacity of sizing
+and attrition scrubbing. They break down cemented or compacted material and
+scrub the gold-bearing fines from the oversize. The perforated plates on the
+revolving screen are either manganese steel cast with tapered holes or
+abrasive-resistsnt, low-manganese, high-carbon steel with drilled tapered
+holes. The cast-manganese steel has proven most economical with coarse gravel
+and boulders which cause it to work harden. With coarse sand and fine gravel
+where work hardness is not developed, the cast-manganese plates wear very fast
+and have proved uneconomical as compared to alloy-steel plates. Yuba Manufacturing Co. df Benicia, Calif., supplied most of these plates to the dredging
+industry.
+Holes are tapered from 114 inch to 3/16 inch in 318-inch plate but in the
+more generally used 314-inch plate they tapered from 314 to 5/8 inch, outside
+to inside. When in sand and fine gravel in which the minerals to be recovered
+are less than 118 inch, the screen with smaller holes is generally used. For
+subsequent selective concentration based on particle size, a tromel with
+graduated hole sizes, increasing downslope, is often used. On dredges where
+the hales in the trommel are all of the larger size, the materials are distributed from one bulk collection point to the usual jigging system.
+To trap the occasional nugget that is larger than the standard-size hole,
+a set of wider slotted holes is added at the lower end of the tromel. The
+treating system for this limited area is usually either tables with coarse
+riffles, cocoa matting with expanded metal, or a heavy-media system.
+Clayey placer material must be broken up to free the entrapped gold
+before concentration. This is a serious problem in any placer operation and
+one that requires more research.
+From the tromel the undersized must be unifornly delivered to the concentrating units. Dewatering, accomplished by dewatering cones or hydrocyclones, is almost always necessary. Ths hydrocyclone has greater capacity, is
+
+f a r more e f f i c i e n t , and r e q u i r e s l e s s space. Various combinations of j i g c i r c l ~ i t sand a u x i l i a r y equipment a r e used t o t r e a t t h e undersize. The o l d f a s h i o n e d s t a n d a r d gold-saving t a b l e s wich Hungarian r i f f l e s and mercury have
+been r e p l a c e d t o a l a r g e e x t e n t w i t h j i g g i n g s y s t m because of t h e i n e f f i c i c n c y of t h e former method, e s p e c i a l l y i n t h e r e c o v e r y of f i n e gold and t h a t
+which r e s i s t s amalgamation. For a s m a l l one-dredge projecl: i t may s t i l l bc
+economic t o u s e t h e o l d system, b u t t h e d e c i s i o n should be based on a d e t a i l e d
+s t u d y . A r i f f l e h a s c e r t a i n l i m i t a t i o n s a s a gold-saving device. A r i f f l e
+system, t o accomplish i t s primary d u t y o f r e c o v e r y , must be on t h e proper
+s l o p e t o f i r s t accomplish t r a n s p o r t . R i f f l e d e s i g n must e n t r a p t h e g o l d parz i c l e s i n a c u r r e n t of w a t e r s w i f t enough t o t r a n s p o r t a l l s i z e s of m a t e r i a l
+i n t h e f e e d y e t slow enough t o permit c a p t u r e of t h e gold. Of r i f f l e s i n gene r a l i t might b e s a i d t h a t t h e d e s i g n of t h e r i f f l e i s n o t so important a s a r e
+t h e a d j u s t m e n t s of f e e d , w a t e r , and s l o p e w i t h r e s p e c t t o t h e d e s i g n i n quest i o n . Often r e q u i r e d t o t r e a t volumes l a r g e r t h a n i t s designed c a p a c i t y ,
+r e c o v e r y on a r i f f l e d r o p s a s h i g h e r v e l o c i t y a l o n g w i t h e x c e s s i v e t u r b u l e n c e
+lowers t h e chances of c a p t u r e , e s p e c i a l l y t h e f i n e - p a r t i c l e , c o a t e d , r u s t y , o r
+r z f r a c t o r y gold. I n c r e a s i n g t h e exposure time by l e n g t h e n i n g t h e r i f f l e d s u r f a c * has l i m i t e d a p p l i c a t i o n on dredges. One i d e a of i n c r e a s i n g r i f f l e l e n g t h
+was t r i e d i n 1914 when a long gold s l u i c e was mounted on a s e p a r a t e h u l l towed
+behind t h e dredge (110). An e n l a r g e d t r e a t i n g p l a n t mounted on a s e p a r a t e
+h u l l i s p r e s e n t l y r e c o v e r i n g i l m e n i t e i n F l o r i d a (34).
+Much of t h e c r e d i t of improved d r e d g e r e c o v e r y over t h e l a s t 55 y e a r s
+belongs t a t h e e v o l u t i o n of j i g s . J i g improvement i n t h e way of b e t t e r recove r y and l a r g e r c a p a c i t y h a s been one of t h e more important reasons why dredgiig, h a s been a b l e t o move i n t o lower g r a d e g r a v e l s .
+One of t h e e a r l i e s t ,
+l a r g e - s c a l e j i g t e s t s on a gold drcdge was by J . W. S e i l l aboard t h e 3-1/2c u b i c - f o o t Yosemite Dredging and Xining Co. So.2 dredge i n C a l i f o r n i a i n 1914
+The s u c c e s s of t h e s e t e s t s was n o t s o much i n t h e way of b e t t e r recov(I&).
+e r y b u t i n t h e a d a p t a t i o n of heavy and cumbersome m i l l i n g equipment t o a
+d e s i g n t h a t c o u l d conform t o t h e l i m i t e d s p a c e aboard a dredge. Pollowing
+i h e s e t e s t s , t h e Xatomas Consolidated Co., l a t e r Natomas Co., i n 1915 made
+subsequent t e s t s and used modified N e i l 1 j i g s w i t h Hardinge m i l l s t o g r i n d t h e
+c o n c e n c r a t e on i t s No. 7 dredge (105). I n b o t h c a s e s t h e j i g s were i n s t a l l e d
+a f c e r t h e r i f f l a s t o s a v e some of t h e g o l d n o m a l l y l o s t i n t h e t a i l i n g s .
+H s r t z - t y p e j i g s , a plunger-type, were i n s t a l l e d on t h e P a c i f i c Tin Consolid a t e d Corp. No. 2 d r e d g e t o r e c o v e r c a s s i t e r i t e soon a f t e r i t was s e n t t o
+>!alaya i n 1923 (43). T h i s r e b u i l t dredge was f o r m e r l y t h e Dawson No. 5 of
+Yukon Gold Co., t h e p r e d e c e s s o r of P a c i f i c Tin. I n 1932 the Bulolo Gold
+Dredging Co. made a s u c c e s s f u l B e n d i l a r i j i g ( a diaphragm j i g ) i n s t a l l a t i o n
+3tloard a dredge i n New Guinea where j i g s h a n d l s d t h e t o t a l output of t h e
+dredge 1108). P l a c e r Development Ltd. e n g i n e e r s designed a new j i g , p a t e n t e d
+i t i n 1936, and made an arrangement w i t h Pan-American Engineering Corp'. f o r
+man~;facturing;r i g h t s . S e v e r a l dredges i n New Guinea and Colombia were l a t e r
+equipped wich t h i s newer j i g , t h e r e a f t e r c a l l e d t h e Pan-American P l a c e r J i g .
+X:inufacturing r i g h t s were l a t e r s o l d t o Dorr-Oliver w i t h P l a c e r Development
+retaining the r i g n t t o use the jig.
+I n 1936 and 1937 F i s h e r and Baumhoff i n
+Idaho and Yuba C o n s o l i d a t e d G o l d f i e l d s i n C a l i f o r n i a made t h e i r i n i t i a l j i g
+i n s t a l l a t i o n s aboard t h e i r dredges. The j i g designed by Yuba Xanuiacturing
+D i v L s i o n , Yuba C o n s o l i d a t e d I n d u s t r i e s , I n c . , i n 1948 i s c u r r e n t l y b e i n g b u i l t
+
+f
+
+in Great Britain and is being used mostly on tin dredges. This jig was found
+to be one of the more practical dredge jigs until the advent of the circular
+Cleaveland-IHC jig.
+Jigs (1) can handle relatively large-volume feeds in relatively compact
+space; (2) can better capture fine-particle gold by reason of quieter action
+on,top of the jig bed; (3) can better capture coated, rusty, and refractoh
+gold, which resists amalgamation when mercury is used in riffles; (4) can better handle large amounts of black sands, which in a rifile can pack the spaces
+to hinder gold settling, because forced-water pulsations through ths jig bed
+keep the bed open and "live;" ( 5 1 can better handle linited surges in the feed,
+which in a riffle can overload and suppress its required action; (6) can be
+adjusted to more readily meet changing conditions; and ( 7 ) require less but a
+controlled supply of water. The advantages of better recovery are based on
+the condition that the volume and pressure of the water be properly controlled.
+Jigging has its limitations too, and trapping all of the finest particle gold
+is still not economically possible.
+Currently most concentrating units are composed of primary or rougher-jig
+circuits followed by secondary and tertiary circuits. The primary jigs are
+arranged in parallel banks or flowlines of one to four cells in series. The
+number of cells in a flowline is a point of much discussion, but for most gold
+operations two cells are adequate. This is especially so if sufficient flowlines are used to handle the screened materials on an approximate 12-112 cubic
+yards per hour per flowline basis. The flowsheet c the 18-cubic-foot Yuba
+Consolidated Dredge No. 21 is shown in figure 5.
+The concentrates from the secondary system are often treated in a ballmill amalgamator. If some of the gold is not amalgamable, the tails are further jigged in a small scavenger cell. Usually after the last jigging, the
+scavenger concentrate is put over a small section of tables with standard
+Hungarian riffles or cocoa matting overlain with expanded metal.
+Recently a circular jig has been patented and placed in tin, gold, and
+diamond-placer operations. Previously, circular jigs used in onshore treating
+plants were not practical on floating dredges as they required steady and firm
+foundations. The new Cleaveland-IHC jig was designed by Lorman Cleaveland
+when he was president of Pacific Tin Consolidate? Corpora=ion of Kew York, a
+companv now engaged in dredging tin in Malaysia. Interestingly, this company
+with others started the first bucket-line dredging operation for diamonds and
+byproduct gold in Brazil. Possibly this type of jig will someday replace the
+standard square-shaped pulsating.jigs because of its greazer efficiency and
+capacity, lessening the number required and conserving deck 'and height space.
+The jig is fed at the center with the overflow at the periphery. As the feed
+moves toward the perimeter, its radial velocity drops, increasing the recovery
+tine, a basic aim in any gravity-concentrator design. Radial arms help to
+move the larger gravels toward the perimeter.
+
+I
+
+G-
+
+J
+
+Jigs(42 X 4 2 in)
+
+Sewling
+cone
+
+2-cell flow Ilnes
+
+--
+
+A
+
+I
+
+r+==l
+
+Scrubber and
+
+amalgamator
+
+(42x42 ~ n )
+
+2 I-cell flow lines
+
+J.
+
+To sand plant
+on shore
+
+-
+
+I
+
+7
+
+I
+
+1
+1
+I
+
++
+
+TO tailings
+
+FIGURE 5. -Treatment-Plant Flowsheet of the 18-Ccibic-Foot Yuba Consolidated Dredge No. 21.
+
+COST OF DREDGING
+I n t h e s e c t i o n t h a t immediately f o l l o w s , s p e c i f i c c o s t d a t a f o r dredge
+o p e r a t i o n s c o n s i d e r e d r e p r e s e n t a t i v e i n t h e i n d u s t r y have been updated and
+l i s t e d . Following t h i s i s a S e c t i o n on g e n e r a l c o s t d a t a t h a t c o r r e l a t e s opera t i n g c o s t s t o anpual p r o d u c t i o n a c c o r d i n g t o bucket s i z e . These c o s t s cover
+dredge o p e r a t i o n s i n t h e Western S t a t e s . Cost of d r e d g i n g i n s u b a r c t i c a r e a s ,
+i n c l u d i n g t h a t f o r s t r i p p i n g and thawing, c a n be two t o t h r e e times h i g h e r
+(L5, 48, 2,77). One of t h e most r e c e n t a c c o u n t i n g s of Yukon gold dredging
+c o s t s i s McFarland's p a p e r (48).
+S p e c i f i c C c s t Data
+P u b l i s h e d d r e d g i n g c o s t s a r e pre-1939. While some o f t h e c o s t s t h a t f o l low o v e r l a p t h i s e a r l i e r p e r i o d , most c o v e r l a t e r p e r i o d s through 1962. To
+i l l u s t r a t e what c u r r e n t d r e d g i n g c o s t s might be a t v a r i o u s p r o d u c t i o n r a t e s ,
+t h e s p e c i f i c examples of d r e d g i n g c o s t s t h a t f o l l o w , which exemplify good
+d r e d g i n g o p e r a t i o n s , were updated t o 1967. Updating t o a s t a n d a r d base y e a r
+u s i n g y e a r l y indexes o f l a b o r and c o m o d i t i e s p r o v i d e s a n approximate and
+p r a c t i c a l means of comparing y e a r l y c o s t s . Except f o r one, a l l o p e r a t i o n s had
+standard-speed bucket l i n e s . As e x p l a i n e d throughout t h i s r e p o r t , dredging
+c o s t s depend upon a gr.eat number of c o n d i t i o n s , t h e most i m p o r t a n t being d i g g i n g c o n d i t i o n s . Another i s whether a d r e d g e i s o p e r a t i n g a l o n e o r i s p a r t of
+a f l e e t t h a t can s h a r e s e r v i c e c o s t s . The most d i f f i c u l t t o a s s e s s i s management. Over 50 y e a r s ago, J a n i n (20, p. 55) made a s t a t e m e n t concerning dredgi n g c o s t s r e l a t i v e t o d i g g i n g conditions t h a t i s a s t r u e t o d a y a s i t was t h e n ,
+b u t which assumes more importance today a s t h e a l l o w a b l e margins i n o p e r a t i n g
+c o s t s l e s s e n . "Dredging c o s t s v a r y i n d i f f e r s n t d i s t r i c t s a c c o r d i n g t o condit i o n s encountered and methods a f c a l c u l a t i o n employed, and even i n t h e same
+d i s t r i c t and under t h e same management d r e d g e s of s i m i l a r s i z s and d e s i g n o r
+t h e same dredge i n d i f f e r e n t p a r t s of t h e same p r o p e r t y w i l l show a wide d i f f e r e n c e i n o p e r a t i n g c o s t owing t o t h e c h a r a c t e r of t h e ground dug." While
+t h e u s e o f ''wide" does n o t r e f l e c t l a r g s monetary v a r i a t i o n s i n u n i t c o s t s ,
+p o s s i b l y o n l y a few c e n t s , p e r c e n t a g e v a r i a t i o n s may be l a r g e .
+The 1967 c a p i t a l - c o s t e s t i a a t e s i n t h e s ? e c i f i c e x a q l e s t h a t i c - , a w a r e
+a 25-percent i n c r e a s e o v e r t h o s e of 1960. The c a p i c a l - c o s t e s t i m a t a s , f . 0 . b .
+San F r a n c i s c o , i n c l u d e o n s i t e e r e c t i o n b u t n o t a ? ? l i c a S l e s a l e s t z x e s . Unless
+o t h e r w i s e n o t e d , t h e d r e d g e s a r e s t a n d a r d s t e e l - h u l l and s q e r s t r u c t u r 2 d e s i g n ,
+e l e c t r i c a l l y d r i v e n by power d e l i v e r e d from s n o r e . Dreags h o u s i n g , normally a
+wood-irams, s h e e t - s t e e l s t r u c t u r e , i s i n c l u d e d . Ca?ita! c c s t s i n c l u d e j i g
+t r e a t i n g systems on a l l s i z e d r e d g e s . I n t h e a c t u a l s p e c i f i c o p e r a t i n g - c o s t
+t a b u l a t i o n s t h a t f o l l o w , however, o n l y t h e 1 8 - c u b i c - f o o t d r e d g e s were equipped
+w i t h j i g s ; t h e o t h e r s had s t a n d a r d gold s a v i n g t a b l e s w i t h Hungarian-type
+riffles.
+The o p e r a t i n g c o s t s i n c l u d e t h o s e f o r l a b o r , m a t e r i a l s , power, g e n e r a l ,
+and m i s c e l l a n e o u s . I n a l l instances t h e s e were d i r e c t i i e l d o p e r a t i o n c o s t s
+o n l y . To r e f l e c t t h e f l u c t u a t i n g v a l u s of t h e d o l l a r i n t e r n s of what was
+t h k n b e i n g p u r c h a s e d , whether l a b o r , s u p p l i e s , o r power, t h e y e a r l y u n i t c o s t s
+werc s t a n d a r d i z e d by p r i c e i n d e x e s t o t h e i r 1967 e q u i v a l e n t s . L h i l e t h i s
+
+became i n c r e a s i n g l y important a s t h e u p d a t i n g p e r i o d spanned longer i n t e r v a l s
+of time because of t h e g e n e r a l i n f l a t i o n a r y t r e n d , i t a l s o became i m p o r t a n t
+cven when u p d a t i n g c o s t s f o r r e l a t i v e l y s h o r t s p a n s i f they occurred a t peaks
+and lows i n t h e economy. The i n d e x e s l i s t e d i n t h e appendix used t o update
+were (112-4)a s follows:,
+Table A-1.--Index based on m e t a l mining p r o d u c t i o n workers' average
+weekly e a r n i n g s , f o r l a b o r c o s t s .
+T a b l e A-2.--Comodity
+for material costs.
+
+w h o l e s a l e p r i c e i n d e x of i n d u s t r i a l commodities,
+
+T a b l e A-3.--Commodity w h o l e s a l e p r i c e i n d e x of f u e l s and r e l a t e d p r o d u c t s
+and power, f o r power c o s t s .
+Table A-4.--Comodity w h o l e s a l e p r i c e i n d a x o f a l l couunodities, f o r gene r a l and m i s c e l l a n e o u s c o s t s .
+An i n d e x i s a r a t i o , mean, o r f a c t o r d e r i v e d from a s e r i e s of observat i o n s and used as an i n d i c a t o r o r measure of a c e r t a i n c o n d i t i o n . The d i s crepancy of u s i n g most c o s t indexes i s t h a t t h e y must n e c e s s a r i l y be a v e r a g e s
+from v a r i o u s i n d u s t r i e s taken a s a group s o t h e y l o s e some i d e n t i t y f o r t h e
+i n d i v i d u a l s w i t h i n t h e group. The c o s t s i n an i n d u s t r y being updated, t h e r e f o r e , may n o t e x a c t l y be r e p r e s e n t e d by t h e a v e r a g e , b u t f o r l a c k of more spec i f i c c o s t s i t i s t h e b e s t means p o s s i b l e .
+I t was e v i d e n t i n a n a l y z i n g t h e o r i g i n a l d a t a t h a t t h e l a b o r r a t e s i n t h e
+d r e d g i n g i n d u s t r y a f t e r World War 11 even a f t e r u n i o n i z i n g i n 1947 somewhat
+lagged behind t h e n a t i o n a l t r e n d . While o f t e n p e c u l i a r t o t h e more i s o l a t e d
+l o c a l e s where t h e dredges o p e r a t e d , t h i s l a g t o some c o n s i d e r a b l e p a r t was
+because t h e unions recognized t h e need of c o n t i n u i n g employment i n an i n d u s t r y
+i n which t h e margin of p r o f i t was narrowing. T h i s s i t u a t i o n was advantageous
+f o r a n i n d u s t r y , w h e r e t h e p r i c e o f i t s p r o d u c t was c o n t r o l l e d a s was g o l d
+p r i o r t o March 1968. A f t s r workers of t h e d r e d g i n g i n d u s t r y i n C a l i f o r n i a
+a c q u i r e d union r e p r e s e n c a t i o n i n 1947, wage r a t e s i n c r e a s e d a n n u a l l y from
+5 t o 10 c e n t s p e r hour. The wage r a t e s i n October 1968 when t h e l a s t d r e d g e
+stopped were <s follows :
+
+d o l l a r s j Yaxi=im rider of nen r e q u i r e d
+e r hour
+i 6 - c u - f t dradge jl3-cu-it dredge
+i740
+1
+1
+1
+1.54
+&
+4
+2.30
+1
+8
+8
+2.24
+6
+6
+
+1 wag'
+........
+
+Description
+
+Dredgemasrer.
+Winchman.
+Oiler.......
+Shoreman-extra.......
+Welder, a p p r e n t i c e .
+Jigman
+Retorter
+Sand p l a n t o p e r a t o r . . II
+2 P e r month.
+
+............
+
+.........
+..
+...............
+............. i
+
+2.54
+2.42
+
+..
+
+I
+
+I
+
+o
+
+Xechanic, e l e c t r i c i a n , and cleanup-crew r a t e s a r e n o t shown.
+
+4
+1
+1
+
+The number of employees r e q u i r e d i s based on a 7-day-per-week o p e r a t i o n
+w i t h employees working 48 h o u r s p e r week w i t h time and one-half over 40 h o u r s .
+Normal f r i n g e b e n e f i t s a r e i n a d d i t i o n t o t h e s e r a t e s . The pension fund of
+$0.36 p e r hour p a i d by t h e d r e d g e companies f a r exceeds t h a t p a i d a t m e t a l
+mines.
+The appended l a b o r i n d e x was c o n s t r u c t e d p r i m a r i l y from t h e annual a v e r age gr,ss weekly e a r n i n g s i n t h e i n d u s c r y c o n s i d e r e d most a l l i e d t o d r e d g i n g ,
+m e t a l mining, a s c o n t a i n e d i n t h e Department o f Commerce's Business S t a t i s t i c s ,
+T h i s t a b u l a t i o n , however, began i n 1939 s o p a r t of t h e index,
+1967
+1930-38, had t o be developed from r a t h e r meager s o u r c e s of h o u r l y wage r a t e s
+p a i d i n t h e dredging i n d u s t r y d u r i n g t h a t p e r i o d . The index was b u i l t on t h e
+b a s e of t h e 3-year a v e r a g e metal-mining g r o s s weekly e a r n i n g s d u r i n g 1957-59,
+t h e b a s e y e a r s used i n t h e power and commodity indexes. With t h i s 3-year
+a v e r a g e s e t e q u a l t o 100, t h e annual l a b o r - i n d e x f a c t o r s were t h e p r o d u c t s of
+100 t i m e s t h e q u o t i e n t s of t h e annual weekly average over .the 3-year b a s e a v e r a g e . The u n i t - l a b o r c o s t , i n c e n t s p e r c u b i c y a r d , f o r any y e a r can be
+updated t o t h a t f o r any o t h e r y e a r by m u l t i p l y i n g i t by t h e r a t i o of t h e new
+t o t h e o l d e r index f a c t o r . Weekly e a r n i n g s from o t h e r i n d u s t r i e s , which v a r i e d d u r i n g t h e d e p r e s s i o n , c o u l d not be used t o develop t h e 1930-39 p o r t i o n of
+t h e index. From both p u b l i s h e d (15,25, 96) and unpublished s o u r c e s , t h e f o l lowing h o u r l y r a t e s were p a i d through t h e 1930's f o r t h e t h r e e g e n e r a l l a b o r
+c l a s s i f i c a t i o n s of winchmsn, o i l e r , and shoreman-extra. To o b t a i n an a v e r a g e
+h o u r l y l a b o r r a t e , t h e d i s t r i b u t i o n of men a c r o s s t h e t h r e e above s c a l e s f o r
+an a v e r a g e 14-man crew was 3 , 6 , 5 .
+
+c).
+
+Shoreman-extra. .........
+.52 1
+.53 1
+.56 1
+-56
+~ v e r a ~...........
+el
+.56& (
+.575 1
+.607 1
+.672
+1Based on 3 winchmen, 6 o i l e r s , and 5 shoremen-extras.
+Labor i n d e x f a c t o r s based o n 40-hour e a r n i n g s a t t h e above r a t e s d i v i d e d
+by t h e 1957-59 base a v e r a g e , p r o g r e s s e d from 23.0 t o 26.9 through t h e y e a r s
+1939-38.
+Some e r r o r s develop i n u p d a t i n g from an i n d e x based on r a t i o s of t h e
+average weekly e a r n i n g s i n t h e m e t a l mining i n d u s t r y because t h e average
+weekly h o u r s worked v a r i e d . The metal mining a v e r a g e i n 1967 was 42.1 h o u r s
+whereas t h e 1930-38 weekly e a r n i n g s a r e based on 4C h o u r s and che y e a r s a f t e r
+1338, e x c l u d i n g war y e a r s of 1942-45 when most of t h e dredges were n o t working,
+ranged from t h e 1952 high o f 43.8 hours t o t h e 1958 low of 38.6 hours. The
+maximum e r r o r i n t h e updated l a b o r c o s t f o r t h e h i g h hours of 43.8 i s about
+5 p e r c e n t , o r t h e l a b o r c o s t s i n t h e 1952 updated u n i t - d r e d g i n g c o s t s a r e
+5 p e r c e n t t o o low. The maxinun e r r o r i r . t h e updated l a b o r c o s t f o r t h e low
+h o u r s of 38.6 i s about 10 p e r c e n t , o r t h e l a b o r c o s t s i n t h e 1958 updated u n i t dredging c o s t s a r e 1 0 p e r c e n t t o o h i g h . I n terms of a t o t a l u n i t - d r e d g i n g
+c o s t of 1 4 ' c e n t s per c u b i c y a r d of which t h e l a b o r c o s t amounts t o an average
+o f 58 p e r c e n t , t h e maxim- minus e r r o r w i l l amounc t o 3 p e r c e n t of t n e t o t a l
+u n i t c o s t and t h e maximum ? l u s e r r o r w i l l amounr t o 6 p e r c e n t . The s t r a i g h t
+
+time and overtime l a b o r c o s t s of dredging r e g a r d l e s s of the r a t e s paid o r t h e hours
+worked a r e incremental i n t h e u n i r d r e d g i n g c o s t s and f o r purposes of updating do
+not have t o be considered. The use of the index-factor r a t i o s i n updating is only a
+t o o l t o standardize l a b o r c o s t s t o a base y e a r t o f r e e them of d o l l a r f l u c t u a t i o n s .
+The c o s t d a t a o v e r a l l i n d i c a t e d a trend towards g r e a t e r e f f i c i e n c y i n the fnduut r y a s a whole most n o t i c e a b l y a f t e r World War 11. This probably resulted from t h e
+general updating of equipment on some of t h e o l d e r dredges, p a r t i c u l a r l y t h e convers i o n t o j i g s t h a t began i n 1936-37 and continued a f t e r t h e war. An average 1967e q u i v a l e n t decrease of about 0.12 c e n t per c u b i c yard per year was found t o have
+developed i n t h e operating c o s t s of 11 dredges, which worked each i n one a r e a a t
+about t h e same depth through continuous o p e r a t i n g p e r i o d s of 5 t o 20 years. The
+o p e r a t i n g spans f o r these dredges were staggered through the period 1934-64, i r r e g u l a r l y overlapping each o t h e r . Going back, when t h e 1967 equivalent operating c o s t s
+f o r each of t h e 11 dredges were f i r s t p l o t t e d a g a i n s t production, decreasing c o s t
+w i t h increasing production was evident. To compare t h e c o s t s through a span of
+y e a r s , they w e r e t h e r e f o r e f i r s t c o r r e c t e d t o a base production equal t o t h e average
+f o r t h e span covered; o r , the annual c o s t s were weighted by the r a t i o of the product i o n of the year i n q u e s t i o n over t h e span average. With the c o s t s standardized a s
+w e l l a s could be f o r d o l l a r and production v a r i a t i o n s , c o s t s a g a i n s t years were then
+p l o t t e d f o r each dredge, and t h e average change i n c o s t per cubic yard per y e a r was
+determined from the slope of t h e c o s t r e g r e s s i o n s . The supposition i s t h a t t h e average s l o p e was a measure o f t h e change i n c o s t brought about primarily by increased
+e f f i c i e n c y i n the design and use of equipment r e s u l t i n g i n higher dredge productivi t y . Considerable v a r i a t i o n s were seen i n t h e d a t a used t o canpute the slopes,
+which i n d i v i d u a l l y v a r i e d from 0.05 t o 0.40 c e n t per cubic yard per year.
+The following s p e c i f i c c o s t records, o t h e r than t h a t f o r o n e , a r e f o r d r e d g e s w i t h
+standard-speed, 6- t o 18-cubic-foot bucket l i n e s . Operating conditions a r e provided
+a s w e l l a s p o s s i b l e t o e x p l a i n t h e r e s u l t i n g d i f f e r e n c e s i n c o s t s . Changing digging
+c o n d i t i o n s have been t h e main cause i n changing c o s t s . Not included a r e depreciat i o n , general overhead, i n t e r e s t , r o y a l t y , and a r e t u r n on invested c a p i t a l . While
+dredge depreciation f o r t a x purposes can be s e t up f o r a LO-year s t r a i g h t - l i n e
+p e r i o d , recovery of c a p i t a l investment from dredging r e t u r n s i s o f t e n s e t up f o r
+longer periods depending on t h e s i z e of t h e d e p o s i t o r deposits t o be mined and t h e
+long-range plans of t h e company. Again, the updated c o s t s a r e approximate and
+because they a r e i s o l a t e d examples f o r s p e c i f i c y e a r s they could not be adjusted t o
+r e f l e c t the general change i n p r o d u c t i v i t y t h a t took place i n t h e industry.
+Table 1 contains d a t a of one 6-cubic-foot p o r t a b l e dredge. This was the f i r s t
+of many of t h i s type and c a p a c i t y b u i l t by Yuba Nanufacturing Co. The dredge worked
+i n s i x d i f f e r e n t l o c a t i o n s i n Xontana, C a l i f o r n i a , and Souch Korea. The f i r s t operat i o n , i n Xontana, covered 448 days. I t was then moved t o the example 2 s i t e i n C a l i f o r n i a , l o s i n g only 83 days moving time, where i t worked 1,398 days. Again i t was
+moved t o another s i t e i n C a l i f o r n i a 150 miles away where i t worked i n t e r m i t t e n t l y
+(examples 3 and 4) w e t a 12-year period (delay due t o World War 11) f o r 1,532 days.
+I t was moved again t o another p r o p e r t y (example 5) where the formations and condit i o n s were tough, which r e s u l t e d i n increased c o s t s . I t s maxirrmm monthly production
+was i n J u l y 1942 when i t dug 205,527 cubic y a r d s f o r a d a i l y average of 6,630. ,
+A f t e r t h e l a s t operation i t was moved t o South Korea and worked two known p r o p e r t i e s .
+This 6-cubic-foot dredge proved popular f o r i t s c a p a c i t y f i t t e d many p r o p e r t i e s , i t s
+c a p i t a l c o s t was camparatively l w , and i t s s i z e and construction permitted w v i n g
+with l i m i t e d c o s t .
+
+.
+
+Table 2 c o n t a i n s c o s t d a t a for.8-cubic-foot dredging operations. I t prov i d e s a comparison between d r e d g e s , o p e r a t i n g i n s i m i l a r d i f f i c u l t digging f o r mations but a t d i f f e r e n t d i g g i n g depths. I n e a s i e r digging ground, c o s t s
+would have been lower. These were s t u r d i l y - b u i l t early-day dredges t h a t had
+t h e i r 7- and 7-112-cubic-foot buckets replaced w i t h 8- and 8-112-cubic-foot
+buckets when t h e dredges were modernized. The Goodnews Bay Mining Co. dredge,
+which was recovering platinum-group metals and byproduct gold i n 1968, was a
+s t a n d a r d nonportable 8-cubic-foot dredge. Another dredge of t h i s s i z e , b u t a
+p o r t a b l e type, was e s p e c i a l l y designed t o o p e r a t e under extreme bouldery cond i t i o n s i n a gold p l a c e r i n Colombia, South America. I t had a s e c t i o n a l i z e d
+pontoon h u l l fastened with b o l t s t h a t stood up w e l l under tough digging
+conditions.
+Cost d a t a p e r t a i n i n g t o 9-cubic-foot-size dredges a r e i n t a b l e 3. The
+dredge i n example 1 was o p e r a t i n g i n a v e r y t i g h t and bouldery formation w h i l e
+t h e dredge i n example 2 was o p e r a t i n g i n a f i n e g r a v e l and loose sandy format i o n and a t a s l i g h t l y deeper digging depth.
+The 9-cubic-foot-bucket c a p a c i t y dredge has made outstanding records
+which have proven i t t o b e t h e most economical s i z e to use between digging
+depths of approximately 30 and 80 f e e t . Under c e r t a i n c o n d i t i o n s , mainly
+f a v o r a b l e digging formations, bucket c a p a c i t y was o f t e n increased t o 10 c u b i c
+f e e t t o i n c r e a s e yardage and decrease o p e r a t i n g c o s t .
+Table 4 shows o p e r a t i n g c o s t s on t h r e e LO-cubic-foot dredges. These made
+up a three-dredge p r o j e c t i n which two dredges worked i n adjacent a r e a s while
+t h e o t h e r operated about 15 m i l e s d i s t a n t . The formations were s i m i l a r and
+c l a s s e d a s easy digging and washing. Location was i n the upper San Joaquin
+Valley, C a l i f o r n i a . Dredges i n examples 1 and 2 were equipped with normalspeed ac-powered bucket l i n e s w h i l e the t h i r d dredge was equipped with a highspeed dc-powered bucket l i n e u s i n g Ward Leonard c o n t r o l s f o r digging and
+swinging and ac motors f o r o t h e r powered equipment.
+The general expenses and miscellaneous c o s t s were not evenly divided a s
+t h e dredge described i n example 1 bore about h a l f of these charges; t h e
+remainder of the charges was e q u a l l y divided between :he o t h e r two dredges.
+However, t h i s does not seem t o be r e f l e c t e d a s much i n the c o s t s as would be
+supposed. This o p e r a t i o n had good, experienced managenent and more than one
+dredge i n an o r g a n i z a t i o n t o c a r r y the overhead c o s t s .
+Table 5 c o n t a i n s o p e r a t i n g d a t a of an 18-cubic-foot dredge i n 1949 and
+1962. Example 1 p r e s e n t s c o s t d a t a of a dredge o p e r a t i n g i n t i g h t clayey f o r mation, which was d i f f i c u l t t o d i g . Digging depth was approximately 80 f e e t
+below water l e v e l . The c l a y i n t h e formation r e q u i r a d t h a t the pond water be
+changed f r e q u e n t l y f o r b e t t e r treatment. The d i g g i n g r a t e had been reduced
+from about 5-112 m i l l i o n c u b i c yards i n p r i o r y e a r s t o increase recovery.
+Example 2 p r e s e n t s d a t a a g a i n of the same dredge, b u t i t had been moved t o a
+new l o c a t i o n where i t was d i g g i n g 105 f e e t below water l e v e l i n an e a s i l y dug
+formation.
+
+'
+
+- O p e r a t i o n a l d a t a f o r 8 - c u b i c - f o o t s t a n d a r d - s p e e d dredges1
+- Total
+lelght Dig- bays
+Unit o p e r a t i n g c o s t s ,
+G q TABLE 2.
+
+0f
+Iredgc!
+tons
+
+1936 o r i g i n a l
+data.
+1967 updated
+data.
+1036 o r i g i n a l
+data.
+1967 updated
+dntn.
+
+ging
+Icptt1,
+fret
+
+of
+,per1tio11
+
+cenrt; p
+Labor Mntcr la1
+
+vo 1ume
+dug t
+yards"
+
+925
+
+25
+
+1.62 0.72
+
+-
+
+-
+
+9 . 5 0 1.71
+
+1,325
+
+50
+
+1.61 1.34
+
+-
+
+-
+
+9.46 3.17
+
+.1/2-ct
+
+capacity, but
+
+I
+
+d3
+-
+
+39
+
+cost
+cents
+Per
+[nrd3
+3.41
+
+.75
+
+13.21
+
+.38
+
+4.17
+
+.73
+
+14.90
+
+'enral
+
+2
+1.
+
+was clranl
+
+ria
+
+Capital
+C0St ,
+do1 l a r s "
+
+-
+
+Remarks
+I
+
+l ~ i t - mf o r m a t i o n c o n t a i n ing a large percentage
+of c l a y ; d i f f i c u l t
+2,313,000
+digging.
+Very f i r m f o r m a t i o n cont a i ~ i i n ga l a r g e p e r 3,313,000 c e n t a g e of c l a y ; d i f f i c u l t digging. Costs
+i n c l u d e t h a t of w a t e r
+f o r f l o t a t i o n and of
+a d d i t i o n a l water f o r
+t r e a t m e n t of m e t c r i a l
+because of l a r g e p e r c e n t a g e of suspended
+mud.
+Dredges had s t a n d a r d ubic-foot
+
+-
+
+11
+.
+
+"l~r)c.s~ i o ti n c l u d i . gc~nc~r;iloverlie-nd c o s t s , i n L e r c s L , r e t u r n on i n v e s t e d c a p i t a l , o r d e p r e c i a t i on.
+3 1 : \ t i n ~ i i ~ e 1967
+d
+costs.
+~ti o n a l d a t a f o r 9 - c c ~ h i c - f o o t s t a n d a r d - s p e !d d r e d g e s
+
+1
+
+Total
+vo l umc
+dug,
+yards3
+
+I
+
+1 - I -1-
+
+I
+
+~)vc.sn o t i n c l u d e gelwrnl o v c r h r a d c o s t s ,
+' h t inla t e d 1967 c o s t s .
+
+Capi t a l
+cost,
+do1 1a r s "
+
+Remarks
+
+-
+
+\!cry t i g h t and b o u l d c r y
+f o r m a t i o n where 2
+9.70 $3,5b3,000 s m a l l e r d r e d g e s had
+1 . 1 5 .05
+5.72 2.78
+failed.
+Fine gravelly m d loose
+2.79
+.56 .10
+3,941,624
+1.28 .85
+sandy f o r m a t i o n ; t h e s e
+3,438,000 c o s t s represent t h e
+8.40
+1.03 .22
+5.35 1.80
+lowest c o s t s and b e s t
+yardage f o r t h i s d r e d g e .
+n t e r e s t , r e t u r n on i n v e s t e d c a p i t a l , o r d !prec i a t i o n .
+2,763,670
+
+1 90 7 uldn tt.11
+data.
+1941 o r i g i ~ i a l
+data.
+1967 updated
+data.
+
+Unit o p e r a t i n g c o s t s , T o t a l
+c c n t s p e r yard"
+, cost,'
+Lahor Mate- Power Gcn- c e n t s
+era1
+rial
+per
+y a r c
+5.67
+0.990.04
+2.552.09
+
+-
+
+-
+
+-
+
+W
+rO
+
+With only one exception i n t h e United States-in C a l i f o r n i a , t h e l a r g e s t
+bucket c a p a c i t y dredge used i n gold p l a c e r mining o p e r a t i o n s was 18 c u b i c f e e t .
+For digging depths of over 75 f e e t , t h i s c a p a c i t y dredge has proved t o be most
+economical. The maximum depth t h i s s i z e dredge has dug i n C a l i f o r n i a gold
+p l a c e r s was 124 f e e t below water l e v e l . Reports have been made over t h e l a s t
+s e v e r a l years t h a t such a dredge w i l l be digging t o 162 f e e t i n t h e U.S.S.R.
+Generalized R e l a t i o n s Between D i r e c t Costs and Production
+I n f i g u r e 6 i s p l o t t e d a family of curved envelopes t h a t g e n e r a l i z e t h e
+r e l a t i o n s h i p between d i r e c t dredging c o s t s f o r standard-speed bucket l i n e s and
+t h e annual cubic yards produced according t o bucket s i z e . The d a t a c o n s i s t of
+151 dredge years grouped i n f i v e b u c k e t - s i z e ranges of 2-1/2 t o 3.112; 6; 7 t o
+7-112; 8 t o 10; and 15 t o 18 c u b i c f e e t . The choice of ranges, w h i l e i n p a r t
+a m a t t e r of the d a t a a v a i l a b l e , was t o s i m p l i f y t h e i r p r e s e n t a t i o n by c l a s s e s
+of s i m i l a r p o t e n t i a l . T h e i r y e a r s of o p e r a t i o n a r e s c a t t e r e d through t h e
+
+Numbers w~?kinenvelopl
+ore bucket sizes In cube feet
+
+FIGURE 6.
+
+- Envelopes of Direct Operating Costs Versus Annual Production tor Var~ous
+Size Dredges W ~ t hStandard Speed Bucket Lines.
+
+period of 1930-66, a l l o p e r a t i n g c o s t s updated to 1967 by the same index systems covered previously. The c o s t s do not include overhead and a d m i n i s t r a t i o n ,
+equipment d e p r e c i a t i o n , r o y a l t y , o r taxes. While improvements i n dredge capaci t y had some improving e f f e c t s on t h e mean c o s t s of i n d i v i d u a l o r group operat i o n s , these were probably minor with r e s p e c t t o t h e l a r g e r c o s t f l u c t u a t i o n s
+brought about by wide v a r i a t i o n s of good t o d i f f i c u l t digging c o n d i t i o n s , of
+e f f i c i e n t t o l e s s e f f i c i e n t equipment design and u t i l i z a t i o n , and of good t o
+l e s s than good management-. The dredges were not a l l up-to-date equipment;
+maw were a s much a s 30 y e a r s o l d and most through the 1930's and 1940's incorporated various s t a g e s of dredge improvements.
+The s i z e of each envelope i s a measure of t h e span of i t s d a t a , which
+r e f l e c t s the range of o p e r a t i n g c o n d i t i o n s under which the dredges worked-in
+g e n e r a l , the more d a t a t h e l a r g e r the envelope. This does not hold f o r t h e
+8- t o 10-cubic-foot s i z e , which c o n t a i n s 60 d a t a p o i n t s a s compared t o 50 f o r
+t h e l a r g e r 15- t o 18-cubic-foot s i z e . Not a l l of t h e d a t a l i e w i t h i n t h e i r
+r e s p e c t i v e envelopes e i t h e r although a maximum l i m i t of 10 percent o u t s i d e
+each envelope was a p r e e s t a b l i s h e d aim. The d i s t r i b u t i o n of p o i n t s i n and
+around the 15- t o 18-cubic-foot envelope, the envelope with t h e widest o u t s i d e
+d i s p e r s i o n , i s shown i n t h e upper right-hand c o m e r of f i g u r e 4. Of i t s 50
+p o i n t s , s i x o r 12 p e r c e n t l i e o u t s i d e r e f l e c t i n g s t i l l wider v a r i a t i o n s i n
+c o s t . Lying o u t s i d e t h e i r r e s p e c t i v e envelopes a r e 1 2 percent, seven of 60,
+i n t h e 8- t o 10-cubic-foot s i z e ; 5 p e r c e n t , one of 19, i n the 6-cubic-foot
+s i z e ; and none i n e i t h e r t h e 7- t o 7-112- o r the 2-1/20 t o 3-112-cubic-foot
+s i z e s . Altogether, 9 p e r c e n t , o r 14 of the 131 ? o i n t s , l i e o u t s i d e envelopes.
+Each envelope t a k e s on t h e g e n e r a l trend of i t s d a t a and l a y s s i c k l e shaped i n echelon with t h o s e on each s i d e . Some l i b e r t y was taken t o make t h e
+s i d e s of each envelope symmetrical, b u t where an extreme p o i n t was included,
+t h e envelope was l a i d o u t s o t h a t i t would n o t i n d i c a t e a more extreme possib i l i t y . As might be s u s p e c t e d , some p o r t i o n s i n t h e higher c o s t , lower product i o n a r e a s of each a r e overlapped by the lower c o s t , h i g h e r production a r e a s
+of t h e next small'er s i z e . Overlapping i s i r r e g u l a r , again i n d i c a t i v e of t h e
+g r e a t v a r i e t y of c o n d i t i o n s t h a t a£ f e c t e d c o s t s .
+The trends through t h e envelopes, whether taken together o r i n d i v i d u a l l y ,
+show t h a t production c o s t s become l e s s d i s p e r s e d a s production increases.
+Within each envelope t h e t r e n d i s toward s t s e p e r c o s t g r a d i e n t s a s production
+decreases and f l a t t e r g r a d i e n t s a s production i n c r e a s e s . Going from L e f t t o
+r i g h t a general p a t t e r n develops where the envelopes trend from a c o s t o r i e n t e d d i r e c t i o n t o more of a production-oriented d i r e c t i o n . The envelope
+of t h e s m a l l e s t s i z e dredges i n d i c a t e s a r e l a t i v e l y wide p o s s i b l e v a r i a t i o n i n
+c o s t through a l i m i t e d range i n production while t h a t of t h e l a r g e s t i n d i c a t e s
+a more l i m i t e d v a r i a t i o n i n c o s t r e l a t i v e t o a wider range of production.
+There appears an i n c o n s i s t e n c y where the low-cost end of the 8- t o
+10-cubic-foot envelope d i p s lower than the 15- t o 18-cubic-foot envelope, even
+a t i t s low-cost end. The p o i n t s t h a t a f f e c t t h i s low can be seen c l u s t e r e d
+below t h e minus-3-standard-deviation l i n e (lower dashed l i n e j on f i g u r e 7.
+The d i f f e r e n c e i n tne minimum c o s t s f o r t h e s e two s i z e ranges i s not a f a c t o r
+of a s l i g h t l y l a r g e r sample f o r t h e smaller s i z e range but r e f l e c t s the c o s t
+
+FIGURE 7. - Least Squares Fit of Direct Costs Versus Annual Production for A i l Dredge
+Data Regardless of Bucket Size.
+
+6
+
+$
+
+increment of d i g g i n g d e e p e r w i t h t h e l a r g e r s i z e s . As p r e v i o u s l y n o t d , when
+working i n g r a v e l no d e e p e r than 80 f e e t , t h e 9- t o 10-cubic-foot dredge h a s a
+h i s t o r y of b e i n g t h e most economical s i z e t o u s e . The e f f e c t of depth--124
+v e r s u s 80 f e e t a t Hamonton, Calif.--on d r e d g i n g c o s t s were f i r s t r e p o r t e d i n
+1940 by Romanowitz ( g ) ,
+'The u n i t o p e r a t i n g c o s t s of t h e s e deep-digging
+d r e d g e s a r e h i g h e r t h a n t h o s e of s h a l l o w e r d r e d g e s , due t o t h e s m a l l e r yardage
+and h i g h e r c o s t of replacements." I n 1941 i t was g e n e r a l i z e d t h a t t h e u n i t
+c o s t s f o r deep-diggiag d r e d g e s averaged about 1 c e n t more per c u b i c y a r d t h a n
+t h a t f o r s h a l l o w e r d r e d g e s i n the same f i e l d o p e r a t i n g ucder s i m i l a r c o n d i tions
+and i n 1948 t h e d i f f e r e n c e i n o p e r a t i n g c o s t betwesn 12:- and
+
+(z),
+
+80-foot-deep dredges w a s e s t i m a t e d t o range from 15 t o 20 percent (66). The
+l a t t e r 15- t o 20-percent d i f f e r e n c e between 80 and 124 f e e t , h o w e v e r cont a i n e d t h e f a c t o r of tougher digging beginning a t 90 f e e t where t h e dredges
+were operating. The axes through t h e high production ends of both t h e 8- t o
+10- and the 15- t o 18-cubic-foot envelopes i n f i g u r e 6 show t h a t t h e average
+f o r t h e smaller s i z e i s about 1 c e n t p e r cubic yard l e s s than the average f o r
+&e l a r g e r . There i s no doubt t h a t t h e envelope d a t a cover a wider range i n
+o p e r a t i n g c o n d i t i o n s t h a n t h a t e a r l i e r r e p o r t e d , but t h e d a t a p o i n t s t h a t
+shaped the high-production end of t h e l a r g e s t envelope represented an average
+of 95 f e e t a s a g a i n s t t h e above-cited 124 f e e t .
+To develop some o v e r a l l t r e n d t h a t might b e t t e r p i c t u r e operating c o s t s
+a s an e f f e c t of annual production r e g a r d l e s s of how o r what c o n t r o l l e d the
+amount of production a s bucket s i z e , digging c o n d i t i o n s , management, e t c . , a
+number of curves were f i t t e d t o a l l of t h e d a t a taken t o g e t h e r . The b e s t f i t
+( f i g . 7) was t h e l e a s t i n v o l v e d , a f i r s t - d e g r e e polynomial with t h e general
+form of y = a. + ,
+
+where y equals c o s t s i n c e n t s per c u b i c yard and x equals
+production i n cubic y a r d s . A s expected from t h e shapes of t h e i n d i v i d u a l
+e m e l o p e s , the d i s t r i b u t i o n of t h e d a t a was not normal about the general curve.
+C l u s t e r s of p o i n t s , about o n e - f i f t h of t h e t o t a l , l i e o u t s i d e t h e approximate
+3-standard-deviation l i n e s . These o u t s i d e p o i n t s a r e v a l i d and i n p a r t
+account f o r the end shapes of t h e envelopes. The 3-standard-deviation l i n e s
+were c a l c u l a t e d from an approximate formula based on normally d i s t r i b u t e d data.
+The cost-production equacion a s noted i n f i g u r e 7, t h e r e f o r e , has l i m i t e d meani n g f o r c o s t e s t i m a t i o n . I f t h e plus-3-standard-deviation i s thought of a s an
+upper l i m i t of c o s t s , i t would c o n t a i n a l l b u t 6 percent of t h e d a t a and would
+seem t o be a s a f e e s t i m a t o r . Going back t o the e a r l i e r statements i n t h i s
+r e p o r t t h a t d e p o s i t - e v a l u a t i o n and d r e d g e - f e a s i b i l i t y a p p r a i s a l s should be
+l e f t t o those competent, t h e r e l a t i o n s i n f i g u r e s 6 and 7 should t a k e on mote
+meaning.
+
+The success of any dredging p r o j e c t r e s t s u l t i m a t e l y with t h e n a t u r e of
+t h e d e p o s i t t o be mined. Seldom a r e c o n d i t i o n s c o q l e t e l y favorable. A succ e s s f u l dredge o p e r a t i o n b e g i n s with an adequate e x p l o r a t i o n program. The
+c o s t t o properly e v a l u a t e a p l a c e r i s small with r e s p e c t t o the c o s t of a
+dredge, e s p e c i a l l y i f dredging l a t e r proves an unfortunate choice. Choosing
+dredge equipment should b e l e f t t o those competent f o r t h e r e i s no standard
+dredge. Getting maximum recovery, f i r s t from the ground and then i n t h e
+t r e a t i n g p l a n t , r e q u i r e s continuous e f f o r t . The more complicated t h e recovery
+problems, the more c a p a b l e must be t h e dredgemen. A low-grade p l a c e r containi n g a h i g h - s p e c i f i c - g r a v i t y , high-value metal such as gold means an extremely
+low metal-to-waste r a t i o , volume-wise. Add t o t h i s the u s u a l l y small--sometimes extremely s m a l l - - g o l d - p a r t i c l e s i z e , i t s tendency t o c o l l e c t where digging c o n d i t i o n s a r e o f t e n most d i f f i c u l t , and i t s recovery on b a s i c a l l y simple
+g r a v i t y equipment t h a t must h a n d l e l a r g e volumes continuously with l i t t l e downtime, and an a p p r e c i a t i o n of gold dredging develops.
+
+45
+The bucket-line dredge i s t h e t r a d i t i o n a l gold-placer t o o l . I t was developed f o r gold p l a c e r s . Capable of c o n t i n u o u s l y mining and t r e a t i n g l w - v a l u e
+p l a c e r m a t e r i a l a t a u n i t c o s t lower t h a n t h a t f o r any o t h e r type of mining,
+t h e bucket-line dredge i s a completely mechanized, large-volume, s e l f contained, coordinated mine-mill u n i t t h a t d i g s , t r e a t s , and b a c k f i l l s i t s
+waste i n a m a t t e r of minutes. A f l e x i b l e system, the bucket-line dredge h a s
+q u a l i f i e d t o mine o t h e r types of onshore and o f f s h o r e p l a c e r and bulk-product
+d e p o s i t s and t o s t r i p t h e waste t h a t o v e r l i e s them.
+
+a old p l a c e r s a r e seldom easy t o d i g . The digging mechanism on a spudequipped, b u c k e t - l i n e dredge i s a rugged b u t r e l a t i v e l y simple p i e c e of
+machinery t h a t evolved f r a n many s u c c e s s e s and f a i l u r e s . I t has t h e a b i l i t y
+t o run almost continuously under d i f f i c u l t d i g g i n g c o n d i t i o n s , sometimes
+r e q u i r i n g a l l the e f f o r t i t i s capable of producing. I t is the b e s t and sometimes t h e only system t h a t can d i g i n extremely tough c l a y s , cemented g r a v e l s ,
+oversized boulders and b u r i e d timber d e b r i s , and most important i n h a r d , o f t e n
+blocky, and i r r e g u l a r bedrock, on o r i n which t h e gold i s o f t e n c o n c e n t r a t e d .
+Digging e q u a l l y w e l l i n both swing d i r e c t i o n s , the bucket ladder h a s d i s t i n c t
+advantages over cutterhead h y d r a u l i c systems t h a t i n h e r e n t l y d i g l e s s e f f e c t i v e l y i n one d i r e c t i o n . The t r e a t i n g p l a n t aboard a bucket-line dredge i s a
+compact g r a v i t y m i l l matched t o t h e c a p a c i t y of i t s digging system and t h e
+n a t u r e of the p l a c e r . b e i n g worked. Not confronted with dewatering problems of
+the magnitude encountered on h y d r a u l i c dredges, i t i s b u i l t t o work e f f i c i e n t l y i n l i m i t e d space. Progress i n dredge-developed g r a v i t y equipment h a s
+played an important p a r t i n keeping g c l d dredges working while o p e r a t i n g c o s t s
+r o s e , p l a c e r values dropped, and t h e p r i c e of t h e i r product stayed t h e same.
+Hydraulic dredging, a l s o a continuous system t h a t can develop a good mining p a t t e r n , i s p a r t i c u l a r l y a d a p t a b l e t o t h e more e a s i l y dug bulk d e p o s i t s
+and to t h e more e a s i l y dug and evenly d i s t r i b u t e d p l a c e r d e p o s i t s of lower
+s p e c i f i c g r a v i t y minerals t h a t do not r e q u i r e s t r i n g e n t cleanup of bedrock t o
+make dredging s u c c e s s f u l . Improved d i g g i n g and depth c a p a b i l i t i e s developed
+s i n c e World War I1 have come about p r i m a r i l y from b e t t e r designs t o handle
+bigger and more d i f f i c u l t earth-rnoving jobs. The p r i n c i p a l advantage of t h e
+h y d r a u l i c system, i t s b u i l t - i n f a c i l i t y t o t r a n s p o r t t h a mined m a t e r i a l t o an
+off-dredge recovery o r c o l l e c t i o n s i t e , u s u a l l y becomes a disadvantage when
+t h e recovery s i t e i s aboard the dredge. Dewatering a l a r g e volume of v a r i a b l e s i z e p l a c e r m a t e r i a l from a r e l a t i v e l y h i g h - v e l o c i t y stream i n l i m i t e d s p a c e
+and y e t not l o s e i t s s m a l l - f r a c t i o n gold i s d i f f i c u l t .
+Some of t h e f u t u r e of dredging w i l l l i e i n overburden s t r i p p i n g and
+marine mining. Dredging unconsolidated overburden from mineral d e p o s i t s c a n
+o f t e n be done more cheaply and w i t h c o n s i d e r a b l e l e s s e f f o r t i f the m a t e r i a l
+t o be s t r i p p e d i s water s a t u r a t e d o r l i e s wholly under water. The o u t s t a n d i n g
+e f f i c i e n c y records s e t by l a r g e d r a g l i n e equipment i n most dry formations c a n
+h a r d l y be touched by dredges. However, because of t h e s e records t h e r e h a s
+been a tendency t o use d r a g l i n e equipment i n s t r i p p i n g and mining underwater
+formations t h a t o f t e n could have been done more e f f i c i e n t l y with dredges. Too,
+t h e r e have been o t h e r cases where d r y f o r m a t i o n s could have been ponded,
+s t r i p p e d , and mined more e f f i c i e n t l y with d r e d g e s . I n s a t u r a t e d d e p o s i t s ,
+e s p e c i a l l y i n a g r i c u l t u r a l o r low-lying c o a s t a l a r e a s , some problems can
+
+develop when the water table is lowered to prepare for dry stripping. A lowered fresh-water table might complicate nearby agricultural use of the land,
+might increase the cost of potable water, and in sane instances can initiate
+its replacement with salt or brackish water.
+Mounting interest in offshore mining has accelerated new thinking in
+dredge developments, primarily in hydraulic designs. This could be the system
+with the most promise to someday reach many of the unconsolidated mineral
+deposits on the continental shelf. The First World Dredging Conference (89)
+held in New York in May 1967 brought to light the world-wide interest in new
+dredging ideas, applications, and developments keyed primarily to marine use.
+Similarly, the Offshore Technological Conference held in Houston in May 1969
+is an example of the national effort to pool present engineering knowledge on
+the development and recovery of marine resources. The growing awareness of
+the importance of one nation's position in the sea-dredging industry and the
+emphasis needed to keep abreast with world-wide dredging research is outlined
+in a current paper (59).
+Although the use of bucket-line dredges has slowed, as gold dredging has
+in North America since World War 11, these machines will always have an application- in mining. New bucket-line developments in depth, capacity, and recovery, which are bound to take place if the system is to continue, will come in
+such forms as enlarged bucket capacities, faster line speeds, better support
+of the bucket chain, continued improvements in the use of more sophisticated
+electric-control gear, conversion to strong light-metal alloys, and improvements in scrubbing and treating efficiency especially in the treatment of
+clayey materials. New approaches that combine the rugged mechanical capabilities of a bucket-wheel digging sys tan and the efficient transport capabilities
+of either the hydraulic or modern bucket-chain system should develop more
+versatile machines.
+
+Placer Evaluation
+1. Averill, C. V. Sampling. Placer Mining for Gold in California. Calif.
+Div. of Mines, Bu11..135, 1946, pp. 219-226.
+2. Avery, W. W. Computing Drill-Hole Data in Placer Prospecting. Eng. and
+Min. J., v. 129, No. 10, May 1930, pp. 493-495.
+3.
+
+Clark, V. V. Core Control in Alluvial Drilling. Eng. and Xin. J.,
+v. 135, No. 7, July 1934, pp. 293-297.
+
+4. Daily, A. Valuation of Large, Gold-Bearing Placers. Eng. and Min. J.,
+v. 163, No. 7, July 1962, pp. 80-88.
+5. Gardner, C. W. Drilling Results and Dredging Returns-I. Eng. and Min.
+J., v. 112, No. 17, October 1921, pp. 646-699.
+be
+
+. Drilling Results and Dredging Returns-11. Eng. and Min. J.,
+v. 112, No. 18, October 1921, pp. 688-692.
+
+7. Harrison, H. L. H. Valuation of Alluvial Deposits. Mining Publications,
+Ltd., London, 1954, 308 pp.
+
+8. Hutton, G. H. Placer Prospecting Practice. Min. and Met., v. 1, No. 176,
+August 1921, pp. 15-17.
+9. Jackson, C. F., and K. B. Knaebel. Sampling and Estimation of Ore Deposits. BuMines Bull. 356, 1932, pp. 6-31.
+10. Ludlum, A . C. Placer Prospecting Practice. Min. and Met., v. 1, No. 179,
+November 1921, pp. 27-28.
+11. Promel, H. W. C., and P. M. Hopkins. Preliminary Evaluation and Sampling of Gold Placer Deposits. Deco Trefoil Bull. M4-B129, JanuaryFebruary 1967, pp. 9-16.
+12. Smith, R. G. The Discrepancy Between Drilling and Dredging Results.
+and Min. J., v. 122, No. 21, November 1921, pp. 812-814.
+
+Eng.
+
+Dredging for Placer Gold
+13. Averill, C. V. Gold Dredging in Shasta, Siskiyou, and Trinity Counties.
+Report of State Mineralogist, Calif. J. of Mines and Geol., v. 34,
+No. 2, April 1938, pp. 96-126.
+14. Blanchard, F. M. Gold Dredging in West Africa. Eng. and Min. J., v. 137,
+No. 4, April 1936, pp. 175-177.
+
+15.
+
+Blanchard, F. M., and C . M. Rornanowitz. Chain-Bucket o r Bucket-Ladder
+Dredges. Ch. 1 0 , a r t . 127, i n Mining Engineers Handbook, ed. by
+R . Peele. John Wiley & Sons, Inc., New York, 3d ed., 1941, v. 1,
+pp. 577-606.
+
+16.
+
+Chemical Engineering and Mining Review. Spud Dredges f o r Heavy Ground i n
+New Zealand. V. 31, No. 368, May 1939, pp. 323.327.
+
+.
+
+17.
+
+Dredging i n New Zealand, 1938.
+pp. 25-26.
+
+18.
+
+C o l l i n s , G. A. D r a g l i n e Gold Dredging.
+Met., v. 48, 1945, pp. 717-725.
+
+19.
+
+H u t i l , J . B. How Natomas Keeps a Large Dredge Operating i n t h e Desert.
+Eng. and Min. J . , v. 151, Xo. 10, October 1950, pp. 96-99.
+
+20.
+
+Janin, C. P l a c e r Mining Methods and Operating Costs. Ch. i n The H i s t o r y
+and Development of Gold Dredging i n Montana. BuMines Bull. 121, 1916,
+63 PP*
+
+21.
+
+V. 32, No. 373, October 1938,
+
+Trans. Canadian I n s t . Min. and
+
+.
+
+Gold Dredging i n t h e United S t a t e s .
+226 pp.
+
+BuMines B u l l . 127, 1918,
+
+22.
+
+Leaver, E. S . , and J. A. Woolf.
+Devised To I n c r e a s e Recovery.
+
+23.
+
+Magee, J. F. A S u c c e s s f u l Dragline Dredge.
+b e r 1936, 16 pp.
+
+24.
+
+M e r r i l l , C . W. D r a g l i n e Dredges, A New Way To Xine P l a c e r Gold.
+and Met., v. 19, No. 12, December 1938, pp. 521-525.
+
+Min.
+
+25.
+
+Metzger, 0. H. Reconnaissance of Placer Mining i n Boise, Idaho.
+I n f . Circ. 7028, 1938, 34 pp.
+
+BuMines
+
+26.
+
+Mining and S c i e n t i f i c P r e s s . .Dredging a t I d i t a r o d , Alaska.
+No. 18, May 2, 1914, p. 735.
+
+V. 108,
+
+27.
+
+Oakland Tribune (Oakland, C a l i f . ) .
+1968, p. 17.
+
+Oct. 2,
+
+28.
+
+O'Neill, P. H. Gold and Platinum Dredging i n Colombia and B o l i v i a , South
+America. Paper 8 i n Symp. on Opencast Mining, Quarrying, and Alluvium
+Mining, London, Nov. 16-19, 1964. I n s t i t u t i o n of Mining and Metallurgy,
+London, 1965, pp. 156-179.
+
+29.
+
+Requa, L. K. D e s c r i p t i o n of the Property and Operations of t h e Lewiston
+Dredge, Lewiston, C a l i f o r n i a . BuMines I n f . Circ. 6660, November 1932,
+15 PP*
+
+Gold Dredging i n C a l i f o r n i a and Methods
+A M E Tech. Pub. 792, March 1937, 6 pp.
+AIME Tech. Pub. 757, Novem-
+
+Last Gold Dredge S i l e n t .
+
+30.
+
+31.
+32.
+
+Romanowitz, C . M., and H. A. Sawin. Bucket-Line Dredging, P l a c e r Mining
+..
+f o r Gold i n C a l i f o r n i a . C a l i f o r n i a Div. of Mines Bull. 135, 1946,
+pp. 51-62.
+
+.
+
+Extending t h e Scage of P l a c e r Dredging.
+J u l y 1941, 6 pp.
+
+AIME Tech. Pub. 1347,
+
+Thunnan, C. H. Cost of Dredging i n Dragline Gold Mining.
+v. 163, 1945, pp. 467-472.
+
+Trans. A m ,
+
+Dredging f o r Other Minerals
+Coal Age.
+
+34.
+
+Engineering and Mining J o u r n a l . Black Sand I s Mined From T r a v e l i n g Lake.
+V. 151. No. 1, January 1950, p. 106.
+
+35.
+
+Coal From Water.
+
+V. 55, No. 6, June 1950, pp. 84-87.
+
+33.
+
+.
+
+Comiren Uses Dredge To Mine French Tin.
+pp. 104-105.
+
+V.
+
+164, No. 6, June 1963,
+
+Rock Products, v . 72, No. 7 , July 1969,
+
+36.
+
+Levine, S. The S h e l l Game.
+pp. 68-75.
+
+37.
+
+Mining Engineering. Monazite Sands Are Spurring Idaho Dredging Operat i o n s . V. 6, No. 3, March 1954, p. 267.
+
+38.
+
+Mining Magazine.
+pp. 189-191.
+
+39.
+
+T i n Dredging i n Europe.
+
+V . 110, No. 3, March 1964,
+
+.
+
+Improved Techniques f o r Dredging S i l i c a Sands.
+October 1964, pp. 256-257.
+
+V . 111, No. 4 ,
+
+40.
+
+N e s b i t t , A. C . Diamond Mining a t Sea. Paper i n Proc. F i r s t World Dredging Conf., New York, May 6-8, 1967. World Dredging Conf., Palos Verdes
+E s t a t e s , C a l i f . , 1967, pp. 697-725.
+
+41.
+
+Noon, W. A. Unique Bucketline Dredge Recovers Placer S c h e e l i t e .
+and Min. J . , v. 151, No. 5, May 1950, pp. 82-84.
+
+42.
+
+ice, H. R.
+
+43.
+
+Romanowitz, C . M. Dredge No. 2 ' s F i r s t 50 Years-From Alaska t o Malaya
+Tin. Min. World, v. 21, No. 2, February 1959, p. 47.
+
+T a i l i n g s Dredge on Great Bear Lake.
+No. 7, J u l y 1953, pp. 59-61.
+
+Eng.
+
+Canadian Min. I., v. 74,
+
+P l a c e r E v a l u a t i o n and Dredging i n Frozen Ground
+44.
+
+B e i s t l i n e , E . H. P l a c e r Mining i n Frozen Ground. Proc. Permafrost
+I n t e r n a t . Conf., Purdue Univ., Nat. Acad. S c i . Nat. Res. Coun.,
+Pub. 1287, November 1963, pp. 463-467.
+
+Janin, C . Recent P r o g r e s s i n t h e Thawing of Frozen Gravel i n P l a c e r Mining. BuMines Tech. Paper 309, 1922, 34 pp.
+
+45.
+
+-
+
+46.
+.
+
+47.
+
+a*
+
+Ludwig, R . G. S l e d T r a n s p o r t a t i o n of Heavy S i n g l e Loads i n I n t e r i o r
+Alaska. Pres. a t F o u r t h Ann. Min. and P e t r o l . Conf., AIME, Anchorage,
+Alaska, Apr. 3-5, 1959. Copy on f i l e a t Engineering S o c i e t i e s L i b r a r y ,
+New York.
+McFarland, W. H. S. O p e r a t i o n s of the Yukon Consolidated Gold Corporat i o n . Trans. Canadian I n s t . Min. and Xet., v. 42, 1939, pp. 537.549.
+
+-.
+
+Operations o f t h e Yukon Consolidated Gold Corporation, Canada.
+Paper 9 i n Symp. on Opencast Mining, Quarrying, and Alluvium Mining,
+London, Nov. 16-19, 1964. I n s t i t u t i o n of Mining and N e t a l l u r g y ,
+London, 1965, pp. 180-195.
+F. E . Company Thawing.
+
+V. 4, No. 13, December 1942,
+
+49.
+
+Mining World.
+pp. 13-17.
+
+50.
+
+O'Neill, P. H. A r c t i c Gold Dredging.
+1954, pp. 1068-1071.
+
+51.
+
+P a t t y , R. M. P l a c e r Mining i n t h e Sub-Arctic. Western Miner, v. 18,
+No. 4, A p r i l 1945, pp. 44-49.
+Wimmler, N. L. P l a c e r Mining Xethods and Costs i n Alaska. Burlines Bull.
+259, 1927, 236 pp.
+
+Min. Eng., v.06,
+
+No. 111, November
+
+L
+
+52.
+
+S t r i p p i n g and General Dredge Excavation
+53.
+
+Cazort, J. G., Jr. S t r i p p i n g Overburden With a Dredge.
+No. L O , October 1960, pp. 1083-1089.
+
+54.
+
+Coal Age.
+p. 81.
+
+55.
+
+Davis, C . , and E. McKay. Mine Planners See Wider Use of Dredging.
+and Min. J . , v. 170, No. 1, January 1969, pp. 68-71.
+
+56.
+
+Engineering and Mining J o u r n a l . Canada Moves a Lake To Xine Asbestos.
+V. 157, No. 1, ~ a n u a r y ' l 9 5 6 , pp. 91-93.
+
+57.
+
+New Eight-Inch Dredge W i l l Enable Reynolds To I n c r e a s e B r i t i s h
+Guiana Bauxite Production. V. 163, No. 7, J u l y 1962, pp. 76-77.
+
+Dredge S t r i p p i n g a t Westfield.
+
+Min. Eng., v. 12,
+
+V . 64, No. 9, September 1959,
+
+Eng.
+
+.
+
+58.
+
+G i r o w , C . H. Modern H y d r a u l i c Dredging-A Product of Experience.
+Eng., v. 22, No. 9 , September 1952, pp. 740-745.
+
+59.
+
+Hydrospace. Need f o r a C l e a r - c u t Government ( B r i t i s h ) P o l i c y on Dredging
+f o r Aggregates. V . 2 , No. 3, September 1969, pp. 50, 52.
+
+Civil
+.
+
+60.
+
+J a c q u e t t e , Z. H. Role of t h e Dredge i n Modern Earthmoving. A u s t r a l i a n
+C i v i l E n g i n e e r i n g and C o n s t r u c t i o n , v. 6, No. 7, 1965, pp. 66-71.
+
+61.
+
+Kellogg, L. 0. S t r i p p i n g With Harbor Dredge.
+-No. 10, March 1914, pp. 501-502.
+
+62.
+
+Lenhart, W . B. S t r i p Overburden With Dredge; Recover Sand and Gravel
+With Cable-Way E x c a v a t o r . Rock P r o d u c t s , v. 57, No. 11, November 1954,
+pp. 66-68.
+
+63.
+
+Mining and M i n e r a l s Engineering.
+No. 1 2 , December 1967, p. 477.
+
+64.
+
+Mining World. Lake A s b e s t o s , How t h e Hydraulic Problems Were Solved.
+V . 20, No. 13, December 1958, pp. 35-36.
+
+65.
+
+Pezrson, P. D. Dredging a t Steep Rock Lake.
+August 1957, pp. 898-902.
+
+66.
+
+Romanowitz, C . M. Proposed Bucket-Ladder Dredges f o r t h e Panama Canal
+Sea-Levep P r o j e c t . P r e s . ASCE annual meeting, New York, Jan. 21-24,
+1948. Copy on f i l e a t O f f i c e of Chief Engineer L i b r a r y , U.S. Corps of
+Engrs., Washington, D.C.
+
+67.
+
+S c o t t , N. S. The Caland Dredging P r o j e c t .
+and Met., v . 44, 1961, pp. 478-487.
+
+68.
+
+S h i p b u i l d i n g Equipment.
+pp. 4-5.
+
+Eng. and Min. J . , v. 97,
+
+Dredger f o r I n c o ' s P i p e Mine.
+
+V. 3,
+
+Min. Eng., v. 9, No. 8 ,
+
+Trans. Canadian I n s t . Min.
+
+Hydraulic Dredging.
+
+V.
+
+1, No. 1 2 , A p r i l 1959,
+
+Dredge Evolution and Design
+69.
+
+B o i s s o n n a u l t , F . L. Dredge Yardage Improved.
+No. 9 , September 1934, pp. 392-393.
+
+70.
+
+Engineering and Mining J o u r n a l . Dismantling and Rebuilding a Gold Dredge.
+V . 128, No. 1 9 , November 1929, pp. 736-737.
+
+71.
+
+. E l l i c o t t O u t l i n e s Design Advances.
+pp. 105-106.
+
+V.
+
+Eng. and Xin. J . , v . 135,
+
+164, No. 6, June 1963,
+
+72.
+
+Hancock, S. G . G i a n t Moving Operation a t S t e e p Rock Lake.
+J . , v . 76, No. 5 , May 1955, pp. 57-59.
+
+73.
+
+Kaufrnann, C. P. Dredges Meet "Sink o r Swim" Challenge of Underwater
+D e p o s i t s . Rock P r o d u c t s , v. 66, No. 6 , June 1963, pp. 89-93, 140.
+
+74.
+
+Paulson, F. 0 . H y d r a u l i c Dredge Design. Paper i n Proc. F i r s t World
+Dredging Conf., Kew York, May 6-8, 1967. World Dredging Conf., P a l o s
+Verdes E s t a t e s , C a l i f . , 1967, pp. 39-51.
+
+Canadian Xin.
+
+Romanowitz, C. M. New Digging-Ladder Bucket I d l e r .
+v . 137, No. 1, J a n u a r y 1936, p. 49.
+
+-.
+
+The Dredge of Tomorrow.
+1962, pp. 84-91.
+
+Eng. and Min.
+
+J.,
+
+Eng. and Min. J . , v. 163, No. 4, April
+
+F l o a t i n g Dredges Used f o r Mining Purposes. X i n e r a l I n f o r m a t i o n
+S e r v i c e , C a l i f o r n i a Div. Mines and Geol., v. 20, No. 7, 1967, pp. 32-87.
+,
+
+-.
+
+High Speed Bucket L i n e s .
+pp. 39-43.
+
+Min. World, v. 22, No. 8 , J u l y 1960,
+
+Romanowitz, C. M . , M. J. Cruickshank, and M. P. O v e r a l l . Offshore
+Mining--Present and F u t u r e . Eng. and Min. J . , v. 169, No. 1, January
+1968, pp. 84-91.
+Rornanowitz, C . M., and M. J . Cruickshank. The E v o l u t i o n o f F l o a t i n g
+Dredges f o r Mining O p e r a t i o n s . Sec. 5 , ch. 20, i n Case S t u d i e s of Surf a c e Mining, ed. by H. L. Hartman. American I n s t i t u t e of Mining, X e t a l l u r g i c a l , and Petroleum E n g i n e e r i n g , New York, 1969, pp. 287-311.
+Romanowitz, C. M., and H. A. Sawin. Bucket-Ladder Dredges Pay Off.
+C i v i l Eng., v. 22, No. 9 , September 1952, pp. 746-768.
+Romanowitz, C. M., and G. J . Young. $35 Gold S t i m u l a t e s t h e Dredge
+D e s i g n e r ' s I n g e n u i t y . Eng. and Min. J . , v. 135, No. 8 , August 1934,
+pp. 338-341.
+Sawin, H. A. Deep G r a v e l s Dredged S u c c e s s f u l l y .
+B u l l . 135, 1946, pp. 317-322.
+
+C a l i f o r n i a Div. Mines
+
+-. Bucket
+Dredge I n s t a l l e d a t Goodnews Bay, Alaska. Eng. and Min.
+139, No. 5 , May 1938, pp. 40-41.
+J . , v.
+
+-.
+
+Continued Improvement--The Trend i n Dredging.
+v . 23, No. 8 , August 1937, pp. 19-21.
+
+Xin. Cong. J . ,
+
+. Becker-Hopkins S ingle-Bucke Dredge. C a l i f o r n i a D i v . Nines
+B u l l . 135, 1946, pp. 61-62.
+t
+
+Sawin, H. A . , and C. M. Romanowitz. X e t a l s L'sed i n t h e Dredging I n d u s t r y .
+Min. J . (Phoenix), v. 22, No. 4 , J u l y 1938, pp. 3-5.
+T e r r y , L. E. I t ' s What's Up F r o n t T h a t Counts. Paper i n Proc. F i r s t
+World Dredging Conf., New York, May 6-8, 1967. World Dredging Conf.,
+P a l o s Verdes E s t a t e s , C a l i f . , 1967, pp. 91-113.
+World Dredging Conference.
+e n c e , New York, May 6-8,
+725 pp.
+
+Proceedings of F i r s t World Dredging Confer1967. P a l o s Verdes E s t a t e s , C a l i f . , 1967,
+
+90.
+
+Young, G. J . Elements of Mining. Ch. 1 3 i n A l l u v i a l Mining.
+H i l l , New York, 4 t h ed., 1946, pp. 468-493.
+
+McGraw-
+
+A l l u v i a l Mining, General
+91.
+
+Cleaveland, N. Some Comments on Dredging a s a Mining Method. Paper i n
+Proc. of F i r s t World Dredging Conf., New York, May 6-8, 1967. World
+Dredging Conf., P a l o s Verdes E s t a t e s , C a l i f . , 1967, pp. 9-19.
+
+92.
+
+Cooper, R. P r a c t i c a l Dredging.
+S c o t l a n d , 1958, 270 pp.
+
+93.
+
+Gardner, E . D . , and P. T. Allsman. Power Shovel and D r a g l i n e P l a c e r Mining. BuMines 1 n f . C i r c . 7013, 1938, 68 pp.
+
+94.
+
+Gardner , E . D. , and C. H . Johnson. P l a c e r Mining i n t h e Western United
+S c a t e s . I . General I n f o r m a t i o n , Hand S h o v e l i n g and Ground S l u i c i n g .
+BuMines I n f . C i r c . 6786, 1934, 73 pp.
+
+95.
+
+P l a c e r Mining i n t h e Western United S t a t e s . 11. Hydraulicking,
+Treatment of P l a c e r C o n c e n t r a t e s , and Marketing of Gold. BuMines I n f .
+C i r c . 6787, 1934, 89 pp.
+
+96.
+
+. P l a c e r Mining i n t h e Western United S t a t e s . 111. Dredging and
+Other Forms o f Mechanical Handling of Gravel and D r i f t Mining.
+BuMines I n f . C i r c . 6788, 1935, 8 1 pp.
+
+Brown, Son & Ferguson, Ltd., Glasgow,
+
+.
+
+97.
+
+G r i f f i t h , S. V . A l l u v i a l P r o s p e c t i n g and Mining.
+York, 1960, 2d e d . , r e v . , 245 pp.
+
+98.
+
+Harrison, H . L . H . A l l u v i a l Mining f o r Tin and Gold.
+t i o n s , L t d . , London, 1962, 313 pp.
+
+99.
+
+J e n k i n s , 0 . P. Geology of P l a c e r Deposits (7 p a r t s ) , Miner. I n f . S e r v i c e , C a l i f o r n i a Div. Mines and Geol., v . 1 7 , Nos. 1-6, 8 , 1964.
+
+100.
+
+O r s b e r g e r , R . D r i l l i n g f o r P l a c e r Tin i n I n d o n e s i a .
+v . 118, No. 5 , May 1968, p p . 306-313.
+
+101.
+
+Orsberger, R . , and C . M. Romanowitz. How t h e Off-Shore Indonesian T i n
+P l a c e r s Are Explored and Sampled. World Min., v. 3 , So. 12, November
+1967, pp. 24-30.
+
+102.
+
+Thomas, B . I . , D . J . Cook, E. Wolff, and W . H. Kerns.
+Alaska. BuMines I n f . C i r c . 7926, 1959, 34 pp.
+
+103.
+
+Thorne, W . E . , and A . W. Hooke. Mining A l l u v i a l D e p o s i t s by Dredging
+and H y d r a u l i c k i n g . Mining P u b l i c a t i o n s , L t d . , London, 1929, 171 pp.
+
+Pergamon P r e s s , New
+Mining Publica-
+
+Min. Magazine,
+
+P l a c e r Mining i n
+
+Mineral B e n e f i c i a t i o n and Recovery
+104.
+
+Notes on J i g s f o r Gold Dredges, P l a c e r Nining f o r Gold
+Collins, F. W.
+i n C a l i f o r n i a . C a l i f o r n i a Div. Mines B u l l . 135, 1946, pp. 73-76.
+
+105.
+
+Eddy, L. H. J i g s on a C a l i f o r n i a Dredge.
+No. 5, January 1916, pp. 207-208.
+
+106.
+
+Hazard, F. H. The Saving of F i n e Placer Gold.
+No. 9, Aug. 26, 1911, pp. 394-396.
+
+107.
+
+J a n i n , C. Recovery of Gold i n Dredging.
+Nov. 7, 1914, pp. 717-721.
+
+108.
+
+Malozemoff, F. P. J i g g i n g Applied t o Gold Dredging, P l a c e r Mining f o r
+Gold i n C a l i f o r n i a . C a l i f o r n i a Div. Mines Bull. 135, 1946, pp. 63-71.
+
+109.
+
+N e i l l , J . W. A p p l i c a t i o n of J i g s t o Gold Dredging.
+v. 109, Nov. 28, 1914, pp. 839-842.
+
+110.
+
+S t o v a l l , D. 8. S l u i c e s and R i f f l e s i n Dredging.
+v. 94, No. 18, May 4 , 1907, pp. 575-576.
+
+1
+
+Vedensky, D. N. The A p p l i c a t i o n of J i g s i n Placer Mining Operations.
+Min. Cong. J., v. 24, No. 5 , May 1938, pp. 8 L 8 7 .
+
+Eng. and Min. J.,
+Eng. and Min.
+
+V.
+
+101,
+
+J., v. 92,
+
+Min. and Sci. P r e s s , v. 109,
+
+Min. and S c i . P r e s s ,
+
+Min. and S c i . P r e s s ,
+
+Cost Updating, General
+112.
+113.
+114.
+
+U.S. Department of Commerce.
+Edition, 262 pp.
+
+Business S t a t i s t i c s .
+
+1967, 1 6 t h Biannual
+
+. S t a t i s t i c a l A b s t r a c t of t h e United S t a t e s . 1968, 1034 pp.
+U.S. President 1963-1969 (Lyndon B. Johnson).
+1967, 314 pp.
+
+Economic Report.
+
+January
+
+APPENDIX
+
+TABLE A-1.
+
+- Index based average
+on metal mining production workers'
+weekly e a r n i n g s
+
+Year Index number I1 Year I Index number ll Year
+23.0
+11 1940 1
+30.2
+11 1950
+1930
+
+Index number
+104.5
+113.1
+115.4
+119.5
+120.7
+124.6
+129.5
+136.0
+139.2
+
+1931
+1932
+1933
+1934
+1935
+1936
+1937
+1938
+29.0
+11 1949 1
+62.1
+II
+1939
+11930-38 index based on average v e e k l y e a r n i ngs of dredge workers; 1938-67
+index based on average weekly e a r n i n g s of metal mining production workers
+(112, p. 78; 113,p. 221).
+
+TABLE A-2.
+
+- Commodity wholesale p r i c e index of i n d u s t r i a l commodities
+
+Year l lndex number ll Year l Index number 11 Year Index number
+1930 1
+48.1
+11 1940 1
+46.8
+11 1950
+
+Year
+
+Index number
+101.3
+101.3
+100.8
+100.8
+100.7
+101.2
+102.5
+104.7
+106.3
+'
+
+TABLE A-3.
+
+-
+
+~ o r k o d i t ywholesale p r i c e index of f u e l s and
+r e l a t e d products and power
+
+I Year I 1ndex number 11 Year Index numberll Year l ~ n d e xnumber
+Year :ndex number 1
+1930
+1931
+1932
+1933
+1934
+1935
+1936
+1937
+1938
+
+58.2
+
+11 1940 1
+
+TABLE A-4.
+
+53.2
+
+-
+
+11 1950
+
+90.2
+
+11 1959 1
+
+98.7
+
+Commodity wholesale p r i c e index
+of a l l commodities
+
+Year 1 ~ n d e xnumber 11 Year 1 Index number
+47.3
+11 1940 I
+43.0
+1930 1
+
+Year 1 Index number (1 Year l1ndex number
+86.8
+1 1959 1 100.6
+1950 I
+
+o U. 5. COVIRNlYtNT PIIIYT1NC; OFFICE. 1.70
+
+< I
+
+. 180-MI
+
+

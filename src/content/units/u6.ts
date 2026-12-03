@@ -6,6 +6,7 @@ import { U6L2_FLOW } from "../flows/u6-l2";
 import { U6L3_FLOW } from "../flows/u6-l3";
 import { U6L4_FLOW } from "../flows/u6-l4";
 import { U6L5_FLOW } from "../flows/u6-l5";
+import { U6L6_FLOW } from "../flows/u6-l6";
 
 export const U6: Unit = {
   id: "u6",
@@ -596,6 +597,52 @@ export const U6: Unit = {
             "Thick seams: multislice, longwall caving or high-face longwall can recover far more than ordinary methods; caving needs friable coal and careful draw, and thick seams generally carry the greatest self-heating hazard.",
             "Seams worked one above another interact: under old goaf is largely destressed, near a lone remnant pillar is worst, and undermined open roads are badly damaged.",
             "Indian law: no upper working over collapsible lower workings; close seams or sections need the Chief Inspector's permission, with pillars one above the other.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 6.6 (Phase 16 gap lesson g-special-mining; no fitting sim) */
+    {
+      id: "u6-l6",
+      unitId: "u6",
+      title: "Placer, Marine & Solution Mining",
+      subtitle: "Dredges, bedrock gold and in situ leaching",
+      stages: [
+        {
+          kind: "theory",
+          title: "Dig the gravel, or dissolve the ore in place",
+          lines: [
+            "Placer gold is often concentrated on and in the bedrock under loose gravel, so sampling and dredging both have to reach into it.",
+            "Bucket-line dredges dig bedrock well; suction dredges need fast flow for heavy particles and recover crevice gold less well, but suit cheap offshore work.",
+            "In situ leaching moves no rock: a solution dissolves the ore underground and wells pump it out, so keeping that solution confined matters to regulator and operator alike.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why case a placer drill hole as it goes?", a: "In unfrozen ground, an uncased hole gives samples that are hard to trust (frozen northern placers are drilled open-hole). Churn drilling drives casing to bedrock and bails out what is inside, then goes a few feet into bedrock to catch the gold there and check the casing stands on bedrock, not a boulder." },
+            { q: "What spoils a suction dredge's day?", a: "Large nuggets (the pick-up speed wears the system out), fine gold (lost in dewatering), gold in bedrock crevices, and sunken logs, bedrock pinnacles and oversize piling up at the face where they spoil the bedrock cleanup." },
+            { q: "What watches a leach well field?", a: "Monitor wells around the field in the ore sand, shallow and deep monitor wells in the beds above and below, and trend wells between the field and the monitors as an early warning. Solution shown to be leaving the field must be brought back by corrective action." },
+          ],
+          codex: {
+            id: "u6-specialmining",
+            title: "Placer, marine & solution mining",
+            bullets: [
+              "Placer gold: on and in the bedrock surface; bedrock cleanup is vital",
+              "Bucket-line dredge: traditional, flexible, best on bedrock",
+              "Suction dredge: pick-up speed rises with particle density and size; nuggets wear it, fine gold lost dewatering, crevice gold missed",
+              "Irregular, hard bedrock: slower mining, lower recovery",
+              "Churn drill (unfrozen ground): case as you go; finish a few feet into bedrock",
+              "Offshore: suction dredges mine shell reefs and strip water-logged overburden",
+              "In situ leaching: inject, dissolve, pump out; ore in a confined aquifer",
+              "Excursions caught by monitor and trend wells; groundwater restoration after leaching was a research topic",
+            ],
+            tags: ["placer", "dredging", "in situ leaching", "solution mining"],
+            sims: ["u7-pump"],
+          },
+          flow: U6L6_FLOW,
+          flowSummary: [
+            "Placer gold is often concentrated on and in the bedrock, so drill holes and dredges must reach into it; bucket-line dredges clean bedrock best.",
+            "Suction dredges need flow fast enough for heavy particles: nuggets wear them, fine and crevice gold escape, but they mine offshore shell cheaply.",
+            "In situ leaching dissolves ore in a confined aquifer; sealed wells, monitor wells and trend wells keep the solution from escaping.",
           ],
         },
       ],
