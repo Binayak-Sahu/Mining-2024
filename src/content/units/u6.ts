@@ -8,6 +8,7 @@ import { U6L3_FLOW } from "../flows/u6-l3";
 import { U6L4_FLOW } from "../flows/u6-l4";
 import { U6L5_FLOW } from "../flows/u6-l5";
 import { U6L6_FLOW } from "../flows/u6-l6";
+import { U6L7_FLOW } from "../flows/u6-l7";
 
 export const U6: Unit = {
   id: "u6",
@@ -682,6 +683,52 @@ export const U6: Unit = {
             "Placer gold is often concentrated on and in the bedrock, so drill holes and dredges must reach into it; bucket-line dredges clean bedrock best.",
             "Suction dredges need flow fast enough for heavy particles: nuggets wear them, fine and crevice gold escape, but they mine offshore shell cheaply.",
             "In situ leaching dissolves ore in a confined aquifer; sealed wells, monitor wells and trend wells keep the solution from escaping.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 6.7 (Phase 16 gap lesson g-stowing-filling; no fitting sim) */
+    {
+      id: "u6-l7",
+      unitId: "u6",
+      title: "Stowing & Backfill",
+      subtitle: "Hydraulic, pneumatic and paste fill",
+      stages: [
+        {
+          kind: "theory",
+          title: "Put something back in the hole",
+          lines: [
+            "Fill holds up the rock around a void, cuts dilution, gives a floor to work from, limits subsidence and puts tailings back underground.",
+            "Hydraulic fill only works once its water drains: fine slimes are removed first, barricades hold the fill, and filtered pipes take the water away.",
+            "Pneumatic and paste fill use little or no water. In coal, Indian rules require stowing packed tight to the roof, and strong, stiff fill around pillars resists their sideways movement.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What makes a good hydraulic fill?", a: "Fast percolation of water through it, fast settling, and good supporting ability once it has drained. Fine slimes and platy, flaky grains slow the water down, so tailings are deslimed in hydrocyclones before they go down. A usual percolation rate for processed fill is about 15 cm per hour." },
+            { q: "Where did backfilling start?", a: "In the Pennsylvania anthracite fields, to support the surface, arrest progressive pillar failure, help recover pillars and dispose of waste. Hydraulic flushing is believed to date from 1864, to save a church from subsidence. Pneumatic stowing was first used in Germany in 1924." },
+            { q: "What does Indian coal law say about stowing?", a: "Stowed material or a pack used for support is packed as tight against the roof as practicable over its whole area. Where voids are stowed, the mine reports the coal raised and the sand or other material stowed in every district to the Regional Inspector. Stowing pipelines count as mine pipelines." },
+          ],
+          codex: {
+            id: "u6-stowing",
+            title: "Stowing & backfill",
+            bullets: [
+              "Why fill: supports rock, cuts dilution, safe floor, limits subsidence, disposes of tailings",
+              "Materials: rock, gravel, river sand, mill tailings, fly ash",
+              "Hydraulic fill: piped with water; judged on percolation, settling, support",
+              "Deslime tailings in hydrocyclones: slimes to overflow, coarse underflow to the mine",
+              "Barricades hold the fill; jute-wrapped perforated pipes drain it",
+              "Water: pumping load, a head behind barricades, weakened pillars and floor",
+              "Pneumatic stowing: no water, dry mines only, short throw from the nozzle",
+              "Paste fill: far less water and binder; fill around pillars confines them",
+            ],
+            tags: ["stowing", "backfill", "hydraulic fill", "paste fill", "pneumatic stowing"],
+            sims: ["u6-stope"],
+          },
+          flow: U6L7_FLOW,
+          flowSummary: [
+            "Fill supports the rock around a void, cuts dilution, limits subsidence and puts tailings back underground.",
+            "Hydraulic fill is usable only once it drains: tailings are deslimed, barricades hold the fill, and filtered pipes carry the water off.",
+            "Pneumatic and paste fill use little or no water. In coal, Indian rules require stowing packed tight to the roof, and strong, stiff fill around pillars resists their sideways movement.",
           ],
         },
       ],
