@@ -102,3 +102,29 @@ for (const [id, lecs] of Object.entries(VTT)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// NPTEL Surface Mining Technology (course 123105007, run noc23_mm46): transcripts are named Lec01.vtt … Lec58.vtt.
+const VTT_SMT = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/noc23_mm46/123105007/Lec";
+const SMT = { "nptel-smt": [3, 4, 5, 24, 25, 26, 27, 28, 29, 30, 31, 36, 37, 38, 42, 46, 47, 48] };
+for (const [id, lecs] of Object.entries(SMT)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_SMT}${String(n).padStart(2, "0")}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

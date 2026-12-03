@@ -130,6 +130,258 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l1": {
+    "nptel-smt": [
+      {
+        "excerpt": "remove first the waste rock",
+        "location": "Lecture 3, surface vs underground"
+      },
+      {
+        "excerpt": "this stripping ratio is the volume of overburden divided by the tonnage",
+        "location": "Lecture 4, definition"
+      },
+      {
+        "excerpt": "overburden is expressed in volume because it does not have any commercial value",
+        "location": "Lecture 4, definition"
+      },
+      {
+        "excerpt": "mineral is expressed in tonne because it is sold in tonne",
+        "location": "Lecture 4, definition"
+      },
+      {
+        "excerpt": "total overburden removed divided by total tonnage",
+        "location": "Lecture 4, overall stripping ratio"
+      },
+      {
+        "excerpt": "this A1 by tonnage B1 is called incremental stripping ratio",
+        "location": "Lecture 4, incremental stripping ratio"
+      },
+      {
+        "excerpt": "pre-production stripping ratio was infinity",
+        "location": "Lecture 4, dipping ore body example"
+      },
+      {
+        "excerpt": "this is basically carried out for allocating the different machines",
+        "location": "Lecture 4, mining stripping ratio"
+      },
+      {
+        "excerpt": "in rainy season",
+        "location": "Lecture 4, mining stripping ratio"
+      },
+      {
+        "excerpt": "dependent on a number of factors like labour rate, mechanization",
+        "location": "Lecture 4, economic stripping ratio"
+      },
+      {
+        "excerpt": "The most important stripping ratio is named as the Break-Even Stripping Ratio",
+        "location": "Lecture 4, BESR"
+      },
+      {
+        "excerpt": "if our stripping ratio is increasing more than 4.86",
+        "location": "Lecture 4, BESR example"
+      },
+      {
+        "excerpt": "Underground Mining cost per ton of ore",
+        "location": "Lecture 4, last ratio"
+      },
+      {
+        "excerpt": "this discussion should be based on the mathematical calculation, economic analysis",
+        "location": "Lecture 3, closing"
+      },
+      {
+        "excerpt": "Bingham Copper Mines is working at 1.2-kilometer depth",
+        "location": "Lecture 3, closing"
+      },
+      {
+        "excerpt": "surface mining is nothing but the horizontal slicing",
+        "location": "Lecture 5, benches"
+      },
+      {
+        "excerpt": "this is crest, this toe and this is bench height",
+        "location": "Lecture 5, bench terminology"
+      },
+      {
+        "excerpt": "overall slope angle and that should be maintained as safe as possible",
+        "location": "Lecture 5, bench terminology"
+      },
+      {
+        "excerpt": "in bedded deposits mostly we go for the backfilling of the void area",
+        "location": "Lecture 5, layouts"
+      },
+      {
+        "excerpt": "You have to go for outside dumping",
+        "location": "Lecture 5, vein layout"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "the recommendations made in the report of scientific study",
+        "location": "Reg. 106(3), Gazette p. 218"
+      },
+      {
+        "excerpt": "shall not be more than the digging height or reach of the excavation machine",
+        "location": "Reg. 106(5), Gazette p. 218"
+      },
+      {
+        "excerpt": "the width of the widest machine plying on the bench plus two meters",
+        "location": "Reg. 106(5)(a)–(c), Gazette p. 218"
+      },
+      {
+        "excerpt": "require or permit the height and width of benches in variance",
+        "location": "Reg. 106(6), Gazette p. 218"
+      },
+      {
+        "excerpt": "the sirdar shall pay attention to overhangs, undercuts",
+        "location": "Reg. 129(7), Gazette p. 227"
+      }
+    ]
+  },
+  "u5-l2": {
+    "nptel-smt": [
+      {
+        "excerpt": "36-meter cube and reach of the dragline means up to 90 meter",
+        "location": "Lecture 36, definition"
+      },
+      {
+        "excerpt": "This rope is called hoisting rope",
+        "location": "Lecture 36, components"
+      },
+      {
+        "excerpt": "this bucket cannot be used for loading purpose",
+        "location": "Lecture 36, definition"
+      },
+      {
+        "excerpt": "dragline cannot be used to fills any trucks",
+        "location": "Lecture 37, recap"
+      },
+      {
+        "excerpt": "eliminating, loading, hauling and transporting of the material",
+        "location": "Lecture 36, definition"
+      },
+      {
+        "excerpt": "dragline can operate a bench height of 30 meter also",
+        "location": "Lecture 36, definition"
+      },
+      {
+        "excerpt": "the number of benches requirement can be reduced",
+        "location": "Lecture 36, definition"
+      },
+      {
+        "excerpt": "filling factors are in general very poor for dragline operations",
+        "location": "Lecture 36, performance chart"
+      },
+      {
+        "excerpt": "it is not guided by a solid boom",
+        "location": "Lecture 36, performance chart"
+      },
+      {
+        "excerpt": "takes more than two minutes for the first cycle",
+        "location": "Lecture 38, video"
+      },
+      {
+        "excerpt": "digging depth, reach and the allowable dump height",
+        "location": "Lecture 36, performance curve"
+      },
+      {
+        "excerpt": "this method is called side casting",
+        "location": "Lecture 37, casting"
+      },
+      {
+        "excerpt": "In general 90 percent cases",
+        "location": "Lecture 37, casting"
+      },
+      {
+        "excerpt": "the dump has to be made not on the coal",
+        "location": "Lecture 36, dragline bench figure"
+      },
+      {
+        "excerpt": "a bridge of burden can be formed between the bank and the spoil",
+        "location": "Lecture 37, extended bench"
+      },
+      {
+        "excerpt": "to remove the bridge material from the top of the coal it must be rehandled",
+        "location": "Lecture 37, extended bench"
+      },
+      {
+        "excerpt": "one machine must operate at the speed set by the second one",
+        "location": "Lecture 37, extended bench"
+      },
+      {
+        "excerpt": "the lagging dragline",
+        "location": "Lecture 37, horizontal tandem"
+      },
+      {
+        "excerpt": "vertical tandem method is practiced",
+        "location": "Lecture 37, vertical tandem"
+      },
+      {
+        "excerpt": "stripping shovel boom reach is not as much as the dragline reach",
+        "location": "Lecture 37, recap"
+      },
+      {
+        "excerpt": "it can dump the material at a precise location",
+        "location": "Lecture 37, recap"
+      },
+      {
+        "excerpt": "the cost of the dragline is lesser than the stripping shovel",
+        "location": "Lecture 37, recap"
+      },
+      {
+        "excerpt": "the power requirements are lesser than the stripping shovel",
+        "location": "Lecture 37, recap"
+      },
+      {
+        "excerpt": "swelling factor should always greater than 1",
+        "location": "Lecture 26, swell"
+      },
+      {
+        "excerpt": "rope shovel is a mechanically driven one",
+        "location": "Lecture 24, classification"
+      },
+      {
+        "excerpt": "hydraulic shovel can also be an electric shovel",
+        "location": "Lecture 24, classification"
+      },
+      {
+        "excerpt": "wear and tear is more in hydraulic shovel",
+        "location": "Lecture 24, classification"
+      },
+      {
+        "excerpt": "a dipper shovel can be changed to the back hoe",
+        "location": "Lecture 25, backhoe"
+      },
+      {
+        "excerpt": "the surface miners are applicable for soft rock to hard rock also",
+        "location": "Lecture 31, applicability"
+      },
+      {
+        "excerpt": "it is preferred to be used with the soft and semi hard material",
+        "location": "Lecture 42, applicability"
+      },
+      {
+        "excerpt": "this is a blast free technology",
+        "location": "Lecture 42, applicability"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "not move or operate the machine when persons are in such proximity",
+        "location": "Reg. 62(g), Gazette p. 192"
+      },
+      {
+        "excerpt": "not swing the bucket over the passing haulage units",
+        "location": "Reg. 62(h), Gazette p. 192"
+      },
+      {
+        "excerpt": "inspect the machine assigned to him in the beginning of his shift",
+        "location": "Reg. 62(a), Gazette p. 192"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {

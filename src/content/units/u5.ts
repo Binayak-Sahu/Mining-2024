@@ -1,4 +1,5 @@
 import type { Unit } from "@/lib/types";
+import { U5L1_FLOW } from "../flows/u5-l1";
 import { dragline, dump, haul, truckShovel } from "../sims/u5";
 
 export const U5: Unit = {
@@ -20,25 +21,25 @@ export const U5: Unit = {
           kind: "theory",
           title: "Every tonne of coal carries its waste",
           lines: [
-            "The first tonnes of coal in a pit cost little waste; the last tonnes at depth can carry ten times more.",
-            "The stripping ratio is waste moved per tonne of coal; it grows quickly with depth because the pit widens at the surface as the walls lean back.",
-            "The pit is economic while the stripping ratio stays below the break-even stripping ratio — the waste one tonne's margin can pay to remove.",
+            "Before the first tonne of coal is won the stripping ratio is infinite; each further slice of depth then has its own incremental ratio of waste to coal.",
+            "The stripping ratio is overburden moved (m³) per tonne of coal; with the walls leaning back, each metre deeper adds a wider band of waste at the top, so it climbs faster than depth.",
+            "The pit makes money while the stripping ratio stays below the break-even stripping ratio: the waste one tonne's margin can pay to remove.",
           ],
           sim: "u5-pit",
           hotspots: [
-            { x: 110, y: 60, title: "Overburden wedge", body: "Trapezoid widening upward at the overall slope angle — waste per metre of strike rises roughly with depth²." },
-            { x: 200, y: 109, title: "Coal", body: "Tonnage per metre of strike = coal area × density (≈ 1.5 t/m³ for Indian non-coking coal)." },
-            { x: 348, y: 72, title: "Overall slope", body: "Steeper walls mean less waste but less stability. The overall angle includes benches, ramps and berms." },
+            { x: 110, y: 60, title: "Overburden wedge", body: "Trapezoid widening upward at the overall slope angle. Its side wedges grow with depth squared, so waste per metre of strike rises faster than depth." },
+            { x: 200, y: 109, title: "Coal", body: "Coal is counted in tonnes because it is sold by the tonne: tonnage per metre of strike = coal area × density." },
+            { x: 348, y: 72, title: "Overall slope", body: "Measured from the top of the pit to its floor, across the benches, and kept as safe as possible. In mechanised opencast mines it comes from a scientific slope study. A steeper slope shrinks the waste wedge." },
             { x: 380, y: 22, title: "SR vs BESR", body: "Profit/t = margin − SR × stripping cost. At SR = BESR the last tonne just pays for its waste." },
           ],
           drawers: [
-            { q: "Overall vs instantaneous stripping ratio?", a: "Overall SR is total waste/total coal for the pit design; instantaneous SR is for the current period. Mines schedule pre-stripping so the instantaneous SR stays smooth." },
-            { q: "Bench geometry?", a: "Bench height is chosen to suit the digging height of the excavator and the rock; bench width must allow safe HEMM operation and catch falling material. Statutory provisions govern bench height and width, with relaxations by permission." },
+            { q: "Overall, incremental or mining stripping ratio?", a: "Overall: all the overburden removed over all the coal won, at the end of the mine. Incremental (instantaneous): the extra waste over the extra coal for one more slice of depth. Mining: waste over coal for a set period (a month, week or shift), used to allocate the machines." },
+            { q: "Bench geometry?", a: "In mechanised opencast coal mines, in coal and rock overburden, bench height must not exceed the digging height or reach of the machine digging it. Bench width must be at least the largest of the figures set by the widest machine, the dumper width and the bench height. The Chief Inspector may permit or require other heights and widths in writing." },
           ],
           codex: {
             id: "u5-pit",
             title: "Stripping ratio & pit limits",
-            bullets: ["SR = waste (m³ or bcm) / coal (t)", "BESR = (value − cost excl. stripping) / stripping cost per m³", "Mine while SR ≤ BESR", "SR rises steeply with depth (pit widens at surface)", "Bench height ≤ excavator digging height; no overhangs"],
+            bullets: ["SR = waste (m³) / coal (t)", "BESR = (value − cost excl. stripping) / stripping cost per m³", "Mine while SR ≤ BESR", "SR climbs faster than depth (walls lean back)", "Bench height ≤ machine's digging height or reach; watch for overhangs"],
             formulas: [
               { expr: "BESR = (V − C) / S", meaning: "Break-even stripping ratio", vars: "V value/t · C cost/t excluding stripping · S stripping cost/m³" },
               { expr: "Profit/t = (V − C) − SR·S", meaning: "Margin after stripping" },
@@ -46,13 +47,19 @@ export const U5: Unit = {
             tags: ["opencast", "stripping ratio", "BESR"],
           },
         },
+          flow: U5L1_FLOW,
+          flowSummary: [
+            "The stripping ratio is overburden (m³, it has no sale value but needs space) per tonne of coal; overall, incremental and mining ratios answer different questions.",
+            "The break-even stripping ratio is the margin per tonne divided by the stripping cost; past it, deeper tonnes lose money. Depth alone never decides.",
+            "Opencast mining slices the ground into benches; in mechanised opencast coal mines, bench height stays within the machine's reach and slopes come from a scientific study.",
+          ],
         {
           kind: "sim",
           title: "Find the economic pit bottom",
           brief: "Deepen the pit until the stripping ratio meets the break-even stripping ratio — the economic limit for this section.",
           sim: "u5-pit",
           goal: { text: "SR within 3 % of BESR", test: (_, o) => Math.abs(o.sr - o.besr) / o.besr <= 0.03 },
-          insight: "Around 83 m of overburden here. Better price, cheaper stripping (bigger HEMM) or steeper safe walls push the limit deeper.",
+          insight: "Around 83 m of overburden here. Better price, cheaper stripping or steeper safe walls push the limit deeper.",
           concept: "Economic pit limit",
         },
         {
@@ -63,10 +70,10 @@ export const U5: Unit = {
           before: { H: 150, beta: 45 },
           after: { H: 150, beta: 55 },
           question: "Stripping ratio will…",
-          options: ["Rise", "Fall by ~12 % — less waste wedge", "Not change", "Become zero"],
+          options: ["Rise by about 12 %", "Fall by about 12 %", "Not change", "Become zero"],
           answer: 1,
-          optionWhy: ["Steeper walls remove waste from the wedge above the coal, so SR must fall.", "", "Changing wall angle changes the pit outline and therefore the waste volume.", "Coal is always under some overburden; SR cannot reach zero."],
-          explain: "SR drops from ~17.6 to ~15.4 m³/t. Each degree of safe steepening is worth crores — which is why slope design matters so much.",
+          optionWhy: ["Think about what a steeper wall does to the wedge of waste above the coal.", "", "Changing wall angle changes the pit outline and therefore the waste volume.", "The overburden over the coal is still there; only the side wedges shrink."],
+          explain: "SR drops from ~17.6 to ~15.4 m³/t because a steeper wall shrinks the waste wedge. In mechanised opencast mines the slope angle comes from a scientific slope study.",
           concept: "Slope angle vs SR",
         },
         {
@@ -110,22 +117,22 @@ export const U5: Unit = {
               label: "Diagnosis",
               prompt: "Why did the overhang form?",
               options: [
-                { text: "Bench height exceeds the machine's digging height, so the upper face is undercut", correct: true, why: "The shovel cannot reach the top of the face." },
+                { text: "Bench height exceeds the machine's digging reach", correct: true, why: "The shovel cannot reach the top of the face; in coal and rock, bench height must not exceed the machine's digging height or reach." },
                 { text: "Too small a shovel bucket", why: "Bucket volume does not change reach." },
-                { text: "Poor fragmentation only", why: "Geometry, not fragmentation, creates overhangs." },
+                { text: "Poor fragmentation only", why: "Fragmentation does not change how high the shovel can reach." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "What must happen?",
               options: [
-                { text: "Stop work and withdraw the shovel and persons from the face, bring the overhang down safely (from a safe position), and re-bench so height does not exceed the machine's digging reach", correct: true, why: "Bench height must suit the excavator; overhangs must not be allowed." },
+                { text: "Stop, clear the face, deal with the overhang, re-bench", correct: true, why: "Bench height must stay within the machine's digging height or reach, and the sirdar must attend to overhangs and undercuts." },
                 { text: "Keep loading but post a watchman", why: "A watchman cannot stop a falling boulder." },
                 { text: "Send a worker up to pry loose rocks", why: "Puts a person at the edge of an unstable face." },
               ],
             },
           ],
-          debrief: "Match bench height to the machine. Overhangs kill operators.",
+          debrief: "In coal and rock, bench height must stay within the machine's digging height or reach, and the sirdar watches for overhangs and undercuts.",
           concept: "Bench geometry rules",
         },
       ],

@@ -495,4 +495,14 @@ export const REFS: Record<string, Reference> = {
     licence: "public-domain",
     where: "Introduction; resource availability; fly ash; paste fill systems",
   },
+  "nptel-smt": {
+    title: "Surface Mining Technology (NPTEL course 123105007)",
+    author: "K. Dey, IIT Kharagpur",
+    publisher: "NPTEL (noc23_mm46), English lecture transcripts",
+    url: "https://nptel.ac.in/courses/123105007",
+    accessed: "2026-12-03",
+    tier: 2,
+    licence: "copyright",
+    where: "Lectures 3–5 (stripping ratios, pit layouts), 24–30 (shovel, transport), 36–38 (dragline), 46–48 (haul roads)",
+  },
 };
