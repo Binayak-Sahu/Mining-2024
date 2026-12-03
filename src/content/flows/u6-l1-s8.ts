@@ -29,13 +29,13 @@ export const U6L1_S8_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "According to the Bureau of Mines study, which quality sets a continuous haulage system apart from a batch one?",
-    options: ["Its paint and its surface finish", "Reliability, shift after shift", "Its top speed when it is travelling", "Colour-coded controls for its operators"],
-    answer: 1,
+    options: ["Its paint and its surface finish", "Colour-coded controls for its operators", "Its top speed when it is travelling", "Reliability, shift after shift"],
+    answer: 3,
     why: [
       "Finish is not among the study's criteria.",
-      "A continuous system must be available for all production shifts and run without breakdowns.",
-      "Speed is not among the characteristics the study lists.",
       "Control colours are not among the characteristics the study lists.",
+      "Speed is not among the characteristics the study lists.",
+      "A continuous system must be available for all production shifts and run without breakdowns.",
     ],
     concept: "Continuous means reliable",
     src: ["usbm-ic9282"],
@@ -54,11 +54,11 @@ export const U6L1_S8_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A new drift will rise at a steady 1 in 12. Why is rail haulage a poor choice for it?",
-    options: ["Rails cannot be laid on a slope", "Wheel-on-rail grip is too low", "Locomotives cannot run on slopes", "Track on a slope cannot be lit"],
-    answer: 1,
+    options: ["Wheel-on-rail grip is too low", "Rails cannot be laid on a slope", "Locomotives cannot run on slopes", "Track on a slope cannot be lit"],
+    answer: 0,
     why: [
-      "Track is laid on grades in mines; laying it is not the limit the study gives.",
       "1 in 12 is about 8 %, well over the roughly 3 % at which rail haulage's safety and efficiency suffer, because a wheel on a rail has little traction.",
+      "Track is laid on grades in mines; laying it is not the limit the study gives.",
       "Locomotives do run on grades; the study's limit is something else.",
       "Lighting is not the limit the study gives.",
     ],

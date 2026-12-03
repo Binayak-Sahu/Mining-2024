@@ -29,11 +29,11 @@ export const U6L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why does a hydraulic dredge struggle in a placer with large gold nuggets?",
-    options: ["The nuggets clog the suction cutterhead", "The flow speed needed causes heavy wear", "Nuggets float off with the water", "Large nuggets dissolve in the pond"],
-    answer: 1,
+    options: ["Needed flow speed causes heavy wear", "The nuggets clog the suction cutterhead", "Nuggets float off with the water", "Large nuggets dissolve in the pond"],
+    answer: 0,
     why: [
-      "Clogging is not the limit the review describes for nuggets.",
       "Denser, bigger particles need faster flow, and for large nuggets that speed wears the pumps and pipes and costs power.",
+      "Clogging is not the limit the review describes for nuggets.",
       "The review ties the nugget problem to wear and power, not to nuggets being carried off.",
       "The review does not describe gold dissolving in the dredge pond.",
     ],
@@ -48,12 +48,12 @@ export const U6L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "The bedrock under a placer turns out hard, blocky and uneven. What should the operator expect?",
-    options: ["Faster digging and better recovery", "No change once the gravel is gone", "Slower mining and lower recovery", "The dredge can skip the bedrock"],
-    answer: 2,
+    options: ["Faster digging and better recovery", "Slower mining and lower recovery", "No change once the gravel is gone", "The dredge can skip the bedrock"],
+    answer: 1,
     why: [
       "Hard, blocky bedrock is not what helps digging or recovery.",
-      "The bedrock surface is where much of the gold is, so its shape matters.",
       "Soft, fractured, flat bedrock helps; as bedrock grows more irregular, mining slows and recovery drops, and heavier equipment is needed.",
+      "The bedrock surface is where much of the gold is, so its shape matters.",
       "Skipping the bedrock leaves the gold that sits on it.",
     ],
     concept: "Bedrock shape controls recovery",
@@ -94,11 +94,11 @@ export const U6L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why do leachable uranium sands need impermeable shale above and below them?",
-    options: ["Shale holds all the uranium in place", "It keeps the solution in the ore zone", "It makes the wells easier to drill", "Shale raises the uranium grade"],
-    answer: 1,
+    options: ["Keeps the solution in the ore zone", "Shale holds all the uranium in place", "It makes the wells easier to drill", "Shale raises the uranium grade"],
+    answer: 0,
     why: [
-      "The uranium is in the sand; the shale's role is about the solution.",
       "The ore sits in a confined aquifer: the shales, and wells sealed through the beds above, keep the leach solution from reaching other aquifers.",
+      "The uranium is in the sand; the shale's role is about the solution.",
       "Drilling ease is not why the review stresses these beds.",
       "Grade comes from how the uranium was deposited, not from the shale.",
     ],

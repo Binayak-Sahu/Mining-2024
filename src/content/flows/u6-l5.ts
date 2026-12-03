@@ -91,7 +91,7 @@ export const U6L5_FLOW: FlowScreen[] = [
     scene: "A caving panel in a thick seam prone to self-heating is making gas. A proposal arrives to sweep air through the goaf behind the supports to dilute it.",
     claimBy: "The shift engineer",
     claim: "More air through the goaf can only make it safer.",
-    options: ["Agree: more dilution lowers every risk in the goaf", "Refuse: keep the goaf stale, handle gas at the face", "Agree, as long as the main fan pressure is raised", "Refuse: no one may ever measure air inside a goaf"],
+    options: ["Agree: more dilution lowers every risk in the goaf", "Refuse: keep goaf stale; deal with gas at face", "Agree, as long as the main fan pressure is raised", "Refuse: no one may ever measure air inside a goaf"],
     answer: 1,
     why: [
       "Dilution answers the gas, but ventilated goafs holding self-heating-prone coal are rated extremely hazardous.",
