@@ -46,3 +46,6 @@ None; single source.
 
 ## Further reading (tier 3, not cited)
 Reason, *Human Error* (1990); Heinrich, *Industrial Accident Prevention* (1931).
+
+## Fact-check (independent subagent, 2026-12-03)
+Unsupported 'experience' reason replaced with the Table 37 management categories; '12% single factor' wording; summary 3 reworded to the source's finding; hint softened. Social climate 14% and misc 38% confirmed in the text. All PARTLY/UNSUPPORTED items fixed in the flow; re-validated (0 errors, all excerpts found).

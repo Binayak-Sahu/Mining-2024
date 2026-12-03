@@ -42,3 +42,6 @@ None; the NIOSH regime (US) and the Rules (India) are shown as separate, labelle
 
 ## Further reading (tier 3, not cited)
 ILO classification of radiographs; DGMS circulars on occupational health.
+
+## Fact-check (independent subagent, 2026-12-03)
+Unsourced noise/heat reasons replaced with 'NIOSH names inhaled coal mine dust'; scene no longer says 'twice' (r. 111(4) unsourced) and r. 112(1) garbled text avoided; r. 109(2) scope fixed; Form IX identifier dropped from the flow; summary 3 reworded. All PARTLY/UNSUPPORTED items fixed in the flow; re-validated (0 errors, all excerpts found).

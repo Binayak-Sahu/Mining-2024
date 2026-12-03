@@ -6,7 +6,7 @@ export const MG_ACCIDENT_CAUSES: MgmtFlow = {
   summary: [
     "In a US Bureau of Mines study of 338 underground accidents, 88% had several causal factors.",
     "The injured worker's own error was involved in 93% of cases, but management was involved in 73%.",
-    "Investigations should look past the person at procedures, equipment and the task.",
+    "Management's role centred on procedures, training and equipment provision, so a worker's slip is rarely the whole story.",
   ],
   flow: [
     {
@@ -18,7 +18,7 @@ export const MG_ACCIDENT_CAUSES: MgmtFlow = {
         "Far more cases than that had several factors at work.",
         "It was well above half. Multiple causes were the norm, not the exception.",
         "88% of cases involved some combination of multiple primary factors, or primary and secondary factors.",
-        "Not quite every case. A few were rated as having one main cause.",
+        "Not quite every case. Just 12% involved only a single factor.",
       ],
       concept: "Most accidents have more than one cause",
       src: ["usbm-sanders-1988"],
@@ -55,7 +55,7 @@ export const MG_ACCIDENT_CAUSES: MgmtFlow = {
         "That is not the management figure. It is nearer how often the miscellaneous factors played a part.",
         "That is the share for the injured worker's own error, not for management.",
       ],
-      hint: "It was the second most important factor after the worker's own error.",
+      hint: "Its average share of causality was second only to the worker's own error.",
       concept: "Management was involved in most cases",
       src: ["usbm-sanders-1988"],
     },
@@ -99,7 +99,7 @@ export const MG_ACCIDENT_CAUSES: MgmtFlow = {
       why: [
         "Proper equipment for the job or task came up in 88 cases, more than any other management-related countermeasure.",
         "Enforcement of SOPs was the next most common, in 52 cases, fewer than equipment.",
-        "No causal factor rating was significantly correlated with age or injured employee experience, so experience was not what the raters stressed.",
+        "That was not one of the countermeasures raters proposed. Their management-related suggestions centred on proper equipment, enforcing SOPs and personal equipment.",
         "Job assignment and scheduling was a separate category of countermeasure from the management ones.",
       ],
       hint: "Lifting aids were the largest single group within it.",

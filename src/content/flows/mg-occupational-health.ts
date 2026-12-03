@@ -6,7 +6,7 @@ export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
   summary: [
     "Black lung is caused by inhaling coal mine dust (coal and respirable crystalline silica) and can be avoided through screening and dust control.",
     "The Rules require initial and periodical medical examinations, by trained examiners, with records kept to show each person's dust exposure.",
-    "A person who misses an examination without good cause must show cause before any further step.",
+    "A person who fails to appear without reasonable cause must show cause; management then decides between another chance and termination.",
   ],
   flow: [
     {
@@ -16,8 +16,8 @@ export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
       answer: 0,
       why: [
         "NIOSH says it is caused by inhaling coal mine dust, a mixture of particles and minerals that includes coal and respirable crystalline silica.",
-        "Noise harms hearing. It is not what causes black lung.",
-        "Heat causes heat stress, not black lung.",
+        "NIOSH names inhaled coal mine dust as the cause, not noise.",
+        "NIOSH names inhaled coal mine dust as the cause, not heat.",
         "Wet coal is not the cause. Black lung comes from the dust people breathe in.",
       ],
       concept: "Black lung comes from breathing coal mine dust",
@@ -30,7 +30,7 @@ export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Under the OSH (Central) Rules 2026 the employer of every mine arranges an initial medical examination for each person seeking employment, and periodical ones for those employed. Both follow Form IX. They may be held more often to confirm a suspected dust-related disease.",
+      text: "Under the OSH (Central) Rules 2026 every mine's employer arranges an initial medical examination for each person seeking employment, and periodical ones for those employed. Periodical or X-ray examinations may be more frequent if the examiner thinks it necessary to confirm a suspected dust-related disease.",
       src: ["osh-rules-2026"],
     },
     {
@@ -67,7 +67,7 @@ export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
     {
       kind: "situation",
       role: "Manager",
-      scene: "A worker has missed their periodical medical examination twice, saying shifts were too busy. The overman wants the matter dropped.",
+      scene: "A worker did not appear for a periodical medical examination and gave no reason. The overman wants the matter dropped.",
       claimBy: "The overman",
       claim: "They look fit enough, so we can simply skip the examination.",
       options: [
@@ -117,14 +117,14 @@ export const MG_OCCUPATIONAL_HEALTH: MgmtFlow = {
       options: [
         "A qualified medical practitioner employed or assigned by the employer, or a Government Medical Officer",
         "Any first-aid trained person the manager chooses",
-        "The mine's safety officer, using Form IX",
+        "The mine's safety officer",
         "Only a DGMS Inspector",
       ],
       answer: 0,
       why: [
         "The Rules name these examiners, who must also be trained in an occupational health course that includes the ILO chest radiograph classification.",
         "The Rules require a qualified medical practitioner, not a first-aid trained person.",
-        "The Rules name medical examiners, not the safety officer. Form IX is the standard they examine to.",
+        "The Rules name medical examiners, not the safety officer.",
         "The Rules do not limit the examination to Inspectors.",
       ],
       hint: "The Rules name a medical qualification.",

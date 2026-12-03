@@ -30,7 +30,7 @@ export const MG_RESCUE_APPARATUS: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Rescue equipment must be of a type or standard approved by the Chief Inspector-cum-Facilitator: breathing apparatus, smoke helmets and tube apparatus, reviving apparatus, safety lamps, gas detectors and self-rescuers. Breathing apparatus at a station and its rooms must be the same type and make.",
+      text: "Rescue equipment must be of a type or standard approved by the Chief Inspector-cum-Facilitator: breathing apparatus, smoke helmets and tube apparatus, reviving apparatus, safety lamps, gas detectors and self-rescuers. Self-contained breathing apparatus at a station and its rooms must be the same type and make.",
       src: ["osh-rules-2026"],
     },
     {
@@ -61,7 +61,7 @@ export const MG_RESCUE_APPARATUS: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "The manager must keep rescue trained persons readily available, and the employer must house them close to the station, room or mine entrance. The mine must also have an effective bell or other arrangement, approved by the Inspector-cum-Facilitator, to summon them at once.",
+      text: "At a larger below-ground mine the manager keeps rescue trained persons readily available at the surface, and the employer houses them near the station, room or entrance. The mine also needs an effective bell or other approved arrangement to summon them at once.",
       src: ["osh-rules-2026"],
     },
     {

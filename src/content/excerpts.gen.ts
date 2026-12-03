@@ -338,7 +338,7 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "rescue trained persons are readily available at surface at any time",
-        "location": "r. 139(1)"
+        "location": "r. 139(1) (applies at larger mines; threshold withheld)"
       },
       {
         "excerpt": "responsibility of the employer to provide suitable accommodation",

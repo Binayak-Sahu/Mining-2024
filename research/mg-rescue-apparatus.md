@@ -23,7 +23,7 @@ Accessed 2026-12-03. Tier 1 statute only. The old cards (closed-circuit apparatu
 | 11 | All breathing apparatus and every flow meter adjusted and tested | osh-rules-2026 | "All breathing apparatus and every flow meter shall be adjusted and tested" | r. 131(5) |
 | 12 | Oxygen purity tested | osh-rules-2026 | "the purity of oxygen for use in breathing apparatus shall be tested" | r. 131(5) |
 | 13 | No expired stock kept for use; expiry legibly marked | osh-rules-2026 | "use beyond the expiry date, which shall be legibly marked" | r. 131(8) |
-| 14 | Manager keeps rescue trained persons readily available | osh-rules-2026 | "rescue trained persons are readily available at surface at any time" | r. 139(1) |
+| 14 | Manager keeps rescue trained persons readily available | osh-rules-2026 | "rescue trained persons are readily available at surface at any time" | r. 139(1) (applies at larger mines; threshold withheld) |
 | 15 | Employer provides accommodation close to station / room / mine entrance | osh-rules-2026 | "responsibility of the employer to provide suitable accommodation" | r. 139(3) |
 | 16 | Bell or other approved arrangement for immediate summoning | osh-rules-2026 | "for immediate summoning of rescue trained persons" | r. 139(4) |
 | 17 | Selection: certified free from organic disease or weakness and fit | osh-rules-2026 | "to be free from any organic disease or weakness" | r. 140(iii) |
@@ -44,3 +44,6 @@ None. Rules 2026 replace the Mines Rescue Rules 1985 (historical only; not used)
 
 ## Further reading (tier 3, not cited)
 DGMS circulars on rescue; Mines Rescue Rules 1985 (historical).
+
+## Fact-check (independent subagent, 2026-12-03)
+r. 139(1) is conditional (larger mines): flow now says 'at a larger below-ground mine' without the threshold; 'self-contained' breathing apparatus qualifier restored. No statutory number beyond r. 125(1). All PARTLY/UNSUPPORTED items fixed in the flow; re-validated (0 errors, all excerpts found).

@@ -15,7 +15,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
       options: ["About 10%", "25% to 50%", "60% to 80%", "95% or more"],
       answer: 1,
       why: [
-        "That is lower than the NIOSH handbook's range for most methods, though a poorly run one can do little.",
+        "That is lower than the NIOSH handbook's range for most methods.",
         "NIOSH's handbook puts most underground dust control methods in this range, which is why mines use several at once.",
         "A few measures can reach this, but the handbook says most underground methods do not.",
         "The handbook says most underground methods fall well short of this.",
@@ -30,7 +30,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Ventilation cuts dust in two ways. Dilution adds air to thin a dust cloud around workers. Displacement uses the airflow to put the dust source downwind of the workers. Displacement is harder to set up, but the handbook calls it the most effective technique available.",
+      text: "Ventilation cuts dust in two ways. Dilution adds air to dilute the dust. Displacement uses the airflow to put the dust source downwind of the workers. Displacement is harder to set up, but the handbook calls it the most effective technique available.",
       src: ["niosh-ic9465"],
     },
     {
@@ -44,10 +44,10 @@ export const MG_DUST_CONTROL: MgmtFlow = {
       ],
       answer: 1,
       why: [
-        "Adding air to a cloud around the worker is dilution: it thins the dust rather than moving the source away from the worker.",
+        "Adding air to a cloud around the worker thins the dust. That is dilution, a different approach.",
         "The handbook gives this as an example: the source is enclosed and the dusty air is drawn off, keeping it away from workers.",
         "Water sprays are a separate control (wetting and airborne capture), not a ventilation method.",
-        "A respirator protects the wearer. It does not change how air moves the dust.",
+        "A respirator is personal protective equipment. It leaves the airflow unchanged.",
       ],
       hint: "Which option keeps the source away from the worker instead of thinning it?",
       concept: "Displacement keeps the dust source downwind",
@@ -80,7 +80,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
       why: [
         "In the handbook's example, swapping 17 nozzles for 46 smaller ones cut dust by 60% with total flow and pressure held constant, because wetting became more uniform.",
         "The example held total water flow constant. More flow was not the cause of the improvement.",
-        "The handbook's advice is the reverse: uniform wetting comes from more nozzles at lower flow rates, not fewer.",
+        "The handbook gives no support for fewer nozzles. Its example held total flow and pressure constant.",
         "The handbook says to aim sprays at the broken material. Airborne capture is limited to about 30%.",
       ],
       concept: "Many small nozzles wet the material evenly",
@@ -88,7 +88,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Wetting agents promise an easy fix. Against plain water they averaged about 25% better, from zero to over 40% across studies. No general method picks the right one for a given coal or rock, so a mine has to trial it.",
+      text: "Against plain water, wetting agents averaged about 25% more effective, from zero to over 40% across studies. No general method picks the right one for a given coal or rock, so a mine has to trial it.",
       src: ["niosh-ic9465"],
     },
     {
@@ -113,7 +113,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "A dust collector's efficiency is its filtration efficiency times its inlet's capture efficiency. Filtration is usually 90% to 95%. Inlet capture varies: 80% or better when drawing from an enclosed space, 50% or less at open faces such as longwall shearer faces.",
+      text: "A dust collector's efficiency is its filtration efficiency times its inlet's capture efficiency. Filtration is usually 90% to 95% in well-designed units. Inlet capture varies: 80% or better from an enclosed space, 50% or less at open faces such as longwall shearer faces.",
       src: ["niosh-ic9465"],
     },
     {
@@ -124,7 +124,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
       why: [
         "Overall efficiency is filtration times inlet capture: 0.95 × 0.50 = 0.475, so about 48%.",
         "The filter's rating alone is not the collector's efficiency. Dust the inlet never captures never reaches the filter.",
-        "Overall efficiency multiplies the two figures, so it cannot be an average of them.",
+        "An average of the two figures would overstate it. Think about the dust the inlet never captures.",
         "A collector cannot do better than its filter, and the inlet captures only half here.",
       ],
       hint: "Multiply the two efficiencies.",
@@ -133,7 +133,7 @@ export const MG_DUST_CONTROL: MgmtFlow = {
     },
     {
       kind: "explain",
-      text: "Collectors are high-maintenance. Screens and filters clog, sometimes more than once per shift, and filters are often not seated properly. Once dust is airborne it is always harder to control, so cutting what gets into the air in the first place comes first.",
+      text: "Collectors are high-maintenance. Screens and filters clog, sometimes more than once per shift, and filters are often not seated properly. Once dust is airborne it is always harder to control, which is why the handbook's last section covers cutting what gets into the air.",
       src: ["niosh-ic9465"],
     },
     {
@@ -148,9 +148,9 @@ export const MG_DUST_CONTROL: MgmtFlow = {
       answer: 0,
       why: [
         "That is the cause the handbook gives: a neglected collector lets silica-laden dust through.",
-        "The handbook does not name this. It names collector maintenance as the major reason.",
-        "The handbook does not tie silica exposure at bolting to crowding. It points to the collector.",
-        "The handbook does not blame running water sprays. It points to the collector.",
+        "Nothing in the handbook ties silica exposure at the bolter to roof softness.",
+        "Nothing in the handbook ties it to the number of people nearby.",
+        "Consider which equipment on the bolter is meant to remove dust.",
       ],
       hint: "Think about the machine's own dust equipment.",
       concept: "Collector maintenance decides silica exposure at the bolter",

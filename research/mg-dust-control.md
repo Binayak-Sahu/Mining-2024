@@ -49,3 +49,6 @@ None; single source.
 
 ## Further reading (tier 3, not cited)
 IC 9465 later chapters (continuous miner, longwall, stone mines, sampling, respirators).
+
+## Fact-check (independent subagent, 2026-12-03)
+9 of 10 fixes: answer-leaking whys on three checks rewritten neutral, unsupported 'poorly run' and absence claims removed, source qualifiers (well-designed filters, 'unless air quantity is unreasonably high') added, rhetoric cut. All PARTLY/UNSUPPORTED items fixed in the flow; re-validated (0 errors, all excerpts found).
