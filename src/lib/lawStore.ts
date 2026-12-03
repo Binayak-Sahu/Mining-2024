@@ -38,6 +38,10 @@ export interface LawState {
   completeStop: (stopId: string, xp: number) => void;
   recordMiss: (stopId: string, key: string, concept: string) => void;
   reviewResult: (key: string, correct: boolean) => void;
+  /** Numbers drill miss (17B3): the item (re)enters the drill bag at box 1, due tomorrow. */
+  recordDrillMiss: (stopId: string, key: string, concept: string) => void;
+  /** Legislation-paper attempt (17B3). */
+  recordExam: (e: LawExamAttempt) => void;
   setLastBook: (b: LawBookId) => void;
   resetAll: () => void;
 }
@@ -86,6 +90,19 @@ export const useLaw = create<LawState>()(
           },
         }));
       },
+
+      recordDrillMiss: (stopId, key, concept) => {
+        const day = todayKey();
+        const prev = get().drill[key];
+        set((s) => ({
+          drill: {
+            ...s.drill,
+            [key]: { key, lessonId: stopId, stageIndex: 0, concept, box: 0, due: addDays(day, 1), misses: (prev?.misses ?? 0) + 1, lastSeen: day },
+          },
+        }));
+      },
+
+      recordExam: (e) => set((s) => ({ exams: [...s.exams, e].slice(-30) })),
 
       reviewResult: (key, correct) => {
         const day = todayKey();

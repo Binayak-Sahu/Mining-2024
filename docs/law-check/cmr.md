@@ -246,3 +246,6 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `cmr-who-can-be-a-competent-person` | check 2 | C | A Gas Testing Certificate only | A Gas Testing Certificate, nothing more |
 | `cmr-place-of-accident` | check 2 | A | Never before the Inspector arrives | Never; nothing at the place may be moved before the Inspector arrives |
 | `cmr-emergency-response-plan` | check 1 | C | The Chief Inspector | The Chief Inspector of Mines |
+
+## Numbers drill (17B3)
+226 of 400 numbers-strip entries are drilled. Left out: entries on cards in the numbers-check list above or with an unresolved cite, entries with no digit or a label under 3 characters, and entries with fewer than 3 same-shape values in other stops to offer as wrong options. Answer slots A/B/C/D: 56/57/56/57.
