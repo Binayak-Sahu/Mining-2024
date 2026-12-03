@@ -2,7 +2,7 @@
 
 import { motion } from "framer-motion";
 import type { ReactNode } from "react";
-import { Briefcase, HardHat, Users, Bomb, Wind, Compass, ShieldCheck, ClipboardCheck, GraduationCap, type LucideIcon } from "lucide-react";
+import { Briefcase, HardHat, Users, Bomb, Wind, Compass, ShieldCheck, ClipboardCheck, GraduationCap, Wrench, type LucideIcon } from "lucide-react";
 import type { SituationRole } from "@/lib/types";
 import { nb } from "./ui";
 import { feedbackSheet, tactilePress } from "@/lib/motion";
@@ -17,6 +17,7 @@ export const ROLE_META: Record<SituationRole, { Icon: LucideIcon }> = {
   Surveyor: { Icon: Compass },
   "Safety Officer": { Icon: ShieldCheck },
   "DGMS Inspector": { Icon: ClipboardCheck },
+  Engineer: { Icon: Wrench },
   "Exam candidate": { Icon: GraduationCap },
 };
 

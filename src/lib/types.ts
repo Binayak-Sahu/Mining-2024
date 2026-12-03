@@ -166,7 +166,7 @@ export type FlowScreen =
    */
   | { kind: "situation"; role: SituationRole; scene: string; claim?: string; claimBy?: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta };
 
-export type SituationRole = "Manager" | "Overman" | "Sirdar" | "Shotfirer" | "Ventilation Officer" | "Surveyor" | "Safety Officer" | "DGMS Inspector" | "Exam candidate";
+export type SituationRole = "Manager" | "Overman" | "Sirdar" | "Shotfirer" | "Ventilation Officer" | "Surveyor" | "Safety Officer" | "DGMS Inspector" | "Engineer" | "Exam candidate";
 
 export type FlowKind = FlowScreen["kind"];
 

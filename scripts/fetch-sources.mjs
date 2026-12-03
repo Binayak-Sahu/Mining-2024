@@ -78,6 +78,7 @@ for (const [id, urls] of Object.entries(HTML)) {
 const VTT_BASE = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/noc25_mm69/Lec-";
 const VTT = {
   "nptel-ugmetal": [10, 39, 41, 42, 49, 52, 57, 58, 56],
+  "nptel-backfill": [44, 45],
 };
 for (const [id, lecs] of Object.entries(VTT)) {
   const txt = join(out, `${id}.txt`);

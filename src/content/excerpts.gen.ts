@@ -1240,6 +1240,176 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u6-l7": {
+    "nptel-backfill": [
+      {
+        "excerpt": "gives a support to the surrounding rocks so it does not collapse",
+        "location": "Lecture 45, purpose of backfill"
+      },
+      {
+        "excerpt": "It reduces wasteful dilution; it enables a safe working area.",
+        "location": "Lecture 45, purpose of backfill"
+      },
+      {
+        "excerpt": "mitigates the risk of surface subsidence",
+        "location": "Lecture 45, purpose of backfill"
+      },
+      {
+        "excerpt": "reducing the environmental footprint of the mine",
+        "location": "Lecture 45, purpose of backfill"
+      },
+      {
+        "excerpt": "The sources of fill, backfill are rock, gravel, river sand and mill tailings.",
+        "location": "Lecture 44, backfill materials"
+      },
+      {
+        "excerpt": "They will put barricades, timber barricades, bamboo mats",
+        "location": "Lecture 44, backfill materials"
+      },
+      {
+        "excerpt": "has become the most popular mode of stowing or filling in the mines",
+        "location": "Lecture 44, backfill materials"
+      },
+      {
+        "excerpt": "an intimate mixture of tailing, cement and water",
+        "location": "Lecture 45, types of backfill"
+      },
+      {
+        "excerpt": "percolation rate of the water through the tailing and settling rate",
+        "location": "Lecture 45, essential properties"
+      },
+      {
+        "excerpt": "on a slurry you cannot work at all",
+        "location": "Lecture 45, percolation rate"
+      },
+      {
+        "excerpt": "if there is a leakage what will happen there could be a big accident",
+        "location": "Lecture 45, percolation rate"
+      },
+      {
+        "excerpt": "it is being stopped by fine particles",
+        "location": "Lecture 45, coarse vs fine grains"
+      },
+      {
+        "excerpt": "this platy materials are dangerous",
+        "location": "Lecture 45, particle shape"
+      },
+      {
+        "excerpt": "Slimes will come out as overflow",
+        "location": "Lecture 45, hydrocyclone desliming"
+      },
+      {
+        "excerpt": "the quantity and quality may vary inversely with each other",
+        "location": "Lecture 45, fill processing"
+      },
+      {
+        "excerpt": "Excess water means lot of water problems in the mines, pumping load will increase",
+        "location": "Lecture 45, transport"
+      },
+      {
+        "excerpt": "the percolation rate is around 15 centimetre per hour",
+        "location": "Lecture 45, underflow characteristics"
+      },
+      {
+        "excerpt": "brick walls and also some wooden planks with some cloths hessian cloths",
+        "location": "Lecture 45, stope preparation"
+      },
+      {
+        "excerpt": "these perforated GI pipes are also wrapped",
+        "location": "Lecture 45, stope drainage"
+      }
+    ],
+    "usbm-ic9359": [
+      {
+        "excerpt": "to arrest the development of progressive pillar failure",
+        "location": "Background, p. 2"
+      },
+      {
+        "excerpt": "in an effort to prevent the destruction of a church",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "washing backfill material into a mine void using large quantities of water",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "may cause sloughing and weakening of the pillars, floor, and roof",
+        "location": "Hydraulic flushing, p. 5"
+      },
+      {
+        "excerpt": "the solid particles drop out to form a donut-shaped mound",
+        "location": "Hydraulic flushing, p. 4"
+      },
+      {
+        "excerpt": "the backfill material did not completely fill the void",
+        "location": "Hydraulic flushing, p. 7"
+      },
+      {
+        "excerpt": "allows the water in the slurry to pass but retains the solids",
+        "location": "Bulkheads, p. 13"
+      },
+      {
+        "excerpt": "refuse in the gob areas behind advancing longwall faces",
+        "location": "Background, p. 3"
+      },
+      {
+        "excerpt": "elimination of waterrelated control problems",
+        "location": "Pneumatic stowing, p. 7"
+      },
+      {
+        "excerpt": "this method can only be used in dry mines",
+        "location": "Pneumatic stowing, p. 7"
+      }
+    ],
+    "usbm-ic9433": [
+      {
+        "excerpt": "gob consists of unconsolidated rubble with poor",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "the greater the resistance to any lateral displacement",
+        "location": "Issues affecting backfill selection, PCFA"
+      },
+      {
+        "excerpt": "the total amount of water required is much less than for flow",
+        "location": "Paste fill systems"
+      },
+      {
+        "excerpt": "Where water is in short supply, paste or pneumatic",
+        "location": "Resource availability, p. 4"
+      },
+      {
+        "excerpt": "making it a self-hardening (cementitious) and pozzolanic material",
+        "location": "Resource availability, PCFA"
+      },
+      {
+        "excerpt": "requires the addition of either cement or lime",
+        "location": "Resource availability, PCFA"
+      },
+      {
+        "excerpt": "seal the gob to prevent spontaneous combustion",
+        "location": "Introduction, p. 3"
+      },
+      {
+        "excerpt": "8% in shallow mines and 12% in deep mines",
+        "location": "Introduction (international practice)"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "quantity of sand or other material stowed in every district",
+        "location": "Reg. 112(9), Gazette p. 221"
+      },
+      {
+        "excerpt": "packed or made as tight against the roof as practicable over its whole area",
+        "location": "Reg. 124(12), Gazette p. 225"
+      },
+      {
+        "excerpt": "water, sand stowing or filling of material other than sand stowing",
+        "location": "Reg. 2(1)(zv), Gazette p. 163"
+      }
+    ]
+  },
   "u7-l1": {
     "niosh-ic9486-ch1": [
       {
