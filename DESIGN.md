@@ -413,6 +413,13 @@ Codex → **Law** tab (lucide `Landmark`), `teal` family; read-only, built from 
 - **Search** (the Codex search box, ≥ 2 characters): across all three books, grouped per book (eyebrow "CMR 2017 · 12"); "reg 111" / "s. 25" / "rule 107" / a bare number offers a "Go to …" row; glossary hits as plain rows; text hits as 56 px tiles with the section in family ink and a snippet, the match marked with `.law-mark` (family tint, ink, bold). At most 40 hits per book, then "n more".
 - **Deep links:** the law board's "Read the law" sheet shows a 44 px "Library" link per section. The in-flow cite sheet and the stop summary do not (leaving there would drop the unfinished stop).
 
+### 5.8d Law practice (Phase 17B3, 2026-12-03)
+`teal` family; built from §4/§5 parts with no new colours or components.
+- **Law Path "Practice" section:** eyebrow "PRACTICE" under the book cards, then 56 px `tile-3d` rows: lucide `Hash` + "Numbers drill · <book>" per sourced book, and lucide `GraduationCap` + "Legislation paper · 25 questions, 30 min". Chevron at the end.
+- **Numbers drill** (`/law/<book>/drill/`): the Warmup layout. Start card: `unit-tile` with `Hash`, eyebrow "<BOOK> · PRACTICE", `display` title; two stat tiles (Numbers, Due to review); "Draw from" as two 52 px `tile-3d` radio rows (stops I've finished / the whole book; the first is disabled until a stop is done); `tone-tech` Start. Questions are law check screens in ConceptFlow single-screen mode: the card heading as the role line, "<label>: which number?" as the question, 4 options, the cite chip; the card's numbers strip is never shown (it holds the answer). End card as Warmup's.
+- **Legislation paper** (`/exam/law/`): the §5.13 exam layout (timer, progress, question tiles, flag, previous/next). Start card: `unit-tile` with `Scale`, eyebrow "EXAM HALL · PAPER A · LEGISLATION", chips (25 questions · 30 minutes · Pass at 50 %). Questions show book short name and the stop's cite in the eyebrow and the role line above the prompt. Results: score in `success`/`danger` tint against 50 %, one tint tile per book, each question with the book's explanation on `surface-2` and an "Open the stop" link. The exam hall gets one `card press-card` link to it between the hero and the notes.
+- **Tools:** a calculator with a statutory line may carry a 52 px `tile-3d` link (lucide `Landmark`) to its regulation in the Law Library under Live output.
+
 ### 5.9 Sheets, popovers, feedback (kept from v2)
 - **Sheets and popovers:**
   - face `--surface-2`, 2 px `--edge` border;
