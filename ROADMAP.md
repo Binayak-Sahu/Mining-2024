@@ -83,6 +83,17 @@ No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Met
 | G26 | — | Outlets: at least two to surface, every working seam or section connected to both, not in the same building, under the manager's sole control; ≥ 13.5 m apart and joined by a walkable passage ≥ 1.8 m high and 1.5 m wide; mechanical winding where a shaft is deeper than 30 m; if the connection is obstructed, only persons needed to restore it stay belowground (Reg. 71). Saving clause: fourteen days' prior written notice with an offset plan to drive or enlarge a gallery for haulage, ventilation or drainage (Reg. 114). No working or pillar extraction within 45 m of a railway, public road or building without the Chief Inspector's written permission (Reg. 119). | CMR 2017 Regs 71, 114, 119, Gazette pp. 198–199, 221–223 | u6-l1 stage 7 (taught as "a set distance", "written notice") |
 | G27 | — | The manager frames and enforces a code of transport rules (size and capacity of machinery, local conditions), submitted to the Regional Inspector, who may order changes; copies to all operators, drivers and officials, posted in languages the workers understand; no part of the mine worked in contravention. Before introducing any machinery or new operation, a code of practice (safe operating procedure, examination and testing schedule, records) is framed, enforced and submitted to the Regional Inspector. | CMR 2017 Regs 109, 110, Gazette p. 219 | u6-l1 stage 8 explain + Manager situation |
 
+**Phase 16 run 6 (2026-12-03): proposed NEW entries for `src/content/statutes.ts`** (none exist today). All text is in `sources/CMR 2017.txt`. The flows teach these rules without the values or regulation numbers below. Note for the owner: CMR 2017 is not on the superseded list in CLAUDE.md; please confirm these duties are unchanged under the OSH (Central) Rules 2026 before approving.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G28 | — | Where voids are stowed, a monthly statement of coal raised and sand or other material stowed in every district goes to the Regional Inspector on or before the 10th of each month. | CMR 2017 Reg. 112(9), Gazette p. 221 | u6-l7 drawer + Sirdar situation |
+| G29 | — | Stowed material or a pack used for support is packed as tight against the roof as practicable over its whole area. | CMR 2017 Reg. 124(12), Gazette p. 225 | u6-l7 explain + Sirdar situation |
+| G30 | — | Mechanised opencast: method of working, ultimate pit slope, dump slope and slope monitoring designed by a scientific study kept at the mine; owner, agent and manager comply; in coal and rock, bench height not more than the digging height or reach of the machine; bench width by the widest machine, dumper width and bench height, whichever is more; the Chief Inspector may require or permit otherwise by written order. | CMR 2017 Reg. 106(2)–(6), Gazette p. 218 | u5-l1 explain, Sirdar situation, hotspot, drawer |
+| G31 | — | In opencast workings the sirdar attends to overhangs, undercuts and loose stones near the edges. | CMR 2017 Reg. 129(7), Gazette p. 227 | u5-l1 Sirdar situation |
+| G32 | — | Dragline, shovel and excavator operators (not trucks, tippers or dumpers): inspect and test the machine at the start of the shift and record it; do not move or operate it when persons are in endangering proximity; do not swing the bucket over passing haulage units or over the cab of units being loaded. | CMR 2017 Reg. 62(a), (g), (h), Gazette p. 192 | u5-l2 Overman situation, swipe card |
+| G33 | — | Truck, tipper and dumper operators: do not drive too fast; when approaching stripping or loading equipment, sound the audible warning signal and do not pass until a signal is returned; do not reverse without a clear view behind and a warning signal; the driver ensures the vehicle is not overloaded. | CMR 2017 Reg. 63(1)(d), (e), (h), 63(2), Gazette p. 192 | u5-l3 check + Manager situation, numeric stage |
+
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
   - The Sim Lab symptom is fixed without touching the SW: the picker no longer navigates.
@@ -205,7 +216,7 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): in progress (17/75 queue items done; U7 complete; U6 8/9)
+### 16 — Deep theory (52 remaining theory stages): in progress (21/75 queue items done; U7 and U6 complete; U5 3/8)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
@@ -235,12 +246,12 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] g-mine-working-statutory → **u6-l1 stage 7** The rulebook for underground working (run 5). No sim. Values from G26 pending.
 - [x] g-special-mining → **u6-l6** Placer, Marine & Solution Mining (run 5). No sim. Hydraulicking/ground sluicing and underground coal gasification dropped: hosts blocked (dggs.alaska.gov `webpubs/usbm/ic/text/ic6786.PDF`, `ic6788.pdf`; osti.gov `servlets/purl/1368032`; osmre.gov LLNL UCG fact sheet). Would benefit from a sim: in situ leach well field with monitor and trend wells.
 - [x] g-coal-seam-development → **u6-l1 stage 8** From face to pit bottom (run 5). No sim. Mine capacity choice and pit-top/pit-bottom layouts not covered (no fetched source).
-- [ ] g-stowing-filling (#23, new lesson in u6)
+- [x] g-stowing-filling → **u6-l7** Stowing & Backfill (run 6, 2026-12-03). No new sim; reuses `u6-stope` for the Codex thumbnail only. Taught without numbers: G28–G29 pending. Would benefit from a sim: a stope filled in lifts with barricades, decant and drainage.
 
 **U5**
-- [ ] u5-l1 Pit Geometry & Stripping Ratio
-- [ ] u5-l2 Dragline Cut-and-Cast & Excavator Envelopes
-- [ ] u5-l3 Truck–Shovel Match Factor
+- [x] u5-l1 Pit Geometry & Stripping Ratio (run 6, 2026-12-03)
+- [x] u5-l2 Dragline Cut-and-Cast & Excavator Envelopes (run 6, 2026-12-03)
+- [x] u5-l3 Truck–Shovel Match Factor (run 6, 2026-12-03). Owner decision open: the `u5-match` sim rounds bucket passes up (`Math.ceil`), which can overload a truck; the source truncates. Sim code is frozen in Phase 16.
 - [ ] u5-l4 Haul Road Physics & Design
 - [ ] u5-l5 Waste Dump Stability & Reclamation
 - [ ] g-continuous-opencast (#6, new lesson in u5)

@@ -428,6 +428,17 @@ Run `npm run audit:svg` after any diagram change.
 - **Tools:** the Pillar FoS calculator links to reg 111 in the Law Library. The "Reg 30" assistant-manager calculator stays out (G.S.R. 640(E) still not in `sources/`); the reg 121(2) barrier line waits for L1 in 17C (wording verified this run, see ROADMAP statute gate).
 - **Validator:** every drill item (value and label equal to the card strip, 4 distinct same-shape options from this book's strips and other stops, card not on the numbers-check list, screen cited with no numbers strip), slot share ≤ 40 % per book, and 20 seeded Legislation papers (25 questions, no repeated stop, wording and answer unchanged). `docs/law-check/<book>.md` gains a "Numbers drill" line.
 - **Unchanged:** `strata-progress-v1`, `strata-prefs`, `strata-law-v1` shape and version (the `drill` and `exams` fields were already there from 17B1a), sync schema 2, law backup file, `public/sw.js`, `build-sw.mjs`, basePath, sims, units, `statutes.ts`, generated law JSON, existing exam modes. No new dependencies.
+## Phase 16 run 6 — u6-l7 Stowing & Backfill; U5 theory stages u5-l1…u5-l3 (2026-12-03)
+- **New lesson appended to U6:** `u6-l7` Stowing & Backfill (`src/content/flows/u6-l7.ts`, Codex `u6-stowing`, thumbnail `u6-stope`). One sim-less theory stage. Sources: USBM IC 9359 and IC 9433 (public domain, committed caches), NPTEL lectures 44–45 (`nptel-backfill`, private cache), CMR 2017 Regs 112, 124, 2(1)(zv). Roles: Sirdar, Engineer.
+- **Sourced flows (stage 0; stage order/count unchanged):**
+  - **u5-l1 Pit Geometry & Stripping Ratio** (`u5-l1.ts`). NPTEL *Surface Mining Technology* (123105007) lectures 3–5; CMR 2017 Regs 106, 129. Role: Sirdar.
+  - **u5-l2 Dragline Cut-and-Cast & Excavator Envelopes** (`u5-l2.ts`). NPTEL lectures 24–26, 31, 36–38, 42; CMR 2017 Reg. 62. Role: Overman.
+  - **u5-l3 Truck–Shovel Match Factor** (`u5-l3.ts`). NPTEL lectures 26, 29, 30; CMR 2017 Reg. 63; DGMS Circular No. 22 of 2024. Role: Manager. The match factor is derived arithmetic (the match-factor papers were blocked).
+- **Legacy text (rule 4.A):** lines, hotspot bodies (x/y frozen), drawers, codex, swipe, crisis and numeric copy reconciled in all three U5 lessons; each research file has a "Legacy text reconciled" section. u5-l3's numeric stage now rounds bucket passes down (4, not 5), as the source does; the `u5-match` sim still rounds up (sim code frozen; owner decision in ROADMAP).
+- **Types/UI:** `SituationRole` gains `"Engineer"` (Wrench icon in `Situation.tsx`).
+- **Sources and tooling:** refs `nptel-backfill`, `usbm-ic9359`, `usbm-ic9433`, `nptel-smt`. `fetch-sources.mjs` builds `nptel-backfill.txt` and `nptel-smt.txt` (private) from NPTEL WebVTT transcripts.
+- Statute gate G28–G33 proposed (ROADMAP). Queue 21/75; U6 complete.
+
 ## Phase 16 run 5 — U6 gap items (2026-12-03)
 - New lessons appended to U6: `u6-l5` Thick & Multi-seam Working (`src/content/flows/u6-l5.ts`, Codex `u6-thickmulti`), `u6-l6` Placer, Marine & Solution Mining (`u6-l6.ts`, Codex `u6-specialmining`). Each is one sim-less theory stage.
 - u6-l1 appended stages 7 (`u6-l1-s7.ts`, Codex `u6-workingrules`) and 8 (`u6-l1-s8.ts`, Codex `u6-facehaulage`); stages 0–6 untouched.
