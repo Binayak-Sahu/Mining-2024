@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowLeft, Check, Pickaxe, Scale, ScrollText, type LucideIcon } from "lucide-react";
+import { ArrowLeft, Check, ChevronRight, GraduationCap, Hash, Pickaxe, Scale, ScrollText, type LucideIcon } from "lucide-react";
 import { LAW_BOOK_META, LAW_BOOK_ORDER } from "@/content/law";
 import type { LawBookId } from "@/lib/law";
 import { lawFamily } from "@/lib/lawMap";
@@ -107,6 +107,31 @@ export function LawPath() {
               <BookCard id={id} done={done} />
             </div>
           ))}
+          <section className="mt-10" aria-labelledby="law-practice">
+            <h2 id="law-practice" className="t-eyebrow">
+              Practice
+            </h2>
+            <ul className="mt-3 space-y-3">
+              {books
+                .filter((id) => id !== "mgmt")
+                .map((id) => (
+                  <li key={id}>
+                    <Link href={`/law/${id}/drill/`} className="tile-3d w-full flex items-center gap-3 px-4 min-h-[56px] text-left" data-testid={`law-drill-${id}`}>
+                      <Hash size={20} className="text-action-tint-text shrink-0" aria-hidden />
+                      <span className="flex-1 t-label text-fg">Numbers drill · {LAW_BOOK_META[id].short}</span>
+                      <ChevronRight size={18} className="text-fg-2 shrink-0" aria-hidden />
+                    </Link>
+                  </li>
+                ))}
+              <li>
+                <Link href="/exam/law/" className="tile-3d w-full flex items-center gap-3 px-4 min-h-[56px] text-left" data-testid="law-exam-link">
+                  <GraduationCap size={20} className="text-action-tint-text shrink-0" aria-hidden />
+                  <span className="flex-1 t-label text-fg">Legislation paper · 25 questions, 30 min</span>
+                  <ChevronRight size={18} className="text-fg-2 shrink-0" aria-hidden />
+                </Link>
+              </li>
+            </ul>
+          </section>
         </div>
       </div>
     </div>

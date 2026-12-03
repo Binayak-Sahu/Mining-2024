@@ -2,7 +2,7 @@
 
 import { useEffect, useMemo, useState } from "react";
 import Link from "next/link";
-import { GraduationCap, Timer, Flag, ChevronLeft, ChevronRight, CheckCircle2, XCircle, BarChart3 } from "lucide-react";
+import { GraduationCap, Timer, Flag, ChevronLeft, ChevronRight, CheckCircle2, XCircle, BarChart3, Scale } from "lucide-react";
 import { UNITS } from "@/content";
 import { useStrata, type ExamAttempt } from "@/lib/store";
 import { useHydrated } from "@/lib/useHydrated";
@@ -119,6 +119,18 @@ export function Exam() {
             Start mock exam
           </button>
         </div>
+        {/* Phase 17B3: a separate Legislation paper from the law books; this simulator's paper is unchanged. */}
+        <Link href="/exam/law/" className="card press-card flex items-center gap-4 p-5" data-family="teal" data-testid="exam-law-link">
+          <span className="unit-tile w-12 h-12 shrink-0" aria-hidden>
+            <Scale size={22} />
+          </span>
+          <span className="min-w-0 flex-1">
+            <span className="t-eyebrow block">Paper A · Legislation</span>
+            <span className="t-card-title text-fg block mt-0.5">Legislation paper</span>
+            <span className="t-label text-fg-2 block mt-0.5" style={{ fontWeight: 400 }}>25 questions from the OSH Code, CMR 2017 and the OSH Rules 2026</span>
+          </span>
+          <ChevronRight size={20} className="text-fg-2 shrink-0" aria-hidden />
+        </Link>
         <ul className="t-secondary list-disc pl-5 space-y-2">
           <li>Questions are drawn from every unit&apos;s predictions, shift crises, statutory drills and numericals, plus the audited statute register.</li>
           <li>

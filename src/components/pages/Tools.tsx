@@ -1,7 +1,9 @@
 "use client";
 
 import { useMemo, useState } from "react";
-import { Calculator, Wind, Columns3, Bomb, Activity, Mountain, Compass, Droplets, RotateCcw, type LucideIcon } from "lucide-react";
+import Link from "next/link";
+import { Calculator, Wind, Columns3, Bomb, Activity, Mountain, Compass, Droplets, RotateCcw, Landmark, type LucideIcon } from "lucide-react";
+import { libraryHref } from "@/lib/lawMap";
 import { motion } from "framer-motion";
 
 import { stageSlide, fadeQuick } from "@/lib/motion";
@@ -48,6 +50,8 @@ interface Tool {
   formula: string;
   fields: Field[];
   run: (v: Inputs) => Out[];
+  /** The regulation behind the tool's statutory line, opened in the Law Library (Phase 17B3). */
+  law?: { book: "osh" | "cmr" | "rules"; sec: string; label: string };
 }
 
 const PPV_LIMITS = [
@@ -85,6 +89,7 @@ export const TOOLS: Tool[] = [
   {
     id: "pillar",
     name: "Pillar FoS (tributary area)",
+    law: { book: "cmr", sec: "111", label: "Read reg 111 (CMR 2017) in the Law Library" },
     formula: "σp = 0.025·H·(w+B)²/w² · Salamon–Munro S = 7.176 h^−0.66 w^0.46 · CMRI S = 0.27σc h^−0.36 + (H/250+1)(w/h−1)",
     fields: [
       { key: "H", label: "Depth H", unit: "m", default: 300 },
@@ -332,6 +337,12 @@ export function Tools() {
               </div>
             ))}
           </div>
+          {tool.law && (
+            <Link href={libraryHref(tool.law.book, tool.law.sec)} className="tile-3d mt-4 w-full flex items-center gap-3 px-4 min-h-[52px] text-left" data-testid="tool-law-link">
+              <Landmark size={20} className="text-action-tint-text shrink-0" aria-hidden />
+              <span className="flex-1 t-label text-fg">{tool.law.label}</span>
+            </Link>
+          )}
         </div>
       </motion.div>
     </div>

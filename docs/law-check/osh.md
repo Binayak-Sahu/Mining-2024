@@ -336,3 +336,6 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `osh-mine-bye-laws` | check 1 | A | The District Magistrate | The District Magistrate of the district where the mine is |
 | `osh-second-schedule` | check 2 | B | s.136 | s.133(2)(f) |
 | `osh-third-schedule` | situation | A | No; hearing loss isn’t an occupational disease. | No. Hearing loss isn’t listed as a notifiable occupational disease, so no notice is due under s.12 or under rule 8. |
+
+## Numbers drill (17B3)
+46 of 126 numbers-strip entries are drilled. Left out: entries on cards in the numbers-check list above or with an unresolved cite, entries with no digit or a label under 3 characters, and entries with fewer than 3 same-shape values in other stops to offer as wrong options. Answer slots A/B/C/D: 11/11/12/12.

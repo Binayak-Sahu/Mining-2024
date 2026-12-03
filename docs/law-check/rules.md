@@ -190,3 +190,6 @@ Owner decision Q3 (2026-11-29): wrong options only, so the correct option is not
 | `rules-accident-inquiry` | check 2 | C | Only with the employer’s consent | Only with the employer’s consent, given to it in writing well beforehand |
 | `rules-compounding-offences` | check 2 | A | FORM-XXV | FORM-XXVII |
 | `rules-compounding-offences` | check 3 | C | Only after conviction | Only after conviction, to reduce the sentence imposed |
+
+## Numbers drill (17B3)
+60 of 120 numbers-strip entries are drilled. Left out: entries on cards in the numbers-check list above or with an unresolved cite, entries with no digit or a label under 3 characters, and entries with fewer than 3 same-shape values in other stops to offer as wrong options. Answer slots A/B/C/D: 15/15/15/15.

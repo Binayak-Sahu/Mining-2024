@@ -13,6 +13,9 @@ import path from "node:path";
 import { execFileSync } from "node:child_process";
 import { citeKeys, lawArrange, lawItems, type LawBook, type LawText } from "../../src/lib/law";
 import { lawFlow } from "../../src/lib/lawFlow";
+import { cardNumbers, lawNumbers } from "../../src/lib/lawNumbers";
+import { drillItems, drillScreen, drillShape } from "../../src/lib/lawDrill";
+import { makeLawPaper } from "../../src/lib/lawExam";
 
 const ROOT = path.resolve(__dirname, "../..");
 const LAW = path.join(ROOT, "src/content/law");
@@ -23,66 +26,6 @@ const SOURCE_TXT: Record<string, string> = {
   rules: "Occupational_Safety_Rules, 2026.txt",
 };
 const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
-
-/* ---------- numbers ---------- */
-const UNITS: Record<string, number> = { zero: 0, one: 1, two: 2, three: 3, four: 4, five: 5, six: 6, seven: 7, eight: 8, nine: 9, ten: 10, eleven: 11, twelve: 12, thirteen: 13, fourteen: 14, fifteen: 15, sixteen: 16, seventeen: 17, eighteen: 18, nineteen: 19 };
-const TENS: Record<string, number> = { twenty: 20, thirty: 30, forty: 40, fifty: 50, sixty: 60, seventy: 70, eighty: 80, ninety: 90 };
-const ORD: Record<string, number> = { first: 1, second: 2, third: 3, fourth: 4, fifth: 5, sixth: 6, seventh: 7, eighth: 8, ninth: 9, tenth: 10, eleventh: 11, twelfth: 12, fifteenth: 15, twentieth: 20, thirtieth: 30 };
-
-/** Every number a legal text states, in digits or words (Indian grouping and lakh/crore normalised). */
-function lawNumbers(text: string): Set<string> {
-  const out = new Set<string>();
-  const t = text.toLowerCase().replace(/(\d),(?=\d)/g, "$1");
-  for (const m of t.matchAll(/\d+(?:\.\d+)?/g)) add(out, Number(m[0]));
-  for (const m of t.matchAll(/(\d+(?:\.\d+)?)\s*(lakh|lakhs|crore|crores)/g)) add(out, Number(m[1]) * (m[2].startsWith("lakh") ? 1e5 : 1e7));
-  // word numbers: "forty-eight", "one hundred and fifty", "two thousand", "one-half", "one-third"
-  const vocab = [...Object.keys(UNITS), ...Object.keys(TENS), "hundred", "thousand", "lakhs", "lakh", "crores", "crore"].sort((x, y) => y.length - x.length).join("|");
-  const re = new RegExp(`\\b((?:(?:${vocab})\\b(?:[\\s-]+(?:and[\\s-]+)?)?)+)`, "g");
-  for (const m of t.matchAll(re)) {
-    let total = 0;
-    let cur = 0;
-    let any = false;
-    for (const w of m[1].split(/[\s-]+/).filter(Boolean)) {
-      if (w in UNITS) {
-        cur += UNITS[w];
-        any = true;
-      } else if (w in TENS) {
-        cur += TENS[w];
-        any = true;
-      } else if (w === "hundred") cur = (cur || 1) * 100;
-      else if (w === "thousand" || w.startsWith("lakh") || w.startsWith("crore")) {
-        total += (cur || 1) * (w === "thousand" ? 1000 : w.startsWith("lakh") ? 1e5 : 1e7);
-        cur = 0;
-      }
-    }
-    if (any || total) add(out, total + cur);
-  }
-  for (const [w, v] of Object.entries(ORD)) if (new RegExp(`\\b${w}\\b`).test(t)) add(out, v);
-  if (/\bhalf\b|one-half/.test(t)) add(out, 0.5);
-  if (/one-third/.test(t)) add(out, 1 / 3);
-  if (/\bdouble\b|\btwice\b/.test(t)) add(out, 2);
-  return out;
-}
-function add(s: Set<string>, n: number) {
-  if (Number.isFinite(n)) s.add(String(+n.toFixed(4)));
-}
-/** Numbers a card states in digits, skipping references to other sections/regs/rules/forms. */
-function cardNumbers(text: string): string[] {
-  const t = text.replace(/(\d),(?=\d{2,3}\b)/g, "$1");
-  const out: string[] = [];
-  const ref = /(?:\bs\.\s?|\bss\.\s?|\bsections?\s|\bregs?\.?\s|\bregulations?\s|\brules?\s|\bforms?[\s-]|\bchapter\s|\bsch(?:edule)?\.?\s|\bpara\.?\s|\bG\.S\.R\.\s?|\bAct\s(?:of\s)?|\bNo\.\s?)$/i;
-  for (const m of t.matchAll(/\d+(?:\.\d+)?/g)) {
-    const before = t.slice(Math.max(0, m.index! - 14), m.index);
-    if (ref.test(before)) continue;
-    if (/^\d{4}$/.test(m[0]) && Number(m[0]) >= 1850 && Number(m[0]) <= 2030) continue; // years of Acts
-    const after = t.slice(m.index! + m[0].length, m.index! + m[0].length + 8);
-    let v = Number(m[0]);
-    if (/^\s*(lakh)/i.test(after)) v *= 1e5;
-    if (/^\s*(crore)/i.test(after)) v *= 1e7;
-    out.push(String(+v.toFixed(4)));
-  }
-  return [...new Set(out)];
-}
 
 /* ---------- verbatim ---------- */
 const squash = (t: string) =>
@@ -119,6 +62,7 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
     rewrites: { bookId: string; stopId: string; slot: string; i: number; from: string; to: string }[];
   };
   const lines: string[] = [];
+  const liveBooks: LawBook[] = [];
   const verbatim: Record<string, Record<string, Record<number, "start" | "none">>> = {};
   fs.mkdirSync(DOCS, { recursive: true });
 
@@ -324,12 +268,74 @@ export function runLawChecks(fail: (m: string) => void): { checks: number; summa
       if (norm(shown.join(" ")) !== norm(st.cards.map((c) => c.p).join(" "))) fail(`${w}: shown card text differs from the cards`);
     }
 
+    // 17B3: numbers drill. Every option is a strip value of this book, as written; the answer is the item's own value;
+    // no option comes from the item's stop; the card passed the numbers check; slots balanced (≤ 40 %).
+    let drillMd = "";
+    if (book.sourced && text) {
+      liveBooks.push(book);
+      const drill = drillItems(book, text);
+      const strip = new Map<string, string[]>();
+      for (const st of book.stops) st.cards.forEach((c) => (c.n ?? []).forEach(([v]) => strip.set(v, [...(strip.get(v) ?? []), st.id])));
+      const dSlots = [0, 0, 0, 0];
+      const missCards = new Set(numMiss.map((r) => r.split(" | ").slice(0, 2).join(" | ")));
+      for (const d of drill) {
+        checks++;
+        const w = `${at} drill ${d.key}`;
+        const st = book.stops.find((x) => x.id === d.stopId);
+        const card = st?.cards[d.card];
+        const entry = card?.n?.[d.k];
+        if (!entry || entry[0] !== d.value || entry[1] !== d.label) fail(`${w}: value or label differs from the card strip`);
+        if (d.options.length !== 4 || new Set(d.options).size !== 4) fail(`${w}: needs 4 distinct options`);
+        if (d.options[d.answer] !== d.value) fail(`${w}: answer is not the strip value`);
+        d.options.forEach((o, k) => {
+          if (k === d.answer) return;
+          const from = strip.get(o);
+          if (!from) fail(`${w}: option "${o}" is not a strip value of this book`);
+          else if (from.every((sid) => sid === d.stopId)) fail(`${w}: option "${o}" comes from the item's own stop`);
+          if (drillShape(o) !== drillShape(d.value)) fail(`${w}: option "${o}" has another shape`);
+        });
+        if (missCards.has(`| \`${d.stopId}\` | ${d.card + 1}`)) fail(`${w}: card is on the numbers-check list`);
+        const sc = drillScreen(d);
+        if (sc.kind !== "check" || !sc.law?.cite.trim() || sc.law.nums) fail(`${w}: screen must be a cited check with no numbers strip`);
+        dSlots[d.answer]++;
+      }
+      checks++;
+      if (drill.length && Math.max(...dSlots) / drill.length > 0.4) fail(`${at} drill: ${Math.max(...dSlots)}/${drill.length} answers in one slot (> 40 %)`);
+      const stripN = book.stops.filter((x) => x.sourced).reduce((n, x) => n + x.cards.reduce((m, c) => m + (c.n?.length ?? 0), 0), 0);
+      drillMd = [
+        ``,
+        `## Numbers drill (17B3)`,
+        `${drill.length} of ${stripN} numbers-strip entries are drilled. Left out: entries on cards in the numbers-check list above or with an unresolved cite, entries with no digit or a label under 3 characters, and entries with fewer than 3 same-shape values in other stops to offer as wrong options. Answer slots A/B/C/D: ${dSlots.join("/")}.`,
+        ``,
+      ].join("\n");
+      lines.push(`${id.padEnd(5)} numbers drill ${drill.length}/${stripN} strip entries · slots ${dSlots.join("/")}`);
+    }
+
     if (text) verbatim[id] = flags;
     const docPath = path.join(DOCS, `${id}.md`);
-    if (!fs.existsSync(docPath) || fs.readFileSync(docPath, "utf8") !== md) fs.writeFileSync(docPath, md);
+    const mdOut = md + drillMd;
+    if (!fs.existsSync(docPath) || fs.readFileSync(docPath, "utf8") !== mdOut) fs.writeFileSync(docPath, mdOut);
     lines.push(
       `${id.padEnd(5)} stops ${book.stops.length} · screens ${screens} · checks ${qs} · unresolved cites ${unresolved.length} · number misses ${numMiss.length} cards / ${whyMiss.length} items · not verbatim ${verb.length} · long sentences ${longS.length} · slots ${slots.slice(0, 3).join("/")} · longest-correct ${longestAuthored}/${allItems}${book.sourced ? "" : " (hidden)"}`,
     );
+  }
+  // 17B3: Legislation paper. Seeded papers: 25 questions, one stop at most once, verbatim wording, answer on the correct option.
+  if (liveBooks.length) {
+    for (let seed = 1; seed <= 20; seed++) {
+      checks++;
+      let x = seed * 9301;
+      const rnd = () => ((x = (x * 9301 + 49297) % 233280) / 233280);
+      const paper = makeLawPaper(liveBooks, 25, rnd);
+      if (paper.questions.length !== 25) fail(`law paper seed ${seed}: ${paper.questions.length} questions`);
+      if (new Set(paper.questions.map((q) => q.stopId)).size !== paper.questions.length) fail(`law paper seed ${seed}: a stop appears twice`);
+      for (const q of paper.questions) {
+        const book = liveBooks.find((b) => b.id === q.book)!;
+        const st = book.stops.find((s) => s.id === q.stopId);
+        const it = !st ? undefined : q.slot === "sit" ? st.sit : st.qs[Number(q.slot.slice(1))];
+        if (!st?.sourced || !it) fail(`law paper seed ${seed}: ${q.key} not a sourced item`);
+        else if (q.prompt !== it.q || q.options[q.answer] !== it.o[it.a] || q.why !== it.w || [...q.options].sort().join("\u0000") !== [...it.o].sort().join("\u0000")) fail(`law paper seed ${seed}: ${q.key} wording or answer changed`);
+      }
+    }
   }
   // Law Library (17B2) labels these paragraphs: generated here, never hand-edited.
   const vPath = path.join(ROOT, "src/content/lawVerbatim.gen.json");
