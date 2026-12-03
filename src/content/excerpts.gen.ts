@@ -577,12 +577,12 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "file 52 (transcript \"weak\" = week)"
       },
       {
-        "excerpt": "What are the advantages? Mining cost is low",
-        "location": "file 57 (Block caving I), advantages"
-      },
-      {
         "excerpt": "providing the selective mining facility",
         "location": "file 52"
+      },
+      {
+        "excerpt": "What are the advantages? Mining cost is low",
+        "location": "file 57 (Block caving I), advantages; file 58 transcript section: \"without drilling and blasting except that undercut\""
       }
     ]
   },

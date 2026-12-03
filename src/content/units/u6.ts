@@ -303,12 +303,12 @@ export const U6: Unit = {
           ],
           sim: "u6-stope",
           hotspots: [
-            { x: 200, y: 120, title: "Orebody", body: "Shape, dip and the strength of ore and walls decide the method. Open stoping needs host rock stronger even than the ore." },
+            { x: 200, y: 120, title: "Orebody", body: "Open stoping needs host rock stronger even than the ore; deposit shape and wall strength are conditions each method has to meet." },
             { x: 172, y: 120, title: "Hanging-wall slough", body: "Wall rock from beyond the stope limits: unplanned dilution. Overbreak from drilling and blasting, and slabbing from flatter walls, add to it." },
-            { x: 307, y: 208, title: "Diluted grade", body: "Mill head grade is the tonnage-weighted mix of ore and waste: the metal spread over every tonne mined." },
+            { x: 307, y: 208, title: "Diluted grade", body: "Mill head grade is the tonnage-weighted mix of ore and waste: the same metal shared across all the tonnes hoisted." },
           ],
           drawers: [
-            { q: "Unsupported methods?", a: "Open and sublevel stoping leave the walls unsupported, so the host rock must be stronger even than the ore. Waste that falls into an open stope cannot be sorted out." },
+            { q: "Unsupported methods?", a: "Open and sublevel stoping leave the walls unsupported, so the walls need to outclass the ore in strength. Waste that falls into an open stope cannot be sorted out." },
             { q: "Supported methods?", a: "Shrinkage keeps most of the broken ore in the stope as the working platform (only about 20–30 % is drawn during mining). Cut and fill fills each slice with waste or sand, and the fill becomes the next floor. Square sets suit walls that stand less than about a week; costly, and now declining." },
             { q: "Why is dilution so costly?", a: "Waste that reaches the mill is handled like ore but spreads the same metal over more tonnes, lowering the mill head grade." },
           ],
