@@ -16,18 +16,26 @@ export const U10: Unit = {
       unitId: "u10",
       title: "Statutory Architecture & Duties",
       subtitle: "Who is responsible for what",
+      lawLinks: [
+        { book: "osh", stop: "osh-one-mine-one-manager", title: "One mine, one manager" },
+        { book: "osh", stop: "osh-owner-agent-and-manager-of-a-mine", title: "Owner, agent and manager of a mine" },
+        { book: "osh", stop: "osh-special-powers-prohibition-orders", title: "Special powers: prohibition orders" },
+        { book: "rules", stop: "rules-accident-notices", title: "Reporting an accident" },
+        { book: "osh", stop: "osh-daily-hours-weekly-holiday-overtime", title: "Daily hours, weekly holiday, overtime" },
+        { book: "osh", stop: "osh-under-18-training-and-rescue", title: "Under 18, training and rescue" },
+      ],
       stages: [
         {
           kind: "theory",
           title: "The law is layered — and so is responsibility",
           lines: [
-            "When something goes wrong underground, the first question is who was responsible, and the law has already answered it.",
-            "The Mines Act 1952 sets principles; the Mines Rules 1955 cover health, welfare and hours; CMR 2017 and MMR 1961 carry the technical safety regulations; DGMS circulars add guidance. The OSH&WC Code 2020 consolidates the Act with other labour laws, with regulations under it carrying this architecture forward.",
+            "When something goes wrong underground, the first question is who was responsible, and the law has already answered it. This unit is the overview; the law books hold the full text.",
+            "The OSH Code 2020 (Act 37 of 2020, which repealed the Mines Act 1952) sets principles; the OSH (Central) Rules 2026 cover registration, notices, health, welfare, hours and rescue; CMR 2017 and MMR 1961 carry the technical safety regulations and continue under the Code (s. 143); DGMS circulars add guidance.",
             "Owner, agent and manager share responsibility for compliance; each official below them carries specific statutory duties.",
           ],
           sim: "u10-roles",
           hotspots: [
-            { x: 290, y: 22, title: "Acts / Code", body: "Mines Act 1952 and the OSH&WC Code 2020: definitions, duties, inspection powers (e.g. Inspectors may prohibit work in danger), notices of accidents, hours and age limits." },
+            { x: 290, y: 22, title: "Acts / Code", body: "OSH Code 2020: definitions, duties, inspection powers (an Inspector-cum-Facilitator may prohibit work in urgent and immediate danger), notices of accidents, hours and age limits." },
             { x: 312, y: 66, title: "Regulations", body: "CMR 2017 (coal), MMR 1961 (metal): the technical rulebook — ventilation, support, explosives, shafts, electricity, plans. Verify current notified versions." },
             { x: 335, y: 88, title: "DGMS circulars", body: "Technical and general circulars: guidance and directions on specific hazards (e.g. blast vibration limits, slope monitoring, SMP)." },
             { x: 385, y: 150, title: "Duty card", body: "Select each position to see its core statutory role." },
@@ -35,14 +43,15 @@ export const U10: Unit = {
           drawers: [
             { q: "Why can't the agent overrule the manager on safety?", a: "The manager holds the statutory competency certificate and the duty for safe operation. Instructions from the owner or agent that would contravene the regulations must not be followed; the manager must record such instructions and the law holds interfering superiors liable." },
             { q: "Vicarious liability?", a: "Owner, agent and manager can be held responsible for contraventions by persons under them unless they prove they took all reasonable steps (due diligence) to prevent them." },
-            { q: "Hours and age (Mines Act)?", a: "Weekly hours are capped at 48; daily limits are 9 h above ground and 8 h below ground; persons below 18 may not work in any part of a mine (apprentices/trainees under supervision excepted)." },
+            { q: "Hours and age (OSH Code)?", a: "At most 8 hours a day (s. 25) and 48 a week (Rules r. 64); below-ground hours as notified by the Centre; no one under 18 in any mine, apprentices/trainees of 16+ under supervision excepted (s. 70)." },
+            { q: "Where is the full law?", a: "In the Law books: the OSH Code 2020, CMR 2017 and the OSH (Central) Rules 2026, stop by stop, with the exact Gazette text of every section in the Codex Law Library. This lesson ends with links to the stops it summarises." },
           ],
           codex: {
             id: "u10-law",
             title: "Statutory architecture",
-            bullets: ["Mines Act 1952 → OSH&WC Code 2020 (consolidation)", "Mines Rules 1955: health, welfare, hours", "CMR 2017 / MMR 1961: technical regulations", "Mines Rescue Rules 1985; Vocational Training Rules", "Owner + agent + manager share responsibility", "Hours: 48/week; 9 h/day above, 8 h/day below ground; no one under 18"],
+            bullets: ["Mines Act 1952 → OSH Code 2020 (repealed by s. 143)", "OSH (Central) Rules 2026: registration, notices, health, welfare, hours, rescue, training", "CMR 2017 / MMR 1961: technical regulations", "Rescue and vocational training now in the 2026 Rules (Chapter XI, Part IV: Mines)", "Owner + agent + manager share responsibility", "Hours: ≤ 8 h/day, ≤ 48 h/week; below ground as notified; no one under 18"],
             formulas: [{ expr: "H_week = ΣH_day ≤ 48 h", meaning: "Weekly hours limit for adult mine workers" }],
-            tags: ["DGMS", "Mines Act", "duties"],
+            tags: ["DGMS", "OSH Code", "duties"],
           },
         },
         {
@@ -68,10 +77,10 @@ export const U10: Unit = {
         {
           kind: "equation",
           title: "Forge the weekly hours limit",
-          intuition: ["Weekly hours are the sum of daily hours", "Adult workers are capped at 48 hours a week", "Daily caps: 9 h above ground, 8 h below"],
+          intuition: ["Weekly hours are the sum of daily hours", "Adult workers are capped at 48 hours a week", "Daily cap: 8 hours for every worker (OSH Code s. 25)"],
           target: ["H_week", "=", "Σ", "H_day", "≤", "48"],
           distractors: ["≥", "56", "·"],
-          formula: { expr: "H_week = ΣH_day ≤ 48", meaning: "Weekly working-hours cap.", vars: "daily caps: 9 h above ground, 8 h below ground" },
+          formula: { expr: "H_week = ΣH_day ≤ 48", meaning: "Weekly working-hours cap.", vars: "daily cap: 8 h (OSH Code s. 25); weekly cap: 48 h (Rules 2026 r. 64)" },
           concept: "Hours of work",
         },
         {
@@ -83,8 +92,8 @@ export const U10: Unit = {
             { sym: "h", label: "hours/day", value: 8.5, unit: "h" },
           ],
           steps: [
-            { prompt: "Weekly hours", answer: 51, unit: "h", hint: "d*h", explain: "51 h — exceeds 48." },
-            { prompt: "Daily excess over the below-ground limit", answer: 0.5, unit: "h", hint: "h-8", explain: "0.5 h/day over the 8 h below-ground limit — re-roster." },
+            { prompt: "Weekly hours", answer: 51, unit: "h", hint: "d*h", explain: "51 h — exceeds the 48 h weekly limit (Rules 2026 r. 64)." },
+            { prompt: "Daily excess over the 8 h daily limit", answer: 0.5, unit: "h", hint: "h-8", explain: "0.5 h/day over the 8 h daily limit (OSH Code s. 25) — re-roster." },
           ],
           concept: "Hours compliance",
         },
@@ -124,6 +133,12 @@ export const U10: Unit = {
       unitId: "u10",
       title: "Degrees of Gassiness & Statutory Air Standards",
       subtitle: "Classification drives precautions",
+      lawLinks: [
+        { book: "cmr", stop: "cmr-gassy-and-fiery-seams", title: "Gassy and fiery seams" },
+        { book: "cmr", stop: "cmr-standard-of-ventilation", title: "How much air, how clean, how cool" },
+        { book: "cmr", stop: "cmr-when-gas-is-found", title: "When gas is found" },
+        { book: "cmr", stop: "cmr-measuring-firedamp", title: "Measuring firedamp where electricity is used" },
+      ],
       stages: [
         {
           kind: "theory",
@@ -240,6 +255,9 @@ export const U10: Unit = {
       unitId: "u10",
       title: "Risk Management: SMP, HIRA & WRAC",
       subtitle: "From hazard to residual risk",
+      lawLinks: [
+        { book: "cmr", stop: "cmr-safety-management-plan", title: "The Safety Management Plan" },
+      ],
       stages: [
         {
           kind: "theory",
@@ -452,6 +470,12 @@ export const U10: Unit = {
       unitId: "u10",
       title: "Mine Rescue, Breathing Apparatus & First Aid",
       subtitle: "Respiratory physiology and oxygen regeneration",
+      lawLinks: [
+        { book: "rules", stop: "rules-rescue-stations-and-rooms", title: "Rescue stations and rescue rooms" },
+        { book: "rules", stop: "rules-rescue-equipment-and-duties", title: "Rescue equipment and who maintains it" },
+        { book: "rules", stop: "rules-becoming-rescue-trained", title: "Becoming and staying rescue-trained" },
+        { book: "rules", stop: "rules-first-aid", title: "First aid: boxes, first-aiders, evacuation" },
+      ],
       stages: [
         {
           kind: "theory",
@@ -472,12 +496,12 @@ export const U10: Unit = {
           drawers: [
             { q: "Self-rescuer chemistry?", a: "Chemical-oxygen self-contained self-rescuers use potassium superoxide: 4KO₂ + 2H₂O → 4KOH + 3O₂ and 4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂ — the wearer's own breath releases oxygen while CO₂ is absorbed. Filter self-rescuers only convert CO and need adequate oxygen." },
             { q: "CO poisoning first aid?", a: "Remove the casualty to fresh air, give oxygen (the higher the concentration, the faster carboxyhaemoglobin clears), keep at rest, start CPR if breathing stops, and evacuate for medical care." },
-            { q: "Rescue organisation?", a: "The Mines Rescue Rules 1985 provide for rescue stations and rescue rooms, rescue-trained persons with medical fitness and refresher training, and maintained apparatus — so trained teams with tested sets are available when needed." },
+            { q: "Rescue organisation?", a: "The OSH (Central) Rules 2026 provide for rescue stations and rescue rooms (e.g. rule 125: a rescue room at every below-ground mine with > 100 persons below ground and no rescue station within 35 km), rescue-trained persons with medical fitness and refresher training, and maintained apparatus — so trained teams with tested sets are available when needed." },
           ],
           codex: {
             id: "u10-rescue",
             title: "Rescue & breathing apparatus",
-            bullets: ["O₂ use ≈ 1 L/min rest → 3 L/min+ heavy work", "Duration = V × P / consumption", "Turn-around = return O₂ / V + reserve", "CO₂ absorbed by alkali (LiOH/soda lime)", "KO₂ self-rescuers generate O₂ from breath", "CO casualty: fresh air + oxygen, CPR if needed", "Mines Rescue Rules 1985: stations, rooms, trained persons"],
+            bullets: ["O₂ use ≈ 1 L/min rest → 3 L/min+ heavy work", "Duration = V × P / consumption", "Turn-around = return O₂ / V + reserve", "CO₂ absorbed by alkali (LiOH/soda lime)", "KO₂ self-rescuers generate O₂ from breath", "CO casualty: fresh air + oxygen, CPR if needed", "OSH (Central) Rules 2026: stations, rooms, trained persons"],
             formulas: [
               { expr: "t = V·P / q", meaning: "Apparatus duration (min)", vars: "V L · P bar · q L/min" },
               { expr: "4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂", meaning: "Self-rescuer oxygen generation" },
@@ -575,6 +599,10 @@ export const U10: Unit = {
     unitId: "u10",
     title: "First Class Manager's Oral: Sealed Fire Recovery",
     subtitle: "The final shift crisis",
+    lawLinks: [
+      { book: "cmr", stop: "cmr-when-fire-breaks-out", title: "When smoke appears" },
+      { book: "cmr", stop: "cmr-gas-eruption-and-recovery", title: "Approaching old gas, reopening, exploring" },
+    ],
     boss: true,
     stages: [
       {

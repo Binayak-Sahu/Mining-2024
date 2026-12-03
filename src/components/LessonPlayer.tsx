@@ -5,7 +5,7 @@ import Link from "next/link";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import confetti from "canvas-confetti";
 import { toast } from "sonner";
-import { Heart, BookMarked, RotateCcw, ArrowRight, ShieldAlert, Crown, Trophy, Zap, Map as MapIcon, Check, Target } from "lucide-react";
+import { Heart, BookMarked, RotateCcw, ArrowRight, ShieldAlert, Crown, Trophy, Zap, Map as MapIcon, Check, Target, Scale } from "lucide-react";
 import { getLesson, getUnit, UNITS } from "@/content";
 import { usePrefs } from "@/lib/prefs";
 import { genuinelyOpen } from "@/lib/progress";
@@ -26,6 +26,7 @@ import { useNotes } from "@/lib/notes";
 import { useWhere } from "@/lib/reports";
 import { STAGE_META } from "./cards/ui";
 import { useLaw } from "@/lib/lawStore";
+import { LAW_BOOK_META } from "@/content/law";
 import type { Lesson } from "@/lib/types";
 
 /**
@@ -81,6 +82,7 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
   const [mistakesTotal, setMistakesTotal] = useState(0);
   const [finished, setFinished] = useState(false);
   const [unlocked, setUnlocked] = useState<string[]>([]);
+  const [lawAll, setLawAll] = useState(false);
   const [burst, setBurst] = useState<{ id: number; xp: number } | null>(null);
   const [jumped, setJumped] = useState(false);
   const [jumpSeq, setJumpSeq] = useState(0);
@@ -363,6 +365,32 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
                 ))}
               </ul>
             </motion.div>
+          )}
+
+          {!law && lesson.lawLinks && lesson.lawLinks.length > 0 && (
+            <motion.section initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ ...fadeQuick, delay: 0.9 }} className="mt-8 w-full text-left" data-family="teal" aria-labelledby="law-links-h" data-testid="lesson-law-links">
+              <h2 id="law-links-h" className="t-eyebrow flex items-center gap-1.5 mb-3" style={{ color: "var(--u-ink)" }}>
+                <Scale size={16} aria-hidden /> Go deeper in the law books
+              </h2>
+              <ul className="space-y-2">
+                {(lawAll ? lesson.lawLinks : lesson.lawLinks.slice(0, 3)).map((l) => (
+                  <li key={l.stop}>
+                    <Link href={`/law/${l.book}/${l.stop}/`} className="tile-3d w-full flex items-center gap-3 px-4 py-3 min-h-[52px] text-left" data-law-link={l.stop}>
+                      <span className="min-w-0 flex-1">
+                        <span className="t-eyebrow block" style={{ color: "var(--u-ink)" }}>{LAW_BOOK_META[l.book].short}</span>
+                        <span className="t-secondary block !text-fg">{l.title}</span>
+                      </span>
+                      <ArrowRight size={18} className="shrink-0 text-fg-2" aria-hidden />
+                    </Link>
+                  </li>
+                ))}
+              </ul>
+              {!lawAll && lesson.lawLinks.length > 3 && (
+                <button type="button" onClick={() => setLawAll(true)} className="btn-3d tone-ghost btn-sm px-5 mt-3" data-testid="lesson-law-all">
+                  All {lesson.lawLinks.length} law stops
+                </button>
+              )}
+            </motion.section>
           )}
         </div>
         <div className="sticky bottom-0 bg-canvas">

@@ -91,7 +91,7 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
           Rapid statutory recall. Swipe <b className="text-success-tint-text">right = TRUE / compliant</b>, swipe <b className="text-danger-tint-text">left = FALSE / violation</b>. Each wrong call costs a safety heart.
         </p>
         <p className="t-secondary">
-          Values reflect commonly examined provisions of the Mines Act 1952, CMR 2017, MMR 1961 and allied rules. Always verify against the current gazette text and DGMS circulars.
+          Values reflect commonly examined provisions of the OSH Code 2020, the OSH (Central) Rules 2026, CMR 2017, MMR 1961 and allied rules. Always verify against the current gazette text and DGMS circulars.
         </p>
       </CardFrame>
     );

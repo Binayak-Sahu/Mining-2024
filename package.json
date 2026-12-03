@@ -12,6 +12,7 @@
     "test:touch": "node scripts/touch-tests.cjs",
     "fetch:sources": "node scripts/fetch-sources.mjs",
     "extract:law": "node scripts/extract-law.mjs",
+    "reconcile:statutes": "tsx --tsconfig scripts/tsconfig.json scripts/reconcile-statutes.ts",
     "audit:svg": "tsx --tsconfig scripts/tsconfig.json scripts/audit-svg.tsx",
     "audit:illus": "tsx --tsconfig scripts/tsconfig.json scripts/audit-illustrations.ts",
     "draw:illus": "tsx --tsconfig scripts/tsconfig.json scripts/draw-illustrations.ts",
