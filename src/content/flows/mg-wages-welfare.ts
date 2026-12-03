@@ -81,7 +81,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       claimBy: "The works engineer",
       claim: "It is next to the workplace, and that is all the Rules ask for.",
       options: [
-        "Site it elsewhere, clear of fumes, dust and noisy processes",
+        "Site it elsewhere, clear of fumes, dust and noise",
         "Use it, and keep the children indoors to limit exposure",
         "Use it, and charge a small fee towards extra cleaning",
         "Use it for now and move it if an Inspector objects",
@@ -128,10 +128,10 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       claimBy: "The mine manager",
       claim: "He knows the workers best, so he is the right person to argue management's side.",
       options: [
-        "Point out that welfare officers shall not deal with disciplinary cases",
-        "Accept it, since knowing the workers helps the hearing",
-        "Accept it if the worker agrees to the arrangement",
-        "Advise it only if the case has no safety element",
+        "Point out that the rule bars welfare officers from such cases",
+        "Accept it, since his knowledge of the workers helps the hearing",
+        "Accept it if the worker agrees to the arrangement in writing",
+        "Advise it only if the case has no safety element at all",
       ],
       answer: 0,
       why: [
@@ -148,9 +148,9 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       q: "Which person may not work as a food handler in a mine canteen?",
       options: [
         "One suffering from a communicable disease",
-        "One who has never worked underground",
-        "One employed through a contractor",
-        "One who works the night shift",
+        "One who has never worked in an underground mine",
+        "One who is employed through an outside contractor",
+        "One who is assigned to the night shift roster",
       ],
       answer: 0,
       why: [

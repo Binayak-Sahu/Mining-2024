@@ -12,7 +12,7 @@ export const MG_CSR_ECONOMIC: MgmtFlow = {
     {
       kind: "predict",
       q: "Which view best fits corporate social responsibility (CSR)?",
-      options: ["Firms owe obligations to society beyond profit", "Firms owe society nothing beyond profit", "Firms should avoid public commitments", "Firms should leave social issues to staff"],
+      options: ["Firms owe society obligations beyond profit", "Firms owe society nothing beyond making a profit", "Firms should avoid public commitments altogether", "Firms should leave social issues to their staff"],
       answer: 0,
       why: [
         "The text describes CSR as a belief in a social responsibility beyond profit, so firms should take their obligations to society seriously.",
@@ -51,10 +51,10 @@ export const MG_CSR_ECONOMIC: MgmtFlow = {
       claimBy: "A project team member",
       claim: "Only shareholders count as stakeholders; everyone else is outside the decision.",
       options: [
-        "Anyone who can affect or be affected by it, such as employees",
-        "Only shareholders and lenders who fund the change",
-        "Only groups that hold a contract with the firm",
-        "Only customers who buy what the plant produces",
+        "Anyone who affects or is affected by it, such as staff",
+        "Only shareholders and lenders who put money into the change",
+        "Only groups that hold a formal contract with the firm",
+        "Only customers who buy what the plant produces and sells",
       ],
       answer: 0,
       why: [
@@ -93,10 +93,10 @@ export const MG_CSR_ECONOMIC: MgmtFlow = {
       claimBy: "The programme coordinator",
       claim: "CSR is for outside communities, so staff do not need to hear about it.",
       options: [
-        "Communicate it internally so it becomes part of the culture",
-        "Leave it, since staff views have no effect on CSR",
-        "Tell staff only after the programme has finished",
-        "Limit CSR to external donations and fund-raising",
+        "Communicate it internally so it joins the culture",
+        "Leave it as is, since staff views have no effect on CSR",
+        "Tell staff only after the whole programme has finished",
+        "Limit CSR to external donations and fund-raising only",
       ],
       answer: 0,
       why: [

@@ -70,10 +70,10 @@ export const MG_PERSONNEL: MgmtFlow = {
       kind: "check",
       q: "In a performance management process, how should HR and line management share the work?",
       options: [
-        "HR facilitates the process while managers partner on it and drive performance",
-        "HR alone runs it and managers only supply the ratings",
-        "Managers alone run it and HR only keeps the files",
-        "It is an annual form that each employee completes alone",
+        "HR facilitates it; managers partner on it and drive results",
+        "HR alone runs it, and managers only supply the ratings at year end",
+        "Managers alone run it, and HR only keeps the files and forms",
+        "It is an annual form that each employee completes on their own",
       ],
       answer: 0,
       why: [
@@ -96,10 +96,10 @@ export const MG_PERSONNEL: MgmtFlow = {
       role: "Engineer",
       scene: "The mine plans to bring in a new type of loading machine next quarter. The Engineer is drafting the rollout plan and asks what training steps the Rules need.",
       options: [
-        "Prepare a training module and submit it before the machine is introduced",
-        "Train operators on the job once the machine has arrived",
-        "Rely on the maker's manual and brief the shift once",
-        "Wait for the Inspector to ask for a training module",
+        "Prepare a training module and submit it before introduction",
+        "Train operators on the job once the machine has arrived on site",
+        "Rely on the maker's manual and brief each shift once at start-up",
+        "Wait for an Inspector to ask for a training module to be sent",
       ],
       answer: 0,
       why: [
@@ -120,10 +120,10 @@ export const MG_PERSONNEL: MgmtFlow = {
       kind: "check",
       q: "Under the Rules, who is placed in charge of a mine's training centre?",
       options: [
-        "A training officer with the qualification and experience specified",
-        "The mine manager in person, as an added duty",
-        "The longest-serving instructor at the centre",
-        "The welfare officer, as part of welfare work",
+        "A training officer of the specified qualification",
+        "The mine manager in person, as an added duty of the office",
+        "The longest-serving instructor at the centre, by seniority",
+        "The welfare officer, as an extension of welfare work",
       ],
       answer: 0,
       why: [
