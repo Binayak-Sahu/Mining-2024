@@ -462,6 +462,130 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u6-l3": {
+    "nptel-ugmetal": [
+      {
+        "excerpt": "waste material not separated from the ore in the stages of mining",
+        "location": "file 10 (Dilution), definition"
+      },
+      {
+        "excerpt": "divided by tonnage ore milled plus tonnage waste milled",
+        "location": "file 10, definition"
+      },
+      {
+        "excerpt": "than the cutoff grade within stope limits",
+        "location": "file 10, keywords"
+      },
+      {
+        "excerpt": "coming from beyond the planned stope limits",
+        "location": "file 10, keywords"
+      },
+      {
+        "excerpt": "that grade is called mill head grade",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "These are the pockets of waste, which we are unable to separate.",
+        "location": "file 10, internal and external dilution"
+      },
+      {
+        "excerpt": "the waste outside the ore body and that is mined within the block",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "you caused it, it does not automatically come",
+        "location": "file 10, primary and secondary dilution"
+      },
+      {
+        "excerpt": "drilling, and blasting control these things are extremely important",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "the methods with greater selectivity exhibit lower dilution",
+        "location": "file 10, major factors"
+      },
+      {
+        "excerpt": "more competent rock will be less susceptible",
+        "location": "file 10, major factors"
+      },
+      {
+        "excerpt": "you can separate the waste from the ore and do not hoist it",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "we can expect from 5 percent to 15 percent",
+        "location": "file 10"
+      },
+      {
+        "excerpt": "the likelihood of wall slabbing and release of wedges",
+        "location": "file 10, additional factors"
+      },
+      {
+        "excerpt": "increasing risk of wall failure and unplanned dilution",
+        "location": "file 10, stope span"
+      },
+      {
+        "excerpt": "spread over the entire tonnage that we have mined",
+        "location": "file 10, worked example"
+      },
+      {
+        "excerpt": "classified on naturally supported method",
+        "location": "file 39, classification"
+      },
+      {
+        "excerpt": "subsequently filled by the waste materials or sands",
+        "location": "file 39, classification"
+      },
+      {
+        "excerpt": "fall down into the stope itself",
+        "location": "file 39, classification"
+      },
+      {
+        "excerpt": "broken ore act as the platform",
+        "location": "file 39, conditions"
+      },
+      {
+        "excerpt": "starts falling into the ore, broken ore that will degrade the ore grade",
+        "location": "file 39, conditions"
+      },
+      {
+        "excerpt": "around 20 to 30 percent blasted ore is excavated",
+        "location": "file 41 (shrinkage II), recap"
+      },
+      {
+        "excerpt": "this is a floor working floor",
+        "location": "file 42 (cut and fill), method"
+      },
+      {
+        "excerpt": "the host rock is supposed to be more strong even compared to the ore",
+        "location": "file 49, conditions"
+      },
+      {
+        "excerpt": "waste and ore cannot be shorted",
+        "location": "file 49, drilling (transcript \"shorted\" = sorted)"
+      },
+      {
+        "excerpt": "you can stitch the hang wall",
+        "location": "file 49, support"
+      },
+      {
+        "excerpt": "it can go up to 90 percent recovery",
+        "location": "file 49, backfill"
+      },
+      {
+        "excerpt": "adopted for a stand-up time less than a weak",
+        "location": "file 52 (transcript \"weak\" = week)"
+      },
+      {
+        "excerpt": "What are the advantages? Mining cost is low",
+        "location": "file 57 (Block caving I), advantages"
+      },
+      {
+        "excerpt": "providing the selective mining facility",
+        "location": "file 52"
+      }
+    ]
+  },
   "u7-l1": {
     "niosh-ic9486-ch1": [
       {

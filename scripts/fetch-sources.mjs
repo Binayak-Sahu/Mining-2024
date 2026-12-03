@@ -76,7 +76,7 @@ for (const [id, urls] of Object.entries(HTML)) {
 // NPTEL lecture transcripts (WebVTT): cue timings and numbers dropped, cue text joined; one text per id, lectures in order.
 const VTT_BASE = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/noc25_mm69/Lec-";
 const VTT = {
-  "nptel-ugmetal": [10, 39, 41, 49, 52, 57, 58, 56],
+  "nptel-ugmetal": [10, 39, 41, 42, 49, 52, 57, 58, 56],
 };
 for (const [id, lecs] of Object.entries(VTT)) {
   const txt = join(out, `${id}.txt`);

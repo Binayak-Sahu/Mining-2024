@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { draw, goaf, shield, stope } from "../sims/u6";
 import { U6L1_FLOW } from "../flows/u6-l1";
 import { U6L2_FLOW } from "../flows/u6-l2";
+import { U6L3_FLOW } from "../flows/u6-l3";
 
 export const U6: Unit = {
   id: "u6",
@@ -158,25 +159,25 @@ export const U6: Unit = {
           lines: [
             "A longwall face walks forward shift after shift, holding up the roof on a line of hydraulic legs.",
             "The overburden that rested on the extracted coal moves onto the solid coal ahead of the face and the compressed goaf behind it.",
-            "Shields hold the immediate roof that the face and goaf do not, yield under main-roof convergence, and advance as soon as practicable after each web.",
+            "Shields hold the immediate roof that the face and goaf do not; main-roof convergence drives them to yield, and they advance as soon as practicable after each web.",
           ],
           sim: "u6-longwall",
           hotspots: [
             { x: 258, y: 12, title: "Front abutment", body: "Pressure ahead of the face that cracks the immediate roof vertically into blocks that tend to slide toward the goaf." },
-            { x: 208, y: 105, title: "Powered shield", body: "Canopy, caving shield and base on hydraulic legs. Set firmly against the roof, it yields under main-roof convergence and is advanced after each web." },
-            { x: 246, y: 129, title: "Shearer & AFC", body: "The shearer cuts a web along the face; shield advance follows it, often triggered automatically from the shearer's position." },
+            { x: 208, y: 105, title: "Powered shield", body: "Canopy, caving shield and base on hydraulic legs. Set firmly against the roof, it is driven to its yield capacity by main-roof convergence and advanced after each web." },
+            { x: 246, y: 129, title: "Shearer & AFC", body: "The shearer cuts a web along the face; shield advance follows it, and can be triggered automatically from the shearer's position." },
             { x: 60, y: 140, title: "Goaf", body: "The immediate roof caves behind the shields; the compressed goaf further back carries part of the roof's weight again." },
           ],
           drawers: [
-            { q: "What is the detached block model?", a: "Shields are sized on the caving height of the immediate roof: the zone that breaks away, caves behind the supports and bulks to fill the void. In the worst case the shield carries that whole zone's weight. Weak roof caves about four to six times the mining height; blocky competent roof bulks less and may cave up to twelve times." },
-            { q: "Why yield rather than rigid supports?", a: "Main-roof convergence cannot be resisted by any shield capacity that could be built. The shield must yield under it, while its yield capacity allows for the extra load of periodic weighting." },
-            { q: "Tip-to-face distance?", a: "The unsupported gap between the canopy tip and the face. Confining the fractured roof blocks prevents cavities and falls there, and Indian rules ask for supports to be advanced as soon as practicable after each web so new unsupported roof stays to a minimum." },
+            { q: "What is the detached block model?", a: "Shields are sized on the caving height of the immediate roof: the zone that breaks away, caves behind the supports and bulks to fill the void. In the worst case the shield carries that whole zone's weight. In US practice weak to moderate roof caves about four to six times the mining height; blocky competent roof swells less and may cave up to twelve times." },
+            { q: "Why yield rather than rigid supports?", a: "No practical shield rating can hold back main-roof convergence, so it drives shields to their yield capacity. Setting force and yield capacity are chosen to limit excessive yielding, and yield capacity allows for the extra load of periodic weighting." },
+            { q: "Tip-to-face distance?", a: "The distance between the canopy tip and the coal face. Confining the fractured roof blocks prevents cavities and falls there, and Indian rules ask for supports to be advanced as soon as practicable after each web so new unsupported roof stays to a minimum." },
           ],
           codex: {
             id: "u6-longwall",
             sims: ["u6-lwcycle"],
             title: "Longwall mechanics",
-            bullets: ["Roof weight moves to solid coal ahead and compressed goaf behind", "Front abutment cracks the immediate roof into blocks", "Shields cannot stop main-roof convergence: they yield", "Confinement (two-leg active force) prevents face cavities", "Internal leg leaks: bottom stage always fully extended", "Advance supports as soon as practicable after each web"],
+            bullets: ["Roof weight moves to solid coal ahead and compressed goaf behind", "Front abutment cracks the immediate roof into blocks", "Main-roof convergence drives shields to yield; size yield for weighting", "Face-to-goaf stiffness confines blocks against cavities", "Internal leg leaks: bottom stage consistently fully extended", "Advance supports as soon as practicable after each web"],
             formulas: [
               { expr: "h_c = m / (k − 1)", meaning: "Caving height" },
               { expr: "W = γ·h_c·L_c·s·f_w", meaning: "Shield load (detached block)" },
@@ -186,7 +187,7 @@ export const U6: Unit = {
           flow: U6L2_FLOW,
           flowSummary: [
             "The roof's weight moves to the solid coal ahead and the compressed goaf behind; the front abutment cracks the immediate roof.",
-            "Shields cannot stop main-roof convergence; they hold the detached immediate roof, confine its blocks and yield under weighting.",
+            "Shields cannot stop main-roof convergence; they hold the detached immediate roof, confine its blocks, and their yield capacity allows for weighting.",
             "Watch for silent internal leg leaks, and back any ineffective shield with conventional supports.",
           ],
         },
@@ -257,7 +258,7 @@ export const U6: Unit = {
           seconds: 45,
           telemetry: [
             { label: "Leg pressure", value: "At yield", tone: "crit" },
-            { label: "Tip-to-face", value: "1.4 m", tone: "crit" },
+            { label: "Cavity ahead of canopy", value: "Growing", tone: "crit" },
             { label: "Cavity height", value: "1.2 m", tone: "crit" },
           ],
           phases: [
@@ -265,22 +266,22 @@ export const U6: Unit = {
               label: "Diagnosis",
               prompt: "What is happening?",
               options: [
-                { text: "Main-roof weighting overloaded the face line; excessive tip-to-face let the immediate roof fall ahead of the canopies", correct: true, why: "Weighting adds load the shields must yield under, and fractured roof that is not confined falls ahead of the canopy tips." },
-                { text: "Hydraulic oil leakage only", why: "Uniform yield across 14 shields is a load event." },
-                { text: "Shearer speed too low", why: "Not the cause of cavity formation." },
+                { text: "Main-roof weighting overloaded the face line; unconfined, fractured immediate roof then fell ahead of the canopies", correct: true, why: "Weighting adds load the shields must yield under, and fractured roof that is not confined falls ahead of the canopy tips." },
+                { text: "Hydraulic oil leakage only", why: "A leaking leg loses pressure; legs sitting at yield across 14 shields point to load." },
+                { text: "Shearer speed too low", why: "The cavity follows from weighting load and lost roof confinement, not cutting rate." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "The fitter's request?",
               options: [
-                { text: "Refuse: no one passes under the newly exposed roof until it is examined and made safe; only the few persons needed to secure it work there, under a sirdar or overman, with conventional supports where shields are ineffective", correct: true, why: "CMR 2017: newly exposed roof is examined and made safe before anyone passes, and an ineffective powered support is backed by conventional supports." },
+                { text: "Refuse until the roof there is examined and made safe", correct: true, why: "CMR 2017: after a fall, nobody passes until the newly exposed roof is examined and made safe; only the persons needed to secure it work there, under a sirdar or overman, with conventional supports where shields are ineffective." },
                 { text: "Allow it if he is quick", why: "Speed doesn't reduce exposure to a falling cavity." },
-                { text: "Allow with a helmet lamp turned to full", why: "Irrelevant." },
+                { text: "Allow with a helmet lamp turned to full", why: "Better light does not make unexamined roof safe." },
               ],
             },
           ],
-          debrief: "Advance supports as soon as practicable after each web so new unsupported roof stays small, especially during weighting.",
+          debrief: "Advance supports as soon as practicable after each web so new unsupported roof stays small.",
           concept: "Face support discipline",
         },
       ],
@@ -296,31 +297,36 @@ export const U6: Unit = {
           kind: "theory",
           title: "Every metre of slough dilutes the ore",
           lines: [
-            "Every tonne of wall rock that sloughs into a stope is mined, hauled and milled for nothing.",
-            "Stoping methods range from unsupported (sublevel open stoping, VCR, shrinkage) through supported (cut-and-fill, square-set) to caving.",
-            "Dilution — waste mixed with ore — is driven by hanging-wall overbreak (ELOS) relative to ore width, so narrow veins suffer most.",
+            "Every tonne of wall rock that sloughs into a stope goes to the mill with the ore, and spreads the same metal over more tonnes.",
+            "Stoping methods are naturally supported (open and sublevel stoping), artificially supported (shrinkage, cut and fill, square sets) or caving.",
+            "Dilution is planned waste inside the stope design plus unplanned waste from beyond it; wall overbreak matters most where the walls get no support.",
           ],
           sim: "u6-stope",
           hotspots: [
-            { x: 200, y: 120, title: "Orebody", body: "Width, dip and the strength of hanging and footwall decide the method. Steep, strong, wide → open stoping." },
-            { x: 172, y: 120, title: "Hanging-wall slough", body: "ELOS: equivalent linear overbreak/slough — waste thickness falling from the walls into the stope." },
-            { x: 307, y: 208, title: "Diluted grade", body: "Mill head grade = ore grade diluted by waste. Below cut-off, the stope loses money even if the in-situ ore is rich." },
+            { x: 200, y: 120, title: "Orebody", body: "Shape, dip and the strength of ore and walls decide the method. Open stoping needs host rock stronger even than the ore." },
+            { x: 172, y: 120, title: "Hanging-wall slough", body: "Wall rock from beyond the stope limits: unplanned dilution. Overbreak from drilling and blasting, and slabbing from flatter walls, add to it." },
+            { x: 307, y: 208, title: "Diluted grade", body: "Mill head grade is the tonnage-weighted mix of ore and waste: the metal spread over every tonne mined." },
           ],
           drawers: [
-            { q: "Unsupported methods?", a: "Sublevel open stoping and VCR blast large stopes from sublevels, relying on strong walls; shrinkage leaves broken ore in the stope as a working floor and temporary wall support." },
-            { q: "Supported methods?", a: "Cut-and-fill mines horizontal slices and backfills each with sand/paste fill — low dilution, high cost, flexible. Square-set timbering is now rare: very weak ground, very high value ore." },
-            { q: "Why is dilution so costly?", a: "Waste is hauled, hoisted, crushed and milled at full cost but yields nothing — and lower head grade can push recovery down." },
+            { q: "Unsupported methods?", a: "Open and sublevel stoping leave the walls unsupported, so the host rock must be stronger even than the ore. Waste that falls into an open stope cannot be sorted out." },
+            { q: "Supported methods?", a: "Shrinkage keeps most of the broken ore in the stope as the working platform (only about 20–30 % is drawn during mining). Cut and fill fills each slice with waste or sand, and the fill becomes the next floor. Square sets suit walls that stand less than about a week; costly, and now declining." },
+            { q: "Why is dilution so costly?", a: "Waste that reaches the mill is handled like ore but spreads the same metal over more tonnes, lowering the mill head grade." },
           ],
           codex: {
             id: "u6-stoping",
             title: "Stoping methods & dilution",
-            bullets: ["Unsupported: sublevel open stoping, VCR, shrinkage", "Supported: cut-and-fill, square-set", "Caving: sublevel caving, block caving", "Dilution = ELOS / (W + ELOS)", "Narrow veins need low-ELOS (filled) methods"],
+            bullets: ["Naturally supported: open stoping, sublevel stoping", "Artificially supported: shrinkage, cut and fill, stulls, square sets", "Caving: sublevel caving, block caving, top slicing", "Dilution = waste milled ÷ (ore + waste milled)", "Planned (inside design) vs unplanned (beyond it)", "Open stopes need walls stronger than the ore"],
             formulas: [
-              { expr: "D = ELOS / (W + ELOS)", meaning: "Planned-width dilution fraction" },
               { expr: "g_d = g(1 − D) + g_w·D", meaning: "Diluted head grade" },
             ],
             tags: ["stoping", "dilution", "metal mining"],
           },
+          flow: U6L3_FLOW,
+          flowSummary: [
+            "Dilution is waste milled with the ore; it spreads the same metal over more tonnes and lowers head grade.",
+            "Planned waste sits inside the stope design; unplanned waste, such as overbreak, comes from beyond it and can be controlled.",
+            "The less support a method gives the walls, the stronger they must be: open stopes, shrinkage, cut and fill, square sets.",
+          ],
         },
         {
           kind: "sim",
@@ -375,11 +381,11 @@ export const U6: Unit = {
           title: "Stoping methods rapid-fire",
           seconds: 45,
           cards: [
-            { text: "Shrinkage stoping uses broken ore as a working platform.", truth: true, why: "Only the swell is drawn until the stope is complete." },
-            { text: "Cut-and-fill is an unsupported method.", truth: false, why: "Backfill supports the walls." },
-            { text: "VCR uses large-diameter vertical holes blasted in horizontal slices toward an undercut.", truth: true, why: "Vertical crater retreat." },
-            { text: "Narrow veins are least sensitive to overbreak.", truth: false, why: "D = ELOS/(W+ELOS) is largest for small W." },
-            { text: "Block caving is a low-cost mass mining method.", truth: true, why: "Gravity does the breaking." },
+            { text: "Shrinkage stoping uses broken ore as a working platform.", truth: true, why: "Only about 20–30 % of the blasted ore is drawn while mining; the rest is the floor." },
+            { text: "Cut-and-fill is a naturally supported method.", truth: false, why: "It is artificially supported: each slice is filled with waste or sand." },
+            { text: "Sublevel open stoping needs host rock stronger than the ore.", truth: true, why: "Its walls get no support; a collapsing hanging wall means heavy dilution." },
+            { text: "Narrow veins are least sensitive to overbreak.", truth: false, why: "The same wall overbreak is a larger share of a narrow stope's tonnes." },
+            { text: "Block caving is a low-cost mass mining method.", truth: true, why: "Once caving starts, gravity breaks the ore with little drilling and blasting." },
           ],
           concept: "Stoping methods",
         },
