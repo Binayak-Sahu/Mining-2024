@@ -377,12 +377,90 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "until such time as a binding agreement has been reached",
         "location": "Reg. 121(2), Gazette p. 223"
+      },
+      {
+        "excerpt": "frame and enforce a code of transport rules",
+        "location": "Reg. 109(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "in languages comprehensible by the workers",
+        "location": "Reg. 109(2)–(3), Gazette p. 219"
+      },
+      {
+        "excerpt": "before introducing any machinery or new operation connected with his mine",
+        "location": "Reg. 110(1), (3), Gazette p. 219"
       }
     ],
     "dgms-circulars": [
       {
         "excerpt": "over the depillared panels and old workings for formation of cracks",
         "location": "DGMS (Tech) circular 22-05-2024, item 9, compilation p. 28"
+      }
+    ],
+    "usbm-ic8792": [
+      {
+        "excerpt": "seam dip, seam thickness, coal properties, percent of coal",
+        "location": "General guidelines, p. 6"
+      },
+      {
+        "excerpt": "developed for flat to slightly inclined",
+        "location": "General guidelines, p. 7"
+      }
+    ],
+    "usbm-ic9282": [
+      {
+        "excerpt": "Shuttle cars in the haulage system make the flow of coal",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "cycle time is lost because of this conventional haulage",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "up to two times that achieved with the intermittent shuttle car",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "Capacity-steady state and surge flow.",
+        "location": "Continuous haulage system characteristics, p. 3"
+      },
+      {
+        "excerpt": "is a criterion that differentiates a continuous system from the noncontinuous one",
+        "location": "Selection criteria, p. 3"
+      },
+      {
+        "excerpt": "light enough to prevent excessive pressure-related problems on the mine floor-roof",
+        "location": "Selection criteria, p. 3"
+      },
+      {
+        "excerpt": "A clean system is safe and productive.",
+        "location": "Characteristics, p. 3"
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "second only to roof in causing death",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "relatively low coefficient of traction",
+        "location": "Track haulage"
+      },
+      {
+        "excerpt": "single track with passing tracks remains the usual system",
+        "location": "Track haulage"
+      },
+      {
+        "excerpt": "Runaway vehicles caused 19 percent of the death toll",
+        "location": "Track haulage, accident experience"
+      },
+      {
+        "excerpt": "unrestricted, uniform overhead clearance, unobstructed side clearance, shelter holes",
+        "location": "Haulage roads"
+      },
+      {
+        "excerpt": "Obstructed side clearance (24), abrupt change of overhead",
+        "location": "Table 1, environment"
       }
     ]
   },
@@ -1025,6 +1103,140 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "assuming that they have all failed",
         "location": "Ground control analysis, p. 3"
+      }
+    ]
+  },
+  "u6-l6": {
+    "usbm-ic8462": [
+      {
+        "excerpt": "risk involved can be reduced by a thorough exploration program",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "bucket-ladder, rotary-cutter, or bucket-wheel excavator",
+        "location": "Mechanical continuous system"
+      },
+      {
+        "excerpt": "transport velocities that must be increased relative to specific gravity",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "the velocity required for capturing the gold can cause excessive abrasion",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "gold particles trapped in bedrock crevices are more difficult to recover",
+        "location": "Hydraulic system, disadvantages"
+      },
+      {
+        "excerpt": "good bedrock cleanup, often so vital in gold placers",
+        "location": "Hydraulic system, disadvantage 6"
+      },
+      {
+        "excerpt": "has been the traditional placer-mining tool",
+        "location": "Mechanical continuous system"
+      },
+      {
+        "excerpt": "more efficient in capturing values that lie on bedrock",
+        "location": "Bucket-line dredge"
+      },
+      {
+        "excerpt": "It is common practice to dig",
+        "location": "Character and contour of bedrock"
+      },
+      {
+        "excerpt": "recovery drops as bedrock becomes more irregular",
+        "location": "Character and contour of bedrock"
+      },
+      {
+        "excerpt": "prospect holes had been drilled on 100-foot centers",
+        "location": "Character and contour of bedrock"
+      },
+      {
+        "excerpt": "has been a standard placer sampling tool since that time",
+        "location": "Churn drill"
+      },
+      {
+        "excerpt": "make sure that the casing is not resting on a boulder",
+        "location": "Churn drill, caution 5"
+      },
+      {
+        "excerpt": "any sample from a hole not cased as it progresses",
+        "location": "Churn drill"
+      },
+      {
+        "excerpt": "mounting interest around the world in offshore mining",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "Dredging the buried reef deposits of dead oyster shells is a simple",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "water saturated or lies wholly under water",
+        "location": "Hydraulic system"
+      },
+      {
+        "excerpt": "hole drilling is standard procedure by engineers experienced in northern",
+        "location": "Churn drill, frozen ground"
+      },
+      {
+        "excerpt": "on or in which the gold is often concentrated",
+        "location": "Evaluation factors"
+      },
+      {
+        "excerpt": "Stripping overburden from offshore tin",
+        "location": "Hydraulic system"
+      }
+    ],
+    "usbm-ic8777": [
+      {
+        "excerpt": "is preferentially leached (dissolved) from the surrounding host rock",
+        "location": "Definition, p. 2"
+      },
+      {
+        "excerpt": "the material has been mechanically transported to prepared areas for leaching",
+        "location": "Definition, p. 2"
+      },
+      {
+        "excerpt": "recovering the pregnant solution",
+        "location": "Process description"
+      },
+      {
+        "excerpt": "beneath the water table which have been located within confined aquifers",
+        "location": "Geology, p. 6"
+      },
+      {
+        "excerpt": "bounded above and below by impermeable mudstones or shales",
+        "location": "Geology, p. 6"
+      },
+      {
+        "excerpt": "from an oxidizing to a reducing environment",
+        "location": "Geology, p. 6"
+      },
+      {
+        "excerpt": "leach solution is confined to the aquifer within the ore zone",
+        "location": "Well construction, p. 13"
+      },
+      {
+        "excerpt": "The movement of lixiviant away from the well field either laterally or vertically",
+        "location": "Appendix C, glossary"
+      },
+      {
+        "excerpt": "used to detect upward migration of lixiviant",
+        "location": "Appendix C, glossary"
+      },
+      {
+        "excerpt": "as an early warning system for a potential lixiviant excursion",
+        "location": "Appendix C, glossary"
+      },
+      {
+        "excerpt": "restoring the quality of ground water after in situ uranium leaching",
+        "location": "Table 2, research projects"
+      },
+      {
+        "excerpt": "inject liquid wastes produced by uranium in situ mining into a deep aquifer",
+        "location": "Appendix C, glossary"
       }
     ]
   },

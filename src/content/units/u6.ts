@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { draw, goaf, shield, stope } from "../sims/u6";
 import { U6L1_FLOW } from "../flows/u6-l1";
 import { U6L1_S7_FLOW } from "../flows/u6-l1-s7";
+import { U6L1_S8_FLOW } from "../flows/u6-l1-s8";
 import { U6L2_FLOW } from "../flows/u6-l2";
 import { U6L3_FLOW } from "../flows/u6-l3";
 import { U6L4_FLOW } from "../flows/u6-l4";
@@ -185,6 +186,44 @@ export const U6: Unit = {
             "Development rules: galleries within 3 m high and 4.8 m wide unless permitted, and pillar centres that grow with depth and gallery width.",
             "Two outlets to the surface, every working seam connected to both; if the connection is blocked, only those restoring it stay below.",
             "Near railways, roads and buildings the Chief Inspector's permission is needed; a disputed boundary is measured from the neighbour's claim.",
+          ],
+        },
+        /* Phase 16 gap g-coal-seam-development: appended stage (index 8); no fitting sim. */
+        {
+          kind: "theory",
+          title: "From face to pit bottom",
+          lines: [
+            "For thick seams, the choice of longwall method weighs dip, thickness, coal properties, recovery and productivity.",
+            "Shuttle-car haulage loses about half of the continuous miner's face cycle to car changes.",
+            "In US coal mines, haulage deaths were second only to roof falls, so roads need clearance and shelter holes; in India the manager works to a written code of transport rules.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "How did the Bureau of Mines study judge continuous haulage?", a: "On reliability above all, then on how much coal it can take in steady running and in surges, how simple it is, how far it reaches and how well it fits the layout. Capital and running cost, toughness against weight on floor and roof, service life, lump size and spillage also count." },
+            { q: "Why not rails on a steep drift?", a: "A wheel on a rail has little traction. Above about 3 % grade, the safety and efficiency of rail haulage suffer, so steeper roads call for a different haulage system." },
+            { q: "What must the manager write down?", a: "A code of transport rules suited to the machines and local conditions, sent to the Regional Inspector (who can order changes), handed to every driver, operator and official and posted in languages the workers understand. Any new machinery or operation also gets its own code of practice before it starts." },
+          ],
+          codex: {
+            id: "u6-facehaulage",
+            title: "Method choice & haulage",
+            bullets: [
+              "Thick-seam longwall method choice: dip, thickness, coal properties, recovery, productivity",
+              "Shuttle cars: intermittent flow; about half the face cycle lost to car change",
+              "Continuous haulage: up to about double output per shift for a successful system",
+              "Haulage criteria: capacity (steady and surge), reach, flexibility, reliability, rugged but light, little spillage",
+              "Rail haulage: poor on grades above about 3 % (low wheel–rail traction); single track with passing tracks",
+              "Transport deaths second only to roof falls in the US study; track-haulage deaths: collisions, run over or crushed, derailments, runaways",
+              "Haulage roads: overhead and side clearance, shelter holes, smooth ribs, sound roof support",
+              "India: code of transport rules; code of practice before new machinery",
+            ],
+            tags: ["haulage", "method choice", "transport rules", "CMR"],
+            sims: ["u6-goaf"],
+          },
+          flow: U6L1_S8_FLOW,
+          flowSummary: [
+            "Thick-seam longwall method choice weighs dip, thickness, coal properties, recovery and productivity.",
+            "Shuttle cars cost about half the face cycle; continuous haulage could give up to double the output, and rail suffers on grades above about 3 %.",
+            "Haulage kills: clear roads and shelter holes, a written code of transport rules, and a code of practice before any new machinery.",
           ],
         },
       ],
