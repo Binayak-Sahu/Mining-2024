@@ -1808,6 +1808,16 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "excerpt": "injecting inert gas into each hole as it is mined",
         "location": "ch. 10, p. 135"
       }
+    ],
+    "zipf-hwm-2005": [
+      {
+        "excerpt": "numerous highwall failures have originated from web pillar failure",
+        "location": "Introduction, p. 2"
+      },
+      {
+        "excerpt": "assuming that they have all failed",
+        "location": "Ground control analysis, p. 3"
+      }
     ]
   },
   "u6-l6": {
