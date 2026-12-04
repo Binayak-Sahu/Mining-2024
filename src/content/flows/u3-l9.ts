@@ -37,7 +37,7 @@ export const U3L9_FLOW: FlowScreen[] = [
     options: ["Displacement-discontinuity boundary elements", "A distinct element model of each block", "One closed-form solution for every pillar", "A 2D finite element section along the panel length"],
     answer: 0,
     why: [
-      "The seam is treated as a thin slit; mining is modelled by removing its stiffness. Codes like MULSIM/NL and LaModel use this for coal panels.",
+      "The seam is treated as a thin slit; mining is modelled by removing its stiffness. Boundary-element codes that model the seam as a thin layer are the ones used for pillar stress across a panel.",
       "Distinct elements suit blocky jointed rock around an opening, not stress across a thin seam.",
       "Single-pillar formulas miss how load shifts across an irregular panel.",
       "A 2D section suits an opening much longer than it is wide; pillar stress varies across the panel in both directions.",
@@ -71,7 +71,7 @@ export const U3L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A long tunnel or shaft can be modelled as a 2D section; a squat chamber needs 3D because its end walls matter. Start with an elastic 3D boundary element run, then choose 2D sections. Advanced 3D finite element work is for specialists.",
+    text: "A long tunnel or shaft can be modelled as a 2D section; a squat chamber needs 3D because its end walls matter. Start with an elastic 3D boundary element run to decide whether 2D sections will do. Advanced 3D finite element work is for specialists.",
     src: ["hoek-pre-ch6"],
   },
   {

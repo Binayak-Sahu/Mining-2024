@@ -559,7 +559,7 @@ export const U3: Unit = {
       id: "u3-l5",
       unitId: "u3",
       title: "Pillar Design: Tributary Area & Strength Formulae",
-      subtitle: "Salamon–Munro and CMRI workbench",
+      subtitle: "Tributary area and Salamon–Munro workbench",
       stages: [
         {
           kind: "theory",
@@ -577,7 +577,7 @@ export const U3: Unit = {
             { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp, average strength over average stress. Published coal practice: about 2 for main development, 1.1–1.3 for panel pillars after retreat." },
           ],
           drawers: [
-            { q: "Why does height weaken pillars?", a: "A pillar carries load through a confined, high-stress core and fails progressively, edges first: spalling starts at its corners and perimeter. Squat pillars (w/h above about 10) keep that core and go on carrying load; slender pillars (below about 4) lose it and can collapse suddenly; in between, pillars tend to squeeze." },
+            { q: "Why does height weaken pillars?", a: "A pillar carries load through a confined, high-stress core and fails progressively, edges first: spalling starts at its corners and perimeter. Squat pillars (w/h above about 10) kept carrying load after yielding, so their trouble shows in the roadways and as bumps; slender pillars (below about 4) can collapse suddenly; in between, pillars tend to squeeze." },
             { q: "Statutory pillar sizes?", a: "CMR 2017 Reg. 111 caps galleries at 4.8 m width and 3 m height without written permission. Reg. 111(4) sets minimum pillar centres by depth and gallery width — e.g. with 4.8 m galleries: 19.5 m (≤ 60 m deep), 21.0 m (60–90), 25.5 m (90–150), 34.5 m (150–240), 45.0 m (240–360), 48.0 m (> 360). Engineered designs must satisfy both the statutory minimum and an adequate FoS." },
           ],
           codex: {
@@ -604,7 +604,7 @@ export const U3: Unit = {
           sim: "u3-pillar",
           start: { H: 400 },
           goal: { text: "Salamon–Munro, H = 400 m, 1.5 ≤ FOS < 1.6", test: (p, o) => p.f === 0 && p.H === 400 && o.fos >= 1.5 && o.fos < 1.6 },
-          insight: "At 400 m and 3 m height you need ~40 m pillars: development extraction drops to ~20 %. Depth is expensive.",
+          insight: "The sim shows ~40 m pillars at 400 m and 3 m height, with development extraction down to ~20 % (the strength constant is the sim's assumption, not a sourced value). Depth is expensive.",
           concept: "Pillar sizing",
         },
         {
@@ -618,7 +618,7 @@ export const U3: Unit = {
           options: ["Up — more coal in the pillar", "Down by ~30 % — strength ∝ h^−0.66", "Unchanged — stress is the same", "To infinity"],
           answer: 1,
           optionWhy: ["Extra height does not add load-bearing width; taller pillars are more slender and weaker.", "", "Stress is the same, but strength falls with height, so FOS must fall.", "No real pillar has infinite FOS; the strength formula falls with h^−0.66."],
-          explain: "Strength scales with h^−0.66, so (3/5)^0.66 ≈ 0.71: about 30 % weaker. In the sim, FOS falls from 1.29 to 0.92 — pillar failure.",
+          explain: "Strength scales with h^−0.66, so (3/5)^0.66 ≈ 0.71: about 30 % weaker. The sim shows FOS falling from 1.29 to 0.92 (strength constant is the sim's assumption, not a sourced value).",
           concept: "Pillar height effect",
         },
         {
@@ -633,7 +633,7 @@ export const U3: Unit = {
         {
           kind: "numeric",
           title: "Check a development panel",
-          problem: "Depth 300 m (γ = 0.025 MPa/m), square pillars 22 m solid, galleries 4.8 m, height 3 m.",
+          problem: "Depth 300 m (γ = 0.025 MPa/m), square pillars 22 m solid, galleries 4.8 m, height 3 m. (The strength constant is the sim's assumption, not a sourced value.)",
           givens: [
             { sym: "H", label: "depth", value: 300, unit: "m" },
             { sym: "w", label: "pillar width", value: 22, unit: "m" },
@@ -642,8 +642,8 @@ export const U3: Unit = {
           ],
           steps: [
             { prompt: "Pillar stress σp", answer: (0.025 * 300 * 26.8 * 26.8) / (22 * 22), unit: "MPa", hint: "0.025*H*(w+B)^2/w^2", explain: "7.5 × 1.484 = 11.1 MPa." },
-            { prompt: "Salamon–Munro strength", answer: smStrength(3, 22), unit: "MPa", hint: "7.176*h^-0.66*w^0.46", explain: "≈ 14.4 MPa." },
-            { prompt: "FOS", answer: smStrength(3, 22) / ((0.025 * 300 * 26.8 * 26.8) / (22 * 22)), unit: "", hint: "s2/s1", explain: "≈ 1.29 — under-designed for long-term stability." },
+            { prompt: "Salamon–Munro strength", answer: smStrength(3, 22), unit: "MPa", hint: "7.176*h^-0.66*w^0.46", explain: "≈ 14.4 MPa with the sim's constant." },
+            { prompt: "FOS", answer: smStrength(3, 22) / ((0.025 * 300 * 26.8 * 26.8) / (22 * 22)), unit: "", hint: "s2/s1", explain: "The sim gives ≈ 1.29, under-designed for long-term stability." },
           ],
           concept: "Pillar FOS numerical",
         },
@@ -673,7 +673,7 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate response?",
               options: [
-                { text: "Withdraw all persons from the panel, fence it off, inform the Manager, monitor convergence and plan strengthening before any re-entry", correct: true, why: "A district found dangerous is evacuated and fenced, and the manager told; a pillar run can come in seconds." },
+                { text: "Withdraw all persons from the panel, fence it off and inform the Manager", correct: true, why: "A district found dangerous is evacuated and fenced, and the manager told; a pillar run can come in seconds." },
                 { text: "Continue loading coal and install a few props", why: "A cascading collapse can be too fast to escape; nobody stays exposed while pillars yield." },
                 { text: "Slice the spalled pillars to recover coal", why: "Taking width off weakens the pillars, and pillars may not be reduced below the statutory dimensions." },
               ],
@@ -760,7 +760,7 @@ export const U3: Unit = {
           options: ["Still ~1.3", "Below 1.0 — failure likely", "Higher — water lubricates nothing", "Exactly 1.0"],
           answer: 1,
           optionWhy: ["Water pressure on the plane cuts the normal force and therefore the friction; FOS cannot stay the same.", "", "Water reduces effective normal stress; it does not help.", "Exactly 1.0 would be a coincidence; the calculation gives about 0.97."],
-          explain: "Frictional resistance drops 40 %: FOS ≈ 0.97. DGMS links many Indian bench and dump failures to ignored bench parameters and geological disturbances, water included.",
+          explain: "The friction term drops 40 % (cohesion is unchanged): FOS ≈ 0.97. DGMS links many Indian bench and dump failures to ignored bench parameters and geological disturbances, water included.",
           concept: "Pore pressure effect",
         },
         {
@@ -784,8 +784,8 @@ export const U3: Unit = {
             { sym: "phi", label: "friction", value: 28, unit: "°" },
           ],
           steps: [
-            { prompt: "W = ½γH²(cotψp − cotψf)", answer: 0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)), unit: "kN/m", hint: "0.5*25*H^2*(1/tan(pp)-1/tan(pf))", explain: "≈ 5160 kN per metre run." },
-            { prompt: "A = H / sinψp", answer: 40, unit: "m", hint: "H/sin(pp)", explain: "40 m." },
+            { prompt: "W = ½γH²(cotψp − cotψf) (derived geometry)", answer: 0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)), unit: "kN/m", hint: "0.5*25*H^2*(1/tan(pp)-1/tan(pf))", explain: "≈ 5160 kN per metre run." },
+            { prompt: "A = H / sinψp (derived geometry)", answer: 40, unit: "m", hint: "H/sin(pp)", explain: "40 m." },
             {
               prompt: "FOS",
               answer: (40 * 40 + 0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)) * Math.cos(30 * deg) * Math.tan(28 * deg)) / (0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)) * Math.sin(30 * deg)),
@@ -799,8 +799,8 @@ export const U3: Unit = {
         {
           kind: "crisis",
           title: "Radar says it's accelerating",
-          alarm: "SSR ALARM — EAST WALL, INVERSE VELOCITY ↓",
-          scenario: "Slope stability radar shows displacement rate on the east wall rising from 2 to 18 mm/h over 12 hours after rain; a new tension crack appeared at the crest. Two shovels and 14 trucks work below.",
+          alarm: "PRISM ALARM — EAST WALL, MOVEMENT RATE RISING",
+          scenario: "Survey prisms show the east wall's movement rate rising from 2 to 18 mm/h over 12 hours after rain; a new tension crack appeared at the crest. Two shovels and 14 trucks work below.",
           seconds: 50,
           telemetry: [
             { label: "Velocity", value: "18 mm/h ↑", tone: "crit" },
@@ -844,7 +844,7 @@ export const U3: Unit = {
           kind: "theory",
           title: "Extraction reaches the surface as a trough",
           lines: [
-            "Houses beyond the edge of a panel can still crack, because subsidence spreads outward past the workings as it reaches the surface.",
+            "Subsidence reaches the surface as a trough that extends past the edge of the workings.",
             "Caving above an extracted panel propagates upward and appears at surface as a subsidence trough bounded by the angle of draw.",
             "Panels narrower than the critical width subside less; at the critical width the full possible subsidence develops at the centre.",
           ],
@@ -864,7 +864,7 @@ export const U3: Unit = {
             title: "Subsidence & dynamic failure",
             bullets: ["Critical width grows with depth; rule of thumb Wc ≈ 2H·tanδ (≈ 1.4H in British coalfields; not confirmed everywhere)", "Measured maximum subsidence: 68 % of seam height (US longwall), 40 % (US room-and-pillar)", "Protective pillars and stowing limit subsidence", "Tension cracks open over panel edges", "Bumps: deep, strong roof and floor, high stress; about 80 % near retreat pillar lines", "Working near railways, roads and buildings needs the Chief Inspector's prior permission"],
             formulas: [
-              { expr: "Wc = 2H·tan δ", meaning: "Critical panel width" },
+              { expr: "Wc = 2H·tan δ", meaning: "Geometric rule of thumb; Deer Creek data did not confirm it." },
               { expr: "Smax = a·m (W ≥ Wc)", meaning: "Maximum subsidence" },
             ],
             tags: ["subsidence", "rockburst", "surface protection"],
@@ -882,7 +882,7 @@ export const U3: Unit = {
           brief: "A village sits above a 120 m-wide, 3 m panel at 200 m. Its structures tolerate at most 0.5 m subsidence. Keep the panel width and depth.",
           sim: "u3-subsidence",
           goal: { text: "Smax ≤ 0.5 m with W ≥ 120 m, H = 200 m, m ≥ 3 m", test: (p, o) => o.S0 <= 0.5 && p.W >= 120 && p.H === 200 && p.m >= 3 },
-          insight: "In the sim only stowing achieves it at full height: filling the void limits subsidence, which is why stowing or protective pillars are used under surface features.",
+          insight: "In the sim (its factors a = 0.8 for caving and 0.15 for stowing are assumed values, not sourced) only stowing achieves it at full height: filling the void limits subsidence, which is why stowing or protective pillars are used under surface features.",
           concept: "Stowing vs caving",
         },
         {
@@ -906,7 +906,7 @@ export const U3: Unit = {
           target: ["Wc", "=", "2", "·", "H", "·", "tan δ"],
           distractors: ["sin δ", "H²", "/"],
           accept: [["Wc", "=", "2", "·", "tan δ", "·", "H"]],
-          formula: { expr: "Wc = 2H·tan δ", meaning: "Panel width at which full subsidence develops.", vars: "δ angle of draw" },
+          formula: { expr: "Wc = 2H·tan δ", meaning: "Geometric rule of thumb; Deer Creek data did not confirm it.", vars: "δ angle of draw" },
           concept: "Critical width",
         },
         {
@@ -917,10 +917,10 @@ export const U3: Unit = {
             { sym: "W", label: "panel width", value: 150, unit: "m" },
             { sym: "m", label: "height", value: 3, unit: "m" },
             { sym: "H", label: "depth", value: 250, unit: "m" },
-            { sym: "a", label: "subsidence factor", value: 0.8, unit: "" },
+            { sym: "a", label: "subsidence factor (sim/assumed value)", value: 0.8, unit: "" },
           ],
           steps: [
-            { prompt: "Critical width", answer: 2 * 250 * Math.tan(30 * deg), unit: "m", hint: "2*H*tan(30)", explain: "288.7 m — so 150 m is sub-critical." },
+            { prompt: "Critical width", answer: 2 * 250 * Math.tan(30 * deg), unit: "m", hint: "2*H*tan(30)", explain: "288.7 m by the rule of thumb, so 150 m is sub-critical." },
             { prompt: "Super-critical Smax a·m", answer: 2.4, unit: "m", hint: "a*m", explain: "2.4 m would occur for W ≥ Wc." },
           ],
           concept: "Subsidence numerical",
@@ -937,7 +937,7 @@ export const U3: Unit = {
               prompt: "Best technical option?",
               options: [
                 { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Filling the void or leaving pillars limits subsidence, as protective pillars did under a US creek." },
-                { text: "Cave fast so subsidence finishes quickly", why: "Speed does not reduce damage." },
+                { text: "Cave fast so subsidence finishes quickly", why: "Faster caving does not stop the surface subsiding; only stowing or leaving pillars limits it." },
                 { text: "Extract only at night", why: "Irrelevant to subsidence." },
               ],
             },
@@ -945,7 +945,7 @@ export const U3: Unit = {
               label: "Statutory",
               prompt: "Before extraction starts…",
               options: [
-                { text: "Obtain prior permission from DGMS for working beneath surface features, with a subsidence prediction and monitoring plan", correct: true, why: "Working near railways, public roads and buildings needs the Chief Inspector's prior written permission, with plans, and their stability must not be endangered." },
+                { text: "Obtain the Chief Inspector's prior written permission, with plans, for working beneath surface features", correct: true, why: "Working near railways, public roads and buildings needs the Chief Inspector's prior written permission, with plans, and their stability must not be endangered." },
                 { text: "Inform the villagers only", why: "Community notice does not replace statutory permission." },
                 { text: "No permission needed if the depth exceeds 100 m", why: "The rule has no depth exemption." },
               ],
@@ -1030,7 +1030,7 @@ export const U3: Unit = {
               "Domain methods: FEM/FDM continuum; distinct elements for blocky jointed rock",
               "Hybrid: non-linear near field linked to boundary-element far field",
               "Implicit solvers for linear problems; explicit for strongly non-linear",
-              "Displacement discontinuity for tabular seams (MULSIM/NL, LaModel)",
+              "Displacement discontinuity (MULSIM/NL) and quasi-3D boundary elements (LaModel) for tabular seams",
               "2D for long openings; 3D when end walls matter",
               "Verify and tune with instruments on the modelled section",
             ],

@@ -89,7 +89,7 @@ export const U3L5_FLOW: FlowScreen[] = [
     answer: 0,
     why: [
       "Coal-mine cascades have all had pillars below w/h 3, panels at least five pillars wide, and no substantial barrier pillars.",
-      "Squat pillars keep a confined core and go on carrying load as they yield; their trouble shows up in the roadways and as bumps.",
+      "Squat pillars went on carrying load after yielding; their trouble shows in the roadways and as bumps.",
       "Recorded cascades needed panels at least five pillars (80 m) wide, so the pillars carried their full tributary load.",
       "Barrier pillars shield the panel pillars from full load and stop a failure spreading beyond one panel.",
     ],
@@ -98,7 +98,7 @@ export const U3L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Width-to-height ratio sets the failure style. Slender pillars, below about 4, can collapse suddenly. Intermediate ones tend to squeeze: pillars crush, roof caves, floor heaves. Squat pillars, above about 10, keep a confined core but the roadways fail, and they can bump.",
+    text: "Width-to-height ratio sets the failure style. Slender pillars, below about 4, can collapse suddenly. Intermediate ones tend to squeeze: pillars crush, roof caves, floor heaves. Squat pillars, above about 10, tend to fail at the roadways, and they can bump.",
     src: ["mark-pillar-sota"],
   },
   {

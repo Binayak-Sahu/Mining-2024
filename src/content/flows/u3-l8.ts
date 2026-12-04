@@ -43,7 +43,7 @@ export const U3L8_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "Displacement first. A roof-to-floor extensometer on a standing support measures convergence. A multipoint roof extensometer, anchors at bolted or bedding horizons, shows which layers separate. A borehole extensometer in a pillar or rib tracks its dilation. Geophones record mining-induced seismicity.",
-    src: ["niosh-minoski-2024"],
+    src: ["niosh-minoski-2024", "niosh-larson-2000"],
   },
   {
     kind: "explain",
@@ -109,7 +109,7 @@ export const U3L8_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Birds are a known cause of false alarms, but a silenced alarm cannot warn of real movement on a cracked bench.",
-      "Birds do cause false alarms, so keep wildlife off the wire, correct for temperature, and confirm movement by survey prisms before trusting or dismissing an alarm.",
+      "Birds do cause false alarms, so keep wildlife off the wire and correct readings for temperature; a silenced monitor warns of nothing.",
       "Longer wires sag and add error; about 60 m is the practical limit.",
       "A threshold is set from the study's warning levels, not raised to hide nuisance alarms.",
     ],
