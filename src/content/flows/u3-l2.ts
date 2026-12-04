@@ -106,8 +106,8 @@ export const U3L2_FLOW: FlowScreen[] = [
     answer: 0,
     why: [
       "With zero confinement the core may fail by axial splitting rather than shear, and Hoek–Brown covers shear only; so 3 to 5 triaxial tests are wanted too.",
-      "Presses easily break rock cores; capacity is not the problem.",
-      "Dry rock has plenty of strength; dryness is not the issue.",
+      "Hoek's concern is the failure mode at zero confinement, not press capacity.",
+      "Hoek's concern is the failure mode, not moisture.",
       "No fixed error factor is involved; the problem is the failure mode.",
     ],
     concept: "Uniaxial tests are unreliable",

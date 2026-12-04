@@ -2245,6 +2245,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "rock mass weathering and the influence of water usually are not significant",
         "location": "Engineering rock mass classification"
+      },
+      {
+        "excerpt": "The first quotient (RQD/Jn), representing the structure of the rock mass",
+        "location": "Q, after eq. 2"
       }
     ],
     "hoek-pre-ch5": [

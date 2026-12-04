@@ -40,7 +40,7 @@ export const U3: Unit = {
           hotspots: [
             { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Below K ≈ 0.33 the crown is in tension; high horizontal stress overloads it in compression — cutter roof or guttering in laminated shale." },
             { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the sidewalls carry up to 3p, and spalls start at these points of peak compression." },
-            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Measured K is high near the surface and falls with depth; the major horizontal stress is often two to three times the vertical." },
+            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Measured K is high near the surface and falls with depth; at depths under about 800 m the major horizontal stress in US coal measures is often two to three times the vertical." },
             { x: 368, y: 62, title: "Failure map", body: "Tension cracks come first, at low stress. Spalling starts once boundary compression passes about 45 % of the intact UCS." },
           ],
           drawers: [
@@ -60,7 +60,7 @@ export const U3: Unit = {
           },
           flow: U3L1_FLOW,
           flowSummary: [
-            "Rock at depth carries vertical stress (weight × depth) and horizontal stress, largely tectonic, that is often bigger near the surface.",
+            "Rock at depth carries vertical stress (weight × depth) and horizontal stress, largely tectonic, whose ratio to vertical stress is highest near the surface.",
             "An opening crowds stress onto its boundary: up to p(3 − K) at the sidewalls, p(3K − 1) at the crown, which turns tensile below K ≈ 0.33.",
             "High horizontal stress loads roof and floor: drive headings along it, because those across it suffer cutter roof in laminated shale.",
           ],
@@ -168,7 +168,7 @@ export const U3: Unit = {
           ],
           sim: "u3-failure",
           hotspots: [
-            { x: 267, y: 107, title: "Hoek–Brown envelope", body: "σ1 = σ3 + σci(mb·σ3/σci + s)^a. GSI and disturbance D set mb, s and a." },
+            { x: 267, y: 107, title: "Hoek–Brown envelope", body: "σ1 = σ3 + σci(mb·σ3/σci + s)^a. GSI sets mb, s and a; D (blast damage) modifies mb and s only." },
             { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). A straight line, so it matches the curved Hoek–Brown envelope only over the σ3 range it was fitted to." },
             { x: 96, y: 186, title: "Working confinement", body: "At an opening's boundary σ3 is zero, and failure starts there; deeper in, confinement rises. Fit to the σ3 range the problem actually sees." },
           ],
@@ -307,7 +307,7 @@ export const U3: Unit = {
           brief: "The rock rates Fair. Which engineering levers (drainage, layout orientation) or better ground could push it to Good?",
           sim: "u3-rmr",
           goal: { text: "Adjusted RMR ≥ 61 (Class II)", test: (_, o) => o.rmr >= 61 },
-          insight: "Drainage (water rating) and drive orientation are the two factors an engineer can change; the rest are geology.",
+          insight: "Water and joint orientation both feed the RMR sum, so drainage and heading direction can shift the class.",
           concept: "RMR parameters",
         },
         {
@@ -326,17 +326,17 @@ export const U3: Unit = {
         },
         {
           kind: "equation",
-          title: "Forge the RMR–Q bridge",
-          intuition: ["Q is logarithmic; RMR is linear", "So RMR ∝ ln Q", "Q = 1 corresponds to RMR ≈ 44"],
-          target: ["RMR", "=", "9", "·", "ln Q", "+", "44"],
-          distractors: ["log Q", "−", "Q²"],
-          accept: [["RMR", "=", "44", "+", "9", "·", "ln Q"]],
-          formula: { expr: "RMR ≈ 9·ln Q + 44", meaning: "Bieniawski's correlation between RMR and Q.", vars: "Q Barton rock-mass quality" },
-          concept: "RMR-Q correlation",
+          title: "Assemble Barton's Q",
+          intuition: ["Q rises with block size: RQD/Jn", "Q rises with inter-block shear strength: Jr/Ja", "Q falls with active stress: Jw/SRF"],
+          target: ["Q", "=", "(", "RQD/Jn", ")", "×", "(", "Jr/Ja", ")", "×", "(", "Jw/SRF", ")"],
+          distractors: ["+", "Ja/Jr", "SRF/Jw"],
+          accept: [["Q", "=", "(", "Jr/Ja", ")", "×", "(", "RQD/Jn", ")", "×", "(", "Jw/SRF", ")"]],
+          formula: { expr: "Q = (RQD/Jn) × (Jr/Ja) × (Jw/SRF)", meaning: "Q multiplies block size, inter-block shear strength and active stress.", vars: "Q Barton rock-mass quality" },
+          concept: "Barton's Q",
         },
         {
           kind: "numeric",
-          title: "Score Q and convert",
+          title: "Score Q",
           problem: "Logging gives RQD 70, Jn 9 (three joint sets), Jr 1.5, Ja 2, Jw 1, SRF 1.",
           givens: [
             { sym: "RQD", label: "RQD", value: 70, unit: "%" },
@@ -345,8 +345,7 @@ export const U3: Unit = {
             { sym: "Ja", label: "alteration", value: 2, unit: "" },
           ],
           steps: [
-            { prompt: "Q", answer: (70 / 9) * (1.5 / 2), unit: "", hint: "(RQD/Jn)*(Jr/Ja)*(1/1)", explain: "7.78 × 0.75 = 5.83 — 'Fair'." },
-            { prompt: "Equivalent RMR", answer: 9 * Math.log((70 / 9) * 0.75) + 44, unit: "", hint: "9*ln(s1)+44", explain: "≈ 59.9 — upper Class III." },
+            { prompt: "Q", answer: (70 / 9) * (1.5 / 2), unit: "", hint: "(RQD/Jn)*(Jr/Ja)*(1/1)", explain: "7.78 × 0.75 = 5.83." },
           ],
           concept: "Q numerical",
         },
@@ -398,7 +397,7 @@ export const U3: Unit = {
           kind: "theory",
           title: "Thin layers sag; clamped layers span",
           lines: [
-            "Five thin shale layers sag like loose pages; bolt them into one thick beam and it resists bending far better.",
+            "Five thin shale layers sag like loose pages; if bolts clamp them into one thick beam, it resists bending far better.",
             "A laminated roof behaves like a stack of thin beams on weak bedding planes: each lamina bends on its own, and wider spans weaken it further.",
             "Bolts either suspend the weak layer from strong strata above, or clamp the laminae so they act as one thick beam — beam building.",
           ],
@@ -413,7 +412,7 @@ export const U3: Unit = {
           drawers: [
             { q: "Which mechanism applies?", a: "The ground decides, not the bolt type: skin control for strong, lightly stressed roof; suspension where a strong bed is in reach; beam building where none is; cables or standing support where the roof is very weak or stress very high. Higher stress can push a roof from one mode to the next." },
             { q: "Why do intersections fall more?", a: "Intersections have the widest spans and wider spans need longer bolts, yet most mines use the same bolt length there. In US coal mines intersections were up to 10 times more likely to collapse, foot for foot, than entries." },
-            { q: "Tension or length?", a: "Disputed. Some argue tension clamps laminated beds into a stiffer beam; others note a 100 kN preload gives only about 70 kPa of confinement. In a 37-mine study, longer bolts had the lower fall rate 84 % of the time." },
+            { q: "Tension or length?", a: "Disputed. Some argue tension clamps laminated beds into a stiffer beam; others note a 100 kN preload gives only about 70 kPa of confinement. In a NIOSH roof-fall study, at 13 mines that used two bolt lengths in similar roof, the longer bolts had the lower fall rate 84 % of the time." },
           ],
           codex: {
             id: "u3-bolting",
@@ -429,7 +428,7 @@ export const U3: Unit = {
           flowSummary: [
             "The ground picks the mechanism: suspension hangs weak roof from a strong bed (300 mm anchorage); beam building ties loose layers together.",
             "Dead-weight design gives load per bolt, but real loads are often double; longer bolts cut falls, especially at wide intersections.",
-            "Telltales show movement within and above the bolts; movement above them means withdraw persons and anchor higher.",
+            "Telltales show movement within and above the bolts; movement above them is a danger that cannot be removed at once: withdraw persons, then anchor higher.",
           ],
         },
         {
@@ -451,7 +450,7 @@ export const U3: Unit = {
           question: "Maximum bending stress becomes…",
           options: ["Unchanged", "About ⅕ — the composite beam is 5× thicker", "5× higher", "Zero"],
           answer: 1,
-          optionWhy: ["Bolting changes the beam: one 5× thicker beam is far stiffer than five loose layers.", "", "That is the unbolted case; bolting reduces the bending stress.", "Self-weight still bends any beam; stress drops but never to zero."],
+          optionWhy: ["In the sim's idealised model, one 5× thicker beam is far stiffer than five loose layers.", "", "That is the unbolted case; bolting reduces the bending stress.", "Self-weight still bends any beam; stress drops but never to zero."],
           explain: "In the sim's beam model the peak stress drops from ~1.2 MPa to ~0.24 MPa: one thick beam resists bending far better than five loose layers. That is beam building.",
           concept: "Beam building",
         },
@@ -501,14 +500,14 @@ export const U3: Unit = {
               options: [
                 { text: "Bed separation is occurring above the bolted horizon — the whole bolted beam is detaching", correct: true, why: "Movement beyond bolt length means bolts are not anchored in stable strata." },
                 { text: "Bolts are overtightened", why: "Over-tensioning does not produce separation above anchors." },
-                { text: "Instrument fault — ignore", why: "Red-band readings must be treated as real until proven otherwise." },
+                { text: "Instrument fault — ignore", why: "Movement above the bolts is evidence of roof failing beyond their reach." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw persons, barricade the junction, report it and anchor longer support above the separation", correct: true, why: "Movement above the bolts passes the action level; anchorage must reach above the failing height, e.g. cable bolts." },
+                { text: "Withdraw persons, fence off the junction and anchor longer support above the separation", correct: true, why: "Movement of 28 mm above the bolts exceeds the typical 10–25 mm above-bolt action level; anchorage must reach above the failing height, e.g. cable bolts." },
                 { text: "Keep production and re-read the tell-tale next shift", why: "Persons remain exposed to a detaching roof." },
                 { text: "Add one more 1.8 m bolt", why: "Same length cannot reach above the separation." },
               ],
@@ -529,7 +528,7 @@ export const U3: Unit = {
           hotspots: [],
           drawers: [
             { q: "When does stress need measuring?", a: "In strong rock at shallow depth stress problems may not matter. Where analysis predicts significant failure and high support costs, a site stress-measurement project is probably justified." },
-            { q: "Why keep intersections tight?", a: "Shaving pillar corners widens the span. In very competent roof that matters little; in weaker roof it can be disastrous. At deep cover, pillar sloughing alone widened intersection spans by about 0.6 m on average." },
+            { q: "Why keep intersections tight?", a: "Shaving pillar corners widens the span. In very competent roof that matters little; in weaker roof it can be disastrous. At deep cover, intersection spans averaged about 0.6 m wider than at shallow cover, due to pillar sloughing." },
             { q: "What is in a support plan?", a: "For each working place: the type, specification and interval of supports. It also covers monitoring of support performance, measurement of strata behaviour, temporary support and clearing of falls. The Regional Inspector can order changes." },
           ],
           codex: {
