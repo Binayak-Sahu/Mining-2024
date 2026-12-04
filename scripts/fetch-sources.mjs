@@ -128,3 +128,29 @@ for (const [id, lecs] of Object.entries(SMT)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// ---- p16 run 7: U4 ----
+// NPTEL Surface Mining Technology lectures 11–20 (drilling and surface blasting), same transcript format as nptel-smt.
+const SMT_DB = { "u4-nptel-smt-db": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20] };
+for (const [id, lecs] of Object.entries(SMT_DB)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_SMT}${String(n).padStart(2, "0")}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

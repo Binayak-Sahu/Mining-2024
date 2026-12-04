@@ -784,6 +784,142 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u4-l1": {
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "the purpose of drilling is to place the explosive inside the rock mass",
+        "location": "Lecture 11, purpose of drilling"
+      },
+      {
+        "excerpt": "one is the rotary percussive drilling and another is the rotary drilling",
+        "location": "Lecture 11, classification"
+      },
+      {
+        "excerpt": "rotary percussive drilling is carried out using basically 4 actions",
+        "location": "Lecture 11, four actions"
+      },
+      {
+        "excerpt": "after each hammering action, you have to rotate the bit little bit",
+        "location": "Lecture 11, rotation"
+      },
+      {
+        "excerpt": "so, that it can always be in touch with the rock surface",
+        "location": "Lecture 11, feed"
+      },
+      {
+        "excerpt": "two purposes of the flushing one is to take out that sludge",
+        "location": "Lecture 11, flushing"
+      },
+      {
+        "excerpt": "second purpose is to cool down the bit",
+        "location": "Lecture 11, flushing"
+      },
+      {
+        "excerpt": "hammer is provided just above the drill bit",
+        "location": "Lecture 11, top hammer vs DTH"
+      },
+      {
+        "excerpt": "because the hammering action will become inefficient",
+        "location": "Lecture 11, comparison of three systems"
+      },
+      {
+        "excerpt": "the penetration rate often low for deep holes",
+        "location": "Lecture 12, factors influencing penetration"
+      },
+      {
+        "excerpt": "it is little bit effective for a better deep holes",
+        "location": "Lecture 11, comparison of three systems"
+      },
+      {
+        "excerpt": "rotary drill is basically penetrating by eroding the rock through abrasion",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "on rolling with the rock it is shearing the rock",
+        "location": "Lecture 12, tricone roller bit"
+      },
+      {
+        "excerpt": "after the hammering the rock at this position is basically fractured",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "So deep and large dia holes, you can opt for the rotary drilling",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "we go for rotary percussive drilling specially designed for the hard rocks",
+        "location": "Lecture 11, rotary percussive"
+      },
+      {
+        "excerpt": "deviation occurs very high because of the percussive actions",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "strength, abrasivity, grain size and shape and hardness",
+        "location": "Lecture 12, rock properties"
+      },
+      {
+        "excerpt": "rock strength is high the penetration rate you will obtain is less",
+        "location": "Lecture 12"
+      },
+      {
+        "excerpt": "if the abrasivity is high, then your tip loss is more",
+        "location": "Lecture 12"
+      },
+      {
+        "excerpt": "if the low thrust is given then the penetration rate will suffer",
+        "location": "Lecture 12, machine parameters"
+      },
+      {
+        "excerpt": "diameter is more than the penetration will be less",
+        "location": "Lecture 12"
+      },
+      {
+        "excerpt": "drilling rate is basically a little bit lower than the penetration rate",
+        "location": "Lecture 13, penetration vs drilling rate"
+      },
+      {
+        "excerpt": "cross bits is very very commonly used in the hard rock conditions",
+        "location": "Lecture 12, drill bits"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "using bits which are sharp and of proper shape",
+        "location": "Reg. 143(13)(b)(i), Gazette p. 237"
+      },
+      {
+        "excerpt": "a jet of water shall be directed on to the cutting edge",
+        "location": "Reg. 143(13)(b)(ii)"
+      },
+      {
+        "excerpt": "water shall be turned on before turning on compressed air to the drill",
+        "location": "Reg. 143(13)(b)(ii)"
+      }
+    ],
+    "niosh-ri9689": [
+      {
+        "excerpt": "The best method for dust control in surface drilling is to use wet drilling",
+        "location": "Ch. 3, Wet Drilling, p. 80"
+      },
+      {
+        "excerpt": "water droplets trap dust particles",
+        "location": "Ch. 3, p. 81"
+      },
+      {
+        "excerpt": "too much water creates operational problems",
+        "location": "Ch. 3, pp. 81–82"
+      },
+      {
+        "excerpt": "shortens their lives by 50 percent or more",
+        "location": "Ch. 3, Disadvantages to Wet Drilling, p. 82"
+      },
+      {
+        "excerpt": "the use of water may improve the penetration rate of percussion drilling",
+        "location": "Ch. 3, Advantages to Wet Drilling, p. 81"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

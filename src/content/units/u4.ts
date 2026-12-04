@@ -1,5 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { kuzRam, penetration } from "../sims/u4";
+import { U4L1_FLOW } from "../flows/u4-l1";
 
 export const U4: Unit = {
   id: "u4",
@@ -20,26 +21,32 @@ export const U4: Unit = {
           kind: "theory",
           title: "Every drill is an energy delivery system",
           lines: [
-            "The same hammer drill that flies through the first 6 m crawls at 30 m: energy leaks out at every rod coupling.",
-            "Percussive drills crush rock under the bit by impact and chip it as the bit indexes round; rotary drills crush or shear it under thrust and torque.",
-            "Penetration rate is simply the power that reaches the rock divided by the energy needed per cubic metre — so where the hammer sits matters.",
+            "The same top-hammer drill that flies through the first few metres slows in a deep hole: struck at the top of the rods, its hammering grows inefficient with depth.",
+            "Percussive drills crack the rock with blows and turn the bit a little between them; rotary drills only turn, wearing the rock away by abrasion and shear.",
+            "Penetration falls with stronger and more abrasive rock, too little thrust and a larger hole, so where the hammer sits and which rig you choose matter.",
           ],
           sim: "u4-drill",
           hotspots: [
-            { x: 92, y: 19, title: "Top-hammer", body: "Hammer at the surface sends a stress wave down the drill string. Each coupling reflects and absorbs part of it — efficiency falls with depth." },
-            { x: 118, y: 50, title: "Rod couplings", body: "Every 3.6 m rod adds a joint. Top-hammer suits short benches and small diameters (≤ ~115 mm)." },
-            { x: 300, y: 57, title: "Penetration comparison", body: "DTH puts the hammer directly behind the bit: no string losses, straight holes, good in hard rock at depth. Rotary tricone excels in soft–medium rock and large diameters." },
-            { x: 289, y: 189, title: "Energy at the bit", body: "η·P is the useful power. Specific energy SE rises with rock strength." },
+            { x: 92, y: 19, title: "Top-hammer", body: "The hammer strikes the top of the rod string, and the blow must travel down every rod to the bit. In deep holes this hammering grows inefficient, so penetration falls." },
+            { x: 118, y: 50, title: "Rod couplings", body: "A deeper hole needs more rods joined by couplings. Adding and removing rods is non-productive time, so the drilling rate stays below the penetration rate." },
+            { x: 300, y: 57, title: "Penetration comparison", body: "DTH puts a powered hammer just above the bit, so it copes better than top-hammer in deeper holes. Rotary drills cut by abrasion and suit deep, large-diameter holes." },
+            { x: 289, y: 189, title: "Energy at the bit", body: "Penetration falls as rock strength and abrasivity rise, when thrust is too low, and as the hole diameter grows." },
           ],
           drawers: [
-            { q: "How does a percussive bit break rock?", a: "Impact drives button inserts into the rock: a crushed zone forms under each button and radial cracks extend outward. Rotation (indexing) between blows lets adjacent craters coalesce, chipping out the rock between them." },
-            { q: "Why does rotary drilling struggle in hard rock?", a: "Tricone teeth must exceed the compressive strength locally by thrust alone; above ~100–150 MPa the required weight-on-bit and bearing loads become impractical, so specific energy soars." },
-            { q: "Dust from drilling?", a: "Drilling generates respirable silica dust. Mine regulations require dust suppression — wet drilling (water flushing) or effective dust extraction — wherever drilling is done." },
+            { q: "How does a percussive bit break rock?", a: "Each blow fractures the rock under the bit and the cracks spread, so chips break away. The bit is turned a little after every blow so the next one meets fresh rock, the rotating bit grinds the chips to powder, thrust keeps it on the rock, and flushing lifts the cuttings out and cools the bit." },
+            { q: "Why does rotary drilling struggle in hard rock?", a: "A rotary bit has no hammer: it wears the rock away by abrasion, and a tricone bit rolls and shears it. Stronger rock drills slower, and rotary-percussive drilling is the method designed for hard rock. Rotary is at its best in deep, large-diameter holes." },
+            { q: "Dust from drilling?", a: "CMR 2017 wants drilling dust cut at the source: sharp, well-shaped bits, suitable pressure, holes kept clear and, except in naturally wet ground, a water jet on the cutting edge (or an approved equal device) throughout drilling; on a pneumatic drill the water goes on before the air. NIOSH rates wet drilling the best dust control for surface drills." },
+          ],
+          flow: U4L1_FLOW,
+          flowSummary: [
+            "A rotary-percussive drill strikes, turns, thrusts and flushes; a top-hammer slows in deep holes, where a DTH hammer just above the bit does better.",
+            "Rotary drills cut by abrasion and shear and suit deep, large holes; stronger or more abrasive rock, low thrust and a larger diameter all cut penetration.",
+            "Drilling rate is below penetration rate (rod changes, set-up); drilling dust is fought with a metered water jet at the cutting edge.",
           ],
           codex: {
             id: "u4-drilling",
             title: "Rock drilling mechanics",
-            bullets: ["Percussive: crush + radial cracks + indexing chips", "Top-hammer loses energy at each coupling (depth-limited)", "DTH: hammer behind bit, straight holes, hard rock", "Rotary tricone: crushing under thrust; soft–medium rock, large Ø", "Rotary drag bits: shear soft rock (coal)", "Wet drilling or dust extraction is mandatory for dust control"],
+            bullets: ["Rotary-percussive: blow, small turn, thrust, flushing", "Top-hammer: hammering grows inefficient in deep holes", "DTH: hammer just above the bit, better at depth", "Rotary: abrasion and shear (tricone rolls and shears); deep, large Ø", "Penetration falls with strength, abrasivity, low thrust, larger Ø", "Water jet on the cutting edge while drilling stone (CMR 2017)"],
             formulas: [{ expr: "PR = η·P / (A·SE)", meaning: "Penetration rate from delivered power and specific energy" }],
             tags: ["drilling", "DTH", "rotary"],
           },
@@ -50,7 +57,7 @@ export const U4: Unit = {
           brief: "In 150 MPa granite, a top-hammer drills faster at shallow depth. Find the hole depth at which DTH overtakes it.",
           sim: "u4-drill",
           goal: { text: "Top-hammer, UCS 150 MPa, shallowest depth (≤ 17 m) where it becomes slower than DTH", test: (p, o) => p.m === 0 && p.ucs === 150 && o.th < o.dth && p.depth <= 17 },
-          insight: "Around 15–16 m the coupling losses (≈ 10 % per rod) hand the advantage to DTH — why deep benches and pre-split holes use DTH rigs.",
+          insight: "In this model DTH takes over around 15–16 m: the top-hammer's blows reach the bit less effectively as rods are added, while the DTH hammer sits just above the bit. That is why DTH suits deeper holes.",
           concept: "Top-hammer vs DTH",
         },
         {
@@ -61,10 +68,10 @@ export const U4: Unit = {
           before: { m: 2, ucs: 50 },
           after: { m: 2, ucs: 200 },
           question: "Penetration rate changes by about…",
-          options: ["Halves", "Falls ~10× — rotary crushing specific energy grows faster than strength", "Stays the same", "Increases"],
+          options: ["Halves", "Falls about tenfold", "Stays the same", "Increases"],
           answer: 1,
-          optionWhy: ["Halving assumes penetration ∝ 1/UCS; rotary specific energy grows faster than strength.", "", "A dyke three times stronger always slows the bit.", "Harder rock never drills faster with the same rig."],
-          explain: "0.78 → 0.08 m/min. Switch to DTH (or blast the dyke separately) rather than grinding through.",
+          optionWhy: ["The sim's rotary model slows far more than in step with strength.", "", "Stronger rock gives a lower penetration rate.", "Stronger rock never drills faster with the same rig."],
+          explain: "0.78 → 0.08 m/min in the sim. Stronger rock drills slower, and rotary-percussive drilling is the method designed for hard rock: switch to a DTH rig rather than grinding through.",
           concept: "Rotary limits",
         },
         {
@@ -99,11 +106,11 @@ export const U4: Unit = {
           title: "Drilling rapid-fire",
           seconds: 45,
           cards: [
-            { text: "DTH hammers avoid energy loss along the drill string.", truth: true, why: "The hammer sits directly behind the bit." },
-            { text: "Top-hammer drilling efficiency improves with hole depth.", truth: false, why: "It falls — couplings absorb energy." },
-            { text: "Rotary tricone drilling suits soft-to-medium rock in large diameters.", truth: true, why: "Crushing under thrust is efficient there." },
-            { text: "Dry drilling without dust suppression is acceptable in short shifts.", truth: false, why: "Dust suppression (wet drilling/extraction) is required regardless of shift length." },
-            { text: "Indexing (bit rotation between blows) lets adjacent craters join.", truth: true, why: "That is how percussive drilling chips rock." },
+            { text: "A DTH hammer strikes the bit from just above it, down in the hole.", truth: true, why: "Top-hammers strike the top of the rods instead." },
+            { text: "Top-hammer drilling gets more efficient as the hole deepens.", truth: false, why: "The hammering grows inefficient in deep holes." },
+            { text: "Rotary drilling suits deep, large-diameter holes.", truth: true, why: "It cuts by abrasion and shear under steady thrust." },
+            { text: "Dry drilling in stone is fine for a short shift.", truth: false, why: "Outside naturally wet ground, a water jet (or approved equal) runs throughout drilling." },
+            { text: "A percussive bit is turned a little after each blow.", truth: true, why: "So every blow meets fresh rock and the hole stays round." },
           ],
           concept: "Drilling",
         },
