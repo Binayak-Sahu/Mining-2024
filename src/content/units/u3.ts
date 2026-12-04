@@ -3,6 +3,7 @@ import { U3L1_FLOW } from "../flows/u3-l1";
 import { U3L2_FLOW } from "../flows/u3-l2";
 import { U3L3_FLOW } from "../flows/u3-l3";
 import { U3L4_FLOW } from "../flows/u3-l4";
+import { U3L4_S6_FLOW } from "../flows/u3-l4-s6";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -510,6 +511,42 @@ export const U3: Unit = {
           ],
           debrief: "Tell-tales are cheap early warnings. Movement above the bolt horizon calls for longer anchorage, not more of the same bolt.",
           concept: "Bed separation monitoring",
+        },
+        /* Phase 16 gap g-mine-geomech-design: appended stage (index 6); no fitting sim. */
+        {
+          kind: "theory",
+          title: "Designing a roadway in rock",
+          lines: [
+            "Roadway design runs geology first, then stress, then layout: rate the roof, judge the stress from depth and mining, then choose direction, span and shape.",
+            "No formula designs the support reliably, so measurement closes the loop: extensometers show how high the roof fails, and bolts are lengthened to anchor above it.",
+            "In coal mines the result is written into a Strata Control and Monitoring Plan with a support plan, revised whenever conditions change.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "When does stress need measuring?", a: "In strong rock at shallow depth stress problems may not matter. Where analysis predicts significant failure and high support costs, a site stress-measurement project is probably justified." },
+            { q: "Why keep intersections tight?", a: "Shaving pillar corners widens the span. In very competent roof that matters little; in weaker roof it can be disastrous. At deep cover, pillar sloughing alone widened intersection spans by about 0.6 m on average." },
+            { q: "What is in a support plan?", a: "For each working place: the type, specification and interval of supports. It also covers monitoring of support performance, measurement of strata behaviour, temporary support and clearing of falls. The Regional Inspector can order changes." },
+          ],
+          codex: {
+            id: "u3-roadway-design",
+            title: "Roadway design in rock",
+            bullets: [
+              "Geology first: rate the roof, treat faults and transition zones separately",
+              "Stress next: depth, stream valleys, heading direction, retreat and multi-seam mining",
+              "Layout: drive along σH, keep intersection spans tight, avoid sharp floor corners in poor rock",
+              "Boundary rating with big stress changes coming → heavier support",
+              "Models as controlled experiments; measurement checks the design",
+              "SCAMP + support plan: type, specification, interval; revised as conditions change",
+            ],
+            tags: ["roadway design", "support plan", "strata control"],
+            sims: ["u3-bolt"],
+          },
+          flow: U3L4_S6_FLOW,
+          flowSummary: [
+            "Design runs geology, then stress (depth, valleys, direction, retreat mining), then layout: direction, tight intersections, shape.",
+            "No model or formula designs the support on its own: measure how high the roof fails and anchor above it.",
+            "Coal mines record the design in a Strata Control and Monitoring Plan with a support plan, revised when conditions change.",
+          ],
         },
       ],
     },

@@ -1285,6 +1285,46 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "above the highest level in the roof where failure is occurring",
         "location": "Design by measurement"
+      },
+      {
+        "excerpt": "Special features, such as faults or major geologic transition zones",
+        "location": "Guidelines, step 1"
+      },
+      {
+        "excerpt": "can sometimes be intensified by stream valleys or by driving in",
+        "location": "Guidelines, step 2"
+      },
+      {
+        "excerpt": "intensified by retreat mining or multiple seam interactions",
+        "location": "Guidelines, step 3"
+      },
+      {
+        "excerpt": "the next most important parameter was the depth of cover",
+        "location": "Guidelines for roof bolt design"
+      },
+      {
+        "excerpt": "due to pillar sloughing",
+        "location": "Guidelines, step 4"
+      },
+      {
+        "excerpt": "there are no reliable methods for designing roof",
+        "location": "Guidelines for roof bolt design"
+      },
+      {
+        "excerpt": "engineers cannot specify the properties of the materials that they",
+        "location": "Numerical modeling"
+      },
+      {
+        "excerpt": "be used as controlled experiments to investigate the qualitative",
+        "location": "Numerical modeling"
+      },
+      {
+        "excerpt": "Significant changes in the geology",
+        "location": "Design by measurement"
+      },
+      {
+        "excerpt": "where entries were unfavorably oriented relative to the horizontal stress",
+        "location": "Roof monitoring"
       }
     ],
     "usbm-ic9387": [
@@ -1299,6 +1339,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "resulting in very low-cohesion bedding surfaces",
         "location": "Cohesion"
+      },
+      {
+        "excerpt": "may have disastrous consequences for a less competent roof rock",
+        "location": "Introduction"
       }
     ],
     "cmr-2017": [
@@ -1317,6 +1361,52 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "monitoring of the support performance, measurement of strata behaviour",
         "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "based on scientific study considering the geotechnical data",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "the type and specifications of supports and their intervals",
+        "location": "Reg. 123(2), Gazette p. 224"
+      },
+      {
+        "excerpt": "require such modification in the plan as he may specify therein",
+        "location": "Reg. 123(3), Gazette p. 224"
+      },
+      {
+        "excerpt": "provision of temporary support, replacement of old",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      }
+    ],
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "it may be necessary to use a circular tunnel profile",
+        "location": "Tunnel shape"
+      },
+      {
+        "excerpt": "stress problems may not be significant",
+        "location": "Developing a stress measuring programme"
+      },
+      {
+        "excerpt": "it is probably justifiable to set up a stress measurement project",
+        "location": "Developing a stress measuring programme"
+      }
+    ],
+    "hoek-pre-ch12": [
+      {
+        "excerpt": "expected to undergo large mining",
+        "location": "RMR support guidelines"
+      }
+    ],
+    "mark-mucho-1994": [
+      {
+        "excerpt": "suffer much greater damage than those",
+        "location": "Introduction, directionality"
       }
     ]
   },
