@@ -1160,6 +1160,166 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l4": {
+    "mark-2000-bolts": [
+      {
+        "excerpt": "The principal objective of roof bolting is to help the rock mass support itself.",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "the reinforcement mode is actually dictated to the bolts by the ground",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "Four levels of support, each using a different support mechanism",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "a thin layer of weak, immediate roof can be suspended from an overlying thick",
+        "location": "Suspension"
+      },
+      {
+        "excerpt": "suspension becomes more difficult if the weak layer is more than 1 m",
+        "location": "Suspension"
+      },
+      {
+        "excerpt": "maintaining friction on bedding planes, keying together blocks of fractured rock",
+        "location": "Beam building"
+      },
+      {
+        "excerpt": "it is much more difficult for roof bolts to build a beam",
+        "location": "Beam building"
+      },
+      {
+        "excerpt": "cable bolts, cable trusses, or standing support may be necessary",
+        "location": "Supplemental support"
+      },
+      {
+        "excerpt": "the transition between suspension and beam building depends heavily on the level of stress",
+        "location": "Mechanisms"
+      },
+      {
+        "excerpt": "Wider spans also reduce the self-supporting ability of the roof",
+        "location": "Mechanisms"
+      },
+      {
+        "excerpt": "bolts should obtain at least 300 mm (1 ft) of anchorage in the solid strata",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "clamp thinly laminated roof beds into a thick beam that is more resistant to bending",
+        "location": "Installed tension"
+      },
+      {
+        "excerpt": "results in a confining stress of only 70 kPa",
+        "location": "Installed tension"
+      },
+      {
+        "excerpt": "Fully grouted bolts are loaded by movement of the rock.",
+        "location": "Anchorage mechanism"
+      },
+      {
+        "excerpt": "lose their installed tension are almost entirely ineffective",
+        "location": "Anchorage mechanism"
+      },
+      {
+        "excerpt": "the fall rate was lower for the longer bolts 84% of the time",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "intersections are as much as 10 times more likely to collapse",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "wider spans require longer bolts for beam building",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "The longer a roof remains unbolted, the more likely that some",
+        "location": "Timing of installation"
+      },
+      {
+        "excerpt": "Protecting miners from small rocks that could fall between the bolts",
+        "location": "Skin support"
+      },
+      {
+        "excerpt": "a combination of plates, headers, mats, straps, mesh and sealants",
+        "location": "Skin support"
+      },
+      {
+        "excerpt": "provides a false sense of security",
+        "location": "Installation quality"
+      },
+      {
+        "excerpt": "The bolts are too short, allowing the roof to fail above them",
+        "location": "Roof bolt failure mechanics"
+      },
+      {
+        "excerpt": "The oldest, simplest, and probably still most widely used equation for bolt",
+        "location": "Dead-weight design, eq. 5"
+      },
+      {
+        "excerpt": "horizontal forces can greatly increase the loads applied to roof bolts",
+        "location": "Dead-weight design"
+      },
+      {
+        "excerpt": "measured loads on roof bolts are often twice what would be",
+        "location": "Dead-weight design"
+      },
+      {
+        "excerpt": "one that shows displacement within the bolted height",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "are required every 20 m (65 ft) in bolted roadways and in all intersections",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "typical action levels are 25 mm (1 in) within the bolted horizon",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "Cable bolts when 75 mm (3 in) of displacement is observed.",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "above the highest level in the roof where failure is occurring",
+        "location": "Design by measurement"
+      }
+    ],
+    "usbm-ic9387": [
+      {
+        "excerpt": "determined by the quality of the most competent bed",
+        "location": "Strong bed in the bolted interval"
+      },
+      {
+        "excerpt": "Falls also occur when fully grouted resin bolts miss their anchorage",
+        "location": "Strong bed in the bolted interval"
+      },
+      {
+        "excerpt": "resulting in very low-cohesion bedding surfaces",
+        "location": "Cohesion"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Where roof bolts are used for support, the bolts shall be securely fixed in place.",
+        "location": "Reg. 124(17), Gazette p. 226"
+      },
+      {
+        "excerpt": "shall exceed three meters in height or",
+        "location": "Reg. 111, Gazette p. 219"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "monitoring of the support performance, measurement of strata behaviour",
+        "location": "Reg. 123(6), Gazette p. 224"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U3L1_FLOW } from "../flows/u3-l1";
 import { U3L2_FLOW } from "../flows/u3-l2";
 import { U3L3_FLOW } from "../flows/u3-l3";
+import { U3L4_FLOW } from "../flows/u3-l4";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -391,34 +392,39 @@ export const U3: Unit = {
           kind: "theory",
           title: "Thin layers sag; clamped layers span",
           lines: [
-            "Five thin shale layers sag like loose pages; bolt them into one beam and the same roof spans the gallery.",
-            "A laminated roof behaves like a stack of thin beams: each carries its own weight, and bending stress grows with span² and falls with thickness.",
+            "Five thin shale layers sag like loose pages; bolt them into one thick beam and it resists bending far better.",
+            "A laminated roof behaves like a stack of thin beams on weak bedding planes: each lamina bends on its own, and wider spans weaken it further.",
             "Bolts either suspend the weak layer from strong strata above, or clamp the laminae so they act as one thick beam — beam building.",
           ],
           sim: "u3-bolt",
           hotspots: [
-            { x: 200, y: 100, title: "Laminated immediate roof", body: "Bedding planes have little shear strength — each lamina bends independently and separates (bed separation)." },
-            { x: 300, y: 60, title: "Anchorage horizon", body: "Competent strata above the weak zone. Suspension needs bolts long enough to anchor ≥ 0.3 m into it." },
-            { x: 110, y: 150, title: "Span", body: "CMR 2017 Reg. 111 limits galleries to 4.8 m width and 3 m height unless the Regional Inspector permits in writing. Beam stress ∝ L²." },
-            { x: 40, y: 150, title: "Pillar rib", body: "Supports the beam ends — clamped-beam assumption." },
+            { x: 200, y: 100, title: "Laminated immediate roof", body: "Clay-rich laminated rock has very weak bedding planes — each lamina bends on its own and separates (bed separation)." },
+            { x: 300, y: 60, title: "Anchorage horizon", body: "Competent strata above the weak zone. In suspension each bolt should get at least 300 mm of anchorage into it." },
+            { x: 110, y: 150, title: "Span", body: "CMR 2017 Reg. 111 limits galleries to 4.8 m width and 3 m height unless the Regional Inspector permits in writing. Wider spans reduce the roof's ability to support itself." },
+            { x: 40, y: 150, title: "Pillar rib", body: "Carries the ends of the roof beam; the sim treats them as clamped." },
           ],
-          chain: ["Gallery opens a span L", "Laminae bend under self-weight", "Bed separation unclamps them", "Each thin lamina: σ = γL²/(2t_lam)", "Tensile failure → roof fall"],
+          chain: ["Gallery opens a span L", "Laminae bend under self-weight", "Bed separation unclamps them", "Each loose lamina bends on its own", "Layers fail one by one → roof fall"],
           drawers: [
-            { q: "Where does σ = γL²/(2t) come from?", a: "A clamped beam under uniform load q has maximum moment qL²/12 at the ends. Self-weight q = γt per unit width, section modulus Z = t²/6: σ = M/Z = (γtL²/12)·6/t² = γL²/(2t)." },
-            { q: "Pressure arch theory?", a: "Above an opening, stresses arch over it onto the abutments; only the rock inside the arch (de-stressed zone) loads the supports. Its height grows with span — wider galleries load more rock." },
-            { q: "Plate vs beam?", a: "Where an opening's length is comparable to its width (junctions), the roof acts as a plate spanning in two directions — which is why junctions are the most fall-prone spots and need extra support." },
+            { q: "Which mechanism applies?", a: "The ground decides, not the bolt type: skin control for strong, lightly stressed roof; suspension where a strong bed is in reach; beam building where none is; cables or standing support where the roof is very weak or stress very high. Higher stress can push a roof from one mode to the next." },
+            { q: "Why do intersections fall more?", a: "Intersections have the widest spans and wider spans need longer bolts, yet most mines use the same bolt length there. In US coal mines intersections were up to 10 times more likely to collapse, foot for foot, than entries." },
+            { q: "Tension or length?", a: "Disputed. Some argue tension clamps laminated beds into a stiffer beam; others note a 100 kN preload gives only about 70 kPa of confinement. In a 37-mine study, longer bolts had the lower fall rate 84 % of the time." },
           ],
           codex: {
             id: "u3-bolting",
             title: "Roof bolting mechanics",
-            bullets: ["Suspension: hang weak layer from competent strata", "Beam building: clamp laminae into a thick composite beam", "Clamped beam self-weight: σmax = γL²/(2t)", "Bolt length ≥ weak-layer thickness + ~0.3 m anchorage", "Junctions behave as plates — extra support", "Tell-tales monitor bed separation"],
+            bullets: ["Suspension: hang weak layer from competent strata", "Beam building: tie laminae into a thick composite beam", "Mechanism set by geology and stress, not bolt type", "Bolt length ≥ weak-layer thickness + ~0.3 m anchorage", "Intersections fall far more often: longer bolts there", "Tell-tales monitor bed separation"],
             formulas: [
               { expr: "P = γ·t·s²", meaning: "Dead-weight load per bolt (square pattern)" },
               { expr: "FOS = bolt capacity / P", meaning: "Suspension factor of safety" },
-              { expr: "σ = γL² / (2t)", meaning: "Max tensile stress in clamped roof beam" },
             ],
             tags: ["roof bolting", "beam theory", "support"],
           },
+          flow: U3L4_FLOW,
+          flowSummary: [
+            "The ground picks the mechanism: suspension hangs weak roof from a strong bed (300 mm anchorage); beam building ties loose layers together.",
+            "Dead-weight design gives load per bolt, but real loads are often double; longer bolts cut falls, especially at wide intersections.",
+            "Telltales show movement within and above the bolts; movement above them means withdraw persons and anchor higher.",
+          ],
         },
         {
           kind: "sim",
@@ -426,7 +432,7 @@ export const U3: Unit = {
           brief: "Each extra row of bolts costs time. Find a bolted design with spacing ≥ 1.4 m that still keeps a suspension FOS of 2.",
           sim: "u3-bolt",
           goal: { text: "Bolted, spacing ≥ 1.4 m, FOS ≥ 2", test: (p, o) => p.mode === 1 && p.s >= 1.4 && o.fos >= 2 },
-          insight: "Load grows with s², so going from 1.2 to 1.4 m needs 36 % more anchorage capacity — resin-grouted full-column bolts deliver it.",
+          insight: "Load grows with s², so going from 1.2 to 1.4 m needs 36 % more capacity in every bolt.",
           concept: "Bolt spacing vs capacity",
         },
         {
@@ -440,7 +446,7 @@ export const U3: Unit = {
           options: ["Unchanged", "About ⅕ — the composite beam is 5× thicker", "5× higher", "Zero"],
           answer: 1,
           optionWhy: ["Bolting changes the beam: one 5× thicker beam is far stiffer than five loose layers.", "", "That is the unbolted case; bolting reduces the bending stress.", "Self-weight still bends any beam; stress drops but never to zero."],
-          explain: "σ ∝ 1/t: from ~1.2 MPa (near shale tensile strength) to ~0.24 MPa. That is beam building.",
+          explain: "In the sim's beam model the peak stress drops from ~1.2 MPa to ~0.24 MPa: one thick beam resists bending far better than five loose layers. That is beam building.",
           concept: "Beam building",
         },
         {
@@ -496,7 +502,7 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw persons, barricade the junction, install longer cable bolts/additional supports under supervision, and record and report the tell-tale exceedance", correct: true, why: "Monitoring triggers exist to act on; junctions need extra support." },
+                { text: "Withdraw persons, barricade the junction, report it and anchor longer support above the separation", correct: true, why: "Movement above the bolts passes the action level; anchorage must reach above the failing height, e.g. cable bolts." },
                 { text: "Keep production and re-read the tell-tale next shift", why: "Persons remain exposed to a detaching roof." },
                 { text: "Add one more 1.8 m bolt", why: "Same length cannot reach above the separation." },
               ],
