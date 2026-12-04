@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U5L1_FLOW } from "../flows/u5-l1";
 import { U5L2_FLOW } from "../flows/u5-l2";
 import { U5L3_FLOW } from "../flows/u5-l3";
+import { U5L4_FLOW } from "../flows/u5-l4";
 import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
@@ -380,40 +381,43 @@ export const U5: Unit = {
           kind: "theory",
           title: "Every percent of resistance is paid in speed",
           lines: [
-            "A loaded truck on a 10 % ramp is fighting the equivalent of an extra 100 kg for every tonne it carries.",
-            "A truck must overcome rolling resistance (tyre and road deformation) plus grade resistance — each roughly 10 kg per tonne per percent.",
-            "Rimpull × speed = power, so on a ramp, total resistance fixes the speed; on downgrades the retarder must absorb the energy.",
+            "On a 10 % ramp, about a tenth of a loaded truck's weight pulls it back downhill: roughly 100 kg for every tonne.",
+            "A truck must overcome rolling resistance (mostly tyres sinking into the road) plus grade resistance; each costs roughly 10 kg per tonne per percent.",
+            "Rimpull × speed = power, so on a ramp the total resistance fixes the speed; on downgrades the retarder must turn the energy into heat.",
           ],
           sim: "u5-haul",
           hotspots: [
             { x: 139, y: 112, title: "Truck on ramp", body: "Required rimpull F = GVW·g·(RR + GR)/100 kN for GVW in tonnes." },
-            { x: 237, y: 111, title: "Ramp gradient", body: "Indian practice limits haul road gradients to about 1 in 16 (6.25 %) unless permitted; steep ramps slow trucks and overload retarders." },
-            { x: 320, y: 170, title: "Curve", body: "Super-elevation e and side friction f balance centrifugal force: e + f = v²/(127R)." },
+            { x: 237, y: 111, title: "Ramp gradient", body: "The steepest ramp allowed is set by DGMS standards. A flatter ramp lets loaded trucks climb much faster, and a long steep descent can overheat the retarder." },
+            { x: 320, y: 170, title: "Curve", body: "Superelevation (banking) and tyre side friction together resist the outward pull on a curve. Sharper curves and higher speeds need more; about 5 % banking is the usual maximum." },
             { x: 260, y: 22, title: "Total resistance", body: "TR = RR + GR. Effective grade concept: a 3 % RR road behaves like an extra 3 % climb." },
           ],
           drawers: [
-            { q: "What sets rolling resistance?", a: "Tyre flexing plus road penetration. Rule of thumb: ~2 % for a hard, well-maintained road, plus ~0.6 % per cm of tyre penetration. Water-bound, graded roads pay back in speed and tyre life." },
-            { q: "Why retarders?", a: "Descending loaded, gravity drives the truck: P = F·v. Service brakes would overheat; electric or hydraulic retarders absorb the energy. Retarder curves give the maximum safe speed on each downgrade." },
-            { q: "Road width and berms?", a: "Two-way haul roads are commonly at least three times the width of the largest vehicle; safety berms along edges are typically at least half the height of the largest tyre." },
+            { q: "What sets rolling resistance?", a: "Mostly tyres sinking into loose material. It is quoted in pounds per ton of vehicle weight (20 lb per ton = 1 %): about 40 lb per ton (2 %) on cement or asphalt, 200–400 lb per ton (10–20 %) on loose gravel or muddy, rutted ground. A good surface cuts operating cost." },
+            { q: "Why retarders?", a: "Descending loaded, gravity drives the truck. Dynamic or hydraulic retarders hold the speed by turning the descent's energy into heat, and makers publish charts of the speed each truck can hold on each downgrade. Too steep for too long overheats them, and they never replace the service brakes." },
+            { q: "Road width and berms?", a: "Each lane leaves half the widest vehicle's width clear on each side: more than 2 vehicle widths for one lane, about 3.5 for two. An edge berm stands at least the tyre's rolling radius high (boulder berms about full tyre height); CMR leaves the standards to a Chief Inspector's general order." },
           ],
           codex: {
             id: "u5-haul",
             title: "Haul road physics",
-            bullets: ["Rimpull F = GVW·g·(RR + GR)", "RR ≈ 2 % + 0.6 % per cm tyre penetration", "Speed on ramp: v = P·η / F", "Downgrades: retarder power = |F|·v", "Super-elevation: e + f = v²/(127R)", "Gradient ~1 in 16; width ≥ 3 × largest vehicle; berms ≥ ½ tyre height"],
-            formulas: [
-              { expr: "F = GVW·g·(RR + GR)", meaning: "Required rimpull" },
-              { expr: "e + f = v² / (127R)", meaning: "Curve banking (v km/h, R m)" },
-            ],
+            bullets: ["Rimpull F = GVW·g·(RR + GR)", "RR: ~2 % paved, 10–20 % loose or rutted (20 lb/ton = 1 %)", "Speed on ramp: v = P·η / F", "Downgrades: retarder power = |F|·v, shed as heat", "Curves: banking + side friction; ~5 % banking max", "Lane = 2 vehicle widths (two lanes 3.5); berm ≥ tyre rolling radius"],
+            formulas: [{ expr: "F = GVW·g·(RR + GR)", meaning: "Required rimpull" }],
             tags: ["haul road", "rimpull", "HEMM"],
           },
+          flow: U5L4_FLOW,
+          flowSummary: [
+            "Rolling resistance (tyres sinking in) plus grade resistance (weight pulling downhill) is what the rimpull must beat; a rutted road can cost as much as a steep ramp.",
+            "With fixed power, more resistance means less speed; retarders shed descent energy as heat, can overheat, and never replace the brakes.",
+            "Curves need banking plus side friction; lanes need half a truck's width clear each side; berms, escape lanes and drains keep trucks on the road.",
+          ],
         },
         {
           kind: "sim",
           title: "Design a 15 km/h ramp",
-          brief: "A 300 t truck with 1500 kW must climb at ≥ 15 km/h on a ramp within 1 in 16.",
+          brief: "A 300 t truck with 1500 kW must climb at ≥ 15 km/h on a ramp no steeper than this exercise's 6.25 % design limit.",
           sim: "u5-haul",
           goal: { text: "GVW 300 t, 1500 kW, |grade| ≤ 6.25 %, speed ≥ 15 km/h", test: (p, o) => p.gvw === 300 && p.P === 1500 && Math.abs(p.gr) <= 6.25 && p.gr > 0 && o.v >= 15 },
-          insight: "Within 1 in 16 the speed target is met even with moderate rolling resistance; road maintenance (lower RR) is the cheapest 'engine upgrade'.",
+          insight: "At 6.25 % the target is met even with moderate rolling resistance; a better road surface buys speed without a bigger engine.",
           concept: "Ramp design",
         },
         {
@@ -427,7 +431,7 @@ export const U5: Unit = {
           options: ["~15 km/h", "~11 km/h", "~5 km/h", "~25 km/h"],
           answer: 1,
           optionWhy: ["Resistance rose by 40 %, so speed cannot stay near 15 km/h.", "", "5 km/h would need resistance to triple; it rose from 10 % to 14 %.", "More resistance never makes a loaded truck faster."],
-          explain: "TR rises 10 → 14 %; speed ∝ 1/TR → ~11.1 km/h. Fleet productivity falls ~30 %.",
+          explain: "TR rises 10 → 14 %; speed ∝ 1/TR → ~11.1 km/h. Ramp speed falls by about 30 %.",
           concept: "Rolling resistance effect",
         },
         {
@@ -473,22 +477,22 @@ export const U5: Unit = {
               label: "Diagnosis",
               prompt: "Primary failure?",
               options: [
-                { text: "No physical edge protection (bund/berm) to stop a reversing truck, compounded by poor lighting and no spotter", correct: true, why: "Engineering control absent." },
-                { text: "Driver error only", why: "System controls failed first." },
-                { text: "Engine power insufficient", why: "Irrelevant to roll-over." },
+                { text: "No berm along the dump edge to stop a reversing dumper, made worse by poor lighting", correct: true, why: "CMR requires berms along the edge of a dump; a safety berm is what keeps a dumper from toppling over." },
+                { text: "Driver error only", why: "The berm the regulations require was missing, whatever the driver did." },
+                { text: "Engine power insufficient", why: "Engine power has nothing to do with a reversing dumper going over an edge." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Before dumping resumes?",
               options: [
-                { text: "Report the accident, stop tipping at edges, construct adequate safety bunds/stop-blocks, provide lighting and a trained spotter, and tip short of the crest on unstable edges", correct: true, why: "Edge protection and supervision are required controls for dumping." },
-                { text: "Resume with a warning sign", why: "Signs don't stop trucks." },
-                { text: "Allow tipping only by experienced drivers", why: "Administrative control only." },
+                { text: "Report the accident, stop tipping at that edge, build an adequate berm along the crest to DGMS standards, light the dump, and reverse only with a clear view behind", correct: true, why: "Edge berms follow the Chief Inspector's standards, and a dumper may reverse only with a clear view and a warning signal." },
+                { text: "Resume with a warning sign", why: "A sign does not physically stop a reversing dumper; the berm does." },
+                { text: "Allow tipping only by experienced drivers", why: "Experience does not replace the berm the regulations require." },
               ],
             },
           ],
-          debrief: "Berms are not optional. Most dump fatalities are reversing trucks with no edge protection.",
+          debrief: "Edge berms are a regulation, not an option. In 2023, 8 % of dumper-related fatal accidents in opencast coal mines were topplings.",
           concept: "Dump edge safety",
         },
       ],

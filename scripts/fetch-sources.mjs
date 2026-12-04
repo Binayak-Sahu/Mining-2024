@@ -128,3 +128,47 @@ for (const [id, lecs] of Object.entries(SMT)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// ---- p16 run 7: U5 ----
+// Extra NPTEL Surface Mining Technology lectures (same course and naming as nptel-smt above), one text per id.
+const SMT_U5 = { "u5-nptel-smt2": [6, 7, 8, 21, 22, 23, 31, 32, 33, 34, 42, 43, 44, 45, 49, 59, 60] };
+for (const [id, lecs] of Object.entries(SMT_U5)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_SMT}${String(n).padStart(2, "0")}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+// NPTEL 108103009 module 2 lecture 3 (vehicle motion: rolling and grade resistance), HTML pages stripped and joined.
+const U5_HTML = {
+  "u5-nptel-vehicle": [1, 2, 3, 4, 5, 6, 7, 8].map((p) => `https://archive.nptel.ac.in/content/storage2/courses/108103009/module2/lec3/${p}.html`),
+};
+for (const [id, urls] of Object.entries(U5_HTML)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = urls.map((u) => strip(execFileSync("curl", ["-sSL", "-m", "60", u], { encoding: "utf8" })));
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

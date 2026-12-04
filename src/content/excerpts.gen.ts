@@ -1128,6 +1128,200 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l4": {
+    "usbm-ic8758": [
+      {
+        "excerpt": "the combination of forces a vehicle must overcome to move on a specified surface",
+        "location": "p. 21, Surface materials"
+      },
+      {
+        "excerpt": "bearing friction losses resulting from tires sinking in loose material",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "coefficient of rolling resistance of 0.2 or 400 ppt (pounds per ton)",
+        "location": "p. 45, Escape lanes"
+      },
+      {
+        "excerpt": "a good road surface will, in many cases, decrease operational costs",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "a reduction in grade significantly increases a vehicle's attainable uphill speed",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "safety and performance are complementary rather than opposing factors",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "haulage road grades must be designed to accommodate the braking capabilities",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "it does not replace effective service brakes",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "wheel brakes become the deciding factor between a halted or runaway vehicle",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "function by dissipating the energy developed during descent in the form of heat",
+        "location": "p. 11"
+      },
+      {
+        "excerpt": "possible to overheat either system if the combination of grade and length is excessive",
+        "location": "p. 11"
+      },
+      {
+        "excerpt": "illustrate their controllability on downgrades",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "The superelevation rate and the side friction factor",
+        "location": "p. 13, Superelevation rate"
+      },
+      {
+        "excerpt": "slow travelling vehicles could slide down the cross slope",
+        "location": "p. 13"
+      },
+      {
+        "excerpt": "equivalent to one half the vehicle width",
+        "location": "p. 26, Haulageway width"
+      },
+      {
+        "excerpt": "equal to or greater than the rolling radius of the vehicle's tire",
+        "location": "p. 29, Berms"
+      },
+      {
+        "excerpt": "approximately equal to the height of the tire",
+        "location": "p. 29"
+      },
+      {
+        "excerpt": "A poorly designed or badly maintained berm could conceivably be worse than no berm at all",
+        "location": "p. 29"
+      },
+      {
+        "excerpt": "deceleration of a runaway. vehicle is that of reverse grade",
+        "location": "p. 44, Escape lanes"
+      },
+      {
+        "excerpt": "Escape lanes are most functional when rolling resistance is high",
+        "location": "p. 45"
+      },
+      {
+        "excerpt": "collision berms are constructed of non-consolidated screened fines",
+        "location": "p. 42"
+      },
+      {
+        "excerpt": "a 1/4 inch to 1/2 inch drop for each foot of width",
+        "location": "p. 27, Cross slope"
+      },
+      {
+        "excerpt": "substantial damage to the vehicle can result from its use",
+        "location": "p. 28, Berms"
+      },
+      {
+        "excerpt": "transform a normal cross slope section into a superelevated section",
+        "location": "p. 14, Superelevation runout"
+      }
+    ],
+    "usbm-ofr114": [
+      {
+        "excerpt": "Cement, Asphalt, Soil Cement 0.8 40",
+        "location": "Table II-3, p. II-15"
+      },
+      {
+        "excerpt": "Loose Gravel and Muddy Rutted Material 0.4 200-400",
+        "location": "Table II-3"
+      }
+    ],
+    "u5-nptel-vehicle": [
+      {
+        "excerpt": "its weight produces a component of force that is always directed downwards",
+        "location": "page 5, Grading resistance"
+      },
+      {
+        "excerpt": "When the vehicle goes down the grade, this force component aids the vehicle motion",
+        "location": "page 5"
+      },
+      {
+        "excerpt": "tire rolling resistance and the grading resistance taken together and are called road resistance",
+        "location": "page 5"
+      },
+      {
+        "excerpt": "may be used to calculate the power required",
+        "location": "page 6"
+      },
+      {
+        "excerpt": "the driven wheels will spin on the ground",
+        "location": "page 8"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "specified in a general order in writing, by the Chief Inspector",
+        "location": "Reg. 101, Gazette p. 215"
+      },
+      {
+        "excerpt": "embankments or berms, to be provided along the edge",
+        "location": "Reg. 101"
+      },
+      {
+        "excerpt": "not operate the truck, tipper or dumper in reverse unless he has a clear view",
+        "location": "Reg. 63(1)(h), Gazette p. 192"
+      }
+    ],
+    "nptel-smt": [
+      {
+        "excerpt": "directly related to the radius of the curve and the speed of the vehicle",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "a 5 percent super elevation is provided and can be considered as the maximum",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "for single length it must be greater than 2w",
+        "location": "Lecture 48, road width"
+      },
+      {
+        "excerpt": "this is 3.5 w",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "safety berm is provided, so, that no dumper can topple down",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "then there must be an escape lane",
+        "location": "Lecture 47"
+      },
+      {
+        "excerpt": "maintaining of the good drainage itself can reduce 20 to 30 percent maintenance cost",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "Cross slope is basically provided to give the or direct the water towards the drain",
+        "location": "Lecture 47"
+      },
+      {
+        "excerpt": "wearing surface, second is base, third is sub base and fourth this sub grade",
+        "location": "Lecture 47"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "suitably guarded by berm/ parapet wall against the vehicle drivers",
+        "location": "Inundation circular, item 8, compilation p. 32"
+      },
+      {
+        "excerpt": "8% by toppling",
+        "location": "Circular 22 of 2024, para 1"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {
