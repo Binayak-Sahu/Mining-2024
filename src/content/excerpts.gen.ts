@@ -1246,6 +1246,178 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u4-l4": {
+    "u4-ic8925": [
+      {
+        "excerpt": "To assure that a proper free face is developed",
+        "location": "Ch. 4, Delays"
+      },
+      {
+        "excerpt": "To reduce the ground vibrations created by the blast",
+        "location": "Ch. 4, Delays"
+      },
+      {
+        "excerpt": "The delay time between rows should be two to three",
+        "location": "Ch. 4, Delays (Andrews)"
+      },
+      {
+        "excerpt": "movement in the back rows will be upward",
+        "location": "Ch. 4, Delays"
+      },
+      {
+        "excerpt": "Cutoffs may be a problem with surface delay connectors",
+        "location": "Ch. 2, Delay systems"
+      },
+      {
+        "excerpt": "This may cause a subsequent hole to misfire",
+        "location": "Ch. 2"
+      },
+      {
+        "excerpt": "would be actuated before the first hole detonates",
+        "location": "Ch. 2, Primadet / in-hole delays"
+      },
+      {
+        "excerpt": "thus alleviating the cutoff problem",
+        "location": "Ch. 2"
+      },
+      {
+        "excerpt": "length and burning rate of the delay powder column",
+        "location": "Ch. 2, Delay series"
+      },
+      {
+        "excerpt": "skip a delay period",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "Most predictive schemes and regulatory agencies use a guide of 8 or 9 ms",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "Nonel shock tube assemblies should never be cut or trimmed",
+        "location": "Ch. 2, Nonel system"
+      },
+      {
+        "excerpt": "electrical storms are a hazard with any initiation system",
+        "location": "Ch. 2, Nonel system"
+      },
+      {
+        "excerpt": "an area of the blast that has not broken or pulled properly",
+        "location": "Ch. 6, Postshot safety"
+      },
+      {
+        "excerpt": "Leg wires, detonating cord, or tubes extending from a borehole may indicate a",
+        "location": "Ch. 6"
+      },
+      {
+        "excerpt": "a trained eye is often required to detect one",
+        "location": "Ch. 6"
+      },
+      {
+        "excerpt": "Most often this involves drilling into holes containing explosives",
+        "location": "Ch. 6, Principal causes"
+      },
+      {
+        "excerpt": "Excessive f1yrock is likely to result",
+        "location": "Ch. 6, Disposing of misfires"
+      },
+      {
+        "excerpt": "Vehicles should never pass over a loaded hole",
+        "location": "Ch. 2, Detonating cord"
+      },
+      {
+        "excerpt": "The extreme result is a",
+        "location": "Ch. 1, AN-FO"
+      }
+    ],
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "burden movement speed is 4 to 6 millisecond per meter",
+        "location": "Lecture 16, delay design"
+      },
+      {
+        "excerpt": "surface Nonels cannot be used as down the hole Nonel",
+        "location": "Lecture 17, NONEL options"
+      },
+      {
+        "excerpt": "surface Nonels cannot be used as down the hole Nonel",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "are blasting between 15 to 35 millisecond",
+        "location": "Lecture 17, delay scatter"
+      },
+      {
+        "excerpt": "it has been found that the electronic delays are very, very accurate",
+        "location": "Lecture 17"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "when the tube has broken under tension",
+        "location": "DGMS Tech. Circular (SME/SMS), 2020, item B(ii), PAGE 54"
+      },
+      {
+        "excerpt": "Drilling in misfire shots may be another reason for accidental detonation",
+        "location": "same circular, item C(xiii), PAGE 55"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "“misfire” means the failure to explode of an entire charge of explosives",
+        "location": "Reg. 2(zp)"
+      },
+      {
+        "excerpt": "the source of electricity has been disconnected from the cable",
+        "location": "Reg. 204(1)"
+      },
+      {
+        "excerpt": "an all-clear signal shall be given except in the case of a misfire",
+        "location": "Reg. 203(3)"
+      },
+      {
+        "excerpt": "no work other than that of locating or relieving the misfire",
+        "location": "Reg. 204(2)–(3)"
+      },
+      {
+        "excerpt": "mark the place of the misfire with a red flag",
+        "location": "Reg. 204(3)"
+      },
+      {
+        "excerpt": "a second charge shall not be placed in the same hole",
+        "location": "Reg. 204(4)"
+      },
+      {
+        "excerpt": "another shot shall be fired in a relieving hole",
+        "location": "Reg. 204(6)"
+      },
+      {
+        "excerpt": "or bore out a hole that has once been charged",
+        "location": "Reg. 192(18)"
+      },
+      {
+        "excerpt": "a bound paged book kept for the purpose",
+        "location": "Reg. 204(10)(b)"
+      },
+      {
+        "excerpt": "The shot-firer of the next shift shall locate and blast the misfired hole",
+        "location": "Reg. 204(11)"
+      },
+      {
+        "excerpt": "shall draw up a plan which shall instruct all shot-firers",
+        "location": "Reg. 204(12)"
+      }
+    ],
+    "u4-gsr985": [
+      {
+        "excerpt": "for unexploded charges that a drill may strike",
+        "location": "para 6.0"
+      },
+      {
+        "excerpt": "shall be inserted in butts of old deep holes",
+        "location": "para 7.0"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

@@ -3,6 +3,7 @@ import { kuzRam, penetration } from "../sims/u4";
 import { U4L1_FLOW } from "../flows/u4-l1";
 import { U4L2_FLOW } from "../flows/u4-l2";
 import { U4L3_FLOW } from "../flows/u4-l3";
+import { U4L4_FLOW } from "../flows/u4-l4";
 
 export const U4: Unit = {
   id: "u4",
@@ -367,26 +368,32 @@ export const U4: Unit = {
           kind: "theory",
           title: "Timing turns many holes into a controlled sequence",
           lines: [
-            "Fire 50 holes at once and you shake the village; fire them 25 ms apart and the same charge breaks rock gently.",
+            "Millisecond delays break one big blast into a sequence; holes at least 8 or 9 ms apart count as separate charges for vibration.",
             "Delays let each hole break toward the free face created by the one before it, and keep the charge per delay — and therefore vibration — low.",
-            "In NONEL systems the surface signal must reach every hole before ground movement from the first detonation can sever the tubes: long in-hole, short surface delays.",
+            "Surface connectors can be cut by rock moving from earlier holes, so every hole must be initiated before the first one fires: long in-hole, short surface delays.",
           ],
           sim: "u4-delay",
           hotspots: [
             { x: 60, y: 70, title: "Initiation point", body: "The firing wave starts here and propagates through surface connectors hole to hole and row to row." },
-            { x: 86, y: 70, title: "Surface connector", body: "Surface delays (e.g. 17, 25, 42 ms) set the sequence. They are exposed to flyrock and ground movement." },
+            { x: 86, y: 70, title: "Surface connector", body: "Surface delays (e.g. 17, 25, 42 ms) set the sequence. Lying on the bench, they can be cut by rock moving from holes that have already fired." },
             { x: 320, y: 170, title: "Cut-off risk", body: "If a hole's surface signal arrives after the first hole has fired, its tube may be cut by moving rock → misfire." },
-            { x: 116, y: 102, title: "Detonation times", body: "Hole time = surface time + in-hole delay. Holes firing within ~8 ms of each other count as one charge per delay for vibration." },
+            { x: 116, y: 102, title: "Detonation times", body: "Hole time = surface time + in-hole delay. Holes firing within 8 or 9 ms of each other are treated as one charge for vibration." },
           ],
           drawers: [
-            { q: "Why long in-hole delays?", a: "With 400–500 ms in-hole delays, the whole surface network has initiated before any hole detonates, so no surface tube can be cut by ground movement." },
-            { q: "Electronic detonators?", a: "Programmable to 1 ms accuracy with two-way testing of every detonator before firing; eliminate cap scatter (overlap of nominal delays) and allow precise vibration control." },
-            { q: "Common misfire causes?", a: "Cut-offs, damaged tubes/leads, faulty or wrong detonators, poor connections, water-desensitised explosive, and dead-pressing from adjacent holes." },
+            { q: "Why long in-hole delays?", a: "When the in-hole delay outlasts the surface sequence, every hole's delay is already running before the first hole detonates, so moving rock cannot cut off a hole. Down-the-hole NONEL units run to hundreds of milliseconds." },
+            { q: "Electronic detonators?", a: "Pyrotechnic delays burn a powder column, so they scatter: a nominal 25 ms unit was measured firing between 15 and 35 ms. Electronic delays are very accurate, so overlaps between periods disappear." },
+            { q: "Common misfire causes?", a: "Cut-offs from moving rock, lines damaged by vehicles driven over loaded holes, faulty cables or connections, and explosive spoiled by water." },
+          ],
+          flow: U4L4_FLOW,
+          flowSummary: [
+            "Delays give each hole a free face and keep charge per delay down; rows need two to three times the in-row delay.",
+            "Moving rock can cut surface connectors, so the in-hole delay must outlast the whole surface sequence.",
+            "A misfire is flagged and left to the shot-firer: no second charge, no boring out, a relieving hole, and a record.",
           ],
           codex: {
             id: "u4-delays",
             title: "Delay sequencing & misfires",
-            bullets: ["Inter-row delay > inter-hole delay for forward relief", "Long in-hole + short surface delays prevent cut-offs", "Holes within ~8 ms count together for vibration", "Electronic detonators: 1 ms precision, testable", "Misfire: wait out the statutory period, shotfirer examines, mark, never drill out; relieve by a parallel hole at safe distance or re-fire if accessible", "Record every misfire"],
+            bullets: ["Inter-row delay > inter-hole delay for forward relief", "Long in-hole + short surface delays prevent cut-offs", "Holes within 8 or 9 ms count together for vibration", "Pyrotechnic delays scatter; electronic delays are very accurate", "Misfire: no all-clear; fence it (red flag opencast); only locating or relieving work; never a second charge, never bore it out; relieving hole fired by the shot-firer", "Record every misfire in the bound book; next shift's shot-firer blasts it"],
             formulas: [{ expr: "t_in > (n−1)·t_h + (m−1)·t_r", meaning: "No-cut-off condition for an n × m pattern" }],
             tags: ["delays", "NONEL", "misfire"],
           },
@@ -456,17 +463,17 @@ export const U4: Unit = {
               prompt: "Root cause?",
               options: [
                 { text: "Surface delays too long relative to in-hole delay: ground movement cut back-row tubes", correct: true, why: "Classic cut-off pattern on the back row." },
-                { text: "Excess stemming", why: "Stemming does not stop initiation." },
-                { text: "Too high powder factor", why: "Not a cause of misfire." },
+                { text: "Excess stemming", why: "Stemming confines the charge; it does not stop a detonator that has received its signal." },
+                { text: "Too high powder factor", why: "More powder per cubic metre does not break a surface tube; the cut tube points to timing." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Procedure?",
               options: [
-                { text: "Keep the area cleared for the statutory waiting period; shotfirer examines, marks and guards the holes; re-prime and fire if safely accessible (or relieve by a parallel hole at a safe distance); record in the misfire register; no loading near them meanwhile", correct: true, why: "Standard misfire discipline." },
-                { text: "Let the shovel dig carefully around them", why: "Digging into live explosive is lethal." },
-                { text: "Pull out the stemming and explosive with the drill", why: "Drilling into a charged hole is prohibited." },
+                { text: "No all-clear; red-flag the holes and allow only locating or relieving work; the shot-firer fires relieving holes (or refires once a faulty connection is fixed); record it in the misfire book", correct: true, why: "This is the CMR 2017 misfire procedure for opencast workings, run under the mine's written misfire plan." },
+                { text: "Let the shovel dig carefully around them", why: "Only locating or relieving work is allowed near a misfire; buckets striking explosive are a known cause of blasting accidents." },
+                { text: "Pull out the stemming and explosive with the drill", why: "CMR 2017 forbids removing stemming or explosive from, or boring out, a charged hole." },
               ],
             },
           ],

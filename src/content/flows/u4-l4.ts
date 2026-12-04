@@ -1,0 +1,123 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u4-l4 stage 0. Every claim traces to research/u4-l4.md. */
+export const U4L4_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A 3-row NONEL blast uses 25 ms in-hole delays and 42 ms surface delays between rows. Afterwards the back row is still standing, its tubes broken on the surface. Why?",
+    options: ["Rock moved before their signal arrived", "The front row was over-charged", "The back row had too much stemming", "The tubes were too short to reach"],
+    answer: 0,
+    why: [
+      "By the time the surface signal reached the back row, holes in front had already fired. Moving rock cut the surface connections, so those holes misfired: a cut-off.",
+      "Charge size does not explain tubes broken on the surface. The timing does: in-hole delays far shorter than the surface sequence.",
+      "Stemming confines the charge; it cannot stop a detonator that receives its signal.",
+      "Tube length is not the issue; the signal reached the earlier holes through the same network. What failed was the timing.",
+    ],
+    concept: "Cut-offs: the first holes fire before the last are initiated",
+    visual: { sim: "u4-delay", params: { inh: 25, th: 17, tr: 42 } },
+    src: ["u4-ic8925"],
+  },
+  {
+    kind: "explain",
+    text: "Millisecond delays let each hole break towards a free face opened by the holes before it. They improve fragmentation and cut ground vibration. For vibration, charges count as separate only if at least 8 or 9 ms apart: a guide, not a magic number.",
+    src: ["u4-ic8925"],
+  },
+  {
+    kind: "explain",
+    text: "Rows need more time than holes in a row: the guide is two to three times the in-row delay, since the burden takes a few milliseconds per metre to move. Fire the rows too close and the back rows heave upwards instead of forwards.",
+    src: ["u4-ic8925", "u4-nptel-smt-db"],
+  },
+  {
+    kind: "reveal",
+    prompt: "Tap the hole most at risk of being cut off.",
+    hotspot: { x: 320, y: 170, title: "Cut-off risk", body: "The last hole on the surface network. If its signal arrives after the first hole has fired, moving rock may break its tube, and the hole misfires." },
+    src: ["u4-ic8925"],
+  },
+  {
+    kind: "explain",
+    text: "The cure is a long in-hole delay with short surface delays. Surface NONEL comes in delays such as 17, 25 and 42 ms; down-the-hole units run to hundreds of milliseconds. Then every hole's delay has started before the first hole detonates.",
+    visual: { focus: [2] },
+    src: ["u4-ic8925", "u4-nptel-smt-db"],
+  },
+  {
+    kind: "nudge",
+    sim: "u4-delay",
+    start: { inh: 25, th: 17, tr: 42 },
+    ask: "Holes on this pattern are exposed to cut-off. Change only the in-hole delay until no hole is at risk.",
+    goal: (_p, o) => o.risk === 0,
+    // Surface delays stay fixed: only the in-hole delay changes.
+    couple: (p) => ({ ...p, th: 17, tr: 42 }),
+    after: "Once the in-hole delay outlasts the whole surface sequence, every hole is initiated before the first detonation moves any rock.",
+    src: ["u4-ic8925"],
+  },
+  {
+    kind: "check",
+    q: "Pyrotechnic detonators rated 25 ms were measured firing anywhere from 15 to 35 ms. What does that scatter risk in a blast?",
+    options: ["Holes on adjacent delays fire together", "Detonators fail to fire at all", "Holes fire in exact reverse order", "Nothing: the timing errors simply average out"],
+    answer: 0,
+    why: [
+      "A powder-train delay is set by the length and burning rate of its powder, so it is not precise. Adjacent periods can fire almost together, adding to the charge per delay; skip a period where it matters. Electronic delays are very accurate.",
+      "Scatter changes when a detonator fires, not whether it fires.",
+      "A spread of a few milliseconds blurs neighbouring periods; it does not reverse the whole sequence.",
+      "Overlap between two holes still means more charge firing at once, which is what drives vibration.",
+    ],
+    concept: "Delay scatter can overlap periods",
+    src: ["u4-nptel-smt-db", "u4-ic8925"],
+  },
+  {
+    kind: "check",
+    q: "While loading, a NONEL tube jams in the hole. A worker starts pulling hard to free it. What is the danger?",
+    options: ["The tube's plastic may stretch", "The booster may slide down the hole", "A tube snapped under tension can fire", "Only the cost of a wasted detonator and tube"],
+    answer: 2,
+    why: [
+      "A stretched tube is the least of it. The real danger is what happens if it breaks.",
+      "The primer is already in the hole; the risk lies with the detonator on the tube.",
+      "DGMS warns that shock tube has initiated when broken under tension, in manufacture and in the field. Never pull a jammed tube, and never cut or trim a NONEL assembly.",
+      "The cost is not the detonator: a snapped tube can set it off in the hole beside the crew.",
+    ],
+    concept: "Never pull a jammed shock tube",
+    src: ["dgms-circulars", "u4-ic8925"],
+  },
+  {
+    kind: "explain",
+    text: "A misfire is a charge that failed to explode. Signs: tubes or wires sticking out of holes, explosive in the muck, a patch that did not break. Spotting one takes a trained eye. Opencast, no all-clear is given while a misfire remains.",
+    src: ["cmr-2017", "u4-ic8925"],
+  },
+  {
+    kind: "misconception",
+    claim: "A misfired hole is simple to fix: drill out the charge, or reload it and fire again.",
+    truth: "CMR 2017 forbids both: never bore out a charged hole or put a second charge in it. Drilling into misfires is a known cause of accidental detonation. Unless a faulty cable or connection was to blame, the shot-firer fires a relieving hole kept clear of it.",
+    src: ["cmr-2017", "dgms-circulars"],
+  },
+  {
+    kind: "check",
+    q: "In an opencast blast, two holes have misfired. Under CMR 2017, what happens to the place until they are dealt with?",
+    options: ["Production goes on near it, but with extra care", "Red flag; only locating or relieving work", "Leave it for the next monthly blast", "Fence it, then load the shovel beside it"],
+    answer: 1,
+    why: [
+      "Careful production work is still work. Only locating or relieving the misfire may go on there.",
+      "Opencast, a red flag marks the place, and no work other than locating or relieving the misfire is done there. The misfire is recorded in a bound book, and the next shift's shot-firer locates and blasts it.",
+      "The law does not let it wait: the next shift's shot-firer must locate and blast it.",
+      "Marking the place does not permit loading next to it; only locating or relieving work may go on.",
+    ],
+    concept: "Misfire: mark it and stop other work",
+    src: ["cmr-2017"],
+  },
+  {
+    kind: "situation",
+    role: "Overman",
+    scene: "Night shift, coal bench. A red flag marks a misfired deep hole. The drill operator wants to start the next pattern through the old hole butts nearby.",
+    claimBy: "The drill operator",
+    claim: "That hole is dead. The bit will just chew through any leftover powder.",
+    options: ["Allow it, drilling at slow speed", "Allow it once the stemming is removed", "Stop drilling until the shot-firer deals with it", "Allow it if the drill keeps well clear of the hole"],
+    answer: 2,
+    why: [
+      "Slow drilling still strikes explosive. Drilling into misfires is a known cause of accidental detonation.",
+      "Removing stemming from a charged hole is itself forbidden.",
+      "The place is for locating or relieving the misfire only. For deep holes, nobody drills until the shot-firer has checked for unexploded charges, and no drill or rod enters old hole butts.",
+      "A gap of your own choosing is not the rule: no drilling until the shot-firer has examined the place and relieved the misfire.",
+    ],
+    concept: "No drilling near a misfire until the shot-firer clears it",
+    src: ["cmr-2017", "u4-gsr985", "dgms-circulars"],
+  },
+];
