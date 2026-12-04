@@ -1140,6 +1140,128 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l5": {
+    "u1-hoek-ch3": [
+      {
+        "excerpt": "quantitative estimate of rock mass quality from drill core logs",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "percentage of intact core pieces longer than 100 mm (4 inches)",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "at least NW size (54.7 mm or 2.15 inches in diameter)",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "drilled with a double-tube core barrel",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "caused by handling or the drilling process, are identified and ignored",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "RQD is a directionally dependent parameter",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "when no core is available but discontinuity traces are visible",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "use of RQD is as a component of the RMR and Q",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "A. Very poor … B. Poor … C. Fair … D. Good … E. Excellent",
+        "location": "Table 6"
+      },
+      {
+        "excerpt": "1. Uniaxial compressive strength of rock material.",
+        "location": "RMR parameters"
+      }
+    ],
+    "u1-cmrr-2003": [
+      {
+        "excerpt": "dividing combined length of core pieces that are greater than four",
+        "location": "Modified procedures for drill core"
+      },
+      {
+        "excerpt": "counting the core breaks in a particular unit",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "greater than about 1 ft, the RQD is not very sensitive",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "highly broken or lost, the RQD appears to be the better measure",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "RQD = 100 e-0.1L (0.1L+1)",
+        "location": "Modified procedures, eq. 2"
+      }
+    ],
+    "usbm-caving-1984": [
+      {
+        "excerpt": "introduced by Deere",
+        "location": "RQI review"
+      },
+      {
+        "excerpt": "RQD is essentially a measure of fracturing",
+        "location": "RQI review"
+      },
+      {
+        "excerpt": "split, with half sent to assay",
+        "location": "Recommendations, item 5"
+      },
+      {
+        "excerpt": "at least log RQD, photograph the core before it is split",
+        "location": "Recommendations, item 5"
+      }
+    ],
+    "u1-niosh-ic9466": [
+      {
+        "excerpt": "It is almost impossible to recognize and project geologic defects",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "when exploratory drillholes are limited and widely spaced",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "recognition and projection of features occurs by close underground observation",
+        "location": "Introduction"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "intersected by a drill hole only by chance",
+        "location": "Sedimentary features"
+      },
+      {
+        "excerpt": "based on previously conducted tests on drill cores",
+        "location": "Faults, Recommendations"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be effectively sealed or plugged so as to prevent any leakage of gas",
+        "location": "Reg. 219(4), PDF page 111"
+      },
+      {
+        "excerpt": "direction of every section of the borehole, extent of water, gas",
+        "location": "Reg. 219(3)"
+      },
+      {
+        "excerpt": "every bore-hole and shaft with depth",
+        "location": "Reg. 65(1)(b)(ii), PDF page 36"
+      }
+    ]
+  },
   "u10-l3": {
     "niosh-hoc": [
       {

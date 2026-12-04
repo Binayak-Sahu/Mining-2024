@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U1L1_FLOW } from "../flows/u1-l1";
 import { U1L3_FLOW } from "../flows/u1-l3";
 import { U1L4_FLOW } from "../flows/u1-l4";
+import { U1L5_FLOW } from "../flows/u1-l5";
 
 const deg = Math.PI / 180;
 
@@ -504,24 +505,24 @@ export const U1: Unit = {
           title: "The core box is the rock's report card",
           lines: [
             "Two boreholes, same rock type: one core comes up in metre-long sticks, the other as gravel. Only one will stand as an open roof.",
-            "Diamond drilling recovers intact cylinders of rock; the logger records lithology, recovery and fracture spacing.",
-            "RQD — the percentage of a run made of sound pieces ≥ 10 cm — is the fastest index of rock-mass quality and feeds RMR and Q.",
+            "Core drilling brings the rock up as cylinders; the logger records the natural breaks, as fracture spacing and as RQD.",
+            "RQD, the percentage of a core run made of intact pieces longer than 10 cm, turns the core log into a number and feeds RMR and Q.",
           ],
           sim: "u1-rqd",
           hotspots: [
-            { x: 60, y: 55, title: "Sound piece ≥ 10 cm", body: "Counted toward RQD. Measured along the core axis, centreline to centreline of natural fractures." },
-            { x: 200, y: 105, title: "Broken zone", body: "Many short pieces: closely jointed or sheared rock. Expect poor roof and high support demand." },
-            { x: 200, y: 228, title: "Core recovery", body: "Recovered length ÷ drilled length. Lost core (soft clay, coal, crushed fault gouge) counts as zero RQD." },
+            { x: 60, y: 55, title: "Sound piece > 10 cm", body: "An intact piece longer than 10 cm between natural fractures. Its length counts toward RQD." },
+            { x: 200, y: 105, title: "Broken zone", body: "Many short pieces: closely fractured rock. RQD drops here, and in highly broken core RQD is the better measure than counting breaks." },
+            { x: 200, y: 228, title: "Core recovery", body: "Not all of a run comes back. RQD divides by the full run length, so lost core adds nothing to it." },
           ],
           drawers: [
-            { q: "Why exactly 10 cm?", a: "Deere chose 100 mm (≈ 2× NX core diameter) as the length below which pieces behave as fragments rather than blocks. It is a threshold, so RQD is insensitive to spacings much larger than 10 cm." },
-            { q: "Drilling-induced breaks?", a: "Fresh, rough, irregular breaks caused by handling or drilling are fitted back together and ignored. Only natural discontinuities count." },
+            { q: "Why exactly 10 cm?", a: "Deere's definition counts only intact pieces longer than 100 mm (4 in). Because it is a threshold, RQD is not very sensitive once fractures are more than about a foot apart; there, fracture spacing is the better measure." },
+            { q: "Drilling-induced breaks?", a: "Breaks caused by handling or by the drilling itself are identified and ignored. Only natural discontinuities count." },
             { q: "No core? Palmström's estimate", a: "From exposures, count joints per m³ (Jv): RQD ≈ 115 − 3.3·Jv (RQD = 100 for Jv < 4.5)." },
           ],
           codex: {
             id: "u1-rqd",
             title: "RQD & core logging",
-            bullets: ["RQD = Σ(pieces ≥ 10 cm) / run length × 100", "Natural joints only — mechanical breaks ignored", "Deere: <25 v.poor · 25–50 poor · 50–75 fair · 75–90 good · >90 excellent", "Core recovery = recovered / drilled × 100", "Input to RMR (max 20 pts) and Q (RQD/Jn)"],
+            bullets: ["RQD = Σ(pieces ≥ 10 cm) / run length × 100", "Natural joints only — mechanical breaks ignored", "RQD classes: <25 very poor · 25–50 poor · 50–75 fair · 75–90 good · >90 excellent", "Core recovery = recovered / drilled × 100", "Input to RMR (max 20 pts) and Q (RQD/Jn)"],
             formulas: [
               { expr: "RQD = 100·Σℓ(≥0.1 m) / L", meaning: "Deere's rock quality designation" },
               { expr: "RQD ≈ 100 e^(−0.1λ)(0.1λ + 1)", meaning: "Priest–Hudson, λ joints per metre" },
@@ -529,6 +530,12 @@ export const U1: Unit = {
             ],
             tags: ["exploration", "rock mechanics"],
           },
+          flow: U1L5_FLOW,
+          flowSummary: [
+            "RQD adds up intact core pieces longer than 10 cm and divides by the core run; only natural breaks count, and the result depends on the hole's direction.",
+            "RQD measures fracturing, not full rock mass strength; it is barely sensitive at wide spacing and best in broken core, and it feeds RMR and Q.",
+            "Log RQD and photograph core before splitting; widely spaced holes miss roof defects, and exploration holes must be sealed and recorded.",
+          ],
         },
         {
           kind: "sim",
@@ -591,18 +598,18 @@ export const U1: Unit = {
               label: "Diagnosis",
               prompt: "Why is this borehole dangerous?",
               options: [
-                { text: "An unsealed borehole is a conduit connecting the workings to aquifers, gas-bearing seams or old workings", correct: true, why: "Unplugged holes bypass the natural seals of the strata." },
-                { text: "Boreholes weaken the pillar", why: "Minor effect compared with gas/water connection." },
-                { text: "It is harmless once drilling is complete", why: "Old holes stay open for decades." },
+                { text: "An unsealed borehole is a conduit connecting the workings to aquifers, gas-bearing seams or old workings", correct: true, why: "That is why CMR 2017 requires exploration holes to be sealed or plugged against gas and liquid." },
+                { text: "Boreholes weaken the pillar", why: "The water and gas issuing at the face show the hazard here is the open connection." },
+                { text: "It is harmless once drilling is complete", why: "An unsealed hole stays a path for gas and water; that is why holes must be sealed." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "With 1.4 % CH₄ at the face, you…",
               options: [
-                { text: "Cut off power to the district (gas > 1.25 % — CMR 2017 Reg. 169), withdraw persons, improve ventilation, inform the Manager, and seal the hole with cement grout before resuming; get it plotted on the plans", correct: true, why: "Electricity must be cut off where district gas exceeds 1.25 % (Reg. 169) and persons withdrawn where gas is detected (Reg. 166); the hole must be sealed and recorded." },
+                { text: "Cut off power (gas > 1.25 %, Reg. 169), withdraw persons, inform the Manager, seal the hole and put it on the plans", correct: true, why: "Electricity must be cut off where district gas exceeds 1.25 % (Reg. 169) and persons withdrawn where gas is detected (Reg. 166); exploration holes must be sealed and shown on the plans." },
                 { text: "Continue cutting but post a gas-tester at the face", why: "1.4 % CH₄ exceeds the electrical cut-off limit; continuing is a violation." },
-                { text: "Plug the hole with wooden pegs and continue", why: "Wood plugs do not seal against gas and water pressure." },
+                { text: "Plug the hole with wooden pegs and carry on cutting", why: "Gas above the electrical cut-off limit stops the work first, and the hole needs an effective seal, not a peg." },
               ],
             },
           ],
