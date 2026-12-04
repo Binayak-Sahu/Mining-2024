@@ -784,6 +784,632 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l1": {
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "the weight of the overlying strata and from locked in stresses of tectonic origin",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the vertical stress on the element is 2,700 tonnes/m2 or 27 MPa",
+        "location": "In situ stresses, eq. 1"
+      },
+      {
+        "excerpt": "confirm that this relationship is valid although",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the ratio of the average horizontal stress to the vertical stress is denoted",
+        "location": "In situ stresses, eq. 2"
+      },
+      {
+        "excerpt": "it proved to be inaccurate and is seldom used today",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the ratio k tends to be high at shallow depth and that it decreases",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "why the two horizontal stresses are seldom equal",
+        "location": "In situ stresses (Sheorey)"
+      },
+      {
+        "excerpt": "it is recommended that the in-situ stresses should be measured",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the stresses in the vicinity of the new opening are re-distributed",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "approximately three times the radius from the centre of the hole",
+        "location": "Analysis of induced stresses, Fig. 7"
+      },
+      {
+        "excerpt": "An analytical solution for the stress distribution in a stressed elastic plate",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "They are of limited practical value.",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "high stress concentrations at the corners where the sidewalls meet the floor",
+        "location": "Tunnel shape"
+      }
+    ],
+    "hoek-pre-ch19": [
+      {
+        "excerpt": "where k is the ratio of minor to major principal stresses",
+        "location": "Eq. 1 and text above it"
+      },
+      {
+        "excerpt": "If the value of k < 0.33, then tensile stress zones will be induced",
+        "location": "Failure initiation, Fig. 1"
+      },
+      {
+        "excerpt": "tensile failure occurs at much lower stress levels than spalling",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "can initiate at approximately 45% of the uniaxial compressive strength",
+        "location": "Failure initiation"
+      },
+      {
+        "excerpt": "points of maximum compressive stress",
+        "location": "Failure initiation"
+      },
+      {
+        "excerpt": "propagate a limited distance before stopping and becoming completely stable",
+        "location": "Failure initiation"
+      }
+    ],
+    "mark-mucho-1994": [
+      {
+        "excerpt": "persistent compressive-type roof failure called cutter roof, roof guttering",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "appear to be at the greatest risk",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "progressive layer-by-layer crushing and buckling of individual beds",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "is often two to three times that of the vertical stress",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "be in close proximity to the immediate roof-and-floor",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "suffer much greater damage than those",
+        "location": "Introduction, directionality"
+      },
+      {
+        "excerpt": "to the Poisson's effect have been completely discredited",
+        "location": "Horizontal stress fields"
+      },
+      {
+        "excerpt": "Control techniques discussed include panel orientation, cut sequencing",
+        "location": "Abstract"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      }
+    ]
+  },
+  "u3-l2": {
+    "hoek-pre-ch3": [
+      {
+        "excerpt": "25 to 50 MPa for sedimentary rock such as claystone",
+        "location": "Triaxial confining stresses"
+      },
+      {
+        "excerpt": "These strengths may increase by factors of 3 to 5 with confinement",
+        "location": "Triaxial confining stresses"
+      },
+      {
+        "excerpt": "using Griffith (1924) theory as a starting point",
+        "location": "The Hoek-Brown failure criterion"
+      },
+      {
+        "excerpt": "The Hoek-Brown criterion is only applicable to shear failure",
+        "location": "Uniaxial testing"
+      },
+      {
+        "excerpt": "which is adequately described by the linear Mohr-Coulomb criterion",
+        "location": "Fig. 3 discussion"
+      },
+      {
+        "excerpt": "the transition occurs in the range 3",
+        "location": "Brittle-ductile transition"
+      },
+      {
+        "excerpt": "This occurs at the transition between compressive shear failure and tensile splitting",
+        "location": "Uniaxial testing"
+      },
+      {
+        "excerpt": "a minimum of 3, but preferably 5 triaxial",
+        "location": "Triaxial testing programme"
+      },
+      {
+        "excerpt": "this suggestion was incorrect",
+        "location": "Tension cutoff"
+      },
+      {
+        "excerpt": "confining stresses that are appropriate for the problem being analyzed",
+        "location": "Triaxial confining stresses"
+      }
+    ],
+    "hoek-pre-ch5": [
+      {
+        "excerpt": "s and a are constants which depend upon the rock mass characteristics",
+        "location": "Generalised Hoek-Brown criterion"
+      },
+      {
+        "excerpt": "interlocking of rock blocks and the condition of the surfaces",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "provides a number which, when combined with the intact rock properties",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "this correlation has proved to be unreliable",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "consistently underestimate the intact strength",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "the discontinuities should be treated individually",
+        "location": "GSI applicability"
+      },
+      {
+        "excerpt": "depends upon the degree of disturbance due to blast damage and stress",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "Note that the factor D applies only to the blast damaged zone.",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "unnecessarily pessimistic results",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "The influence of blast damage on the near surface rock mass properties",
+        "location": "Eq. 6–7 (equations themselves are math-font)"
+      },
+      {
+        "excerpt": "equivalent angles of friction and cohesive strengths for each rock mass and stress range",
+        "location": "Mohr-Coulomb parameters"
+      },
+      {
+        "excerpt": "must be determined for each individual case",
+        "location": "Mohr-Coulomb parameters"
+      },
+      {
+        "excerpt": "The equivalent plot, in terms o the major and minor principal stresses",
+        "location": "Eq. 13–14"
+      },
+      {
+        "excerpt": "Failure initiates at the boundary of an excavation",
+        "location": "Rock mass strength"
+      }
+    ]
+  },
+  "u3-l3": {
+    "hoek-pre-ch12": [
+      {
+        "excerpt": "using the classification scheme as a checklist",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "their use does not (and cannot) replace some of the",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the use of the rock mass classification schemes should be updated",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "it is recommended that at least two methods be used",
+        "location": "Engineering rock mass classification"
+      },
+      {
+        "excerpt": "the percentage of intact core pieces longer than 100 mm",
+        "location": "RQD"
+      },
+      {
+        "excerpt": "The following six parameters are used to classify a",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "the rock mass is divided into a number of structural",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "These ratings are summed to give a value of RMR.",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "Very rough surfaces",
+        "location": "Table 4 A.1–A.5 (rating rows 15 / 20 / 20 / 30 / 15)"
+      },
+      {
+        "excerpt": "Completely dry",
+        "location": "Table 4 A.5"
+      },
+      {
+        "excerpt": "Slickensided surfaces Soft gouge >5 mm",
+        "location": "Table 4 A.4"
+      },
+      {
+        "excerpt": "10 hrs for 2.5 m span",
+        "location": "Table 4 C–D"
+      },
+      {
+        "excerpt": "a 10 m span horseshoe shaped",
+        "location": "RMR support guidelines"
+      },
+      {
+        "excerpt": "a great deal of judgement is needed",
+        "location": "RMR support guidelines"
+      },
+      {
+        "excerpt": "the mining industry tended to regard the",
+        "location": "Modifications to RMR for mining"
+      },
+      {
+        "excerpt": "varies on a logarithmic scale from 0.001",
+        "location": "Tunnelling Quality Index Q"
+      },
+      {
+        "excerpt": "Inter-block shear strength",
+        "location": "Q, after eq. 2"
+      },
+      {
+        "excerpt": "the lack of a stress parameter in the RMR system",
+        "location": "Using rock mass classification systems"
+      },
+      {
+        "excerpt": "rock mass weathering and the influence of water usually are not significant",
+        "location": "Engineering rock mass classification"
+      }
+    ],
+    "hoek-pre-ch5": [
+      {
+        "excerpt": "this correlation has proved to be unreliable",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "the Groundwater Rating is set to 15",
+        "location": "Geological Strength Index"
+      }
+    ],
+    "usbm-ic9387": [
+      {
+        "excerpt": "do not provide for the layered geology and geologic structures",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "it concentrates on the bolted interval",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "determined primarily by the discontinuities that weaken the rock fabric",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "very weak and subject to delamination and shear",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "laboratory testing fails to consider the field-scale discontinuities",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the CMRR can be calculated from roof falls, overcasts",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "Slickensided surfaces receive the minimum rating.",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "are particularly susceptible to delamination and slickensides",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "The deduction can be as high as 25 points",
+        "location": "Moisture sensitivity"
+      },
+      {
+        "excerpt": "accounts for as much as 35% of",
+        "location": "Shear strength of discontinuities"
+      }
+    ],
+    "mark-2000-bolts": [
+      {
+        "excerpt": "the geology, represented by the CMRR, was the most important variable",
+        "location": "Guidelines for roof bolt design"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "with due regard to the engineering classification of strata",
+        "location": "Reg. 123(2), Gazette p. 224"
+      },
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      }
+    ]
+  },
+  "u3-l4": {
+    "mark-2000-bolts": [
+      {
+        "excerpt": "The principal objective of roof bolting is to help the rock mass support itself.",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "the reinforcement mode is actually dictated to the bolts by the ground",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "Four levels of support, each using a different support mechanism",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "a thin layer of weak, immediate roof can be suspended from an overlying thick",
+        "location": "Suspension"
+      },
+      {
+        "excerpt": "suspension becomes more difficult if the weak layer is more than 1 m",
+        "location": "Suspension"
+      },
+      {
+        "excerpt": "maintaining friction on bedding planes, keying together blocks of fractured rock",
+        "location": "Beam building"
+      },
+      {
+        "excerpt": "it is much more difficult for roof bolts to build a beam",
+        "location": "Beam building"
+      },
+      {
+        "excerpt": "cable bolts, cable trusses, or standing support may be necessary",
+        "location": "Supplemental support"
+      },
+      {
+        "excerpt": "the transition between suspension and beam building depends heavily on the level of stress",
+        "location": "Mechanisms"
+      },
+      {
+        "excerpt": "Wider spans also reduce the self-supporting ability of the roof",
+        "location": "Mechanisms"
+      },
+      {
+        "excerpt": "bolts should obtain at least 300 mm (1 ft) of anchorage in the solid strata",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "clamp thinly laminated roof beds into a thick beam that is more resistant to bending",
+        "location": "Installed tension"
+      },
+      {
+        "excerpt": "results in a confining stress of only 70 kPa",
+        "location": "Installed tension"
+      },
+      {
+        "excerpt": "Fully grouted bolts are loaded by movement of the rock.",
+        "location": "Anchorage mechanism"
+      },
+      {
+        "excerpt": "lose their installed tension are almost entirely ineffective",
+        "location": "Anchorage mechanism"
+      },
+      {
+        "excerpt": "the fall rate was lower for the longer bolts 84% of the time",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "intersections are as much as 10 times more likely to collapse",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "wider spans require longer bolts for beam building",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "The longer a roof remains unbolted, the more likely that some",
+        "location": "Timing of installation"
+      },
+      {
+        "excerpt": "Protecting miners from small rocks that could fall between the bolts",
+        "location": "Skin support"
+      },
+      {
+        "excerpt": "a combination of plates, headers, mats, straps, mesh and sealants",
+        "location": "Skin support"
+      },
+      {
+        "excerpt": "provides a false sense of security",
+        "location": "Installation quality"
+      },
+      {
+        "excerpt": "The bolts are too short, allowing the roof to fail above them",
+        "location": "Roof bolt failure mechanics"
+      },
+      {
+        "excerpt": "The oldest, simplest, and probably still most widely used equation for bolt",
+        "location": "Dead-weight design, eq. 5"
+      },
+      {
+        "excerpt": "horizontal forces can greatly increase the loads applied to roof bolts",
+        "location": "Dead-weight design"
+      },
+      {
+        "excerpt": "measured loads on roof bolts are often twice what would be",
+        "location": "Dead-weight design"
+      },
+      {
+        "excerpt": "one that shows displacement within the bolted height",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "are required every 20 m (65 ft) in bolted roadways and in all intersections",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "typical action levels are 25 mm (1 in) within the bolted horizon",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "Cable bolts when 75 mm (3 in) of displacement is observed.",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "above the highest level in the roof where failure is occurring",
+        "location": "Design by measurement"
+      },
+      {
+        "excerpt": "Special features, such as faults or major geologic transition zones",
+        "location": "Guidelines, step 1"
+      },
+      {
+        "excerpt": "can sometimes be intensified by stream valleys or by driving in",
+        "location": "Guidelines, step 2"
+      },
+      {
+        "excerpt": "intensified by retreat mining or multiple seam interactions",
+        "location": "Guidelines, step 3"
+      },
+      {
+        "excerpt": "the next most important parameter was the depth of cover",
+        "location": "Guidelines for roof bolt design"
+      },
+      {
+        "excerpt": "due to pillar sloughing",
+        "location": "Guidelines, step 4"
+      },
+      {
+        "excerpt": "there are no reliable methods for designing roof",
+        "location": "Guidelines for roof bolt design"
+      },
+      {
+        "excerpt": "engineers cannot specify the properties of the materials that they",
+        "location": "Numerical modeling"
+      },
+      {
+        "excerpt": "be used as controlled experiments to investigate the qualitative",
+        "location": "Numerical modeling"
+      },
+      {
+        "excerpt": "Significant changes in the geology",
+        "location": "Design by measurement"
+      },
+      {
+        "excerpt": "where entries were unfavorably oriented relative to the horizontal stress",
+        "location": "Roof monitoring"
+      }
+    ],
+    "usbm-ic9387": [
+      {
+        "excerpt": "determined by the quality of the most competent bed",
+        "location": "Strong bed in the bolted interval"
+      },
+      {
+        "excerpt": "Falls also occur when fully grouted resin bolts miss their anchorage",
+        "location": "Strong bed in the bolted interval"
+      },
+      {
+        "excerpt": "resulting in very low-cohesion bedding surfaces",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "may have disastrous consequences for a less competent roof rock",
+        "location": "Introduction"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Where roof bolts are used for support, the bolts shall be securely fixed in place.",
+        "location": "Reg. 124(17), Gazette p. 226"
+      },
+      {
+        "excerpt": "shall exceed three meters in height or",
+        "location": "Reg. 111, Gazette p. 219"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "monitoring of the support performance, measurement of strata behaviour",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "based on scientific study considering the geotechnical data",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "the type and specifications of supports and their intervals",
+        "location": "Reg. 123(2), Gazette p. 224"
+      },
+      {
+        "excerpt": "require such modification in the plan as he may specify therein",
+        "location": "Reg. 123(3), Gazette p. 224"
+      },
+      {
+        "excerpt": "provision of temporary support, replacement of old",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      }
+    ],
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "it may be necessary to use a circular tunnel profile",
+        "location": "Tunnel shape"
+      },
+      {
+        "excerpt": "stress problems may not be significant",
+        "location": "Developing a stress measuring programme"
+      },
+      {
+        "excerpt": "it is probably justifiable to set up a stress measurement project",
+        "location": "Developing a stress measuring programme"
+      }
+    ],
+    "hoek-pre-ch12": [
+      {
+        "excerpt": "expected to undergo large mining",
+        "location": "RMR support guidelines"
+      }
+    ],
+    "mark-mucho-1994": [
+      {
+        "excerpt": "suffer much greater damage than those",
+        "location": "Introduction, directionality"
+      }
+    ]
+  },
   "u4-l1": {
     "u4-nptel-smt-db": [
       {

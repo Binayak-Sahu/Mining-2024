@@ -1,4 +1,9 @@
 import type { Unit } from "@/lib/types";
+import { U3L1_FLOW } from "../flows/u3-l1";
+import { U3L2_FLOW } from "../flows/u3-l2";
+import { U3L3_FLOW } from "../flows/u3-l3";
+import { U3L4_FLOW } from "../flows/u3-l4";
+import { U3L4_S6_FLOW } from "../flows/u3-l4-s6";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -22,32 +27,38 @@ export const U3: Unit = {
           kind: "theory",
           title: "An opening diverts the stress flow",
           lines: [
-            "Cut a round hole in loaded rock and the walls carry up to three times the stress the rock carried before.",
-            "Rock carries vertical stress from overburden and horizontal stress from confinement and tectonics (ratio K = σh/σv).",
+            "Cut a round hole in loaded rock and the walls carry up to three times the far-field stress.",
+            "Rock carries vertical stress from the weight of the strata above and horizontal stress, largely tectonic (ratio K = σh/σv).",
             "Cutting a hole forces those stress 'flow lines' around it, concentrating them on the boundary — up to 3× in the sidewalls of a circular opening.",
           ],
           sim: "u3-kirsch",
           hotspots: [
-            { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Low K puts the roof in tension (fall of laminated roof); high K overloads it in compression (guttering, shear)." },
-            { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the ribs carry up to 3p — spalling and rib slabbing." },
-            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Indian coalfields often show horizontal stresses exceeding vertical at shallow depth." },
-            { x: 368, y: 62, title: "Failure map", body: "Compare boundary stress with UCS (compression) and tensile strength — the basis of support design." },
+            { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Below K ≈ 0.33 the crown is in tension; high horizontal stress overloads it in compression — cutter roof or guttering in laminated shale." },
+            { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the sidewalls carry up to 3p, and spalls start at these points of peak compression." },
+            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Measured K is high near the surface and falls with depth; the major horizontal stress is often two to three times the vertical." },
+            { x: 368, y: 62, title: "Failure map", body: "Tension cracks come first, at low stress. Spalling starts once boundary compression passes about 45 % of the intact UCS." },
           ],
           drawers: [
-            { q: "Elastic, plastic, viscoelastic — which applies?", a: "Hard rock near openings is elastic until yield; beyond yield a plastic (broken) zone forms. Coal, shale and evaporites also creep — time-dependent (viscoelastic) deformation, so roadway convergence continues for weeks after excavation." },
-            { q: "Where does horizontal stress come from?", a: "Partly Poisson's effect (lateral confinement, K₀ = ν/(1−ν) ≈ 0.25–0.33) but mostly tectonic: plate forces, erosion of overburden locking in stress, and thermal effects. That is why measured K is often > 1 near surface." },
-            { q: "Why only up to 3?", a: "Kirsch (1898) solved the elastic stress field around a circular hole in an infinite plate. Under uniaxial load p, tangential stress at the boundary is p(1 + 2cos2θ): 3p at the sides, −p at the crown." },
+            { q: "Which failure comes first?", a: "In massive rock, tension cracks form first, at much lower stress than spalling, and stop at a stable length. Spalling starts later, at the points of peak compression, once the boundary stress passes about 45 % of the intact UCS." },
+            { q: "Where does horizontal stress come from?", a: "The old estimate from the rock's own weight and Poisson's ratio, K = ν/(1−ν), proved inaccurate. Horizontal stress is linked to plate tectonics. Measured K tends to be high near the surface and falls with depth, and the two horizontal stresses are seldom equal." },
+            { q: "Why only up to 3?", a: "Kirsch (1898) solved the elastic stress field around a circular hole in a plate. The peak boundary stress is (3 − k) times the major stress, where k is minor/major. With no minor stress at all (k = 0) that is 3p at the sides, and the crown goes to −p, tension." },
           ],
           codex: {
             id: "u3-kirsch",
             title: "In-situ stress & Kirsch",
-            bullets: ["σv = γH ≈ 0.025H MPa; σh = K·σv", "Circular opening, sidewall: σθ = p(3 − K)", "Crown: σθ = p(3K − 1) → tension if K < ⅓", "K = 1 → uniform 2p around the boundary", "Orient roadways parallel to σH to reduce roof guttering"],
+            bullets: ["σv = γH ≈ 0.027 MPa per metre of depth; σh = K·σv", "Circular opening, sidewall: σθ = p(3 − K)", "Crown: σθ = p(3K − 1) → tension if K < ⅓", "K = 1 → uniform 2p around the boundary", "Drive roadways along σH: headings across it suffer more roof damage"],
             formulas: [
-              { expr: "σθ = p[(1+K) + 2(1−K)cos 2θ]", meaning: "Kirsch boundary stress, θ from horizontal axis" },
               { expr: "σθ(wall) = p(3 − K)", meaning: "Sidewall tangential stress" },
+              { expr: "σθ(crown) = p(3K − 1)", meaning: "Crown tangential stress" },
             ],
             tags: ["stress", "Kirsch", "elasticity"],
           },
+          flow: U3L1_FLOW,
+          flowSummary: [
+            "Rock at depth carries vertical stress (weight × depth) and horizontal stress, largely tectonic, that is often bigger near the surface.",
+            "An opening crowds stress onto its boundary: up to p(3 − K) at the sidewalls, p(3K − 1) at the crown, which turns tensile below K ≈ 0.33.",
+            "High horizontal stress loads roof and floor: drive headings along it, because those across it suffer cutter roof in laminated shale.",
+          ],
         },
         {
           kind: "sim",
@@ -56,7 +67,7 @@ export const U3: Unit = {
           sim: "u3-kirsch",
           start: { K: 0.2 },
           goal: { text: "Crown stress between 0 and 0.06·p (just compressive)", test: (_, o) => o.roof >= 0 && o.roof <= 0.06 * o.p },
-          insight: "At K = ⅓ the crown is stress-free. A little horizontal stress clamps laminated roofs — too much crushes them.",
+          insight: "At K = ⅓ the crown is stress-free. Below it the crown is in tension; far above it, horizontal stress overloads the roof in compression.",
           concept: "Crown stress vs K",
         },
         {
@@ -69,7 +80,7 @@ export const U3: Unit = {
           question: "Where does damage migrate?",
           options: ["Still the sidewalls", "To the roof and floor — compressive shear (guttering)", "Nowhere — stresses cancel", "Only the corners"],
           answer: 1,
-          optionWhy: ["Sidewall stress is p(3 − K); with high K it relaxes, so damage leaves the sidewalls.", "", "Stresses redistribute around the opening; they never cancel to zero.", "Corners concentrate stress in square openings; this circular opening's peaks sit at the crown and floor."],
+          optionWhy: ["Sidewall stress is p(3 − K); with high K it relaxes, so damage leaves the sidewalls.", "", "Stresses redistribute around the opening; they never cancel to zero.", "Corner peaks belong to shapes like the horseshoe; this circular opening's peaks sit at the crown and floor."],
           explain: "Crown stress jumps from 5 to 50 MPa (= UCS) while sidewalls relax to 10 MPa. High horizontal stress fails roof and floor.",
           concept: "High-K roof failure",
         },
@@ -93,7 +104,7 @@ export const U3: Unit = {
           ],
           steps: [
             { prompt: "Vertical stress p", answer: 12.5, unit: "MPa", hint: "0.025*H", explain: "12.5 MPa." },
-            { prompt: "Crown stress p(3K − 1)", answer: 12.5 * 3.5, unit: "MPa", hint: "s1*(3*K-1)", explain: "43.75 MPa > 40 MPa UCS → roof shear failure (guttering)." },
+            { prompt: "Crown stress p(3K − 1)", answer: 12.5 * 3.5, unit: "MPa", hint: "s1*(3*K-1)", explain: "43.75 MPa > 40 MPa UCS → roof overstressed in compression: guttering risk." },
             { prompt: "Sidewall stress p(3 − K)", answer: 12.5 * 1.5, unit: "MPa", hint: "s1*(3-K)", explain: "18.75 MPa — ribs are fine; the roof is the problem." },
           ],
           concept: "Kirsch numerical",
@@ -115,7 +126,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "Why only the E–W roadways?",
               options: [
-                { text: "E–W drives are perpendicular to σH, so the maximum horizontal stress concentrates in their roof and floor", correct: true, why: "Roadways parallel to σH 'see' only the minor horizontal stress." },
+                { text: "E–W drives run across σH, so the major horizontal stress concentrates in their roof and floor", correct: true, why: "Headings across the major horizontal stress suffer far more damage than those along it." },
                 { text: "E–W roadways are wider", why: "No evidence; geometry is the same." },
                 { text: "Water inflow along E–W joints", why: "Guttering is a stress-driven shear failure." },
               ],
@@ -124,9 +135,9 @@ export const U3: Unit = {
               label: "Statutory & engineering action",
               prompt: "What do you do?",
               options: [
-                { text: "Withdraw persons from affected roof, support it before re-entry, re-orient future headings toward σH and get the Systematic Support Rules reviewed for the new conditions", correct: true, why: "No working under unsupported/unsafe roof; support rules must reflect actual strata conditions." },
-                { text: "Continue drivage and add props later", why: "Working under a failing roof is a statutory violation." },
-                { text: "Blast the guttered roof down and carry on", why: "Uncontrolled and exposes persons." },
+                { text: "Withdraw persons, support the roof before re-entry, turn future headings toward σH and revise the support plan", correct: true, why: "A danger that cannot be removed at once means withdrawing persons, and the support plan must be revised when conditions change." },
+                { text: "Continue drivage and add props later", why: "Persons keep working under roof that is already failing, and the support plan no longer fits the conditions." },
+                { text: "Blast the guttered roof down and carry on", why: "Uncontrolled, it puts persons at risk and leaves the stress problem in place." },
               ],
             },
           ],
@@ -146,25 +157,25 @@ export const U3: Unit = {
           kind: "theory",
           title: "Confinement makes rock stronger",
           lines: [
-            "A rock that crumbles in your hand can carry enormous loads deep underground, because squeezing it from the sides makes it stronger.",
+            "Squeeze rock from the sides and it gets stronger: confinement can raise intact strength three- to five-fold.",
             "Mohr–Coulomb treats strength as cohesion plus friction on a shear plane — a straight line in σ1–σ3 space.",
-            "Hoek–Brown, fitted to real rock-mass behaviour, curves: strength gains fast at low confinement and flattens as cracks close; GSI scales it from intact rock to a jointed mass.",
+            "Hoek–Brown, fitted to real triaxial failures, curves: strength climbs fast at low confinement, then flattens; GSI scales it from intact rock to a jointed mass.",
           ],
           sim: "u3-failure",
           hotspots: [
             { x: 267, y: 107, title: "Hoek–Brown envelope", body: "σ1 = σ3 + σci(mb·σ3/σci + s)^a. GSI and disturbance D set mb, s and a." },
-            { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). Linear — overestimates strength at high confinement unless fitted to the stress range." },
-            { x: 96, y: 186, title: "Working confinement", body: "Pillar cores and deep walls see σ3 > 0; skins and roof beams see σ3 ≈ 0, where the criteria differ most." },
+            { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). A straight line, so it matches the curved Hoek–Brown envelope only over the σ3 range it was fitted to." },
+            { x: 96, y: 186, title: "Working confinement", body: "At an opening's boundary σ3 is zero, and failure starts there; deeper in, confinement rises. Fit to the σ3 range the problem actually sees." },
           ],
           drawers: [
-            { q: "What did Griffith add?", a: "Brittle failure starts at microscopic flaws where tensile stress concentrates at crack tips. Griffith's 2-D theory predicts uniaxial compressive strength ≈ 8 × tensile strength — explaining why rock is so weak in tension." },
-            { q: "Brittle vs ductile?", a: "At low confinement rock fails suddenly along a fracture (brittle). As σ3 rises, failure spreads into distributed crushing (ductile). Coal pillars with high w/h behave more ductile — they yield without bursting." },
-            { q: "Why is GSI so influential?", a: "s = exp((GSI − 100)/9): GSI 100 → s = 1 (intact); GSI 50 → s ≈ 0.004. A jointed mass can have < 10 % of intact strength." },
+            { q: "What did Griffith add?", a: "Griffith's theory of brittle fracture was the starting point: Hoek and Brown fitted their curve to real triaxial failures by trial and error. Hoek later found that reading tensile strength off the curve's intercept was wrong, and replaced it with a fitted relation." },
+            { q: "Brittle vs ductile?", a: "At low confinement rock fails in brittle shear, which Hoek–Brown describes. As σ3 rises, it turns ductile, generally once σ1/σ3 falls to between 3 and 5; the ductile part is described by a straight Mohr–Coulomb line." },
+            { q: "Why is GSI so influential?", a: "s = exp((GSI − 100)/9): GSI 100 → s = 1 (intact); GSI 50 → s ≈ 0.004. At GSI 50 the rock mass's uniaxial strength is only about 6 % of the intact rock's." },
           ],
           codex: {
             id: "u3-failure",
             title: "Failure criteria",
-            bullets: ["Griffith: flaws → σc ≈ 8 σt", "MC: τ = c + σn tanφ (linear)", "HB: curved; GSI, mi, D define rock-mass strength", "Low σ3 → brittle; high σ3 → ductile", "Fit MC to HB over the working σ3 range"],
+            bullets: ["Griffith's theory: the starting point for Hoek–Brown", "MC: τ = c + σn tanφ (linear)", "HB: curved; GSI, mi, D define rock-mass strength", "Low σ3 → brittle; high σ3 → ductile", "Fit MC to HB over the working σ3 range"],
             formulas: [
               { expr: "σ1 = σc + σ3·tan²(45° + φ/2)", meaning: "Mohr–Coulomb in principal stresses" },
               { expr: "σc = 2c·cosφ / (1 − sinφ)", meaning: "MC uniaxial strength" },
@@ -173,6 +184,12 @@ export const U3: Unit = {
             ],
             tags: ["failure criteria", "Hoek-Brown", "Mohr-Coulomb"],
           },
+          flow: U3L2_FLOW,
+          flowSummary: [
+            "Confinement makes rock stronger: Mohr–Coulomb draws that as a straight line, Hoek–Brown as a curve that flattens.",
+            "GSI scales intact strength down to the rock mass; D applies only to the blast-damaged skin, and GSI fails where joints are few and wide apart.",
+            "Equivalent c and φ hold only over the stress range they were fitted to; rock turns from brittle to ductile around σ1/σ3 of 3 to 5.",
+          ],
         },
         {
           kind: "sim",
@@ -193,7 +210,7 @@ export const U3: Unit = {
           question: "HB strength at σ3 = 5 MPa will…",
           options: ["Fall by about 40 %", "Fall slightly (< 5 %)", "Rise", "Stay identical — σci is unchanged"],
           answer: 0,
-          optionWhy: ["", "GSI enters the strength exponentially, so a drop from 75 to 45 is far more than a few percent.", "Lower GSI means more fractured rock; strength cannot rise.", "σci is intact-rock strength; the rock mass is weaker because of its joints, which GSI captures."],
+          optionWhy: ["", "GSI enters the strength exponentially, so a drop from 60 to 30 is far more than a few percent.", "Lower GSI means more fractured rock; strength cannot rise.", "σci is intact-rock strength; the rock mass is weaker because of its joints, which GSI captures."],
           explain: "σ1 drops from ~32 to ~20 MPa. s and mb collapse exponentially with GSI.",
           concept: "GSI sensitivity",
         },
@@ -228,7 +245,7 @@ export const U3: Unit = {
           title: "Failure criteria rapid-fire",
           seconds: 45,
           cards: [
-            { text: "Griffith theory predicts compressive strength ≈ 8 × tensile strength.", truth: true, why: "2-D Griffith result." },
+            { text: "Hoek–Brown grew out of Griffith's theory of brittle fracture.", truth: true, why: "Griffith's theory was its starting point; the curve was then fitted to test data." },
             { text: "Hoek–Brown is linear in σ1–σ3 space.", truth: false, why: "It is curved (power law)." },
             { text: "Lower GSI gives lower s and mb.", truth: true, why: "Both decay exponentially as GSI falls." },
             { text: "Increasing confinement makes rock more brittle.", truth: false, why: "Confinement promotes ductile behaviour." },
@@ -251,28 +268,33 @@ export const U3: Unit = {
           lines: [
             "Strong rock full of wet, slickensided joints can be weaker roof than mediocre rock with tight, dry ones.",
             "RMR adds ratings for intact strength, RQD, joint spacing, joint condition and groundwater, then adjusts for joint orientation.",
-            "Q multiplies block size, inter-block shear strength and active stress; GSI feeds Hoek–Brown. All three translate geology into support classes.",
+            "Q multiplies block size, inter-block shear strength and active stress; GSI feeds Hoek–Brown. For coal roof, the CMRR rates the bedded rock in the bolted interval.",
           ],
           sim: "u3-rmr",
           hotspots: [
             { x: 47, y: 47, title: "Rating stack", body: "UCS (15) + RQD (20) + spacing (20) + condition (30) + water (15) = 100 maximum. Joint condition is the single heaviest weight." },
             { x: 300, y: 145, title: "Classes I–V", body: "Five 20-point bands from very good to very poor. Each implies stand-up time and support intensity." },
-            { x: 384, y: 172, title: "Support guidance", body: "Bieniawski's tunnel guidance. For Indian coal roadways, the CMRI-ISM RMR and DGMS-approved Systematic Support Rules govern bolt density." },
+            { x: 384, y: 172, title: "Support guidance", body: "Bieniawski's guidance is for a 10 m drill-and-blast tunnel and needs judgement. A coal mine's support plan is framed with due regard to the engineering classification of its strata." },
           ],
           drawers: [
             { q: "What is Q?", a: "Q = (RQD/Jn)·(Jr/Ja)·(Jw/SRF). The first ratio is block size, the second inter-block friction, the third active stress (water and stress reduction factor). It spans 0.001 to 1000 on a log scale." },
-            { q: "RMR ↔ Q ↔ GSI?", a: "Common correlations: RMR ≈ 9 ln Q + 44 and GSI ≈ RMR89 − 5 (with groundwater set to dry and no orientation adjustment)." },
+            { q: "RMR ↔ Q ↔ GSI?", a: "RMR and Q share most inputs but weight them differently, and RMR has no stress term. GSI was once read from RMR (water set to dry, no orientation adjustment), but Hoek found that unreliable, especially in poor rock: estimate GSI directly." },
           ],
           codex: {
             id: "u3-rmr",
             title: "Rock mass classification",
-            bullets: ["RMR89 = UCS + RQD + spacing + condition + water + orientation adj.", "Classes: I >80 · II 61–80 · III 41–60 · IV 21–40 · V ≤20", "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", "GSI ≈ RMR89(dry) − 5", "Indian coal: CMRI-ISM RMR → Systematic Support Rules"],
+            bullets: ["RMR89 = UCS + RQD + spacing + condition + water + orientation adj.", "Classes: I >80 · II 61–80 · III 41–60 · IV 21–40 · V ≤20", "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", "Estimate GSI directly, not from RMR", "Coal: CMRR rates bedded roof in the bolted interval"],
             formulas: [
-              { expr: "RMR ≈ 9 ln Q + 44", meaning: "Bieniawski correlation" },
               { expr: "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", meaning: "Barton's Q-system" },
             ],
             tags: ["RMR", "Q-system", "GSI"],
           },
+          flow: U3L3_FLOW,
+          flowSummary: [
+            "RMR sums six ratings; joint condition weighs most, so weak joints can sink strong rock, and water alone can cost 15 points.",
+            "Q adds a stress term RMR lacks; GSI feeds Hoek–Brown. Use more than one system and update it as the ground changes.",
+            "Coal roof needs the CMRR: bedding, slickensides and moisture sensitivity in the bolted interval matter more than lab strength.",
+          ],
         },
         {
           kind: "sim",
@@ -349,7 +371,7 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Next step?",
               options: [
-                { text: "Fence off and withdraw, re-rate RMR, install denser/longer support (with mesh/straps) before any work, and get the support plan revised and approved", correct: true, why: "Support must match strata conditions; no one works under unsupported or inadequately supported roof." },
+                { text: "Withdraw and fence off, re-rate the roof, support it to the new class and revise the support plan", correct: true, why: "The support plan follows the engineering classification of the strata and must be revised when conditions change." },
                 { text: "Clear the fall and resume with the same pattern", why: "Repeats the failure." },
                 { text: "Allow work only near the face", why: "The roof hazard extends along the gallery." },
               ],
@@ -371,34 +393,39 @@ export const U3: Unit = {
           kind: "theory",
           title: "Thin layers sag; clamped layers span",
           lines: [
-            "Five thin shale layers sag like loose pages; bolt them into one beam and the same roof spans the gallery.",
-            "A laminated roof behaves like a stack of thin beams: each carries its own weight, and bending stress grows with span² and falls with thickness.",
+            "Five thin shale layers sag like loose pages; bolt them into one thick beam and it resists bending far better.",
+            "A laminated roof behaves like a stack of thin beams on weak bedding planes: each lamina bends on its own, and wider spans weaken it further.",
             "Bolts either suspend the weak layer from strong strata above, or clamp the laminae so they act as one thick beam — beam building.",
           ],
           sim: "u3-bolt",
           hotspots: [
-            { x: 200, y: 100, title: "Laminated immediate roof", body: "Bedding planes have little shear strength — each lamina bends independently and separates (bed separation)." },
-            { x: 300, y: 60, title: "Anchorage horizon", body: "Competent strata above the weak zone. Suspension needs bolts long enough to anchor ≥ 0.3 m into it." },
-            { x: 110, y: 150, title: "Span", body: "CMR 2017 Reg. 111 limits galleries to 4.8 m width and 3 m height unless the Regional Inspector permits in writing. Beam stress ∝ L²." },
-            { x: 40, y: 150, title: "Pillar rib", body: "Supports the beam ends — clamped-beam assumption." },
+            { x: 200, y: 100, title: "Laminated immediate roof", body: "Clay-rich laminated rock has very weak bedding planes — each lamina bends on its own and separates (bed separation)." },
+            { x: 300, y: 60, title: "Anchorage horizon", body: "Competent strata above the weak zone. In suspension each bolt should get at least 300 mm of anchorage into it." },
+            { x: 110, y: 150, title: "Span", body: "CMR 2017 Reg. 111 limits galleries to 4.8 m width and 3 m height unless the Regional Inspector permits in writing. Wider spans reduce the roof's ability to support itself." },
+            { x: 40, y: 150, title: "Pillar rib", body: "Carries the ends of the roof beam; the sim treats them as clamped." },
           ],
-          chain: ["Gallery opens a span L", "Laminae bend under self-weight", "Bed separation unclamps them", "Each thin lamina: σ = γL²/(2t_lam)", "Tensile failure → roof fall"],
+          chain: ["Gallery opens a span L", "Laminae bend under self-weight", "Bed separation unclamps them", "Each loose lamina bends on its own", "Layers fail one by one → roof fall"],
           drawers: [
-            { q: "Where does σ = γL²/(2t) come from?", a: "A clamped beam under uniform load q has maximum moment qL²/12 at the ends. Self-weight q = γt per unit width, section modulus Z = t²/6: σ = M/Z = (γtL²/12)·6/t² = γL²/(2t)." },
-            { q: "Pressure arch theory?", a: "Above an opening, stresses arch over it onto the abutments; only the rock inside the arch (de-stressed zone) loads the supports. Its height grows with span — wider galleries load more rock." },
-            { q: "Plate vs beam?", a: "Where an opening's length is comparable to its width (junctions), the roof acts as a plate spanning in two directions — which is why junctions are the most fall-prone spots and need extra support." },
+            { q: "Which mechanism applies?", a: "The ground decides, not the bolt type: skin control for strong, lightly stressed roof; suspension where a strong bed is in reach; beam building where none is; cables or standing support where the roof is very weak or stress very high. Higher stress can push a roof from one mode to the next." },
+            { q: "Why do intersections fall more?", a: "Intersections have the widest spans and wider spans need longer bolts, yet most mines use the same bolt length there. In US coal mines intersections were up to 10 times more likely to collapse, foot for foot, than entries." },
+            { q: "Tension or length?", a: "Disputed. Some argue tension clamps laminated beds into a stiffer beam; others note a 100 kN preload gives only about 70 kPa of confinement. In a 37-mine study, longer bolts had the lower fall rate 84 % of the time." },
           ],
           codex: {
             id: "u3-bolting",
             title: "Roof bolting mechanics",
-            bullets: ["Suspension: hang weak layer from competent strata", "Beam building: clamp laminae into a thick composite beam", "Clamped beam self-weight: σmax = γL²/(2t)", "Bolt length ≥ weak-layer thickness + ~0.3 m anchorage", "Junctions behave as plates — extra support", "Tell-tales monitor bed separation"],
+            bullets: ["Suspension: hang weak layer from competent strata", "Beam building: tie laminae into a thick composite beam", "Mechanism set by geology and stress, not bolt type", "Bolt length ≥ weak-layer thickness + ~0.3 m anchorage", "Intersections fall far more often: longer bolts there", "Tell-tales monitor bed separation"],
             formulas: [
               { expr: "P = γ·t·s²", meaning: "Dead-weight load per bolt (square pattern)" },
               { expr: "FOS = bolt capacity / P", meaning: "Suspension factor of safety" },
-              { expr: "σ = γL² / (2t)", meaning: "Max tensile stress in clamped roof beam" },
             ],
             tags: ["roof bolting", "beam theory", "support"],
           },
+          flow: U3L4_FLOW,
+          flowSummary: [
+            "The ground picks the mechanism: suspension hangs weak roof from a strong bed (300 mm anchorage); beam building ties loose layers together.",
+            "Dead-weight design gives load per bolt, but real loads are often double; longer bolts cut falls, especially at wide intersections.",
+            "Telltales show movement within and above the bolts; movement above them means withdraw persons and anchor higher.",
+          ],
         },
         {
           kind: "sim",
@@ -406,7 +433,7 @@ export const U3: Unit = {
           brief: "Each extra row of bolts costs time. Find a bolted design with spacing ≥ 1.4 m that still keeps a suspension FOS of 2.",
           sim: "u3-bolt",
           goal: { text: "Bolted, spacing ≥ 1.4 m, FOS ≥ 2", test: (p, o) => p.mode === 1 && p.s >= 1.4 && o.fos >= 2 },
-          insight: "Load grows with s², so going from 1.2 to 1.4 m needs 36 % more anchorage capacity — resin-grouted full-column bolts deliver it.",
+          insight: "Load grows with s², so going from 1.2 to 1.4 m needs 36 % more capacity in every bolt.",
           concept: "Bolt spacing vs capacity",
         },
         {
@@ -420,7 +447,7 @@ export const U3: Unit = {
           options: ["Unchanged", "About ⅕ — the composite beam is 5× thicker", "5× higher", "Zero"],
           answer: 1,
           optionWhy: ["Bolting changes the beam: one 5× thicker beam is far stiffer than five loose layers.", "", "That is the unbolted case; bolting reduces the bending stress.", "Self-weight still bends any beam; stress drops but never to zero."],
-          explain: "σ ∝ 1/t: from ~1.2 MPa (near shale tensile strength) to ~0.24 MPa. That is beam building.",
+          explain: "In the sim's beam model the peak stress drops from ~1.2 MPa to ~0.24 MPa: one thick beam resists bending far better than five loose layers. That is beam building.",
           concept: "Beam building",
         },
         {
@@ -476,7 +503,7 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw persons, barricade the junction, install longer cable bolts/additional supports under supervision, and record and report the tell-tale exceedance", correct: true, why: "Monitoring triggers exist to act on; junctions need extra support." },
+                { text: "Withdraw persons, barricade the junction, report it and anchor longer support above the separation", correct: true, why: "Movement above the bolts passes the action level; anchorage must reach above the failing height, e.g. cable bolts." },
                 { text: "Keep production and re-read the tell-tale next shift", why: "Persons remain exposed to a detaching roof." },
                 { text: "Add one more 1.8 m bolt", why: "Same length cannot reach above the separation." },
               ],
@@ -484,6 +511,42 @@ export const U3: Unit = {
           ],
           debrief: "Tell-tales are cheap early warnings. Movement above the bolt horizon calls for longer anchorage, not more of the same bolt.",
           concept: "Bed separation monitoring",
+        },
+        /* Phase 16 gap g-mine-geomech-design: appended stage (index 6); no fitting sim. */
+        {
+          kind: "theory",
+          title: "Designing a roadway in rock",
+          lines: [
+            "Roadway design runs geology first, then stress, then layout: rate the roof, judge the stress from depth and mining, then choose direction, span and shape.",
+            "No formula designs the support reliably, so measurement closes the loop: extensometers show how high the roof fails, and bolts are lengthened to anchor above it.",
+            "In coal mines the result is written into a Strata Control and Monitoring Plan with a support plan, revised whenever conditions change.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "When does stress need measuring?", a: "In strong rock at shallow depth stress problems may not matter. Where analysis predicts significant failure and high support costs, a site stress-measurement project is probably justified." },
+            { q: "Why keep intersections tight?", a: "Shaving pillar corners widens the span. In very competent roof that matters little; in weaker roof it can be disastrous. At deep cover, pillar sloughing alone widened intersection spans by about 0.6 m on average." },
+            { q: "What is in a support plan?", a: "For each working place: the type, specification and interval of supports. It also covers monitoring of support performance, measurement of strata behaviour, temporary support and clearing of falls. The Regional Inspector can order changes." },
+          ],
+          codex: {
+            id: "u3-roadway-design",
+            title: "Roadway design in rock",
+            bullets: [
+              "Geology first: rate the roof, treat faults and transition zones separately",
+              "Stress next: depth, stream valleys, heading direction, retreat and multi-seam mining",
+              "Layout: drive along σH, keep intersection spans tight, avoid sharp floor corners in poor rock",
+              "Boundary rating with big stress changes coming → heavier support",
+              "Models as controlled experiments; measurement checks the design",
+              "SCAMP + support plan: type, specification, interval; revised as conditions change",
+            ],
+            tags: ["roadway design", "support plan", "strata control"],
+            sims: ["u3-bolt"],
+          },
+          flow: U3L4_S6_FLOW,
+          flowSummary: [
+            "Design runs geology, then stress (depth, valleys, direction, retreat mining), then layout: direction, tight intersections, shape.",
+            "No model or formula designs the support on its own: measure how high the roof fails and anchor above it.",
+            "Coal mines record the design in a Strata Control and Monitoring Plan with a support plan, revised when conditions change.",
+          ],
         },
       ],
     },
