@@ -45,7 +45,7 @@ export const U5L5_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "If the spoil is placed properly, the ground under the dump hardly matters.",
-    truth: "Many spoil failures involved the natural soil beneath. A very weak floor gives a base failure that carries the whole dump out. Remedies start before tipping: remove weak natural soils, bench into firm rock, build a rock toe with drains.",
+    truth: "Many spoil failures involved the natural soil beneath. A very weak floor gives a base failure that carries the whole dump out. Remedies start before tipping: remove weak natural soils, bench into decomposed rock, build a rock toe with drains.",
     src: ["usbm-ofr52-84", "u5-nptel-smt3"],
   },
   {
@@ -86,12 +86,12 @@ export const U5L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Before a new dump is started, what does Indian coal law say about the topsoil on its footprint?",
+    q: "While overburden is being removed, what does Indian coal law say about the topsoil?",
     options: ["Mix it into the dump to bind the spoil", "Leave it in place as a cushion", "Stack it separately to cover reclaimed land", "Send it to the tailings pond"],
     answer: 2,
     why: [
       "Mixed in, it is lost for reclamation, and the law asks for it to be kept apart.",
-      "Left under the dump, it is buried for good, and soft natural soil is what many foundations fail in.",
+      "Left in place it gets buried and is lost for reclamation.",
       "Topsoil is stacked at a separate place so that it can later cover the reclaimed area. Every opencast excavation must be reclaimed.",
       "Topsoil has no role in a tailings pond; it is kept for reclamation.",
     ],

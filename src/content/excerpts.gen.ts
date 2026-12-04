@@ -4951,6 +4951,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "not operate the truck, tipper or dumper in reverse unless he has a clear view",
         "location": "Reg. 63(1)(h), Gazette p. 192"
+      },
+      {
+        "excerpt": "an accident causing loss of life or serious bodily injury",
+        "location": "CMR 2017, \"Notice of dangerous occurrence or accident\" regulation (no number taught)"
       }
     ],
     "nptel-smt": [

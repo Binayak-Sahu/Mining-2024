@@ -9,7 +9,7 @@ export const U5L6_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "There is no buffer in a continuous line: material has nowhere to go but the belt.",
-      "In a continuous system, excavation and transport are one flow. Stop either one and the other stops with it; that is its main drawback.",
+      "In a continuous system, excavation and transport are one flow. In a continuous system, if the excavation stops, transport stops too; the same holds for a stopped belt, because the machines work as one line. That is its main drawback.",
       "Switching to dumpers would make it a different, semi-continuous system; it does not happen on its own.",
       "The stop is immediate, because the excavator discharges straight onto the conveyor.",
     ],

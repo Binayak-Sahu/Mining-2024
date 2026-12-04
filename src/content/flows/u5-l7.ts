@@ -33,7 +33,7 @@ export const U5L7_FLOW: FlowScreen[] = [
     answer: 2,
     why: [
       "Fresh spillage on top of a chemical layer stays dry for long periods and is blown up again.",
-      "A seal is soon covered by fresh spillage, which then dusts as freely as before.",
+      "A seal does not deal with spillage that keeps landing on top of it; where spillage cannot be controlled, watering alone does better.",
       "Frequent watering wets each new spill soon after it falls. Where spillage cannot be stopped, watering alone does better than chemicals.",
       "Spillage does not pack into a dust-free surface; dumpers grind it and wind lifts it.",
     ],
@@ -63,14 +63,14 @@ export const U5L7_FLOW: FlowScreen[] = [
       "A mask does not meet the duty to minimise and suppress the dust where it is made.",
       "An exceedance calls for immediate steps to cut the emission and notice to the Regional Inspector; here that means restoring wet drilling.",
       "Waiting a month ignores the duty to act immediately once the limit is exceeded.",
-      "Moving the operator downwind would put him in the dust; nothing is done at the source.",
+      "Moving the operator changes where he stands, not the dust at its source; the duty is to suppress it there.",
     ],
     concept: "Exceedance: act at the source and report",
     src: ["cmr-2017", "niosh-ic9465"],
   },
   {
     kind: "explain",
-    text: "Mine water collects in sump pits and is pumped out. Before it goes to fields, rivers, the sea or a sewer it must meet the Ministry of Environment's water-quality standards. Garland drains around the pit lead the catchment's rainwater away.",
+    text: "Mine water collects in sump pits and is pumped out. Whether it goes to fields, rivers, the sea or a sewer, it is discharged as per the Ministry of Environment's guidelines. Garland drains around the pit lead the catchment's rainwater away.",
     src: ["u5-nptel-smt2", "dgms-circulars"],
   },
   {
@@ -80,7 +80,7 @@ export const U5L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Under DGMS limits, what peak particle velocity may blasting cause at a kuccha house when the vibration's dominant frequency is below 8 Hz?",
+    q: "Under DGMS limits, what peak particle velocity may blasting cause at a structure not belonging to the mine owner, e.g. a kuccha house, when the vibration's dominant frequency is below 8 Hz?",
     options: ["2 mm/s", "5 mm/s", "10 mm/s", "15 mm/s"],
     answer: 1,
     why: [

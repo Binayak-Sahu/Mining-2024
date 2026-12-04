@@ -48,7 +48,7 @@ export const U5L8_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "A tailings dam that has stood safely for years under its own weight will go on standing.",
-    truth: "Loose, saturated tailings can liquefy: a small disturbance, such as an earthquake or seepage and erosion, can cost them nearly all their strength, and they flow. In one copper-dam failure the tailings travelled about 24 km.",
+    truth: "Loose, saturated tailings can liquefy: a very minor disturbance can cost them nearly all their strength, and they flow. One copper-tailings dam failed by seepage and erosion and its tailings flowed about 24 km.",
     src: ["usbm-ic8857", "usbm-ofr50-75"],
   },
   {
@@ -58,7 +58,7 @@ export const U5L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Abandonment is a temporary stop in the hope of reopening: accesses are kept up and inspected. Closure is permanent: machinery is withdrawn, entries sealed for good, and the land left physically and chemically stable for a planned end use, without long-term monitoring.",
+    text: "Abandonment is a temporary stop in the hope of reopening: accesses are kept up and inspected. Closure is permanent: machinery is withdrawn, entries sealed for good, and the land left physically and chemically stable for a planned end use, with little need for long-term monitoring.",
     src: ["u5-nptel-smt2"],
   },
   {
@@ -81,7 +81,7 @@ export const U5L8_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Hoping to reopen does not excuse a long stop from notice, and an open pit beside a path is a hazard today.",
-      "When work stops through unforeseen circumstances, the notice is due forthwith; and before workings are abandoned or discontinued, openings get a permanent fence.",
+      "The top of every opencast working must be kept securely fenced, and when an unforeseen stop runs long, the notice is due forthwith.",
       "Waiting adds nothing: an unplanned stop calls for notice at once, and the open pit stays dangerous meanwhile.",
       "Backfilling is part of reclaiming the land; it does not replace the notice, and people need protecting from the pit now.",
     ],
@@ -90,11 +90,11 @@ export const U5L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Which closure aim lets a closed mine be left without monitoring for ever?",
-    options: ["A stable, self-sustaining landform", "All plant kept on site for reuse", "Accesses left open for inspection", "A guard kept at the pit gate for good"],
+    q: "Which closure aim lets a closed mine be left with little need for long-term monitoring?",
+    options: ["Physical and chemical stability of the land", "All plant and machinery kept on site for reuse", "Accesses kept open for regular inspection", "A paid guard kept at the pit gate for good"],
     answer: 0,
     why: [
-      "Closure aims for physical and chemical stability, so the land need not be monitored or controlled for a long time and can stand on its own.",
+      "Closure aims for physical and chemical stability, which reduces the need for long-term monitoring and maintenance.",
       "Closure withdraws the machinery; only sound buildings may pass to the local administration.",
       "Open, inspected accesses belong to a temporary abandonment; on closure every entry is closed permanently.",
       "A permanent guard is lifelong upkeep, the very thing closure is meant to avoid.",

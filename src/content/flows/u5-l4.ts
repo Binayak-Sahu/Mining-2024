@@ -38,7 +38,7 @@ export const U5L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Power is force times speed, so with fixed power every extra per cent of resistance costs speed. A flatter ramp raises uphill speed a lot and makes the descent safer: on grades, safety and output pull together. DGMS standards set the steepest ramp allowed.",
+    text: "Power is force times speed, so with fixed power every extra per cent of resistance costs speed. A flatter ramp raises uphill speed and makes the descent safer: safety and output pull together. A Chief Inspector's general order sets the ramp standards.",
     visual: { focus: [1] },
     src: ["u5-nptel-vehicle", "usbm-ic8758", "cmr-2017"],
   },
@@ -55,7 +55,7 @@ export const U5L4_FLOW: FlowScreen[] = [
     answer: 3,
     why: [
       "Driver attention is not the reason the manual gives for the limit.",
-      "Empty trucks climb fastest of all; the danger is on the loaded descent.",
+      "The limit concerns the loaded descent, where braking decides safety.",
       "Dump filling has nothing to do with the ramp's profile.",
       "Every retarder sheds the descent's energy as heat. Too steep for too long and it overheats, leaving the brakes to stop a heavy truck alone.",
     ],
