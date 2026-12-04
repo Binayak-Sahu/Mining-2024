@@ -27,6 +27,12 @@ const PRIVATE = {
   "hoek-pre-ch19": "https://static.rocscience.cloud/assets/resources/learning/hoek/19.-Tensile-failure-and-spalling-in-tunnels-and-boreholes_2023-06-30-120904_symu.pdf",
   // ---- p16 run 7: U3B ----
   "usbm-spoil-1983": "https://stacks.cdc.gov/view/cdc/206707/cdc_206707_DS1.pdf",
+  // ---- p16 run 7: U1 ----
+  "u1-nptel-fuels-l1": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l1.pdf",
+  "u1-nptel-fuels-l4": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l4.pdf",
+  "u1-lawson-2020": "https://stacks.cdc.gov/view/cdc/90986/cdc_90986_DS1.pdf",
+  "u1-cmrr-2003": "https://stacks.cdc.gov/view/cdc/161553/cdc_161553_DS1.pdf",
+  "u1-hoek-ch3": "https://www.rocscience.com/assets/resources/learning/hoek/Practical-Rock-Engineering-Chapter-3-Rock-Mass-Classification.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");

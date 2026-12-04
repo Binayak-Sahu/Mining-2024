@@ -728,6 +728,540 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l1": {
+    "u1-nptel-fuels-l1": [
+      {
+        "excerpt": "spongy, water-saturated, plant-derived organic material, known as peat",
+        "location": "Lecture 1, §1.1.1, p. 2"
+      },
+      {
+        "excerpt": "buried by sand, silt and mud",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "various types of degradation and decay due to some fungal and bacterial action",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "slower process of aging under substantially anaerobic condition, higher pressures",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "the heat that increases with depth, as well as the length of exposure",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "pressure exerted by the weight of the overlying sediments",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "Increasingly deeper burial under hundreds to thousands of feet of younger sediment",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "the carbon content increases but, moisture, volatile matter and oxygen contents decrease",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "The carbon content increases from 70% to 95% from lignite to anthracite",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "a high percentage of moisture, ranging from 30",
+        "location": "p. 4–5, lignite"
+      },
+      {
+        "excerpt": "relatively dustless solid coal and burns with a smokeless flame",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Black lignite grades are the preliminary stage of sub-bituminous coal",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "fossil trees is found standing erect with their roots protruding into the underclays",
+        "location": "p. 3, in-situ theory"
+      },
+      {
+        "excerpt": "plant material was transported with the stream of water",
+        "location": "p. 3, drift theory"
+      },
+      {
+        "excerpt": "The coal seams of India are of drift origin.",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "More than 98% coal is obtained from Gondwana coal field.",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "Damodar valley of Jharkhand and Bihar are the chief source of metallurgical coal",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "they are observed to branch out",
+        "location": "p. 4, drift theory"
+      },
+      {
+        "excerpt": "the rocks associated with the coal seams are of distinctly",
+        "location": "p. 3–4, drift theory"
+      }
+    ],
+    "u1-nptel-fuels-l4": [
+      {
+        "excerpt": "Proximate analysis reports moisture, volatile matter, ash and fixed carbon content",
+        "location": "Lecture 4, §1.3.1, p. 2"
+      },
+      {
+        "excerpt": "as the maturity of coal increases, volatile matter decreases",
+        "location": "p. 4, Volatile matter"
+      },
+      {
+        "excerpt": "In anthracite, the values of fixed carbon and total carbon are almost equal",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "amount of ash of coal is always less than its mineral matter content",
+        "location": "p. 3–4, Ash content"
+      },
+      {
+        "excerpt": "Some types of bituminous coals are caking in nature.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "lose their water of hydration and also emit carbon dioxide, sulfur dioxide",
+        "location": "p. 4, Ash content"
+      },
+      {
+        "excerpt": "results in the oxides of silicons and metals",
+        "location": "p. 3, Ash content"
+      }
+    ],
+    "niosh-ic9486-ch6": [
+      {
+        "excerpt": "This coalification process produces large quantities of byproduct gases, such as methane",
+        "location": "ch. 6, p. 77, Origins of coalbed methane"
+      },
+      {
+        "excerpt": "The amount of these byproducts increases with the rank of coal.",
+        "location": "ch. 6, p. 77"
+      },
+      {
+        "excerpt": "Most of these gases escape to the atmosphere during the coalification process",
+        "location": "ch. 6, p. 77"
+      }
+    ],
+    "u1-ic9486-ch7": [
+      {
+        "excerpt": "cause an alteration and increase in the thermal maturity (rank) of nearby coalbeds",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "including the intrusion's temperature, thickness, distance from the coal",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "can be expected to have higher gas contents than normal",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "discordant features such as dikes, which cut across bedding planes",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "they can also act as a barrier or “dam” to gas",
+        "location": "ch. 7, Igneous intrusions, p. 107"
+      },
+      {
+        "excerpt": "horizontal bore-holes drilled from the face to penetrate the dike",
+        "location": "ch. 7, p. 107"
+      }
+    ],
+    "u1-ic9486-ch8": [
+      {
+        "excerpt": "vitrinite and liptinite, which usually offer high methane storage capacity",
+        "location": "ch. 8, gas content and coal composition"
+      },
+      {
+        "excerpt": "no obvious relationship was observed with the inertinite content",
+        "location": "ch. 8"
+      }
+    ],
+    "u1-lawson-2020": [
+      {
+        "excerpt": "vitrinite reflectance-a common measure of kerogen maturity",
+        "location": "§1, coal composition"
+      },
+      {
+        "excerpt": "liptinite does not survive the process of diagenesis as well as other maceral groups",
+        "location": "§3.2"
+      },
+      {
+        "excerpt": "liptinite decreases with increasing vitrinite reflectance",
+        "location": "§3.2, Fig. 6"
+      }
+    ]
+  },
+  "u1-l3": {
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "intersection of the fault plane and a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The dip is the angle the fault plane makes with a horizontal surface.",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "reorienting entries so that they are not parallel to the direction of maximum dip",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Degree of dip can change from place to place within the fold.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Steep grades complicate transportation and haulage.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "there is still an adequate gradient to propel ground water down dip",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "extensive pumping and piping systems may be required",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Mining in the up-dip direction allows water to flow away from the face.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Surface outcrops provide strike and dip information",
+        "location": "Folds, Predictive techniques"
+      },
+      {
+        "excerpt": "water softens the floor and causes slippery conditions for machinery and personnel",
+        "location": "Folds, Effects on mining"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "the general direction and rate of dip of the strata",
+        "location": "Reg. 65(1)(b)(iv), PDF page 36"
+      },
+      {
+        "excerpt": "the nature of the roof, and the rate and direction of dip",
+        "location": "Reg. 112(2), PDF page 62"
+      },
+      {
+        "excerpt": "shall be straight and of regular gradient",
+        "location": "Reg. 92(2)(a), PDF page 52"
+      },
+      {
+        "excerpt": "stop-blocks, runway switches and other safety devices are fixed and used",
+        "location": "Reg. 47(5)(f)"
+      },
+      {
+        "excerpt": "drag or back-stays are provided and regularly used behind tubs ascending inclines",
+        "location": "Reg. 47(5)(f)"
+      }
+    ]
+  },
+  "u1-l4": {
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "of rock above the fault plane is known as the hanging wall",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "the block below the fault plane is known as the footwall",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "High-angle faults have a dip greater than 45°",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The vertical component of dip separation is known as the throw",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "the horizontal component is known as heave",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "In normal faults, the hanging wall has moved downward relative to the footwall.",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "the principal stress component perpendicular to the fault planes is tensional",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "but the hanging wall has moved upward relative to the footwall",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "A thrust fault is a low-angle reverse fault",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "lag fault - normal fault dipping at less than 45°.",
+        "location": "Glossary"
+      },
+      {
+        "excerpt": "movement is parallel to the strike of the plane",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "striations along the slickensides are believed to be parallel to the",
+        "location": "Faults, Associated features"
+      },
+      {
+        "excerpt": "Pulverized rock of a claylike consistency",
+        "location": "Faults, Associated features"
+      },
+      {
+        "excerpt": "The amount of displacement and the direction of movement can vary along the strike",
+        "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "abrupt termination of the coal seam at a rock wall",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "may be dangerous for mining personnel",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "large blocks of coal reserves must be abandoned",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Roof conditions are commonly unstable along a complementary fracture zone",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Faults also provide a conduit for water and gas flow.",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "When an aquifer is intersected, water can flow downward into the mine workings.",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Thrust faults can be fairly common and present more of a hazard",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "more associated fractures and broken rock occur in the roof",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "orient direction of mining through the fault in the most direct manner",
+        "location": "Recommendations for roof support"
+      },
+      {
+        "excerpt": "either the roof rock or the floor rock, depending on which unit is softer",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "gradually ramping upward or downward in advance of encountering the fault zone",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "angled bolts anchored in the hanging wall may stabilize the",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Exploratory holes drilled down to the mine level",
+        "location": "Predictive techniques"
+      },
+      {
+        "excerpt": "will be mined along with coal, increasing the ash content",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "minimizing the area of workings to be driven through fractured, unstable ground",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "reduce effort required by mining personnel and equipment to negotiate a steep slope",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "fault planes splaying into additional planes",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "are usually normal faults",
+        "location": "Faults, Definition and description"
+      }
+    ],
+    "u1-ic9486-ch7": [
+      {
+        "excerpt": "these large faults may act as barriers to gas flow",
+        "location": "ch. 7, Large- and small-scale faulting"
+      },
+      {
+        "excerpt": "the potential for sudden, excess gas emissions must be addressed",
+        "location": "ch. 7, p. 101"
+      },
+      {
+        "excerpt": "underground cross-measure boreholes designed to penetrate the fault zone",
+        "location": "ch. 7"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "every fault with the amount and direction of its throw and hade",
+        "location": "Reg. 65(1)(b)(vi), PDF page 36"
+      },
+      {
+        "excerpt": "approaching a fault passing through an upper seam or section",
+        "location": "Reg. 150(2)(iii)"
+      },
+      {
+        "excerpt": "a scheme of working designed to prevent eruption of water",
+        "location": "Reg. 150(2)"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped",
+        "location": "Reg. 150(6), PDF page 86"
+      },
+      {
+        "excerpt": "the Chief Inspector and the Regional Inspector shall forthwith be informed",
+        "location": "Reg. 150(6)"
+      },
+      {
+        "excerpt": "sufficient flank bore-holes on each side",
+        "location": "Reg. 150(7)"
+      }
+    ]
+  },
+  "u1-l5": {
+    "u1-hoek-ch3": [
+      {
+        "excerpt": "quantitative estimate of rock mass quality from drill core logs",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "percentage of intact core pieces longer than 100 mm (4 inches)",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "at least NW size (54.7 mm or 2.15 inches in diameter)",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "drilled with a double-tube core barrel",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "caused by handling or the drilling process, are identified and ignored",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "RQD is a directionally dependent parameter",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "when no core is available but discontinuity traces are visible",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "use of RQD is as a component of the RMR and Q",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "A. Very poor … B. Poor … C. Fair … D. Good … E. Excellent",
+        "location": "Table 6"
+      },
+      {
+        "excerpt": "1. Uniaxial compressive strength of rock material.",
+        "location": "RMR parameters"
+      }
+    ],
+    "u1-cmrr-2003": [
+      {
+        "excerpt": "dividing combined length of core pieces that are greater than four",
+        "location": "Modified procedures for drill core"
+      },
+      {
+        "excerpt": "counting the core breaks in a particular unit",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "greater than about 1 ft, the RQD is not very sensitive",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "highly broken or lost, the RQD appears to be the better measure",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "RQD = 100 e-0.1L (0.1L+1)",
+        "location": "Modified procedures, eq. 2"
+      }
+    ],
+    "usbm-caving-1984": [
+      {
+        "excerpt": "introduced by Deere",
+        "location": "RQI review"
+      },
+      {
+        "excerpt": "RQD is essentially a measure of fracturing",
+        "location": "RQI review"
+      },
+      {
+        "excerpt": "split, with half sent to assay",
+        "location": "Recommendations, item 5"
+      },
+      {
+        "excerpt": "at least log RQD, photograph the core before it is split",
+        "location": "Recommendations, item 5"
+      }
+    ],
+    "u1-niosh-ic9466": [
+      {
+        "excerpt": "It is almost impossible to recognize and project geologic defects",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "when exploratory drillholes are limited and widely spaced",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "recognition and projection of features occurs by close underground observation",
+        "location": "Introduction"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "intersected by a drill hole only by chance",
+        "location": "Sedimentary features"
+      },
+      {
+        "excerpt": "based on previously conducted tests on drill cores",
+        "location": "Faults, Recommendations"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be effectively sealed or plugged so as to prevent any leakage of gas",
+        "location": "Reg. 219(4), PDF page 111"
+      },
+      {
+        "excerpt": "direction of every section of the borehole, extent of water, gas",
+        "location": "Reg. 219(3)"
+      },
+      {
+        "excerpt": "every bore-hole and shaft with depth",
+        "location": "Reg. 65(1)(b)(ii), PDF page 36"
+      }
+    ]
+  },
   "u10-l3": {
     "niosh-hoc": [
       {
