@@ -3,6 +3,7 @@ import { U3L5_FLOW } from "../flows/u3-l5";
 import { U3L6_FLOW } from "../flows/u3-l6";
 import { U3L7_FLOW } from "../flows/u3-l7";
 import { U3L8_FLOW } from "../flows/u3-l8";
+import { U3L9_FLOW } from "../flows/u3-l9";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -934,6 +935,51 @@ export const U3: Unit = {
             "Instruments measure deformation, strain, stress and load; they warn of failure, check support design and tune models.",
             "Plan first, cluster instruments that check each other, and log data automatically with manual cross-checks.",
             "Slopes are watched with prisms, crack marks, wireline extensometers and inclinometers against study-set Warning and Withdrawal Levels.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "u3-l9",
+      unitId: "u3",
+      title: "Numerical Modelling in Geomechanics",
+      subtitle: "Boundary, finite and distinct elements",
+      stages: [
+        {
+          kind: "theory",
+          title: "When the formula runs out",
+          lines: [
+            "Closed-form solutions handle only simple shapes in uniform rock. Real, grouped openings in faulted rock need numerical models, which give approximate answers.",
+            "Boundary methods mesh only the excavation surface; finite elements and finite differences mesh the rock as a continuum; distinct elements treat each block as a free body.",
+            "A model is only as good as its assumptions and inputs: verify and tune it with instruments placed on the modelled section.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Implicit or explicit solver?", a: "Implicit, matrix solvers, used by most finite element packages, run faster on linear and mildly non-linear problems. As non-linearity grows, loads must go on in smaller steps and the cost climbs, so strongly non-linear problems, and distinct element codes, use explicit solvers." },
+            { q: "2D or 3D?", a: "A tunnel or shaft much longer than its cross-section can be analysed as a 2D slice. A squat chamber needs 3D, because its end walls matter. A first elastic 3D boundary element run shows whether 2D sections will do; advanced 3D finite element work is best left to specialists." },
+            { q: "How are coal pillars modelled?", a: "Seam-scale boundary element codes treat the seam as a thin slit and remove its stiffness where coal is mined. They estimate panel and barrier pillar loads where tributary area is not valid, such as irregular pillars, limited mining or varying cover." },
+          ],
+          codex: {
+            id: "u3-numerical",
+            title: "Numerical modelling",
+            bullets: [
+              "Closed form: simple shapes, uniform rock; good for insight and for testing models",
+              "Boundary methods: mesh the surface only; infinite elastic continuum; far-field stresses",
+              "Domain methods: FEM/FDM continuum; distinct elements for blocky jointed rock",
+              "Hybrid: non-linear near field linked to boundary-element far field",
+              "Implicit solvers for linear problems; explicit for strongly non-linear",
+              "Displacement discontinuity for tabular seams (MULSIM/NL, LaModel)",
+              "2D for long openings; 3D when end walls matter",
+              "Verify and tune with instruments on the modelled section",
+            ],
+            tags: ["numerical modelling", "FEM", "BEM", "distinct element", "LaModel", "MULSIM"],
+            sims: ["u3-kirsch"],
+          },
+          flow: U3L9_FLOW,
+          flowSummary: [
+            "Closed-form solutions give insight and test models, but real grouped openings in faulted rock need numerical methods.",
+            "Boundary elements mesh the surface, finite elements the rock continuum, and distinct elements each block; seam codes model coal panels.",
+            "Check inputs and assumptions, and verify and tune every model with instruments on the modelled section.",
           ],
         },
       ],

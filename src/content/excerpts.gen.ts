@@ -1632,6 +1632,214 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l9": {
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "for the testing and calibration of numerical models",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "restricted to very simple geometries and material models",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "faults and dykes",
+        "location": "Numerical methods of stress analysis"
+      },
+      {
+        "excerpt": "obtaining approximate solutions",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "Boundary discretization methods, in which only the boundary",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "normally restricted to elastic analyses",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "Domain discretization methods, in which the interior of the rock mass",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "domain techniques which treat the rock mass as a continuum",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "models each individual block of rock as a unique",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "combined in the form of hybrid models",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "outer boundaries of the model must be placed sufficiently far",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "no outer boundaries are required",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "difficult to incorporate variable material properties",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "fewer elements are required in the boundary method",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "modelling of tabular ore bodies",
+        "location": "Boundary element method"
+      },
+      {
+        "excerpt": "often better handled by one of the domain methods",
+        "location": "Boundary element method"
+      },
+      {
+        "excerpt": "well suited to solving problems involving heterogeneous or nonlinear",
+        "location": "Finite element and finite difference methods"
+      },
+      {
+        "excerpt": "not well suited to modelling infinite boundaries",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "implicit techniques tend to perform faster",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "highly non-linear problems are best handled",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "of the same order of magnitude as the excavation dimensions",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "arbitrarily large relative displacements at the contact may occur",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "explicit solution techniques are favoured for distinct element codes",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "linked at its outer limits to a boundary element model",
+        "location": "Hybrid approaches"
+      },
+      {
+        "excerpt": "much larger than its cross-sectional dimensions",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "the effect of the end walls cannot be neglected",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "a preliminary elastic analysis be carried out",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "best to leave this type of modelling in the hands of these specialists",
+        "location": "2D and 3D models"
+      }
+    ],
+    "niosh-larson-2000": [
+      {
+        "excerpt": "poor information if erroneous assumptions or poor input values are used",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "a homogeneous continuum model may not be",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Verification and tuning of models is a step that is quickly forgotten",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "along the modeled cross section to provide calibration points",
+        "location": "p. 255"
+      }
+    ],
+    "niosh-minoski-2024": [
+      {
+        "excerpt": "can be used to validate numerical models",
+        "location": "Abstract"
+      }
+    ],
+    "mark-pillar-sota": [
+      {
+        "excerpt": "underlie nearly all modern numerical models",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "Sophisticated numerical",
+        "location": "Abstract, p. 1"
+      },
+      {
+        "excerpt": "a build-up of confinement around a highstress core",
+        "location": "Introduction, p. 1"
+      }
+    ],
+    "esterhuizen-2008": [
+      {
+        "excerpt": "In condiiions where the tributary",
+        "location": "Pillar stress"
+      },
+      {
+        "excerpt": "only applicable for conditions similar to those",
+        "location": "Introduction"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "quasi-three-dimensional BEM programs such as MULSIM/NL",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "applies especially well to thin, bedded-type deposits",
+        "location": "§59.6.1"
+      },
+      {
+        "excerpt": "can provide an estimate of barrier",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "are needed to calculate changing pillar stresses across a panel",
+        "location": "§59.2"
+      }
+    ],
+    "usbm-ri9225": [
+      {
+        "excerpt": "used a two-dimensional finiteelement model",
+        "location": "Numerical modeling analysis"
+      },
+      {
+        "excerpt": "it was necessary to expand the analysis using the three-dimensional MULSIM model",
+        "location": "Numerical modeling analysis"
+      },
+      {
+        "excerpt": "All data used were representative of actual mining conditions",
+        "location": "Finite-element analysis"
+      },
+      {
+        "excerpt": "redistributed the stresses from the des tressed areas to adjacent locations",
+        "location": "MULSIM analysis results"
+      },
+      {
+        "excerpt": "high-stress peaks on the face in areas adjacent",
+        "location": "MULSIM analysis results"
+      },
+      {
+        "excerpt": "destressing or transferring highstress concentrations",
+        "location": "Destressing"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
