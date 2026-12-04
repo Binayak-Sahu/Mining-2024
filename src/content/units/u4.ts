@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { kuzRam, penetration } from "../sims/u4";
 import { U4L1_FLOW } from "../flows/u4-l1";
+import { U4L2_FLOW } from "../flows/u4-l2";
 
 export const U4: Unit = {
   id: "u4",
@@ -127,31 +128,36 @@ export const U4: Unit = {
           kind: "theory",
           title: "An explosive is a fast, self-supplied fire",
           lines: [
-            "Blast with too much fuel oil and the cloud turns to CO; too little and you breathe orange NOx.",
-            "Explosives carry their own oxygen: in ANFO, ammonium nitrate supplies O and fuel oil supplies C and H.",
-            "Detonation is a supersonic shock front sustained by the reaction behind it; deflagration is subsonic burning — far weaker and fume-rich.",
+            "Blast with too much fuel oil and the cloud carries poisonous CO; too little and orange-brown nitrogen oxides appear.",
+            "An explosive is fuel and oxidizer mixed together: in ANFO, ammonium nitrate is the oxidizer and fuel oil the fuel.",
+            "Detonation is a reaction faster than sound in the explosive, led by a shock front; deflagration is slower burning, with no detonation pressure.",
           ],
           sim: "u4-explosive",
           hotspots: [
-            { x: 200, y: 35, title: "Oxygen balance", body: "OB = 0: exactly enough O to convert C → CO₂ and H → H₂O. ANFO's 94.5:5.5 ratio is chosen to hit zero." },
-            { x: 160, y: 110, title: "Detonation front", body: "Travels at the velocity of detonation (VOD). Below the critical diameter, the front cannot sustain itself and the charge fails or deflagrates." },
+            { x: 200, y: 35, title: "Oxygen balance", body: "Zero balance: just enough oxygen to burn all the fuel, none spare to form nitrogen oxides. ANFO balances near 94.5:5.5; field mixes run slightly fuel-rich (94:6)." },
+            { x: 160, y: 110, title: "Detonation front", body: "It runs at the velocity of detonation. Its reaction zone sets the critical diameter: in a narrower charge the front may not propagate the length of the column." },
             { x: 323, y: 128, title: "Post-blast fumes", body: "Fuel-rich (OB < 0) → CO. Oxygen-rich (OB > 0) or water-damaged ANFO → NOx (orange-brown)." },
-            { x: 100, y: 184, title: "Impedance matching", body: "Energy transfer is best when explosive impedance (ρe·VOD) matches rock impedance (ρr·Cp): low-VOD ANFO suits soft rock; high-VOD emulsions suit hard rock." },
+            { x: 100, y: 184, title: "Impedance", body: "A material's acoustic impedance is its density times its sonic velocity. In hard, massive rock that breaks poorly, a higher-velocity explosive may help." },
           ],
-          chain: ["Primer shock initiates the column", "Shock compresses and heats explosive ahead", "Reaction zone releases energy behind the front (CJ plane)", "Detonation pressure shatters the borehole wall", "Gas pressure heaves and displaces the burden"],
+          chain: ["Primer initiates the column", "Shock front runs faster than sound in the explosive", "Reaction zone sits between the front and the CJ plane", "Detonation pressure shatters rock near the hole", "Borehole gas pressure breaks and displaces the burden"],
           drawers: [
-            { q: "Deflagration vs detonation?", a: "Deflagration propagates by heat conduction at subsonic speed (gunpowder, a burning charge). Detonation propagates by a shock wave faster than sound in the explosive (2000–7000 m/s), producing GPa pressures." },
-            { q: "Why ρ·VOD²/4?", a: "From Chapman–Jouguet theory with a polytropic exponent ≈ 3 for condensed explosives: P_CJ = ρ·D²/(γ+1) ≈ ρD²/4." },
-            { q: "Permitted explosives?", a: "Gassy coal mines use approved 'permitted' explosives formulated with cooling salts and low flame temperature so a shot cannot ignite firedamp or coal dust." },
+            { q: "Deflagration vs detonation?", a: "Deflagration is a reaction slower than sound in the explosive (black powder burns this way) and gives no detonation pressure. Detonation outruns sound in the explosive: commercial products run at about 1,700–7,600 m/s, with detonation pressures of roughly 0.5–15 GPa." },
+            { q: "What sets detonation pressure?", a: "Mainly the explosive's density times its velocity squared; the Bonus stages use the simple form PD ≈ ρ·VOD²/4. Borehole gas pressure is a separate, later pressure, and in many ANFO mixes it is the larger of the two." },
+            { q: "Permitted explosives?", a: "They carry flame depressants such as sodium chloride so a shot is less likely to ignite firedamp or coal dust, which also makes them less energetic. Below ground, CMR 2017 allows only permitted explosives, except in a stone drift free of dry coal dust or a shaft being sunk." },
+          ],
+          flow: U4L2_FLOW,
+          flowSummary: [
+            "ANFO gives most energy and clean gases at zero oxygen balance; too much fuel makes CO, too little makes orange-brown NOx and less energy.",
+            "A detonation runs faster than sound in the explosive; below the critical diameter (ANFO near 25 mm) it may fail, and water wrecks ANFO.",
+            "Detonation pressure shatters near the hole; borehole gas pressure does most breaking. Nobody re-enters until the fumes clear and the place is examined.",
           ],
           codex: {
             id: "u4-explosives",
             title: "Explosive thermochemistry",
-            bullets: ["OB(AN) ≈ +20 %, OB(FO) ≈ −342 % → ANFO 94.5:5.5 ≈ 0", "OB < 0 → CO; OB > 0 → NOx", "Detonation: supersonic shock; deflagration: subsonic burning", "Below critical diameter → failure", "PD ≈ ρ·VOD²/4; borehole pressure ≈ PD/2", "Match ρe·VOD to ρr·Cp for best energy transfer"],
+            bullets: ["ANFO 94.5:5.5 is oxygen balanced; field mix 94:6", "OB < 0 → CO; OB > 0 → NOx (heat robbers)", "Detonation: faster than sound in the explosive; deflagration: slower", "Below critical diameter the charge may fail (ANFO ≈ 25 mm)", "PD rises with density × VOD²; borehole gas pressure does most breaking", "ANFO has no water resistance: liner or package in wet holes", "Impedance = density × sonic velocity"],
             formulas: [
-              { expr: "PD = ρ·VOD² / 4", meaning: "Detonation (CJ) pressure" },
-              { expr: "OB = Σ wᵢ·OBᵢ", meaning: "Mixture oxygen balance by weight fractions" },
-              { expr: "T = 4ZeZr / (Ze + Zr)²", meaning: "Energy transmission coefficient" },
+              { expr: "PD = ρ·VOD² / 4", meaning: "Detonation pressure (Bonus approximation)" },
+              { expr: "OB = Σ wᵢ·OBᵢ", meaning: "Mixture oxygen balance by weight fractions (Bonus)" },
             ],
             tags: ["explosives", "detonation", "ANFO"],
           },
@@ -173,10 +179,10 @@ export const U4: Unit = {
           before: { fo: 5.6, d: 100 },
           after: { fo: 5.6, d: 32 },
           question: "What happens?",
-          options: ["VOD rises — confinement is tighter", "Detonation fails or deflagrates — below ANFO's critical diameter", "No change", "Fumes become cleaner"],
+          options: ["VOD rises", "Detonation weakens badly or fails", "No change", "Fumes become cleaner"],
           answer: 1,
-          optionWhy: ["Tighter confinement helps only above the critical diameter; below it, ANFO cannot sustain detonation.", "", "Charge diameter is the issue, so changing nothing else does not save it.", "A failed or deflagrating charge burns incompletely and produces worse fumes."],
-          explain: "ANFO's critical diameter is roughly 25–50 mm depending on confinement; below it the reaction zone cannot sustain the front. Use cartridged/emulsion explosives in small holes.",
+          optionWhy: ["ANFO's velocity falls as the charge narrows; it does not rise.", "", "Charge diameter strongly affects ANFO's velocity, so a third of the diameter cannot leave it unchanged.", "Too small a charge diameter makes toxic fumes more likely, not less."],
+          explain: "ANFO's critical diameter is near 25 mm, and below about 50 mm its velocity is under half its large-hole value; the sim treats 32 mm as a failed charge. Small holes need an explosive with a shorter reaction zone, such as a high explosive.",
           concept: "Critical diameter",
         },
         {
@@ -198,7 +204,6 @@ export const U4: Unit = {
           ],
           steps: [
             { prompt: "Detonation pressure (GPa)", answer: (850 * 4200 * 4200) / 4 / 1e9, unit: "GPa", hint: "rho*D^2/4/1e9", explain: "3.75 GPa." },
-            { prompt: "Borehole (explosion) pressure ≈ PD/2", answer: (850 * 4200 * 4200) / 8 / 1e9, unit: "GPa", hint: "s1/2", explain: "≈ 1.87 GPa." },
             { prompt: "OB of a 94:6 AN:FO mix (%)", answer: 0.2 * 94 - 3.42 * 6, unit: "%", tol: 0.05, hint: "0.2*94 - 3.42*6", explain: "−1.7 % — slightly fuel-rich, some CO." },
           ],
           concept: "Explosive numerical",
@@ -220,22 +225,22 @@ export const U4: Unit = {
               label: "Diagnosis",
               prompt: "Why orange fumes?",
               options: [
-                { text: "Water dissolved AN and stripped fuel: the charge deflagrated/was oxygen-rich, producing NOx", correct: true, why: "ANFO is not water-resistant; NOx is the signature." },
-                { text: "Too much fuel oil", why: "Excess fuel gives CO, not orange NOx." },
-                { text: "Detonator failure", why: "A failed detonator gives a misfire, not orange fumes." },
+                { text: "Water spoiled the ANFO, so it detonated inefficiently and made NOx", correct: true, why: "ANFO has no water resistance; brown nitrogen oxide fumes often mean water-damaged, inefficient detonation." },
+                { text: "Too much fuel oil", why: "Excess fuel gives CO, not orange-brown nitrogen oxides." },
+                { text: "Detonator failure", why: "A failed detonator leaves a hole unfired; it does not explain fumes from holes that fired." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw and send the affected men for medical attention (NO₂ injury can be delayed); re-entry only after fumes clear and the shotfirer examines the place; use water-resistant explosive in wet holes", correct: true, why: "Re-entry after blasting only when fumes have cleared and the place is examined." },
-                { text: "Let loaders re-enter with wet cloths over faces", why: "No protection against NO₂." },
-                { text: "Fire another round to clear the fumes", why: "Absurd and dangerous." },
+                { text: "Withdraw everyone and get the two men breathing support; no re-entry until fumes clear and the shotfirer examines; protect ANFO in wet holes", correct: true, why: "CMR 2017: nobody re-enters until the air is free of fumes and the shot-firer has examined the place and made it safe. NO₂ attacks the lungs." },
+                { text: "Let loaders re-enter with wet cloths over faces", why: "A wet cloth does not make the air free of fumes, which the law requires before re-entry." },
+                { text: "Fire another round to clear the fumes", why: "A new blast makes more fumes, and the place must be examined before anyone approaches." },
               ],
             },
           ],
-          debrief: "Wet holes need emulsion or cartridged water-resistant explosives. Nitrogen dioxide lung injury can appear hours later — always refer for medical observation.",
+          debrief: "In wet holes ANFO needs a waterproof package or borehole liner, or use a water-resistant product. NO₂ is a reddish-brown gas that attacks the lungs (cough, breathlessness, chest pain, pulmonary oedema): first aid is breathing support.",
           concept: "Blast fumes",
         },
       ],

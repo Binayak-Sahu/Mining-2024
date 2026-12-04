@@ -920,6 +920,170 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u4-l2": {
+    "u4-ic8925": [
+      {
+        "excerpt": "undergoes a very rapid decomposition when initiated by",
+        "location": "Ch. 1, Chemistry and physics of explosives, p. 1"
+      },
+      {
+        "excerpt": "it is these pressures that cause the rock to be fragmented",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "faster than the speed of sound in the explosive (detonation)",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "The most common oxidizer is ammonium nitrate",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "energy release is optimized at zero oxygen balance",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "sufficient oxygen to completely oxidize all the fuels it contains",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "None of the detonation gases are poisonous",
+        "location": "Ch. 1, eq. 1, p. 2"
+      },
+      {
+        "excerpt": "oxidized only to CO … a poisonous gas",
+        "location": "Ch. 1, eq. 2, p. 2"
+      },
+      {
+        "excerpt": "which will react with oxygen in the atmosphere to form … extremely toxic N02",
+        "location": "Ch. 1, eq. 3, p. 2"
+      },
+      {
+        "excerpt": "heat robbers;",
+        "location": "Ch. 1, p. 1–2"
+      },
+      {
+        "excerpt": "a slight oxygen deficiency is preferable",
+        "location": "Ch. 1, p. 2"
+      },
+      {
+        "excerpt": "can seriously reduce sensitivity to initiation",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "primary reaction occurs between a shock front at the leading edge",
+        "location": "Ch. 1, detonation process, p. 2"
+      },
+      {
+        "excerpt": "High explosives, which have short reaction zones, have smaller critical diameters",
+        "location": "Ch. 1, p. 2"
+      },
+      {
+        "excerpt": "An insensitive explosive may fail to propagate throughout",
+        "location": "Ch. 1, Sensitivity and sensitiveness"
+      },
+      {
+        "excerpt": "The critical diameter is near 1 in",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "at diameters below 2 in the velocity is less than half",
+        "location": "Ch. 1, Detonation velocity"
+      },
+      {
+        "excerpt": "the detonation velocity approaches 15,000 tps in large charge diameters",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "It ranges from about 5,500 to 25.000 Ips for products used commercially",
+        "location": "Ch. 1, Properties: detonation velocity"
+      },
+      {
+        "excerpt": "gives the explosive its shattering action",
+        "location": "Ch. 1, p. 2"
+      },
+      {
+        "excerpt": "primarily a function of the detonation velocity squared times the density",
+        "location": "Ch. 1, Detonation pressure"
+      },
+      {
+        "excerpt": "Detonation pressures for commercial products range from about 5 to over 150 kb",
+        "location": "Ch. 1, Detonation pressure"
+      },
+      {
+        "excerpt": "play the dominant role in breaking most rocks",
+        "location": "Ch. 1, Borehole pressure"
+      },
+      {
+        "excerpt": "Many AN-FO mixtures",
+        "location": "Ch. 1, Borehole pressure"
+      },
+      {
+        "excerpt": "a higher velocity explosive",
+        "location": "Ch. 1, Detonation pressure"
+      },
+      {
+        "excerpt": "The product of its unit density and its sonic velocity.",
+        "location": "Appendix B, Glossary"
+      },
+      {
+        "excerpt": "AN-FO has no water resistance",
+        "location": "Ch. 1, AN-FO water resistance"
+      },
+      {
+        "excerpt": "Excess water adversely affects the velocity, sensitivity, fume class",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "positive protection in the form of a waterproof package or a borehole liner",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "often indicates inefficient detonation frequently caused by water deterioration",
+        "location": "Ch. 1, Water resistance"
+      },
+      {
+        "excerpt": "Insufficient charge diameter, inadequate priming",
+        "location": "Ch. 1, Fume class"
+      },
+      {
+        "excerpt": "poor blasting agent mixtures",
+        "location": "Ch. 5, Dust and gases"
+      },
+      {
+        "excerpt": "Poured bulk products are completely coupled",
+        "location": "Ch. 1, AN-FO"
+      },
+      {
+        "excerpt": "flame depressants are used in permissible explosives",
+        "location": "Ch. 1, Permissible explosives"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "is not a permitted explosive",
+        "location": "Reg. 198(1), Gazette p. 261"
+      },
+      {
+        "excerpt": "until the atmosphere in the area is free from dust, smoke or fumes",
+        "location": "Reg. 203(1), Gazette p. 262"
+      },
+      {
+        "excerpt": "make a careful examination and with his assistants, if any, make the place safe",
+        "location": "Reg. 203(1) proviso"
+      }
+    ],
+    "u4-npg-no2": [
+      {
+        "excerpt": "reddish-brown gas",
+        "location": "Physical description"
+      },
+      {
+        "excerpt": "pulmonary edema",
+        "location": "Symptoms; First aid"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

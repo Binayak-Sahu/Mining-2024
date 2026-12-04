@@ -586,4 +586,14 @@ export const REFS: Record<string, Reference> = {
     licence: "govt-India",
     where: "Paras 1–30 (general, drilling of deep holes, charging and stemming, firing, records)",
   },
+  "u4-npg-no2": {
+    title: "NIOSH Pocket Guide to Chemical Hazards: nitrogen dioxide",
+    author: "NIOSH",
+    publisher: "NIOSH / CDC, US Dept. of Health and Human Services (online edition)",
+    url: "https://www.cdc.gov/niosh/npg/npgd0454.html",
+    accessed: "2026-12-03",
+    tier: 2,
+    licence: "public-domain",
+    where: "Entry npgd0454: physical description, symptoms, first aid",
+  },
 };
