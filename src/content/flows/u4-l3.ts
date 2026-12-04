@@ -24,7 +24,7 @@ export const U4L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Two rules run through blast design. Explosives work best with a free face roughly parallel to the charge, and the broken rock needs room to move and swell. Too much confinement is the leading cause of poor results: toe, backbreak, flyrock, vibration and blocky muck.",
+    text: "Two rules run through blast design. A charge breaks rock best when an open face runs roughly alongside it, and the broken rock needs room to move and swell. Excess confinement is the chief reason for poor results: toe, backbreak, flyrock, vibration and blocky muck.",
     src: ["u4-ic8925"],
   },
   {
@@ -35,7 +35,7 @@ export const U4L3_FLOW: FlowScreen[] = [
   {
     kind: "reveal",
     prompt: "Boulders keep coming from the top of the bench. Tap the part of the hole to check first.",
-    hotspot: { x: 78, y: 50, title: "Stemming", body: "Inert material above the charge, about 0.7 to 1 times the burden. Too short and the gas vents as flyrock and airblast; too long and the top of the bench comes down as boulders." },
+    hotspot: { x: 78, y: 50, title: "Stemming", body: "Inert material above the charge, about 0.7 times the burden to start, rarely more than the burden. Too short and the gas vents as flyrock and airblast; too long and the top of the bench comes down as boulders." },
     src: ["u4-ic8925", "u4-nptel-smt-db"],
   },
   {
@@ -55,7 +55,7 @@ export const U4L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Spacing too close craters holes into each other and leaves boulders; too wide leaves rock between holes unbroken. With millisecond delays between holes, start near 1.5 times the burden. Subdrill about 30 % of the burden to pull the floor clean; more only adds vibration.",
+    text: "Spacing too close craters holes into each other and leaves boulders; too wide leaves rock between holes unbroken. With millisecond delays between holes, start near 1.5 times the burden. Subdrill about 30 % of the burden to clean the floor; more wastes drilling, adds vibration.",
     src: ["u4-ic8925", "u4-nptel-smt-db"],
   },
   {
@@ -77,7 +77,7 @@ export const U4L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Kuznetsov's 1973 equation predicts the mean fragment size from the charge and a rock factor, but says nothing about the spread. Cunningham added a Rosin-Rammler curve whose uniformity index n depends on burden, hole diameter, drilling accuracy, spacing ratio and charge length.",
+    text: "Kuznetsov's 1973 equation predicts the mean fragment size from the charge and a rock factor, but says nothing about the spread. Cunningham's modified Rosin-Rammler curve describes the spread; its uniformity index n depends on burden, hole diameter, drilling accuracy, spacing ratio and charge length.",
     visual: { focus: [2] },
     src: ["u4-nptel-smt-db"],
   },
@@ -101,7 +101,7 @@ export const U4L3_FLOW: FlowScreen[] = [
     options: ["Hard, weakly fissured rock", "Hard, highly fissured rock", "Medium rock", "Soft rock with clay seams"],
     answer: 0,
     why: [
-      "Hard rock with few fissures gets the highest factor (13): with few existing cracks it needs the most work to break.",
+      "Hard, weakly fissured rock has the highest factor (13). IC 8925 notes massive rock needs a higher powder factor.",
       "Its many fissures already split it up; it is rated 10, below weakly fissured hard rock.",
       "Medium rock is rated 7, the lowest of the three values in the lecture.",
       "Soft, weak ground is not rated hardest; weak zones tend to vent energy rather than resist breaking.",

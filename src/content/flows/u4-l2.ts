@@ -19,12 +19,12 @@ export const U4L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "An explosive is fuel and oxidizer mixed together. Initiated, it decomposes in an instant into hot gas. In ANFO, ammonium nitrate is the oxidizer and fuel oil the fuel. If the reaction outruns the speed of sound in the explosive, it is a detonation.",
+    text: "An explosive is fuel and oxidizer mixed together. Initiated, it decomposes in an instant into hot gas. In ANFO, ammonium nitrate is the oxidizer and fuel oil the fuel. If the reaction travels faster than sound in the explosive, it is a detonation.",
     src: ["u4-ic8925"],
   },
   {
     kind: "explain",
-    text: "Energy peaks at zero oxygen balance: just enough oxygen to burn all the fuel. About 94.5 % AN to 5.5 % fuel oil gives it. Too much fuel makes poisonous CO; too little, nitrogen oxides. Field ANFO runs slightly fuel-rich: CO is the lesser evil.",
+    text: "Energy peaks at zero oxygen balance, where oxygen exactly matches the fuel. About 94.5 % AN to 5.5 % fuel oil gives it. Too much fuel makes poisonous CO; too little, nitrogen oxides. Field ANFO runs slightly fuel-rich: CO is the lesser evil.",
     visual: { focus: [0] },
     src: ["u4-ic8925"],
   },
@@ -36,7 +36,7 @@ export const U4L2_FLOW: FlowScreen[] = [
     goal: (_p, o) => Math.abs(o.ob) <= 1,
     // Hole diameter and rock stay fixed: only the fuel oil changes.
     couple: (p) => ({ ...p, d: 150, rock: 1 }),
-    after: "Near zero balance the fume readout turns clean and the velocity peaks. Overshoot the fuel and CO takes over.",
+    after: "Near zero balance the fume readout turns clean and the fume readout turns clean and the energy peaks. Overshoot the fuel and CO takes over.",
     src: ["u4-ic8925"],
   },
   {
@@ -83,7 +83,7 @@ export const U4L2_FLOW: FlowScreen[] = [
     answer: 0,
     why: [
       "In hard, massive rock that breaks poorly, a higher-velocity, higher detonation-pressure explosive may solve the problem.",
-      "Stemming confines the gas but adds no shattering power in the hard rock itself.",
+      "Stemming confines the gas and cuts airblast. For poor breakage in hard, massive rock the manual suggests a higher-velocity explosive.",
       "A thinner charge lowers ANFO's velocity and edges it towards failure.",
       "Under-fuelling wastes energy in nitrogen oxides and makes toxic fumes.",
     ],
@@ -98,7 +98,7 @@ export const U4L2_FLOW: FlowScreen[] = [
     why: [
       "The opposite: their flame depressants make them less energetic, with lower rock-breaking power.",
       "Permitted explosives still make fumes; the reason for them lies elsewhere.",
-      "They carry flame depressants such as sodium chloride so a shot is less likely to ignite firedamp or coal dust. Below ground, CMR 2017 allows only permitted explosives, with narrow exceptions.",
+      "They carry flame depressants such as sodium chloride so a shot is less likely to ignite explosive gas or coal dust. Below ground, CMR 2017 allows only permitted explosives, with narrow exceptions.",
       "Water resistance varies between products and is not what makes an explosive permitted.",
     ],
     concept: "Permitted explosives limit ignition",
@@ -113,7 +113,7 @@ export const U4L2_FLOW: FlowScreen[] = [
     options: ["Let them in, wet cloths on", "Keep everyone out until fumes clear", "Fire another shot to clear the air", "Let them in, but only for ten minutes"],
     answer: 1,
     why: [
-      "A wet cloth does not make the air free of fumes, which the law requires before anyone re-enters.",
+      "A wet cloth does not make the air free of fumes.",
       "Orange-brown is NO₂, a toxic gas that attacks the lungs. CMR 2017: nobody enters until the air is free of fumes and you, the shot-firer, have examined the place and made it safe.",
       "A new shot makes more fumes, and nobody may approach the face until it has been examined.",
       "A short stay is still entry into fumes, before the place has been examined.",

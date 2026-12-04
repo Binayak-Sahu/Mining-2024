@@ -31,7 +31,7 @@ export const U4L5_FLOW: FlowScreen[] = [
   {
     kind: "reveal",
     prompt: "Tap the curve whose shape must come from your own site's measurements.",
-    hotspot: { x: 63, y: 81, title: "Attenuation curve", body: "K and b come from regression on blasts monitored at this site. A single site's data predict well; constants borrowed from other sites do not." },
+    hotspot: { x: 63, y: 81, title: "Attenuation curve", body: "K and b come from regression on blasts monitored at this site. Pooled data from many sites scatter widely." },
     src: ["u4-nptel-smt-db", "u4-ri8507"],
   },
   {
@@ -47,7 +47,7 @@ export const U4L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Frequency matters as much as amplitude. Houses resonate at about 4 to 12 Hz, so low-frequency waves, common through thick soil or at long range, shake them hardest. DGMS therefore sets the lowest PPV limits below 8 Hz: 5 mm/s for domestic houses.",
+    text: "Frequency matters as much as amplitude. Houses resonate at about 4 to 12 Hz, so low-frequency waves, common through thick soil or at long range, shake them hardest. DGMS sets its lowest PPV limits below 8 Hz: 5 mm/s for domestic houses.",
     visual: { focus: [2] },
     src: ["u4-ri8507"],
   },
@@ -73,7 +73,7 @@ export const U4L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Flyrock is the most hazardous effect of blasting and a leading cause of on-site blasting deaths. It usually traces to design or loading: too small a burden, too large a burden with poor stemming, or explosive packed into weak zones and voids.",
+    text: "Flyrock is the most dangerous blasting effect and a major cause of deaths at the site. It usually traces to design or loading: too small a burden, too large a burden with poor stemming, or explosive packed into weak zones and voids.",
     src: ["u4-ic8925", "u4-nptel-smt-db"],
   },
   {
@@ -84,7 +84,7 @@ export const U4L5_FLOW: FlowScreen[] = [
     why: [
       "Slow rise means a void or weak zone is swallowing explosive. Filling it packs in a violent charge that blows out as flyrock.",
       "A slow rise flags a weak zone or void. Stem across it, then continue the column above, and keep enough room for stemming at the top.",
-      "Top initiation is a particularly poor practice where flyrock is a problem.",
+      "Initiating from the top of the column is a poor choice where flyrock is a concern.",
       "Short stemming adds flyrock and airblast; it is no cure for an over-filled hole.",
     ],
     concept: "Slow column rise: stem the void",
@@ -92,17 +92,17 @@ export const U4L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Airblast has three causes: unconfined explosive such as uncovered detonating cord, poorly confined charges, and the face moving out like a piston. Much of it is below 20 Hz and barely audible. It seldom damages houses, but it drives complaints.",
+    text: "Airblast has three causes: unconfined explosive such as uncovered detonating cord, poorly confined charges, and movement of the burden and ground surface. Much of it is below 20 Hz and barely audible. It damages houses less often than ground vibration, but it drives complaints.",
     src: ["u4-ic8925"],
   },
   {
     kind: "check",
-    q: "Neighbours complain of window rattle after every blast. Which change most directly cuts the airblast?",
+    q: "Neighbours complain of window rattle after every blast. The blasts use surface detonating cord. Which change most directly cuts the airblast?",
     options: ["Fire the blasts at first light instead", "Prime the holes at the collar", "Bury the surface detonating cord", "Cut the front-row stemming short"],
     answer: 2,
     why: [
       "Early morning brings temperature inversions, which can make airblast worse at a distance.",
-      "Collar priming should be avoided where airblast is a problem.",
+      "Priming at the collar is best avoided when airblast is the concern.",
       "Uncovered cord is unconfined explosive, one of the three causes of airblast. Bury it, and keep burden and stemming adequate.",
       "Short stemming vents gas from the hole, another cause of airblast. The front row already makes the most.",
     ],
@@ -118,10 +118,10 @@ export const U4L5_FLOW: FlowScreen[] = [
     options: ["Fire now: the siren is the warning", "Fire, but only once the road looks empty", "Hold until posted guards clear the road", "Hold until the end of the shift"],
     answer: 2,
     why: [
-      "Sirens on their own are seldom adequate for guarding a blast, and moving vehicles may not hear them.",
-      "A glance from the bench is not a cleared road. The law needs persons posted on it.",
+      "Sirens on their own are seldom adequate for guarding a blast.",
+      "A glance from the bench is not a cleared road.",
       "With a public road in the danger zone, CMR 2017 bars firing until persons posted at both ends of the stretch confirm traffic is clear and warn passers-by.",
-      "Waiting does not clear the road; posted guards do. Fire once they confirm it is clear.",
+      "Waiting for the end of the shift does not clear the road.",
     ],
     concept: "Road in the danger zone: post guards, then fire",
     src: ["cmr-2017", "u4-ic8925"],

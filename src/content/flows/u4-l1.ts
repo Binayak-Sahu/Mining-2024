@@ -18,7 +18,7 @@ export const U4L1_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "On a bench, drilling has one job: to put the explosive inside the rock mass. Mechanised drills come in two families. Rotary-percussive drills hammer and turn the bit. Rotary drills only turn it, under steady thrust.",
+    text: "On a bench, drilling has one job: to put the explosive inside the rock mass. Mechanised drills come in two families. Rotary-percussive drills hammer and turn the bit. Rotary drills only turn it, under thrust.",
     src: ["u4-nptel-smt-db"],
   },
   {
@@ -41,7 +41,7 @@ export const U4L1_FLOW: FlowScreen[] = [
     goal: (_p, o) => o.th < o.dth,
     // Method and rock stay fixed: only the hole depth changes.
     couple: (p) => ({ ...p, m: 0, ucs: 150 }),
-    after: "A DTH hammer sits just above the bit, so its blows do not travel down the string. That is why it wins in deeper holes.",
+    after: "A DTH hammer sits just above the bit, and it copes somewhat better in deeper holes.",
     src: ["u4-nptel-smt-db"],
   },
   {
@@ -59,7 +59,7 @@ export const U4L1_FLOW: FlowScreen[] = [
       "Rotary-percussive drilling is the method designed for hard rock: the blows crack the rock that a rotating bit can only grind at.",
       "Lower thrust slows any drill. Size does not change how a rotary bit cuts.",
       "Flushing clears cuttings and cools the bit; it does not change how hard rock breaks.",
-      "A larger diameter lowers penetration further: more rock must be removed for every metre.",
+      "A larger diameter lowers penetration further.",
     ],
     concept: "Hard rock calls for percussion",
     src: ["u4-nptel-smt-db"],
@@ -120,7 +120,7 @@ export const U4L1_FLOW: FlowScreen[] = [
     why: [
       "Beyond the point where dust stops, extra water adds no dust control but plugs the bit, binds the rods and wears tricone bearings fast.",
       "The law requires water on the cutting edge, or an approved equal device, while drilling stone. Dry drilling breaks that rule.",
-      "NIOSH advises raising water slowly to just the point where visible dust stops. Too much water plugs the bit, binds the rods and can halve a tricone bit's life.",
+      "NIOSH advises raising water slowly to just the point where visible dust stops. Beyond that point more water plugs the bit, binds the rods and degrades tricone bits, whose life water can cut by half or more.",
       "Less thrust only slows penetration; it does not fix the water problem.",
     ],
     concept: "Meter the water in wet drilling",

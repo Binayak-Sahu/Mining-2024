@@ -71,11 +71,11 @@ export const U4L4_FLOW: FlowScreen[] = [
     answer: 2,
     why: [
       "A stretched tube is the least of it. The real danger is what happens if it breaks.",
-      "The primer is already in the hole; the risk lies with the detonator on the tube.",
-      "DGMS warns that shock tube has initiated when broken under tension, in manufacture and in the field. Never pull a jammed tube, and never cut or trim a NONEL assembly.",
+      "The danger is the detonator on the tube, not the booster.",
+      "DGMS reports shock tube firing when broken under tension, in manufacture and in the field, including after a worker pulled hard on a jammed tube. IC 8925 says never cut or trim a NONEL assembly.",
       "The cost is not the detonator: a snapped tube can set it off in the hole beside the crew.",
     ],
-    concept: "Never pull a jammed shock tube",
+    concept: "A shock tube snapped under tension can fire",
     src: ["dgms-circulars", "u4-ic8925"],
   },
   {
@@ -95,10 +95,10 @@ export const U4L4_FLOW: FlowScreen[] = [
     options: ["Production goes on near it, but with extra care", "Red flag; only locating or relieving work", "Leave it for the next monthly blast", "Fence it, then load the shovel beside it"],
     answer: 1,
     why: [
-      "Careful production work is still work. Only locating or relieving the misfire may go on there.",
+      "The regulation does not allow production work beside a marked misfire.",
       "Opencast, a red flag marks the place, and no work other than locating or relieving the misfire is done there. The misfire is recorded in a bound book, and the next shift's shot-firer locates and blasts it.",
       "The law does not let it wait: the next shift's shot-firer must locate and blast it.",
-      "Marking the place does not permit loading next to it; only locating or relieving work may go on.",
+      "Marking the place does not make loading next to it acceptable.",
     ],
     concept: "Misfire: mark it and stop other work",
     src: ["cmr-2017"],

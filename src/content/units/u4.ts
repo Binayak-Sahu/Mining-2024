@@ -33,7 +33,7 @@ export const U4: Unit = {
           hotspots: [
             { x: 92, y: 19, title: "Top-hammer", body: "The hammer strikes the top of the rod string, and the blow must travel down every rod to the bit. In deep holes this hammering grows inefficient, so penetration falls." },
             { x: 118, y: 50, title: "Rod couplings", body: "A deeper hole needs more rods joined by couplings. Adding and removing rods is non-productive time, so the drilling rate stays below the penetration rate." },
-            { x: 300, y: 57, title: "Penetration comparison", body: "DTH puts a powered hammer just above the bit, so it copes better than top-hammer in deeper holes. Rotary drills cut by abrasion and suit deep, large-diameter holes." },
+            { x: 300, y: 57, title: "Penetration comparison", body: "DTH puts a powered hammer just above the bit, so it copes somewhat better than top-hammer in deeper holes. Rotary drills cut by abrasion and suit deep, large-diameter holes." },
             { x: 289, y: 189, title: "Energy at the bit", body: "Penetration falls as rock strength and abrasivity rise, when thrust is too low, and as the hole diameter grows." },
           ],
           drawers: [
@@ -43,14 +43,14 @@ export const U4: Unit = {
           ],
           flow: U4L1_FLOW,
           flowSummary: [
-            "A rotary-percussive drill strikes, turns, thrusts and flushes; a top-hammer slows in deep holes, where a DTH hammer just above the bit does better.",
+            "A rotary-percussive drill strikes, turns, thrusts and flushes; a top-hammer slows in deep holes, where a DTH hammer just above the bit does somewhat better.",
             "Rotary drills cut by abrasion and shear and suit deep, large holes; stronger or more abrasive rock, low thrust and a larger diameter all cut penetration.",
             "Drilling rate is below penetration rate (rod changes, set-up); drilling dust is fought with a metered water jet at the cutting edge.",
           ],
           codex: {
             id: "u4-drilling",
             title: "Rock drilling mechanics",
-            bullets: ["Rotary-percussive: blow, small turn, thrust, flushing", "Top-hammer: hammering grows inefficient in deep holes", "DTH: hammer just above the bit, better at depth", "Rotary: abrasion and shear (tricone rolls and shears); deep, large Ø", "Penetration falls with strength, abrasivity, low thrust, larger Ø", "Water jet on the cutting edge while drilling stone (CMR 2017)"],
+            bullets: ["Rotary-percussive: blow, small turn, thrust, flushing", "Top-hammer: hammering grows inefficient in deep holes", "DTH: hammer just above the bit, somewhat better at depth", "Rotary: abrasion and shear (tricone rolls and shears); deep, large Ø", "Penetration falls with strength, abrasivity, low thrust, larger Ø", "Water jet on the cutting edge while drilling stone (CMR 2017)"],
             formulas: [{ expr: "PR = η·P / (A·SE)", meaning: "Penetration rate from delivered power and specific energy" }],
             tags: ["drilling", "DTH", "rotary"],
           },
@@ -61,7 +61,7 @@ export const U4: Unit = {
           brief: "In 150 MPa granite, a top-hammer drills faster at shallow depth. Find the hole depth at which DTH overtakes it.",
           sim: "u4-drill",
           goal: { text: "Top-hammer, UCS 150 MPa, shallowest depth (≤ 17 m) where it becomes slower than DTH", test: (p, o) => p.m === 0 && p.ucs === 150 && o.th < o.dth && p.depth <= 17 },
-          insight: "In this model DTH takes over around 15–16 m: the top-hammer's blows reach the bit less effectively as rods are added, while the DTH hammer sits just above the bit. That is why DTH suits deeper holes.",
+          insight: "In this model DTH takes over around 15–16 m: the top-hammer's hammering grows inefficient as the hole deepens, while the DTH hammer sits just above the bit. That is why DTH suits deeper holes.",
           concept: "Top-hammer vs DTH",
         },
         {
@@ -146,12 +146,12 @@ export const U4: Unit = {
           drawers: [
             { q: "Deflagration vs detonation?", a: "Deflagration is a reaction slower than sound in the explosive (black powder burns this way) and gives no detonation pressure. Detonation outruns sound in the explosive: commercial products run at about 1,700–7,600 m/s, with detonation pressures of roughly 0.5–15 GPa." },
             { q: "What sets detonation pressure?", a: "Mainly the explosive's density times its velocity squared; the Bonus stages use the simple form PD ≈ ρ·VOD²/4. Borehole gas pressure is a separate, later pressure, and in many ANFO mixes it is the larger of the two." },
-            { q: "Permitted explosives?", a: "They carry flame depressants such as sodium chloride so a shot is less likely to ignite firedamp or coal dust, which also makes them less energetic. Below ground, CMR 2017 allows only permitted explosives, except in a stone drift free of dry coal dust or a shaft being sunk." },
+            { q: "Permitted explosives?", a: "They carry flame depressants such as sodium chloride so a shot is less likely to ignite explosive gas or coal dust, which also makes them less energetic. Below ground, CMR 2017 allows only permitted explosives, except in a stone drift free of dry coal dust or a shaft being sunk." },
           ],
           flow: U4L2_FLOW,
           flowSummary: [
             "ANFO gives most energy and clean gases at zero oxygen balance; too much fuel makes CO, too little makes orange-brown NOx and less energy.",
-            "A detonation runs faster than sound in the explosive; below the critical diameter (ANFO near 25 mm) it may fail, and water wrecks ANFO.",
+            "A detonation runs faster than sound in the explosive; below the critical diameter (ANFO near 25 mm) it may fail, and water can spoil ANFO, at worst causing a misfire.",
             "Detonation pressure shatters near the hole; borehole gas pressure does most breaking. Nobody re-enters until the fumes clear and the place is examined.",
           ],
           codex: {
@@ -266,7 +266,7 @@ export const U4: Unit = {
           sim: "u4-kuzram",
           hotspots: [
             { x: 78, y: 85, title: "Explosive column", body: "Charge length = bench height + subdrill − stemming. Subdrill starts near 30 % of the burden (never above half) so the floor pulls clean." },
-            { x: 78, y: 50, title: "Stemming", body: "Inert material above the charge, about 0.7 to 1 times the burden. Too short and the gas vents as flyrock and airblast; too long and the top of the bench comes down as boulders." },
+            { x: 78, y: 50, title: "Stemming", body: "Inert material above the charge, about 0.7 times the burden to start, rarely more than the burden. Too short and the gas vents as flyrock and airblast; too long and the top of the bench comes down as boulders." },
             { x: 300, y: 100, title: "Size distribution", body: "Rosin–Rammler curve: the mean size sets its middle, the uniformity index n its steepness. A steeper curve means fewer fines and fewer boulders." },
             { x: 328, y: 60, title: "Oversize", body: "Fragments too big for the crusher need secondary breakage, and coarse muck raises loading, hauling and crushing costs." },
           ],
@@ -284,7 +284,7 @@ export const U4: Unit = {
           codex: {
             id: "u4-kuzram",
             title: "Kuz-Ram fragmentation",
-            bullets: ["Zones: crushed, radially cracked, tension slab; gas moves the rock", "Burden ≈ 25 d (ANFO) to 30 d (denser explosives)", "Stemming ≈ 0.7–1.0 B; subdrill ≈ 0.3 B (≤ 0.5 B); S ≈ 1.5 B with ms delays", "Kuznetsov: mean size from charge and rock factor; Rosin–Rammler n gives the spread", "n depends on B/d, S/B, drilling accuracy, charge length / bench", "Oversize ⇒ secondary breaking and higher dig-haul-crush cost"],
+            bullets: ["Zones: crushed, radially cracked, tension slab; gas moves the rock", "Burden ≈ 25 d (ANFO) to 30 d (denser explosives)", "Stemming ≈ 0.7 B to start, rarely > B; subdrill ≈ 0.3 B (≤ 0.5 B); S ≈ 1.5 B with ms delays", "Kuznetsov: mean size from charge and rock factor; Rosin–Rammler n gives the spread", "n depends on B/d, S/B, drilling accuracy, charge length / bench", "Oversize ⇒ secondary breaking and higher dig-haul-crush cost"],
             formulas: [
               { expr: "K = Q / (B·S·H)", meaning: "Powder factor kg/m³" },
               { expr: "X50 = A·K^−0.8·Q^(1/6)·(115/E)^(19/20)", meaning: "Kuznetsov mean fragment size (Bonus form)" },
@@ -382,7 +382,7 @@ export const U4: Unit = {
           ],
           drawers: [
             { q: "Why long in-hole delays?", a: "When the in-hole delay outlasts the surface sequence, every hole's delay is already running before the first hole detonates, so moving rock cannot cut off a hole. Down-the-hole NONEL units run to hundreds of milliseconds." },
-            { q: "Electronic detonators?", a: "Pyrotechnic delays burn a powder column, so they scatter: a nominal 25 ms unit was measured firing between 15 and 35 ms. Electronic delays are very accurate, so overlaps between periods disappear." },
+            { q: "Electronic detonators?", a: "Pyrotechnic delays burn a powder column, so they scatter: a nominal 25 ms unit was measured firing between 15 and 35 ms. Electronic delays are very accurate, so overlaps between periods become far less likely." },
             { q: "Common misfire causes?", a: "Cut-offs from moving rock, lines damaged by vehicles driven over loaded holes, faulty cables or connections, and explosive spoiled by water." },
           ],
           flow: U4L4_FLOW,
@@ -496,11 +496,11 @@ export const U4: Unit = {
           lines: [
             "Move the blast twice as far from the village and you can fire about four times the charge per delay: vibration follows scaled distance.",
             "Peak particle velocity depends on distance and the largest charge per delay: V = K(D/√Q)^−b, with K and b fitted to the site.",
-            "DGMS limits PPV by structure type and dominant frequency: houses resonate at low frequencies, so those get the tightest limits.",
+            "DGMS limits PPV by structure type and dominant frequency: houses resonate at about 4 to 12 Hz. DGMS sets its lowest PPV limits below 8 Hz: 5 mm/s for domestic houses.",
           ],
           sim: "u4-vibe",
           hotspots: [
-            { x: 63, y: 81, title: "Attenuation curve", body: "K and b come from regression on blasts monitored at this site. Pooled data from many sites scatter widely, so do not borrow another site's constants." },
+            { x: 63, y: 81, title: "Attenuation curve", body: "K and b come from regression on blasts monitored at this site. Pooled data from many sites scatter widely." },
             { x: 99, y: 159, title: "Structure", body: "Predicted PPV at the house. Seismographs measure the vibration's amplitude (as particle velocity) and its frequency." },
             { x: 300, y: 176, title: "Permissible limit", body: "DGMS Technical Circular 7 (1997): domestic houses 5/10/15 mm/s for <8, 8–25, >25 Hz." },
             { x: 146, y: 40, title: "Danger zone", body: "Opencast blasting danger zone is 500 m: warning given over the whole zone, everyone in it sheltered, and guards posted where a public road or railway crosses it." },
@@ -513,7 +513,7 @@ export const U4: Unit = {
           flow: U4L5_FLOW,
           flowSummary: [
             "Vibration depends on distance and the largest charge per delay; PPV = K(D/√Q)^−b, with K and b fitted at the site.",
-            "Houses resonate at low frequencies, so DGMS sets the tightest PPV limits below 8 Hz.",
+            "Houses resonate at about 4 to 12 Hz. DGMS sets its lowest PPV limits below 8 Hz: 5 mm/s for domestic houses.",
             "Flyrock and airblast come from poor confinement or design; the 500 m danger zone is warned, sheltered and guarded.",
           ],
           codex: {
