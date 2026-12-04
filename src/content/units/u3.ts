@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U3L5_FLOW } from "../flows/u3-l5";
 import { U3L6_FLOW } from "../flows/u3-l6";
 import { U3L7_FLOW } from "../flows/u3-l7";
+import { U3L8_FLOW } from "../flows/u3-l8";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -889,6 +890,51 @@ export const U3: Unit = {
           ],
           debrief: "Surface protection is designed underground, permitted by the regulator, and verified by monitoring.",
           concept: "Surface protection law",
+        },
+      ],
+    },
+    {
+      id: "u3-l8",
+      unitId: "u3",
+      title: "Ground-Control Instrumentation & Monitoring",
+      subtitle: "Extensometers, stress cells, load cells and slope monitors",
+      stages: [
+        {
+          kind: "theory",
+          title: "Measure before it moves",
+          lines: [
+            "Instruments measure deformation, strain, stress and load. Their data warn of an impending fall, check the support design, and verify and tune numerical models.",
+            "Underground, extensometers show convergence and roof separation, stressmeters and pressure cells show stress change, and load cells show how hard bolts and supports work.",
+            "On pit slopes, survey prisms, crack marks, wireline extensometers and inclinometers track movement against Warning and Withdrawal Levels set by a scientific study.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why put two instruments in one place?", a: "Two instruments measuring different things at one spot, such as a stressmeter beside a borehole extensometer in a pillar, let each reading check the other and make useful data more likely. If one instrument or its cable is destroyed, the other still gives data." },
+            { q: "Datalogger or hand readout?", a: "Hand readings suit a few remote instruments, but they are usually too infrequent to judge data quality and carry human error. A logging system reads often, so trends can be tied to mining events; manual readings taken now and then verify the logger." },
+            { q: "What does Indian practice require?", a: "Coal mines run a Strata Control and Monitoring Plan based on scientific study, with a support plan covering monitoring of support performance and measurement of strata behaviour. For opencast slopes, a study fixes the monitoring method and trigger levels for a TARP; signed readings are analysed by the slope monitoring officer." },
+          ],
+          codex: {
+            id: "u3-monitoring",
+            title: "Ground-control monitoring",
+            bullets: [
+              "Measure: deformation, strain, stress, load",
+              "Uses: warn of failure, check support design, verify and tune models",
+              "Plan first: mechanism, objective, expected range, people, data handling",
+              "Displacement: roof-to-floor (convergence), multipoint roof extensometer (separation), MPBX (pillar/rib), geophones (seismicity)",
+              "Stress: VW biaxial stressmeter, HI cell (3-D), borehole pressure cell",
+              "Load: bolt load cells, standing-support load cells",
+              "Cluster instruments; log automatically, verify by hand",
+              "Slopes: survey prisms, crack marks, wireline extensometer, inclinometer to stable ground",
+            ],
+            tags: ["instrumentation", "monitoring", "extensometer", "stressmeter", "load cell", "SCAMP", "TARP"],
+            sims: ["u3-slope"],
+          },
+          flow: U3L8_FLOW,
+          flowSummary: [
+            "Instruments measure deformation, strain, stress and load; they warn of failure, check support design and tune models.",
+            "Plan first, cluster instruments that check each other, and log data automatically with manual cross-checks.",
+            "Slopes are watched with prisms, crack marks, wireline extensometers and inclinometers against study-set Warning and Withdrawal Levels.",
+          ],
         },
       ],
     },

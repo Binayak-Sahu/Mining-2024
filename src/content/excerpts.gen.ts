@@ -1380,6 +1380,258 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l8": {
+    "niosh-larson-2000": [
+      {
+        "excerpt": "pillar and entry safety factors are only a little above the critical point",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "measuring deformation, strain, stress, and/or",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "can warn mine staff of impending ground",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "the configuration and sequencing of mining excavations",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "they can be useful in verifying and tuning numerical models",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "A fundamental understanding of the overall rock mechanics, geology",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Identification of the critical mechanisms or geotechnical",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Clearly defined objectives for each of the measurements",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Estimates of the magnitude or anticipated range",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Availability of experienced personnel to install, troubleshoot",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "instruments should not be installed until appropriate",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "ends with implementing the decisions derived from interpretations of the data",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "displacement transducers should be recalibrated after they have been received",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "factory calibrations are generally sufficient",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "where the expected parameter changes can be measured accurately",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "along the modeled cross section to provide calibration points",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "Installing two instruments that measure different parameters",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "a biaxial stressmeter and a displacement measuring instrument",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "Clustering also provided backup data",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "usually taken too infrequently",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "to verify the datalogger measurements",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "associate trends in the instrument data with discrete mining events",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "a homogeneous continuum model may not be",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Selection of instruments, transducers, and data acquisition",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "which measures pillar dilation",
+        "location": "p. 255"
+      }
+    ],
+    "niosh-minoski-2024": [
+      {
+        "excerpt": "These measures include displacement, stress, and load",
+        "location": "Instrumentation and installation"
+      },
+      {
+        "excerpt": "those that measure convergence",
+        "location": "Displacement instrumentation"
+      },
+      {
+        "excerpt": "used to measure convergence",
+        "location": "Roof-to-floor extensometers"
+      },
+      {
+        "excerpt": "either bolted horizons or specific stratigraphic horizons",
+        "location": "Instrumentation and installation"
+      },
+      {
+        "excerpt": "consists of four anchor points",
+        "location": "Multipoint roof extensometers"
+      },
+      {
+        "excerpt": "Typically installed into the pillar or rib",
+        "location": "MPBX"
+      },
+      {
+        "excerpt": "geophones are typically the seismic",
+        "location": "Geophones"
+      },
+      {
+        "excerpt": "measure the change in strain in the surrounding rockmass",
+        "location": "Vibrating wire biaxial stressmeters"
+      },
+      {
+        "excerpt": "in proximity to active mining zones",
+        "location": "Stressmeters"
+      },
+      {
+        "excerpt": "measuring three-dimensional stress in rock and concrete",
+        "location": "HI cell"
+      },
+      {
+        "excerpt": "designed to detect changes in rock stress",
+        "location": "Borehole pressure cells"
+      },
+      {
+        "excerpt": "Load cells installed on roof and rib bolts",
+        "location": "Support load instrumentation"
+      },
+      {
+        "excerpt": "how well a support is performing",
+        "location": "Standing support load cell"
+      },
+      {
+        "excerpt": "reduce labor, potential exposure, and collect more accurate data",
+        "location": "Data acquisition"
+      },
+      {
+        "excerpt": "can be used to validate numerical models",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "If installing on top of the standing support",
+        "location": "Standing support load cell"
+      }
+    ],
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "target prisms placed on and around areas of anticipated instability",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "permanent control points for the survey stations are placed on stable ground",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "spray paint or flag the ends",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "keep personnel off the unstable portion of the slide",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "behind the last tension crack",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "set off alarms if the displacement reaches certain threshold limits",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "limited to approximately 60 m",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "simultaneous temperature readings",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "birds often land on the wires of extensometers",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "Locate shear zones",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "the instrument may “float” in the failure zone",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "The end of the casing is assumed to be fixed",
+        "location": "Inclinometers"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Strata Control and Monitoring Plan (SCAMP) based on scientific study",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "monitoring of the support performance",
+        "location": "Reg. 123(6)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "shall be decided based on a scientific study",
+        "location": "Slope-monitoring guidelines §1.2, compilation p. 100"
+      },
+      {
+        "excerpt": "like Warning Level, Withdrawal Level, etc., based on which a trigger",
+        "location": "§1.3"
+      },
+      {
+        "excerpt": "in a bound-paged register or in tamper-proof electronic form",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "analyzed by the slope monitoring officer",
+        "location": "§2.0, §3.1"
+      },
+      {
+        "excerpt": "real time information about the loads and strains on benches and dumps",
+        "location": "Court of Inquiry recommendations (vi), compilation p. 44"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
