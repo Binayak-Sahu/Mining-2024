@@ -129,9 +129,14 @@ for (const [id, lecs] of Object.entries(SMT)) {
   }
 }
 
-// ---- p16 run 7: U4 ----
-// NPTEL Surface Mining Technology lectures 11–20 (drilling and surface blasting), same transcript format as nptel-smt.
-const SMT_DB = { "u4-nptel-smt-db": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20] };
+// ---- p16 run 7: U4 + U5 ----
+// NPTEL Surface Mining Technology lectures (same transcript format and naming as nptel-smt), one text per id.
+// U4: lectures 11–20 (drilling and surface blasting). U5: extra lectures for haul roads, dumps, machines, environment, closure.
+const SMT_DB = {
+  "u4-nptel-smt-db": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "u5-nptel-smt2": [6, 7, 8, 21, 22, 23, 31, 32, 33, 34, 42, 43, 44, 45, 49, 59, 60],
+  "u5-nptel-smt3": [56, 57, 58],
+};
 for (const [id, lecs] of Object.entries(SMT_DB)) {
   const txt = join(out, `${id}.txt`);
   if (existsSync(txt)) {
@@ -148,6 +153,24 @@ for (const [id, lecs] of Object.entries(SMT_DB)) {
         .join(" ");
       return `=== Lecture ${n} ===\n${body}`;
     });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+// NPTEL 108103009 module 2 lecture 3 (vehicle motion: rolling and grade resistance), HTML pages stripped and joined.
+const U5_HTML = {
+  "u5-nptel-vehicle": [1, 2, 3, 4, 5, 6, 7, 8].map((p) => `https://archive.nptel.ac.in/content/storage2/courses/108103009/module2/lec3/${p}.html`),
+};
+for (const [id, urls] of Object.entries(U5_HTML)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = urls.map((u) => strip(execFileSync("curl", ["-sSL", "-m", "60", u], { encoding: "utf8" })));
     writeFileSync(txt, parts.join("\n"));
     console.log(`fetched ${id}`);
   } catch (e) {

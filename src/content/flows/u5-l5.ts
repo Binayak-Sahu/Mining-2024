@@ -1,0 +1,101 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u5-l5 stage 0. Every claim traces to research/u5-l5.md (claims table and Derived). */
+export const U5L5_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "Every deck of a three-deck spoil dump stands neatly at the spoil's angle of repose. If this dump fails, where is the slip most likely to run?",
+    options: ["Nowhere: stable decks make a stable dump", "Along an arc through the dump or its foundation", "Only through the top deck, the newest spoil", "Only where the trucks are tipping that day"],
+    answer: 1,
+    why: [
+      "Each deck can look fine while the whole mass, or the ground under it, slides.",
+      "In loose spoil the failure is usually circular: an arc through the slope, out at the toe, or down into a weak floor. Many spoil failures involved the natural soil beneath.",
+      "Age of the spoil does not confine the slip to one deck; the arc can cut the whole dump.",
+      "The slip surface is set by the dump's materials and water, not by where tipping happens.",
+    ],
+    concept: "Dumps fail as a whole",
+    src: ["u5-nptel-smt3", "usbm-ofr52-84"],
+  },
+  {
+    kind: "explain",
+    text: "Tipped spoil stands at its natural angle of repose, and Indian coal law ties a spoil bank's slope to that angle, with a cap. A high bank must be benched, with each bench and the overall slope limited. Berms between decks flatten the overall slope.",
+    visual: { focus: [0, 1, 2] },
+    src: ["cmr-2017"],
+  },
+  {
+    kind: "explain",
+    text: "Spoil resists sliding by friction on the effective stress, and for the long term its cohesion is taken as zero. Water pressure in the pores (ru = pore pressure ÷ overburden pressure) lifts the grains apart and takes away part of that friction.",
+    visual: { focus: [3] },
+    src: ["usbm-ofr52-84", "u5-nptel-smt3"],
+  },
+  {
+    kind: "nudge",
+    sim: "u5-dump",
+    start: { n: 3, h: 30, b: 20, ru: 0.3 },
+    ask: "After heavy rain this 90 m dump has ru = 0.3 and is below FOS 1. Get it to FOS 1.1 or more without changing the deck count or heights.",
+    goal: (p, o) => p.n === 3 && p.h === 30 && o.fos >= 1.1,
+    after: "Draining the dump (lower ru) and widening the berms both work. US rules ask reclaimed spoil for FOS 1.3, so a design that only just clears 1 has no margin.",
+    src: ["usbm-ofr52-84"],
+  },
+  {
+    kind: "explain",
+    text: "Water reaches a dump from the ground it drains. The bigger the area feeding run-off across it, the higher ru; dense spoil holds water longer. Lined ditches above the dump intercept run-off, and a rock toe with internal drains keeps groundwater out.",
+    src: ["usbm-ofr52-84"],
+  },
+  {
+    kind: "misconception",
+    claim: "If the spoil is placed properly, the ground under the dump hardly matters.",
+    truth: "Many spoil failures involved the natural soil beneath. A very weak floor gives a base failure that carries the whole dump out. Remedies start before tipping: remove weak natural soils, bench into firm rock, build a rock toe with drains.",
+    src: ["usbm-ofr52-84", "u5-nptel-smt3"],
+  },
+  {
+    kind: "check",
+    q: "A dump has stood for two years. Why can it still fail in this year's monsoon?",
+    options: ["Spoil gains cohesion slowly over time", "Rain lowers the dump's total weight", "Spoil friction falls as it ages", "Water pressure cuts the effective stress"],
+    answer: 3,
+    why: [
+      "Long-term designs take spoil cohesion as zero; time does not add strength that can fail.",
+      "Saturation adds weight; it does not lower it.",
+      "Ageing of the friction angle is not the mechanism the sources describe.",
+      "Spoil failures often come months or years after placement, as drained failures: rising water pressure takes away friction, worst in the rainy season.",
+    ],
+    concept: "Water, not age, brings dumps down",
+    src: ["usbm-ofr52-84", "u5-nptel-smt3"],
+  },
+  {
+    kind: "explain",
+    text: "In December 2016 a dump at Rajmahal opencast mine slid, about 600 m by 100 m, burying 23 workers. DGMS found such failures usually follow ignored bench parameters plus geological and water effects, and asked for real-time monitoring of high dumps.",
+    src: ["dgms-circulars"],
+  },
+  {
+    kind: "situation",
+    role: "Surveyor",
+    scene: "After two days of rain, your monitoring line shows fresh cracks opening along a dump crest. Dozers are spreading spoil on top and a crew is clearing a drain at the toe.",
+    claimBy: "The dump supervisor",
+    claim: "Cracks are just settlement. Fill them and keep tipping.",
+    options: ["Fill the cracks with spoil and keep tipping", "Withdraw people and machines from top and toe", "Push spoil against the toe to buttress it now", "Move tipping to the far end of the same dump"],
+    answer: 1,
+    why: [
+      "Filling the cracks hides the warning while the dozers stay on the moving mass.",
+      "Crack monitoring exists so that men and machines can be withdrawn in time. Nobody may be near the toe of a spoil bank where sliding could endanger them.",
+      "Pushing spoil to the toe now puts machines and people right in the slide's path.",
+      "The far end still loads the same wet mass and keeps people on it.",
+    ],
+    concept: "Cracks mean withdraw first",
+    src: ["u5-nptel-smt3", "cmr-2017"],
+  },
+  {
+    kind: "check",
+    q: "Before a new dump is started, what does Indian coal law say about the topsoil on its footprint?",
+    options: ["Mix it into the dump to bind the spoil", "Leave it in place as a cushion", "Stack it separately to cover reclaimed land", "Send it to the tailings pond"],
+    answer: 2,
+    why: [
+      "Mixed in, it is lost for reclamation, and the law asks for it to be kept apart.",
+      "Left under the dump, it is buried for good, and soft natural soil is what many foundations fail in.",
+      "Topsoil is stacked at a separate place so that it can later cover the reclaimed area. Every opencast excavation must be reclaimed.",
+      "Topsoil has no role in a tailings pond; it is kept for reclamation.",
+    ],
+    concept: "Topsoil is saved for reclamation",
+    src: ["cmr-2017"],
+  },
+];

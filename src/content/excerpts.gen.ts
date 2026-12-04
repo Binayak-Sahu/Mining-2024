@@ -1970,6 +1970,912 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l4": {
+    "usbm-ic8758": [
+      {
+        "excerpt": "the combination of forces a vehicle must overcome to move on a specified surface",
+        "location": "p. 21, Surface materials"
+      },
+      {
+        "excerpt": "bearing friction losses resulting from tires sinking in loose material",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "coefficient of rolling resistance of 0.2 or 400 ppt (pounds per ton)",
+        "location": "p. 45, Escape lanes"
+      },
+      {
+        "excerpt": "a good road surface will, in many cases, decrease operational costs",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "a reduction in grade significantly increases a vehicle's attainable uphill speed",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "safety and performance are complementary rather than opposing factors",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "haulage road grades must be designed to accommodate the braking capabilities",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "it does not replace effective service brakes",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "wheel brakes become the deciding factor between a halted or runaway vehicle",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "function by dissipating the energy developed during descent in the form of heat",
+        "location": "p. 11"
+      },
+      {
+        "excerpt": "possible to overheat either system if the combination of grade and length is excessive",
+        "location": "p. 11"
+      },
+      {
+        "excerpt": "illustrate their controllability on downgrades",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "The superelevation rate and the side friction factor",
+        "location": "p. 13, Superelevation rate"
+      },
+      {
+        "excerpt": "slow travelling vehicles could slide down the cross slope",
+        "location": "p. 13"
+      },
+      {
+        "excerpt": "equivalent to one half the vehicle width",
+        "location": "p. 26, Haulageway width"
+      },
+      {
+        "excerpt": "equal to or greater than the rolling radius of the vehicle's tire",
+        "location": "p. 29, Berms"
+      },
+      {
+        "excerpt": "approximately equal to the height of the tire",
+        "location": "p. 29"
+      },
+      {
+        "excerpt": "A poorly designed or badly maintained berm could conceivably be worse than no berm at all",
+        "location": "p. 29"
+      },
+      {
+        "excerpt": "deceleration of a runaway. vehicle is that of reverse grade",
+        "location": "p. 44, Escape lanes"
+      },
+      {
+        "excerpt": "Escape lanes are most functional when rolling resistance is high",
+        "location": "p. 45"
+      },
+      {
+        "excerpt": "collision berms are constructed of non-consolidated screened fines",
+        "location": "p. 42"
+      },
+      {
+        "excerpt": "a 1/4 inch to 1/2 inch drop for each foot of width",
+        "location": "p. 27, Cross slope"
+      },
+      {
+        "excerpt": "substantial damage to the vehicle can result from its use",
+        "location": "p. 28, Berms"
+      },
+      {
+        "excerpt": "transform a normal cross slope section into a superelevated section",
+        "location": "p. 14, Superelevation runout"
+      }
+    ],
+    "usbm-ofr114": [
+      {
+        "excerpt": "Cement, Asphalt, Soil Cement 0.8 40",
+        "location": "Table II-3, p. II-15"
+      },
+      {
+        "excerpt": "Loose Gravel and Muddy Rutted Material 0.4 200-400",
+        "location": "Table II-3"
+      }
+    ],
+    "u5-nptel-vehicle": [
+      {
+        "excerpt": "its weight produces a component of force that is always directed downwards",
+        "location": "page 5, Grading resistance"
+      },
+      {
+        "excerpt": "When the vehicle goes down the grade, this force component aids the vehicle motion",
+        "location": "page 5"
+      },
+      {
+        "excerpt": "tire rolling resistance and the grading resistance taken together and are called road resistance",
+        "location": "page 5"
+      },
+      {
+        "excerpt": "may be used to calculate the power required",
+        "location": "page 6"
+      },
+      {
+        "excerpt": "the driven wheels will spin on the ground",
+        "location": "page 8"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "specified in a general order in writing, by the Chief Inspector",
+        "location": "Reg. 101, Gazette p. 215"
+      },
+      {
+        "excerpt": "embankments or berms, to be provided along the edge",
+        "location": "Reg. 101"
+      },
+      {
+        "excerpt": "not operate the truck, tipper or dumper in reverse unless he has a clear view",
+        "location": "Reg. 63(1)(h), Gazette p. 192"
+      }
+    ],
+    "nptel-smt": [
+      {
+        "excerpt": "directly related to the radius of the curve and the speed of the vehicle",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "a 5 percent super elevation is provided and can be considered as the maximum",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "for single length it must be greater than 2w",
+        "location": "Lecture 48, road width"
+      },
+      {
+        "excerpt": "this is 3.5 w",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "safety berm is provided, so, that no dumper can topple down",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "then there must be an escape lane",
+        "location": "Lecture 47"
+      },
+      {
+        "excerpt": "maintaining of the good drainage itself can reduce 20 to 30 percent maintenance cost",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "Cross slope is basically provided to give the or direct the water towards the drain",
+        "location": "Lecture 47"
+      },
+      {
+        "excerpt": "wearing surface, second is base, third is sub base and fourth this sub grade",
+        "location": "Lecture 47"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "suitably guarded by berm/ parapet wall against the vehicle drivers",
+        "location": "Inundation circular, item 8, compilation p. 32"
+      },
+      {
+        "excerpt": "8% by toppling",
+        "location": "Circular 22 of 2024, para 1"
+      }
+    ]
+  },
+  "u5-l5": {
+    "cmr-2017": [
+      {
+        "excerpt": "determined by the natural angle of repose of the material being deposited",
+        "location": "Reg. 108(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "recommended as a result of a scientific study",
+        "location": "Reg. 108(2) proviso"
+      },
+      {
+        "excerpt": "shall be benched so that no bench exceeds",
+        "location": "Reg. 108(4)"
+      },
+      {
+        "excerpt": "the overall slope shall not exceed",
+        "location": "Reg. 108(4)"
+      },
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2)"
+      },
+      {
+        "excerpt": "dumped in such a manner that there is no possibility of dumped material sliding",
+        "location": "Reg. 108(3)"
+      },
+      {
+        "excerpt": "approach the toe of an active spoil bank",
+        "location": "Reg. 108(7)"
+      },
+      {
+        "excerpt": "Adequate precautions shall be taken to prevent failure of slopes",
+        "location": "Reg. 108(8)"
+      },
+      {
+        "excerpt": "the top soil shall be stacked at a separate place",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      }
+    ],
+    "usbm-ofr52-84": [
+      {
+        "excerpt": "often involved the virgin soils supporting the spoil",
+        "location": "§3.3 Natural ground strength"
+      },
+      {
+        "excerpt": "cohesion intercept is taken as zero",
+        "location": "§3.4, Eq 3-2"
+      },
+      {
+        "excerpt": "The effective overburden pressure depends on the post recl amati on groundwater table",
+        "location": "§3.4"
+      },
+      {
+        "excerpt": "The pore pressure constant, termed Ru value",
+        "location": "§3.4, Eq 3-3"
+      },
+      {
+        "excerpt": "Ru value would increase as the drainage area that contributes flow",
+        "location": "§3.4.3"
+      },
+      {
+        "excerpt": "Dense spoil tends to retain water longer than loose spoil",
+        "location": "§3.4.1"
+      },
+      {
+        "excerpt": "minimize the infiltration of groundwater into the spoil fill",
+        "location": "§3.4.6"
+      },
+      {
+        "excerpt": "occur several months to years after reclamation",
+        "location": "§3.2 Spoil strength"
+      },
+      {
+        "excerpt": "A mi nimum safety factor of 1. 3 is",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The forces resisting movement are divided by the forces tending to cause movement",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "removal of natural ground soils, benching into decomposed rock",
+        "location": "§4 example"
+      },
+      {
+        "excerpt": "lined diversion ditches above the slide area to intercept overland flow",
+        "location": "§4 example"
+      },
+      {
+        "excerpt": "A rock toe and drainage system",
+        "location": "§4 example 2"
+      }
+    ],
+    "u5-nptel-smt3": [
+      {
+        "excerpt": "in mining generally occurred in overburden dump",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "Base failure occurs when the floor material is very very weak",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "in loose soil, in rainy season, this type of failure occurs",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "due to the buoyancy, it is reducing the w cos alpha",
+        "location": "Lecture 56"
+      },
+      {
+        "excerpt": "Formation of cracks in the surface are tried to be monitored",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "the withdrawal of the men, machines to save their life",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "increase in this weight because of the moisture content or the saturation",
+        "location": "Lecture 58"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "instant sliding of dump, about 600m X 100m in size",
+        "location": "Circular (Tech) 02/2022, p. 44"
+      },
+      {
+        "excerpt": "burying 23 workers employed thereat",
+        "location": "p. 44"
+      },
+      {
+        "excerpt": "none adherence to the bench parameters",
+        "location": "Recommendation (vii), p. 45"
+      },
+      {
+        "excerpt": "geological disturbances including hydrological effects",
+        "location": "p. 45"
+      },
+      {
+        "excerpt": "dump monitoring for deeper opencast mines and dumps",
+        "location": "Recommendation (vi), p. 45"
+      },
+      {
+        "excerpt": "coursed away from the mine through a system of garland drains",
+        "location": "Inundation circular, item 3, p. 32"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "geotextile is used for ensuring the greens, controlling the erosion",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "These are the waste dump reclamation",
+        "location": "Lecture 60"
+      }
+    ]
+  },
+  "u5-l6": {
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "continuous excavation plus continuous transportation is carried out",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "production rate will be very high",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "productivity is also very high because your manpower requirement is less",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "initial capital requirement is high, but the operating cost is less",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the stopping of the excavation will also stop the transportation",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "bucket wheel excavator which is very commonly used as the continuous mining system",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "stoppage in one does not hampering the performance of another one",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "its production rate is less and it is a product, manpower requirement is high",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "it is basically a compromising between the continuous and discrete systems",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "this miner is dumping the material on a dumper",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the excavator is dumping the material on a mobile crusher",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "this both transportation system demands the sized material",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "it is telling how easy a rock to be ripped",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "this is the interaction between the rock, rock moss and the ripper",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "700 hp engine power then the rock up to 2700 meter per second",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "if it is up 300 hp, then it is 1900",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "this table is silence about the machine properties",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "ripper is applicable either for soft material or soft rock or for highly jointed rock",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "for no blasting zones",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "the ripper in in general is fitted in the back side of the dozer blade",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "ripper scrapper combination is considered to be a very good combinations",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "the scraper is being pushed by the dozer",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "scrapper does not have a very good force because it is a wheel mounted",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "we can go for the blast free mining system",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "the limestone and coal deposits which are basically bedded deposits",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "this is creating a crushing chamber here",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "very sized material and that is why it is conveyable also",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "this smooth floor surface is allowing the better tire life",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "that is why it is called conveyor loading system",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "larger working area required for truck maneuvering",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "truck exchange time",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "material is prone to absorb water",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "covered conveyor is used so that dust can be suppressed",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "wide it is homogeneous and in block cut we are excavating the grades separately",
+        "location": "Lecture 33"
+      },
+      {
+        "excerpt": "the most popular method of operation is turn back method",
+        "location": "Lecture 33"
+      },
+      {
+        "excerpt": "it is preferred to be used with the soft and semi hard material",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "The performance of bucket wheel excavator will reduce significantly",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "In India, we are using it is in lignite mines",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "terrace cut is basically cutting in the front direction drop cut",
+        "location": "Lecture 43"
+      },
+      {
+        "excerpt": "Delivery conveyor may directly unload the material to the shiftable conveyor",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "that is called full block working",
+        "location": "Lecture 43"
+      }
+    ]
+  },
+  "u5-l7": {
+    "niosh-ic9465": [
+      {
+        "excerpt": "Overburden drilling generates most of the respirable dust that affects workers at surface mines",
+        "location": "Ch. 5 intro, p. 73"
+      },
+      {
+        "excerpt": "Wet systems can be more efficient, but may freeze",
+        "location": "Ch. 5, Drill dust control"
+      },
+      {
+        "excerpt": "Wet drilling systems pump water into the bailing air",
+        "location": "Ch. 5, Wet suppression"
+      },
+      {
+        "excerpt": "particularly under dry and windy conditions",
+        "location": "Ch. 5 intro"
+      },
+      {
+        "excerpt": "Tightly enclosed cabs with dust filtration systems",
+        "location": "Ch. 5 intro"
+      },
+      {
+        "excerpt": "Haul road dust control can be achieved by water application or chemical application",
+        "location": "Ch. 5"
+      },
+      {
+        "excerpt": "Salts increase roadway surface moisture by extracting moisture from the atmosphere",
+        "location": "Ch. 5, Haul road dust control"
+      },
+      {
+        "excerpt": "form coherent surface layers that seal the road",
+        "location": "Ch. 5"
+      },
+      {
+        "excerpt": "watering once per hour resulted in a control efficiency of about 40%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "Doubling the application rate increased the control effectiveness by about 15% to 55%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "the highest control efficiency measured for a chemical dust suppressant, 82%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "in mines where spillage cannot be controlled, watering alone is better",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "the material spilled is subject to reentrainment",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "no dust suppression program is effective, and the road should be rebuilt",
+        "location": "Ch. 5, p. 80"
+      },
+      {
+        "excerpt": "Dry systems require careful maintenance of the drill deck shroud",
+        "location": "Ch. 5, Drill dust control"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "haul road is the main source of the dust generation",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "sump pit is the place where all the waters are allowed to accumulate",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "can be discharged into the live streams like river",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "as per the guidelines of the Ministry of Environment",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "less than 50 percent shock energy is utilised",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "generating huge noise frightening the nearby inhabitants",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "Pop shooting is in general preferred mostly in the mines",
+        "location": "Lecture 45"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "minimising of emissions of dust and for the suppression of dust",
+        "location": "Reg. 143(1), Gazette p. 236"
+      },
+      {
+        "excerpt": "any workplace belowground or on surface",
+        "location": "Reg. 143(1)"
+      },
+      {
+        "excerpt": "once at least in every month thereafter",
+        "location": "Reg. 143(3)"
+      },
+      {
+        "excerpt": "within one meter of the normal working position",
+        "location": "Reg. 143(4)"
+      },
+      {
+        "excerpt": "immediate steps shall be taken to minimise the emission of dust and to notify",
+        "location": "Reg. 143(9), Gazette p. 237"
+      },
+      {
+        "excerpt": "the relevant operation or operations causing excessive dust shall cease",
+        "location": "Reg. 143(10)"
+      },
+      {
+        "excerpt": "until improvements have been made in the prevention and suppression of dust",
+        "location": "Reg. 143(11)"
+      },
+      {
+        "excerpt": "the sampler shall be positioned on the return side of the point of dust generation",
+        "location": "Reg. 143(4)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "coursed away from the mine through a system of garland drains",
+        "location": "Inundation circular, item 3"
+      }
+    ]
+  },
+  "u5-l8": {
+    "usbm-ic8857": [
+      {
+        "excerpt": "Tailings are commonly deposited using hydraulic methods",
+        "location": "Lucia et al., Soil behavior at liquefaction"
+      },
+      {
+        "excerpt": "if they are deposited in a loose condition and they are saturated",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "due to very minor disturbances",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "which results in nearly complete loss of strength, is called liquefaction",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "failed due to excessive seepage and subsequent erosion",
+        "location": "Lucia et al., case histories"
+      },
+      {
+        "excerpt": "about 24 km from the disposal site",
+        "location": "Lucia et al., case histories"
+      },
+      {
+        "excerpt": "Buffalo Creek in West Virginia failed in 1972",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "over 100 fatalities, 1,100 injuries, 1,500 houses demolished",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "received no engineering design consideration",
+        "location": "Lucia et al., introduction"
+      },
+      {
+        "excerpt": "legislative action requiring proper design of waste impoundments",
+        "location": "Introduction"
+      }
+    ],
+    "usbm-ofr50-75": [
+      {
+        "excerpt": "equally distributing materials on both sides of the original starter dam centerline",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "advancing in a general upstream direction",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "slopes have inclinations that permit maximum storage within a given area",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "inability to control the location of the phreatic surface",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "thereby causing saturation of a major portion of the dam",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "founded on a mixture of fine sands and silts",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "constitute potential planes of weakness and areas of concentrated seepage",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "coarse-grained cyclone underflow is distributed in a downstream direction",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "fine-grained overflow is distributed upstream where retained water may be reclaimed",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "effective in preventing saturation of the downstream half of the dam",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "placing coarser fractions of the separated tailings on the crest and downstream face",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "the slime layers are not allowed to mix into the peripheral embankment",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "each successive lift requires proportionately more material for construction",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "The method least commonly used for construction of peripheral embankments",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "subject to water and wind erosion",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "The upstream method of construction appears to be the most critical",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "the downstream method the most stable",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "identified as a significant mode of failure for tailings dams",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "if major portions of the dam are saturated",
+        "location": "Summary item 9"
+      },
+      {
+        "excerpt": "six major structures using the upstream method of construction",
+        "location": "Summary item 1"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "Abandoning means it is a temporary closing of the mine",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "the mine accesses should be maintained",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "closure is a permanent matter where there is no temporary closing",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "we have to withdraw all the machineries",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "it is a mandatory part during the feasibility study",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "establishing effective physical and chemical stability of the disturbed areas",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "reduce the need for long-term monitoring and maintenance",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "consistent with the pre-determined end land use objectives",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "mine closure funding needs to be secured from the early stage",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "that time earning is in negative condition",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "progressive mine closure plan and final mine closure plan",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "closing fund has to be placed in this escrow account",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "all the entries has to be closed permanently",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "handed over to the local administration",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "dangerous structures that has to be demolished",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "give some source of sustainability to this community",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "waste rock management, topsoil management, tailing dam management",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "Mine pit backfilling is carried out",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "pisciculture is made, rainwater harvesting is carried out",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "geotextile is used for ensuring the greens, controlling the erosion",
+        "location": "Lecture 60"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      },
+      {
+        "excerpt": "the same is used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "stating the reasons for such abandonment, closure or discontinuance",
+        "location": "Reg. 5(1)"
+      },
+      {
+        "excerpt": "the number of persons likely to be affected thereby",
+        "location": "Reg. 5(1)"
+      },
+      {
+        "excerpt": "the notice shall be given forthwith",
+        "location": "Reg. 5(1) proviso"
+      },
+      {
+        "excerpt": "Plans and sections to be submitted after abandonment, closure or discontinuance",
+        "location": "Reg. 66 heading"
+      },
+      {
+        "excerpt": "fenced by a structure of a permanent character",
+        "location": "Reg. 128(8)"
+      },
+      {
+        "excerpt": "The top of every opencast working shall be kept securely fenced",
+        "location": "Reg. 128(1)"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {

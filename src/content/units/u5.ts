@@ -2,6 +2,11 @@ import type { Unit } from "@/lib/types";
 import { U5L1_FLOW } from "../flows/u5-l1";
 import { U5L2_FLOW } from "../flows/u5-l2";
 import { U5L3_FLOW } from "../flows/u5-l3";
+import { U5L4_FLOW } from "../flows/u5-l4";
+import { U5L5_FLOW } from "../flows/u5-l5";
+import { U5L6_FLOW } from "../flows/u5-l6";
+import { U5L7_FLOW } from "../flows/u5-l7";
+import { U5L8_FLOW } from "../flows/u5-l8";
 import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
@@ -380,40 +385,43 @@ export const U5: Unit = {
           kind: "theory",
           title: "Every percent of resistance is paid in speed",
           lines: [
-            "A loaded truck on a 10 % ramp is fighting the equivalent of an extra 100 kg for every tonne it carries.",
-            "A truck must overcome rolling resistance (tyre and road deformation) plus grade resistance — each roughly 10 kg per tonne per percent.",
-            "Rimpull × speed = power, so on a ramp, total resistance fixes the speed; on downgrades the retarder must absorb the energy.",
+            "On a 10 % ramp, about a tenth of a loaded truck's weight pulls it back downhill: roughly 100 kg for every tonne.",
+            "A truck must overcome rolling resistance (mostly tyres sinking into the road) plus grade resistance; each costs roughly 10 kg per tonne per percent.",
+            "Rimpull × speed = power, so on a ramp the total resistance fixes the speed; on downgrades the retarder must turn the energy into heat.",
           ],
           sim: "u5-haul",
           hotspots: [
             { x: 139, y: 112, title: "Truck on ramp", body: "Required rimpull F = GVW·g·(RR + GR)/100 kN for GVW in tonnes." },
-            { x: 237, y: 111, title: "Ramp gradient", body: "Indian practice limits haul road gradients to about 1 in 16 (6.25 %) unless permitted; steep ramps slow trucks and overload retarders." },
-            { x: 320, y: 170, title: "Curve", body: "Super-elevation e and side friction f balance centrifugal force: e + f = v²/(127R)." },
+            { x: 237, y: 111, title: "Ramp gradient", body: "The steepest ramp allowed is set by DGMS standards. A flatter ramp lets loaded trucks climb much faster, and a long steep descent can overheat the retarder." },
+            { x: 320, y: 170, title: "Curve", body: "Superelevation (banking) and tyre side friction together resist the outward pull on a curve. Sharper curves and higher speeds need more; about 5 % banking is the usual maximum." },
             { x: 260, y: 22, title: "Total resistance", body: "TR = RR + GR. Effective grade concept: a 3 % RR road behaves like an extra 3 % climb." },
           ],
           drawers: [
-            { q: "What sets rolling resistance?", a: "Tyre flexing plus road penetration. Rule of thumb: ~2 % for a hard, well-maintained road, plus ~0.6 % per cm of tyre penetration. Water-bound, graded roads pay back in speed and tyre life." },
-            { q: "Why retarders?", a: "Descending loaded, gravity drives the truck: P = F·v. Service brakes would overheat; electric or hydraulic retarders absorb the energy. Retarder curves give the maximum safe speed on each downgrade." },
-            { q: "Road width and berms?", a: "Two-way haul roads are commonly at least three times the width of the largest vehicle; safety berms along edges are typically at least half the height of the largest tyre." },
+            { q: "What sets rolling resistance?", a: "Mostly tyres sinking into loose material. It is quoted in pounds per ton of vehicle weight (20 lb per ton = 1 %): about 40 lb per ton (2 %) on cement or asphalt, 200–400 lb per ton (10–20 %) on loose gravel or muddy, rutted ground. A good surface cuts operating cost." },
+            { q: "Why retarders?", a: "Descending loaded, gravity drives the truck. Dynamic or hydraulic retarders hold the speed by turning the descent's energy into heat, and makers publish charts of the speed each truck can hold on each downgrade. Too steep for too long overheats them, and they never replace the service brakes." },
+            { q: "Road width and berms?", a: "Each lane leaves half the widest vehicle's width clear on each side: more than 2 vehicle widths for one lane, about 3.5 for two. An edge berm stands at least the tyre's rolling radius high (boulder berms about full tyre height); CMR leaves the standards to a Chief Inspector's general order." },
           ],
           codex: {
             id: "u5-haul",
             title: "Haul road physics",
-            bullets: ["Rimpull F = GVW·g·(RR + GR)", "RR ≈ 2 % + 0.6 % per cm tyre penetration", "Speed on ramp: v = P·η / F", "Downgrades: retarder power = |F|·v", "Super-elevation: e + f = v²/(127R)", "Gradient ~1 in 16; width ≥ 3 × largest vehicle; berms ≥ ½ tyre height"],
-            formulas: [
-              { expr: "F = GVW·g·(RR + GR)", meaning: "Required rimpull" },
-              { expr: "e + f = v² / (127R)", meaning: "Curve banking (v km/h, R m)" },
-            ],
+            bullets: ["Rimpull F = GVW·g·(RR + GR)", "RR: ~2 % paved, 10–20 % loose or rutted (20 lb/ton = 1 %)", "Speed on ramp: v = P·η / F", "Downgrades: retarder power = |F|·v, shed as heat", "Curves: banking + side friction; ~5 % banking max", "Lane = 2 vehicle widths (two lanes 3.5); berm ≥ tyre rolling radius"],
+            formulas: [{ expr: "F = GVW·g·(RR + GR)", meaning: "Required rimpull" }],
             tags: ["haul road", "rimpull", "HEMM"],
           },
+          flow: U5L4_FLOW,
+          flowSummary: [
+            "Rolling resistance (tyres sinking in) plus grade resistance (weight pulling downhill) is what the rimpull must beat; a rutted road can cost as much as a steep ramp.",
+            "With fixed power, more resistance means less speed; retarders shed descent energy as heat, can overheat, and never replace the brakes.",
+            "Curves need banking plus side friction; lanes need half a truck's width clear each side; berms, escape lanes and drains keep trucks on the road.",
+          ],
         },
         {
           kind: "sim",
           title: "Design a 15 km/h ramp",
-          brief: "A 300 t truck with 1500 kW must climb at ≥ 15 km/h on a ramp within 1 in 16.",
+          brief: "A 300 t truck with 1500 kW must climb at ≥ 15 km/h on a ramp no steeper than this exercise's 6.25 % design limit.",
           sim: "u5-haul",
           goal: { text: "GVW 300 t, 1500 kW, |grade| ≤ 6.25 %, speed ≥ 15 km/h", test: (p, o) => p.gvw === 300 && p.P === 1500 && Math.abs(p.gr) <= 6.25 && p.gr > 0 && o.v >= 15 },
-          insight: "Within 1 in 16 the speed target is met even with moderate rolling resistance; road maintenance (lower RR) is the cheapest 'engine upgrade'.",
+          insight: "At 6.25 % the target is met even with moderate rolling resistance; a better road surface buys speed without a bigger engine.",
           concept: "Ramp design",
         },
         {
@@ -427,7 +435,7 @@ export const U5: Unit = {
           options: ["~15 km/h", "~11 km/h", "~5 km/h", "~25 km/h"],
           answer: 1,
           optionWhy: ["Resistance rose by 40 %, so speed cannot stay near 15 km/h.", "", "5 km/h would need resistance to triple; it rose from 10 % to 14 %.", "More resistance never makes a loaded truck faster."],
-          explain: "TR rises 10 → 14 %; speed ∝ 1/TR → ~11.1 km/h. Fleet productivity falls ~30 %.",
+          explain: "TR rises 10 → 14 %; speed ∝ 1/TR → ~11.1 km/h. Ramp speed falls by about 30 %.",
           concept: "Rolling resistance effect",
         },
         {
@@ -473,22 +481,22 @@ export const U5: Unit = {
               label: "Diagnosis",
               prompt: "Primary failure?",
               options: [
-                { text: "No physical edge protection (bund/berm) to stop a reversing truck, compounded by poor lighting and no spotter", correct: true, why: "Engineering control absent." },
-                { text: "Driver error only", why: "System controls failed first." },
-                { text: "Engine power insufficient", why: "Irrelevant to roll-over." },
+                { text: "No berm along the dump edge to stop a reversing dumper, made worse by poor lighting", correct: true, why: "CMR requires berms along the edge of a dump; a safety berm is what keeps a dumper from toppling over." },
+                { text: "Driver error only", why: "The berm the regulations require was missing, whatever the driver did." },
+                { text: "Engine power insufficient", why: "Engine power has nothing to do with a reversing dumper going over an edge." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Before dumping resumes?",
               options: [
-                { text: "Report the accident, stop tipping at edges, construct adequate safety bunds/stop-blocks, provide lighting and a trained spotter, and tip short of the crest on unstable edges", correct: true, why: "Edge protection and supervision are required controls for dumping." },
-                { text: "Resume with a warning sign", why: "Signs don't stop trucks." },
-                { text: "Allow tipping only by experienced drivers", why: "Administrative control only." },
+                { text: "Report the accident, stop tipping at that edge, build an adequate berm along the crest to DGMS standards, light the dump, and reverse only with a clear view behind", correct: true, why: "Edge berms follow the Chief Inspector's standards, and a dumper may reverse only with a clear view and a warning signal." },
+                { text: "Resume with a warning sign", why: "A sign does not physically stop a reversing dumper; the berm does." },
+                { text: "Allow tipping only by experienced drivers", why: "Experience does not replace the berm the regulations require." },
               ],
             },
           ],
-          debrief: "Berms are not optional. Most dump fatalities are reversing trucks with no edge protection.",
+          debrief: "Edge berms are a regulation, not an option. In 2023, 8 % of dumper-related fatal accidents in opencast coal mines were topplings.",
           concept: "Dump edge safety",
         },
       ],
@@ -504,32 +512,38 @@ export const U5: Unit = {
           kind: "theory",
           title: "A dump is a loose slope that never stops settling",
           lines: [
-            "A dump looks stable because each bench does, but it is the overall slope from crest to toe that fails.",
+            "A dump can look stable deck by deck and still fail as a whole: in loose spoil the slip runs as an arc through the dump or down into its foundation.",
             "Each deck stands at the spoil's angle of repose; berms between decks flatten the overall slope that actually governs stability.",
-            "Water (pore pressure) and weak foundations (black cotton soil, paddy fields) are behind most Indian dump failures.",
+            "Water pressure in the pores and weak natural ground under the dump are behind many dump failures, often in the rains.",
           ],
           sim: "u5-dump",
           hotspots: [
-            { x: 75, y: 188, title: "Deck face", body: "Tipped spoil rests at its angle of repose (~35–38°): locally FOS ≈ 1." },
-            { x: 120, y: 161, title: "Berm", body: "Flattens the overall angle and catches rolling boulders; also a drainage and access bench." },
-            { x: 200, y: 112, title: "Overall slope", body: "Indian guidance commonly targets an overall dump slope around 28° with limited deck heights." },
-            { x: 150, y: 22, title: "Factor of safety", body: "Effective-stress check: pore pressure ru cuts frictional strength. Target FOS ≥ 1.2 long-term." },
+            { x: 75, y: 188, title: "Deck face", body: "Tipped spoil rests at its natural angle of repose. CMR ties a spoil bank's slope to that angle, with a cap that only a scientific study can relax." },
+            { x: 120, y: 161, title: "Berm", body: "Adds horizontal distance between decks, so the overall slope is flatter than any deck face. Ditches on and above the dump keep run-off off the spoil." },
+            { x: 200, y: 112, title: "Overall slope", body: "CMR requires a high spoil bank to be benched, limits each bench's height and the overall slope, and asks for dump slopes from a scientific study." },
+            { x: 150, y: 22, title: "Factor of safety", body: "Resisting forces ÷ driving forces. ru = pore pressure ÷ overburden pressure cuts the effective stress and so the friction. US rules ask reclaimed spoil for FOS ≥ 1.3." },
           ],
           drawers: [
-            { q: "Why do dumps fail in the monsoon?", a: "Infiltration raises pore pressure inside the dump and saturates the foundation; effective stress falls, and toe failures can trigger large rotational slides." },
-            { q: "Foundation preparation?", a: "Strip topsoil (stockpile for reclamation), remove soft clays/black cotton soil, provide toe drains and keep the dump away from natural drainage." },
-            { q: "Reclamation?", a: "Re-grade to stable profiles, spread stored topsoil, construct garland drains, and establish vegetation — part of the mine closure plan." },
+            { q: "Why do dumps fail in the monsoon?", a: "Run-off and infiltration raise the pore pressure inside the dump (more so where a big area drains across it) and saturate the ground beneath. Effective stress and friction fall, and loose spoil fails in arcs, often in the rainy season and often years after tipping." },
+            { q: "Foundation preparation?", a: "Stack the topsoil separately for reclamation, remove weak natural soils or bench into firm rock, build a rock toe with internal drains, and intercept run-off with lined ditches above the dump." },
+            { q: "Reclamation?", a: "Every opencast excavation must be reclaimed, by backfilling or other means. Stored topsoil covers the reclaimed area, garland drains lead rainwater away, and geotextile helps grass take hold and stops erosion. Dump reclamation is a step of mine closure." },
           ],
           codex: {
             id: "u5-dump",
             title: "Dump stability",
-            bullets: ["Deck faces stand at angle of repose", "Overall slope set by deck heights + berm widths", "Common guidance: overall ≈ 28°, limited deck heights", "Water and weak foundations dominate failures", "Topsoil stored separately for reclamation"],
+            bullets: ["Deck faces stand at angle of repose (CMR caps it)", "Overall slope set by deck heights + berm widths", "CMR: high banks benched, bench height and overall slope limited", "Water and weak foundations dominate failures", "Topsoil stored separately for reclamation"],
             formulas: [
               { expr: "FOS = (1 − ru)·tanφ′ / tanβ", meaning: "Cohesionless infinite slope with pore pressure" },
               { expr: "β = atan[nh / (nh·cotα + (n−1)b)]", meaning: "Overall angle of a multi-deck dump" },
             ],
             tags: ["dump", "reclamation", "slope stability"],
           },
+          flow: U5L5_FLOW,
+          flowSummary: [
+            "A dump fails as a whole: arcs run through the loose spoil, out at the toe or down into a weak floor; berms flatten the overall slope.",
+            "Pore water pressure takes away friction; drainage, ditches above, a rock toe and sound foundations keep it down.",
+            "Cracks mean withdraw people and machines first; topsoil is stacked separately to cover the reclaimed land.",
+          ],
         },
         {
           kind: "sim",
@@ -537,7 +551,7 @@ export const U5: Unit = {
           brief: "The plan needs ≥ 90 m of dump height on this site with ru = 0.1. Achieve FOS ≥ 1.2.",
           sim: "u5-dump",
           goal: { text: "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.2", test: (p, o) => o.Ht >= 90 && p.ru >= 0.1 && o.fos >= 1.2 },
-          insight: "Wider berms (or more, lower decks) flatten the overall slope; drainage keeps ru down. Steep, high single-lift dumps are the classic failure.",
+          insight: "Wider berms (or more, lower decks) flatten the overall slope; drainage keeps ru down. A steep, high single lift has the steepest overall slope of all.",
           concept: "Dump geometry",
         },
         {
@@ -575,8 +589,8 @@ export const U5: Unit = {
           ],
           steps: [
             { prompt: "Horizontal extent nh·cotα + (n−1)b", answer: 90 / Math.tan((37 * Math.PI) / 180) + 30, unit: "m", hint: "n*h/tan(a)+(n-1)*b", explain: "119.4 + 30 = 149.4 m." },
-            { prompt: "Overall slope angle", answer: dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo, unit: "°", hint: "atan(90/s1)", explain: "≈ 31.1° — steeper than the ~28° guidance." },
-            { prompt: "Dry FOS = tanφ′/tanβ", answer: Math.tan((34 * Math.PI) / 180) / Math.tan((dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo * Math.PI) / 180), unit: "", hint: "tan(34)/tan(s2)", explain: "≈ 1.12 — inadequate; widen berms." },
+            { prompt: "Overall slope angle", answer: dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo, unit: "°", hint: "atan(90/s1)", explain: "≈ 31.1°." },
+            { prompt: "Dry FOS = tanφ′/tanβ", answer: Math.tan((34 * Math.PI) / 180) / Math.tan((dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo * Math.PI) / 180), unit: "", hint: "tan(34)/tan(s2)", explain: "≈ 1.12 — below the 1.3 that US rules ask of reclaimed spoil; widen the berms." },
           ],
           concept: "Dump numerical",
         },
@@ -597,23 +611,158 @@ export const U5: Unit = {
               label: "Diagnosis",
               prompt: "Mechanism?",
               options: [
-                { text: "Saturated weak foundation and rising pore pressure → deep-seated failure developing through the foundation", correct: true, why: "Toe bulge + crest cracks = rotational slide forming." },
-                { text: "Surface erosion only", why: "Erosion doesn't bulge the toe." },
-                { text: "Settlement of fresh spoil", why: "Settlement doesn't produce toe heave." },
+                { text: "Saturated weak foundation and rising pore pressure → deep-seated failure developing through the foundation", correct: true, why: "Loose dumps fail in arcs, in the rains, and through a weak floor; water pressure takes away friction." },
+                { text: "Surface erosion only", why: "Erosion wears the face; it does not open cracks across the crest." },
+                { text: "Settlement of fresh spoil", why: "After heavy rain on a weak foundation, cracks are the warning the monitoring is for, not something to explain away." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw persons and machines from the dump and the run-out zone below, stop dumping, cordon off, monitor, then remediate (toe buttress, drainage) under supervision", correct: true, why: "Danger zone evacuation first." },
+                { text: "Withdraw persons and machines from the dump and the run-out zone below, stop dumping, cordon off, monitor, then remediate (toe buttress, drainage) under supervision", correct: true, why: "Crack monitoring exists to withdraw men and machines in time, and nobody may be near the toe of a spoil bank where sliding could endanger them." },
                 { text: "Dump more material at the toe immediately with dozers", why: "Puts machines in the failure zone during active movement." },
-                { text: "Continue dumping on the other side", why: "Loads the same failing mass." },
+                { text: "Continue dumping on the other side", why: "Loads the same failing mass and keeps people on it." },
               ],
             },
           ],
-          debrief: "Prepare foundations before the first truck tips; drain before the monsoon.",
+          debrief: "Prepare the foundation before the first truck tips (remove weak soil, rock toe, drains), and lead run-off away before the monsoon.",
           concept: "Dump failure response",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 5.6 */
+    {
+      id: "u5-l6",
+      unitId: "u5",
+      title: "Rippers, Surface Miners & Continuous Systems",
+      subtitle: "Digging without blasting, hauling without trucks",
+      stages: [
+        {
+          kind: "theory",
+          title: "Dig and carry without stopping",
+          lines: [
+            "Continuous systems dig and convey in one unbroken flow: high output with few people, but stop one part and the whole line stops.",
+            "Rippers loosen soft or highly jointed rock, or rock where blasting is not allowed; whether a rock is rippable depends on the rock and on the machine.",
+            "Surface miners cut benches without blasting and leave sized, conveyable material; bucket wheels dig soft ground straight onto conveyors.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Continuous, semi-continuous or discrete?", a: "Continuous: excavation and transport both continuous (bucket wheel on conveyors). Discrete: drilling, blasting, loading and hauling as separate unit operations. Semi-continuous mixes them: a surface miner loading dumpers, or an excavator feeding a mobile crusher and conveyor (belts need sized rock)." },
+            { q: "How is rippability judged?", a: "As an interaction of rock mass and machine, and of economics. Seismic-velocity charts relate ripper power to the rock it can rip (one chart: about 1900 m/s for 300 hp, about 2700 m/s for 700 hp). Rock-mass indices such as Kirsten's rate the rock only and say nothing about the machine." },
+            { q: "How does a surface miner work a bench?", a: "It loads trucks through its conveyor, windrows the cut on the floor, or side-casts it. Blocks are cut one after another where grade varies; a wide face suits uniform material; turn-back is the commonest turning pattern. Truck loading needs manoeuvring room; windrowed cut soaks up water." },
+          ],
+          codex: {
+            id: "u5-continuous",
+            title: "Rippers, surface miners & continuous systems",
+            bullets: [
+              "Continuous: dig + convey nonstop; high output, few people, high capital; one stop stops all",
+              "Discrete: separate unit operations; lower output, more people, independent",
+              "Semi-continuous: surface miner to dumpers, or excavator → mobile crusher → conveyor",
+              "Rippability: rock mass × machine × economics; seismic-velocity charts by ripper power",
+              "Rippers: soft or highly jointed rock, no-blasting zones; dozer pushes the scraper",
+              "Surface miner: blast-free, crushing chamber gives sized, conveyable cut, smooth floor",
+              "Bucket wheel: soft to semi-hard ground (lignite in India); terrace and drop cuts",
+            ],
+            tags: ["ripper", "surface miner", "bucket wheel excavator", "continuous mining", "rippability"],
+            sims: ["u5-match"],
+          },
+          flow: U5L6_FLOW,
+          flowSummary: [
+            "Continuous systems dig and convey nonstop (high output, few people, high capital, all stop together); discrete ones run separate operations; semi-continuous mixes the two.",
+            "Rippability is an interaction of rock and machine: more ripper power rips faster rock. Rippers suit soft or jointed rock and no-blasting zones.",
+            "Surface miners cut without blasting and leave sized, conveyable material; bucket wheels suit soft to semi-hard ground and feed conveyors directly.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 5.7 */
+    {
+      id: "u5-l7",
+      unitId: "u5",
+      title: "Mine Environment: Dust, Water & Blasting",
+      subtitle: "What the pit does to the air, the water and the neighbours",
+      stages: [
+        {
+          kind: "theory",
+          title: "Keep it inside the lease",
+          lines: [
+            "Drilling makes most of the fine dust workers breathe; wet drilling or a well-kept dry collector controls it, and sealed, filtered cabs protect operators.",
+            "Haul roads raise the most visible dust: water or chemical suppressants keep it down, but a road with too much silt must be rebuilt.",
+            "Mine water is pumped from sumps and must meet water-quality standards before discharge; blasting noise and ground vibration are held to DGMS limits.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Water or chemicals on a haul road?", a: "Watering once an hour cut dust by about 40 %, and doubling the rate only to about 55 %. Salts draw moisture from the air; binders and films seal the surface (the best chemical result measured was 82 %). Where spillage keeps landing, frequent plain watering does better." },
+            { q: "What does the law ask about dust?", a: "Coal Mines Regulations 2017, Reg. 143: minimise and suppress dust at workplaces below ground or on the surface; sample respirable dust at least monthly within a metre of the most-exposed worker, on the return side of the source; act at once on an exceedance and inform the Regional Inspector; stop an operation that keeps exceeding." },
+            { q: "Why pop shooting rather than plaster shooting?", a: "A plaster (mud-cap) charge on a boulder uses under half its shock energy; the rest goes off as noise and air overpressure that frighten nearby people. A small drilled (pop) charge is generally preferred. Ground vibration at houses is kept below the DGMS PPV limits." },
+          ],
+          codex: {
+            id: "u5-environment",
+            title: "Mine environment: dust, water & blasting",
+            bullets: [
+              "Drilling: the main source of respirable dust; wet drilling or dry collector with deck shroud",
+              "Enclosed, filtered cabs for dozer, loader and dumper operators",
+              "Haul roads: watering (about 40 % hourly, 55 % doubled) or salts, binders, films; silty roads rebuilt",
+              "CMR Reg. 143: minimise and suppress dust; monthly sampling; exceedance → act and notify",
+              "Mine water: sump pits, pumped out, discharged only to MoEF water-quality standards; garland drains",
+              "Plaster shooting wastes shock energy as noise; pop shooting preferred",
+              "PPV at houses held below DGMS limits (TC 7/1997)",
+            ],
+            tags: ["dust", "haul road", "mine water", "air overpressure", "ground vibration", "environment"],
+            sims: ["u5-match"],
+          },
+          flow: U5L7_FLOW,
+          flowSummary: [
+            "Drilling makes most respirable dust (wet drilling, shrouds, sealed cabs); haul roads make the most visible dust (watering or chemicals, rebuild silty roads).",
+            "Coal law makes the mine minimise and sample dust, act at once on an exceedance, report it, and stop an operation that keeps exceeding.",
+            "Mine water must meet quality standards before discharge, garland drains keep rain out, and blasting noise and vibration are held to DGMS limits.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 5.8 */
+    {
+      id: "u5-l8",
+      unitId: "u5",
+      title: "Tailings Dams & Mine Closure",
+      subtitle: "How waste is stored safely, and how a mine is put to rest",
+      stages: [
+        {
+          kind: "theory",
+          title: "Leave nothing that can fail",
+          lines: [
+            "A tailings dam is raised upstream, on its centerline or downstream; upstream stores the most but stays saturated and is the most critical, downstream is the most stable.",
+            "Loose, saturated tailings can liquefy and flow; Buffalo Creek (1972) showed what an undesigned waste impoundment can do.",
+            "Closure is permanent and planned from the feasibility stage, with money set aside early; the land is left stable for its next use, and the authorities are told in advance.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Upstream, centerline or downstream?", a: "Upstream lifts step inward over settled slimes: most storage, but the seepage line cannot be controlled, so much of the dam is saturated. Centerline uses cyclones, coarse underflow downstream and fines upstream, keeping the downstream half dry. Downstream keeps slimes out of the embankment but needs more fill with every lift." },
+            { q: "Abandonment or closure?", a: "Abandonment is a temporary stop in the hope of reopening: accesses are maintained and inspected. Closure is permanent: machinery withdrawn, dangerous structures demolished (sound ones may go to the local administration), entries closed for good, and the community left a source of livelihood." },
+            { q: "What does a closed opencast look like?", a: "Coal Mines Regulations 2017 require opencast excavations to be reclaimed by backfilling or other means, under topsoil stacked separately. One example: pit backfilled, a shallow lake kept for fish culture and rainwater harvesting, and dumps greened with geotextile against erosion." },
+          ],
+          codex: {
+            id: "u5-closure",
+            title: "Tailings dams & mine closure",
+            bullets: [
+              "Tailings placed hydraulically behind a starter dam, raised as the pond fills",
+              "Upstream: most storage, uncontrolled seepage line, most critical",
+              "Centerline: cyclones, coarse underflow downstream, downstream half unsaturated",
+              "Downstream: slimes kept out, more fill per lift, most stable, least used",
+              "Liquefaction: loose saturated tailings lose nearly all strength and flow",
+              "Closure: permanent, planned at feasibility, funded early (escrow), land left stable",
+              "CMR 2017: reclaim by backfilling (Reg. 107), advance notice (Reg. 5), fence openings (Reg. 128)",
+            ],
+            tags: ["tailings dam", "liquefaction", "mine closure", "abandonment", "reclamation"],
+            sims: ["u5-match"],
+          },
+          flow: U5L8_FLOW,
+          flowSummary: [
+            "Tailings dams are raised upstream, on the centerline or downstream; upstream stores most but stays saturated and is the most critical, downstream is the most stable.",
+            "Loose, saturated tailings can liquefy after a small disturbance and flow far; Buffalo Creek (1972) killed over 100 people.",
+            "Closure is permanent, planned and funded from the start, leaves the land stable without lifelong monitoring, and needs advance notice and permanent fencing of openings.",
+          ],
         },
       ],
     },
