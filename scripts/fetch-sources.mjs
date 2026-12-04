@@ -20,6 +20,12 @@ const PRIVATE = {
   "barczak-shield": "https://stacks.cdc.gov/view/cdc/220346/cdc_220346_DS1.pdf",
   "zipf-hwm-2005": "https://stacks.cdc.gov/view/cdc/220988/cdc_220988_DS1.pdf",
   "usbm-caving-1984": "https://stacks.cdc.gov/view/cdc/206749/cdc_206749_DS1.pdf",
+  // ---- p16 run 7: U1 ----
+  "u1-nptel-fuels-l1": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l1.pdf",
+  "u1-nptel-fuels-l4": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l4.pdf",
+  "u1-lawson-2020": "https://stacks.cdc.gov/view/cdc/90986/cdc_90986_DS1.pdf",
+  "u1-cmrr-2003": "https://stacks.cdc.gov/view/cdc/161553/cdc_161553_DS1.pdf",
+  "u1-hoek-ch3": "https://www.rocscience.com/assets/resources/learning/hoek/Practical-Rock-Engineering-Chapter-3-Rock-Mass-Classification.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");

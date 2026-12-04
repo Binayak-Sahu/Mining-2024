@@ -728,6 +728,180 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l1": {
+    "u1-nptel-fuels-l1": [
+      {
+        "excerpt": "spongy, water-saturated, plant-derived organic material, known as peat",
+        "location": "Lecture 1, §1.1.1, p. 2"
+      },
+      {
+        "excerpt": "buried by sand, silt and mud",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "various types of degradation and decay due to some fungal and bacterial action",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "slower process of aging under substantially anaerobic condition, higher pressures",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "the heat that increases with depth, as well as the length of exposure",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "pressure exerted by the weight of the overlying sediments",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "Increasingly deeper burial under hundreds to thousands of feet of younger sediment",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "the carbon content increases but, moisture, volatile matter and oxygen contents decrease",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "The carbon content increases from 70% to 95% from lignite to anthracite",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "a high percentage of moisture, ranging from 30",
+        "location": "p. 4–5, lignite"
+      },
+      {
+        "excerpt": "relatively dustless solid coal and burns with a smokeless flame",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Black lignite grades are the preliminary stage of sub-bituminous coal",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "fossil trees is found standing erect with their roots protruding into the underclays",
+        "location": "p. 3, in-situ theory"
+      },
+      {
+        "excerpt": "plant material was transported with the stream of water",
+        "location": "p. 3, drift theory"
+      },
+      {
+        "excerpt": "The coal seams of India are of drift origin.",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "More than 98% coal is obtained from Gondwana coal field.",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "Damodar valley of Jharkhand and Bihar are the chief source of metallurgical coal",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "they are observed to branch out",
+        "location": "p. 4, drift theory"
+      },
+      {
+        "excerpt": "the rocks associated with the coal seams are of distinctly",
+        "location": "p. 3–4, drift theory"
+      }
+    ],
+    "u1-nptel-fuels-l4": [
+      {
+        "excerpt": "Proximate analysis reports moisture, volatile matter, ash and fixed carbon content",
+        "location": "Lecture 4, §1.3.1, p. 2"
+      },
+      {
+        "excerpt": "as the maturity of coal increases, volatile matter decreases",
+        "location": "p. 4, Volatile matter"
+      },
+      {
+        "excerpt": "In anthracite, the values of fixed carbon and total carbon are almost equal",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "amount of ash of coal is always less than its mineral matter content",
+        "location": "p. 3–4, Ash content"
+      },
+      {
+        "excerpt": "Some types of bituminous coals are caking in nature.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "lose their water of hydration and also emit carbon dioxide, sulfur dioxide",
+        "location": "p. 4, Ash content"
+      },
+      {
+        "excerpt": "results in the oxides of silicons and metals",
+        "location": "p. 3, Ash content"
+      }
+    ],
+    "niosh-ic9486-ch6": [
+      {
+        "excerpt": "This coalification process produces large quantities of byproduct gases, such as methane",
+        "location": "ch. 6, p. 77, Origins of coalbed methane"
+      },
+      {
+        "excerpt": "The amount of these byproducts increases with the rank of coal.",
+        "location": "ch. 6, p. 77"
+      },
+      {
+        "excerpt": "Most of these gases escape to the atmosphere during the coalification process",
+        "location": "ch. 6, p. 77"
+      }
+    ],
+    "u1-ic9486-ch7": [
+      {
+        "excerpt": "cause an alteration and increase in the thermal maturity (rank) of nearby coalbeds",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "including the intrusion's temperature, thickness, distance from the coal",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "can be expected to have higher gas contents than normal",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "discordant features such as dikes, which cut across bedding planes",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "they can also act as a barrier or “dam” to gas",
+        "location": "ch. 7, Igneous intrusions, p. 107"
+      },
+      {
+        "excerpt": "horizontal bore-holes drilled from the face to penetrate the dike",
+        "location": "ch. 7, p. 107"
+      }
+    ],
+    "u1-ic9486-ch8": [
+      {
+        "excerpt": "vitrinite and liptinite, which usually offer high methane storage capacity",
+        "location": "ch. 8, gas content and coal composition"
+      },
+      {
+        "excerpt": "no obvious relationship was observed with the inertinite content",
+        "location": "ch. 8"
+      }
+    ],
+    "u1-lawson-2020": [
+      {
+        "excerpt": "vitrinite reflectance-a common measure of kerogen maturity",
+        "location": "§1, coal composition"
+      },
+      {
+        "excerpt": "liptinite does not survive the process of diagenesis as well as other maceral groups",
+        "location": "§3.2"
+      },
+      {
+        "excerpt": "liptinite decreases with increasing vitrinite reflectance",
+        "location": "§3.2, Fig. 6"
+      }
+    ]
+  },
   "u10-l3": {
     "niosh-hoc": [
       {
