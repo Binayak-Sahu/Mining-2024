@@ -3,6 +3,7 @@ import { U2L1_FLOW } from "../flows/u2-l1";
 import { U2L2_FLOW } from "../flows/u2-l2";
 import { U2L3_FLOW } from "../flows/u2-l3";
 import { U2L4_FLOW } from "../flows/u2-l4";
+import { U2L5_FLOW } from "../flows/u2-l5";
 
 const deg = Math.PI / 180;
 
@@ -518,25 +519,31 @@ export const U2: Unit = {
           kind: "theory",
           title: "Cutting is an energy budget",
           lines: [
-            "A roadheader that glides through shale can stall on sandstone twice as strong: every MPa costs cutting energy.",
-            "Picks and disc cutters break rock by indentation and chip formation; the energy spent per cubic metre is the specific energy (SE).",
-            "SE rises with rock strength, so cutting rate = useful power ÷ SE falls in hard rock — each machine has a strength envelope.",
+            "A roadheader that glides through shale slows sharply on sandstone twice as strong: stronger rock costs more cutting energy.",
+            "Picks and disc cutters break rock out in chips; the energy spent per cubic metre is the specific energy (SE).",
+            "SE rises with rock strength, so the cutting rate falls in hard rock; a roadheader suits soft to medium-hard rock.",
           ],
           sim: "u2-cutting",
+          flow: U2L5_FLOW,
+          flowSummary: [
+            "Specific energy is the energy to break a unit volume of rock; it and the cutting forces rise with rock strength, so cutting slows in hard rock.",
+            "Roadheaders cut part of the face and suit soft to medium-hard rock; TBMs bore full circles but are too costly and slow to install for most mine drifts.",
+            "Worn picks on sandstone make hot spots that ignite methane: replace picks on schedule and spray water behind each pick.",
+          ],
           hotspots: [
-            { x: 124, y: 160, title: "Rock strength", body: "UCS drives specific energy and pick wear. Abrasivity (quartz content, CAI) drives pick consumption." },
-            { x: 300, y: 106, title: "TBM envelope", body: "Disc cutters fail rock by indentation and tensile chipping between kerfs — efficient even in very hard rock, but full-face and inflexible." },
-            { x: 95, y: 195, title: "Machine", body: "Roadheader: boom-mounted cutting head, selective profile. Continuous miner: wide drum for coal, cuts and loads. TBM: full face circular." },
-            { x: 365, y: 165, title: "Instantaneous cutting rate", body: "ICR = k·P/SE. Real advance also depends on utilisation: support installation, ventilation, maintenance." },
+            { x: 124, y: 160, title: "Rock strength", body: "Compressive strength indicates the cutting forces, specific energy and bit wear. Abrasivity, linked to quartz content, wears picks out." },
+            { x: 300, y: 106, title: "TBM envelope", body: "Full-face boring with disc cutters, circular openings only. Safe and fast, but costly and months to install, so rare in mines." },
+            { x: 95, y: 195, title: "Machine", body: "Roadheader: boom-mounted head of point-attack picks, cutting part of the face at a time. Continuous miner: a similar machine, the common cutter in coal. TBM: full face, circular." },
+            { x: 365, y: 165, title: "Instantaneous cutting rate", body: "The instantaneous cutting rate leaves out lost hours; real advance depends on the hours actually spent cutting. The sim uses ICR = k·P/SE (Bonus model)." },
           ],
           drawers: [
-            { q: "Why is drag-pick cutting limited in hard rock?", a: "Drag picks fail rock in shear/tension at the tip but must overcome compressive strength to indent. Forces, vibration and pick temperature soar above ~100 MPa, wear becomes prohibitive." },
-            { q: "Raise boring vs blind shaft boring?", a: "Raise boring drills a pilot hole down from the upper level, then reams upward pulling a large head — cuttings fall to the lower level. Blind boring works from above only with no access below, removing cuttings by reverse circulation: slower and costlier." },
+            { q: "Why is drag-pick cutting limited in hard rock?", a: "Cutting forces rise roughly in proportion to compressive strength, and the quartz in sedimentary rock makes it far more abrasive than coal, so pick wear climbs. Roadheaders suit soft to medium-hard rock; heavy machines are used in hard rock." },
+            { q: "Raise boring vs blind shaft boring?", a: "Raise boring drills a pilot hole down to the lower level, then a reamer fitted there is pulled upward; cuttings fall to the lower level. It is fast but needs long preparation. Blind drilling bores downward from the surface, with the cuttings removed up the shaft." },
           ],
           codex: {
             id: "u2-mech-excavation",
             title: "Mechanical excavation",
-            bullets: ["Specific energy SE = energy per m³ cut", "ICR = k·P / SE (k = energy transfer ratio)", "CM: soft coal/rock; roadheader: up to ~100 MPa; TBM: hard rock", "Pick wear driven by abrasivity (quartz)", "Raise boring: pilot down, ream up; blind boring: no lower access"],
+            bullets: ["Specific energy SE = energy per m³ cut; lower is more efficient", "Sim model: ICR = k·P / SE (Bonus)", "Roadheader: soft to medium-hard rock; TBM: long circular tunnels", "Pick wear driven by abrasivity (quartz); worn picks ignite gas", "Raise boring: pilot down, ream up; blind drilling: down from surface"],
             formulas: [{ expr: "ICR = k·P / SE", meaning: "Instantaneous cutting rate (m³/h)", vars: "k transfer ratio · P cutting power kW · SE kWh/m³" }],
             tags: ["roadheader", "continuous miner", "TBM"],
           },
@@ -547,7 +554,7 @@ export const U2: Unit = {
           brief: "A 300 kW roadheader is economic down to 15 m³/h. How strong can the rock get?",
           sim: "u2-cutting",
           goal: { text: "Roadheader, 300 kW, rock as strong as possible while ICR ≥ 15 m³/h", test: (p, o) => p.m === 0 && p.P === 300 && o.icr >= 14.99 && p.ucs >= 100 },
-          insight: "At ~100 MPa the 300 kW machine hits 15 m³/h — and the edge of its practical envelope. Beyond, drill-and-blast or a TBM takes over.",
+          insight: "In this model the 300 kW machine reaches 15 m³/h at about 100 MPa, the edge of its envelope. Beyond that, drill and blast, which suits any rock, takes over.",
           concept: "Roadheader envelope",
         },
         {
@@ -561,7 +568,7 @@ export const U2: Unit = {
           options: ["The same", "Half", "A quarter", "Double"],
           answer: 1,
           optionWhy: ["Cutting energy per m³ rises with strength, so the same machine cannot keep its rate.", "", "A quarter would need energy to rise with UCS²; in this model it rises in proportion.", "Stronger rock is never cut faster with the same power."],
-          explain: "SE ∝ UCS in this model, so ICR ∝ 1/UCS: 37.5 → 18.8 m³/h, with much higher pick consumption.",
+          explain: "SE ∝ UCS in this model, so ICR ∝ 1/UCS: 37.5 → 18.8 m³/h. Stronger rock also wears the picks faster.",
           concept: "ICR inverse to strength",
         },
         {
@@ -608,22 +615,22 @@ export const U2: Unit = {
               label: "Diagnosis",
               prompt: "Ignition source and mechanism?",
               options: [
-                { text: "Blunt picks on quartz-rich sandstone produce hot streaks/sparks (frictional ignition) in a methane layer at the drum", correct: true, why: "Worn picks raise contact temperature; quartz sandstone is the worst case." },
-                { text: "Static electricity from the cable", why: "Not the mechanism for pick sparking." },
-                { text: "Spontaneous heating of coal fines", why: "Too slow; this is instantaneous frictional heating." },
+                { text: "Worn picks rubbing quartz-bearing sandstone make hot spots that ignite methane", correct: true, why: "Frictional ignition comes from worn bits with wear flats making hot spots on sandstone." },
+                { text: "Static electricity from the cable", why: "The ignitions studied come from bits on sandstone, not from cables." },
+                { text: "Spontaneous heating of coal fines", why: "Spontaneous heating is slow; this happened at the picks as they cut." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Before re-energising?",
               options: [
-                { text: "Keep power off until general-body methane is safely below limits and ventilation is restored; replace worn picks, restore spray pressure, and inform the Ventilation Officer/Manager", correct: true, why: "Equipment must stay de-energised while district gas exceeds 1.25 % (CMR 2017 Reg. 169); the ignition source must be removed." },
-                { text: "Bypass the methanometer and finish the cut", why: "Bypassing a gas monitor is a grave violation." },
+                { text: "Keep power off and report, replace the worn picks and restore spray pressure before cutting again", correct: true, why: "Above 1.25 % gas the district's supply is cut off and reported (CMR 2017 Reg. 169(1)(e)); worn picks and weak sprays are the ignition source to remove." },
+                { text: "Bypass the methanometer and finish the cut", why: "That leaves both the gas and the ignition source in place." },
                 { text: "Reduce cutting speed and continue", why: "The gas is above limits and the ignition source persists." },
               ],
             },
           ],
-          debrief: "Sharp picks, good water sprays (including behind-pick sprays) and adequate face ventilation are the three layers against frictional ignition.",
+          debrief: "Sharp picks on a replacement schedule and water sprays behind the picks are the main defences against frictional ignition.",
           concept: "Frictional ignition control",
         },
       ],
@@ -698,7 +705,7 @@ export const U2: Unit = {
           { text: "A Galloway stage allows concurrent lining.", truth: true, why: "Multi-deck platform." },
           { text: "Raise boring reams downward from the upper level.", truth: false, why: "Pilot down, ream up." },
           { text: "Hole count rises with the square root of rock hardness.", truth: true, why: "N = 2.7√(fS)." },
-          { text: "Roadheaders are the first choice for 200 MPa granite.", truth: false, why: "Hard-rock TBM or drill-and-blast." },
+          { text: "Roadheaders are the first choice for 200 MPa granite.", truth: false, why: "Roadheaders suit soft to medium-hard rock; drill and blast suits any rock." },
         ],
         concept: "Unit 2 review",
       },

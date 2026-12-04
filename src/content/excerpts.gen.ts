@@ -1222,6 +1222,190 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u2-l5": {
+    "usbm-ri9123": [
+      {
+        "excerpt": "The specific energy of an excavation process is defined as the energy required",
+        "location": "p. on cut area vs SE"
+      },
+      {
+        "excerpt": "deeper cuts produce more large chips and fewer small chips",
+        "location": "depth-of-cut results"
+      },
+      {
+        "excerpt": "large chips, less total fracture surface",
+        "location": "depth-of-cut results"
+      }
+    ],
+    "usbm-ri9193": [
+      {
+        "excerpt": "cutting and normal forces for rock have been found to increase approximately linearly",
+        "location": "background"
+      },
+      {
+        "excerpt": "compressive strength and Shore hardness are good indicators",
+        "location": "background"
+      },
+      {
+        "excerpt": "found to be 15 to 20 times more abrasive",
+        "location": "background"
+      },
+      {
+        "excerpt": "higher quartz content of the sedimentary rocks",
+        "location": "background"
+      },
+      {
+        "excerpt": "tool wear may be expected to increase with abrasiveness and quartz content",
+        "location": "background"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "Roadheader is most widely used under round partial face mechanical excavator",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "the cutter heads are equipped with a point attack tool",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "this gathering arm is basically shifting the material into the chain conve",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "it is applicable for soft to medium hard rock",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "hard material the performance decreases",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "Now, roadheader performance depends on the rock parameter",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "weight is basically giving the normal force",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "heavy duty roadheader are used which are off 80 tons",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "if you are not using the water, the pick will be hot",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "similar machine of the roadheader very commonly used for the excavation of the coal",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "Instantaneous cutting rate as the lost hours are not considered",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "TBM is applicable only for the circular shape of opening",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "A cost of a TBM is ranging from 100 to 500 crores",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "almost 5 to 6 months time are required for installing the machine",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "if the length of the opening is in kilometers",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "that is why this is very, very safe and useful machine",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "TBM is not a very common excavation system",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "roadheader does not need a long time of installation",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "this reamer raise head basically moving towards upward direction",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "the rock pieces which are cut that is automatically gravitated down",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "but it has a very long time for a preparatory work",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "it can be adapted to any type of rock",
+        "location": "Lecture 19, advantages"
+      }
+    ],
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "The drilling machine then pulls the drill bit to the surface",
+        "location": "shaft boring section"
+      },
+      {
+        "excerpt": "Cuttings and broken rock fall to the bottom and are removed",
+        "location": "shaft boring section"
+      },
+      {
+        "excerpt": "holes downward from the surface with the cuttings being",
+        "location": "shaft boring section"
+      }
+    ],
+    "usbm-ic9251": [
+      {
+        "excerpt": "Frictional ignition with a mining bit always involves a worn bit",
+        "location": "summary"
+      },
+      {
+        "excerpt": "almost always involve a metal bit cutting into sandstone",
+        "location": "introduction"
+      },
+      {
+        "excerpt": "The worn bit forms hot spots on the surface of the sandstone",
+        "location": "mechanism"
+      },
+      {
+        "excerpt": "A small wear flat forms a small hot spot",
+        "location": "mechanism"
+      },
+      {
+        "excerpt": "was never obtained with a new, sharp bit",
+        "location": "test results"
+      },
+      {
+        "excerpt": "must contain at least 20 pct quartz",
+        "location": "test results"
+      },
+      {
+        "excerpt": "much easier to obtain with steel than with a tungsten-carbide",
+        "location": "test results"
+      },
+      {
+        "excerpt": "less likely to occur with a lower bit velocity",
+        "location": "test results"
+      },
+      {
+        "excerpt": "by using a water spray nozzle in back of each bit",
+        "location": "controls"
+      },
+      {
+        "excerpt": "A bit replacement schedule must be used",
+        "location": "controls"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
