@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { U2L1_FLOW } from "../flows/u2-l1";
 import { U2L2_FLOW } from "../flows/u2-l2";
+import { U2L3_FLOW } from "../flows/u2-l3";
 
 const deg = Math.PI / 180;
 
@@ -278,27 +279,33 @@ export const U2: Unit = {
           kind: "theory",
           title: "Turn the aquifer into a temporary wall",
           lines: [
-            "Dig into running sand and the hole fills as fast as you empty it, so sinkers freeze the ground solid first.",
-            "Running sand and fissured aquifers cannot be sunk conventionally — water and fines flow into the excavation.",
-            "Freezing circulates cold brine (or liquid nitrogen) through a ring of boreholes, creating a frozen cylinder that is both watertight and load-bearing; cementation instead injects grout ahead to seal fissures.",
+            "Dig into running sand and the hole fills as fast as you empty it, so sinkers freeze or grout the ground first.",
+            "Very loose ground, strata so watery that inrush could drown the shaft, or both, need special methods: piling, caissons, freezing or cementation.",
+            "Freezing circulates cold brine through a ring of boreholes, making an ice wall that is impervious and serves as the first lining; cementation instead injects grout under pressure to seal and strengthen the rock.",
           ],
           sim: "u2-freeze",
-          hotspots: [
-            { x: 120, y: 100, title: "Shaft excavation", body: "Excavated inside the frozen ring, then lined with a watertight (often double) lining before thawing." },
-            { x: 120, y: 60, title: "Frozen wall", body: "Behaves like a thick-walled cylinder under external pressure. Its strength rises as temperature falls." },
-            { x: 188, y: 125, title: "Freeze holes", body: "Typically about 1–1.5 m apart on a circle outside the shaft. Brine (CaCl₂ at about −20 to −35 °C) circulates in concentric pipes." },
-            { x: 202, y: 200, title: "Ground + water pressure", body: "Lateral pressure grows with depth (~0.013 MPa/m in saturated sand). Deep aquifers need thick walls or colder ground." },
+          flow: U2L3_FLOW,
+          flowSummary: [
+            "Loose or very watery ground needs a special method: piling, caissons, freezing or cementation.",
+            "Freezing rings the shaft with brine pipes until the ice zones merge into an impervious wall, anchored in an impervious layer below.",
+            "Cementation injects grout under pressure to fill joints and pores; it is now the common method, and freezing is rare.",
           ],
-          chain: ["Brine circulates in freeze pipes", "Pore water freezes into ice cylinders around each pipe", "Cylinders merge into a closed wall", "Wall resists p as a thick cylinder", "Sink and line inside; then thaw"],
+          hotspots: [
+            { x: 120, y: 100, title: "Shaft excavation", body: "Sunk inside the frozen ring and given its permanent lining there; frozen ground does not seriously affect the concrete. Then the ground is thawed." },
+            { x: 120, y: 60, title: "Frozen wall", body: "An impervious ice barrier that serves as the first lining while the shaft is sunk inside it. It must be anchored into an impervious layer below the saturated ground." },
+            { x: 188, y: 125, title: "Freeze holes", body: "Drilled on a circle around the shaft, with no gaps between pipes at depth. Calcium chloride brine goes down the inner pipe and returns up the outer." },
+            { x: 202, y: 200, title: "Ground + water pressure", body: "Saturated ground pushes water and sand inward. The sim treats the frozen wall as a thick cylinder under a pressure that grows with depth: a teaching model, not a design method." },
+          ],
+          chain: ["Brine circulates in freeze pipes", "Ground water freezes into a zone around each pipe", "Zones merge into a closed wall", "Trapped water at the centre is forced up", "Sink and line inside; then thaw"],
           drawers: [
-            { q: "Why Lamé?", a: "A thick-walled cylinder under external pressure p has a maximum hoop stress at the inner face of 2p·R²/(R² − r²). Setting that equal to strength σ and solving for R − r gives e = r[√(σ/(σ − 2p)) − 1]. If σ ≤ 2p, no thickness is enough." },
-            { q: "Cementation vs freezing?", a: "Cementation (pressure grouting through holes drilled ahead from the shaft bottom) suits fissured rock where grout can travel. Freezing suits uncemented running sands and high water pressures. Drop-shafts and caissons suit shallow soft waterlogged ground." },
-            { q: "Liquid nitrogen?", a: "At −196 °C it freezes ground in days rather than weeks — used for emergencies and short lengths; costly for big jobs." },
+            { q: "Why Lamé? (Bonus model)", a: "The sim and the bonus stages treat the frozen wall as a thick-walled cylinder under external pressure, using Lamé's formula. It is a teaching model of why deeper water needs a thicker or stronger wall; this lesson's sources give no design formula." },
+            { q: "Cementation vs freezing?", a: "Cementation injects grout under pressure into fissures and pores, before sinking and again after lining; it is now the common method. Freezing suits saturated, flowing ground with slow groundwater and an impervious layer below; the course calls it very rare and not practised in India." },
+            { q: "Piling and caissons?", a: "Piling drives interlocking steel piles in a ring and digs out inside them, stage by stage, down to strong rock. In an open caisson the lining sinks under its own weight as ground is dug from beneath; in alternately hard and soft ground it is forced down by hydraulic jacks." },
           ],
           codex: {
             id: "u2-special-sinking",
             title: "Special sinking methods",
-            bullets: ["Freezing: brine (CaCl₂, −20 to −35 °C) or LN₂ (−196 °C)", "Cementation: grout injected ahead at > hydrostatic pressure", "Drop shaft / caisson: shallow, soft, waterlogged ground", "Frozen wall = thick cylinder; needs σ > 2p (Lamé)", "Domke formula widely used for frozen soil"],
+            bullets: ["Freezing: calcium chloride brine in concentric pipes; ice wall anchored in an impervious layer", "Cementation: cement or chemical grout injected under pressure", "Caisson: lining sinks by its own weight (or jacks) in loose ground", "Piling: interlocking steel piles, dig out inside", "Bonus model: frozen wall as a thick cylinder (Lamé)"],
             formulas: [
               { expr: "e = r[√(σ/(σ − 2p)) − 1]", meaning: "Lamé frozen-wall thickness" },
               { expr: "e = r[0.29(p/σ) + 2.3(p/σ)²]", meaning: "Domke frozen-wall thickness" },
@@ -313,7 +320,7 @@ export const U2: Unit = {
           sim: "u2-freeze",
           start: { h: 200, r: 3.5, sig: 4 },
           goal: { text: "h ≥ 200 m and a feasible design wall ≤ 3.0 m", test: (p, o) => p.h >= 200 && Number.isFinite(o.e) && o.e <= 3 },
-          insight: "At 200 m, p ≈ 2.6 MPa: strength below 5.2 MPa makes Lamé infeasible. Colder brine (higher σ) or a second ring is mandatory as aquifers get deeper.",
+          insight: "In this model, p ≈ 2.6 MPa at 200 m, so a frozen strength below 5.2 MPa makes the Lamé wall infeasible however thick it is. Deeper water needs stronger frozen ground.",
           concept: "Freeze-wall design",
         },
         {
@@ -326,7 +333,7 @@ export const U2: Unit = {
           question: "Required wall thickness…",
           options: ["Rises by 50 %", "Rises much more than 50 % — Lamé is non-linear and close to failure", "Falls", "Unchanged"],
           answer: 1,
-          optionWhy: ["Lamé's wall is not proportional to pressure; near the limit it grows explosively.", "", "Higher water pressure always demands a thicker frozen wall.", "The wall must resist the new pressure; nothing about the old design covers it."],
+          optionWhy: ["Lamé's wall is not proportional to pressure; near the limit it grows explosively.", "", "In the model, higher pressure always needs a thicker frozen wall.", "The wall must resist the new pressure; nothing about the old design covers it."],
           explain: "p rises 1.3 → 1.95 MPa. 2p approaches σ, so √(σ/(σ − 2p)) explodes: the Lamé wall goes from ~2.4 m to ~18.6 m — practically a redesign.",
           concept: "Non-linear freeze-wall thickness",
         },
@@ -360,11 +367,11 @@ export const U2: Unit = {
           title: "Special sinking rapid-fire",
           seconds: 45,
           cards: [
-            { text: "Cementation injects grout ahead of the shaft at more than hydrostatic pressure.", truth: true, why: "Grout must displace water from fissures." },
-            { text: "Freezing is ineffective in running sand.", truth: false, why: "Running sand is a prime freezing application." },
-            { text: "Brine for ground freezing is usually calcium chloride solution.", truth: true, why: "CaCl₂ brine stays liquid well below −20 °C." },
-            { text: "If σ ≤ 2p, a thicker frozen wall solves the problem (Lamé).", truth: false, why: "Lamé gives no solution; increase σ (colder) or add rings." },
-            { text: "Drop shafts / caissons suit shallow, soft, waterlogged ground.", truth: true, why: "The lining sinks under its own weight as ground is removed inside." },
+            { text: "Cementation injects grout under pressure through holes drilled around the shaft.", truth: true, why: "Grout fills pores and joints, strengthening the rock and cutting the water flow." },
+            { text: "Freezing cannot be used in saturated, flowing sand.", truth: false, why: "Saturated, flowing ground is exactly where freezing is used, if water flow is slow." },
+            { text: "Brine for ground freezing is usually calcium chloride solution.", truth: true, why: "Calcium chloride brine is the usual refrigerant, pumped through concentric pipes." },
+            { text: "In the Lamé model, if σ ≤ 2p a thicker frozen wall solves the problem.", truth: false, why: "In that model no thickness is enough; the frozen strength must rise." },
+            { text: "In an open caisson the lining sinks under its own weight as ground is dug from beneath it.", truth: true, why: "That is the sinking-drum (open caisson) process; jacks force it down where friction is high." },
           ],
           concept: "Special sinking",
         },

@@ -988,6 +988,132 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u2-l3": {
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "very loose or unstable ground such a sand, mud",
+        "location": "Lecture 17, special methods"
+      },
+      {
+        "excerpt": "Very extremely watery strata where inrush of water is very high",
+        "location": "Lecture 17, special methods"
+      },
+      {
+        "excerpt": "One is piling system, caisson system, freezing method, cementation process",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "In fact, nowhere in India it is practised",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "the interlocking steel piles are used",
+        "location": "Lecture 17, piling"
+      },
+      {
+        "excerpt": "basically gravitated down by its own weight",
+        "location": "Lecture 17, caisson"
+      },
+      {
+        "excerpt": "So, in those cases skin friction has to be avoided",
+        "location": "Lecture 17, forced drop"
+      },
+      {
+        "excerpt": "This is generally not very commonly used in mining cases",
+        "location": "Lecture 17, pneumatic caisson"
+      },
+      {
+        "excerpt": "Freezing method is used where there is huge inrush of water",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "the freezed rock is basically act as the lining",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "some thawing of the freezing rock is carried out",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "Cementation process is method is now basically replaced all these three methods",
+        "location": "Lecture 17, cementation"
+      },
+      {
+        "excerpt": "fills the pores and points inside the rock",
+        "location": "Lecture 17, cementation"
+      },
+      {
+        "excerpt": "in this consolidation grouting, basically this strengthen the periphery rock",
+        "location": "Lecture 17, cementation"
+      }
+    ],
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "freezing may be employed to form an impervious ice barrier",
+        "location": "II-3, site preparation"
+      },
+      {
+        "excerpt": "The ice barrier must be firmly anchored into an impervious",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "the rate of ground water flow must be relatively low",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "a circle concentric with the proposed shaft centerline",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "The refrigerant is usually a brine such as a calcium chloride solution",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "The fluid is pumped down through the inner pipe",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "grows until the zones from adjacent pipes merge",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "the remaining unfrozen water at the shaft center is forced upward",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Extreme care must be taken to prevent damage to the ice wall",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Placement of concrete lining is usually not seriously affected",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "thawed naturally or artificially by circulating warm fluids",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Grouting is the injection of a cementing agent",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "Chemical grouts are also available",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "often at a variety of angles",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "will destroy the grouting effect",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "Grouting had been only partially successful",
+        "location": "II-2 to II-3"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
