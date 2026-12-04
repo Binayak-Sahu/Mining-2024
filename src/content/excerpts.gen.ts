@@ -148,6 +148,86 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "mg-csr-economic": {
+    "openstax-pom-ch5": [
+      {
+        "excerpt": "a belief that corporations have a social responsibility beyond pure profit",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "obligations to society",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "profit, the people, and the planet",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "social, environmental (ecological), and financial benefits",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "add triple bottom line metrics to their business plans",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "CSR is not a cure-all",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "contributes to both internal and external stakeholder awareness",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "will not only attract better employees",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "influence the morale, motivation, and loyalty of existing staff",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "communicate internally to ensure that CSR activities are integrated",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "importance of communicating CSR initiatives and policy to their employees",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "recycling, carpooling, staff development, and social activities",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "External initiatives included volunteering, fund-raising, and charitable donations",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "corporate virtue in the form of social responsibility",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "CSR and stakeholder management are complementary approaches",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "Stakeholder theory argues that corporations should treat all their constituencies fairly",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "A stakeholder is any group or individual who can affect or is affected by",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "employees, suppliers, customers, shareholders, the government, media",
+        "location": "5-6"
+      },
+      {
+        "excerpt": "a positive relationship between ethical and socially responsible behavior",
+        "location": "5-6"
+      }
+    ]
+  },
   "mg-dust-control": {
     "niosh-ic9465": [
       {
@@ -336,6 +416,214 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "mg-leadership-groups": {
+    "openstax-pom-ch13": [
+      {
+        "excerpt": "social (interpersonal) influence relationship between two or more persons",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "the need for the group to make progress toward attaining the goal",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "Managers are generally appointed to their role.",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "a relationship that revolves around the followers",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "leaders often emerge out of events that unfold among members of a group",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "Managers commonly derive their power from the larger organization.",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "their personality and attractiveness, and the working relationship",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "The followers of a leader comply because they want to.",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "effective management often requires leadership",
+        "location": "13-1-the-nature-of-leadership"
+      },
+      {
+        "excerpt": "Honesty and integrity",
+        "location": "13-4-the-trait-approach-to-leadership"
+      },
+      {
+        "excerpt": "requires more than simply possessing the correct set of motives and traits",
+        "location": "13-4-the-trait-approach-to-leadership"
+      },
+      {
+        "excerpt": "not provide a strong base of support for the notion that leaders are born",
+        "location": "13-4-the-trait-approach-to-leadership"
+      },
+      {
+        "excerpt": "a person is not born with self-confidence",
+        "location": "13-4-the-trait-approach-to-leadership"
+      },
+      {
+        "excerpt": "two major sets of leader behaviors: consideration and initiating structure",
+        "location": "13-5-behavioral-approaches-to-leadership"
+      },
+      {
+        "excerpt": "communicating openly with group members",
+        "location": "13-5-behavioral-approaches-to-leadership"
+      },
+      {
+        "excerpt": "scheduling work, deciding what is to be done",
+        "location": "13-5-behavioral-approaches-to-leadership"
+      },
+      {
+        "excerpt": "leaders can simultaneously display any combination of both behaviors",
+        "location": "13-5-behavioral-approaches-to-leadership"
+      },
+      {
+        "excerpt": "there is no one best style of leader behavior for all situations",
+        "location": "13-5-behavioral-approaches-to-leadership"
+      },
+      {
+        "excerpt": "there is little time for people-oriented behavior during an emergency",
+        "location": "13-5-behavioral-approaches-to-leadership"
+      },
+      {
+        "excerpt": "direct ability to influence group members",
+        "location": "13-6-situational-contingency-approaches-to-leadership"
+      },
+      {
+        "excerpt": "provides organizational members with a path to a valued goal",
+        "location": "13-6-situational-contingency-approaches-to-leadership"
+      }
+    ],
+    "openstax-pom-ch15": [
+      {
+        "excerpt": "people organized to function cooperatively as a group",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "Common commitment and purpose",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "a focused leader, individual accountabilities and work products",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "shared leadership roles, and has both individual and mutual accountabilities",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "Select members for their skill and skill potential, not for their personality.",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "Set some clear rules of behavior.",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "Set and seize upon a few immediate performance-oriented tasks and goals.",
+        "location": "15-1-teamwork-in-the-workplace"
+      },
+      {
+        "excerpt": "Forming Storming Norming Performing",
+        "location": "15-2-team-development-over-time"
+      },
+      {
+        "excerpt": "the group looks to the leader for structure and direction",
+        "location": "15-2-team-development-over-time"
+      },
+      {
+        "excerpt": "members clash for control of the group and people begin to choose sides",
+        "location": "15-2-team-development-over-time"
+      },
+      {
+        "excerpt": "willingness to share responsibility and control",
+        "location": "15-2-team-development-over-time"
+      },
+      {
+        "excerpt": "The team is completely self-directed and requires little management direction.",
+        "location": "15-2-team-development-over-time"
+      },
+      {
+        "excerpt": "cause the team to regress to an earlier stage of development",
+        "location": "15-2-team-development-over-time"
+      },
+      {
+        "excerpt": "When a team member is added to the group",
+        "location": "15-2-team-development-over-time"
+      }
+    ],
+    "openstax-pom-ch10": [
+      {
+        "excerpt": "Technological change often induces structural change",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "Culture change is among the most difficult kinds of changes",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "the needs of an organization will evolve over time",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "small refinements in current organizational practices or routines",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "significant shifts in an organizational system",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "unplanned change is unintentional and is usually the result of informal organizing",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "difficult for leaders to anticipate all the consequences of a planned change effort",
+        "location": "10-2-organizational-change"
+      },
+      {
+        "excerpt": "existing norms, routines, and practices need to be disrupted",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "reinforce the new norms or practices",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "relies on a centralized, top-down process for creating planned change",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "establish a sense of urgency",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "resist change if they have had no hand in shaping the plans",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "more invested in change if they play some role in the process",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "the more complex the potential change, the greater the need to involve employees",
+        "location": "10-3-managing-change"
+      },
+      {
+        "excerpt": "most people are inclined to resist change",
+        "location": "10-3-managing-change"
+      }
+    ]
+  },
   "mg-light-heat-sanitation": {
     "osh-rules-2026": [
       {
@@ -405,6 +693,268 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "adequate signage of cleaning in progress",
         "location": "r. 47(4)"
+      }
+    ]
+  },
+  "mg-motivation": {
+    "openstax-pom-ch14": [
+      {
+        "excerpt": "force within or outside of the body that energizes, directs, and sustains human behavior",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "Motivation has two major components: direction and intensity.",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "Direction is what a person wants to achieve",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "Intensity is how hard people try to achieve their targets",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "If either is lacking, performance will suffer.",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "Clarifying direction results in accurate role perceptions",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "Their content motivation theories focus on the content of what motivates people",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "Process motivation theories address how people become motivated",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "none of these theories can predict what will motivate an individual",
+        "location": "14-1-motivation-direction-and-intensity"
+      },
+      {
+        "excerpt": "human needs are arranged hierarchically",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "Physiological and survival needs",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "focus on satisfying the lowest-level need that is not currently satisfied",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "we lose interest in the higher-level needs when lower-order needs are energized",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "go through the five levels in a fixed fashion",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "some evidence that people satisfy the lower-order needs before they attempt",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "existence, relatedness, and growth",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "shift our attention to a previously satisfied, more concrete",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "movement through the set of needs in both directions",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "Herzberg argued that there are two sets of needs",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "Hygiene needs, on the other hand, must be met to avoid dissatisfaction",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "job context factors (pay, working conditions, supervision, and security)",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "Motivators relate to job content",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "Good pay by itself will only make the employee neutral toward work",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "an employee can be satisfied and dissatisfied at the same time",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "recognition, responsibility, achievement, and growth",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "Job enrichment programs are among the many direct results of his research",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "the need for achievement, the need for affiliation, and the need for power",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "They like situations where the probability of success is moderate",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "They have very strong desires for feedback about how well they are doing",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "They feel personally responsible for completing whatever tasks they are assigned",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "desire to establish and maintain warm and friendly relationships",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "the need to control things, especially other people",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "high need for social power is the most important motivator for successful managers",
+        "location": "14-2-content-theories-of-motivation"
+      },
+      {
+        "excerpt": "people will perform better if they have difficult, specific, accepted performance goals",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "difficult goals result in better performance than easy goals",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "note this goal is vague",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "Allowing people to participate in the goal-setting process often results in higher goal commitment",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "Imposing goals on them from the outside usually results in less commitment",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "too much focus on quantified measures of performance",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "compared to the outcomes and inputs of other people",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "These other people are called referent others",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "others unfairly make more than we do",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "or they leave the situation in which the inequity is occurring",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "because most of us overestimate the pay of others",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "they measure performance levels as accurately as possible",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "they do tell employees the minimum and maximum pay levels for their jobs",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "ineffective behaviors when they perceive inequity",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "ensures perceptions of inequity",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "perform at high levels so that we can obtain valued outcomes",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "the perceived probability that effort will lead to performance",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "the perceived relationship between performance and outcomes",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "the degree to which we perceive an outcome as desirable, neutral, or undesirable",
+        "location": "14-3-process-theories-of-motivation"
+      },
+      {
+        "excerpt": "our motivation to exert effort will be low",
+        "location": "14-3-process-theories-of-motivation"
+      }
+    ],
+    "openstax-pom-ch11": [
+      {
+        "excerpt": "ensure that employee performance is reciprocated with some sort of reward",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "allows differentiation of compensation based on employee performance",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "six elements of total rewards",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "attract, motivate, retain and engage employees",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "the drives to acquire, bond, comprehend, and defend",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "the primary lever to address this drive is the reward system",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "the primary lever to address this drive is culture",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "value collaboration and teamwork",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "the primary lever to address this drive is job design",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "the primary levers that address this drive are performance management and resource-allocation processes",
+        "location": "11-4-influencing-employee-performance-and-motivation"
+      },
+      {
+        "excerpt": "increase process transparency and fairness",
+        "location": "11-4-influencing-employee-performance-and-motivation"
       }
     ]
   },
@@ -491,6 +1041,494 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the occupational dust exposure profile of persons employed",
         "location": "r. 114(1)"
+      }
+    ]
+  },
+  "mg-organisation": {
+    "openstax-pom-ch10": [
+      {
+        "excerpt": "system for accomplishing and connecting the activities",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "officially defined set of relationships, responsibilities, and connections",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "informal organization is how the organizational actually functions",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "formed through the common conversations and relationships",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "can either help or hinder an organization",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "system for delegating duties, establishing oversight, and reporting on performance",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "responsibilities and accountability that correspond to specific duties",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "specialization, command-and-control, span of control, centralization, and formalization",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "the way in which people report to one another",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "scope of the work that any one person in the organization",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "increasing span of control for a manager tends to flatten the hierarchy",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "A manager in a mechanistic structure usually has a narrow span of control",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "forcing her to rely more on subordinates to make decisions",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "only a few individuals are authorized to make decisions about the use of resources",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "distributes resources more broadly throughout an organizational system along with the authority",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "Either perspective may work, depending on the circumstances.",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "all of the jobs, responsibilities, and accountability structures are very clearly understood",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "designed to generate a high degree of standardization and control",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "standard operating procedures (SOPs) or written policies",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "self-organize and make decisions without much direction",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "an organization that seeks reliability needs to be more mechanistic",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "multiple reporting lines of authority",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "can create conflict if those managers are not aligned",
+        "location": "10-1-organizational-structures-and-design"
+      },
+      {
+        "excerpt": "focused on their own part of the organization",
+        "location": "10-1-organizational-structures-and-design"
+      }
+    ],
+    "openstax-pom-ch4": [
+      {
+        "excerpt": "top-down hierarchies of control that are rule-based",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "stable and simple to low-moderate uncertainty",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "rigid departmentalization",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "organizational structures are designed to fit with external environments",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "high degree of specialization and a simple and straightforward reporting system",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "isolation of departments from each other",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "decentralized decision-making means that headquarters does not have to micromanage",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "divisions can easily become isolated and insular from one another",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "employees report to a functional, departmental boss and simultaneously",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "confusion and conflicts employees experience in reporting to two bosses",
+        "location": "4-3-organizational-designs-and-structures"
+      },
+      {
+        "excerpt": "good interpersonal communication, conflict management, and political skills",
+        "location": "4-3-organizational-designs-and-structures"
+      }
+    ]
+  },
+  "mg-personnel": {
+    "openstax-pom-ch11": [
+      {
+        "excerpt": "Employee selection, hiring, and onboarding",
+        "location": "11-1"
+      },
+      {
+        "excerpt": "Talent development and succession planning",
+        "location": "11-1"
+      },
+      {
+        "excerpt": "Human capital is a key competitive advantage to companies",
+        "location": "11-1"
+      },
+      {
+        "excerpt": "education and training, documentation, and audit",
+        "location": "11-2"
+      },
+      {
+        "excerpt": "managers receive training on key rules and regulations",
+        "location": "11-2"
+      },
+      {
+        "excerpt": "human resources and line management should partner on the implementation",
+        "location": "11-3"
+      },
+      {
+        "excerpt": "it is the organizational managers that need to strongly support the process",
+        "location": "11-3"
+      },
+      {
+        "excerpt": "it is a mission-critical business process",
+        "location": "11-3"
+      },
+      {
+        "excerpt": "employees are more willing to accept an undesirable outcome when the process is fair",
+        "location": "11-3"
+      },
+      {
+        "excerpt": "poor performance is dealt with in real time",
+        "location": "11-3"
+      },
+      {
+        "excerpt": "real-time communication and documentation of issues",
+        "location": "11-3"
+      },
+      {
+        "excerpt": "more focused on employee development and potential for the future",
+        "location": "11-6"
+      },
+      {
+        "excerpt": "all process and programs that an organization utilizes",
+        "location": "11-6"
+      },
+      {
+        "excerpt": "Succession planning is the process for reviewing key roles",
+        "location": "11-6"
+      },
+      {
+        "excerpt": "ability to demonstrate the behaviors necessary to be successful at the next highest level",
+        "location": "11-6"
+      },
+      {
+        "excerpt": "Potential does not equate to the value of an individual within the organization",
+        "location": "11-6"
+      },
+      {
+        "excerpt": "Performance is overall a more objective rating than potential",
+        "location": "11-6"
+      }
+    ],
+    "osh-rules-2026": [
+      {
+        "excerpt": "employer of every mine shall ensure that a training scheme",
+        "location": "r. 157(1)"
+      },
+      {
+        "excerpt": "initial training for the persons to be employed in the mines",
+        "location": "r. 157(3)(i)"
+      },
+      {
+        "excerpt": "refresher training for the persons already employed",
+        "location": "r. 157(3)(ii)"
+      },
+      {
+        "excerpt": "training in case of introduction of new technology, equipment or change in work procedure",
+        "location": "r. 157(3)(iii)"
+      },
+      {
+        "excerpt": "assessing the training needs of persons working in mines",
+        "location": "r. 157(3)(v)"
+      },
+      {
+        "excerpt": "appointing persons who are competent to give training",
+        "location": "r. 157(3)(vi)"
+      },
+      {
+        "excerpt": "keeping and auditing records of assessment undertaken and training imparted",
+        "location": "r. 157(3)(vii)"
+      },
+      {
+        "excerpt": "before such person is employed, be imparted",
+        "location": "r. 158"
+      },
+      {
+        "excerpt": "shall undergo the refresher training",
+        "location": "r. 159"
+      },
+      {
+        "excerpt": "during normal working hours on full day release system",
+        "location": "r. 160"
+      },
+      {
+        "excerpt": "prepare and submit the training module",
+        "location": "r. 161(1)"
+      },
+      {
+        "excerpt": "after being involved in a serious accident or in a dangerous occurrence",
+        "location": "r. 162"
+      },
+      {
+        "excerpt": "shall undergo training before employment as per the training scheme",
+        "location": "r. 162"
+      },
+      {
+        "excerpt": "provide and maintain a training centre",
+        "location": "r. 163(1)"
+      },
+      {
+        "excerpt": "placed under the charge of a training officer",
+        "location": "r. 165(1)"
+      },
+      {
+        "excerpt": "to recognise current competency and prior learning",
+        "location": "r. 166(1)(ii)"
+      },
+      {
+        "excerpt": "to maintain records of the training given to every person",
+        "location": "r. 166(1)(iv)"
+      },
+      {
+        "excerpt": "sufficient number of instructors having qualification and experience",
+        "location": "r. 167"
+      }
+    ]
+  },
+  "mg-planning-decisions": {
+    "openstax-pom-ch2": [
+      {
+        "excerpt": "the action or process of thinking through possible options and selecting one",
+        "location": "2-1-overview-of-managerial-decision-making"
+      },
+      {
+        "excerpt": "repeated over time and for which an existing set of rules can be developed",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "deciding how many raw materials to order should be a programmed decision",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "they generally yield a good solution",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "novel, unstructured decisions that are generally based on criteria that are not well-defined",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "information is more likely to be ambiguous or incomplete",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "Recognize that a decision needs to be made.",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "Evaluate its effectiveness.",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "individuals often skip steps or spend too little time on some steps",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "sometimes people will refuse to acknowledge a problem",
+        "location": "2-3-programmed-and-nonprogrammed-decisions"
+      },
+      {
+        "excerpt": "nor can we understand all the implications of every possible alternative",
+        "location": "2-4-barriers-to-effective-decision-making"
+      },
+      {
+        "excerpt": "tendency of decision makers to remain committed to poor decision",
+        "location": "2-4-barriers-to-effective-decision-making"
+      },
+      {
+        "excerpt": "they are willing to reevaluate decisions and change direction when appropriate",
+        "location": "2-4-barriers-to-effective-decision-making"
+      },
+      {
+        "excerpt": "we tend to pay more attention to information that confirms our existing beliefs",
+        "location": "2-4-barriers-to-effective-decision-making"
+      }
+    ],
+    "openstax-pom-ch17": [
+      {
+        "excerpt": "establish goals and specify how these goals are to be attained",
+        "location": "17-1-is-planning-important"
+      },
+      {
+        "excerpt": "outcome or goal statements and action statements",
+        "location": "17-1-is-planning-important"
+      },
+      {
+        "excerpt": "Plans should be continually monitored.",
+        "location": "17-1-is-planning-important"
+      },
+      {
+        "excerpt": "to facilitate control by establishing a standard for later activity",
+        "location": "17-1-is-planning-important"
+      },
+      {
+        "excerpt": "designed to cover issues that managers face repeatedly",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "guides to action that do not permit discretion in interpretation",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "guide decision-making, permitting the exercise of some discretion",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "developed for unique situations or problems and are usually replaced after one use",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "programs, projects, and budgets",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "alternative courses of action to be implemented if events disrupt",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "allows management to act immediately if an unplanned occurrence",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "Most contingency plans are never implemented, but when needed, they are of crucial importance.",
+        "location": "17-3-types-of-plans"
+      },
+      {
+        "excerpt": "general aims as expressed in public statements",
+        "location": "17-4-goals-or-outcome-statements"
+      },
+      {
+        "excerpt": "usually ambiguous and oriented toward achieving acceptance",
+        "location": "17-4-goals-or-outcome-statements"
+      },
+      {
+        "excerpt": "These are the concrete goals that organization members are to pursue",
+        "location": "17-4-goals-or-outcome-statements"
+      },
+      {
+        "excerpt": "provide a standard by which to judge and control organizational activity",
+        "location": "17-4-goals-or-outcome-statements"
+      },
+      {
+        "excerpt": "defined through collaboration between managers and their employees",
+        "location": "17-7-management-by-objectives-a-planning-and-control-technique"
+      },
+      {
+        "excerpt": "managers ask workers to join them in deciding what their goals should be",
+        "location": "17-7-management-by-objectives-a-planning-and-control-technique"
+      },
+      {
+        "excerpt": "monitor their own performance, and recommend corrections",
+        "location": "17-7-management-by-objectives-a-planning-and-control-technique"
+      },
+      {
+        "excerpt": "joint participation in goal setting, planning, and controlling",
+        "location": "17-7-management-by-objectives-a-planning-and-control-technique"
+      },
+      {
+        "excerpt": "MBO requires top management commitment",
+        "location": "17-7-management-by-objectives-a-planning-and-control-technique"
+      }
+    ],
+    "openstax-pom-ch16": [
+      {
+        "excerpt": "translate their ideas into a systematic set of symbols",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "Decoding is the process by which the recipient of the message interprets it",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "frame of reference at the time of receiving the message",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "Feedback can be viewed as the last step in completing a communication episode",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "a response asking for more information",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "informational, corrective, and reinforcing",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "the receiver responds by challenging the original message",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "Factors that distort message clarity are noise",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "Noise can occur at any point along the model",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "a manager might be under pressure and issue a directive",
+        "location": "16-1-the-process-of-managerial-communication"
+      },
+      {
+        "excerpt": "some managers prefer written communication for important messages",
+        "location": "16-2-types-of-communications-in-organizations"
+      },
+      {
+        "excerpt": "When messages must travel through multiple levels of an organization, the possibility of distortion",
+        "location": "16-2-types-of-communications-in-organizations"
       }
     ]
   },
@@ -651,6 +1689,340 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "responsible for effective implementation of",
         "location": "reg. 104(8)"
+      }
+    ]
+  },
+  "mg-wages-welfare": {
+    "osh-rules-2026": [
+      {
+        "excerpt": "suitable and sufficient washing facilities at easily accessible places",
+        "location": "r. 49(i)"
+      },
+      {
+        "excerpt": "suitable, separate and sufficient bathing places and locker facility",
+        "location": "r. 50(i)"
+      },
+      {
+        "excerpt": "separate changing room is provided with suitable facilities",
+        "location": "r. 51(iii)"
+      },
+      {
+        "excerpt": "reasonable arrangements for sitting without detriment to their work",
+        "location": "r. 52"
+      },
+      {
+        "excerpt": "nutritious, wholesome and healthy food for the employees",
+        "location": "r. 53(i)"
+      },
+      {
+        "excerpt": "the canteen is situated at appropriate distance from any latrine",
+        "location": "r. 53(iii)"
+      },
+      {
+        "excerpt": "dining hall is separated from any place where a hazardous substance",
+        "location": "r. 53(vi)"
+      },
+      {
+        "excerpt": "reserved for women employees and person with disabilities employees",
+        "location": "r. 53(viii)"
+      },
+      {
+        "excerpt": "Each food handler is trained and instructed in food handling practices",
+        "location": "r. 53(xi)(a)"
+      },
+      {
+        "excerpt": "suffering from a communicable disease is allowed to work as a food handler",
+        "location": "r. 53(xi)(b)"
+      },
+      {
+        "excerpt": "no profit no loss basis",
+        "location": "r. 53(xiii)"
+      },
+      {
+        "excerpt": "displayed in the canteen",
+        "location": "r. 53(xiv)"
+      },
+      {
+        "excerpt": "the quality and the quantity of food stuffs to be served in the canteen",
+        "location": "r. 53(xv)(a)(i)"
+      },
+      {
+        "excerpt": "equal number of representatives of worker and employer",
+        "location": "r. 53(xv)(b)"
+      },
+      {
+        "excerpt": "sufficient and a suitable lunchroom, with provision for drinking water and washing facilities",
+        "location": "r. 56(i)"
+      },
+      {
+        "excerpt": "these facilities are provided separately and maintained for male, female, and transgender",
+        "location": "r. 56(ii)"
+      },
+      {
+        "excerpt": "be regarded as compliance of this rule",
+        "location": "r. 56 proviso"
+      },
+      {
+        "excerpt": "sufficiently lighted and ventilated and maintained in a clean and hygienic condition",
+        "location": "r. 56(iii)(a)"
+      },
+      {
+        "excerpt": "to bring to the notice of the management the grievances of workers",
+        "location": "r. 57(v)(b)"
+      },
+      {
+        "excerpt": "welfare facilities, such as housing facilities, foodstuffs, social and",
+        "location": "r. 57(v)(e)"
+      },
+      {
+        "excerpt": "appropriate status corresponding to that of the other executives",
+        "location": "r. 57(iv)(a)"
+      },
+      {
+        "excerpt": "welfare officers shall not deal with disciplinary cases",
+        "location": "r. 57(vi)"
+      },
+      {
+        "excerpt": "crèche facility is provided and maintained for the use of children",
+        "location": "r. 58(i)"
+      },
+      {
+        "excerpt": "mobile crèche will be provided, wherever required",
+        "location": "r. 58(ii)"
+      },
+      {
+        "excerpt": "free and accessible to all employees",
+        "location": "r. 58(iii)"
+      },
+      {
+        "excerpt": "located within the workplace as much as possible",
+        "location": "r. 58(iv)"
+      },
+      {
+        "excerpt": "excessively noisy processes are carried on",
+        "location": "r. 58(v)"
+      },
+      {
+        "excerpt": "preferably woman for the care of children and infants",
+        "location": "r. 58(ix)"
+      },
+      {
+        "excerpt": "no child is left alone at any point in the crèche",
+        "location": "r. 58(xxii)"
+      }
+    ]
+  },
+  "mg-what-management-is": {
+    "openstax-pom-ch1": [
+      {
+        "excerpt": "managers are involved in planning, organizing, directing, and controlling",
+        "location": "1-3-major-characteristics-of-the-managers-job"
+      },
+      {
+        "excerpt": "Most of these activities were brief, lasting less than nine minutes",
+        "location": "1-1-what-do-managers-do"
+      },
+      {
+        "excerpt": "managers spend about two-thirds of their time with other people",
+        "location": "1-1-what-do-managers-do"
+      },
+      {
+        "excerpt": "these contacts are his work",
+        "location": "1-1-what-do-managers-do"
+      },
+      {
+        "excerpt": "clustered around three core management roles",
+        "location": "1-2-the-roles-managers-play"
+      },
+      {
+        "excerpt": "gather, collate, analyze, store, and disseminate many kinds of information",
+        "location": "1-2-the-roles-managers-play"
+      },
+      {
+        "excerpt": "making decisions on behalf of both the organization",
+        "location": "1-2-the-roles-managers-play"
+      }
+    ],
+    "openstax-pom-ch3": [
+      {
+        "excerpt": "Fayol focused on top managers, who set strategy",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "Weber focused on middle managers, who implement strategy",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "Taylor focused on frontline managers, those who handle workers",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "each stressed the need for logical, rational systems",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "Henri Fayol was a French mining executive",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "Planning Organizing Staffing Controlling Directing",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "aid top managers in setting the direction of their company",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "a system of fixed rules that are impartially administered",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "knowledge, not birth circumstances, should be the basis of hiring and promotion",
+        "location": "3-5-administrative-and-bureaucratic-management"
+      },
+      {
+        "excerpt": "prized knowledge and science over tradition and rules of thumb",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Scientific management tended to downplay the effects of social pressures",
+        "location": "3-6-human-relations-movement"
+      },
+      {
+        "excerpt": "work motivation is a function of a wide variety of factors",
+        "location": "3-6-human-relations-movement"
+      },
+      {
+        "excerpt": "attitudes play a major role in determining workplace outcomes",
+        "location": "3-6-human-relations-movement"
+      },
+      {
+        "excerpt": "a system that interacts with its environment",
+        "location": "3-7-contingency-and-system-management"
+      },
+      {
+        "excerpt": "no universal rules in management",
+        "location": "3-7-contingency-and-system-management"
+      },
+      {
+        "excerpt": "it depends",
+        "location": "3-7-contingency-and-system-management"
+      },
+      {
+        "excerpt": "management scholars sought the one best way of managing",
+        "location": "3-7-contingency-and-system-management"
+      },
+      {
+        "excerpt": "recommend managerial practices that have been tested",
+        "location": "3-7-contingency-and-system-management"
+      }
+    ]
+  },
+  "mg-work-study": {
+    "openstax-pom-ch3": [
+      {
+        "excerpt": "known as the father of scientific management",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "a deliberate reduction of productivity on the part of the worker",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "he was taught three ways to lay bricks",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "broke down each act of production into its smallest parts",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Using a stopwatch to time the workers",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "rebuild the job using only the most efficient ways possible",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "allowing workers to have rest periods throughout the day",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "prized knowledge and science over tradition and rules of thumb",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "develop a rule of science for each aspect of a job",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "allowing workers to take breaks would limit how much work",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Scientifically select and train each worker",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Management and the workforce should work together",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Work and responsibility should be equally divided",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "workers were paid for how much they produced",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "if workers produced more than a certain amount",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "work on employee fatigue",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "the number of errors decreased, as did the costs",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "tracked what was supposed to be done versus what was actually done",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "he would film various motions while someone worked on the job",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "reduced all motions of the hand into some combination of 17 basic motions",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Gilbreth would then calculate the most efficient way",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "to understand how to work better, we must understand the worker",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "a management system designed for frontline managers",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "workers as machine tools to be manipulated",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "monetary incentives could overcome group pressures",
+        "location": "3-4-taylor-made-management"
+      },
+      {
+        "excerpt": "Scientific management tended to downplay the effects of social pressures",
+        "location": "3-6-human-relations-movement"
       }
     ]
   },

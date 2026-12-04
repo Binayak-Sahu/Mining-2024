@@ -1,0 +1,132 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop "Economic impact, CSR and the DMF" (re-sourced in 17D; CSR part only). Every claim traces to research/mg-csr-economic.md. */
+export const MG_CSR_ECONOMIC: MgmtFlow = {
+  topic: "Corporate social responsibility (CSR)",
+  summary: [
+    "CSR is the belief that a firm has obligations to society beyond profit; the triple bottom line weighs profit, people and planet.",
+    "Stakeholders are all groups who affect or are affected by the firm, and CSR and stakeholder management work together.",
+    "CSR is not a cure-all, but it helps staff morale and loyalty when it is communicated inside the firm too.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "Which view best fits corporate social responsibility (CSR)?",
+      options: ["Firms owe society obligations beyond profit", "Firms owe society nothing beyond making a profit", "Firms should avoid public commitments altogether", "Firms should leave social issues to their staff"],
+      answer: 0,
+      why: [
+        "The text describes CSR as a belief in a social responsibility beyond profit, so firms should take their obligations to society seriously.",
+        "That is the opposite of how the text describes CSR.",
+        "The text says firms develop CSR initiatives and communicate them to stakeholders.",
+        "The text places CSR in the firm's decision-making, not with staff alone.",
+      ],
+      concept: "CSR looks beyond profit",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "explain",
+      text: "CSR is described as \"a belief that corporations have a social responsibility beyond pure profit.\" Firms should therefore decide with more than financial success in mind, treating CSR as part of a sound long-term strategy.",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "explain",
+      text: "The triple bottom line weighs profit, people and planet. It helps a firm measure its accountability for social, environmental and financial benefits, and many firms add such metrics to their business plans to judge overall performance.",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "misconception",
+      claim: "CSR is a cure-all that will end poverty and fix a firm's environmental impact.",
+      truth: "The text says CSR is not a cure-all. What it does is raise stakeholder awareness, both inside and outside the firm, of doing the right thing.",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "explain",
+      text: "A stakeholder is any group or individual who can affect, or is affected by, the firm's strategies, transactions and activities: employees, suppliers, customers, shareholders, government and media. Stakeholder management and CSR are complementary approaches.",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "situation",
+      role: "Engineer",
+      scene: "Before a plant change, the project team lists stakeholders. One member says only shareholders matter, since they supply the money.",
+      claimBy: "A project team member",
+      claim: "Only shareholders count as stakeholders; everyone else is outside the decision.",
+      options: [
+        "Anyone who affects or is affected by it, such as staff",
+        "Only shareholders and lenders who put money into the change",
+        "Only groups that hold a formal contract with the firm",
+        "Only customers who buy what the plant produces and sells",
+      ],
+      answer: 0,
+      why: [
+        "The text defines a stakeholder as any group or individual who can affect or is affected by the firm's strategies, transactions and activities.",
+        "The text's list of stakeholders is wider than the people who fund the firm.",
+        "The definition does not depend on holding a contract.",
+        "The text names customers as one group among several.",
+      ],
+      concept: "Stakeholders are all who affect or are affected",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "check",
+      q: "What are the three Ps of the triple bottom line?",
+      options: ["Profit, people and planet", "Production, price and productivity", "Policy, permits and procedure", "Profit, power and prestige"],
+      answer: 0,
+      why: [
+        "The text names profit, the people and the planet as the 3 Ps.",
+        "Those are operating measures, not the three Ps in the text.",
+        "Those are compliance items, not the three Ps in the text.",
+        "That is not the text's list.",
+      ],
+      hint: "Recall the text's phrase for the three areas.",
+      concept: "The triple bottom line is profit, people, planet",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "explain",
+      text: "CSR also works inside the firm. It can attract better employees and influence the morale, motivation and loyalty of existing staff. For that, the firm must communicate CSR internally so it becomes part of the culture, not only a message for outsiders.",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "situation",
+      role: "Manager",
+      scene: "A mine announces a community programme to the public but tells its own staff nothing. The manager is asked why employees seem indifferent to it.",
+      claimBy: "The programme coordinator",
+      claim: "CSR is for outside communities, so staff do not need to hear about it.",
+      options: [
+        "Communicate it internally so it joins the culture",
+        "Leave it as is, since staff views have no effect on CSR",
+        "Tell staff only after the whole programme has finished",
+        "Limit CSR to external donations and fund-raising only",
+      ],
+      answer: 0,
+      why: [
+        "The text says firms must communicate internally so CSR activities are integrated into the organisational culture, and that CSR can influence staff morale and loyalty.",
+        "The text says the delivery of CSR initiatives depends on how responsive employees are.",
+        "The text says firms must communicate internally so CSR is integrated into the culture; it does not frame internal communication as an afterthought.",
+        "The text gives internal examples such as staff development and social activities alongside external ones.",
+      ],
+      concept: "CSR needs internal communication",
+      src: ["openstax-pom-ch5"],
+    },
+    {
+      kind: "check",
+      q: "How does the text relate CSR to stakeholder management?",
+      options: [
+        "They are complementary approaches",
+        "They are rival approaches that cannot be combined",
+        "CSR replaces stakeholder management entirely",
+        "Stakeholder management applies only to shareholders",
+      ],
+      answer: 0,
+      why: [
+        "The text says CSR and stakeholder management are complementary approaches.",
+        "The text presents them as working together.",
+        "The text does not say either replaces the other.",
+        "The text's stakeholders include employees, suppliers, customers, government and media as well.",
+      ],
+      hint: "Look at how the text joins the two.",
+      concept: "CSR and stakeholder management are complementary",
+      src: ["openstax-pom-ch5"],
+    },
+  ],
+};
