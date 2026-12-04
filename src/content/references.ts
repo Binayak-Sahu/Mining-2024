@@ -606,4 +606,14 @@ export const REFS: Record<string, Reference> = {
     licence: "copyright",
     where: "Lecture 56 (slope types, water), 58 (circular failure: slope, toe and base failure; monitoring)",
   },
+  "u5-dgms-tc7-1997": {
+    title: "DGMS Technical Circular No. 7 of 1997 — permissible peak particle velocity for structures near blasting",
+    author: "Directorate General of Mines Safety",
+    publisher: "Ministry of Labour & Employment, Government of India (value as verified in STRATA's statute register, entry ppv)",
+    url: "https://dgms.gov.in/",
+    accessed: "2026-12-04",
+    tier: 1,
+    licence: "govt-India",
+    where: "PPV table by structure type and dominant frequency (statutes.ts id ppv)",
+  },
 };

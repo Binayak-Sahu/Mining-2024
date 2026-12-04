@@ -1658,6 +1658,140 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l7": {
+    "niosh-ic9465": [
+      {
+        "excerpt": "Overburden drilling generates most of the respirable dust that affects workers at surface mines",
+        "location": "Ch. 5 intro, p. 73"
+      },
+      {
+        "excerpt": "Wet systems can be more efficient, but may freeze",
+        "location": "Ch. 5, Drill dust control"
+      },
+      {
+        "excerpt": "Wet drilling systems pump water into the bailing air",
+        "location": "Ch. 5, Wet suppression"
+      },
+      {
+        "excerpt": "particularly under dry and windy conditions",
+        "location": "Ch. 5 intro"
+      },
+      {
+        "excerpt": "Tightly enclosed cabs with dust filtration systems",
+        "location": "Ch. 5 intro"
+      },
+      {
+        "excerpt": "Haul road dust control can be achieved by water application or chemical application",
+        "location": "Ch. 5"
+      },
+      {
+        "excerpt": "Salts increase roadway surface moisture by extracting moisture from the atmosphere",
+        "location": "Ch. 5, Haul road dust control"
+      },
+      {
+        "excerpt": "form coherent surface layers that seal the road",
+        "location": "Ch. 5"
+      },
+      {
+        "excerpt": "watering once per hour resulted in a control efficiency of about 40%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "Doubling the application rate increased the control effectiveness by about 15% to 55%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "the highest control efficiency measured for a chemical dust suppressant, 82%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "in mines where spillage cannot be controlled, watering alone is better",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "the material spilled is subject to reentrainment",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "no dust suppression program is effective, and the road should be rebuilt",
+        "location": "Ch. 5, p. 80"
+      },
+      {
+        "excerpt": "Dry systems require careful maintenance of the drill deck shroud",
+        "location": "Ch. 5, Drill dust control"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "haul road is the main source of the dust generation",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "sump pit is the place where all the waters are allowed to accumulate",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "can be discharged into the live streams like river",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "as per the guidelines of the Ministry of Environment",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "less than 50 percent shock energy is utilised",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "generating huge noise frightening the nearby inhabitants",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "Pop shooting is in general preferred mostly in the mines",
+        "location": "Lecture 45"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "minimising of emissions of dust and for the suppression of dust",
+        "location": "Reg. 143(1), Gazette p. 236"
+      },
+      {
+        "excerpt": "any workplace belowground or on surface",
+        "location": "Reg. 143(1)"
+      },
+      {
+        "excerpt": "once at least in every month thereafter",
+        "location": "Reg. 143(3)"
+      },
+      {
+        "excerpt": "within one meter of the normal working position",
+        "location": "Reg. 143(4)"
+      },
+      {
+        "excerpt": "immediate steps shall be taken to minimise the emission of dust and to notify",
+        "location": "Reg. 143(9), Gazette p. 237"
+      },
+      {
+        "excerpt": "the relevant operation or operations causing excessive dust shall cease",
+        "location": "Reg. 143(10)"
+      },
+      {
+        "excerpt": "until improvements have been made in the prevention and suppression of dust",
+        "location": "Reg. 143(11)"
+      },
+      {
+        "excerpt": "the sampler shall be positioned on the return side of the point of dust generation",
+        "location": "Reg. 143(4)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "coursed away from the mine through a system of garland drains",
+        "location": "Inundation circular, item 3"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {

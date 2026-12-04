@@ -5,6 +5,7 @@ import { U5L3_FLOW } from "../flows/u5-l3";
 import { U5L4_FLOW } from "../flows/u5-l4";
 import { U5L5_FLOW } from "../flows/u5-l5";
 import { U5L6_FLOW } from "../flows/u5-l6";
+import { U5L7_FLOW } from "../flows/u5-l7";
 import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
@@ -670,6 +671,51 @@ export const U5: Unit = {
             "Continuous systems dig and convey nonstop (high output, few people, high capital, all stop together); discrete ones run separate operations; semi-continuous mixes the two.",
             "Rippability is an interaction of rock and machine: more ripper power rips faster rock. Rippers suit soft or jointed rock and no-blasting zones.",
             "Surface miners cut without blasting and leave sized, conveyable material; bucket wheels suit soft to semi-hard ground and feed conveyors directly.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 5.7 */
+    {
+      id: "u5-l7",
+      unitId: "u5",
+      title: "Mine Environment: Dust, Water & Blasting",
+      subtitle: "What the pit does to the air, the water and the neighbours",
+      stages: [
+        {
+          kind: "theory",
+          title: "Keep it inside the lease",
+          lines: [
+            "Drilling makes most of the fine dust workers breathe; wet drilling or a well-kept dry collector controls it, and sealed, filtered cabs protect operators.",
+            "Haul roads raise the most visible dust: water or chemical suppressants keep it down, but a road with too much silt must be rebuilt.",
+            "Mine water is pumped from sumps and must meet water-quality standards before discharge; blasting noise and ground vibration are held to DGMS limits.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Water or chemicals on a haul road?", a: "Watering once an hour cut dust by about 40 %, and doubling the rate only to about 55 %. Salts draw moisture from the air; binders and films seal the surface (the best chemical result measured was 82 %). Where spillage keeps landing, frequent plain watering does better." },
+            { q: "What does the law ask about dust?", a: "Coal Mines Regulations 2017, Reg. 143: minimise and suppress dust at workplaces below ground or on the surface; sample respirable dust at least monthly within a metre of the most-exposed worker, on the return side of the source; act at once on an exceedance and inform the Regional Inspector; stop an operation that keeps exceeding." },
+            { q: "Why pop shooting rather than plaster shooting?", a: "A plaster (mud-cap) charge on a boulder uses under half its shock energy; the rest goes off as noise and air overpressure that frighten nearby people. A small drilled (pop) charge is generally preferred. Ground vibration at houses is kept below the DGMS PPV limits." },
+          ],
+          codex: {
+            id: "u5-environment",
+            title: "Mine environment: dust, water & blasting",
+            bullets: [
+              "Drilling: the main source of respirable dust; wet drilling or dry collector with deck shroud",
+              "Enclosed, filtered cabs for dozer, loader and dumper operators",
+              "Haul roads: watering (about 40 % hourly, 55 % doubled) or salts, binders, films; silty roads rebuilt",
+              "CMR Reg. 143: minimise and suppress dust; monthly sampling; exceedance → act and notify",
+              "Mine water: sump pits, pumped out, discharged only to MoEF water-quality standards; garland drains",
+              "Plaster shooting wastes shock energy as noise; pop shooting preferred",
+              "PPV at houses held below DGMS limits (TC 7/1997)",
+            ],
+            tags: ["dust", "haul road", "mine water", "air overpressure", "ground vibration", "environment"],
+            sims: ["u5-match"],
+          },
+          flow: U5L7_FLOW,
+          flowSummary: [
+            "Drilling makes most respirable dust (wet drilling, shrouds, sealed cabs); haul roads make the most visible dust (watering or chemicals, rebuild silty roads).",
+            "Coal law makes the mine minimise and sample dust, act at once on an exceedance, report it, and stop an operation that keeps exceeding.",
+            "Mine water must meet quality standards before discharge, garland drains keep rain out, and blasting noise and vibration are held to DGMS limits.",
           ],
         },
       ],
