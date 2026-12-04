@@ -1490,6 +1490,174 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l6": {
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "continuous excavation plus continuous transportation is carried out",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "production rate will be very high",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "productivity is also very high because your manpower requirement is less",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "initial capital requirement is high, but the operating cost is less",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the stopping of the excavation will also stop the transportation",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "bucket wheel excavator which is very commonly used as the continuous mining system",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "stoppage in one does not hampering the performance of another one",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "its production rate is less and it is a product, manpower requirement is high",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "it is basically a compromising between the continuous and discrete systems",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "this miner is dumping the material on a dumper",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the excavator is dumping the material on a mobile crusher",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "this both transportation system demands the sized material",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "it is telling how easy a rock to be ripped",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "this is the interaction between the rock, rock moss and the ripper",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "700 hp engine power then the rock up to 2700 meter per second",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "if it is up 300 hp, then it is 1900",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "this table is silence about the machine properties",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "ripper is applicable either for soft material or soft rock or for highly jointed rock",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "for no blasting zones",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "the ripper in in general is fitted in the back side of the dozer blade",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "ripper scrapper combination is considered to be a very good combinations",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "the scraper is being pushed by the dozer",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "scrapper does not have a very good force because it is a wheel mounted",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "we can go for the blast free mining system",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "the limestone and coal deposits which are basically bedded deposits",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "this is creating a crushing chamber here",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "very sized material and that is why it is conveyable also",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "this smooth floor surface is allowing the better tire life",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "that is why it is called conveyor loading system",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "larger working area required for truck maneuvering",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "truck exchange time",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "material is prone to absorb water",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "covered conveyor is used so that dust can be suppressed",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "wide it is homogeneous and in block cut we are excavating the grades separately",
+        "location": "Lecture 33"
+      },
+      {
+        "excerpt": "the most popular method of operation is turn back method",
+        "location": "Lecture 33"
+      },
+      {
+        "excerpt": "it is preferred to be used with the soft and semi hard material",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "The performance of bucket wheel excavator will reduce significantly",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "In India, we are using it is in lignite mines",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "terrace cut is basically cutting in the front direction drop cut",
+        "location": "Lecture 43"
+      },
+      {
+        "excerpt": "Delivery conveyor may directly unload the material to the shiftable conveyor",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "that is called full block working",
+        "location": "Lecture 43"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {

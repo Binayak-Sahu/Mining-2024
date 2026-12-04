@@ -4,6 +4,7 @@ import { U5L2_FLOW } from "../flows/u5-l2";
 import { U5L3_FLOW } from "../flows/u5-l3";
 import { U5L4_FLOW } from "../flows/u5-l4";
 import { U5L5_FLOW } from "../flows/u5-l5";
+import { U5L6_FLOW } from "../flows/u5-l6";
 import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
@@ -625,6 +626,51 @@ export const U5: Unit = {
           ],
           debrief: "Prepare the foundation before the first truck tips (remove weak soil, rock toe, drains), and lead run-off away before the monsoon.",
           concept: "Dump failure response",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 5.6 */
+    {
+      id: "u5-l6",
+      unitId: "u5",
+      title: "Rippers, Surface Miners & Continuous Systems",
+      subtitle: "Digging without blasting, hauling without trucks",
+      stages: [
+        {
+          kind: "theory",
+          title: "Dig and carry without stopping",
+          lines: [
+            "Continuous systems dig and convey in one unbroken flow: high output with few people, but stop one part and the whole line stops.",
+            "Rippers loosen soft or highly jointed rock, or rock where blasting is not allowed; whether a rock is rippable depends on the rock and on the machine.",
+            "Surface miners cut benches without blasting and leave sized, conveyable material; bucket wheels dig soft ground straight onto conveyors.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Continuous, semi-continuous or discrete?", a: "Continuous: excavation and transport both continuous (bucket wheel on conveyors). Discrete: drilling, blasting, loading and hauling as separate unit operations. Semi-continuous mixes them: a surface miner loading dumpers, or an excavator feeding a mobile crusher and conveyor (belts need sized rock)." },
+            { q: "How is rippability judged?", a: "As an interaction of rock mass and machine, and of economics. Seismic-velocity charts relate ripper power to the rock it can rip (one chart: about 1900 m/s for 300 hp, about 2700 m/s for 700 hp). Rock-mass indices such as Kirsten's rate the rock only and say nothing about the machine." },
+            { q: "How does a surface miner work a bench?", a: "It loads trucks through its conveyor, windrows the cut on the floor, or side-casts it. Blocks are cut one after another where grade varies; a wide face suits uniform material; turn-back is the commonest turning pattern. Truck loading needs manoeuvring room; windrowed cut soaks up water." },
+          ],
+          codex: {
+            id: "u5-continuous",
+            title: "Rippers, surface miners & continuous systems",
+            bullets: [
+              "Continuous: dig + convey nonstop; high output, few people, high capital; one stop stops all",
+              "Discrete: separate unit operations; lower output, more people, independent",
+              "Semi-continuous: surface miner to dumpers, or excavator → mobile crusher → conveyor",
+              "Rippability: rock mass × machine × economics; seismic-velocity charts by ripper power",
+              "Rippers: soft or highly jointed rock, no-blasting zones; dozer pushes the scraper",
+              "Surface miner: blast-free, crushing chamber gives sized, conveyable cut, smooth floor",
+              "Bucket wheel: soft to semi-hard ground (lignite in India); terrace and drop cuts",
+            ],
+            tags: ["ripper", "surface miner", "bucket wheel excavator", "continuous mining", "rippability"],
+            sims: ["u5-match"],
+          },
+          flow: U5L6_FLOW,
+          flowSummary: [
+            "Continuous systems dig and convey nonstop (high output, few people, high capital, all stop together); discrete ones run separate operations; semi-continuous mixes the two.",
+            "Rippability is an interaction of rock and machine: more ripper power rips faster rock. Rippers suit soft or jointed rock and no-blasting zones.",
+            "Surface miners cut without blasting and leave sized, conveyable material; bucket wheels suit soft to semi-hard ground and feed conveyors directly.",
+          ],
         },
       ],
     },
