@@ -910,6 +910,108 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l2": {
+    "hoek-pre-ch3": [
+      {
+        "excerpt": "25 to 50 MPa for sedimentary rock such as claystone",
+        "location": "Triaxial confining stresses"
+      },
+      {
+        "excerpt": "These strengths may increase by factors of 3 to 5 with confinement",
+        "location": "Triaxial confining stresses"
+      },
+      {
+        "excerpt": "using Griffith (1924) theory as a starting point",
+        "location": "The Hoek-Brown failure criterion"
+      },
+      {
+        "excerpt": "The Hoek-Brown criterion is only applicable to shear failure",
+        "location": "Uniaxial testing"
+      },
+      {
+        "excerpt": "which is adequately described by the linear Mohr-Coulomb criterion",
+        "location": "Fig. 3 discussion"
+      },
+      {
+        "excerpt": "the transition occurs in the range 3",
+        "location": "Brittle-ductile transition"
+      },
+      {
+        "excerpt": "This occurs at the transition between compressive shear failure and tensile splitting",
+        "location": "Uniaxial testing"
+      },
+      {
+        "excerpt": "a minimum of 3, but preferably 5 triaxial",
+        "location": "Triaxial testing programme"
+      },
+      {
+        "excerpt": "this suggestion was incorrect",
+        "location": "Tension cutoff"
+      },
+      {
+        "excerpt": "confining stresses that are appropriate for the problem being analyzed",
+        "location": "Triaxial confining stresses"
+      }
+    ],
+    "hoek-pre-ch5": [
+      {
+        "excerpt": "s and a are constants which depend upon the rock mass characteristics",
+        "location": "Generalised Hoek-Brown criterion"
+      },
+      {
+        "excerpt": "interlocking of rock blocks and the condition of the surfaces",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "provides a number which, when combined with the intact rock properties",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "this correlation has proved to be unreliable",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "consistently underestimate the intact strength",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "the discontinuities should be treated individually",
+        "location": "GSI applicability"
+      },
+      {
+        "excerpt": "depends upon the degree of disturbance due to blast damage and stress",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "Note that the factor D applies only to the blast damaged zone.",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "unnecessarily pessimistic results",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "The influence of blast damage on the near surface rock mass properties",
+        "location": "Eq. 6–7 (equations themselves are math-font)"
+      },
+      {
+        "excerpt": "equivalent angles of friction and cohesive strengths for each rock mass and stress range",
+        "location": "Mohr-Coulomb parameters"
+      },
+      {
+        "excerpt": "must be determined for each individual case",
+        "location": "Mohr-Coulomb parameters"
+      },
+      {
+        "excerpt": "The equivalent plot, in terms o the major and minor principal stresses",
+        "location": "Eq. 13–14"
+      },
+      {
+        "excerpt": "Failure initiates at the boundary of an excavation",
+        "location": "Rock mass strength"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

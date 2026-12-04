@@ -1,5 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { U3L1_FLOW } from "../flows/u3-l1";
+import { U3L2_FLOW } from "../flows/u3-l2";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -153,25 +154,25 @@ export const U3: Unit = {
           kind: "theory",
           title: "Confinement makes rock stronger",
           lines: [
-            "A rock that crumbles in your hand can carry enormous loads deep underground, because squeezing it from the sides makes it stronger.",
+            "Squeeze rock from the sides and it gets stronger: confinement can raise intact strength three- to five-fold.",
             "Mohr–Coulomb treats strength as cohesion plus friction on a shear plane — a straight line in σ1–σ3 space.",
-            "Hoek–Brown, fitted to real rock-mass behaviour, curves: strength gains fast at low confinement and flattens as cracks close; GSI scales it from intact rock to a jointed mass.",
+            "Hoek–Brown, fitted to real triaxial failures, curves: strength climbs fast at low confinement, then flattens; GSI scales it from intact rock to a jointed mass.",
           ],
           sim: "u3-failure",
           hotspots: [
             { x: 267, y: 107, title: "Hoek–Brown envelope", body: "σ1 = σ3 + σci(mb·σ3/σci + s)^a. GSI and disturbance D set mb, s and a." },
-            { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). Linear — overestimates strength at high confinement unless fitted to the stress range." },
-            { x: 96, y: 186, title: "Working confinement", body: "Pillar cores and deep walls see σ3 > 0; skins and roof beams see σ3 ≈ 0, where the criteria differ most." },
+            { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). A straight line, so it matches the curved Hoek–Brown envelope only over the σ3 range it was fitted to." },
+            { x: 96, y: 186, title: "Working confinement", body: "At an opening's boundary σ3 is zero, and failure starts there; deeper in, confinement rises. Fit to the σ3 range the problem actually sees." },
           ],
           drawers: [
-            { q: "What did Griffith add?", a: "Brittle failure starts at microscopic flaws where tensile stress concentrates at crack tips. Griffith's 2-D theory predicts uniaxial compressive strength ≈ 8 × tensile strength — explaining why rock is so weak in tension." },
-            { q: "Brittle vs ductile?", a: "At low confinement rock fails suddenly along a fracture (brittle). As σ3 rises, failure spreads into distributed crushing (ductile). Coal pillars with high w/h behave more ductile — they yield without bursting." },
-            { q: "Why is GSI so influential?", a: "s = exp((GSI − 100)/9): GSI 100 → s = 1 (intact); GSI 50 → s ≈ 0.004. A jointed mass can have < 10 % of intact strength." },
+            { q: "What did Griffith add?", a: "Griffith's theory of brittle fracture was the starting point: Hoek and Brown fitted their curve to real triaxial failures by trial and error. Hoek later found that reading tensile strength off the curve's intercept was wrong, and replaced it with a fitted relation." },
+            { q: "Brittle vs ductile?", a: "At low confinement rock fails in brittle shear, which Hoek–Brown describes. As σ3 rises, it turns ductile, generally once σ1/σ3 falls to between 3 and 5; the ductile part is described by a straight Mohr–Coulomb line." },
+            { q: "Why is GSI so influential?", a: "s = exp((GSI − 100)/9): GSI 100 → s = 1 (intact); GSI 50 → s ≈ 0.004. At GSI 50 the rock mass's uniaxial strength is only about 6 % of the intact rock's." },
           ],
           codex: {
             id: "u3-failure",
             title: "Failure criteria",
-            bullets: ["Griffith: flaws → σc ≈ 8 σt", "MC: τ = c + σn tanφ (linear)", "HB: curved; GSI, mi, D define rock-mass strength", "Low σ3 → brittle; high σ3 → ductile", "Fit MC to HB over the working σ3 range"],
+            bullets: ["Griffith's theory: the starting point for Hoek–Brown", "MC: τ = c + σn tanφ (linear)", "HB: curved; GSI, mi, D define rock-mass strength", "Low σ3 → brittle; high σ3 → ductile", "Fit MC to HB over the working σ3 range"],
             formulas: [
               { expr: "σ1 = σc + σ3·tan²(45° + φ/2)", meaning: "Mohr–Coulomb in principal stresses" },
               { expr: "σc = 2c·cosφ / (1 − sinφ)", meaning: "MC uniaxial strength" },
@@ -180,6 +181,12 @@ export const U3: Unit = {
             ],
             tags: ["failure criteria", "Hoek-Brown", "Mohr-Coulomb"],
           },
+          flow: U3L2_FLOW,
+          flowSummary: [
+            "Confinement makes rock stronger: Mohr–Coulomb draws that as a straight line, Hoek–Brown as a curve that flattens.",
+            "GSI scales intact strength down to the rock mass; D applies only to the blast-damaged skin, and GSI fails where joints are few and wide apart.",
+            "Equivalent c and φ hold only over the stress range they were fitted to; rock turns from brittle to ductile around σ1/σ3 of 3 to 5.",
+          ],
         },
         {
           kind: "sim",
@@ -200,7 +207,7 @@ export const U3: Unit = {
           question: "HB strength at σ3 = 5 MPa will…",
           options: ["Fall by about 40 %", "Fall slightly (< 5 %)", "Rise", "Stay identical — σci is unchanged"],
           answer: 0,
-          optionWhy: ["", "GSI enters the strength exponentially, so a drop from 75 to 45 is far more than a few percent.", "Lower GSI means more fractured rock; strength cannot rise.", "σci is intact-rock strength; the rock mass is weaker because of its joints, which GSI captures."],
+          optionWhy: ["", "GSI enters the strength exponentially, so a drop from 60 to 30 is far more than a few percent.", "Lower GSI means more fractured rock; strength cannot rise.", "σci is intact-rock strength; the rock mass is weaker because of its joints, which GSI captures."],
           explain: "σ1 drops from ~32 to ~20 MPa. s and mb collapse exponentially with GSI.",
           concept: "GSI sensitivity",
         },
@@ -235,7 +242,7 @@ export const U3: Unit = {
           title: "Failure criteria rapid-fire",
           seconds: 45,
           cards: [
-            { text: "Griffith theory predicts compressive strength ≈ 8 × tensile strength.", truth: true, why: "2-D Griffith result." },
+            { text: "Hoek–Brown grew out of Griffith's theory of brittle fracture.", truth: true, why: "Griffith's theory was its starting point; the curve was then fitted to test data." },
             { text: "Hoek–Brown is linear in σ1–σ3 space.", truth: false, why: "It is curved (power law)." },
             { text: "Lower GSI gives lower s and mb.", truth: true, why: "Both decay exponentially as GSI falls." },
             { text: "Increasing confinement makes rock more brittle.", truth: false, why: "Confinement promotes ductile behaviour." },
