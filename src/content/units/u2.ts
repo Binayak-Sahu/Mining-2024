@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U2L1_FLOW } from "../flows/u2-l1";
 import { U2L2_FLOW } from "../flows/u2-l2";
 import { U2L3_FLOW } from "../flows/u2-l3";
+import { U2L4_FLOW } from "../flows/u2-l4";
 
 const deg = Math.PI / 180;
 
@@ -390,23 +391,29 @@ export const U2: Unit = {
           lines: [
             "Rock breaks easily toward open space, and a drift face has none. The first holes must make their own.",
             "A drift face is confined on all sides, so the first holes must blast into an empty, large-diameter relief hole.",
-            "Each delay then breaks toward the opening the previous one created: cut → easers → perimeter → lifters.",
+            "Each delay then breaks toward the opening the earlier ones made: cut, cut spreaders, stoping holes, and last the contour holes.",
           ],
           sim: "u2-burncut",
+          flow: U2L4_FLOW,
+          flowSummary: [
+            "A burn cut drills parallel holes around an empty large-diameter hole, which is the first free face; each hole breaks into the opening the last one made.",
+            "Its round length is set by the empty hole's diameter, not the drift width, though the cut needs more explosive than a wedge cut.",
+            "Before the next round, the face is cleaned and examined, and sockets are dealt with as misfires, never deepened.",
+          ],
           hotspots: [
-            { x: 140, y: 149, title: "Empty relief hole", body: "Uncharged, large diameter. Provides the free face and swell room for the first cut holes. Its diameter limits the pull." },
-            { x: 71, y: 160, title: "Perimeter (contour) holes", body: "Lightly charged, closely spaced (smooth blasting) to limit overbreak and damage to the roof." },
-            { x: 100, y: 194, title: "Lifters", body: "Fired last, with heavier charges to lift the muck pile and keep a clean floor." },
-            { x: 350, y: 140, title: "Pull", body: "Advance per round. With parallel-hole cuts, pull ≈ 95 % of the hole depth that the relief hole can support." },
+            { x: 140, y: 149, title: "Empty relief hole", body: "Uncharged, large diameter. It is the free face for the first charged hole, and its diameter limits how long the holes can be." },
+            { x: 71, y: 160, title: "Perimeter (contour) holes", body: "Contour holes along the roof and walls give the drift its final shape. They are designed the same way whichever cut opened the face." },
+            { x: 100, y: 194, title: "Lifters", body: "Floor (lifter) holes form the floor contour. Their burden is fixed early in the design, before the stoping holes are placed." },
+            { x: 350, y: 140, title: "Pull", body: "Advance per round. Advance ÷ drilled hole length is the hole utilisation factor; the unbroken stub left in the face is a socket." },
           ],
           drawers: [
-            { q: "Why does relief-hole diameter limit depth?", a: "Broken rock from the cut must swell into the relief hole and be ejected. A small hole chokes over long lengths ('freezing' of the cut), so Holmberg links maximum hole depth to its diameter." },
-            { q: "Burn cut vs V-cut?", a: "Angled (V/wedge) cuts need a wide drift to drill at angle; parallel-hole burn cuts suit narrow drifts and mechanised jumbos, with pull limited by relief-hole size." },
+            { q: "Why does relief-hole diameter limit depth?", a: "In a burn cut the usable hole length depends on the empty hole's diameter, so the design starts by choosing it. The sim uses Holmberg's empirical depth-to-diameter rule (Bonus model)." },
+            { q: "Burn cut vs V-cut?", a: "A wedge (V) cut's angled holes can only be as long as the drift's width allows, and angled drilling is hard to do well; it uses less explosive. A burn cut's parallel holes are easy to drill and their length is limited by the empty hole instead." },
           ],
           codex: {
             id: "u2-burncut",
             title: "Drift blasting: burn cut",
-            bullets: ["Parallel-hole cut into empty relief hole", "Sequence: cut → cut spreaders → easers → perimeter → lifters", "First-square burden ≤ 1.5 × relief hole Ø", "Pull ≈ 95 % of hole depth", "Perimeter holes lightly charged for smooth blasting"],
+            bullets: ["Parallel-hole cut into an empty large-diameter hole", "Cut → cut spreaders → stoping holes → contour holes", "First burden ≈ 1.5 × empty hole Ø (trial design, hard rock)", "Advance ÷ hole length = hole utilisation factor", "Move the cut between rounds; treat sockets as misfires"],
             formulas: [
               { expr: "H = 0.15 + 34.1φ − 39.4φ²", meaning: "Holmberg max hole depth (m), φ relief hole dia (m)" },
               { expr: "N = 2.7·√(f·S)", meaning: "Number of holes", vars: "f Protodyakonov hardness · S drift area m²" },
@@ -421,7 +428,7 @@ export const U2: Unit = {
           sim: "u2-burncut",
           start: { phi: 64 },
           goal: { text: "Expected pull ≥ 3.5 m", test: (_, o) => o.adv >= 3.5 },
-          insight: "A relief hole of ~120 mm or more supports ~3.7 m rounds. Bigger (or multiple) relief holes are cheaper than extra rounds.",
+          insight: "In this model, an empty hole of about 120 mm supports rounds of about 3.7 m. A bigger empty hole lets longer holes pull.",
           concept: "Relief hole vs pull",
         },
         {
@@ -434,8 +441,8 @@ export const U2: Unit = {
           question: "Number of holes needed…",
           options: ["Triples", "Rises by about √3 (≈ 1.7×)", "Unchanged", "Falls"],
           answer: 1,
-          optionWhy: ["Tripling would mean N ∝ f; the hole count grows with the square root of rock hardness.", "", "Harder rock needs more, closer holes to break; the same pattern would leave bootlegs.", "Harder rock never needs fewer holes."],
-          explain: "N ∝ √f: from 22 to 37 holes. Pull is governed by the cut geometry, not f.",
+          optionWhy: ["Tripling would mean N ∝ f; in the model the hole count grows with the square root of hardness.", "", "In the model, a harder rock always needs more holes than a softer one.", "In the model, harder rock never needs fewer holes."],
+          explain: "In this model N ∝ √f: from 22 to 37 holes. The pull is set by the cut, through the empty hole's size, not by f.",
           concept: "Hole count scaling",
         },
         {
@@ -480,18 +487,18 @@ export const U2: Unit = {
               label: "Diagnosis",
               prompt: "Why did the cut fail?",
               options: [
-                { text: "Relief hole too small for 3.5 m holes — cut froze (insufficient swell room)", correct: true, why: "A 64 mm hole supports ~2 m." },
-                { text: "Too much stemming", why: "Stemming affects confinement, not cut swell room." },
-                { text: "Too many lifters", why: "Lifters fire last and do not control cut breakage." },
+                { text: "Empty hole too small for 3.5 m holes", correct: true, why: "Burn-cut hole length depends on the empty hole's diameter; in the sim's rule a 64 mm hole supports about 2 m." },
+                { text: "Too much stemming", why: "Stemming is not what limits how deep a burn cut breaks." },
+                { text: "Too many lifters", why: "The floor holes fire after the cut has opened; they do not decide its depth." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Before drilling the next round…",
               options: [
-                { text: "Treat charged sockets as misfires: wash out or relieve under the shotfirer's supervision, never drill into or alongside a socket, and collar new holes away from them", correct: true, why: "Residual explosive in sockets detonates when drilled — a leading cause of drivage fatalities." },
-                { text: "Drill the new round through the sockets to save time", why: "Drilling into butts with explosive is prohibited." },
-                { text: "Fire the next round; the sockets will go with it", why: "Uncontrolled; may produce flyrock or leave more explosive." },
+                { text: "Wash down and examine the face, deal with sockets as misfires, and never drill into them", correct: true, why: "Sockets are dealt with as misfires, and no one may deepen or tamper with a socket." },
+                { text: "Drill the new round through the sockets to save time", why: "Deepening or tampering with sockets is forbidden." },
+                { text: "Fire the next round; the sockets will go with it", why: "No round may be fired until the face is cleaned and examined for misfires and sockets." },
               ],
             },
           ],

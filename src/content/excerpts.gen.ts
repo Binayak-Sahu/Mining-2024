@@ -1114,6 +1114,114 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u2-l4": {
+    "u2-nptel-dbt": [
+      {
+        "excerpt": "the advancement or pull is also required",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "which is called hole utilization factor",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "this portion of hole remain they are as a hole mark which is called socket",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "empty hole is basically act as the free face for this loaded holes",
+        "location": "Lecture 31, burn cut"
+      },
+      {
+        "excerpt": "gradually we are increasing the free area or opening area",
+        "location": "Lecture 32, burn cut principle"
+      },
+      {
+        "excerpt": "remain same for the wedge cut and burn cut",
+        "location": "Lecture 32, other holes"
+      },
+      {
+        "excerpt": "burden for lifter hole and roof holes are fixed",
+        "location": "Lecture 32, design sequence"
+      },
+      {
+        "excerpt": "the length of the drilling is basically, dictated by the width of the opening",
+        "location": "Lecture 32, wedge cut drawbacks"
+      },
+      {
+        "excerpt": "this angling drilling is very difficult",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "the length of the hole depends on the empty hole dia",
+        "location": "Lecture 32, cut location"
+      },
+      {
+        "excerpt": "wedge cut is very popular because the explosive requirement is less",
+        "location": "Lecture 31, close"
+      },
+      {
+        "excerpt": "this first burden distance is 1.5 d r for this hole",
+        "location": "Lecture 32, burn cut design"
+      },
+      {
+        "excerpt": "Basically, this 1.5 acts good, for hard rock condition",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "it is wiser to move the cut area in the repeated round",
+        "location": "Lecture 32, cut location"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "those will act as the free phase for the nearest charge holes",
+        "location": "Lecture 18, burn cut"
+      },
+      {
+        "excerpt": "this is cut spreader area, this is stoping area and these are the contour area",
+        "location": "Lecture 18, terminology"
+      },
+      {
+        "excerpt": "it is finally taking the proper periphery charged with the final periphery holes",
+        "location": "Lecture 18, wedge cut"
+      },
+      {
+        "excerpt": "theoretically burn cut can be practiced for infinite long length",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "charge requirement in the initial part is very high because the confinements are much, much higher",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "burn cut is a very popular method of a blasting pattern practiced in the horizontal drivages",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "you can achieve maximum 30 to 40 meter advancement per month",
+        "location": "Lecture 19, disadvantages"
+      },
+      {
+        "excerpt": "sharp bends can be negotiated with this method",
+        "location": "Lecture 19, advantages"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "after shots have been fired, all loose rock shall be removed from the face",
+        "location": "Reg. 205(a)"
+      },
+      {
+        "excerpt": "if any socket is found, it shall be dealt with in the manner provided",
+        "location": "Reg. 205(b)"
+      },
+      {
+        "excerpt": "deepen or tamper with empty holes or sockets",
+        "location": "Reg. 192(18)"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
