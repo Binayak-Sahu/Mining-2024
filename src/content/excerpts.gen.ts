@@ -1418,6 +1418,214 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u4-l5": {
+    "u4-ic8925": [
+      {
+        "excerpt": "primarily determined by the maximum weight of explosives",
+        "location": "Ch. 5, Ground vibrations: Causes"
+      },
+      {
+        "excerpt": "The delays in a blast break it up into a series of",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "there is n0thing magical about the 8- or 9-ms interval",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "at 1,000 ft, 400 Ib",
+        "location": "Ch. 5, Scaled distance equation"
+      },
+      {
+        "excerpt": "Ground vibrations are measured with seismographs",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "The damage level depends on the",
+        "location": "Ch. 5, Prescribed vibration levels"
+      },
+      {
+        "excerpt": "People tend to complain about vibrations far below ihe' damage level",
+        "location": "Ch. 5, Prescribed vibration levels"
+      },
+      {
+        "excerpt": "A charge with a properly designed burden will produce less vibration",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "An excessive amount of subdrilling",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "reducing the number of blastholes fired on each delay",
+        "location": "Ch. 5, Reducing ground vibrations, item 1"
+      },
+      {
+        "excerpt": "several delayed decks in each blasthole can be used",
+        "location": "item 1"
+      },
+      {
+        "excerpt": "the shot should be propagated in a direction away from the structure",
+        "location": "item 4"
+      },
+      {
+        "excerpt": "is the most hazardous effect of blasting",
+        "location": "Ch. 5, Flyrock"
+      },
+      {
+        "excerpt": "It is a leading cause of onsite fatalities and equipment damage",
+        "location": "Ch. 5, Flyrock"
+      },
+      {
+        "excerpt": "Excessive f1yrock is most often caused by an improperly",
+        "location": "Ch. 5, Causes and alleviation"
+      },
+      {
+        "excerpt": "A burden dimension less than 25 times the charge diameter",
+        "location": "same"
+      },
+      {
+        "excerpt": "an excessively large burden may cause violence in the collar zone",
+        "location": "same"
+      },
+      {
+        "excerpt": "Zones of weakness and voids are often causes of flyrock",
+        "location": "same"
+      },
+      {
+        "excerpt": "Placing a few feet of stemming, rather than explosive, in this area",
+        "location": "same"
+      },
+      {
+        "excerpt": "If buildup is abnormally slow, the zone should be stemmed",
+        "location": "same"
+      },
+      {
+        "excerpt": "Top initiation is a particularly poor practice where f1yrock is a problem",
+        "location": "same"
+      },
+      {
+        "excerpt": "Abnormally long flyrock distances should be measured and recorded",
+        "location": "Ch. 5, Protective measures"
+      },
+      {
+        "excerpt": "are seldom adequate for blast guarding",
+        "location": "Ch. 5, Protective measures"
+      },
+      {
+        "excerpt": "uncovered detonating cord trunklines",
+        "location": "Ch. 5, Airblast: Causes"
+      },
+      {
+        "excerpt": "inadequately confined borehole charges",
+        "location": "same"
+      },
+      {
+        "excerpt": "locations in tront ot the free tace receive higher airblast levels",
+        "location": "same"
+      },
+      {
+        "excerpt": "cannot be heard effectively by the human ear",
+        "location": "Ch. 5, Airblast"
+      },
+      {
+        "excerpt": "It is, however, frequently the cause of complaints",
+        "location": "Ch. 5, Airblast"
+      },
+      {
+        "excerpt": "134 peak",
+        "location": "Ch. 5, Table 11"
+      },
+      {
+        "excerpt": "Where surface detonating cord is used it should be buried",
+        "location": "Ch. 5, Reducing airblast, item 1"
+      },
+      {
+        "excerpt": "Collar priming should be avoided where airblast is a problem",
+        "location": "item 6"
+      },
+      {
+        "excerpt": "when temperature inversions are most likely, should be avoided",
+        "location": "item 7"
+      },
+      {
+        "excerpt": "tront row ot holes usually creates more airblast",
+        "location": "item 2"
+      },
+      {
+        "excerpt": "the noon hour",
+        "location": "Ch. 5, Reducing ground vibrations, item 5"
+      }
+    ],
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "this is called square root scaled distance",
+        "location": "Lecture 20, ground vibration predictors"
+      },
+      {
+        "excerpt": "a regression analysis is carried out to find out the K and alpha value",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "it is now mandatory to measure the ground vibration for all the blasts",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "inadequate burden, improper stemming",
+        "location": "Lecture 19, fly rock"
+      }
+    ],
+    "u4-ri8507": [
+      {
+        "excerpt": "the propagation from individual sites could reliably be quantified",
+        "location": "Generation and propagation; Vibration comparisons"
+      },
+      {
+        "excerpt": "Particularly serious are the low-frequency vibrations",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "4 to 12 Hz for whole structures and 10 to 25 Hz for midwalls",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "Frequencies below 10 Hz produce large ground displacement",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "create long-duration, low-frequency wave trains",
+        "location": "Introduction"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "within a radius of 500 meters from the place of firing",
+        "location": "Reg. 196(2)(b)"
+      },
+      {
+        "excerpt": "unless two persons are posted, one each in either direction",
+        "location": "Reg. 196(2)(c)"
+      },
+      {
+        "excerpt": "intimated clearance of traffic to the shot-firer",
+        "location": "Reg. 196(2)(c)"
+      },
+      {
+        "excerpt": "on the basis of a scientific study",
+        "location": "Reg. 196(3)"
+      },
+      {
+        "excerpt": "adequate shelters or other protection shall be provided",
+        "location": "Reg. 196(5)"
+      }
+    ],
+    "u4-gsr985": [
+      {
+        "excerpt": "vibration observed (ppv, frequency & air over pressure)",
+        "location": "para 29.0"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

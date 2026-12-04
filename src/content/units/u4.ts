@@ -4,6 +4,7 @@ import { U4L1_FLOW } from "../flows/u4-l1";
 import { U4L2_FLOW } from "../flows/u4-l2";
 import { U4L3_FLOW } from "../flows/u4-l3";
 import { U4L4_FLOW } from "../flows/u4-l4";
+import { U4L5_FLOW } from "../flows/u4-l5";
 
 export const U4: Unit = {
   id: "u4",
@@ -493,26 +494,32 @@ export const U4: Unit = {
           kind: "theory",
           title: "Vibration falls with scaled distance",
           lines: [
-            "Move the blast twice as far from the village and you can fire roughly four times the charge per delay: vibration follows scaled distance.",
-            "Peak particle velocity depends on distance and the charge per delay: V = K(D/√Q)^−b.",
-            "DGMS limits PPV by structure type and dominant frequency — low frequencies resonate with buildings and get the tightest limits.",
+            "Move the blast twice as far from the village and you can fire about four times the charge per delay: vibration follows scaled distance.",
+            "Peak particle velocity depends on distance and the largest charge per delay: V = K(D/√Q)^−b, with K and b fitted to the site.",
+            "DGMS limits PPV by structure type and dominant frequency: houses resonate at low frequencies, so those get the tightest limits.",
           ],
           sim: "u4-vibe",
           hotspots: [
-            { x: 63, y: 81, title: "Attenuation curve", body: "Site-specific K and b come from regression of monitored blasts. Never trust generic constants for a new site." },
-            { x: 99, y: 159, title: "Structure", body: "Predicted PPV at the house. Seismographs record PPV and frequency for compliance." },
+            { x: 63, y: 81, title: "Attenuation curve", body: "K and b come from regression on blasts monitored at this site. Pooled data from many sites scatter widely, so do not borrow another site's constants." },
+            { x: 99, y: 159, title: "Structure", body: "Predicted PPV at the house. Seismographs measure the vibration's amplitude (as particle velocity) and its frequency." },
             { x: 300, y: 176, title: "Permissible limit", body: "DGMS Technical Circular 7 (1997): domestic houses 5/10/15 mm/s for <8, 8–25, >25 Hz." },
-            { x: 146, y: 40, title: "Danger zone", body: "Opencast blasting danger zone is 500 m: persons cleared and sheltered, guards posted, warning signals given." },
+            { x: 146, y: 40, title: "Danger zone", body: "Opencast blasting danger zone is 500 m: warning given over the whole zone, everyone in it sheltered, and guards posted where a public road or railway crosses it." },
           ],
           drawers: [
-            { q: "Why √Q?", a: "Charge energy spreads as a cylindrical wave from a long column; geometric spreading scales with distance divided by the square root of charge (square-root scaling)." },
-            { q: "Flyrock causes?", a: "Insufficient front-row burden or stemming, weak zones/cavities in the face, over-charging, and incorrect delay sequencing that leaves holes without relief." },
-            { q: "Airblast?", a: "Air overpressure from venting gases and face movement, measured in dB(L). Controlled with adequate stemming and covering detonating cord." },
+            { q: "Why √Q?", a: "Square-root scaled distance (distance ÷ √charge per delay) is the common form of the predictor; a cube-root form also exists. Equal scaled distance means similar vibration, so charge can rise with the square of the distance." },
+            { q: "Flyrock causes?", a: "Mostly poor design or loading: a burden under about 25 charge diameters, an over-large burden with poor stemming, explosive packed into weak zones or voids, and top priming." },
+            { q: "Airblast?", a: "An air pressure pulse, measured in decibels. Three causes: unconfined explosive such as surface cord, poorly confined charges, and the moving face. Bury the cord and keep burden and stemming adequate." },
+          ],
+          flow: U4L5_FLOW,
+          flowSummary: [
+            "Vibration depends on distance and the largest charge per delay; PPV = K(D/√Q)^−b, with K and b fitted at the site.",
+            "Houses resonate at low frequencies, so DGMS sets the tightest PPV limits below 8 Hz.",
+            "Flyrock and airblast come from poor confinement or design; the 500 m danger zone is warned, sheltered and guarded.",
           ],
           codex: {
             id: "u4-vibration",
             title: "Vibration, airblast & flyrock",
-            bullets: ["V = K(D/√Q)^−b; Q = max charge per delay", "DGMS TC 7/1997 domestic: 5 / 10 / 15 mm/s (<8 / 8–25 / >25 Hz)", "Industrial: 10 / 20 / 25; historical/sensitive: 2 / 5 / 10", "Opencast danger zone 500 m: clearance, shelters, sentries, signals", "Flyrock: front-row burden, stemming, weak zones", "Airblast: stemming, covered surface cord"],
+            bullets: ["V = K(D/√Q)^−b; Q = max charge per delay", "DGMS TC 7/1997 domestic: 5 / 10 / 15 mm/s (<8 / 8–25 / >25 Hz)", "Industrial: 10 / 20 / 25; historical/sensitive: 2 / 5 / 10", "Opencast danger zone 500 m: clearance, shelters, sentries, signals", "Flyrock: burden, stemming, weak zones and voids (stem across them)", "Airblast: bury surface cord, confine charges; avoid collar priming"],
             formulas: [
               { expr: "V = K·(D/√Q)^−b", meaning: "USBM scaled-distance predictor" },
               { expr: "Qmax = [D / (K/V)^(1/b)]²", meaning: "Permissible charge per delay" },
@@ -526,7 +533,7 @@ export const U4: Unit = {
           brief: "Kuccha houses 300 m away; vibration at < 8 Hz. Using site constants K = 1140, b = 1.6, find the largest charge per delay that complies.",
           sim: "u4-vibe",
           goal: { text: "D = 300 m, domestic, < 8 Hz, PPV ≤ 5 mm/s with Q ≥ 90 kg (K 1140, b 1.6)", test: (p, o) => p.D === 300 && p.st === 0 && p.f === 0 && p.K === 1140 && Math.abs(p.b - 1.6) < 1e-6 && o.ppv <= 5 && p.Q >= 90 },
-          insight: "About 100 kg per delay. Electronic detonators let you keep the round size while splitting charge into more delays.",
+          insight: "About 100 kg per delay. Keep the round size by firing fewer holes on each delay, adding delay periods or decking the holes.",
           concept: "MCD design",
         },
         {
@@ -539,7 +546,7 @@ export const U4: Unit = {
           question: "PPV becomes about…",
           options: ["Half", "One-third (2^−1.6)", "One-quarter", "Unchanged"],
           answer: 1,
-          optionWhy: ["Halving would need b = 1; site attenuation here is b = 1.6.", "", "One-quarter is the b = 2 case (2^−2).", "Doubling the distance always lowers PPV; the ground absorbs and spreads the energy."],
+          optionWhy: ["Halving would need b = 1; site attenuation here is b = 1.6.", "", "One-quarter is the b = 2 case (2^−2).", "Doubling the distance always lowers PPV: in the predictor, PPV falls as distance rises."],
           explain: "PPV ∝ D^−b = 2^−1.6 ≈ 0.33.",
           concept: "Distance attenuation",
         },
@@ -587,20 +594,20 @@ export const U4: Unit = {
               options: [
                 { text: "Reduced effective burden at the cavity in the front row let gases vent violently", correct: true, why: "Front-row burden is the main flyrock control." },
                 { text: "Too much stemming", why: "Excess stemming reduces flyrock." },
-                { text: "Long in-hole delays", why: "Not a flyrock cause." },
+                { text: "Long in-hole delays", why: "Long in-hole delays prevent cut-offs; the evidence here points to the cavity in the front row." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "What now?",
               options: [
-                { text: "Suspend similar blasts, report the incident, review the blast design (profile the face, adjust front-row charges/stemming), and enforce the danger zone with shelters, guards and warning signals", correct: true, why: "Investigation and corrective action before resuming; danger zone clearance is mandatory." },
-                { text: "Increase the danger zone to 600 m and carry on unchanged", why: "Treats the symptom; the cause remains." },
-                { text: "Blast only at lunch time", why: "Does not address the cause." },
+                { text: "Stop similar blasts; measure and record the throw; review the design (front-row burden and stemming, stem across cavities and weak zones); keep the danger zone warned, sheltered and guarded", correct: true, why: "Excessive flyrock usually means a design or loading fault: find and fix it before blasting resumes, and record abnormal throws." },
+                { text: "Increase the danger zone to 600 m and carry on unchanged", why: "A bigger zone treats the symptom; the cavity in the front row is still there." },
+                { text: "Blast only at lunch time", why: "Blasting at busy times changes how neighbours perceive vibration; it does nothing about flyrock." },
               ],
             },
           ],
-          debrief: "Measure the face (laser profiling) before loading the front row; flyrock is a design failure.",
+          debrief: "Check the front-row burden and the face before loading; excessive flyrock most often comes from poor design or loading.",
           concept: "Flyrock control",
         },
       ],
