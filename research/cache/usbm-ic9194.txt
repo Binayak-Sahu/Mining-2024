@@ -1,0 +1,2500 @@
+Bureau of Mines Information Circular/1g88
+
+Surface Subsidence Over longwall Panels
+in the Western "United States-Final
+Results at the Deer Creek "Mine, Utah
+By Frederick K. Allg.aier
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+
+Information Circular 9194
+
+Surface Subsidence Over Longwall Panels
+in the Western United States-Final
+Results at the Deer Creek Mine, Utah
+By Frederick K. Allgaier
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+
+Donald Paul Hodel, Secretary
+BUREAU OF MINES
+
+T S Ary, Director
+
+Library of Congress Cataloging in Publication Data:
+
+Allgaier, Frederick K.
+Surface subsidence over longwall panels in the western United States.
+(Information circ\l1ar; 9194)
+Includes bibliographies.
+Supt. of Docs. no. : I 28.27:9194.
+1. Mine subsidences-Utah. 2. LongwaU mining-Utah. I. Title. n. Series: Information circular (United States. Bureau of Mines); 9194.
+
+TN295.U4
+
+[TN310]
+
+622 s £622'334]
+
+88-600106
+
+CONTENTS
+
+Abstract........................................................................
+
+1
+
+Introduction •. _.~
+••.•.•.....••••.
+e .••••••••••••••••••••••••••••
+"..
+• • • • • • • • • •• • ••
+• •
+Acknowledgments. • • • • . • • • ••• • • • • • • • . • • • • • • • • • • • • • . • • • . • • • . . . • • • • • • . • • • . .••.• • . •
+Deer Creek Mine study site •••••••••••••••••••••• ~.............................
+Deer Creek Mine p·lan ••.•••••••••.•••••••.•••..•.
+'•••.••.•••.•.••••
+-. • . • • . • • . • • • • . •
+
+2
+2
+2
+3
+
+Subsidence monitoring network.................................................
+
+6
+
+Subsidence monitoring surveys ••••••••••••••••••••••••••••••••••••••
+~..........
+Subsidence profiles • • • • • • • •• • •• • •.•• • • •• • • • • • • • • • • • • • • • • • • • • • • • • • • • • • •• •• • •• • • •
+Angle of draw ••••.••••••••.••.••.••.••••••••.••••••••.•.••••••.••.•.•
+.,.........
+
+6
+7
+10
+
+Subsidence development........................................................
+Critical width................................................................
+Conclusions...........•....
+~......•...........•.....
+.,.. .,
+'..
+Appendix.--Measured subsidence values plotted in figures 5 and 6..............
+
+10
+12
+15
+17
+
+ILLUSTRATIONS
+1.
+2.
+3.
+
+Project
+
+location
+
+map •••••••••••••••••••••••••••••••••••••••••••••••••••••
+
+Generalized overburden stratigraphy ••••••••••••••••••••••••••••••••••••••
+Deer Creek Mine plan with subsidence monuments shown as dots •••••••••••••
+4. Face positions and survey dates ••••••••••••••••••••••••••••••••••••••••••
+5. Subsidence p,rofiles••••••••••••••••••••••••••••••••••••••••••••••••••••••
+6. Transverse subsidence profile ••••••••••••••••••••• ~••••••••••••• '•••••••••
+7. Surface elevation profile above panel 6E•••••••••••••••••••••••••••••••••
+8. Transverse surface elevation profile •••••••••••••••••••••••••••••••••••••
+9. Subsidence contours relative to face positions •••••••••••.••••••'••••••••••
+10. Subsidence development for panel midpoints •••••••••••••••••••••••••••••••
+11. Critical mining widths from NCB and Deer Creek Mine ••••••••••••••••••••••
+12. Deer Creek Mine extraction width and subsidence profile ••••••••••••••••••
+
+3
+4
+5
+6
+8
+8
+9
+9
+
+11
+
+12
+14
+15
+
+UNIT
+
+OF MEASURE ABBREVIATIONS USED IN THIS REPORT
+
+ft
+
+feet
+
+pct
+
+percent
+
+in
+
+inch
+
+yr
+
+year
+
+SURFACE SUBSIDENCE OVER LONGWALL PANELS IN THE WESTERN
+UNITED STATES-FINAL RESULTS AT THE DEER CREEK MINE, UTAH
+
+By Frederick K. Allgaier 1
+
+ABSTRACT
+This report presents the final data from a 5-yr Bureau of Mines study
+designed to determine the surface subsidence characteristics resulting
+from longwall coal mining in a geologic environment common to the Western United States. It includes a description of the geologic setting of
+the study site, the mine plan, measurement techniques, and. results of
+the monitoring program. Measured subsidence values were obtained over
+four adjacent longwall panels. Major subsidence characteristics such as
+longitudinal and transverse profiles, angles of draw, time-related subsidence development, and critical width are discussed. The maximum subsidence value of 5.8 ft was 68 pet of the mining thickness. The average
+angle of draw was 30°. Subsidence at the center of the first panel continued for 46 months following undermining. The lengths of the longwall
+panels precluded a definitive determination of the critical width and
+maximum possible subsidence.
+
+1Supervisory mining engineer, Denver Research Center, Bureau of r""illes, Denver, CO.
+
+2
+
+INTRODUCTION
+This report is the second and concluding 'part of a Bureau of Mines study
+of surface subsidence . characteristics
+resulting from longwall coal mining at
+the Deer Creek Mine in Emery County, UTe
+The first part was published as Bureau
+Information Circular (IC) 8896, entitled
+"Surface Subsidence Over Longwall Panels
+in the Western United States. Monitoring
+Program and Preliminary Results at the
+Deer Creek Mine, Utah."2
+The study involved the measurement of surface movements above the Deer Creek Mine, owned by
+Utah Power and Light Co. (UP&L), Salt
+Lake City, UTe Geologic and mining information was supplied by UP&L.
+An objective of the Bureau's subsidence
+research program is to provide a means of
+predicting surface subsidence so as to
+maximize resource recovery while conserving surface land values.
+In order
+to adequately characterize subsidence in
+the United States and develop predictive
+technology,data
+must first be obtained
+from a sufficient number of representative sites. The mining and geologic
+
+conditions at the Deer Creek Mine are
+representative of many
+western coal
+mines; therefore, the results of this
+study are expected to be applicable to
+other western mining areas.
+The minimal amount of subsidence data
+available from the Western United States
+is due to a lack of research efforts. In
+many cases, data obtained by mining companies may not be available to other
+researchers. There are very few published case history subsidence investigations from active mining areas in the
+Western
+United States. This limited
+availability and distribution of subsidence information and data have hindered
+both the development of subsidence technology, and the efforts of mining companies to comply with the Surface Mining
+Control and Reclamation Act. The data
+from this study can be used to develop.
+new prediction methods or to modify existing methods so that more accurate
+estimates can be made of subsidence under
+similar conditions in the Western United
+States.
+
+ACKNOWLEDGMENTS
+The Utah Power and Li.ght Co. provided
+valuable assistance' in conducti.ng this
+research. In particular, Don Dewey, Director of Special Projects, Chris Shi.ngleton, Di.rectorof Technical Services,
+and Rodger Fry, Director of Exploration,
+
+made significant contributions to the
+project•. Without the access they provided to company property, mine plans,
+survey data, drill logs, and other information relating to the Deer Creek Mine,
+thi.sstudy could not have been conducted.
+
+DEER CREEK MINE STUDY SITE
+The Deer Creek Mine is located on the
+Wasatch Plateau in central Utah approximately 10 miles west of the town of Huntington (fig. 1). The study site area is
+located over four adjacent longwall panels.
+The surface elevation of the study
+area averages 9,100 ft, and the topography Ls generally rolling, with a maximum
+ground slope of 45 pet.
+
+Two major coal seams are being mined in
+this area, the Blind Canyon and the
+Hiawatha. The Deer Creek Mine is located
+in the Blind Canyon coal seam which is
+approximately 50 ft above the Wilberg
+Mine in the Hiawatha coal seam.
+. The overburden consists mostly of sandstones and interbeds of siltstone and
+sandst one,
+The total percentage of
+
+2Allgaier, F. K. Surface Subsidence
+Over Longwall Panels in
+the Western
+United States. Monitoring Program and
+
+Preliminary Results at the Deer
+Mine, Utah.
+BuMines
+IC 8896,
+
+-~-----------------
+
+24 pp.
+
+Creek
+1982,
+
+3
+
+To Price
+Car bon _County
+Emery County
+
+Deer Creek
+Mine study
+site
+
+FIGURE 1.-Projeet location map.
+
+sandstone in the overburden is 45 pct,
+with 35 pct occurring in thick beds (fig~
+2). The Deer Creek Fault is located near
+
+the east
+end of the
+study panels;
+however, there are no faults crossing the
+panels (fig. 3).
+
+DEER CREEK MINE PLAN
+The mine plan for the portion of the
+Deer Creek Mine involved in this study
+consists of four adjacent longwall panels
+that were retreat mined from east to west
+in the sequence 5E through 8E (fig. 4).
+There were room-and-pillar sections mined
+to the north (4E) and south (9E) of the
+longwall panels.
+To the north of panel
+5E, section 4E was mined with a total
+mitiingheight of 10 ft.
+Section 4E was
+mined prior to panel 5E. Pillars were
+not mined in section 4E, and the extraction was 52 pct. North of section 4E was
+a 200-ft-wide barrier pillar and then
+another
+room-and-pillar section, 3E,
+which had an extraction of 50 pct. South
+
+of panel 8E, a room-and-pillar section,
+9E, was mined after completion of the
+longwall panel 8E.
+Panel 8E was completed in January 1983, and section9E
+was completed in January 1984.
+The
+extraction in
+section 9E was 52 pet.
+Subsidence over panel 8E stabilized prior
+to any effect from mining in 9E.
+The
+four longwall panels involved in this
+study were partially undermined by longwall panels in the Wilberg Mine after
+subsidence measurements were completed.
+Undermining began below panel 5E in Apr;i1
+1982. The transverse line of subsidence
+monuments was undermined
+in November
+1982. The data presented in this report
+
+4
+
+DEPTH, LITHOLOGY
+ft 0 .....,~""'T:":r.-:'':''I
+
+. ...
+
+500---=-.~.~.-,--:.~..•..•
+~
+"
+
+.. .. .. •.
+
+.•
+
+... '. .
+'Ii
+
+550-.
+
+".
+
+•
+
+·.·.·i·.~·:'.
+
+••
+
+I.
+
+' .•
+
+Ii"
+
+••••
+
+"
+
+=':.".:
+
+":'
+
+Castlegate
+Sandstone
+
+1,150 , .... ~•.
+
+---------'---
+
+---
+
+.'" ....
+. •.- .
+
+•••
+
+'0 •
+
+.••••
+
+",
+
+'"
+
+~200 ••••
+-oy:.-~ ••••
+-=:"="iI.I
+
+. :.• ',';.. ......•
+': .; ,-. ."
+.
+
+'
+
+'
+
+150
+
+650.,...·....:·_·_· •.•._•.:...
+·1 ••••. -
+
+200
+
+---._
+700- __
+
+.••.
+
+..
+
+1,250
+
+••••
+
+,e"
+
+e,
+
+•• "
+
+•.•
+
+1,300
+250
+
+---
+
+1,350-+---300
+
+1,400-t-· ..•..
+·--=-·&..· :....:.
+.•.•.•
+350
+
+"""I"
+
+850----_
+1,450r---
+
+-'-_._.900---------------
+
+400
+
+450
+
+--~-~----
+
+····1
+
+i :.,'>.
+.. ~
+;
+•. :~
+•.:::'::
+:.:: ::: .•..: .•.:
+
+••.• : c , • :
+." ... ':: :..
+
+500
+
+Blind Canyon
+coal seam
+
+Castleoate
+Sandstone
+
+1,550
+
+-----'--
+
+1,600••••
+
+~050-
+
+I;.: :·::1 Sand stone
+~~
+
+Siltstone
+
+§§1 Mudstone
+•
+
+I---::,-=-~__
+
+~OOO-J-_--
+
+LEGEND
+
+I I Interbeds
+
+1,500
+
+Coal
+
+f:-;t·~l
+... Alluviu m
+FIGURE2.-Generalized overburden stratigraphy.
+
+1,627·-0-..:..:..-:.....;:..:.....::...;..,,;,
+
+5
+
+000000
+
+ODDOOOOOnOOODDOOOOOOOdOO~~
+
+__ ~
+
+OOOODO
+OdODD 0 Section 4EOOOOa [1000000000000000,----=,
+OOOOOOOOaOODODnOOOOnODODan~ODOOOOOOOOOOOOODOD
+OOODOOnOOOoooOOOOOOOOOOO
+EJ~OODODDODODODOOOODO
+00000
+ODOQoQ
+
+000
+
+00
+
+Panel 5E
+0
+C50
+DOOOO
+C40
+C30
+oPI3
+ooo~dntl~ooooooooooooooooooooooooooooo~Booooooooooo
+
+DQDoO
+
+DO
+
+. C20
+
+°P12
+
+CIO
+
+CI
+
+FlO
+
+FI
+
+1)0
+
+oOOD9Pogg§§§~§gg~g~a~~ggg~§g§gg§g~g
+oaOow .
+qOODD
+00000
+
+E50
+ooo~~~B~oOO
+
+0
+
+E40
+
+Panel 6E
+0
+E30
+0
+ooooooooooo@ooooooooooooo
+
+OOOOON
+qOODOUOtS
+
+DO nna 00 [Jc:::Jc:::::lt=l===c::3r:::>OC:>C1
+000000
+
+000000
+~~W~~
+
+Panel 7E
+F30
+
+F40
+
+DoD 0 D 00 [] 0 0 Q <=I <= c::> <:;I
+ODoad [JOD 0
+G50 nnODooD
+G40
+""tl"rldOb'J'b0 0 00
+
+00000000000
+
+oP20
+
+0 0 0 00
+
+0 ~ 00
+
+0 000
+
+8RR!:i§
+
+Section 9E
+
+Q~" tj~%~~~<:>
+
+D
+
+C7
+
+Panel BE
+G30
+
+~~~~~t::i~&
+
+0
+
+Oil
+
+G20
+0 0 0 00
+
+0 00
+
+0
+
+~
+
+GI
+
+GIO
+
+o
+
+000000000
+
+t:J
+== =~t=:S==c::>O ~o
+
+0
+
+•••••
+0
+
+Room-and- ~ pillar
+
+g~~ & !:l§g~~~~<>
+
+c
+
+extraction
+
+o
+:>.
+c
+o
+
+0 P30
+
+U
+
+.r----;::::tor=:::=::::::::::::========:::::::~1
+
+.:w:
+CI>
+CI>
+
+Og~~~~~~~f~<>~
+
+00000
+
+F20
+
+. ...•
+0
+<='t::Ic::l==
+=~ c:=o t::1I::::;I c:I C c::> = =0 c::3 c::I Coc
+
+~DOOODO~
+~CJSlQO Dol2==c:::u:::::'c:lt:::J..::::2c::>==t::::I
+
+ODooa
+
+o
+°pl
+
+DDooo
+
+l:l
+
+0
+0
+
+~P17
+
+DaODO nununs
+
+.
+
+0
+
+E20
+
+00000000000008000000000000
+
+OCloalJOOOO
+
+o
+
+0
+
+~!1~~~Z~
+. ~l;)<:Jtf¢f>o;
+
+0
+
+~1:Jr:j~~<:>~•.....-cr---------~
+Cl 0Q~C)~<.><7 0
+rJD.
+
+U
+
+o
+
+0
+
+0
+
+...
+
+Room-and-pillar extraction
+•...
+' _.__
+
+500
+
+C
+
+---'I
+
+~
+
+Scale. ft
+
+0tJ~
+
+FIGURE 3.-Deer Creek Mine plan with subsidence monuments shown as dots.
+
+were obtained prior to surface movements
+caused by mining in the lower seam and do
+not include any multiseam effects.
+Panel 5E was developed using three
+entries; the remaining three panels were
+developed with two entries. Entries 18
+ft wide were driven on 50-ft centers with
+crosscuts on 100-ft centers. Dimensions
+of the mined areas of the four panels are
+as follows: 5E, 480 by 2,500 ft; 6E, 540
+by 2t500 ft; 7E, 500 by 2,450 ft; and 8E,
+
+520 by 2,300 ft. The average depth
+cover over the four panels was 1,500 f
+Mining in panel 5E began in December
+1979, and panel 8E was completed in January 1983. Face positions for each month
+during the mining period are shown in
+figure 4.
+The average distance the face
+moved per month in the four panels was
+220 ft, including the time it took to
+move equipment between panels.
+
+6
+
+Angleofdraw
+250
+Dec
+79
+
+[Oct
+79
+
+Nov
+79
+
+!
+
+Angle.of draw
+!
+Panel
+Jut 'Jun May
+
+Aug
+79
+
+Oct
+80
+
+Sap
+80
+
+I
+
+400
+I
+
+I
+
+79
+
+Apr
+80
+
+Mar
+80
+
+Feb 6E
+80
+
+Aug JulJun May
+80 80 80 80
+
+!
+
+~! !
+
+~
+
+Feb Jan Dec Nov Oct.Sep Aug
+82 82 81 81 81 81 81
+
+Jul
+81
+
+Jan Dec Nov Oct
+83 82 82 82
+
+o
+
+79
+
+28°
+
+~
+
+~~
+
+Mar
+82
+
+5E
+
+79
+
+! ! ~b
+
+~
+
+Jan Dec Nov
+81 80 80
+
+Sep
+79
+
+~
+
+Sep
+82
+
+Aug
+82
+
+Jul
+82
+
+Jun Mar
+81 81
+
+Jun
+82
+
+35°
+Angle of draw
+
+~
+-N7E
+
+Feb
+81
+
+~
+
+8E
+
+LEGEND
+Surveydates
+
+!
+
+Scale,ft
+FIGURE 4.-Face positions and survey dates.
+
+SUBSIDENCE MONITORING NETWORK
+The subsidence monitoring network consists of lines of survey monuments located over the longitudinal axis of each
+panel and a transverse. monument line
+across the centers of the panels (fig.
+3). Monument spacing was 100 ft except
+over panel BE, where 50-ft spacing was
+used over the edges of the panel. The
+purpose of the reduced spacing was to
+provide a comparison of angle-of-draw
+calculations for 50- and 100-ft monument
+spacings.
+Subsidence monuments were constructed
+of either l-in-diam steel rods or 1.5-indiam steel pipes. Monuments were driven
+
+to a depth of between 3 and 4 ft,
+depending on the depth of the soil cover. Approximately 6 in of the monuments
+extendeCiabove the ground to accommodate
+the survey target used in the horizontal
+position surveys.
+Vertical movement of
+the monuments due to frost heave or other
+local soil conditions did not exceed
+0.03 ft, the accuracy of the elevation
+surveys. This va~ue is the average standard deviation of the elevations for all
+nonsubsiding monuments over the duration
+of the project. Any vertical movement of
+the monuments not caused by subsidence
+was less than this value.
+
+SUBSIDENCE MONITORING SURVEYS
+Initial base line locations were determined following installation of the subsidence monuments and prior to any subsidence activity. Horizontal coordinates
+
+for each monument were established by
+traverse survey procedures from control
+stations with known coordinates, which
+were located on stable ground beyond
+
+7
+
+the subsidence areas. Traverse. surveys
+were used only when horizontal coordinates were required in addition to elevations. The majority of the periodic surveys conducted during subsidence activity
+needed only to establish elevations for
+the subsidence monuments. For these surveys, elevations of the monuments were
+determined using third-order direct level
+surveying techniques.3 Closed loops were
+run from a stable control point into the
+subsidence area and then back to the
+control point.
+Periodic monitoring surveys were performed on a monthly basis while the site
+was accessible during the summer months;
+the site was typically inaccessible from
+November to June because of snow cover.
+The lack of data for these time intervals
+did not adversely affect the overall
+
+results of the project because adequate
+data were obtained during the summer
+months over the 5-yr monitoring period
+to establish the subsidence profiles. A
+total of 26 surveys were conducted·during
+the study, including a baseline survey
+prior to mining (fig. 4).
+Data from each survey were stored as
+separate computer files, which were compared to other surveys to produce numerical records of the subsidence, such as
+coordinate or elevation differences, or
+were plotted as subsidence profiles, subsidence contours, plan plots of the monitoring network, and horizontal vector
+plots.
+Additional details on the sur-·
+veying techniques, equipment, and accuracy are contained in
+the preliminary
+report on this study, published as Bureau
+IC 8896.
+
+SUBSIDENCE PROFILES
+The final longitudinal subsidence profiles for panels 5E, 6E, 7E, and BE are
+shown in figure 5, and the final transverse subsidence profile across the midpoints of the panel leng.ths'.isshown in
+figure 6.
+Data for these profiles are
+contained in the appendix.
+The maximum subsidence measured over
+the four panels was 5.8 ft, which occurred Over panel 6E at stationP6 on the
+transverse monument line.
+This point is
+approximately 200 ft north of the center
+of the four panels.
+The 5.8 ft represents 68 pct of the average extraction
+height of 8.5 ft over the four panels.
+It is apparent from the transverse subsidence profile crossing the four panels
+(fig. 6) that the chain pillars between
+panels crushed out to some degree and did
+not significantly reduce the subsidence
+above the pillars. There are no characteristic undulations or bumps in the subsidence profile that would occur above
+the pillars if they remained stable.
+
+The maximum change in overburden depth
+due to topography is 175 ft along the
+panel lengths and 160 ft across the panel
+widths.
+Figure 7 shows the surfaceelevations over panel 6E, which is typical
+of the overburden variations over the
+four panels; maximum overburden occurs
+near the center of the panel lengths and
+decreases toward both ends. Figure 8
+shows the overburden variation across the
+panels.' The maximum overburden occurs
+over panel 5E and the minimum over panel
+8E; the elevation difference is approximately 160 ft.
+This difference is approximately ,11 pct of the average overburden depth and should have
+little
+effect on the magnitude of subsidence or
+the shape of the subsidence profile. For
+example, using the National Coal Board
+(NCB) prediction method,4 this change in
+overburden across a l,500-ft-wide opening
+would change the subsidence factor by
+only 0.005•.
+
+3U.S. Department of Commerce. Classification, Standards of
+Accuracy, and
+General Specifications of Geodetic Control Surveys. Rockville, MD, June 1980,
+12 pp.
+
+4National Coal Board, Production Department.Subsidence
+Engineers' Handbook. London, 1975, 111 pp.
+
+8
+
+C50
+
+C45
+
+C40
+
+C35
+
+C30
+
+C25
+
+C20
+
+CI5
+
+CIO
+
+C5
+
+E50
+
+CI
+
+E45
+
+E40
+
+E35
+
+E30
+
+E25
+
+E20
+
+EIO
+
+3,000
+
+4.000
+
+E5
+
+EI
+
+B
+
+A
+
+2
+
+3
+
+4
+
+4
+
+5
+
+. ::
+
+u.i
+
+Panel6E
+
+Panel 5E
+G
+
+Q
+
+U
+Z
+
+3,000
+
+2,000
+
+I,oOQ
+
+4,000
+
+5,000
+
+6
+0
+
+FI
+
+G50
+
+2,000
+
+1.000
+
+5;001;)
+
+W
+
+0
+
+iii
+
+F45
+
+F40
+
+F35
+
+F30
+
+F25
+
+F5
+
+F20
+
+G45
+
+G40
+
+G35
+
+G30
+
+G25
+
+G20
+
+GIS
+
+610
+
+65
+
+61
+
+CD
+
+='
+
+III
+0
+
+C
+
+2
+
+2
+
+3
+
+4
+
+4
+
+5
+Panel BE
+
+Po •• 17E
+6
+
+0
+
+2,000
+
+1,000
+
+3,000
+
+6
+
+DISTANCE,
+
+FIGURE 5.-Subsidence
+
+1,000
+
+0
+
+5.000
+
+4.000
+
+2.000
+
+3.000
+
+ft
+
+profiles. A, panel5E; B, panel6E; C, panel7E; D, panel8E. Shaded areas indicate unmined coal.
+
+P30
+
+.•..
+
+lLi3
+u
+z
+W4
+o
+en
+m5
+:::>
+en
+6
+
+BE
+
+o
+
+4.000
+
+1,000
+
+7E
+
+2,000
+
+6E
+
+5E
+3,000
+
+DISTANCE, ft
+FIGURE 6.-Transverse subsidence profile. Shaded· areas indicate coal pillars.
+
+4,000
+
+5,000
+
+9
+
+9,180r----,.------r---..,...---..------,r-~-_r---__r_---.__--____,r_--__,
+
+9,140
+
+.•..
+
++-
+
+9,100
+
+o
+I
+
+z
+
+I
+
+Scale,ft
+
+o
+f-
+
+400
+,
+
+9,060
+
+§:
+w
+...J
+W
+
+8,940 L..L-l......1-L..L....L....1-L-l....L....1-J-L-l......L....L..L-l......L....JI.......L-l......L....JI.......L.....1-...L....L-L.....1-...L....L......L....L-..l-JL......L.....1-..L...IL......L-L-...L.....JL......L.....L....&-.L..:I
+EIO
+E45
+E40
+E30
+E25
+E20
+EI5
+E50
+E35
+SUBSIDENCE
+FIGURE 7.-Surface
+
+elevStion
+
+E5
+
+MONUMENTS
+profile above panel &E.
+
+9,160
+9,120
++.•..
+
+z
+09,080
+
+~
+
+'j 9,040
+w
+
+9,100
+
+o
+I
+
+I
+
+400
+I
+
+Scale,ft
+8,960
+
+rPanel 5E-j
+6E-lI--Panel
+7E-1 ~ Pa~el 8E-j
+8,920p[.16....L!.....L......l-...I-PJ.12-i......L....L......l-.LJ.....J......:;WW......L....L...J.....L..L...l-...I-J......L.....:LuI..1..J...LJ....L.J....a....l..u..~L..1.J...1
+.
+P7
+P2 .
+P20
+P25
+P30
+P35
+SUBSIDENCE
+FIGURE 8.- Transverse
+
+MONUMENTS
+
+surface elevation
+
+profile.
+
+10
+ANGLE OF DRAW
+The angle of draw from a vertical reference was calculated for-each end of the
+four panels and for the transverse monument line extending beyond the south edge
+of panel 8E. The calculated angles of
+draw are shown on figure 4.
+Angle-of-draw calculations
+are very
+sensitive to the accuracy of the surveys
+used to
+measure
+vertical
+movement.
+Assuming the overburden depth and the
+location of the limit of mining are
+known. the angle of draw is dependent on
+locating the point of zero subsidence.
+The more accurate the surveys. the farther the point of apparent ze~o subsidence moves away from the mined area,
+t hus resulting
+in
+larger
+calculated
+angles of draw.
+Conversely, less accurate surveys result in smaller angles of
+draw.
+Elevations
+used
+to calculate
+angles of draw were determined by trigonomefric and differential leveling.
+The
+average standard deviation for elevations
+of nonsubsiding monuments was 0.08 ft for
+trigonometric leveling and 0.03 ft for
+differential leveling.
+Another factor that can affect the
+angle-of-draw calculations is the spacing
+of the subsidence monuments.
+Monument
+spacing was 100 ft over pane Is 5E, 6E,
+
+and 7E and 50 ft over panel 8E. The
+effect of reduced monument spacing is to
+reduce the distance over which the point
+of zero subsidence is interpolated.
+Reduced monument spacing can improve the
+accuracy of the angle-of-draw determination, but will not tend to increase or
+decrease its magnitude.
+The average of
+the eight angles of draw beyond the ends
+of the panels, and the one angle of draw
+at the end of the P line of monuments
+south of panel 8E is 30Q•
+At the east ends of the panels, the
+su~sidence profiles cross the Deer Creek
+Fault.
+The expected effect of the fault
+would be to reduce the angles of draw.5
+A comparison of the angles on either
+ends of the panels does not support this
+expectation.
+On two panels, the angles
+are smaller on the east ends, and on the
+other two panels, the angles are smaller
+on the west ends. Although there is no
+major effect on the angle-of-draw values,
+the fault did change the shape of the
+.subsidence profiles. On each of the four
+longitudinal profiles, there is a distinct step or increase in slope of the
+profiles between monuments 10 and 13
+(fig. 5).
+
+SUBSIDENCE DEVELOPMENT
+Over the first mined panel; 5E, subsidence did not occur at.the surface until the face had retreated between 550
+and 1,050 ft.
+Subsidence continued to
+occur over this panel for approximately 4
+yr as the three panels to the south were
+mined.
+The progression of subsidence
+over the four panels as a function of
+face position is shown on a _series of
+subsidence contour plots (fig. 9). Figure 9F represents the final subsidence
+values.
+The timing, rate, and duration of subsidence over the four panels is illustrated in
+figure 10. The
+subsidence
+values near the midpoint of each panel
+length (monument 27) are plotted against
+time. Initial
+subsidence at the mid~
+points of the first and second panels
+
+mined occurred at 3 and 2 months, respectively, after the points were undermined.
+Initial subsidence at the midpoints of
+the third and fourth panels mined preceded undermining by 3 and 11 months,
+respectively. Subsidence at the midpoint
+of panel BE began as the face passed
+under the midpoint of the adjacent panel,
+7E.
+The length of time from undermining to
+final subsidence became progressively
+shorter from the first through the last
+panel.
+It took 46 months for monument
+C27 to reach final
+subsidence after
+it had been undermined, while monument
+5Lee, A. J. The Effect of Faulting on
+Mining Subsidence. Min •. Eng., London,
+v. 125, 1965-66, pp. 735-745.
+
+11
+
+1.0 0.6
+0.1
+
+0.2
+
+.0.2
+
+0.1
+Panel
+
+Panel
+
+5E
+
+5E
+
+6E
+
+6E
+
+7E
+BE
+
+7E
+
+!~,. ======~I
+o
+
+1
+
+1
+
+500
+
+1,000 8 E
+
+''----''----:':- ....•'
+Scale, ft
+
+A September
+0.4
+
+Panel
+
+5E
+
+BJuly
+
+1979
+1.2
+
+1.6
+
+2.0
+
+1980
+
+0.8
+0.5 1.0 1.5 2.0
+
+~'V
+
+2.0 1.5 1.00.5
+
+Panel
+
+5E
+
+6E
+
+6E
+
+7E
+
+I;::::::::::============~I
+
+BE
+
+1__
+
+7E
+
+1
+
+C November
+1.0
+
+8E
+
+o March 1981
+
+1980
+2.0
+
+2.0
+
+1.0
+
+1.0 2.03.0
+
+Panel
+
+Panel
+
+5E
+
+5E
+
+6E
+
+6E
+
+7E
+
+7E
+
+8E
+
+8E
+
+£ June 1982
+
+F January
+
+FIGURE 9.-Subsidence
+
+3.0 2.0
+
+1.0
+
+1983
+
+contours relative to face positions. Shaded areas indicate mined portions of the panels.
+
+12
+
+"i
+
+'0
+C)
+
+'0
+C)
+
+'E~
+
+'E~
+
+'E~
+
+'0
+
+'0
+
+C
+
+C)
+'0
+
+'0
+
+::J
+
+C
+
+::J
+
+C
+
+::J
+
+C
+
+I'N
+
+I'N
+W
+
+I'N
+
+I'N
+
+c
+
+Q)
+
+(.)
+
+c
+
+'0
+
+Q)
+
+6
+
+Q)
+
+e
+
+c
+
+"e~
+Q)
+
+::J
+
+LL.
+
+~
+
+12 months
+
+~
+c::
+
+IE------=-=:-=---.,...,....----~~
+20.5 months
+
+._
+ell
+
+tE---------'---~--------------~_g
+36 months
+ell
+
+IE--------------------------..,..------:~E
+46 months
+
+~
+";C
+c
+
+~
+1981
+TI ME, months
+
+1982
+
+1983
+
+.FIGURE 10.-Subsidence development for panel midpoints.
+
+G27 reached final subsidence
+in only
+12 months.
+Although
+the elapsed time
+between undermining and final subsidence
+varied greatly, the midpoints stabilized
+
+at the final subsidence values at nearly
+the same point in time, between July and
+September 1983.
+
+CRITICAL WIDTH
+An important parameter to be investigated in this study was the critical
+extraction width.
+The critical width is
+the minimum dimension
+of an extraction
+area required to cause maximum possible
+subsidence in the center of the area, and
+is represented as a function of the seam
+depth.
+For instance,
+in British
+coalfields the critical width is 1.4 times
+
+the depth of the seam. 6
+When an extraction area increases and the minimum
+dimension reaches the critical width, the
+point at the center of subsidence profile
+will reach maximum
+possible subsidence.
+As the minimum dimension of the extraction area exceeds the critical
+width and
+6Work cited in footnote
+
+4.
+
+13
+becomes supercritical,
+the subsidence
+profile assumes a characteristic flatbottomed shape, with more than one point
+reaching maximum possible subsidence.
+The extraction area at the Deer ~reek
+study site is nearly square. The extraction width across the four panels, 2,400
+ft, is approximately equal to the average panel length of 2,432 ft.
+The shape
+of the transverse
+subsidence profile
+(fig. 6) indicates that the Deer Creek
+Mine extraction area
+is subcritical.
+There is no indication that the profile
+is beginning to flatten out near the
+center; therefore, the criti.cal width is
+greater than the final extraction width
+of 2,400 ft.
+Using the average overburden depth of 1,500 ft, the critical
+width is at least 1.6 times the depth.
+Further mining to the south would increase the extraction width beyond the
+panel lengths, and the transverse profile
+would have a flat bottom; however, the
+subsidence at the center of the panels
+would continue to be constrained by the
+length of the panels and would not be
+expected to increase beyond the maximum
+measured value of 5.8 ft.
+Because the
+panel lengths are not greater than the
+extraction width required to cause the
+transverse profile to flatten out, a
+determination of the critical width, and
+thus, the maximum possible subsidence
+cannot be made.
+Mining did occur south
+of the study panels in the 9E room-andpillar section.
+During the time 9E was
+being mined, the center of the transverse
+profile was affected by longwall mining
+in the Wilberg Mine below the Deer Creek
+Mine; thus, it was not possible to differentiate the subsidence due to each
+mining operation.
+The relationship between the angle of
+draw and critical width parameters from
+this site results in a contradiction when
+compared to existing definitions.
+According to the NCB,7 the angle of draw
+7work cited in footnote 4.
+
+can be used to define the critical width;
+the critical width. should be directly
+proportional to the angle of draw (fig.
+lIA). At the Deer Creek Mine site, this
+relationship is not evident (fig. lIB).
+In the NCB case, the angle of draw over
+sol.Ld ; unmined coal can be projected over
+the caved panel to define the critical
+width.
+At the Deer Creek Mine site, the
+angle of draw over solid coal (30°) is at
+least 8° less than the angle over the
+caved panel required to define the critical width (38.6°).
+One explanation for this condition is
+that the Deer Creek Mine extraction area
+is critical or supercritical. This possibility is supported by the fact that
+the angle required to reach the point of
+maximum subsidence, P6, on the transverSe
+profile from the north e~ge of the extraction area is within 1.5° of the average calculated angle of draw (fig. 12).
+If this is the case, the points on the
+profile for a distance of 475 ft south of
+point P6 toward PI should also reach the
+maximum subsidence value of 5.8 ftand
+produce the flat-bottomed profile characteristic of a supercritical extraction
+area.
+The maximum additional subsidence
+required for this condition, As, is 0.5
+ft (fig. 12). This would mean that a
+condition existed that prevented an area
+over panels 6E and 7E from reaching maximum subsidence.
+Strata bridging in one of the massive
+sandstone layers in the overburden, such
+as the Castlegate Sandstone, is one possible explanation for a delay in subsidence at this location.
+This cannot be
+confirmed, because there was no instrumentation in the overburden and because
+the subsidence from subsequent, adjacent
+mining was combined with that from mining
+in a lower seam. A finite-element analysis of the Deer Creek Mine conditions and
+overburden stresses indicated
+that a
+strata bridge could support the overburden load across one panel width.
+
+14
+
+Coal
+
+seam
+
+Critical width = 1.4h
+
+A, National
+
+Coal Board
+
+Ground surface
+
+Critical
+
+width ~ 1.6h
+
+8, Deer
+
+Creek
+
+Coal
+
+seam
+
+Mine
+
+FIGURE 11.~Criticalmining widths from NCB (A) and Deer Creek Mine (B).
+
+Another possible cause of incomplete
+subsidence could be a minimal amount of
+support from the chain pillars. The
+location of these chain pillars relative
+to the transverse subsidence profile
+(fig. 6) is such that they could be preventing the small amount of additional
+subsidence necessary to
+produce the
+
+characteristic flat-bottomed profile of a
+supercritical extraction area. Again,
+because no additional panels were mined
+to the south before the subsidence was
+influenced by mining in the lower seam in
+the Wilberg Mine, this possible cause
+cannot be confirmed.
+
+15
+
+P25
+
+-
+
+P20
+
+PI
+
+P5 P6
+
+PIO
+
+Ground
+
+.•..
+
++-
+
+o
+
+o
+
+o
+
+o
+v
+
+CD
+
+--
+
+c::
+"a
+:::J
+.c
+
+c::
+
+Q)
+
+Q)
+"'0
+
+PI5
+
+••
+••
+
+•..:::J
+
+.c
+
+•..
+
+Q)
+
+>
+
+Q)
+
+o
+
+>
+
+o
+
+7E
+
+6E
+
+FIGURE 12.-Deer Creek Mine extraction width and subsidence profile.
+
+CONCLUSIONS
+.The final maximum subsidence factor was
+0.68, although it cannot beconfitmed
+that this value represents the maximum
+possible subsidence because the extraction dimensions precluded determination
+of the critical width.
+The time required to reach 'final subsidence after undermining can be as much
+as 4 yr owing to adjacent panel effects.
+The average angle of draw was 30°.
+This value can be used to define the
+limit of subsidence beyond the limit of
+mining, but it cannot be gsed to deter-·
+mine the critical width.
+
+A major fault increased the slope of
+the subsidence profile in the vicinity of
+the fault, but did not reduce the late.ral
+extent of.subsidence.
+However, the magnitude of subsidence beyond the fault was
+reduced.
+An area of 315 acres was gradually lowered by mining of the four longwall
+panels. During the 4 yr that subsidence
+was monitored at this site, there was no
+evidence of damage to the land surface,
+vegetation, or drainage patterns. There
+was no visual indication of any surface
+depressions, and no surface cracks that
+
+16
+would adversely affect the foreseeable
+value or use of this land. .The absence
+of tension cracks can be attributed, in
+part, to the fact that the chain pillars
+between panels did not remain stable,
+which would have caused an uneven subsidence profile across the panels.
+Any continuation
+of
+this research
+should begin by making a detailed comparison of these results to other case studies in an attempt to isolate the mining
+or geologic variables controlling specific aspects of the resulting subsidence.
+Future studies should be designed to refine the angle-of-draw estimates obtained
+
+in this study, define the critical extraction width, which is needed to determine the area necessary to cause maximum
+possible subsidence, and obtain meaningful and accurate strain values.
+These
+are the parameters that are the most
+important for predicting the magnitude
+and extent of possible adverse effects of
+subsidence from future mining.
+Once
+these parameters are known, efforts can
+be made to eliminate or mitigate these
+effects through the·engineering design of
+mines and of surface facilities that may
+be subject to subsidence.
+
+17
+APPENDIX.--MEASURED SUBSIDENCE VALUES PLOTTED IN FIGURES 5 AND 6
+Monument
+CI ••••••
+C2 ••••••
+
+C3 ••••••
+C4 ••••••
+
+es ••••••
+C6 ••••••
+C7 ••••••
+
+ca •••.•••
+e9 ••••••
+
+ClO •••••
+CII •••••
+C12 •••••
+C13 •••••
+CI4 •••••
+CIS •••••
+C16 •••••
+C17 •••••
+CI8 •••••
+C19 •••••
+C20 •••••
+C2I •••••
+C22 •••••
+C23 •••••
+C24 •••••
+C25 •••••
+C26 •••••
+C27 •••••
+C28 ••••.•
+C29 •••••
+C30 •••••
+C31 •••••
+C32 •••••
+C33 •••••
+C34 •••••
+C35 ••~••
+C36 •••••
+C37 •••••
+C38 •••••
+C39 •••••
+C40 •••••
+C4I •••••
+C42 •••••.
+C43 •••••
+C44 •••••
+C45 ••.•••
+C46 •••••
+C47 •••••
+C48 •••••
+C49 •••••
+C50 •••••
+u.s. GOVERNMENT
+
+Subsidence,
+ft
+O~I
+.1
+•2
+•2
+.2
+.2
+.3
+•3
+•4
+.4
+.6
+.9
+2.3
+2.6
+2.9
+3.2
+3.6
+3.8
+4.0
+4.0
+4.1
+4.·2
+4.2
+4.3
+4.2
+4.2
+4.2
+4.2
+4.1
+4.2
+4.0
+3.9
+3.6
+2.9
+2.1
+1.6
+1.1
+.8
+.6
+.4
+•3
+.2
+.1
+•1
+.0
+.0
+.1
+•1
+.0
+
+.0
+
+Monument
+
+Subsidence, Monument
+ft
+
+El ••••••
+
+Fl ••••••
+
+0.0
+•0
+E3 ••••••
+•0
+E4 ••••••
+.0
+E5 ••••••
+•0
+E6 ••••••
+•0
+E7 ••••••
+.1
+ES ••••••
+•1
+E9 ••••••
+•1
+ElO •••••
+.1
+Ell •••••.
+.2
+E12 •••••
+.5
+E13 •••••
+.9
+E14 •••••
+2.3
+ElS •••••
+2.8
+E16 •••••
+3.1
+E17 ••.••• 3.4
+E18 •••••
+3.6
+E19 •••••
+3.9
+E20 •••••
+4.1
+E2l ••••• 4.2
+E22 ••••• 4.4
+E23 •••••
+4.6
+E24 •••••
+4.8
+E25 ••••• 4.9
+E26 •••••
+5.0
+E27 •••••
+5.1
+E28 •••••
+5.2
+E29 •••••
+4.9
+E30 ••••• 4.9
+E31 ••••• 4.8
+E32 •••••
+4.7
+E33 ••••• 4.4
+E34 •••••
+3.8
+E35 •••••
+3.0
+E36 •••••
+2.0
+E37 •••••
+1.2
+E38 •••••
+.8
+E39 •••••
+.6
+E40 •••••
+•5
+E41 •••••
+.4
+E42 •••••
+•4
+E43 •••••
+.3
+E44 •••••
+•2
+E45 •••••
+•2
+E46 •••••
+.1
+E47 •••••
+.1
+E48 •••••
+.1
+E49 •••••
+.0
+ESO •••••
+.0
+E2 ••••••
+
+J>RINTING OFFICE: 1988 -
+
+547.(J()()/SO,066
+
+Subsidence, Monument
+ft
+
+0.1
+.1
+F3 ••••••
+.1
+F4 ••••••
+.1
+F5 ••••••
+.1
+F6 ••••••
+•1
+F7 ••••••
+•2
+F8••••••
+•2
+F9 ••••••
+.2
+FlO•••••
+.2
+FIl •••••
+.2
+FI2•••••
+.3
+F13•••••
+.6
+F14•••••
+1.8
+FIS•••••
+2.5
+F16 •••••
+2.9
+F17•••••
+3.5
+F18 •••••
+4.3
+FI9•••••
+4.9
+F20 •••••
+5.2
+F2l •••••
+5.2
+F22•••••
+5.2
+F23•••••
+5.2
+F24~ ••••
+5.1
+F25•••••
+5.1
+F26•••••
+5.0
+F27 •••.•.• 5.0
+F·28•••••
+4.9
+F29 •••••
+4.8
+F30 •••••
+4.8
+F31•••••
+4.7
+F32 •••••
+4.5
+F33 •••••
+4.2
+F34•••••
+3.6
+F35•••••
+2.6
+F36•••••
+1.8
+F37•••••
+1.2
+F38•••••
+.8
+F39 •••••
+.7
+F40•••••
+.5
+F41•••••
+.4
+F42••~••
+.4
+F43•••••
+.3
+F44•••••
+.3
+F45•••••
+.2
+F46 •••••
+.2
+F47•••••
+.1
+F2 ••••••
+
+Gl ••·••••
+
+SubsiSubsidence, Monument dence,
+ft
+ft
+
+0.0
+•1
+.1
+G4 ••••••
+.1
+GS ••••••
+.1
+G6••••••
+.1
+G7 ••••••
+.1
+G8 ••••••
+.1
+G9••••••
+•1
+GlO•••••
+•2
+GIl•••••
+•2
+G12••·•••
+.4
+G13•••••
+.7
+G14•••••
+1.6
+GIS•••••
+2.0
+G16•••••
+2.1
+G17••.••• 2.3
+G18•••••
+2.6
+G19•••••
+3.0
+G20•••••
+3.2
+G2l•••••
+3.4
+G22•••••
+3.4
+G23.;,.~. 3.5
+G24•••••
+3.5
+G2S •••••
+3.4
+G26•••••
+3.4
+G27•••••. 3.3
+G28••~••
+3.2
+G29•••••
+3.0
+G30•••••
+2.7
+G3l•••••
+2.5
+G32 •••••
+2.2
+G33•••••
+2.0
+G34 •••••
+1.6
+G35•••••• 1.2
+G36•••••
+.8
+G37•••••
+.6
+G38•••••
+.4
+G39•••••
+.2
+G40•••••
+.2
+G41•••••
+.2
+G42•••••
+.2
+G43•••••
+.1
+G44•••••
+.0
+G45•••••
+.1
+G46•••••
+.1
+G47•••••
+.1
+G48•••••
+.0
+G49•••••
+.0
+G50•••••
+.0·
+G2 ••••••
+G3 ••••••
+
+P16•••••
+PIS•••••
+PI4•••••
+PI3••,'"
+PI2•••••
+Pll•••••
+PIO•••••
+
+2.2
+2.6
+3.1
+3.6
+4.7
+4.9
+5.1
+P9 •••••• 5.3
+P8 •••••• 5.4
+Pl •••••• 5.7
+P6 •••••• 5.8
+P5 •••••• 5.7
+P4 •••••• 5.6
+P3 •••••• 5.7
+P2 •••••
+5.4
+Pl •••••• 5.1
+P17••••• 4.7
+PI8••••• 4.6
+P19••••• 4.4
+P20••••• 4.2
+P21••••• 3.9
+P22••••• 3.4
+P23.••.••• 2.8
+P24••••• 2.2
+P25••••• ··1.9
+P26••••• 1.6
+P27••••• 1.3
+·P28•••••
+.8
+P29•••••
+.5
+P30•••••
+.3
+P31•••••
+.2
+P32•••••
+.1
+P33•••••
+.1
+P34•••••
+.1
+P35•••••
+.0
+P36•••••
+.0
+P37•••••
+.0
+e.
+
+INI'.-BU.OF MINES,PGH.,PA 28754
+
+

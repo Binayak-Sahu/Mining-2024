@@ -1410,6 +1410,1062 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l5": {
+    "mark-pillar-sota": [
+      {
+        "excerpt": "Estimating the pillar load using tributary area theory",
+        "location": "Introduction, step 1"
+      },
+      {
+        "excerpt": "the pillar's width-to-height ratio",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "which are subject to sudden collapse",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "dominated by entry failure (rib, roof, or floor) and coal bumps",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "pillar squeezes seem to be the",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "crushing of the pillars, caving of the roof, and heaving of the bottom",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "a build-up of confinement around a",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the gate roads became unservicable",
+        "location": "Introduction"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "provides a first-order estimate of the average pillar stress",
+        "location": "§59.2.1"
+      },
+      {
+        "excerpt": "assumes that the mined area is extensive",
+        "location": "§59.2.1"
+      },
+      {
+        "excerpt": "rock strength diminishes as specimen size increases",
+        "location": "§59.2.2"
+      },
+      {
+        "excerpt": "rock strength increases as width-to-height ratio",
+        "location": "§59.2.2"
+      },
+      {
+        "excerpt": "Salamon and Munro … 0.46 … 0.66 SA coal mines",
+        "location": "Table 59.2"
+      },
+      {
+        "excerpt": "An acceptable safety factor depends on the tolerable",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "A safety factor of 2 is typical for pillars in main",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "or until a substantial barrier pillar or other",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "the failure occurs so rapidly that men and",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "destroying ventilation stoppings, seals, and fan housings",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "437 miners perished",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "Width-to-height ratio of pillars is always less than 3 for",
+        "location": "§59.3, item 2"
+      },
+      {
+        "excerpt": "will have little residual load bearing capacity",
+        "location": "§59.3, item 2"
+      },
+      {
+        "excerpt": "Minimum panel widths for CPF are at least",
+        "location": "§59.3, item 3"
+      },
+      {
+        "excerpt": "The primary function of barrier pillars is to limit",
+        "location": "Containment approach"
+      },
+      {
+        "excerpt": "Sizing a pillar too small risks pillar failure",
+        "location": "Introduction"
+      }
+    ],
+    "esterhuizen-2008": [
+      {
+        "excerpt": "estimated by the tributary area method as follows",
+        "location": "Pillar Stress, eq. 3"
+      },
+      {
+        "excerpt": "This provides an upper limit of the pillar stress",
+        "location": "Pillar Stress"
+      },
+      {
+        "excerpt": "numerical models such as",
+        "location": "Pillar Stress"
+      },
+      {
+        "excerpt": "maximum resistance of a pillar to axial compression",
+        "location": "Pillar Strength"
+      },
+      {
+        "excerpt": "only applicable for conditions similar to those under which they were developed",
+        "location": "Pillar Strength"
+      },
+      {
+        "excerpt": "The factor of safety (FOS) relates the average",
+        "location": "Background"
+      },
+      {
+        "excerpt": "it must compensate for the variability and uncertainty",
+        "location": "Background"
+      },
+      {
+        "excerpt": "causing the weaker pillars to fail",
+        "location": "Background"
+      },
+      {
+        "excerpt": "spalling can occur at the pillar corners and perimeter",
+        "location": "Background"
+      },
+      {
+        "excerpt": "develop open fractures and rib sloughing",
+        "location": "Background"
+      },
+      {
+        "excerpt": "progressive spalling at much lower stress than the compressive",
+        "location": "Weak bedding bands"
+      },
+      {
+        "excerpt": "overload adjacent pillars, resulting in wide-area failure",
+        "location": "Background"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be such as to ensure stability during the formation and extraction",
+        "location": "Reg. 111(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "exceed three meters in height or 4.8 meters in width",
+        "location": "Reg. 111(2)"
+      },
+      {
+        "excerpt": "distance between the centres of any two adjacent pillars",
+        "location": "Reg. 111(4)"
+      },
+      {
+        "excerpt": "crushing of pillars or the premature collapse",
+        "location": "Reg. 111(7), Gazette p. 220"
+      },
+      {
+        "excerpt": "withdraw all persons from such place and shall not leave the place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "reduce the dimensions of the resultant pillars below those required by regulation 111",
+        "location": "Reg. 112(4)"
+      },
+      {
+        "excerpt": "the mine or district is dangerous, he shall immediately",
+        "location": "Reg. 130(1)–(2), Gazette p. 228"
+      }
+    ]
+  },
+  "u3-l6": {
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "Slope stability accidents are one of the leading causes of fatalities",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "approximately 15% of all surface mine fatalities",
+        "location": "Consequences of slope failures"
+      },
+      {
+        "excerpt": "even slopes with conservative slope designs may experience unexpected failure",
+        "location": "Consequences"
+      },
+      {
+        "excerpt": "dips into the excavation at an angle steeper than the angle of friction",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "their line of intersection daylights in the face",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "vertical or near-vertical structures dip toward the pit",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "approximately equal to the bench width",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "the tensile failure of the intact rock connecting",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "small rockfalls, not massive failures",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "and the cut face of the slope on a stereonet",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "Cracks form when slope material has moved toward the pit",
+        "location": "Tension cracks"
+      },
+      {
+        "excerpt": "Frequent inspections may be necessary during periods of heavy precipitation",
+        "location": "Tension cracks"
+      },
+      {
+        "excerpt": "blockage of drain channels can also trigger slope failures",
+        "location": "Abnormal water flows"
+      },
+      {
+        "excerpt": "will decrease the resisting forces and will increase the driving forces",
+        "location": "Piezometers"
+      },
+      {
+        "excerpt": "indicate creep or slow subsurface movement of the slope",
+        "location": "Bulges or creep"
+      },
+      {
+        "excerpt": "target prisms placed on and around areas of anticipated instability",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "can be programmed to set off alarms",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "Determine whether shearing is planar or rotational",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "keep personnel off the unstable portion of the slide",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "detect instability at an early, noncritical stage",
+        "location": "Implementing a monitoring plan"
+      },
+      {
+        "excerpt": "Plotting the rate of movement is the most important variable to track",
+        "location": "Data reduction"
+      },
+      {
+        "excerpt": "If the rate of movement increases, slope failure may be pending",
+        "location": "Data reduction"
+      },
+      {
+        "excerpt": "personnel must immediately be pulled out of the hazardous area",
+        "location": "Pre-planned response"
+      },
+      {
+        "excerpt": "Slope failures very rarely occur without some warning",
+        "location": "Pre-planned response"
+      },
+      {
+        "excerpt": "flattening the slope to a more favorable angle",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "build a buttress at the toe",
+        "location": "Support the material"
+      },
+      {
+        "excerpt": "where unloading actually decreased the stability",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "dewatering using horizontal or vertical wells is a powerful means",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "reinforcement has only served to tie several small failures together",
+        "location": "Support the material"
+      },
+      {
+        "excerpt": "interferometric synthetic aperture radar",
+        "location": "Future monitoring technologies"
+      }
+    ],
+    "usbm-spoil-1983": [
+      {
+        "excerpt": "dividing the slope into many slices",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The forces resisting movement are divided by the forces tending to cause movement",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "Bishop Method",
+        "location": "§2.0, eq. 2-1 to 2-3"
+      },
+      {
+        "excerpt": "allow the evaluation of many potential failure surfaces",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The pore pressure constant, termed Ru value",
+        "location": "§3.4, eq. 3-3"
+      },
+      {
+        "excerpt": "Dense spoil tends to retain water longer than loose spoil",
+        "location": "§3.4.1"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "determined by the natural angle of repose of the material being",
+        "location": "Reg. 108(2)"
+      },
+      {
+        "excerpt": "No person shall approach or be permitted to approach the toe of an active spoil bank",
+        "location": "Reg. 108(7), Gazette p. 219"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "geo-mechanical properties of rock-mass, ground water",
+        "location": "Scientific-study guidelines, §3.1"
+      },
+      {
+        "excerpt": "Minimum Factor of Safety to be considered for design of pit, bench & dump",
+        "location": "§3.2"
+      },
+      {
+        "excerpt": "like Warning Level, Withdrawal Level, etc.",
+        "location": "§4.1(iii); slope monitoring §1.3"
+      },
+      {
+        "excerpt": "ensuring timely withdrawal of men and machinery",
+        "location": "Slope monitoring §1.1"
+      },
+      {
+        "excerpt": "headed by a slope monitoring officer",
+        "location": "Slope monitoring §3.1"
+      },
+      {
+        "excerpt": "bound-paged register or in tamper-proof electronic form",
+        "location": "Slope monitoring §2.0"
+      },
+      {
+        "excerpt": "none adherence to the bench parameters",
+        "location": "Recommendation (vii)"
+      },
+      {
+        "excerpt": "pre-mining hydrostatic depressurization of bench slope, provision of weep holes",
+        "location": "Scientific-study guidelines §2.1(ix)"
+      }
+    ]
+  },
+  "u3-l7": {
+    "usbm-ic9194": [
+      {
+        "excerpt": "was 68 pet of the mining thickness",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "The average angle of draw was 30°",
+        "location": "Abstract; conclusions"
+      },
+      {
+        "excerpt": "The angle of draw from a vertical reference",
+        "location": "Angle of draw, p. 10"
+      },
+      {
+        "excerpt": "very sensitive to the accuracy of the surveys",
+        "location": "Angle of draw"
+      },
+      {
+        "excerpt": "thus resulting in larger calculated angles of draw",
+        "location": "Angle of draw"
+      },
+      {
+        "excerpt": "required to cause maximum possible subsidence",
+        "location": "Critical width, p. 12"
+      },
+      {
+        "excerpt": "in British coalfields the critical width is 1.4 times",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "assumes a characteristic flatbottomed shape",
+        "location": "Critical width, p. 13"
+      },
+      {
+        "excerpt": "the critical width is at least 1.6 times the depth",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "results in a contradiction when compared to existing definitions",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "Subsidence at the center of the first panel continued for 46 months",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "The absence of tension cracks can be attributed, in part",
+        "location": "Conclusions"
+      }
+    ],
+    "usbm-ic9347": [
+      {
+        "excerpt": "3.0 ft, or 40 pet of the extraction height",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "immediate roof collapse, pillar crushing, pillar punching, overburden failure",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "area of high tension on the surface, immediately above a panel edge",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "The ability of the barrier pillars to protect the creek was apparent",
+        "location": "Third-west section"
+      },
+      {
+        "excerpt": "Directly below the stream, mining averaged approximately 50 pet extraction",
+        "location": "Third-west section"
+      },
+      {
+        "excerpt": "Barrier pillars were used to reduce subsidence beneath these structures",
+        "location": "Summary"
+      }
+    ],
+    "nptel-backfill": [
+      {
+        "excerpt": "mitigates the risk of surface subsidence",
+        "location": "Lecture 45"
+      }
+    ],
+    "usbm-ri9225": [
+      {
+        "excerpt": "the violent, rapid failure of coal and rock around a mine excavation",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "a bump that is accompanied by rapid release of a large volume of gases",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Deep coal mines with strong roof and floor rocks and high-stress conditions",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "the severity and frequency of bumps increase with depth",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "bumps in shallow mines occur infrequently and are not as severe",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Coal has the capacity to store large amounts of strain energy before failing",
+        "location": "Strain energy"
+      },
+      {
+        "excerpt": "Strain energy is proportional to the fifth power of the beam",
+        "location": "Strain energy"
+      },
+      {
+        "excerpt": "crush without a violent bump",
+        "location": "Physical properties"
+      },
+      {
+        "excerpt": "coal from 13 seams was made to bump regardless of the strength",
+        "location": "Physical properties"
+      },
+      {
+        "excerpt": "approximately 80 pct of the documented coal bumps occurred near pillar lines",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "three times more frequently",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "Remnant pillars left unmined in the seam being extracted",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "exceeds the ability of the coal to store strain energy",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Such methods have proven effective in reducing bump occurrences",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "they do not eliminate the basic cause of the high stress",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "the length of the roof beam has increased by 5 ft",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "The apparent solution is to induce regular caving in",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "increase shield setting pressures to fracture the roof",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Since reliable prediction is nearly impossible",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "careless use of stress-relief methods may increase the potential",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "none is completely reliable",
+        "location": "Bump detection methods"
+      },
+      {
+        "excerpt": "damaged 40 longwall shield supports",
+        "location": "Bump occurrences"
+      },
+      {
+        "excerpt": "A pillar-line point is a highly stressed area of a pillar",
+        "location": "Mine design"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "an instantaneous failure of a pillar, part of a pillar or several pillars",
+        "location": "Reg. 8(1)(b)(viii), Gazette p. 165"
+      },
+      {
+        "excerpt": "the extension of a collapse or subsidence of the goaf over pillars",
+        "location": "Reg. 112(3), Gazette p. 220"
+      },
+      {
+        "excerpt": "of any public road or building, or of other permanent structure",
+        "location": "Reg. 119(1), Gazette pp. 222–223"
+      },
+      {
+        "excerpt": "in the case of a railway, to the railway administration concerned",
+        "location": "Reg. 119(3)"
+      },
+      {
+        "excerpt": "shall not be endangered until it has been dismantled, diverted or vacated",
+        "location": "Reg. 119(4)"
+      },
+      {
+        "excerpt": "a subsidence of the surface has taken place or is likely to take place",
+        "location": "Reg. 128(3), Gazette p. 226"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "inspection of surface area over the depillared panels and old workings",
+        "location": "Inundation circular 2024, item 9"
+      }
+    ],
+    "mark-pillar-sota": [
+      {
+        "excerpt": "dominated by entry failure (rib, roof, or floor) and coal bumps",
+        "location": "Abstract"
+      }
+    ]
+  },
+  "u3-l8": {
+    "niosh-larson-2000": [
+      {
+        "excerpt": "pillar and entry safety factors are only a little above the critical point",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "measuring deformation, strain, stress, and/or",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "can warn mine staff of impending ground",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "the configuration and sequencing of mining excavations",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "they can be useful in verifying and tuning numerical models",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "A fundamental understanding of the overall rock mechanics, geology",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Identification of the critical mechanisms or geotechnical",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Clearly defined objectives for each of the measurements",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Estimates of the magnitude or anticipated range",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Availability of experienced personnel to install, troubleshoot",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "instruments should not be installed until appropriate",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "ends with implementing the decisions derived from interpretations of the data",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "displacement transducers should be recalibrated after they have been received",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "factory calibrations are generally sufficient",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "where the expected parameter changes can be measured accurately",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "along the modeled cross section to provide calibration points",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "Installing two instruments that measure different parameters",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "a biaxial stressmeter and a displacement measuring instrument",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "Clustering also provided backup data",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "usually taken too infrequently",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "to verify the datalogger measurements",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "associate trends in the instrument data with discrete mining events",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "a homogeneous continuum model may not be",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Selection of instruments, transducers, and data acquisition",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "which measures pillar dilation",
+        "location": "p. 255"
+      }
+    ],
+    "niosh-minoski-2024": [
+      {
+        "excerpt": "These measures include displacement, stress, and load",
+        "location": "Instrumentation and installation"
+      },
+      {
+        "excerpt": "those that measure convergence",
+        "location": "Displacement instrumentation"
+      },
+      {
+        "excerpt": "used to measure convergence",
+        "location": "Roof-to-floor extensometers"
+      },
+      {
+        "excerpt": "either bolted horizons or specific stratigraphic horizons",
+        "location": "Instrumentation and installation"
+      },
+      {
+        "excerpt": "consists of four anchor points",
+        "location": "Multipoint roof extensometers"
+      },
+      {
+        "excerpt": "Typically installed into the pillar or rib",
+        "location": "MPBX"
+      },
+      {
+        "excerpt": "geophones are typically the seismic",
+        "location": "Geophones"
+      },
+      {
+        "excerpt": "measure the change in strain in the surrounding rockmass",
+        "location": "Vibrating wire biaxial stressmeters"
+      },
+      {
+        "excerpt": "in proximity to active mining zones",
+        "location": "Stressmeters"
+      },
+      {
+        "excerpt": "measuring three-dimensional stress in rock and concrete",
+        "location": "HI cell"
+      },
+      {
+        "excerpt": "designed to detect changes in rock stress",
+        "location": "Borehole pressure cells"
+      },
+      {
+        "excerpt": "Load cells installed on roof and rib bolts",
+        "location": "Support load instrumentation"
+      },
+      {
+        "excerpt": "how well a support is performing",
+        "location": "Standing support load cell"
+      },
+      {
+        "excerpt": "reduce labor, potential exposure, and collect more accurate data",
+        "location": "Data acquisition"
+      },
+      {
+        "excerpt": "can be used to validate numerical models",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "If installing on top of the standing support",
+        "location": "Standing support load cell"
+      }
+    ],
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "target prisms placed on and around areas of anticipated instability",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "permanent control points for the survey stations are placed on stable ground",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "spray paint or flag the ends",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "keep personnel off the unstable portion of the slide",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "behind the last tension crack",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "set off alarms if the displacement reaches certain threshold limits",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "limited to approximately 60 m",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "simultaneous temperature readings",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "birds often land on the wires of extensometers",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "Locate shear zones",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "the instrument may “float” in the failure zone",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "The end of the casing is assumed to be fixed",
+        "location": "Inclinometers"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Strata Control and Monitoring Plan (SCAMP) based on scientific study",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "monitoring of the support performance",
+        "location": "Reg. 123(6)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "shall be decided based on a scientific study",
+        "location": "Slope-monitoring guidelines §1.2, compilation p. 100"
+      },
+      {
+        "excerpt": "like Warning Level, Withdrawal Level, etc., based on which a trigger",
+        "location": "§1.3"
+      },
+      {
+        "excerpt": "in a bound-paged register or in tamper-proof electronic form",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "analyzed by the slope monitoring officer",
+        "location": "§2.0, §3.1"
+      },
+      {
+        "excerpt": "real time information about the loads and strains on benches and dumps",
+        "location": "Court of Inquiry recommendations (vi), compilation p. 44"
+      }
+    ]
+  },
+  "u3-l9": {
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "for the testing and calibration of numerical models",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "restricted to very simple geometries and material models",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "faults and dykes",
+        "location": "Numerical methods of stress analysis"
+      },
+      {
+        "excerpt": "obtaining approximate solutions",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "Boundary discretization methods, in which only the boundary",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "normally restricted to elastic analyses",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "Domain discretization methods, in which the interior of the rock mass",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "domain techniques which treat the rock mass as a continuum",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "models each individual block of rock as a unique",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "combined in the form of hybrid models",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "outer boundaries of the model must be placed sufficiently far",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "no outer boundaries are required",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "difficult to incorporate variable material properties",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "fewer elements are required in the boundary method",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "modelling of tabular ore bodies",
+        "location": "Boundary element method"
+      },
+      {
+        "excerpt": "often better handled by one of the domain methods",
+        "location": "Boundary element method"
+      },
+      {
+        "excerpt": "well suited to solving problems involving heterogeneous or nonlinear",
+        "location": "Finite element and finite difference methods"
+      },
+      {
+        "excerpt": "not well suited to modelling infinite boundaries",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "implicit techniques tend to perform faster",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "highly non-linear problems are best handled",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "of the same order of magnitude as the excavation dimensions",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "arbitrarily large relative displacements at the contact may occur",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "explicit solution techniques are favoured for distinct element codes",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "linked at its outer limits to a boundary element model",
+        "location": "Hybrid approaches"
+      },
+      {
+        "excerpt": "much larger than its cross-sectional dimensions",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "the effect of the end walls cannot be neglected",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "a preliminary elastic analysis be carried out",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "best to leave this type of modelling in the hands of these specialists",
+        "location": "2D and 3D models"
+      }
+    ],
+    "niosh-larson-2000": [
+      {
+        "excerpt": "poor information if erroneous assumptions or poor input values are used",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "a homogeneous continuum model may not be",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Verification and tuning of models is a step that is quickly forgotten",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "along the modeled cross section to provide calibration points",
+        "location": "p. 255"
+      }
+    ],
+    "niosh-minoski-2024": [
+      {
+        "excerpt": "can be used to validate numerical models",
+        "location": "Abstract"
+      }
+    ],
+    "mark-pillar-sota": [
+      {
+        "excerpt": "underlie nearly all modern numerical models",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "Sophisticated numerical",
+        "location": "Abstract, p. 1"
+      },
+      {
+        "excerpt": "a build-up of confinement around a highstress core",
+        "location": "Introduction, p. 1"
+      }
+    ],
+    "esterhuizen-2008": [
+      {
+        "excerpt": "In condiiions where the tributary",
+        "location": "Pillar stress"
+      },
+      {
+        "excerpt": "only applicable for conditions similar to those",
+        "location": "Introduction"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "quasi-three-dimensional BEM programs such as MULSIM/NL",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "applies especially well to thin, bedded-type deposits",
+        "location": "§59.6.1"
+      },
+      {
+        "excerpt": "can provide an estimate of barrier",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "are needed to calculate changing pillar stresses across a panel",
+        "location": "§59.2"
+      }
+    ],
+    "usbm-ri9225": [
+      {
+        "excerpt": "used a two-dimensional finiteelement model",
+        "location": "Numerical modeling analysis"
+      },
+      {
+        "excerpt": "it was necessary to expand the analysis using the three-dimensional MULSIM model",
+        "location": "Numerical modeling analysis"
+      },
+      {
+        "excerpt": "All data used were representative of actual mining conditions",
+        "location": "Finite-element analysis"
+      },
+      {
+        "excerpt": "redistributed the stresses from the des tressed areas to adjacent locations",
+        "location": "MULSIM analysis results"
+      },
+      {
+        "excerpt": "high-stress peaks on the face in areas adjacent",
+        "location": "MULSIM analysis results"
+      },
+      {
+        "excerpt": "destressing or transferring highstress concentrations",
+        "location": "Destressing"
+      }
+    ]
+  },
   "u4-l1": {
     "u4-nptel-smt-db": [
       {

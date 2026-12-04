@@ -1,0 +1,133 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u3-l6 stage 0. Every claim traces to research/u3-l6.md. */
+export const U3L6_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A dry rock slope has a safety factor of 1.3. Monsoon rain fills the joints behind it. What happens to its safety factor?",
+    options: ["It drops: water cuts friction and adds push", "No change: water lubricates nothing", "It rises: wet rock grips harder", "It drops only if the toe is undercut"],
+    answer: 0,
+    why: [
+      "Water behind a slope lowers the forces resisting movement and raises the forces driving it, so the ratio falls.",
+      "Water does not need to lubricate anything. Its pressure on the sliding plane is enough to change the balance of forces.",
+      "Water pressure on the plane pushes the block off it, so less of its weight presses the surfaces together.",
+      "Undercutting is a separate hazard. Rising water pressure alone can lower the safety factor.",
+    ],
+    concept: "Water lowers a slope's safety factor",
+    src: ["niosh-girard-highwall"],
+  },
+  {
+    kind: "explain",
+    text: "Plane failure needs a discontinuity, such as bedding, striking roughly parallel to the face, dipping into the pit more steeply than its friction angle, and cut by the face. The safety factor compares forces resisting sliding with forces driving it.",
+    visual: { focus: [1] },
+    src: ["niosh-girard-highwall", "usbm-spoil-1983"],
+  },
+  {
+    kind: "reveal",
+    prompt: "Where does a moving wall usually show itself first? Tap it.",
+    hotspot: { x: 163, y: 137, title: "Crest", body: "Tension cracks open here once the mass has moved toward the pit. They cannot be seen from the floor, so crests above active work are inspected often, more so in heavy rain and after big blasts." },
+    src: ["niosh-girard-highwall"],
+  },
+  {
+    kind: "explain",
+    text: "Jointed rock has other modes. A wedge slides where two joints meet and their intersection line daylights in the face. Columns topple where near-vertical joints dip toward the pit. Step-path failure links several joints. A stereonet of joints and face shows which are possible.",
+    src: ["niosh-girard-highwall"],
+  },
+  {
+    kind: "check",
+    q: "Mapping shows near-vertical joints dipping toward the pit behind a bench face. Which failure mode should the bench design guard against?",
+    options: ["Toppling of the rock columns", "Plane sliding on the flat bedding", "A circular slip through the mass", "Raveling of small loose pieces"],
+    answer: 0,
+    why: [
+      "Near-vertical structure leaning toward the pit is the toppling setting. Keeping bench height near bench width lets benches catch what falls.",
+      "Plane sliding needs a plane dipping into the pit more steeply than its friction angle, not near-vertical joints.",
+      "Curved slips belong to spoil and weak ground with no dominant structure. Here a clear joint set controls the rock.",
+      "Raveling gives small falls from weathering. Steep joints leaning out of the face set up something larger.",
+    ],
+    concept: "Near-vertical joints dipping toward the pit mean toppling",
+    src: ["niosh-girard-highwall", "usbm-spoil-1983"],
+  },
+  {
+    kind: "explain",
+    text: "Water works both ways against a slope. Pore pressure on the plane cuts the force pressing it shut, and so its friction, while water behind the slope adds push. Draining with horizontal or vertical wells is one of the strongest controls.",
+    src: ["niosh-girard-highwall", "usbm-spoil-1983"],
+  },
+  {
+    kind: "nudge",
+    sim: "u3-slope",
+    start: { ru: 0.4 },
+    ask: "With a pore-pressure ratio of 0.4 this block is below 1.0. Drain it: lower ru until the safety factor reaches 1.2, without touching the geometry.",
+    goal: (_p, o) => o.fos >= 1.2,
+    // Geometry and strength stay fixed: only the water changes.
+    couple: (p) => ({ ...p, H: 30, pf: 60, pp: 35, c: 50, phi: 30 }),
+    after: "Draining alone lifted it from about 0.97 to above 1.2. No rock moved: the friction came back when the water pressure went.",
+    src: ["niosh-girard-highwall"],
+  },
+  {
+    kind: "explain",
+    text: "Spoil and weak ground with no dominant joint slip on a curved surface. The method of slices cuts the sliding mass into slices, sums resisting and driving forces, and tests many trial surfaces for the lowest safety factor (Fellenius, Bishop, Janbu).",
+    src: ["usbm-spoil-1983"],
+  },
+  {
+    kind: "misconception",
+    claim: "A slope designed with a good safety factor needs no monitoring.",
+    truth: "Even conservatively designed slopes fail through hidden structures, unusual weather or seismic shock. In mechanised opencast mines, Indian rules require pit slope, dump slope and their monitoring to follow a scientific study.",
+    visual: { sim: "u3-slope", params: { ru: 0.3 } },
+    src: ["niosh-girard-highwall", "cmr-2017"],
+  },
+  {
+    kind: "explain",
+    text: "Monitoring tracks movement: survey prisms read from stable stations, wireline extensometers across cracks, inclinometers that find the shear zone, piezometers for water pressure. The key number is the rate of movement: if it keeps rising, failure may be pending.",
+    src: ["niosh-girard-highwall"],
+  },
+  {
+    kind: "check",
+    q: "Prisms on a wall read 3, then 5, then 9 mm a day over three days. What matters most?",
+    options: ["The rate is rising: failure may be near", "The total is still under 20 mm", "Nothing, until a crest crack appears", "Only the largest single reading"],
+    answer: 0,
+    why: [
+      "Rate of movement is the variable to track. A rising rate means failure may be pending, so readings get more frequent.",
+      "A small total says little; what the wall is doing now shows in the rate.",
+      "Cracks show movement has already happened. Instruments are there to catch it earlier.",
+      "One reading on its own hides the trend, and the trend is what warns.",
+    ],
+    concept: "Watch the rate of movement",
+    src: ["niosh-girard-highwall"],
+  },
+  {
+    kind: "explain",
+    text: "DGMS guidance has the scientific study set trigger levels, such as a Warning Level and a Withdrawal Level, in a trigger action response plan. A trained team under a slope monitoring officer takes readings and signs them in a bound register or tamper-proof record.",
+    src: ["dgms-circulars"],
+  },
+  {
+    kind: "situation",
+    role: "Surveyor",
+    scene: "After two days of rain you read the east-wall prisms. Movement has passed the Withdrawal Level in the mine's response plan. Two shovels and their dumpers are working below the wall.",
+    claimBy: "The shift in-charge",
+    claim: "Let them finish the shift. We'll pull out at shift change.",
+    options: ["Agree: finish the shift, then withdraw", "Call withdrawal from below the wall now", "Agree, but keep the shovels slow and wary", "Wait and re-read the prisms tomorrow"],
+    answer: 1,
+    why: [
+      "The withdrawal trigger exists so men and machines leave in time. Waiting out the shift is the delay it is meant to prevent.",
+      "Passing a withdrawal trigger means acting on the response plan: men and machinery out from under the wall, then monitoring continues.",
+      "Slower loading leaves the same people under a moving wall.",
+      "Accelerating movement calls for more frequent readings, with people out of the way, not a day's wait.",
+    ],
+    concept: "A withdrawal trigger means withdrawing now",
+    src: ["dgms-circulars", "niosh-girard-highwall"],
+  },
+  {
+    kind: "check",
+    q: "A wall is creeping slowly and failure is not imminent. Which remedy can backfire?",
+    options: ["Unloading the top of the slide", "Dewatering with horizontal drains", "A waste-rock buttress at the toe", "Flattening the slope angle"],
+    answer: 0,
+    why: [
+      "Unloading the crest is often unsuccessful; where water pressure was high, it has even made the remaining slope less stable.",
+      "Taking water pressure off is one of the most powerful slope controls.",
+      "A toe buttress adds resisting force against the driving forces.",
+      "Flattening to an angle that suits the geology is a common fix.",
+    ],
+    concept: "Unloading the crest is often unsuccessful",
+    src: ["niosh-girard-highwall"],
+  },
+];

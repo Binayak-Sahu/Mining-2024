@@ -4,6 +4,11 @@ import { U3L2_FLOW } from "../flows/u3-l2";
 import { U3L3_FLOW } from "../flows/u3-l3";
 import { U3L4_FLOW } from "../flows/u3-l4";
 import { U3L4_S6_FLOW } from "../flows/u3-l4-s6";
+import { U3L5_FLOW } from "../flows/u3-l5";
+import { U3L6_FLOW } from "../flows/u3-l6";
+import { U3L7_FLOW } from "../flows/u3-l7";
+import { U3L8_FLOW } from "../flows/u3-l8";
+import { U3L9_FLOW } from "../flows/u3-l9";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -569,24 +574,29 @@ export const U3: Unit = {
           hotspots: [
             { x: 115, y: 115, title: "Tributary area", body: "(w + B)² of roof load concentrated onto w² of coal: σp = γH(w + B)²/w²." },
             { x: 85, y: 60, title: "Gallery", body: "Widening galleries increases extraction but increases pillar stress quadratically." },
-            { x: 360, y: 85, title: "Strength formula", body: "Salamon–Munro (S. Africa): S = 7.176 h^-0.66 w^0.46. CMRI (Sheorey) for Indian coal includes depth-induced confinement." },
-            { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp. Indian practice commonly targets ~1.5 for development pillars, higher beneath important surface features." },
+            { x: 360, y: 85, title: "Strength formula", body: "Empirical: strength grows with width and falls with height. Salamon–Munro, from South African coal mines, uses width^0.46 and height^−0.66." },
+            { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp, average strength over average stress. Published coal practice: about 2 for main development, 1.1–1.3 for panel pillars after retreat." },
           ],
           drawers: [
-            { q: "Why does height weaken pillars?", a: "Taller pillars have less confined core: the yielded skin is a larger proportion of the cross-section, and buckling/spalling is easier. Squat pillars (w/h > ~5) develop strong confined cores." },
-            { q: "Why does CMRI's formula include depth?", a: "In Indian coalfields, horizontal stress grows with depth and confines pillars. Sheorey's empirical term (H/250 + 1)(w/h − 1) captures that confinement benefit." },
+            { q: "Why does height weaken pillars?", a: "A pillar carries load through a confined, high-stress core and fails progressively, edges first: spalling starts at its corners and perimeter. Squat pillars (w/h above about 10) keep that core and go on carrying load; slender pillars (below about 4) lose it and can collapse suddenly; in between, pillars tend to squeeze." },
             { q: "Statutory pillar sizes?", a: "CMR 2017 Reg. 111 caps galleries at 4.8 m width and 3 m height without written permission. Reg. 111(4) sets minimum pillar centres by depth and gallery width — e.g. with 4.8 m galleries: 19.5 m (≤ 60 m deep), 21.0 m (60–90), 25.5 m (90–150), 34.5 m (150–240), 45.0 m (240–360), 48.0 m (> 360). Engineered designs must satisfy both the statutory minimum and an adequate FoS." },
           ],
           codex: {
             id: "u3-pillar",
             title: "Pillar design",
-            bullets: ["σp = γH(w + B)²/w² (square pillars)", "Extraction e = 1 − w²/(w + B)²", "Salamon–Munro: S = 7.176 h^−0.66 w^0.46 (MPa, m)", "CMRI: S = 0.27σc h^−0.36 + (H/250 + 1)(w/h − 1)", "FOS ≈ 1.5 typical target for development; higher for surface protection", "Galleries ≤ 4.8 m wide and ≤ 3 m high unless permitted in writing (CMR 2017 Reg. 111); split galleries in depillaring likewise (Reg. 112)"],
+            bullets: ["σp = γH(w + B)²/w² (square pillars); an upper limit", "Extraction e = 1 − w²/(w + B)²", "Salamon–Munro (South African coal): S ∝ w^0.46 · h^−0.66", "FOS = strength ÷ stress; about 2 for main development, 1.1–1.3 for panel pillars after retreat (published coal practice)", "Slender pillars in wide panels without barriers can cascade, with an air blast", "Galleries ≤ 4.8 m wide and ≤ 3 m high unless permitted in writing (CMR 2017 Reg. 111); split galleries in depillaring likewise (Reg. 112)"],
             formulas: [
               { expr: "σp = γH(w + B)²/w²", meaning: "Tributary-area pillar stress" },
-              { expr: "S = 7.176·h^−0.66·w^0.46", meaning: "Salamon–Munro pillar strength" },
+              { expr: "S ∝ w^0.46 / h^0.66", meaning: "Salamon–Munro shape effect" },
             ],
             tags: ["pillar design", "bord and pillar"],
           },
+          flow: U3L5_FLOW,
+          flowSummary: [
+            "Tributary area gives each pillar the rock above its own area and half the galleries: a first-order, upper-limit average stress.",
+            "Strength rises with width-to-height ratio; the safety factor (strength ÷ stress) must cover scatter, and the weakest pillars fail first.",
+            "Slender pillars in wide panels without barriers can cascade in seconds with an air blast; corner spalling and waisting are the warnings.",
+          ],
         },
         {
           kind: "sim",
@@ -609,7 +619,7 @@ export const U3: Unit = {
           options: ["Up — more coal in the pillar", "Down by ~30 % — strength ∝ h^−0.66", "Unchanged — stress is the same", "To infinity"],
           answer: 1,
           optionWhy: ["Extra height does not add load-bearing width; taller pillars are more slender and weaker.", "", "Stress is the same, but strength falls with height, so FOS must fall.", "No real pillar has infinite FOS; the strength formula falls with h^−0.66."],
-          explain: "S falls from 14.4 to 10.3 MPa; FOS from 1.29 to 0.92 — pillar failure.",
+          explain: "Strength scales with h^−0.66, so (3/5)^0.66 ≈ 0.71: about 30 % weaker. In the sim, FOS falls from 1.29 to 0.92 — pillar failure.",
           concept: "Pillar height effect",
         },
         {
@@ -655,7 +665,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "What is happening?",
               options: [
-                { text: "Pillars are overstressed (low FOS) and progressively yielding; load may transfer to neighbours (domino)", correct: true, why: "Classic signs of pillar failure under tributary loading." },
+                { text: "Pillars are overstressed (low FOS) and progressively yielding; load may transfer to neighbours (domino)", correct: true, why: "Spalling and closure are signs of overloaded pillars, and one failed pillar can overload its neighbours." },
                 { text: "A methane outburst is imminent", why: "Symptoms are mechanical." },
                 { text: "Blasting vibrations from the next district", why: "Persistent convergence indicates overstress." },
               ],
@@ -664,9 +674,9 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate response?",
               options: [
-                { text: "Withdraw all persons from the panel, fence it off, inform the Manager, monitor convergence and plan strengthening before any re-entry", correct: true, why: "Danger of collapse requires withdrawal first." },
-                { text: "Continue loading coal and install a few props", why: "Props cannot stop a pillar failure; exposure is unacceptable." },
-                { text: "Slice the spalled pillars to recover coal", why: "Further weakens the pillars." },
+                { text: "Withdraw all persons from the panel, fence it off, inform the Manager, monitor convergence and plan strengthening before any re-entry", correct: true, why: "A district found dangerous is evacuated and fenced, and the manager told; a pillar run can come in seconds." },
+                { text: "Continue loading coal and install a few props", why: "A cascading collapse can be too fast to escape; nobody stays exposed while pillars yield." },
+                { text: "Slice the spalled pillars to recover coal", why: "Taking width off weakens the pillars, and pillars may not be reduced below the statutory dimensions." },
               ],
             },
           ],
@@ -686,34 +696,39 @@ export const U3: Unit = {
           kind: "theory",
           title: "A slope fails along its weakest path",
           lines: [
-            "A slope can stand for years and then slide in one monsoon night: water lifts the block off its friction.",
-            "Plane failure needs a discontinuity that daylights in the face (dips flatter than the face) and steeper than its friction angle.",
+            "A slope can stand for years and then fail after heavy rain: water pressure eats away its friction and adds push.",
+            "Plane failure needs a discontinuity striking roughly parallel to the face, dipping into the pit more steeply than its friction angle, and cut by the face.",
             "The factor of safety compares resisting forces (cohesion + friction) with driving forces along that plane — and water attacks the friction term.",
           ],
           sim: "u3-slope",
           hotspots: [
             { x: 175, y: 165, title: "Sliding block", body: "Weight W resolved into W sinψp (driving) and W cosψp (normal, generating friction)." },
-            { x: 200, y: 150, title: "Failure plane", body: "Bedding, joint or fault dipping toward the pit. Must daylight (ψp < ψf) and be steeper than φ for sliding." },
-            { x: 163, y: 137, title: "Crest", body: "Tension cracks open here first. Monitor with prisms and slope stability radar." },
+            { x: 200, y: 150, title: "Failure plane", body: "Bedding, joint or fault striking roughly parallel to the face and dipping into the pit more steeply than φ. The face must cut it (ψp < ψf) for the block to slide out." },
+            { x: 163, y: 137, title: "Crest", body: "Tension cracks open here once the mass has moved toward the pit. Inspect crests often; monitor with survey prisms and wireline extensometers." },
             { x: 64, y: 205, title: "Pit floor", body: "HEMM and persons work at the toe — the consequence side of slope risk." },
           ],
           drawers: [
-            { q: "Wedge failure?", a: "Two intersecting discontinuities form a wedge that slides along their line of intersection. Analysed with stereonets: the intersection line must daylight and plunge steeper than φ." },
-            { q: "Circular failure?", a: "In soil, highly weathered rock and dumps with no dominant structure, failure follows a curved surface. Analysed by method of slices (Bishop, Janbu)." },
-            { q: "Toppling?", a: "Steep joints dipping into the face create columns. A block topples when its centre of gravity lies outside its base: b/h < tan ψ, even if friction prevents sliding." },
-            { q: "How does water reduce FOS?", a: "Pore pressure reduces effective normal stress on the plane (N' = N − U), cutting frictional resistance; water in tension cracks also pushes the block." },
+            { q: "Wedge failure?", a: "Two intersecting discontinuities form a wedge that slides out where their line of intersection daylights in the face. Plotting the joints and the cut face on a stereonet shows whether a wedge is possible." },
+            { q: "Circular failure?", a: "In spoil and weak ground with no dominant structure, failure follows a curved surface. The method of slices (Fellenius, Bishop, Janbu) sums resisting and driving forces slice by slice over many trial surfaces." },
+            { q: "Toppling?", a: "Near-vertical joints dipping toward the pit form columns that can topple. Where they exist, keep bench face height to about the bench width, so the bench catches falling rock before it reaches the floor." },
+            { q: "How does water reduce FOS?", a: "Pore pressure, often written ru = pore pressure ÷ overburden pressure, cuts the force pressing the plane shut and so its friction; water behind the slope also adds driving force. Drains and dewatering wells attack it directly." },
           ],
           codex: {
             id: "u3-slope",
             sims: ["u3-slope-modes"],
             title: "Slope stability",
-            bullets: ["Plane: ψf > ψp > φ and strike ≈ parallel to face (±20°)", "Wedge: line of intersection daylights and plunges > φ", "Circular: soils, dumps, highly weathered rock", "Toppling: b/h < tan ψ", "Water reduces effective normal stress — drain slopes", "Monitor: prisms, radar; inverse-velocity predicts failure time"],
+            bullets: ["Plane: strikes ≈ parallel to the face, dips into the pit steeper than φ, cut by the face", "Wedge: line of intersection daylights in the face", "Circular: spoil and weak ground; method of slices", "Toppling: near-vertical joints dipping toward the pit; bench height ≈ bench width", "Water cuts resisting force and adds driving force — drain slopes", "Monitor: prisms, extensometers, inclinometers, piezometers; a rising rate of movement warns", "Trigger levels (Warning, Withdrawal) in a response plan"],
             formulas: [
               { expr: "FOS = [cA + (W cosψp − U) tanφ] / (W sinψp)", meaning: "Plane failure (no tension crack)" },
-              { expr: "FOS = tanφ / tanβ", meaning: "Dry cohesionless infinite slope" },
             ],
             tags: ["slope stability", "opencast"],
           },
+          flow: U3L6_FLOW,
+          flowSummary: [
+            "A slope slides on its weakest path: plane, wedge, toppling or step-path in jointed rock, a curved slip in spoil and weak ground.",
+            "Water lowers the forces resisting movement and raises those driving it; draining is one of the strongest controls.",
+            "Monitoring watches the rate of movement; trigger levels in a response plan pull men and machines out in time.",
+          ],
         },
         {
           kind: "sim",
@@ -732,7 +747,7 @@ export const U3: Unit = {
           sim: "u3-slope-modes",
           start: { mode: 2 },
           goal: { text: "Circular mode, H ≥ 30 m, ru ≥ 0.2, FoS ≥ 1.3", test: (p, o) => p.mode === 2 && p.H >= 30 && p.ru >= 0.2 && o.fos >= 1.3 },
-          insight: "Without structural control, failure follows a curved surface through weak material; flattening the face and draining are the levers. In jointed rock, kinematics (daylighting, b/h vs tan ψ) decides which mode is even possible.",
+          insight: "Without structural control, failure follows a curved surface through weak material; flattening the face and draining are the levers. In jointed rock, the joint directions decide which mode is even possible.",
           concept: "Slope failure modes",
         },
         {
@@ -746,7 +761,7 @@ export const U3: Unit = {
           options: ["Still ~1.3", "Below 1.0 — failure likely", "Higher — water lubricates nothing", "Exactly 1.0"],
           answer: 1,
           optionWhy: ["Water pressure on the plane cuts the normal force and therefore the friction; FOS cannot stay the same.", "", "Water reduces effective normal stress; it does not help.", "Exactly 1.0 would be a coincidence; the calculation gives about 0.97."],
-          explain: "Frictional resistance drops 40 %: FOS ≈ 0.97. Most Indian opencast slope failures are monsoon-triggered.",
+          explain: "Frictional resistance drops 40 %: FOS ≈ 0.97. DGMS links many Indian bench and dump failures to ignored bench parameters and geological disturbances, water included.",
           concept: "Pore pressure effect",
         },
         {
@@ -790,7 +805,7 @@ export const U3: Unit = {
           seconds: 50,
           telemetry: [
             { label: "Velocity", value: "18 mm/h ↑", tone: "crit" },
-            { label: "1/v trend", value: "→ 0 in ~6 h", tone: "crit" },
+            { label: "Rate trend", value: "Accelerating", tone: "crit" },
             { label: "Crest crack", value: "New", tone: "crit" },
             { label: "HEMM below", value: "16", tone: "warn" },
           ],
@@ -799,7 +814,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "Interpretation?",
               options: [
-                { text: "Progressive (tertiary) creep toward failure — inverse velocity trending to zero predicts collapse within hours", correct: true, why: "Fukuzono's inverse-velocity method." },
+                { text: "Accelerating movement toward failure — a rising rate means collapse may be close", correct: true, why: "The rate of movement is the key variable; a rising rate plus a new crest crack means failure may be pending." },
                 { text: "Radar noise from rain", why: "A matching crest crack confirms real movement." },
                 { text: "Normal seasonal settlement", why: "Accelerating velocity is not steady settlement." },
               ],
@@ -808,13 +823,13 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate action?",
               options: [
-                { text: "Evacuate persons and HEMM from the danger zone below and around the wall, cordon it, stop work there, inform the Manager and continue monitoring", correct: true, why: "Withdrawal from danger precedes any remediation." },
+                { text: "Evacuate persons and HEMM from the danger zone below and around the wall, cordon it, stop work there, inform the Manager and continue monitoring", correct: true, why: "When failure may be imminent, people come out first; the response plan's withdrawal level exists for this." },
                 { text: "Finish the shift's loading then evacuate", why: "Predicted failure could occur within the shift." },
-                { text: "Send a dozer to fill the tension crack", why: "Puts a person on a failing mass." },
+                { text: "Send a dozer to fill the tension crack", why: "Puts a person on the unstable part of the slide, where nobody should be." },
               ],
             },
           ],
-          debrief: "Monitoring only saves lives if alarm thresholds trigger withdrawal automatically.",
+          debrief: "Monitoring saves lives only when its trigger levels are tied to a plan that withdraws men and machines.",
           concept: "Slope monitoring response",
         },
       ],
@@ -830,31 +845,37 @@ export const U3: Unit = {
           kind: "theory",
           title: "Extraction reaches the surface as a trough",
           lines: [
-            "Houses a kilometre from the panel can crack, because extraction spreads upward and outward as it reaches the surface.",
+            "Houses beyond the edge of a panel can still crack, because subsidence spreads outward past the workings as it reaches the surface.",
             "Caving above an extracted panel propagates upward and appears at surface as a subsidence trough bounded by the angle of draw.",
-            "Narrow (sub-critical) panels are bridged and subside less; at critical width the full subsidence a·m develops at the centre.",
+            "Panels narrower than the critical width subside less; at the critical width the full possible subsidence develops at the centre.",
           ],
           sim: "u3-subsidence",
           hotspots: [
-            { x: 200, y: 209, title: "Extracted panel", body: "Width W, height m. Caving goaf bulks and is recompressed; stowing fills it, reducing subsidence factor a." },
-            { x: 298, y: 132, title: "Angle of draw", body: "Limit of surface influence measured from the vertical at the panel edge — typically ~25–35° in Indian coal measures." },
-            { x: 200, y: 85, title: "Trough", body: "Max subsidence at the centre; tilt and strain at the flanks damage structures most." },
-            { x: 140, y: 16, title: "Smax", body: "Super-critical: Smax ≈ a·m. Sub-critical: less, because strata bridge the opening." },
+            { x: 200, y: 209, title: "Extracted panel", body: "Width W, height m. With caving the roof collapses into the void and the overburden follows; stowing fills the void and limits subsidence." },
+            { x: 298, y: 132, title: "Angle of draw", body: "Limit of measurable subsidence, measured from the vertical at the panel edge: 30° on average over US longwalls at Deer Creek. Better surveys give larger angles." },
+            { x: 200, y: 85, title: "Trough", body: "Maximum subsidence at the centre; the ground stretches over the panel edges, where tension cracks open." },
+            { x: 140, y: 16, title: "Smax", body: "Full subsidence needs a panel at least the critical width; narrower panels subside less. Measured maxima: 68 % (US longwall) and 40 % (US room-and-pillar) of seam height." },
           ],
           drawers: [
-            { q: "Why do strains matter more than subsidence?", a: "Uniform lowering harms little; differential movement — tilt, horizontal tensile strain at the trough edges, compression in the middle — cracks buildings, pipelines and rails." },
-            { q: "Rockburst vs coal bump?", a: "Both are sudden, violent failures when stored strain energy exceeds what the rock can dissipate. Rockbursts occur in deep hard brittle rock (Kolar Gold Fields is a classic case); coal bumps in deep coal under strong, massive roofs. Controls: destress blasting, yielding pillars, energy-absorbing supports, seismic monitoring." },
+            { q: "Where does the ground crack?", a: "Over the panel edges, where the surface is stretched. Over a US room-and-pillar mine an open crack 1–2 ft wide and 9 ft deep formed right above a panel edge. Over US longwalls, few cracks formed, partly because the chain pillars yielded and kept the profile even." },
+            { q: "Bounce, bump or outburst?", a: "A bounce is a forceful shock felt in the mine; a bump throws roof, rib or floor material into the opening; an outburst is a bump with a sudden large release of gas. Bumps need high stress, coal storing strain energy, and strong roof and floor. Controls: layout planning, destressing (volley firing, hydraulic fracturing, auger drilling) and induced caving of strong roof." },
           ],
           codex: {
             id: "u3-subsidence",
             title: "Subsidence & dynamic failure",
-            bullets: ["Critical width Wc ≈ 2H·tanδ (δ angle of draw)", "Super-critical: Smax ≈ a·m (caving a ≈ 0.8–0.9)", "Hydraulic sand stowing: a ≈ 0.1–0.2", "Tilt and strain cause damage, not lowering alone", "Rockbursts: deep, brittle, high stored energy (KGF)", "Working under surface features needs statutory permission"],
+            bullets: ["Critical width grows with depth; rule of thumb Wc ≈ 2H·tanδ (≈ 1.4H in British coalfields; not confirmed everywhere)", "Measured maximum subsidence: 68 % of seam height (US longwall), 40 % (US room-and-pillar)", "Protective pillars and stowing limit subsidence", "Tension cracks open over panel edges", "Bumps: deep, strong roof and floor, high stress; about 80 % near retreat pillar lines", "Working near railways, roads and buildings needs the Chief Inspector's prior permission"],
             formulas: [
               { expr: "Wc = 2H·tan δ", meaning: "Critical panel width" },
               { expr: "Smax = a·m (W ≥ Wc)", meaning: "Maximum subsidence" },
             ],
             tags: ["subsidence", "rockburst", "surface protection"],
           },
+          flow: U3L7_FLOW,
+          flowSummary: [
+            "Extraction reaches the surface as a trough; the angle of draw sets its edge, and only a panel at least the critical width gives full subsidence.",
+            "The ground stretches and cracks over panel edges; protective pillars, stowing and prior statutory permission guard surface features.",
+            "Bumps are violent failures of highly stressed coal under strong roof and floor; plan layouts, destress, and make strong roof cave.",
+          ],
         },
         {
           kind: "sim",
@@ -862,7 +883,7 @@ export const U3: Unit = {
           brief: "A village sits above a 120 m-wide, 3 m panel at 200 m. Its structures tolerate at most 0.5 m subsidence. Keep the panel width and depth.",
           sim: "u3-subsidence",
           goal: { text: "Smax ≤ 0.5 m with W ≥ 120 m, H = 200 m, m ≥ 3 m", test: (p, o) => o.S0 <= 0.5 && p.W >= 120 && p.H === 200 && p.m >= 3 },
-          insight: "Only hydraulic sand stowing achieves it at full height — the reason stowing is mandated under many villages, railways and rivers in Indian coalfields.",
+          insight: "In the sim only stowing achieves it at full height: filling the void limits subsidence, which is why stowing or protective pillars are used under surface features.",
           concept: "Stowing vs caving",
         },
         {
@@ -916,7 +937,7 @@ export const U3: Unit = {
               label: "Engineering",
               prompt: "Best technical option?",
               options: [
-                { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Reduces a from ~0.8 to ~0.15." },
+                { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Filling the void or leaving pillars limits subsidence, as protective pillars did under a US creek." },
                 { text: "Cave fast so subsidence finishes quickly", why: "Speed does not reduce damage." },
                 { text: "Extract only at night", why: "Irrelevant to subsidence." },
               ],
@@ -925,14 +946,104 @@ export const U3: Unit = {
               label: "Statutory",
               prompt: "Before extraction starts…",
               options: [
-                { text: "Obtain prior permission from DGMS for working beneath surface features, with a subsidence prediction and monitoring plan", correct: true, why: "Extraction under railways, villages and water bodies requires statutory permission and protective conditions." },
+                { text: "Obtain prior permission from DGMS for working beneath surface features, with a subsidence prediction and monitoring plan", correct: true, why: "Working near railways, public roads and buildings needs the Chief Inspector's prior written permission, with plans, and their stability must not be endangered." },
                 { text: "Inform the villagers only", why: "Community notice does not replace statutory permission." },
-                { text: "No permission needed if the depth exceeds 100 m", why: "Not a valid exemption." },
+                { text: "No permission needed if the depth exceeds 100 m", why: "The rule has no depth exemption." },
               ],
             },
           ],
           debrief: "Surface protection is designed underground, permitted by the regulator, and verified by monitoring.",
           concept: "Surface protection law",
+        },
+      ],
+    },
+    {
+      id: "u3-l8",
+      unitId: "u3",
+      title: "Ground-Control Instrumentation & Monitoring",
+      subtitle: "Extensometers, stress cells, load cells and slope monitors",
+      stages: [
+        {
+          kind: "theory",
+          title: "Measure before it moves",
+          lines: [
+            "Instruments measure deformation, strain, stress and load. Their data warn of an impending fall, check the support design, and verify and tune numerical models.",
+            "Underground, extensometers show convergence and roof separation, stressmeters and pressure cells show stress change, and load cells show how hard bolts and supports work.",
+            "On pit slopes, survey prisms, crack marks, wireline extensometers and inclinometers track movement against Warning and Withdrawal Levels set by a scientific study.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why put two instruments in one place?", a: "Two instruments measuring different things at one spot, such as a stressmeter beside a borehole extensometer in a pillar, let each reading check the other and make useful data more likely. If one instrument or its cable is destroyed, the other still gives data." },
+            { q: "Datalogger or hand readout?", a: "Hand readings suit a few remote instruments, but they are usually too infrequent to judge data quality and carry human error. A logging system reads often, so trends can be tied to mining events; manual readings taken now and then verify the logger." },
+            { q: "What does Indian practice require?", a: "Coal mines run a Strata Control and Monitoring Plan based on scientific study, with a support plan covering monitoring of support performance and measurement of strata behaviour. For opencast slopes, a study fixes the monitoring method and trigger levels for a TARP; signed readings are analysed by the slope monitoring officer." },
+          ],
+          codex: {
+            id: "u3-monitoring",
+            title: "Ground-control monitoring",
+            bullets: [
+              "Measure: deformation, strain, stress, load",
+              "Uses: warn of failure, check support design, verify and tune models",
+              "Plan first: mechanism, objective, expected range, people, data handling",
+              "Displacement: roof-to-floor (convergence), multipoint roof extensometer (separation), MPBX (pillar/rib), geophones (seismicity)",
+              "Stress: VW biaxial stressmeter, HI cell (3-D), borehole pressure cell",
+              "Load: bolt load cells, standing-support load cells",
+              "Cluster instruments; log automatically, verify by hand",
+              "Slopes: survey prisms, crack marks, wireline extensometer, inclinometer to stable ground",
+            ],
+            tags: ["instrumentation", "monitoring", "extensometer", "stressmeter", "load cell", "SCAMP", "TARP"],
+            sims: ["u3-slope"],
+          },
+          flow: U3L8_FLOW,
+          flowSummary: [
+            "Instruments measure deformation, strain, stress and load; they warn of failure, check support design and tune models.",
+            "Plan first, cluster instruments that check each other, and log data automatically with manual cross-checks.",
+            "Slopes are watched with prisms, crack marks, wireline extensometers and inclinometers against study-set Warning and Withdrawal Levels.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "u3-l9",
+      unitId: "u3",
+      title: "Numerical Modelling in Geomechanics",
+      subtitle: "Boundary, finite and distinct elements",
+      stages: [
+        {
+          kind: "theory",
+          title: "When the formula runs out",
+          lines: [
+            "Closed-form solutions handle only simple shapes in uniform rock. Real, grouped openings in faulted rock need numerical models, which give approximate answers.",
+            "Boundary methods mesh only the excavation surface; finite elements and finite differences mesh the rock as a continuum; distinct elements treat each block as a free body.",
+            "A model is only as good as its assumptions and inputs: verify and tune it with instruments placed on the modelled section.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Implicit or explicit solver?", a: "Implicit, matrix solvers, used by most finite element packages, run faster on linear and mildly non-linear problems. As non-linearity grows, loads must go on in smaller steps and the cost climbs, so strongly non-linear problems, and distinct element codes, use explicit solvers." },
+            { q: "2D or 3D?", a: "A tunnel or shaft much longer than its cross-section can be analysed as a 2D slice. A squat chamber needs 3D, because its end walls matter. A first elastic 3D boundary element run shows whether 2D sections will do; advanced 3D finite element work is best left to specialists." },
+            { q: "How are coal pillars modelled?", a: "Seam-scale boundary element codes treat the seam as a thin slit and remove its stiffness where coal is mined. They estimate panel and barrier pillar loads where tributary area is not valid, such as irregular pillars, limited mining or varying cover." },
+          ],
+          codex: {
+            id: "u3-numerical",
+            title: "Numerical modelling",
+            bullets: [
+              "Closed form: simple shapes, uniform rock; good for insight and for testing models",
+              "Boundary methods: mesh the surface only; infinite elastic continuum; far-field stresses",
+              "Domain methods: FEM/FDM continuum; distinct elements for blocky jointed rock",
+              "Hybrid: non-linear near field linked to boundary-element far field",
+              "Implicit solvers for linear problems; explicit for strongly non-linear",
+              "Displacement discontinuity for tabular seams (MULSIM/NL, LaModel)",
+              "2D for long openings; 3D when end walls matter",
+              "Verify and tune with instruments on the modelled section",
+            ],
+            tags: ["numerical modelling", "FEM", "BEM", "distinct element", "LaModel", "MULSIM"],
+            sims: ["u3-kirsch"],
+          },
+          flow: U3L9_FLOW,
+          flowSummary: [
+            "Closed-form solutions give insight and test models, but real grouped openings in faulted rock need numerical methods.",
+            "Boundary elements mesh the surface, finite elements the rock continuum, and distinct elements each block; seam codes model coal panels.",
+            "Check inputs and assumptions, and verify and tune every model with instruments on the modelled section.",
+          ],
         },
       ],
     },

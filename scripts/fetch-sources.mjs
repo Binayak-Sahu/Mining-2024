@@ -25,6 +25,8 @@ const PRIVATE = {
   "hoek-pre-ch5": "https://static.rocscience.cloud/assets/resources/learning/hoek/5.-Rock-mass-properties_2023-06-30-120618_sdtd.pdf",
   "hoek-pre-ch12": "https://static.rocscience.cloud/assets/resources/learning/hoek/12.-Rock-mass-classification_2023-06-30-120742_yute.pdf",
   "hoek-pre-ch19": "https://static.rocscience.cloud/assets/resources/learning/hoek/19.-Tensile-failure-and-spalling-in-tunnels-and-boreholes_2023-06-30-120904_symu.pdf",
+  // ---- p16 run 7: U3B ----
+  "usbm-spoil-1983": "https://stacks.cdc.gov/view/cdc/206707/cdc_206707_DS1.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");
