@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { U3L5_FLOW } from "../flows/u3-l5";
 import { U3L6_FLOW } from "../flows/u3-l6";
+import { U3L7_FLOW } from "../flows/u3-l7";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -779,31 +780,37 @@ export const U3: Unit = {
           kind: "theory",
           title: "Extraction reaches the surface as a trough",
           lines: [
-            "Houses a kilometre from the panel can crack, because extraction spreads upward and outward as it reaches the surface.",
+            "Houses beyond the edge of a panel can still crack, because subsidence spreads outward past the workings as it reaches the surface.",
             "Caving above an extracted panel propagates upward and appears at surface as a subsidence trough bounded by the angle of draw.",
-            "Narrow (sub-critical) panels are bridged and subside less; at critical width the full subsidence a·m develops at the centre.",
+            "Panels narrower than the critical width subside less; at the critical width the full possible subsidence develops at the centre.",
           ],
           sim: "u3-subsidence",
           hotspots: [
-            { x: 200, y: 209, title: "Extracted panel", body: "Width W, height m. Caving goaf bulks and is recompressed; stowing fills it, reducing subsidence factor a." },
-            { x: 298, y: 132, title: "Angle of draw", body: "Limit of surface influence measured from the vertical at the panel edge — typically ~25–35° in Indian coal measures." },
-            { x: 200, y: 85, title: "Trough", body: "Max subsidence at the centre; tilt and strain at the flanks damage structures most." },
-            { x: 140, y: 16, title: "Smax", body: "Super-critical: Smax ≈ a·m. Sub-critical: less, because strata bridge the opening." },
+            { x: 200, y: 209, title: "Extracted panel", body: "Width W, height m. With caving the roof collapses into the void and the overburden follows; stowing fills the void and limits subsidence." },
+            { x: 298, y: 132, title: "Angle of draw", body: "Limit of measurable subsidence, measured from the vertical at the panel edge: 30° on average over US longwalls at Deer Creek. Better surveys give larger angles." },
+            { x: 200, y: 85, title: "Trough", body: "Maximum subsidence at the centre; the ground stretches over the panel edges, where tension cracks open." },
+            { x: 140, y: 16, title: "Smax", body: "Full subsidence needs a panel at least the critical width; narrower panels subside less. Measured maxima: 68 % (US longwall) and 40 % (US room-and-pillar) of seam height." },
           ],
           drawers: [
-            { q: "Why do strains matter more than subsidence?", a: "Uniform lowering harms little; differential movement — tilt, horizontal tensile strain at the trough edges, compression in the middle — cracks buildings, pipelines and rails." },
-            { q: "Rockburst vs coal bump?", a: "Both are sudden, violent failures when stored strain energy exceeds what the rock can dissipate. Rockbursts occur in deep hard brittle rock (Kolar Gold Fields is a classic case); coal bumps in deep coal under strong, massive roofs. Controls: destress blasting, yielding pillars, energy-absorbing supports, seismic monitoring." },
+            { q: "Where does the ground crack?", a: "Over the panel edges, where the surface is stretched. Over a US room-and-pillar mine an open crack 1–2 ft wide and 9 ft deep formed right above a panel edge. Over US longwalls, few cracks formed, partly because the chain pillars yielded and kept the profile even." },
+            { q: "Bounce, bump or outburst?", a: "A bounce is a forceful shock felt in the mine; a bump throws roof, rib or floor material into the opening; an outburst is a bump with a sudden large release of gas. Bumps need high stress, coal storing strain energy, and strong roof and floor. Controls: layout planning, destressing (volley firing, hydraulic fracturing, auger drilling) and induced caving of strong roof." },
           ],
           codex: {
             id: "u3-subsidence",
             title: "Subsidence & dynamic failure",
-            bullets: ["Critical width Wc ≈ 2H·tanδ (δ angle of draw)", "Super-critical: Smax ≈ a·m (caving a ≈ 0.8–0.9)", "Hydraulic sand stowing: a ≈ 0.1–0.2", "Tilt and strain cause damage, not lowering alone", "Rockbursts: deep, brittle, high stored energy (KGF)", "Working under surface features needs statutory permission"],
+            bullets: ["Critical width grows with depth; rule of thumb Wc ≈ 2H·tanδ (≈ 1.4H in British coalfields; not confirmed everywhere)", "Measured maximum subsidence: 68 % of seam height (US longwall), 40 % (US room-and-pillar)", "Protective pillars and stowing limit subsidence", "Tension cracks open over panel edges", "Bumps: deep, strong roof and floor, high stress; about 80 % near retreat pillar lines", "Working near railways, roads and buildings needs the Chief Inspector's prior permission"],
             formulas: [
               { expr: "Wc = 2H·tan δ", meaning: "Critical panel width" },
               { expr: "Smax = a·m (W ≥ Wc)", meaning: "Maximum subsidence" },
             ],
             tags: ["subsidence", "rockburst", "surface protection"],
           },
+          flow: U3L7_FLOW,
+          flowSummary: [
+            "Extraction reaches the surface as a trough; the angle of draw sets its edge, and only a panel at least the critical width gives full subsidence.",
+            "The ground stretches and cracks over panel edges; protective pillars, stowing and prior statutory permission guard surface features.",
+            "Bumps are violent failures of highly stressed coal under strong roof and floor; plan layouts, destress, and make strong roof cave.",
+          ],
         },
         {
           kind: "sim",
@@ -811,7 +818,7 @@ export const U3: Unit = {
           brief: "A village sits above a 120 m-wide, 3 m panel at 200 m. Its structures tolerate at most 0.5 m subsidence. Keep the panel width and depth.",
           sim: "u3-subsidence",
           goal: { text: "Smax ≤ 0.5 m with W ≥ 120 m, H = 200 m, m ≥ 3 m", test: (p, o) => o.S0 <= 0.5 && p.W >= 120 && p.H === 200 && p.m >= 3 },
-          insight: "Only hydraulic sand stowing achieves it at full height — the reason stowing is mandated under many villages, railways and rivers in Indian coalfields.",
+          insight: "In the sim only stowing achieves it at full height: filling the void limits subsidence, which is why stowing or protective pillars are used under surface features.",
           concept: "Stowing vs caving",
         },
         {
@@ -865,7 +872,7 @@ export const U3: Unit = {
               label: "Engineering",
               prompt: "Best technical option?",
               options: [
-                { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Reduces a from ~0.8 to ~0.15." },
+                { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Filling the void or leaving pillars limits subsidence, as protective pillars did under a US creek." },
                 { text: "Cave fast so subsidence finishes quickly", why: "Speed does not reduce damage." },
                 { text: "Extract only at night", why: "Irrelevant to subsidence." },
               ],
@@ -874,9 +881,9 @@ export const U3: Unit = {
               label: "Statutory",
               prompt: "Before extraction starts…",
               options: [
-                { text: "Obtain prior permission from DGMS for working beneath surface features, with a subsidence prediction and monitoring plan", correct: true, why: "Extraction under railways, villages and water bodies requires statutory permission and protective conditions." },
+                { text: "Obtain prior permission from DGMS for working beneath surface features, with a subsidence prediction and monitoring plan", correct: true, why: "Working near railways, public roads and buildings needs the Chief Inspector's prior written permission, with plans, and their stability must not be endangered." },
                 { text: "Inform the villagers only", why: "Community notice does not replace statutory permission." },
-                { text: "No permission needed if the depth exceeds 100 m", why: "Not a valid exemption." },
+                { text: "No permission needed if the depth exceeds 100 m", why: "The rule has no depth exemption." },
               ],
             },
           ],

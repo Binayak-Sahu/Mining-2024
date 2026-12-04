@@ -1164,6 +1164,222 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l7": {
+    "usbm-ic9194": [
+      {
+        "excerpt": "was 68 pet of the mining thickness",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "The average angle of draw was 30°",
+        "location": "Abstract; conclusions"
+      },
+      {
+        "excerpt": "The angle of draw from a vertical reference",
+        "location": "Angle of draw, p. 10"
+      },
+      {
+        "excerpt": "very sensitive to the accuracy of the surveys",
+        "location": "Angle of draw"
+      },
+      {
+        "excerpt": "thus resulting in larger calculated angles of draw",
+        "location": "Angle of draw"
+      },
+      {
+        "excerpt": "required to cause maximum possible subsidence",
+        "location": "Critical width, p. 12"
+      },
+      {
+        "excerpt": "in British coalfields the critical width is 1.4 times",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "assumes a characteristic flatbottomed shape",
+        "location": "Critical width, p. 13"
+      },
+      {
+        "excerpt": "the critical width is at least 1.6 times the depth",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "results in a contradiction when compared to existing definitions",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "Subsidence at the center of the first panel continued for 46 months",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "The absence of tension cracks can be attributed, in part",
+        "location": "Conclusions"
+      }
+    ],
+    "usbm-ic9347": [
+      {
+        "excerpt": "3.0 ft, or 40 pet of the extraction height",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "immediate roof collapse, pillar crushing, pillar punching, overburden failure",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "area of high tension on the surface, immediately above a panel edge",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "The ability of the barrier pillars to protect the creek was apparent",
+        "location": "Third-west section"
+      },
+      {
+        "excerpt": "Directly below the stream, mining averaged approximately 50 pet extraction",
+        "location": "Third-west section"
+      },
+      {
+        "excerpt": "Barrier pillars were used to reduce subsidence beneath these structures",
+        "location": "Summary"
+      }
+    ],
+    "nptel-backfill": [
+      {
+        "excerpt": "mitigates the risk of surface subsidence",
+        "location": "Lecture 45"
+      }
+    ],
+    "usbm-ri9225": [
+      {
+        "excerpt": "the violent, rapid failure of coal and rock around a mine excavation",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "a bump that is accompanied by rapid release of a large volume of gases",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Deep coal mines with strong roof and floor rocks and high-stress conditions",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "the severity and frequency of bumps increase with depth",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "bumps in shallow mines occur infrequently and are not as severe",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Coal has the capacity to store large amounts of strain energy before failing",
+        "location": "Strain energy"
+      },
+      {
+        "excerpt": "Strain energy is proportional to the fifth power of the beam",
+        "location": "Strain energy"
+      },
+      {
+        "excerpt": "crush without a violent bump",
+        "location": "Physical properties"
+      },
+      {
+        "excerpt": "coal from 13 seams was made to bump regardless of the strength",
+        "location": "Physical properties"
+      },
+      {
+        "excerpt": "approximately 80 pct of the documented coal bumps occurred near pillar lines",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "three times more frequently",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "Remnant pillars left unmined in the seam being extracted",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "exceeds the ability of the coal to store strain energy",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Such methods have proven effective in reducing bump occurrences",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "they do not eliminate the basic cause of the high stress",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "the length of the roof beam has increased by 5 ft",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "The apparent solution is to induce regular caving in",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "increase shield setting pressures to fracture the roof",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Since reliable prediction is nearly impossible",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "careless use of stress-relief methods may increase the potential",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "none is completely reliable",
+        "location": "Bump detection methods"
+      },
+      {
+        "excerpt": "damaged 40 longwall shield supports",
+        "location": "Bump occurrences"
+      },
+      {
+        "excerpt": "A pillar-line point is a highly stressed area of a pillar",
+        "location": "Mine design"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "an instantaneous failure of a pillar, part of a pillar or several pillars",
+        "location": "Reg. 8(1)(b)(viii), Gazette p. 165"
+      },
+      {
+        "excerpt": "the extension of a collapse or subsidence of the goaf over pillars",
+        "location": "Reg. 112(3), Gazette p. 220"
+      },
+      {
+        "excerpt": "of any public road or building, or of other permanent structure",
+        "location": "Reg. 119(1), Gazette pp. 222–223"
+      },
+      {
+        "excerpt": "in the case of a railway, to the railway administration concerned",
+        "location": "Reg. 119(3)"
+      },
+      {
+        "excerpt": "shall not be endangered until it has been dismantled, diverted or vacated",
+        "location": "Reg. 119(4)"
+      },
+      {
+        "excerpt": "a subsidence of the surface has taken place or is likely to take place",
+        "location": "Reg. 128(3), Gazette p. 226"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "inspection of surface area over the depillared panels and old workings",
+        "location": "Inundation circular 2024, item 9"
+      }
+    ],
+    "mark-pillar-sota": [
+      {
+        "excerpt": "dominated by entry failure (rib, roof, or floor) and coal bumps",
+        "location": "Abstract"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
