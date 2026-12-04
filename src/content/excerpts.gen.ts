@@ -1012,6 +1012,154 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l3": {
+    "hoek-pre-ch12": [
+      {
+        "excerpt": "using the classification scheme as a checklist",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "their use does not (and cannot) replace some of the",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the use of the rock mass classification schemes should be updated",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "it is recommended that at least two methods be used",
+        "location": "Engineering rock mass classification"
+      },
+      {
+        "excerpt": "the percentage of intact core pieces longer than 100 mm",
+        "location": "RQD"
+      },
+      {
+        "excerpt": "The following six parameters are used to classify a",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "the rock mass is divided into a number of structural",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "These ratings are summed to give a value of RMR.",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "Very rough surfaces",
+        "location": "Table 4 A.1–A.5 (rating rows 15 / 20 / 20 / 30 / 15)"
+      },
+      {
+        "excerpt": "Completely dry",
+        "location": "Table 4 A.5"
+      },
+      {
+        "excerpt": "Slickensided surfaces Soft gouge >5 mm",
+        "location": "Table 4 A.4"
+      },
+      {
+        "excerpt": "10 hrs for 2.5 m span",
+        "location": "Table 4 C–D"
+      },
+      {
+        "excerpt": "a 10 m span horseshoe shaped",
+        "location": "RMR support guidelines"
+      },
+      {
+        "excerpt": "a great deal of judgement is needed",
+        "location": "RMR support guidelines"
+      },
+      {
+        "excerpt": "the mining industry tended to regard the",
+        "location": "Modifications to RMR for mining"
+      },
+      {
+        "excerpt": "varies on a logarithmic scale from 0.001",
+        "location": "Tunnelling Quality Index Q"
+      },
+      {
+        "excerpt": "Inter-block shear strength",
+        "location": "Q, after eq. 2"
+      },
+      {
+        "excerpt": "the lack of a stress parameter in the RMR system",
+        "location": "Using rock mass classification systems"
+      },
+      {
+        "excerpt": "rock mass weathering and the influence of water usually are not significant",
+        "location": "Engineering rock mass classification"
+      }
+    ],
+    "hoek-pre-ch5": [
+      {
+        "excerpt": "this correlation has proved to be unreliable",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "the Groundwater Rating is set to 15",
+        "location": "Geological Strength Index"
+      }
+    ],
+    "usbm-ic9387": [
+      {
+        "excerpt": "do not provide for the layered geology and geologic structures",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "it concentrates on the bolted interval",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "determined primarily by the discontinuities that weaken the rock fabric",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "very weak and subject to delamination and shear",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "laboratory testing fails to consider the field-scale discontinuities",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the CMRR can be calculated from roof falls, overcasts",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "Slickensided surfaces receive the minimum rating.",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "are particularly susceptible to delamination and slickensides",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "The deduction can be as high as 25 points",
+        "location": "Moisture sensitivity"
+      },
+      {
+        "excerpt": "accounts for as much as 35% of",
+        "location": "Shear strength of discontinuities"
+      }
+    ],
+    "mark-2000-bolts": [
+      {
+        "excerpt": "the geology, represented by the CMRR, was the most important variable",
+        "location": "Guidelines for roof bolt design"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "with due regard to the engineering classification of strata",
+        "location": "Reg. 123(2), Gazette p. 224"
+      },
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

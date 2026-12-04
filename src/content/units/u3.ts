@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { U3L1_FLOW } from "../flows/u3-l1";
 import { U3L2_FLOW } from "../flows/u3-l2";
+import { U3L3_FLOW } from "../flows/u3-l3";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -265,28 +266,33 @@ export const U3: Unit = {
           lines: [
             "Strong rock full of wet, slickensided joints can be weaker roof than mediocre rock with tight, dry ones.",
             "RMR adds ratings for intact strength, RQD, joint spacing, joint condition and groundwater, then adjusts for joint orientation.",
-            "Q multiplies block size, inter-block shear strength and active stress; GSI feeds Hoek–Brown. All three translate geology into support classes.",
+            "Q multiplies block size, inter-block shear strength and active stress; GSI feeds Hoek–Brown. For coal roof, the CMRR rates the bedded rock in the bolted interval.",
           ],
           sim: "u3-rmr",
           hotspots: [
             { x: 47, y: 47, title: "Rating stack", body: "UCS (15) + RQD (20) + spacing (20) + condition (30) + water (15) = 100 maximum. Joint condition is the single heaviest weight." },
             { x: 300, y: 145, title: "Classes I–V", body: "Five 20-point bands from very good to very poor. Each implies stand-up time and support intensity." },
-            { x: 384, y: 172, title: "Support guidance", body: "Bieniawski's tunnel guidance. For Indian coal roadways, the CMRI-ISM RMR and DGMS-approved Systematic Support Rules govern bolt density." },
+            { x: 384, y: 172, title: "Support guidance", body: "Bieniawski's guidance is for a 10 m drill-and-blast tunnel and needs judgement. A coal mine's support plan is framed with due regard to the engineering classification of its strata." },
           ],
           drawers: [
             { q: "What is Q?", a: "Q = (RQD/Jn)·(Jr/Ja)·(Jw/SRF). The first ratio is block size, the second inter-block friction, the third active stress (water and stress reduction factor). It spans 0.001 to 1000 on a log scale." },
-            { q: "RMR ↔ Q ↔ GSI?", a: "Common correlations: RMR ≈ 9 ln Q + 44 and GSI ≈ RMR89 − 5 (with groundwater set to dry and no orientation adjustment)." },
+            { q: "RMR ↔ Q ↔ GSI?", a: "RMR and Q share most inputs but weight them differently, and RMR has no stress term. GSI was once read from RMR (water set to dry, no orientation adjustment), but Hoek found that unreliable, especially in poor rock: estimate GSI directly." },
           ],
           codex: {
             id: "u3-rmr",
             title: "Rock mass classification",
-            bullets: ["RMR89 = UCS + RQD + spacing + condition + water + orientation adj.", "Classes: I >80 · II 61–80 · III 41–60 · IV 21–40 · V ≤20", "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", "GSI ≈ RMR89(dry) − 5", "Indian coal: CMRI-ISM RMR → Systematic Support Rules"],
+            bullets: ["RMR89 = UCS + RQD + spacing + condition + water + orientation adj.", "Classes: I >80 · II 61–80 · III 41–60 · IV 21–40 · V ≤20", "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", "Estimate GSI directly, not from RMR", "Coal: CMRR rates bedded roof in the bolted interval"],
             formulas: [
-              { expr: "RMR ≈ 9 ln Q + 44", meaning: "Bieniawski correlation" },
               { expr: "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", meaning: "Barton's Q-system" },
             ],
             tags: ["RMR", "Q-system", "GSI"],
           },
+          flow: U3L3_FLOW,
+          flowSummary: [
+            "RMR sums six ratings; joint condition weighs most, so weak joints can sink strong rock, and water alone can cost 15 points.",
+            "Q adds a stress term RMR lacks; GSI feeds Hoek–Brown. Use more than one system and update it as the ground changes.",
+            "Coal roof needs the CMRR: bedding, slickensides and moisture sensitivity in the bolted interval matter more than lab strength.",
+          ],
         },
         {
           kind: "sim",
@@ -363,7 +369,7 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Next step?",
               options: [
-                { text: "Fence off and withdraw, re-rate RMR, install denser/longer support (with mesh/straps) before any work, and get the support plan revised and approved", correct: true, why: "Support must match strata conditions; no one works under unsupported or inadequately supported roof." },
+                { text: "Withdraw and fence off, re-rate the roof, support it to the new class and revise the support plan", correct: true, why: "The support plan follows the engineering classification of the strata and must be revised when conditions change." },
                 { text: "Clear the fall and resume with the same pattern", why: "Repeats the failure." },
                 { text: "Allow work only near the face", why: "The roof hazard extends along the gallery." },
               ],
