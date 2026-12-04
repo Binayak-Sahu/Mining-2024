@@ -20,6 +20,8 @@ const PRIVATE = {
   "barczak-shield": "https://stacks.cdc.gov/view/cdc/220346/cdc_220346_DS1.pdf",
   "zipf-hwm-2005": "https://stacks.cdc.gov/view/cdc/220988/cdc_220988_DS1.pdf",
   "usbm-caving-1984": "https://stacks.cdc.gov/view/cdc/206749/cdc_206749_DS1.pdf",
+  // ---- p16 run 7: U3B ----
+  "usbm-spoil-1983": "https://stacks.cdc.gov/view/cdc/206707/cdc_206707_DS1.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");

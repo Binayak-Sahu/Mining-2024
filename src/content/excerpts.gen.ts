@@ -784,6 +784,188 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l5": {
+    "mark-pillar-sota": [
+      {
+        "excerpt": "Estimating the pillar load using tributary area theory",
+        "location": "Introduction, step 1"
+      },
+      {
+        "excerpt": "the pillar's width-to-height ratio",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "which are subject to sudden collapse",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "dominated by entry failure (rib, roof, or floor) and coal bumps",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "pillar squeezes seem to be the",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "crushing of the pillars, caving of the roof, and heaving of the bottom",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "a build-up of confinement around a",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the gate roads became unservicable",
+        "location": "Introduction"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "provides a first-order estimate of the average pillar stress",
+        "location": "§59.2.1"
+      },
+      {
+        "excerpt": "assumes that the mined area is extensive",
+        "location": "§59.2.1"
+      },
+      {
+        "excerpt": "rock strength diminishes as specimen size increases",
+        "location": "§59.2.2"
+      },
+      {
+        "excerpt": "rock strength increases as width-to-height ratio",
+        "location": "§59.2.2"
+      },
+      {
+        "excerpt": "Salamon and Munro … 0.46 … 0.66 SA coal mines",
+        "location": "Table 59.2"
+      },
+      {
+        "excerpt": "An acceptable safety factor depends on the tolerable",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "A safety factor of 2 is typical for pillars in main",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "or until a substantial barrier pillar or other",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "the failure occurs so rapidly that men and",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "destroying ventilation stoppings, seals, and fan housings",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "437 miners perished",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "Width-to-height ratio of pillars is always less than 3 for",
+        "location": "§59.3, item 2"
+      },
+      {
+        "excerpt": "will have little residual load bearing capacity",
+        "location": "§59.3, item 2"
+      },
+      {
+        "excerpt": "Minimum panel widths for CPF are at least",
+        "location": "§59.3, item 3"
+      },
+      {
+        "excerpt": "The primary function of barrier pillars is to limit",
+        "location": "Containment approach"
+      },
+      {
+        "excerpt": "Sizing a pillar too small risks pillar failure",
+        "location": "Introduction"
+      }
+    ],
+    "esterhuizen-2008": [
+      {
+        "excerpt": "estimated by the tributary area method as follows",
+        "location": "Pillar Stress, eq. 3"
+      },
+      {
+        "excerpt": "This provides an upper limit of the pillar stress",
+        "location": "Pillar Stress"
+      },
+      {
+        "excerpt": "numerical models such as",
+        "location": "Pillar Stress"
+      },
+      {
+        "excerpt": "maximum resistance of a pillar to axial compression",
+        "location": "Pillar Strength"
+      },
+      {
+        "excerpt": "only applicable for conditions similar to those under which they were developed",
+        "location": "Pillar Strength"
+      },
+      {
+        "excerpt": "The factor of safety (FOS) relates the average",
+        "location": "Background"
+      },
+      {
+        "excerpt": "it must compensate for the variability and uncertainty",
+        "location": "Background"
+      },
+      {
+        "excerpt": "causing the weaker pillars to fail",
+        "location": "Background"
+      },
+      {
+        "excerpt": "spalling can occur at the pillar corners and perimeter",
+        "location": "Background"
+      },
+      {
+        "excerpt": "develop open fractures and rib sloughing",
+        "location": "Background"
+      },
+      {
+        "excerpt": "progressive spalling at much lower stress than the compressive",
+        "location": "Weak bedding bands"
+      },
+      {
+        "excerpt": "overload adjacent pillars, resulting in wide-area failure",
+        "location": "Background"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be such as to ensure stability during the formation and extraction",
+        "location": "Reg. 111(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "exceed three meters in height or 4.8 meters in width",
+        "location": "Reg. 111(2)"
+      },
+      {
+        "excerpt": "distance between the centres of any two adjacent pillars",
+        "location": "Reg. 111(4)"
+      },
+      {
+        "excerpt": "crushing of pillars or the premature collapse",
+        "location": "Reg. 111(7), Gazette p. 220"
+      },
+      {
+        "excerpt": "withdraw all persons from such place and shall not leave the place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "reduce the dimensions of the resultant pillars below those required by regulation 111",
+        "location": "Reg. 112(4)"
+      },
+      {
+        "excerpt": "the mine or district is dangerous, he shall immediately",
+        "location": "Reg. 130(1)–(2), Gazette p. 228"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

@@ -1,4 +1,5 @@
 import type { Unit } from "@/lib/types";
+import { U3L5_FLOW } from "../flows/u3-l5";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -506,24 +507,29 @@ export const U3: Unit = {
           hotspots: [
             { x: 115, y: 115, title: "Tributary area", body: "(w + B)² of roof load concentrated onto w² of coal: σp = γH(w + B)²/w²." },
             { x: 85, y: 60, title: "Gallery", body: "Widening galleries increases extraction but increases pillar stress quadratically." },
-            { x: 360, y: 85, title: "Strength formula", body: "Salamon–Munro (S. Africa): S = 7.176 h^-0.66 w^0.46. CMRI (Sheorey) for Indian coal includes depth-induced confinement." },
-            { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp. Indian practice commonly targets ~1.5 for development pillars, higher beneath important surface features." },
+            { x: 360, y: 85, title: "Strength formula", body: "Empirical: strength grows with width and falls with height. Salamon–Munro, from South African coal mines, uses width^0.46 and height^−0.66." },
+            { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp, average strength over average stress. Published coal practice: about 2 for main development, 1.1–1.3 for panel pillars after retreat." },
           ],
           drawers: [
-            { q: "Why does height weaken pillars?", a: "Taller pillars have less confined core: the yielded skin is a larger proportion of the cross-section, and buckling/spalling is easier. Squat pillars (w/h > ~5) develop strong confined cores." },
-            { q: "Why does CMRI's formula include depth?", a: "In Indian coalfields, horizontal stress grows with depth and confines pillars. Sheorey's empirical term (H/250 + 1)(w/h − 1) captures that confinement benefit." },
+            { q: "Why does height weaken pillars?", a: "A pillar carries load through a confined, high-stress core and fails progressively, edges first: spalling starts at its corners and perimeter. Squat pillars (w/h above about 10) keep that core and go on carrying load; slender pillars (below about 4) lose it and can collapse suddenly; in between, pillars tend to squeeze." },
             { q: "Statutory pillar sizes?", a: "CMR 2017 Reg. 111 caps galleries at 4.8 m width and 3 m height without written permission. Reg. 111(4) sets minimum pillar centres by depth and gallery width — e.g. with 4.8 m galleries: 19.5 m (≤ 60 m deep), 21.0 m (60–90), 25.5 m (90–150), 34.5 m (150–240), 45.0 m (240–360), 48.0 m (> 360). Engineered designs must satisfy both the statutory minimum and an adequate FoS." },
           ],
           codex: {
             id: "u3-pillar",
             title: "Pillar design",
-            bullets: ["σp = γH(w + B)²/w² (square pillars)", "Extraction e = 1 − w²/(w + B)²", "Salamon–Munro: S = 7.176 h^−0.66 w^0.46 (MPa, m)", "CMRI: S = 0.27σc h^−0.36 + (H/250 + 1)(w/h − 1)", "FOS ≈ 1.5 typical target for development; higher for surface protection", "Galleries ≤ 4.8 m wide and ≤ 3 m high unless permitted in writing (CMR 2017 Reg. 111); split galleries in depillaring likewise (Reg. 112)"],
+            bullets: ["σp = γH(w + B)²/w² (square pillars); an upper limit", "Extraction e = 1 − w²/(w + B)²", "Salamon–Munro (South African coal): S ∝ w^0.46 · h^−0.66", "FOS = strength ÷ stress; about 2 for main development, 1.1–1.3 for panel pillars after retreat (published coal practice)", "Slender pillars in wide panels without barriers can cascade, with an air blast", "Galleries ≤ 4.8 m wide and ≤ 3 m high unless permitted in writing (CMR 2017 Reg. 111); split galleries in depillaring likewise (Reg. 112)"],
             formulas: [
               { expr: "σp = γH(w + B)²/w²", meaning: "Tributary-area pillar stress" },
-              { expr: "S = 7.176·h^−0.66·w^0.46", meaning: "Salamon–Munro pillar strength" },
+              { expr: "S ∝ w^0.46 / h^0.66", meaning: "Salamon–Munro shape effect" },
             ],
             tags: ["pillar design", "bord and pillar"],
           },
+          flow: U3L5_FLOW,
+          flowSummary: [
+            "Tributary area gives each pillar the rock above its own area and half the galleries: a first-order, upper-limit average stress.",
+            "Strength rises with width-to-height ratio; the safety factor (strength ÷ stress) must cover scatter, and the weakest pillars fail first.",
+            "Slender pillars in wide panels without barriers can cascade in seconds with an air blast; corner spalling and waisting are the warnings.",
+          ],
         },
         {
           kind: "sim",
@@ -546,7 +552,7 @@ export const U3: Unit = {
           options: ["Up — more coal in the pillar", "Down by ~30 % — strength ∝ h^−0.66", "Unchanged — stress is the same", "To infinity"],
           answer: 1,
           optionWhy: ["Extra height does not add load-bearing width; taller pillars are more slender and weaker.", "", "Stress is the same, but strength falls with height, so FOS must fall.", "No real pillar has infinite FOS; the strength formula falls with h^−0.66."],
-          explain: "S falls from 14.4 to 10.3 MPa; FOS from 1.29 to 0.92 — pillar failure.",
+          explain: "Strength scales with h^−0.66, so (3/5)^0.66 ≈ 0.71: about 30 % weaker. In the sim, FOS falls from 1.29 to 0.92 — pillar failure.",
           concept: "Pillar height effect",
         },
         {
@@ -592,7 +598,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "What is happening?",
               options: [
-                { text: "Pillars are overstressed (low FOS) and progressively yielding; load may transfer to neighbours (domino)", correct: true, why: "Classic signs of pillar failure under tributary loading." },
+                { text: "Pillars are overstressed (low FOS) and progressively yielding; load may transfer to neighbours (domino)", correct: true, why: "Spalling and closure are signs of overloaded pillars, and one failed pillar can overload its neighbours." },
                 { text: "A methane outburst is imminent", why: "Symptoms are mechanical." },
                 { text: "Blasting vibrations from the next district", why: "Persistent convergence indicates overstress." },
               ],
@@ -601,9 +607,9 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate response?",
               options: [
-                { text: "Withdraw all persons from the panel, fence it off, inform the Manager, monitor convergence and plan strengthening before any re-entry", correct: true, why: "Danger of collapse requires withdrawal first." },
-                { text: "Continue loading coal and install a few props", why: "Props cannot stop a pillar failure; exposure is unacceptable." },
-                { text: "Slice the spalled pillars to recover coal", why: "Further weakens the pillars." },
+                { text: "Withdraw all persons from the panel, fence it off, inform the Manager, monitor convergence and plan strengthening before any re-entry", correct: true, why: "A district found dangerous is evacuated and fenced, and the manager told; a pillar run can come in seconds." },
+                { text: "Continue loading coal and install a few props", why: "A cascading collapse can be too fast to escape; nobody stays exposed while pillars yield." },
+                { text: "Slice the spalled pillars to recover coal", why: "Taking width off weakens the pillars, and pillars may not be reduced below the statutory dimensions." },
               ],
             },
           ],
