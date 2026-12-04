@@ -966,6 +966,204 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l6": {
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "Slope stability accidents are one of the leading causes of fatalities",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "approximately 15% of all surface mine fatalities",
+        "location": "Consequences of slope failures"
+      },
+      {
+        "excerpt": "even slopes with conservative slope designs may experience unexpected failure",
+        "location": "Consequences"
+      },
+      {
+        "excerpt": "dips into the excavation at an angle steeper than the angle of friction",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "their line of intersection daylights in the face",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "vertical or near-vertical structures dip toward the pit",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "approximately equal to the bench width",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "the tensile failure of the intact rock connecting",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "small rockfalls, not massive failures",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "and the cut face of the slope on a stereonet",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "Cracks form when slope material has moved toward the pit",
+        "location": "Tension cracks"
+      },
+      {
+        "excerpt": "Frequent inspections may be necessary during periods of heavy precipitation",
+        "location": "Tension cracks"
+      },
+      {
+        "excerpt": "blockage of drain channels can also trigger slope failures",
+        "location": "Abnormal water flows"
+      },
+      {
+        "excerpt": "will decrease the resisting forces and will increase the driving forces",
+        "location": "Piezometers"
+      },
+      {
+        "excerpt": "indicate creep or slow subsurface movement of the slope",
+        "location": "Bulges or creep"
+      },
+      {
+        "excerpt": "target prisms placed on and around areas of anticipated instability",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "can be programmed to set off alarms",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "Determine whether shearing is planar or rotational",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "keep personnel off the unstable portion of the slide",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "detect instability at an early, noncritical stage",
+        "location": "Implementing a monitoring plan"
+      },
+      {
+        "excerpt": "Plotting the rate of movement is the most important variable to track",
+        "location": "Data reduction"
+      },
+      {
+        "excerpt": "If the rate of movement increases, slope failure may be pending",
+        "location": "Data reduction"
+      },
+      {
+        "excerpt": "personnel must immediately be pulled out of the hazardous area",
+        "location": "Pre-planned response"
+      },
+      {
+        "excerpt": "Slope failures very rarely occur without some warning",
+        "location": "Pre-planned response"
+      },
+      {
+        "excerpt": "flattening the slope to a more favorable angle",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "build a buttress at the toe",
+        "location": "Support the material"
+      },
+      {
+        "excerpt": "where unloading actually decreased the stability",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "dewatering using horizontal or vertical wells is a powerful means",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "reinforcement has only served to tie several small failures together",
+        "location": "Support the material"
+      },
+      {
+        "excerpt": "interferometric synthetic aperture radar",
+        "location": "Future monitoring technologies"
+      }
+    ],
+    "usbm-spoil-1983": [
+      {
+        "excerpt": "dividing the slope into many slices",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The forces resisting movement are divided by the forces tending to cause movement",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "Bishop Method",
+        "location": "§2.0, eq. 2-1 to 2-3"
+      },
+      {
+        "excerpt": "allow the evaluation of many potential failure surfaces",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The pore pressure constant, termed Ru value",
+        "location": "§3.4, eq. 3-3"
+      },
+      {
+        "excerpt": "Dense spoil tends to retain water longer than loose spoil",
+        "location": "§3.4.1"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "determined by the natural angle of repose of the material being",
+        "location": "Reg. 108(2)"
+      },
+      {
+        "excerpt": "No person shall approach or be permitted to approach the toe of an active spoil bank",
+        "location": "Reg. 108(7), Gazette p. 219"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "geo-mechanical properties of rock-mass, ground water",
+        "location": "Scientific-study guidelines, §3.1"
+      },
+      {
+        "excerpt": "Minimum Factor of Safety to be considered for design of pit, bench & dump",
+        "location": "§3.2"
+      },
+      {
+        "excerpt": "like Warning Level, Withdrawal Level, etc.",
+        "location": "§4.1(iii); slope monitoring §1.3"
+      },
+      {
+        "excerpt": "ensuring timely withdrawal of men and machinery",
+        "location": "Slope monitoring §1.1"
+      },
+      {
+        "excerpt": "headed by a slope monitoring officer",
+        "location": "Slope monitoring §3.1"
+      },
+      {
+        "excerpt": "bound-paged register or in tamper-proof electronic form",
+        "location": "Slope monitoring §2.0"
+      },
+      {
+        "excerpt": "none adherence to the bench parameters",
+        "location": "Recommendation (vii)"
+      },
+      {
+        "excerpt": "pre-mining hydrostatic depressurization of bench slope, provision of weep holes",
+        "location": "Scientific-study guidelines §2.1(ix)"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

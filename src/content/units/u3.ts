@@ -1,5 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { U3L5_FLOW } from "../flows/u3-l5";
+import { U3L6_FLOW } from "../flows/u3-l6";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -629,34 +630,39 @@ export const U3: Unit = {
           kind: "theory",
           title: "A slope fails along its weakest path",
           lines: [
-            "A slope can stand for years and then slide in one monsoon night: water lifts the block off its friction.",
-            "Plane failure needs a discontinuity that daylights in the face (dips flatter than the face) and steeper than its friction angle.",
+            "A slope can stand for years and then fail after heavy rain: water pressure eats away its friction and adds push.",
+            "Plane failure needs a discontinuity striking roughly parallel to the face, dipping into the pit more steeply than its friction angle, and cut by the face.",
             "The factor of safety compares resisting forces (cohesion + friction) with driving forces along that plane — and water attacks the friction term.",
           ],
           sim: "u3-slope",
           hotspots: [
             { x: 175, y: 165, title: "Sliding block", body: "Weight W resolved into W sinψp (driving) and W cosψp (normal, generating friction)." },
-            { x: 200, y: 150, title: "Failure plane", body: "Bedding, joint or fault dipping toward the pit. Must daylight (ψp < ψf) and be steeper than φ for sliding." },
-            { x: 163, y: 137, title: "Crest", body: "Tension cracks open here first. Monitor with prisms and slope stability radar." },
+            { x: 200, y: 150, title: "Failure plane", body: "Bedding, joint or fault striking roughly parallel to the face and dipping into the pit more steeply than φ. The face must cut it (ψp < ψf) for the block to slide out." },
+            { x: 163, y: 137, title: "Crest", body: "Tension cracks open here once the mass has moved toward the pit. Inspect crests often; monitor with survey prisms and wireline extensometers." },
             { x: 64, y: 205, title: "Pit floor", body: "HEMM and persons work at the toe — the consequence side of slope risk." },
           ],
           drawers: [
-            { q: "Wedge failure?", a: "Two intersecting discontinuities form a wedge that slides along their line of intersection. Analysed with stereonets: the intersection line must daylight and plunge steeper than φ." },
-            { q: "Circular failure?", a: "In soil, highly weathered rock and dumps with no dominant structure, failure follows a curved surface. Analysed by method of slices (Bishop, Janbu)." },
-            { q: "Toppling?", a: "Steep joints dipping into the face create columns. A block topples when its centre of gravity lies outside its base: b/h < tan ψ, even if friction prevents sliding." },
-            { q: "How does water reduce FOS?", a: "Pore pressure reduces effective normal stress on the plane (N' = N − U), cutting frictional resistance; water in tension cracks also pushes the block." },
+            { q: "Wedge failure?", a: "Two intersecting discontinuities form a wedge that slides out where their line of intersection daylights in the face. Plotting the joints and the cut face on a stereonet shows whether a wedge is possible." },
+            { q: "Circular failure?", a: "In spoil and weak ground with no dominant structure, failure follows a curved surface. The method of slices (Fellenius, Bishop, Janbu) sums resisting and driving forces slice by slice over many trial surfaces." },
+            { q: "Toppling?", a: "Near-vertical joints dipping toward the pit form columns that can topple. Where they exist, keep bench face height to about the bench width, so the bench catches falling rock before it reaches the floor." },
+            { q: "How does water reduce FOS?", a: "Pore pressure, often written ru = pore pressure ÷ overburden pressure, cuts the force pressing the plane shut and so its friction; water behind the slope also adds driving force. Drains and dewatering wells attack it directly." },
           ],
           codex: {
             id: "u3-slope",
             sims: ["u3-slope-modes"],
             title: "Slope stability",
-            bullets: ["Plane: ψf > ψp > φ and strike ≈ parallel to face (±20°)", "Wedge: line of intersection daylights and plunges > φ", "Circular: soils, dumps, highly weathered rock", "Toppling: b/h < tan ψ", "Water reduces effective normal stress — drain slopes", "Monitor: prisms, radar; inverse-velocity predicts failure time"],
+            bullets: ["Plane: strikes ≈ parallel to the face, dips into the pit steeper than φ, cut by the face", "Wedge: line of intersection daylights in the face", "Circular: spoil and weak ground; method of slices", "Toppling: near-vertical joints dipping toward the pit; bench height ≈ bench width", "Water cuts resisting force and adds driving force — drain slopes", "Monitor: prisms, extensometers, inclinometers, piezometers; a rising rate of movement warns", "Trigger levels (Warning, Withdrawal) in a response plan"],
             formulas: [
               { expr: "FOS = [cA + (W cosψp − U) tanφ] / (W sinψp)", meaning: "Plane failure (no tension crack)" },
-              { expr: "FOS = tanφ / tanβ", meaning: "Dry cohesionless infinite slope" },
             ],
             tags: ["slope stability", "opencast"],
           },
+          flow: U3L6_FLOW,
+          flowSummary: [
+            "A slope slides on its weakest path: plane, wedge, toppling or step-path in jointed rock, a curved slip in spoil and weak ground.",
+            "Water lowers the forces resisting movement and raises those driving it; draining is one of the strongest controls.",
+            "Monitoring watches the rate of movement; trigger levels in a response plan pull men and machines out in time.",
+          ],
         },
         {
           kind: "sim",
@@ -675,7 +681,7 @@ export const U3: Unit = {
           sim: "u3-slope-modes",
           start: { mode: 2 },
           goal: { text: "Circular mode, H ≥ 30 m, ru ≥ 0.2, FoS ≥ 1.3", test: (p, o) => p.mode === 2 && p.H >= 30 && p.ru >= 0.2 && o.fos >= 1.3 },
-          insight: "Without structural control, failure follows a curved surface through weak material; flattening the face and draining are the levers. In jointed rock, kinematics (daylighting, b/h vs tan ψ) decides which mode is even possible.",
+          insight: "Without structural control, failure follows a curved surface through weak material; flattening the face and draining are the levers. In jointed rock, the joint directions decide which mode is even possible.",
           concept: "Slope failure modes",
         },
         {
@@ -689,7 +695,7 @@ export const U3: Unit = {
           options: ["Still ~1.3", "Below 1.0 — failure likely", "Higher — water lubricates nothing", "Exactly 1.0"],
           answer: 1,
           optionWhy: ["Water pressure on the plane cuts the normal force and therefore the friction; FOS cannot stay the same.", "", "Water reduces effective normal stress; it does not help.", "Exactly 1.0 would be a coincidence; the calculation gives about 0.97."],
-          explain: "Frictional resistance drops 40 %: FOS ≈ 0.97. Most Indian opencast slope failures are monsoon-triggered.",
+          explain: "Frictional resistance drops 40 %: FOS ≈ 0.97. DGMS links many Indian bench and dump failures to ignored bench parameters and geological disturbances, water included.",
           concept: "Pore pressure effect",
         },
         {
@@ -733,7 +739,7 @@ export const U3: Unit = {
           seconds: 50,
           telemetry: [
             { label: "Velocity", value: "18 mm/h ↑", tone: "crit" },
-            { label: "1/v trend", value: "→ 0 in ~6 h", tone: "crit" },
+            { label: "Rate trend", value: "Accelerating", tone: "crit" },
             { label: "Crest crack", value: "New", tone: "crit" },
             { label: "HEMM below", value: "16", tone: "warn" },
           ],
@@ -742,7 +748,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "Interpretation?",
               options: [
-                { text: "Progressive (tertiary) creep toward failure — inverse velocity trending to zero predicts collapse within hours", correct: true, why: "Fukuzono's inverse-velocity method." },
+                { text: "Accelerating movement toward failure — a rising rate means collapse may be close", correct: true, why: "The rate of movement is the key variable; a rising rate plus a new crest crack means failure may be pending." },
                 { text: "Radar noise from rain", why: "A matching crest crack confirms real movement." },
                 { text: "Normal seasonal settlement", why: "Accelerating velocity is not steady settlement." },
               ],
@@ -751,13 +757,13 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate action?",
               options: [
-                { text: "Evacuate persons and HEMM from the danger zone below and around the wall, cordon it, stop work there, inform the Manager and continue monitoring", correct: true, why: "Withdrawal from danger precedes any remediation." },
+                { text: "Evacuate persons and HEMM from the danger zone below and around the wall, cordon it, stop work there, inform the Manager and continue monitoring", correct: true, why: "When failure may be imminent, people come out first; the response plan's withdrawal level exists for this." },
                 { text: "Finish the shift's loading then evacuate", why: "Predicted failure could occur within the shift." },
-                { text: "Send a dozer to fill the tension crack", why: "Puts a person on a failing mass." },
+                { text: "Send a dozer to fill the tension crack", why: "Puts a person on the unstable part of the slide, where nobody should be." },
               ],
             },
           ],
-          debrief: "Monitoring only saves lives if alarm thresholds trigger withdrawal automatically.",
+          debrief: "Monitoring saves lives only when its trigger levels are tied to a plan that withdraws men and machines.",
           concept: "Slope monitoring response",
         },
       ],
