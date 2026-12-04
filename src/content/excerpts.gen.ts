@@ -968,6 +968,178 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l4": {
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "of rock above the fault plane is known as the hanging wall",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "the block below the fault plane is known as the footwall",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "High-angle faults have a dip greater than 45°",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The vertical component of dip separation is known as the throw",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "the horizontal component is known as heave",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "In normal faults, the hanging wall has moved downward relative to the footwall.",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "the principal stress component perpendicular to the fault planes is tensional",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "but the hanging wall has moved upward relative to the footwall",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "A thrust fault is a low-angle reverse fault",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "lag fault - normal fault dipping at less than 45°.",
+        "location": "Glossary"
+      },
+      {
+        "excerpt": "movement is parallel to the strike of the plane",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "striations along the slickensides are believed to be parallel to the",
+        "location": "Faults, Associated features"
+      },
+      {
+        "excerpt": "Pulverized rock of a claylike consistency",
+        "location": "Faults, Associated features"
+      },
+      {
+        "excerpt": "The amount of displacement and the direction of movement can vary along the strike",
+        "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "abrupt termination of the coal seam at a rock wall",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "may be dangerous for mining personnel",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "large blocks of coal reserves must be abandoned",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Roof conditions are commonly unstable along a complementary fracture zone",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Faults also provide a conduit for water and gas flow.",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "When an aquifer is intersected, water can flow downward into the mine workings.",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Thrust faults can be fairly common and present more of a hazard",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "more associated fractures and broken rock occur in the roof",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "orient direction of mining through the fault in the most direct manner",
+        "location": "Recommendations for roof support"
+      },
+      {
+        "excerpt": "either the roof rock or the floor rock, depending on which unit is softer",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "gradually ramping upward or downward in advance of encountering the fault zone",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "angled bolts anchored in the hanging wall may stabilize the",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Exploratory holes drilled down to the mine level",
+        "location": "Predictive techniques"
+      },
+      {
+        "excerpt": "will be mined along with coal, increasing the ash content",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "minimizing the area of workings to be driven through fractured, unstable ground",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "reduce effort required by mining personnel and equipment to negotiate a steep slope",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "fault planes splaying into additional planes",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "are usually normal faults",
+        "location": "Faults, Definition and description"
+      }
+    ],
+    "u1-ic9486-ch7": [
+      {
+        "excerpt": "these large faults may act as barriers to gas flow",
+        "location": "ch. 7, Large- and small-scale faulting"
+      },
+      {
+        "excerpt": "the potential for sudden, excess gas emissions must be addressed",
+        "location": "ch. 7, p. 101"
+      },
+      {
+        "excerpt": "underground cross-measure boreholes designed to penetrate the fault zone",
+        "location": "ch. 7"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "every fault with the amount and direction of its throw and hade",
+        "location": "Reg. 65(1)(b)(vi), PDF page 36"
+      },
+      {
+        "excerpt": "approaching a fault passing through an upper seam or section",
+        "location": "Reg. 150(2)(iii)"
+      },
+      {
+        "excerpt": "a scheme of working designed to prevent eruption of water",
+        "location": "Reg. 150(2)"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped",
+        "location": "Reg. 150(6), PDF page 86"
+      },
+      {
+        "excerpt": "the Chief Inspector and the Regional Inspector shall forthwith be informed",
+        "location": "Reg. 150(6)"
+      },
+      {
+        "excerpt": "sufficient flank bore-holes on each side",
+        "location": "Reg. 150(7)"
+      }
+    ]
+  },
   "u10-l3": {
     "niosh-hoc": [
       {

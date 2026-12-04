@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { U1L1_FLOW } from "../flows/u1-l1";
 import { U1L3_FLOW } from "../flows/u1-l3";
+import { U1L4_FLOW } from "../flows/u1-l4";
 
 const deg = Math.PI / 180;
 
@@ -375,7 +376,7 @@ export const U1: Unit = {
           kind: "theory",
           title: "Faults move the seam — geometry tells you where",
           lines: [
-            "The coal face suddenly hits stone. Is the seam above you or below? The fault's tilt already tells you.",
+            "The coal face suddenly hits stone. Is the seam above you or below? The type of fault already tells you.",
             "In a normal fault the hanging wall moves down (extension); in a reverse or thrust fault it moves up (compression).",
             "Throw is the vertical offset; heave is the horizontal one. Normal faults leave a barren gap in plan; reverse faults create an overlap with the seam repeated.",
           ],
@@ -384,23 +385,29 @@ export const U1: Unit = {
             { x: 184, y: 69, title: "Fault plane", body: "Dips at θ. Rock on the upper side is the hanging wall; below is the footwall. Fault zones carry crushed rock, water and sometimes gas." },
             { x: 100, y: 125, title: "Footwall seam", body: "Your working. On hitting the fault, you must decide whether to drive up or down to regain the seam." },
             { x: 320, y: 156, title: "Displaced seam", body: "Normal fault: hanging wall down → look DOWN when crossing from footwall. Reverse fault: look UP." },
-            { x: 202, y: 172, title: "Heave in plan", body: "Width of the barren (normal) or overlap (reverse) zone on a seam plan — affects reserve boundaries and boundary pillars." },
+            { x: 202, y: 172, title: "Heave in plan", body: "Width of the barren gap (normal) or doubled overlap (reverse) on a seam plan. Where a fault cannot be crossed safely, whole blocks of reserves can be lost." },
           ],
           drawers: [
-            { q: "Why do normal faults form?", a: "When the crust is stretched, σ1 is vertical (overburden) and σ3 horizontal. Mohr-Coulomb shear planes form at ~60° to horizontal, and the hanging wall slides down. Gondwana coalfields are rift basins dominated by normal faults." },
-            { q: "Why are faults hazardous underground?", a: "Crushed zones are weak (roof falls), permeable (inrush of water from overlying aquifers) and can trap or channel methane. Approach with probe holes and extra support." },
+            { q: "Why do normal faults form?", a: "Under tension. Where normal faults occur together, the principal stress across the fault planes is tensional and the hanging wall moves down. Normal faults are usually high-angle and border the dropped and raised blocks called grabens and horsts." },
+            { q: "Why are faults hazardous underground?", a: "Roof is often unstable along the fracture zone beside a fault. Faults carry water from aquifers they cut, and can channel methane or dam it behind them. Drill holes near the fault to fix its position and offset, and plan extra support." },
             { q: "Strike-slip faults?", a: "Movement is horizontal along strike: no throw, but the seam is shifted sideways in plan. Recognised by horizontal slickensides." },
           ],
           codex: {
             id: "u1-faults",
             title: "Fault geometry",
-            bullets: ["Normal: hanging wall down → GAP in plan (barren zone)", "Reverse/thrust: hanging wall up → OVERLAP (seam doubled)", "Throw = vertical, heave = horizontal component of dip-slip", "Crossing from footwall of a normal fault: seam is DOWN", "Fault zones: weak roof, water, gas — probe ahead"],
+            bullets: ["Normal: hanging wall down → GAP in plan (barren zone)", "Reverse/thrust: hanging wall up → OVERLAP (seam doubled)", "Throw = vertical, heave = horizontal component of dip-slip", "Crossing from footwall of a normal fault: seam is DOWN", "Fault zones: weak roof, water, gas; drill to locate the fault before crossing"],
             formulas: [
               { expr: "throw = d·sin θ", meaning: "Vertical displacement" },
               { expr: "heave = d·cos θ = throw / tan θ", meaning: "Horizontal displacement" },
             ],
             tags: ["structural geology", "faults"],
           },
+          flow: U1L4_FLOW,
+          flowSummary: [
+            "The hanging wall sits above the fault plane: it moves down in a normal fault and up in a reverse fault; a thrust is a low-angle reverse fault.",
+            "Throw is the vertical and heave the horizontal part of the offset; both can change along the fault, so drill to locate it before crossing directly with gradual ramps.",
+            "Faults carry water and gas, thrusts break the roof most, and CMR 2017 puts every fault's throw and hade on the plan.",
+          ],
         },
         {
           kind: "sim",
@@ -465,7 +472,7 @@ export const U1: Unit = {
               label: "Diagnosis",
               prompt: "Most likely cause?",
               options: [
-                { text: "The fault zone is a permeable conduit connecting the heading to the overlying aquifer", correct: true, why: "Crushed fault rock is a classic water channel; sand indicates erosion of the conduit — a precursor to inrush." },
+                { text: "The fault zone is a permeable conduit connecting the heading to the overlying aquifer", correct: true, why: "Faults are conduits for water: where one cuts an aquifer, water can flow down into the workings." },
                 { text: "Condensation from humid ventilation air", why: "Condensation does not produce a growing sandy stream." },
                 { text: "A burst pipe range", why: "Pipe water would not carry formation sand." },
               ],
@@ -474,13 +481,13 @@ export const U1: Unit = {
               label: "Statutory action",
               prompt: "Immediate response?",
               options: [
-                { text: "Withdraw all persons from the area liable to be affected, inform the Manager, and resume only under precautions against inundation (advance/flank boreholes, grouting, dams) approved for the area", correct: true, why: "Danger of inundation demands withdrawal first; the regulations require precautions and probe drilling when approaching water-bearing zones." },
-                { text: "Increase pumping and continue drivage to cross the fault quickly", why: "Advancing into a likely inrush exposes persons to drowning." },
-                { text: "Shotcrete the roof and continue", why: "Surface sealing does not control a fault conduit under head." },
+                { text: "Stop the working, inform the inspectors, and extend it only with permission, behind bore-holes", correct: true, why: "CMR 2017: where abnormal seepage is seen, the working stops at once, the inspectors are told, and it is extended only with permission, with bore-holes kept ahead." },
+                { text: "Increase pumping and keep driving to cross the fault zone as quickly as possible", why: "Abnormal seepage means the working must stop; pumping harder does not change that rule." },
+                { text: "Shotcrete the roof over the wet zone and continue", why: "Sealing the roof is not one of the steps the rule requires; the working still has to stop." },
               ],
             },
           ],
-          debrief: "Faults are structural AND hydrogeological features. Probe ahead, grout, and never let production pressure push a heading through an unprobed water-bearing fault.",
+          debrief: "Faults move seams and carry water and gas. Abnormal seepage stops the working; it goes on only with permission and bore-holes kept ahead of the face.",
           concept: "Fault inrush hazard",
         },
       ],
