@@ -6,6 +6,7 @@ import { U5L4_FLOW } from "../flows/u5-l4";
 import { U5L5_FLOW } from "../flows/u5-l5";
 import { U5L6_FLOW } from "../flows/u5-l6";
 import { U5L7_FLOW } from "../flows/u5-l7";
+import { U5L8_FLOW } from "../flows/u5-l8";
 import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
@@ -716,6 +717,51 @@ export const U5: Unit = {
             "Drilling makes most respirable dust (wet drilling, shrouds, sealed cabs); haul roads make the most visible dust (watering or chemicals, rebuild silty roads).",
             "Coal law makes the mine minimise and sample dust, act at once on an exceedance, report it, and stop an operation that keeps exceeding.",
             "Mine water must meet quality standards before discharge, garland drains keep rain out, and blasting noise and vibration are held to DGMS limits.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 5.8 */
+    {
+      id: "u5-l8",
+      unitId: "u5",
+      title: "Tailings Dams & Mine Closure",
+      subtitle: "How waste is stored safely, and how a mine is put to rest",
+      stages: [
+        {
+          kind: "theory",
+          title: "Leave nothing that can fail",
+          lines: [
+            "A tailings dam is raised upstream, on its centerline or downstream; upstream stores the most but stays saturated and is the most critical, downstream is the most stable.",
+            "Loose, saturated tailings can liquefy and flow; Buffalo Creek (1972) showed what an undesigned waste impoundment can do.",
+            "Closure is permanent and planned from the feasibility stage, with money set aside early; the land is left stable for its next use, and the authorities are told in advance.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Upstream, centerline or downstream?", a: "Upstream lifts step inward over settled slimes: most storage, but the seepage line cannot be controlled, so much of the dam is saturated. Centerline uses cyclones, coarse underflow downstream and fines upstream, keeping the downstream half dry. Downstream keeps slimes out of the embankment but needs more fill with every lift." },
+            { q: "Abandonment or closure?", a: "Abandonment is a temporary stop in the hope of reopening: accesses are maintained and inspected. Closure is permanent: machinery withdrawn, dangerous structures demolished (sound ones may go to the local administration), entries closed for good, and the community left a source of livelihood." },
+            { q: "What does a closed opencast look like?", a: "Coal Mines Regulations 2017 require opencast excavations to be reclaimed by backfilling or other means, under topsoil stacked separately. One example: pit backfilled, a shallow lake kept for fish culture and rainwater harvesting, and dumps greened with geotextile against erosion." },
+          ],
+          codex: {
+            id: "u5-closure",
+            title: "Tailings dams & mine closure",
+            bullets: [
+              "Tailings placed hydraulically behind a starter dam, raised as the pond fills",
+              "Upstream: most storage, uncontrolled seepage line, most critical",
+              "Centerline: cyclones, coarse underflow downstream, downstream half unsaturated",
+              "Downstream: slimes kept out, more fill per lift, most stable, least used",
+              "Liquefaction: loose saturated tailings lose nearly all strength and flow",
+              "Closure: permanent, planned at feasibility, funded early (escrow), land left stable",
+              "CMR 2017: reclaim by backfilling (Reg. 107), advance notice (Reg. 5), fence openings (Reg. 128)",
+            ],
+            tags: ["tailings dam", "liquefaction", "mine closure", "abandonment", "reclamation"],
+            sims: ["u5-match"],
+          },
+          flow: U5L8_FLOW,
+          flowSummary: [
+            "Tailings dams are raised upstream, on the centerline or downstream; upstream stores most but stays saturated and is the most critical, downstream is the most stable.",
+            "Loose, saturated tailings can liquefy after a small disturbance and flow far; Buffalo Creek (1972) killed over 100 people.",
+            "Closure is permanent, planned and funded from the start, leaves the land stable without lifelong monitoring, and needs advance notice and permanent fencing of openings.",
           ],
         },
       ],

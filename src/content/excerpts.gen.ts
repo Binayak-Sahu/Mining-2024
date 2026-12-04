@@ -1792,6 +1792,248 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l8": {
+    "usbm-ic8857": [
+      {
+        "excerpt": "Tailings are commonly deposited using hydraulic methods",
+        "location": "Lucia et al., Soil behavior at liquefaction"
+      },
+      {
+        "excerpt": "if they are deposited in a loose condition and they are saturated",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "due to very minor disturbances",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "which results in nearly complete loss of strength, is called liquefaction",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "failed due to excessive seepage and subsequent erosion",
+        "location": "Lucia et al., case histories"
+      },
+      {
+        "excerpt": "about 24 km from the disposal site",
+        "location": "Lucia et al., case histories"
+      },
+      {
+        "excerpt": "Buffalo Creek in West Virginia failed in 1972",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "over 100 fatalities, 1,100 injuries, 1,500 houses demolished",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "received no engineering design consideration",
+        "location": "Lucia et al., introduction"
+      },
+      {
+        "excerpt": "legislative action requiring proper design of waste impoundments",
+        "location": "Introduction"
+      }
+    ],
+    "usbm-ofr50-75": [
+      {
+        "excerpt": "equally distributing materials on both sides of the original starter dam centerline",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "advancing in a general upstream direction",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "slopes have inclinations that permit maximum storage within a given area",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "inability to control the location of the phreatic surface",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "thereby causing saturation of a major portion of the dam",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "founded on a mixture of fine sands and silts",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "constitute potential planes of weakness and areas of concentrated seepage",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "coarse-grained cyclone underflow is distributed in a downstream direction",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "fine-grained overflow is distributed upstream where retained water may be reclaimed",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "effective in preventing saturation of the downstream half of the dam",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "placing coarser fractions of the separated tailings on the crest and downstream face",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "the slime layers are not allowed to mix into the peripheral embankment",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "each successive lift requires proportionately more material for construction",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "The method least commonly used for construction of peripheral embankments",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "subject to water and wind erosion",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "The upstream method of construction appears to be the most critical",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "the downstream method the most stable",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "identified as a significant mode of failure for tailings dams",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "if major portions of the dam are saturated",
+        "location": "Summary item 9"
+      },
+      {
+        "excerpt": "six major structures using the upstream method of construction",
+        "location": "Summary item 1"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "Abandoning means it is a temporary closing of the mine",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "the mine accesses should be maintained",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "closure is a permanent matter where there is no temporary closing",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "we have to withdraw all the machineries",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "it is a mandatory part during the feasibility study",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "establishing effective physical and chemical stability of the disturbed areas",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "reduce the need for long-term monitoring and maintenance",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "consistent with the pre-determined end land use objectives",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "mine closure funding needs to be secured from the early stage",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "that time earning is in negative condition",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "progressive mine closure plan and final mine closure plan",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "closing fund has to be placed in this escrow account",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "all the entries has to be closed permanently",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "handed over to the local administration",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "dangerous structures that has to be demolished",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "give some source of sustainability to this community",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "waste rock management, topsoil management, tailing dam management",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "Mine pit backfilling is carried out",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "pisciculture is made, rainwater harvesting is carried out",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "geotextile is used for ensuring the greens, controlling the erosion",
+        "location": "Lecture 60"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      },
+      {
+        "excerpt": "the same is used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "stating the reasons for such abandonment, closure or discontinuance",
+        "location": "Reg. 5(1)"
+      },
+      {
+        "excerpt": "the number of persons likely to be affected thereby",
+        "location": "Reg. 5(1)"
+      },
+      {
+        "excerpt": "the notice shall be given forthwith",
+        "location": "Reg. 5(1) proviso"
+      },
+      {
+        "excerpt": "Plans and sections to be submitted after abandonment, closure or discontinuance",
+        "location": "Reg. 66 heading"
+      },
+      {
+        "excerpt": "fenced by a structure of a permanent character",
+        "location": "Reg. 128(8)"
+      },
+      {
+        "excerpt": "The top of every opencast working shall be kept securely fenced",
+        "location": "Reg. 128(1)"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {
