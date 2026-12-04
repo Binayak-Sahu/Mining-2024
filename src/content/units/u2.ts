@@ -1,5 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { U2L1_FLOW } from "../flows/u2-l1";
+import { U2L2_FLOW } from "../flows/u2-l2";
 
 const deg = Math.PI / 180;
 
@@ -152,25 +153,31 @@ export const U2: Unit = {
           kind: "theory",
           title: "Sinking is a cycle — the slowest step sets the pace",
           lines: [
-            "Speed up drilling all you like: if mucking takes half the cycle, the shaft still sinks no faster.",
-            "Conventional sinking repeats drilling, charging-blasting-ventilating, mucking by cactus grab into kibbles, and concrete lining.",
-            "A multi-deck Galloway stage, hung on winch ropes, lets lining proceed from upper decks while the bottom is drilled and mucked.",
+            "Speed up drilling all you like: if mucking takes half the cycle, the shaft sinks only a little faster.",
+            "Conventional sinking repeats drilling, blasting, clearing the fumes, mucking by cactus grab into buckets (kibbles), and lining.",
+            "A multi-deck Galloway stage, hung on ropes from surface hoists, lets lining go on from upper decks while the bottom is drilled and mucked.",
           ],
           sim: "u2-sinking",
+          flow: U2L2_FLOW,
+          flowSummary: [
+            "Sinking repeats drill, blast, muck and line; speeding one step shortens the cycle only by that step's share.",
+            "A multi-deck Galloway stage lets lining go on above while the bottom is worked; it is fast but costly and needs close control.",
+            "After every round the sides are examined and loose removed before anyone goes down, and misfires are relieved, never recharged.",
+          ],
           hotspots: [
-            { x: 79, y: 127, title: "Galloway stage", body: "Multi-deck working platform suspended by stage-winch ropes. Carries grab, shuttering, services; protects the bottom from falling objects." },
-            { x: 75, y: 192, title: "Kibble", body: "Bucket hoisted by the sinking winder. Grab loads it; it is tipped at surface. The kibble rope also guides the stage." },
-            { x: 264, y: 53, title: "Mucking bottleneck", body: "Volume scales with diameter² × advance × swell — usually the longest step. Better grabs or bigger kibbles shorten the cycle." },
-            { x: 300, y: 204, title: "Advance rate", body: "Indian conventional sinking typically achieves tens of metres per month; mechanised concurrent lining pushes this higher." },
+            { x: 79, y: 127, title: "Galloway stage", body: "Multi-deck platform hung on ropes from surface hoists. The top deck shields the workers; middle decks place forms, concrete and services; the bottom deck can carry a cactus grab." },
+            { x: 75, y: 192, title: "Kibble", body: "Bucket hoisted by the sinking winder for muck, supplies and men. The grab fills it; it is lifted off the bottom, steadied and cleaned before hoisting, and tipped at surface." },
+            { x: 264, y: 53, title: "Mucking bottleneck", body: "Rock to be mucked grows with the shaft's area, D² × advance. Two buckets, one filling while the other is hoisted, speed the mucking." },
+            { x: 300, y: 204, title: "Advance rate", body: "Conventional sinking is slow: US coal shafts averaged about 45 ft (14 m) a month. Sinking and lining at the same time is faster but costly." },
           ],
           drawers: [
-            { q: "Why line concurrently?", a: "Sequential sinking stops to line every few tens of metres. With a Galloway stage, shutters are raised on upper decks while the bottom cycle continues, removing lining from the critical path." },
-            { q: "Why a swell factor?", a: "Blasted rock occupies more volume than solid rock (voids). Hard rock swell ≈ 1.5–1.7; mucking and kibble capacity must handle loose volume." },
+            { q: "Line after, alternate, or line concurrently?", a: "Lining after the full depth lets sinking run fast but risks wall deterioration. Alternating sinking and lining is most common in North America. Concurrent lining from a Galloway stage is fast but needs two crews and complex equipment, and the bottom crew is exposed if sinking runs ahead." },
+            { q: "Full-face or bench round?", a: "A full-face round blasts the whole bottom at once and suits mechanical mucking. A bench round blasts half at a time, keeping the muck to one side and leaving a sump for pumping in very wet ground." },
           ],
           codex: {
             id: "u2-sinking",
             title: "Shaft sinking cycle",
-            bullets: ["Drill → charge/blast/ventilate → muck (cactus grab, kibble) → line", "Galloway stage: multi-deck, rope-suspended working platform", "Concurrent lining removes lining from the critical path", "Mucking volume ∝ D² × advance × swell", "Misfires: relieving hole parallel and ≥ 300 mm away; never drill out"],
+            bullets: ["Drill → blast → clear fumes → muck (cactus grab, kibble) → line", "Galloway stage: multi-deck, rope-suspended working platform", "Lining: after, alternating, or concurrent from the stage", "Mucking volume ∝ D² × advance", "Misfires: never recharge or bore out; relieve with a new hole"],
             formulas: [{ expr: "V_loose = (π/4)·D²·L·η·s", meaning: "Loose muck per round", vars: "D excavated dia · L hole depth · η pull · s swell" }],
             tags: ["shaft sinking", "development"],
           },
@@ -181,7 +188,7 @@ export const U2: Unit = {
           brief: "The project schedule needs 70 m/month in a 6 m shaft. Tune the cycle.",
           sim: "u2-sinking",
           goal: { text: "Sinking rate ≥ 70 m/month for a 6 m finished shaft", test: (p, o) => p.dia === 6 && o.perMonth >= 70 },
-          insight: "Concurrent lining from the Galloway stage is the biggest lever; then mucking rate. Deeper rounds help only if the pull efficiency holds.",
+          insight: "In this model, concurrent lining from the Galloway stage is the biggest lever, then the mucking rate. Deeper rounds help only if the pull holds.",
           concept: "Sinking cycle optimisation",
         },
         {
@@ -194,7 +201,7 @@ export const U2: Unit = {
           question: "Sinking rate (m/month) will…",
           options: ["Rise — more room to work", "Fall — mucking volume grows with D²", "Stay the same", "Double"],
           answer: 1,
-          optionWhy: ["More room helps a little, but the rock to be mucked grows with the area, D².", "", "Each round now breaks more than twice the rock, so the cycle must lengthen.", "Doubling would need the work per metre to halve; it more than doubles."],
+          optionWhy: ["Room is not the limit: the rock to be mucked grows with the area, D².", "", "Each round now breaks more than twice the rock, so the cycle must lengthen.", "Doubling would need the work per metre to halve; it more than doubles."],
           explain: "Area grows from ~27 m² to ~62 m²: mucking time more than doubles and drilling grows too, so metres per month fall sharply.",
           concept: "Diameter effect on sinking",
         },
@@ -240,7 +247,7 @@ export const U2: Unit = {
               label: "Diagnosis",
               prompt: "Most probable causes of the misfires?",
               options: [
-                { text: "Cut-off from rock movement, damaged lead/tube, or a faulty detonator/connection", correct: true, why: "Classic misfire causes in wet shaft bottoms." },
+                { text: "Water-affected explosive, or a faulty cable or connection", correct: true, why: "Water on a shaft bottom causes misfires unless the explosive resists it; faulty cables and connections are the other cause the rules name." },
                 { text: "The holes were too short", why: "Short holes cause poor pull, not non-detonation." },
                 { text: "Excessive ventilation", why: "Airflow does not prevent initiation." },
               ],
@@ -249,13 +256,13 @@ export const U2: Unit = {
               label: "Statutory action",
               prompt: "Correct handling?",
               options: [
-                { text: "Keep everyone out for the statutory waiting period, have the shotfirer examine, mark the misfired holes, and fire a relieving hole drilled parallel and at least 300 mm away; recover unexploded explosives during mucking under supervision", correct: true, why: "Misfired holes must never be drilled out or re-entered prematurely." },
-                { text: "Pull the explosive out of the holes with a scraper", why: "Extracting primed charges is prohibited and lethal." },
-                { text: "Drill the misfired hole deeper and re-charge it", why: "Drilling into a charged hole can detonate it." },
+                { text: "Fence the place, do no other work there, fire a relieving hole under the shotfirer, then search the muck", correct: true, why: "Only locating and relieving the misfire is allowed; after the relieving shot, the muck is searched for cartridges and detonators." },
+                { text: "Pull the explosive out of the holes with a scraper", why: "Removing explosive from a hole after a misfire is forbidden." },
+                { text: "Drill the misfired hole deeper and re-charge it", why: "A charged hole is never bored out, and a second charge is never placed in a misfired hole." },
               ],
             },
           ],
-          debrief: "In a shaft, there is nowhere to run. Misfire discipline is non-negotiable.",
+          debrief: "In a shaft the crew works right above the misfire. The procedure is not shortened for the schedule.",
           concept: "Misfire handling",
         },
       ],

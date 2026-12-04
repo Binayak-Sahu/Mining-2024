@@ -868,6 +868,126 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u2-l2": {
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "and mucking, and a fourth step, lining, which is also commonly used",
+        "location": "II-1, Introduction"
+      },
+      {
+        "excerpt": "approximately 45 feet per month in coal shafts",
+        "location": "II-1, Introduction"
+      },
+      {
+        "excerpt": "significantly more dangerous than underground mining",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "This method is generally preferred when using mechanical mucking equipment",
+        "location": "II-5, Blasting"
+      },
+      {
+        "excerpt": "half of the face is drilled and blasted in each shot",
+        "location": "II-5, Blasting"
+      },
+      {
+        "excerpt": "unless the proper agent is used, misfires may result",
+        "location": "II-6, Blasting"
+      },
+      {
+        "excerpt": "to locate any misfired charges left from the previous blast",
+        "location": "II-4, Drilling"
+      },
+      {
+        "excerpt": "bucket being hoisted and dumped while the second is being",
+        "location": "II-7, Mucking"
+      },
+      {
+        "excerpt": "bucket off the bottom and steady it prior to hoisting",
+        "location": "II-7, Mucking"
+      },
+      {
+        "excerpt": "Nearly all modern shafts are concrete lined to",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "There is, however, the danger of wall deterioration",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "becomes costly since a large workforce and complex equipment",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "exposed to hazards of falling rock and other materials",
+        "location": "II-9, Lining"
+      },
+      {
+        "excerpt": "Canada is the method of alternating sinking and lining",
+        "location": "II-9, Lining"
+      },
+      {
+        "excerpt": "More elaborate multi-deck Galloway stages remain",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "The platforms are suspended by ropes",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "The top deck provides overhead protection for the workmen",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "time is allowed for the ventilation system to remove the dust and fumes",
+        "location": "II-7, after blasting"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "water resistive explosive",
+        "location": "Lectures 15–16, blasting in shaft"
+      },
+      {
+        "excerpt": "So, this is a cactus grab which is compressed air operated",
+        "location": "Lecture 16, mucking"
+      },
+      {
+        "excerpt": "scaffold are designed to allow the sinking and walling operations at the same time",
+        "location": "Lecture 16, walling scaffold"
+      },
+      {
+        "excerpt": "laser operated central lines",
+        "location": "Lecture 15, sinking"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "after each round of shots, and at the beginning of every shift",
+        "location": "Reg. 129(9)(c)"
+      },
+      {
+        "excerpt": "no work other than that of locating or relieving the misfire shall be done",
+        "location": "Reg. 204(2)"
+      },
+      {
+        "excerpt": "a second charge shall not be placed in the same hole",
+        "location": "Reg. 204(4)"
+      },
+      {
+        "excerpt": "the new hole shall be bored in the presence of a shot-firer",
+        "location": "Reg. 204(6)"
+      },
+      {
+        "excerpt": "a careful search for cartridges and detonators",
+        "location": "Reg. 204(7)"
+      },
+      {
+        "excerpt": "bore out a hole that has once been charged",
+        "location": "Reg. 192(18)"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
