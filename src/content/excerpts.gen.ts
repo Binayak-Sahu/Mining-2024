@@ -784,6 +784,628 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u2-l1": {
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "Access are basically constructed for ingress and egress of man and material",
+        "location": "Lecture 12, what is access"
+      },
+      {
+        "excerpt": "there must be at least two access to be provided for an underground mine",
+        "location": "Lecture 12, purpose of access"
+      },
+      {
+        "excerpt": "we need not to install any pumping there",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "this adit is possible when there is a hilly terrain exists",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "200 by sin 30 so that is 400 meter",
+        "location": "Lecture 14, comparison with shaft"
+      },
+      {
+        "excerpt": "transportation cost, plus construction cost and the maintenance",
+        "location": "Lecture 14, cost analysis"
+      },
+      {
+        "excerpt": "for all the deep seated deposit, we must have the vertical shaft",
+        "location": "Lecture 15, applicability"
+      },
+      {
+        "excerpt": "carried out in the footwall site because it is much more stable",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "It must be positioned such that this cross cut distances should be minimum",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "shaft pillar that is the rock required to support the shaft",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "it must be carried out in a competent rock mass",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "the stability of the headgear",
+        "location": "Lecture 15, location"
+      }
+    ],
+    "usbm-ic9403": [
+      {
+        "excerpt": "The angle of draw defines the outer limit of subsidence",
+        "location": "Ground control, angle of draw (p. 19 area)"
+      },
+      {
+        "excerpt": "between 15° and 25° for flat-lying coalbeds",
+        "location": "Ground control, angle of draw"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "unless the working is provided with at least two shafts, inclines or other outlets",
+        "location": "Reg. 71(1), Gazette p. 198"
+      },
+      {
+        "excerpt": "which do not have their surface openings in the same building",
+        "location": "Reg. 71(1)(b), Gazette p. 198"
+      },
+      {
+        "excerpt": "Surface and seepage water shall be channeled in such a way",
+        "location": "Reg. 72(4), Gazette p. 199"
+      },
+      {
+        "excerpt": "Every shaft in use or in course of being sunk and every incline",
+        "location": "Reg. 72(2), Gazette p. 199"
+      },
+      {
+        "excerpt": "he shall immediately withdraw all persons from the mine or district",
+        "location": "Reg. 130(1)–(2)"
+      }
+    ]
+  },
+  "u2-l2": {
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "and mucking, and a fourth step, lining, which is also commonly used",
+        "location": "II-1, Introduction"
+      },
+      {
+        "excerpt": "approximately 45 feet per month in coal shafts",
+        "location": "II-1, Introduction"
+      },
+      {
+        "excerpt": "significantly more dangerous than underground mining",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "This method is generally preferred when using mechanical mucking equipment",
+        "location": "II-5, Blasting"
+      },
+      {
+        "excerpt": "half of the face is drilled and blasted in each shot",
+        "location": "II-5, Blasting"
+      },
+      {
+        "excerpt": "unless the proper agent is used, misfires may result",
+        "location": "II-6, Blasting"
+      },
+      {
+        "excerpt": "to locate any misfired charges left from the previous blast",
+        "location": "II-4, Drilling"
+      },
+      {
+        "excerpt": "bucket being hoisted and dumped while the second is being",
+        "location": "II-7, Mucking"
+      },
+      {
+        "excerpt": "bucket off the bottom and steady it prior to hoisting",
+        "location": "II-7, Mucking"
+      },
+      {
+        "excerpt": "Nearly all modern shafts are concrete lined to",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "There is, however, the danger of wall deterioration",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "becomes costly since a large workforce and complex equipment",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "exposed to hazards of falling rock and other materials",
+        "location": "II-9, Lining"
+      },
+      {
+        "excerpt": "Canada is the method of alternating sinking and lining",
+        "location": "II-9, Lining"
+      },
+      {
+        "excerpt": "More elaborate multi-deck Galloway stages remain",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "The platforms are suspended by ropes",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "The top deck provides overhead protection for the workmen",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "time is allowed for the ventilation system to remove the dust and fumes",
+        "location": "II-7, after blasting"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "water resistive explosive",
+        "location": "Lectures 15–16, blasting in shaft"
+      },
+      {
+        "excerpt": "So, this is a cactus grab which is compressed air operated",
+        "location": "Lecture 16, mucking"
+      },
+      {
+        "excerpt": "scaffold are designed to allow the sinking and walling operations at the same time",
+        "location": "Lecture 16, walling scaffold"
+      },
+      {
+        "excerpt": "laser operated central lines",
+        "location": "Lecture 15, sinking"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "after each round of shots, and at the beginning of every shift",
+        "location": "Reg. 129(9)(c)"
+      },
+      {
+        "excerpt": "no work other than that of locating or relieving the misfire shall be done",
+        "location": "Reg. 204(2)"
+      },
+      {
+        "excerpt": "a second charge shall not be placed in the same hole",
+        "location": "Reg. 204(4)"
+      },
+      {
+        "excerpt": "the new hole shall be bored in the presence of a shot-firer",
+        "location": "Reg. 204(6)"
+      },
+      {
+        "excerpt": "a careful search for cartridges and detonators",
+        "location": "Reg. 204(7)"
+      },
+      {
+        "excerpt": "bore out a hole that has once been charged",
+        "location": "Reg. 192(18)"
+      }
+    ]
+  },
+  "u2-l3": {
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "very loose or unstable ground such a sand, mud",
+        "location": "Lecture 17, special methods"
+      },
+      {
+        "excerpt": "Very extremely watery strata where inrush of water is very high",
+        "location": "Lecture 17, special methods"
+      },
+      {
+        "excerpt": "One is piling system, caisson system, freezing method, cementation process",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "In fact, nowhere in India it is practised",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "the interlocking steel piles are used",
+        "location": "Lecture 17, piling"
+      },
+      {
+        "excerpt": "basically gravitated down by its own weight",
+        "location": "Lecture 17, caisson"
+      },
+      {
+        "excerpt": "So, in those cases skin friction has to be avoided",
+        "location": "Lecture 17, forced drop"
+      },
+      {
+        "excerpt": "This is generally not very commonly used in mining cases",
+        "location": "Lecture 17, pneumatic caisson"
+      },
+      {
+        "excerpt": "Freezing method is used where there is huge inrush of water",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "the freezed rock is basically act as the lining",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "some thawing of the freezing rock is carried out",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "Cementation process is method is now basically replaced all these three methods",
+        "location": "Lecture 17, cementation"
+      },
+      {
+        "excerpt": "fills the pores and points inside the rock",
+        "location": "Lecture 17, cementation"
+      },
+      {
+        "excerpt": "in this consolidation grouting, basically this strengthen the periphery rock",
+        "location": "Lecture 17, cementation"
+      }
+    ],
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "freezing may be employed to form an impervious ice barrier",
+        "location": "II-3, site preparation"
+      },
+      {
+        "excerpt": "The ice barrier must be firmly anchored into an impervious",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "the rate of ground water flow must be relatively low",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "a circle concentric with the proposed shaft centerline",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "The refrigerant is usually a brine such as a calcium chloride solution",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "The fluid is pumped down through the inner pipe",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "grows until the zones from adjacent pipes merge",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "the remaining unfrozen water at the shaft center is forced upward",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Extreme care must be taken to prevent damage to the ice wall",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Placement of concrete lining is usually not seriously affected",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "thawed naturally or artificially by circulating warm fluids",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Grouting is the injection of a cementing agent",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "Chemical grouts are also available",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "often at a variety of angles",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "will destroy the grouting effect",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "Grouting had been only partially successful",
+        "location": "II-2 to II-3"
+      }
+    ]
+  },
+  "u2-l4": {
+    "u2-nptel-dbt": [
+      {
+        "excerpt": "the advancement or pull is also required",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "which is called hole utilization factor",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "this portion of hole remain they are as a hole mark which is called socket",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "empty hole is basically act as the free face for this loaded holes",
+        "location": "Lecture 31, burn cut"
+      },
+      {
+        "excerpt": "gradually we are increasing the free area or opening area",
+        "location": "Lecture 32, burn cut principle"
+      },
+      {
+        "excerpt": "remain same for the wedge cut and burn cut",
+        "location": "Lecture 32, other holes"
+      },
+      {
+        "excerpt": "burden for lifter hole and roof holes are fixed",
+        "location": "Lecture 32, design sequence"
+      },
+      {
+        "excerpt": "the length of the drilling is basically, dictated by the width of the opening",
+        "location": "Lecture 32, wedge cut drawbacks"
+      },
+      {
+        "excerpt": "this angling drilling is very difficult",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "the length of the hole depends on the empty hole dia",
+        "location": "Lecture 32, cut location"
+      },
+      {
+        "excerpt": "wedge cut is very popular because the explosive requirement is less",
+        "location": "Lecture 31, close"
+      },
+      {
+        "excerpt": "this first burden distance is 1.5 d r for this hole",
+        "location": "Lecture 32, burn cut design"
+      },
+      {
+        "excerpt": "Basically, this 1.5 acts good, for hard rock condition",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "it is wiser to move the cut area in the repeated round",
+        "location": "Lecture 32, cut location"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "those will act as the free phase for the nearest charge holes",
+        "location": "Lecture 18, burn cut"
+      },
+      {
+        "excerpt": "this is cut spreader area, this is stoping area and these are the contour area",
+        "location": "Lecture 18, terminology"
+      },
+      {
+        "excerpt": "it is finally taking the proper periphery charged with the final periphery holes",
+        "location": "Lecture 18, wedge cut"
+      },
+      {
+        "excerpt": "theoretically burn cut can be practiced for infinite long length",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "charge requirement in the initial part is very high because the confinements are much, much higher",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "burn cut is a very popular method of a blasting pattern practiced in the horizontal drivages",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "you can achieve maximum 30 to 40 meter advancement per month",
+        "location": "Lecture 19, disadvantages"
+      },
+      {
+        "excerpt": "sharp bends can be negotiated with this method",
+        "location": "Lecture 19, advantages"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "after shots have been fired, all loose rock shall be removed from the face",
+        "location": "Reg. 205(a)"
+      },
+      {
+        "excerpt": "if any socket is found, it shall be dealt with in the manner provided",
+        "location": "Reg. 205(b)"
+      },
+      {
+        "excerpt": "deepen or tamper with empty holes or sockets",
+        "location": "Reg. 192(18)"
+      }
+    ]
+  },
+  "u2-l5": {
+    "usbm-ri9123": [
+      {
+        "excerpt": "The specific energy of an excavation process is defined as the energy required",
+        "location": "p. on cut area vs SE"
+      },
+      {
+        "excerpt": "deeper cuts produce more large chips and fewer small chips",
+        "location": "depth-of-cut results"
+      },
+      {
+        "excerpt": "large chips, less total fracture surface",
+        "location": "depth-of-cut results"
+      }
+    ],
+    "usbm-ri9193": [
+      {
+        "excerpt": "cutting and normal forces for rock have been found to increase approximately linearly",
+        "location": "background"
+      },
+      {
+        "excerpt": "compressive strength and Shore hardness are good indicators",
+        "location": "background"
+      },
+      {
+        "excerpt": "found to be 15 to 20 times more abrasive",
+        "location": "background"
+      },
+      {
+        "excerpt": "higher quartz content of the sedimentary rocks",
+        "location": "background"
+      },
+      {
+        "excerpt": "tool wear may be expected to increase with abrasiveness and quartz content",
+        "location": "background"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "Roadheader is most widely used under round partial face mechanical excavator",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "the cutter heads are equipped with a point attack tool",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "this gathering arm is basically shifting the material into the chain conve",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "it is applicable for soft to medium hard rock",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "hard material the performance decreases",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "Now, roadheader performance depends on the rock parameter",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "weight is basically giving the normal force",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "heavy duty roadheader are used which are off 80 tons",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "if you are not using the water, the pick will be hot",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "similar machine of the roadheader very commonly used for the excavation of the coal",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "Instantaneous cutting rate as the lost hours are not considered",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "TBM is applicable only for the circular shape of opening",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "A cost of a TBM is ranging from 100 to 500 crores",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "almost 5 to 6 months time are required for installing the machine",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "if the length of the opening is in kilometers",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "that is why this is very, very safe and useful machine",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "TBM is not a very common excavation system",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "roadheader does not need a long time of installation",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "this reamer raise head basically moving towards upward direction",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "the rock pieces which are cut that is automatically gravitated down",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "but it has a very long time for a preparatory work",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "it can be adapted to any type of rock",
+        "location": "Lecture 19, advantages"
+      }
+    ],
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "The drilling machine then pulls the drill bit to the surface",
+        "location": "shaft boring section"
+      },
+      {
+        "excerpt": "Cuttings and broken rock fall to the bottom and are removed",
+        "location": "shaft boring section"
+      },
+      {
+        "excerpt": "holes downward from the surface with the cuttings being",
+        "location": "shaft boring section"
+      }
+    ],
+    "usbm-ic9251": [
+      {
+        "excerpt": "Frictional ignition with a mining bit always involves a worn bit",
+        "location": "summary"
+      },
+      {
+        "excerpt": "almost always involve a metal bit cutting into sandstone",
+        "location": "introduction"
+      },
+      {
+        "excerpt": "The worn bit forms hot spots on the surface of the sandstone",
+        "location": "mechanism"
+      },
+      {
+        "excerpt": "A small wear flat forms a small hot spot",
+        "location": "mechanism"
+      },
+      {
+        "excerpt": "was never obtained with a new, sharp bit",
+        "location": "test results"
+      },
+      {
+        "excerpt": "must contain at least 20 pct quartz",
+        "location": "test results"
+      },
+      {
+        "excerpt": "much easier to obtain with steel than with a tungsten-carbide",
+        "location": "test results"
+      },
+      {
+        "excerpt": "less likely to occur with a lower bit velocity",
+        "location": "test results"
+      },
+      {
+        "excerpt": "by using a water spray nozzle in back of each bit",
+        "location": "controls"
+      },
+      {
+        "excerpt": "A bit replacement schedule must be used",
+        "location": "controls"
+      }
+    ]
+  },
   "u3-l1": {
     "hoek-pre-ch6": [
       {

@@ -1,0 +1,117 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u2-l3 stage 0. Every claim traces to research/u2-l3.md. */
+export const U2L3_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "Saturated sand flows into a sinking shaft as fast as it is dug out. Which method turns that ground itself into a watertight wall?",
+    options: ["Pumping harder from the bottom", "Freezing it with circulating brine", "Firing larger rounds to get through", "Brick lining laid as you go down"],
+    answer: 1,
+    why: [
+      "Pumping removes water but leaves the ground loose and flowing; the inflow carries on.",
+      "Brine circulated through pipes around the shaft freezes the saturated ground into an impervious ice barrier, which the shaft is then sunk through.",
+      "Blasting does nothing to stop water and loose sand flowing in.",
+      "A lining needs a stable hole to be built in; flowing sand does not give one.",
+    ],
+    concept: "Freezing makes an ice wall",
+    src: ["u2-usbm-shaft-safety"],
+  },
+  {
+    kind: "explain",
+    text: "Special sinking methods exist for ground that is very loose, such as sand and mud, for strata so watery that inrush could drown the shaft, or both. The four families: piling, caissons, freezing and cementation (grouting).",
+    src: ["u2-nptel-ugdev"],
+  },
+  {
+    kind: "explain",
+    text: "Freezing starts with holes drilled in a circle around the planned shaft. Calcium chloride brine goes down an inner pipe and back up the outer one. Ice grows around each pipe until neighbouring zones merge into one wall.",
+    visual: { focus: [2] },
+    src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
+  },
+  {
+    kind: "check",
+    q: "An observation well is drilled on the shaft's centre line before freezing starts. What tells the engineers the ice wall has closed?",
+    options: ["The water in the well freezes solid", "The water level in the well rises", "The well's water warms up suddenly", "The brine return gets colder"],
+    answer: 1,
+    why: [
+      "The centre is the last place to freeze; the sign comes earlier than that.",
+      "Once the ring closes, the unfrozen water trapped at the centre is forced upward, so the well's level rises.",
+      "Nothing in the process warms the trapped water; the sign is its level, not its temperature.",
+      "The return temperature is not the indicator the source describes; the well's water level is.",
+    ],
+    concept: "A closed ring squeezes water up",
+    src: ["u2-usbm-shaft-safety"],
+  },
+  {
+    kind: "reveal",
+    prompt: "Tap the frozen wall to see what it does during sinking.",
+    hotspot: { x: 120, y: 60, title: "Frozen wall", body: "An impervious ice barrier that serves as the first lining while the shaft is sunk inside it. It must be anchored into an impervious layer below the saturated ground." },
+    src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
+  },
+  {
+    kind: "explain",
+    text: "Freezing has conditions. The ice wall must be anchored in an impervious layer below the saturated zone, there must be no gaps between pipes at depth, and groundwater must flow slowly. Blasting must not crack the ice wall or the pipes.",
+    src: ["u2-usbm-shaft-safety"],
+  },
+  {
+    kind: "misconception",
+    claim: "Freezing is the usual way to sink through water-bearing ground in India.",
+    truth: "The course calls freezing very rare and says it is not practised anywhere in India. Cementation, or grouting, has largely replaced the other special methods.",
+    src: ["u2-nptel-ugdev"],
+  },
+  {
+    kind: "explain",
+    text: "Cementation injects cement, sometimes with sand or bentonite, or a chemical grout, under pressure through holes drilled around the shaft at varied angles. Grout fills pores and joints and binds the grains, strengthening the rock and cutting the water flow.",
+    src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
+  },
+  {
+    kind: "check",
+    q: "Why must rounds blasted through grouted ground keep overbreak to a minimum?",
+    options: ["Overbreak wastes concrete in the lining", "New cracks undo the grout's sealing", "Grout makes the rock hard to muck", "Fumes stay trapped in grouted rock"],
+    answer: 1,
+    why: [
+      "Lining volume is not the reason the source gives here.",
+      "Fresh fractures from blasting open new paths for water and destroy the grouting effect.",
+      "Mucking is not the concern; keeping the grouted ground sealed is.",
+      "Fumes are not mentioned; the concern is the seal around the shaft.",
+    ],
+    concept: "Protect the grout curtain",
+    src: ["u2-usbm-shaft-safety"],
+  },
+  {
+    kind: "situation",
+    role: "Engineer",
+    scene: "A sinking shaft is through good rock to 160 m when a fissured sandstone starts making water faster than the sinking pumps can lift it.",
+    claimBy: "The contractor's agent",
+    claim: "Switch to a caisson. It'll ride down through the wet section.",
+    options: ["Sink a caisson from the collar", "Drill ahead and grout the fissures", "Fire heavier rounds to blast through it", "Leave this section unlined"],
+    answer: 1,
+    why: [
+      "A caisson is a lining sunk from the collar as loose ground is dug from under it; it answers loose ground, not water in fissured rock deep down.",
+      "Grout injected under pressure fills the joints and binds the rock, sealing off the water and strengthening the walls.",
+      "Blasting harder opens fresh fractures, the opposite of sealing them.",
+      "Water from the fissures would keep coming in; the walls need sealing, not exposing.",
+    ],
+    concept: "Grout fissured water-bearing rock",
+    src: ["u2-nptel-ugdev", "u2-usbm-shaft-safety"],
+  },
+  {
+    kind: "check",
+    q: "Which ground suits freezing best?",
+    options: ["Wet sand over impervious clay", "Fissured rock with water flowing fast", "Dry, competent sandstone throughout", "Loose sand with no firm layer below"],
+    answer: 0,
+    why: [
+      "Saturated, flowing ground with an impervious stratum below to anchor the ice wall is the case freezing is used for.",
+      "Fast groundwater flow works against freezing; the flow must be relatively low.",
+      "Dry, competent rock needs no special method at all.",
+      "Without an impervious layer below, the ice barrier has nothing to be anchored into.",
+    ],
+    concept: "When freezing works",
+    src: ["u2-usbm-shaft-safety"],
+  },
+  {
+    kind: "explain",
+    text: "The frozen ground is only temporary. The permanent lining is placed inside it, and frozen ground does not seriously affect the concrete. Once the shaft is complete the refrigeration stops, and the ground thaws naturally or with warm fluid.",
+    visual: { focus: [0] },
+    src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
+  },
+];
