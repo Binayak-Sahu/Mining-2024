@@ -1,4 +1,5 @@
 import type { Unit } from "@/lib/types";
+import { U2L1_FLOW } from "../flows/u2-l1";
 
 const deg = Math.PI / 180;
 
@@ -21,26 +22,32 @@ export const U2: Unit = {
           kind: "theory",
           title: "Depth decides the door",
           lines: [
-            "A seam 40 m below a hillside needs no hoist at all, while the same seam under a plain might need a 600 m shaft.",
-            "Where a seam outcrops above drainage, an adit gives gravity drainage and no hoisting. Shallow seams are opened by belt inclines; deep ones by vertical shafts.",
-            "Incline length grows as depth ÷ sin(gradient), so beyond a few hundred metres the shorter shaft wins despite its winder.",
+            "A deposit above valley level in a hillside can be reached by a level adit with no hoist at all; the same deposit deep under a plain needs a shaft.",
+            "An adit needs hilly ground with the deposit above its level, and drains by gravity with no pumping. Otherwise the choice is a cost sum, and deep deposits need a vertical shaft as the main access.",
+            "Incline length grows as depth ÷ sin(gradient), so at depth the shorter vertical shaft wins despite its winder.",
           ],
           sim: "u2-access",
+          flow: U2L1_FLOW,
+          flowSummary: [
+            "An adit needs hilly ground with the deposit above it; otherwise incline vs shaft is a cost sum, and deep deposits need a vertical shaft.",
+            "Incline length = depth ÷ sin θ, so its cost grows fast with depth.",
+            "Subsidence spreads out at the angle of draw, so a deeper shaft needs a wider shaft pillar.",
+          ],
           hotspots: [
-            { x: 208, y: 76, title: "Belt incline", body: "Conveyors climb ~14–16° (≈ 1 in 4) at most before material rolls back; length = depth / sin θ. Continuous, high-capacity, men and material access." },
-            { x: 324, y: 63, title: "Vertical shaft", body: "Shortest path to depth. Needs headgear, winder, skips/cages and a protective shaft pillar. Cost driven by sinking & lining per metre." },
-            { x: 60, y: 90, title: "Seam horizon", body: "Depth, dip, water and gas of the seam, plus the planned output and mine life, fix the access choice." },
-            { x: 200, y: 157, title: "Capital comparison", body: "Indicative ₹ crore model. In practice also compare operating cost per tonne, ventilation, and the time to first coal." },
+            { x: 208, y: 76, title: "Belt incline", body: "Length = depth ÷ sin θ: at 30°, a 200 m depth needs a 400 m incline. Every extra metre adds construction, transport and maintenance cost." },
+            { x: 324, y: 63, title: "Vertical shaft", body: "Shortest path to depth and the primary access for deep deposits. Needs a stable headgear, competent rock and a pillar of rock left to support it." },
+            { x: 60, y: 90, title: "Seam horizon", body: "Depth, the deposit's inclination, rock competence and the footwall's stability, plus the cost of construction and transport, fix the access choice." },
+            { x: 200, y: 157, title: "Capital comparison", body: "The sim's ₹ crore figures are an indicative model. The real comparison adds construction, transport over the mine's life and maintenance of the openings." },
           ],
           drawers: [
-            { q: "Why do inclines lose at depth?", a: "Length scales with 1/sin θ (≈ 4.1× depth at 14°). Drivage, belting and maintenance scale with length, while a shaft scales with depth only." },
-            { q: "What is a shaft pillar?", a: "Unworked coal left around a shaft so that subsidence troughs from surrounding extraction do not reach the shaft and surface plant. Its radius ≈ protected radius + depth × tan(angle of draw)." },
-            { q: "Angle of draw?", a: "The angle from the vertical at the edge of a working to the limit of surface subsidence. In Indian coal measures it is typically taken around 25–35°." },
+            { q: "Why do inclines lose at depth?", a: "Length scales with 1/sin θ (≈ 4.1× depth at 14°; 2× at 30°). Construction, transport and maintenance grow with length, while a shaft only has to cover the depth." },
+            { q: "What is a shaft pillar?", a: "Rock and coal left unworked around a shaft to support it, so that subsidence from surrounding extraction does not reach the shaft and its surface plant. Geometry gives its radius ≈ protected radius + depth × tan(angle of draw)." },
+            { q: "Angle of draw?", a: "The angle from the vertical at the edge of a working to the outer limit of subsidence, projected out over solid coal. US Bureau of Mines work puts it at 15–25° for flat-lying seams in the eastern US; it varies with the strata." },
           ],
           codex: {
             id: "u2-access",
             title: "Access & shaft pillar",
-            bullets: ["Adit: seam above drainage — gravity drainage, no winding", "Incline: shallow; L = D / sin θ; belts ≤ ~16°", "Shaft: deep, high output; needs winder & shaft pillar", "Shaft pillar protects shaft from subsidence", "Extraction inside a shaft pillar needs statutory permission"],
+            bullets: ["Adit: hilly ground, deposit above adit level: gravity drainage, no winding", "Incline: L = D / sin θ, so length grows fast with depth", "Shaft: primary access for deep deposits; needs headgear & shaft pillar", "Shaft pillar protects the shaft from subsidence", "Angle of draw sets how far subsidence spreads"],
             formulas: [
               { expr: "L = D / sin θ", meaning: "Incline length to reach depth D" },
               { expr: "R = a + H·tan δ_d", meaning: "Shaft pillar radius", vars: "a protected radius · H depth · δ_d angle of draw" },
@@ -54,7 +61,7 @@ export const U2: Unit = {
           brief: "Flat terrain, 14° belt incline, 3 Mtpa. Push the seam deeper until a shaft becomes the cheaper access.",
           sim: "u2-access",
           goal: { text: "Shaft preferred at the shallowest possible depth (≤ 420 m), 3 Mtpa, 14°, flat", test: (p, o) => o.best === 2 && p.D <= 420 && p.hill === 0 && p.P === 3 && p.ang === 14 },
-          insight: "Around 400 m the incline's extra length outweighs the shaft's fixed winding cost — consistent with Indian practice of inclines for shallow and shafts for deep blocks.",
+          insight: "Around 400 m in this model, the incline's extra length outweighs the shaft's fixed winding cost. That is why deep deposits are opened by a vertical shaft.",
           concept: "Access crossover",
         },
         {
@@ -67,8 +74,8 @@ export const U2: Unit = {
           question: "Best access?",
           options: ["Vertical shaft", "Belt incline", "Adit driven in from the hillside", "Opencast only"],
           answer: 2,
-          optionWhy: ["A shaft needs a winder and pumping; a hillside seam above drainage needs neither.", "A belt incline still has to climb; an adit drains by gravity and runs level into the hill.", "", "Opencast is possible but strips the whole hill; an adit reaches the seam directly at far lower cost."],
-          explain: "An adit gives free drainage by gravity and no hoisting — cheapest and simplest whenever the seam lies above drainage level.",
+          optionWhy: ["A shaft needs a winder and pumping; a hillside seam above the adit level needs neither.", "An incline still has to climb; an adit runs near-level into the hill and drains by gravity.", "", "Opencast would strip the whole hill; an adit reaches the seam directly."],
+          explain: "In hilly ground with the seam above the adit's level, an adit drains by gravity and needs no hoisting.",
           concept: "Adit conditions",
         },
         {
@@ -123,13 +130,13 @@ export const U2: Unit = {
               label: "Statutory action",
               prompt: "You must…",
               options: [
-                { text: "Stop all extraction in the shaft pillar, stabilise (stow/support), monitor the shaft, and report; no further working there without permission from the DGMS", correct: true, why: "Working a shaft pillar without prior statutory permission is a violation and endangers everyone using the shaft." },
+                { text: "Stop extraction in the shaft pillar, withdraw persons from the danger, inform the manager and record it", correct: true, why: "A place found dangerous is cleared of persons and fenced, and the manager is told; the pillar is there to support the shaft." },
                 { text: "Finish the current pillar quickly, then stop", why: "Continuing a prohibited activity compounds the violation and the hazard." },
-                { text: "Re-plot the shaft pillar boundary smaller", why: "Falsifying plans is a serious offence." },
+                { text: "Re-plot the shaft pillar boundary smaller", why: "A smaller line on the plan does not change how far subsidence reaches." },
               ],
             },
           ],
-          debrief: "A shaft pillar is a life-safety structure, not a reserve to be raided. Its boundary on the plan is a legal line.",
+          debrief: "A shaft pillar is the rock that supports the shaft, not a reserve to be raided. Its edge is set by depth and the angle of draw.",
           concept: "Shaft pillar protection",
         },
       ],

@@ -784,6 +784,90 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u2-l1": {
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "Access are basically constructed for ingress and egress of man and material",
+        "location": "Lecture 12, what is access"
+      },
+      {
+        "excerpt": "there must be at least two access to be provided for an underground mine",
+        "location": "Lecture 12, purpose of access"
+      },
+      {
+        "excerpt": "we need not to install any pumping there",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "this adit is possible when there is a hilly terrain exists",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "200 by sin 30 so that is 400 meter",
+        "location": "Lecture 14, comparison with shaft"
+      },
+      {
+        "excerpt": "transportation cost, plus construction cost and the maintenance",
+        "location": "Lecture 14, cost analysis"
+      },
+      {
+        "excerpt": "for all the deep seated deposit, we must have the vertical shaft",
+        "location": "Lecture 15, applicability"
+      },
+      {
+        "excerpt": "carried out in the footwall site because it is much more stable",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "It must be positioned such that this cross cut distances should be minimum",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "shaft pillar that is the rock required to support the shaft",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "it must be carried out in a competent rock mass",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "the stability of the headgear",
+        "location": "Lecture 15, location"
+      }
+    ],
+    "usbm-ic9403": [
+      {
+        "excerpt": "The angle of draw defines the outer limit of subsidence",
+        "location": "Ground control, angle of draw (p. 19 area)"
+      },
+      {
+        "excerpt": "between 15° and 25° for flat-lying coalbeds",
+        "location": "Ground control, angle of draw"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "unless the working is provided with at least two shafts, inclines or other outlets",
+        "location": "Reg. 71(1), Gazette p. 198"
+      },
+      {
+        "excerpt": "which do not have their surface openings in the same building",
+        "location": "Reg. 71(1)(b), Gazette p. 198"
+      },
+      {
+        "excerpt": "Surface and seepage water shall be channeled in such a way",
+        "location": "Reg. 72(4), Gazette p. 199"
+      },
+      {
+        "excerpt": "Every shaft in use or in course of being sunk and every incline",
+        "location": "Reg. 72(2), Gazette p. 199"
+      },
+      {
+        "excerpt": "he shall immediately withdraw all persons from the mine or district",
+        "location": "Reg. 130(1)–(2)"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

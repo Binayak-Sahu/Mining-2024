@@ -128,3 +128,49 @@ for (const [id, lecs] of Object.entries(SMT)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// ---- p16 run 7: U2 ----
+// Bureau of Mines contract report (treated as copyrighted) and two NPTEL transcript sets (copyrighted).
+const U2_PDF = { "u2-usbm-shaft-safety": "https://stacks.cdc.gov/view/cdc/206490/cdc_206490_DS1.pdf" };
+for (const [id, url] of Object.entries(U2_PDF)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const pdf = join(tmp, `${id}.pdf`);
+    execFileSync("curl", ["-sSL", "-m", "180", "-o", pdf, url]);
+    execFileSync("pdftotext", [pdf, txt]);
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+const U2_VTT_ROOT = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/";
+const U2_VTT = {
+  "u2-nptel-ugdev": ["noc25_mm69", [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]],
+  "u2-nptel-dbt": ["noc25_mm14", [31, 32]],
+};
+for (const [id, [run, lecs]] of Object.entries(U2_VTT)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${U2_VTT_ROOT}${run}/Lec-${run === "noc25_mm14" ? String(n).padStart(2, "0") : n}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
