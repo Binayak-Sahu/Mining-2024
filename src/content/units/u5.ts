@@ -3,6 +3,7 @@ import { U5L1_FLOW } from "../flows/u5-l1";
 import { U5L2_FLOW } from "../flows/u5-l2";
 import { U5L3_FLOW } from "../flows/u5-l3";
 import { U5L4_FLOW } from "../flows/u5-l4";
+import { U5L5_FLOW } from "../flows/u5-l5";
 import { dragline, dump, haul } from "../sims/u5";
 
 export const U5: Unit = {
@@ -508,32 +509,38 @@ export const U5: Unit = {
           kind: "theory",
           title: "A dump is a loose slope that never stops settling",
           lines: [
-            "A dump looks stable because each bench does, but it is the overall slope from crest to toe that fails.",
+            "A dump can look stable deck by deck and still fail as a whole: in loose spoil the slip runs as an arc through the dump or down into its foundation.",
             "Each deck stands at the spoil's angle of repose; berms between decks flatten the overall slope that actually governs stability.",
-            "Water (pore pressure) and weak foundations (black cotton soil, paddy fields) are behind most Indian dump failures.",
+            "Water pressure in the pores and weak natural ground under the dump are behind many dump failures, often in the rains.",
           ],
           sim: "u5-dump",
           hotspots: [
-            { x: 75, y: 188, title: "Deck face", body: "Tipped spoil rests at its angle of repose (~35–38°): locally FOS ≈ 1." },
-            { x: 120, y: 161, title: "Berm", body: "Flattens the overall angle and catches rolling boulders; also a drainage and access bench." },
-            { x: 200, y: 112, title: "Overall slope", body: "Indian guidance commonly targets an overall dump slope around 28° with limited deck heights." },
-            { x: 150, y: 22, title: "Factor of safety", body: "Effective-stress check: pore pressure ru cuts frictional strength. Target FOS ≥ 1.2 long-term." },
+            { x: 75, y: 188, title: "Deck face", body: "Tipped spoil rests at its natural angle of repose. CMR ties a spoil bank's slope to that angle, with a cap that only a scientific study can relax." },
+            { x: 120, y: 161, title: "Berm", body: "Adds horizontal distance between decks, so the overall slope is flatter than any deck face. Ditches on and above the dump keep run-off off the spoil." },
+            { x: 200, y: 112, title: "Overall slope", body: "CMR requires a high spoil bank to be benched, limits each bench's height and the overall slope, and asks for dump slopes from a scientific study." },
+            { x: 150, y: 22, title: "Factor of safety", body: "Resisting forces ÷ driving forces. ru = pore pressure ÷ overburden pressure cuts the effective stress and so the friction. US rules ask reclaimed spoil for FOS ≥ 1.3." },
           ],
           drawers: [
-            { q: "Why do dumps fail in the monsoon?", a: "Infiltration raises pore pressure inside the dump and saturates the foundation; effective stress falls, and toe failures can trigger large rotational slides." },
-            { q: "Foundation preparation?", a: "Strip topsoil (stockpile for reclamation), remove soft clays/black cotton soil, provide toe drains and keep the dump away from natural drainage." },
-            { q: "Reclamation?", a: "Re-grade to stable profiles, spread stored topsoil, construct garland drains, and establish vegetation — part of the mine closure plan." },
+            { q: "Why do dumps fail in the monsoon?", a: "Run-off and infiltration raise the pore pressure inside the dump (more so where a big area drains across it) and saturate the ground beneath. Effective stress and friction fall, and loose spoil fails in arcs, often in the rainy season and often years after tipping." },
+            { q: "Foundation preparation?", a: "Stack the topsoil separately for reclamation, remove weak natural soils or bench into firm rock, build a rock toe with internal drains, and intercept run-off with lined ditches above the dump." },
+            { q: "Reclamation?", a: "Every opencast excavation must be reclaimed, by backfilling or other means. Stored topsoil covers the reclaimed area, garland drains lead rainwater away, and geotextile helps grass take hold and stops erosion. Dump reclamation is a step of mine closure." },
           ],
           codex: {
             id: "u5-dump",
             title: "Dump stability",
-            bullets: ["Deck faces stand at angle of repose", "Overall slope set by deck heights + berm widths", "Common guidance: overall ≈ 28°, limited deck heights", "Water and weak foundations dominate failures", "Topsoil stored separately for reclamation"],
+            bullets: ["Deck faces stand at angle of repose (CMR caps it)", "Overall slope set by deck heights + berm widths", "CMR: high banks benched, bench height and overall slope limited", "Water and weak foundations dominate failures", "Topsoil stored separately for reclamation"],
             formulas: [
               { expr: "FOS = (1 − ru)·tanφ′ / tanβ", meaning: "Cohesionless infinite slope with pore pressure" },
               { expr: "β = atan[nh / (nh·cotα + (n−1)b)]", meaning: "Overall angle of a multi-deck dump" },
             ],
             tags: ["dump", "reclamation", "slope stability"],
           },
+          flow: U5L5_FLOW,
+          flowSummary: [
+            "A dump fails as a whole: arcs run through the loose spoil, out at the toe or down into a weak floor; berms flatten the overall slope.",
+            "Pore water pressure takes away friction; drainage, ditches above, a rock toe and sound foundations keep it down.",
+            "Cracks mean withdraw people and machines first; topsoil is stacked separately to cover the reclaimed land.",
+          ],
         },
         {
           kind: "sim",
@@ -541,7 +548,7 @@ export const U5: Unit = {
           brief: "The plan needs ≥ 90 m of dump height on this site with ru = 0.1. Achieve FOS ≥ 1.2.",
           sim: "u5-dump",
           goal: { text: "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.2", test: (p, o) => o.Ht >= 90 && p.ru >= 0.1 && o.fos >= 1.2 },
-          insight: "Wider berms (or more, lower decks) flatten the overall slope; drainage keeps ru down. Steep, high single-lift dumps are the classic failure.",
+          insight: "Wider berms (or more, lower decks) flatten the overall slope; drainage keeps ru down. A steep, high single lift has the steepest overall slope of all.",
           concept: "Dump geometry",
         },
         {
@@ -579,8 +586,8 @@ export const U5: Unit = {
           ],
           steps: [
             { prompt: "Horizontal extent nh·cotα + (n−1)b", answer: 90 / Math.tan((37 * Math.PI) / 180) + 30, unit: "m", hint: "n*h/tan(a)+(n-1)*b", explain: "119.4 + 30 = 149.4 m." },
-            { prompt: "Overall slope angle", answer: dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo, unit: "°", hint: "atan(90/s1)", explain: "≈ 31.1° — steeper than the ~28° guidance." },
-            { prompt: "Dry FOS = tanφ′/tanβ", answer: Math.tan((34 * Math.PI) / 180) / Math.tan((dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo * Math.PI) / 180), unit: "", hint: "tan(34)/tan(s2)", explain: "≈ 1.12 — inadequate; widen berms." },
+            { prompt: "Overall slope angle", answer: dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo, unit: "°", hint: "atan(90/s1)", explain: "≈ 31.1°." },
+            { prompt: "Dry FOS = tanφ′/tanβ", answer: Math.tan((34 * Math.PI) / 180) / Math.tan((dump({ n: 3, h: 30, b: 15, a: 37, phi: 34, c: 0, ru: 0 }).bo * Math.PI) / 180), unit: "", hint: "tan(34)/tan(s2)", explain: "≈ 1.12 — below the 1.3 that US rules ask of reclaimed spoil; widen the berms." },
           ],
           concept: "Dump numerical",
         },
@@ -601,22 +608,22 @@ export const U5: Unit = {
               label: "Diagnosis",
               prompt: "Mechanism?",
               options: [
-                { text: "Saturated weak foundation and rising pore pressure → deep-seated failure developing through the foundation", correct: true, why: "Toe bulge + crest cracks = rotational slide forming." },
-                { text: "Surface erosion only", why: "Erosion doesn't bulge the toe." },
-                { text: "Settlement of fresh spoil", why: "Settlement doesn't produce toe heave." },
+                { text: "Saturated weak foundation and rising pore pressure → deep-seated failure developing through the foundation", correct: true, why: "Loose dumps fail in arcs, in the rains, and through a weak floor; water pressure takes away friction." },
+                { text: "Surface erosion only", why: "Erosion wears the face; it does not open cracks across the crest." },
+                { text: "Settlement of fresh spoil", why: "After heavy rain on a weak foundation, cracks are the warning the monitoring is for, not something to explain away." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw persons and machines from the dump and the run-out zone below, stop dumping, cordon off, monitor, then remediate (toe buttress, drainage) under supervision", correct: true, why: "Danger zone evacuation first." },
+                { text: "Withdraw persons and machines from the dump and the run-out zone below, stop dumping, cordon off, monitor, then remediate (toe buttress, drainage) under supervision", correct: true, why: "Crack monitoring exists to withdraw men and machines in time, and nobody may be near the toe of a spoil bank where sliding could endanger them." },
                 { text: "Dump more material at the toe immediately with dozers", why: "Puts machines in the failure zone during active movement." },
-                { text: "Continue dumping on the other side", why: "Loads the same failing mass." },
+                { text: "Continue dumping on the other side", why: "Loads the same failing mass and keeps people on it." },
               ],
             },
           ],
-          debrief: "Prepare foundations before the first truck tips; drain before the monsoon.",
+          debrief: "Prepare the foundation before the first truck tips (remove weak soil, rock toe, drains), and lead run-off away before the monsoon.",
           concept: "Dump failure response",
         },
       ],

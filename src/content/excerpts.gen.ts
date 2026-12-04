@@ -1322,6 +1322,174 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u5-l5": {
+    "cmr-2017": [
+      {
+        "excerpt": "determined by the natural angle of repose of the material being deposited",
+        "location": "Reg. 108(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "recommended as a result of a scientific study",
+        "location": "Reg. 108(2) proviso"
+      },
+      {
+        "excerpt": "shall be benched so that no bench exceeds",
+        "location": "Reg. 108(4)"
+      },
+      {
+        "excerpt": "the overall slope shall not exceed",
+        "location": "Reg. 108(4)"
+      },
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2)"
+      },
+      {
+        "excerpt": "dumped in such a manner that there is no possibility of dumped material sliding",
+        "location": "Reg. 108(3)"
+      },
+      {
+        "excerpt": "approach the toe of an active spoil bank",
+        "location": "Reg. 108(7)"
+      },
+      {
+        "excerpt": "Adequate precautions shall be taken to prevent failure of slopes",
+        "location": "Reg. 108(8)"
+      },
+      {
+        "excerpt": "the top soil shall be stacked at a separate place",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      }
+    ],
+    "usbm-ofr52-84": [
+      {
+        "excerpt": "often involved the virgin soils supporting the spoil",
+        "location": "§3.3 Natural ground strength"
+      },
+      {
+        "excerpt": "cohesion intercept is taken as zero",
+        "location": "§3.4, Eq 3-2"
+      },
+      {
+        "excerpt": "The effective overburden pressure depends on the post recl amati on groundwater table",
+        "location": "§3.4"
+      },
+      {
+        "excerpt": "The pore pressure constant, termed Ru value",
+        "location": "§3.4, Eq 3-3"
+      },
+      {
+        "excerpt": "Ru value would increase as the drainage area that contributes flow",
+        "location": "§3.4.3"
+      },
+      {
+        "excerpt": "Dense spoil tends to retain water longer than loose spoil",
+        "location": "§3.4.1"
+      },
+      {
+        "excerpt": "minimize the infiltration of groundwater into the spoil fill",
+        "location": "§3.4.6"
+      },
+      {
+        "excerpt": "occur several months to years after reclamation",
+        "location": "§3.2 Spoil strength"
+      },
+      {
+        "excerpt": "A mi nimum safety factor of 1. 3 is",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The forces resisting movement are divided by the forces tending to cause movement",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "removal of natural ground soils, benching into decomposed rock",
+        "location": "§4 example"
+      },
+      {
+        "excerpt": "lined diversion ditches above the slide area to intercept overland flow",
+        "location": "§4 example"
+      },
+      {
+        "excerpt": "A rock toe and drainage system",
+        "location": "§4 example 2"
+      }
+    ],
+    "u5-nptel-smt3": [
+      {
+        "excerpt": "in mining generally occurred in overburden dump",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "Base failure occurs when the floor material is very very weak",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "in loose soil, in rainy season, this type of failure occurs",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "due to the buoyancy, it is reducing the w cos alpha",
+        "location": "Lecture 56"
+      },
+      {
+        "excerpt": "Formation of cracks in the surface are tried to be monitored",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "the withdrawal of the men, machines to save their life",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "increase in this weight because of the moisture content or the saturation",
+        "location": "Lecture 58"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "instant sliding of dump, about 600m X 100m in size",
+        "location": "Circular (Tech) 02/2022, p. 44"
+      },
+      {
+        "excerpt": "burying 23 workers employed thereat",
+        "location": "p. 44"
+      },
+      {
+        "excerpt": "none adherence to the bench parameters",
+        "location": "Recommendation (vii), p. 45"
+      },
+      {
+        "excerpt": "geological disturbances including hydrological effects",
+        "location": "p. 45"
+      },
+      {
+        "excerpt": "dump monitoring for deeper opencast mines and dumps",
+        "location": "Recommendation (vi), p. 45"
+      },
+      {
+        "excerpt": "coursed away from the mine through a system of garland drains",
+        "location": "Inundation circular, item 3, p. 32"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "geotextile is used for ensuring the greens, controlling the erosion",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "These are the waste dump reclamation",
+        "location": "Lecture 60"
+      }
+    ]
+  },
   "u6-l1": {
     "mark-karabin-2002": [
       {

@@ -131,7 +131,7 @@ for (const [id, lecs] of Object.entries(SMT)) {
 
 // ---- p16 run 7: U5 ----
 // Extra NPTEL Surface Mining Technology lectures (same course and naming as nptel-smt above), one text per id.
-const SMT_U5 = { "u5-nptel-smt2": [6, 7, 8, 21, 22, 23, 31, 32, 33, 34, 42, 43, 44, 45, 49, 59, 60] };
+const SMT_U5 = { "u5-nptel-smt2": [6, 7, 8, 21, 22, 23, 31, 32, 33, 34, 42, 43, 44, 45, 49, 59, 60], "u5-nptel-smt3": [56, 57, 58] };
 for (const [id, lecs] of Object.entries(SMT_U5)) {
   const txt = join(out, `${id}.txt`);
   if (existsSync(txt)) {
