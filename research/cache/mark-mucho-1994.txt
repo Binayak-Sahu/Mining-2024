@@ -1,0 +1,3340 @@
+Source: https://stacks.cdc.gov/view/cdc/220817/cdc_220817_DS1.pdf (fetched 2026-12-03; US Bureau of Mines paper, US public domain)
+53
+
+LONGWALL MINE DESIGN FOR CONTROL
+OF HORIZONTAL STRESS
+
+By Clvistopher Mark1 and Thomas P. Mucho1
+
+ABSTRACT
+Horizontal stress is a significant, although often overlooked, factor in ground control in longwall mines. It can
+be particularly destructive in development and headgate
+entries, where it can cause persistent compressive-type
+roof failure called cutter roof, roof guttering, or kink roof.
+This paper presents the current state of the art in detecting and controlling horizontal stress. The information was
+collected through detailed site investigations at several
+eastern U.S. longwall mines, a survey of ground conditions
+at 50 U.S. longwalls, and an international literature review.
+This paper begins with a discussion of the pr~sent
+knowledge of regional in situ stress fields in the United
+States. A compilation of underground stress measurements from 47 U.S. coal mines is presented. The measurements indicate a persistent trend of high horizontal
+stresses trending east-northeast lo east-west in the Eastern
+United States. The direction and magnitude of horizontal
+stress does not appear to be significantly affected by
+ancient geologic structures in the East, but surface topography may have an important effect. Horizontal stresses
+
+1Mining engineer, Pitlsburgh Research Center, U.S. Bureau of
+
+Mines, Pittsburgh, PA.
+
+in the Western United States are less consistent in direction and are generally lower relative to the vertical
+stress. These observations are consistent with the regional
+stress fields identified by the geophysicists of the World
+Stress Map Project, who have lately presented convincing
+evidence that the horizontal stresses observed underground
+are linked to plate-tectonic processes.
+Next, experience with horizontal stress in longwall
+mines is addressed. The paper focuses on the northern
+Appalachian region, where the effects of horizontal stress
+have been most evident. Three case histories are descnbed in detail, and the solutions developed are highlighted. Evidence of horizontal stress observed underground
+in Illinois, Alabama, and the Western United States is also
+discussed.
+The degree of horizontal stress damage to longwall gate
+entries appears to vary by region and by roof geology.
+Laminated shale roofs, particularly in the northern Appa·
+lachian Mountains and in Illinois, appear to be at the
+greatest risk. Some simple, in-mine, stress mapping techniques are described. Control techniques discussed include panel orientation, cut sequencing, softened entries,
+and roof support.
+
+54
+INTRODUCTION
+Although the role of horizontal stress in ground control bas been recognized in U.S. coal mines since at
+least the early 1970's, its effects and considerations
+have not been well understood or communicated in many
+sectors of the mining community. Mines impacted by
+severe compressive-type roof failure usually become
+knowledgeable about horizontal stress, but severely
+affected mines usually have been economically uncompetitive and forced to close. Most of the industry remains
+unaware, because the effects of horizontal stress may be
+neither dramatic nor easily differentiated from those of
+vertical stress. As a· result, horizontal stress is seldom a
+serious consideration in mine design, even when it detrimentally impacts an operation.
+The incognizance of the contribution of horizontal
+stress to opening instability is somewhat perplexing in view
+of the knowledge that bas accumulated about it over the
+last 20 years. For example, it is widely accepted that the
+magnitude of the principal horizontal stress, especially at
+
+depths less than 800 m (2,600 ft), is often two to three
+times that of the vertical stress (22).2 Additionally, given
+the typical rectangular shape of coal mine entries, traditional elastic theory predicts that horizontal stresses would
+be in close proximity to the immediate roof-and-floor
+(figure 1).
+In longwall mines, the observed effects of horizontal
+stresses include-
+
+• Compressive-type roof failures (commonly called cut·
+ter roof, guttering, shear, snap top, pressure cutting, or
+kink root). In thinly bedded (laminated) rock, classic
+cutter roof develops as the progressive layer-by-layer
+crushing and buckling of individual beds (figure 2).
+2Itatic numbers in parentheses refer to items in the list of references
+preceding the appendix of this paper.
+
+A
+
+B
+
+F1gurt 1,-COnceptuaRzod vor11cal (A) and horizontal (S) a1rtM
+dl1trlbutlon1 around • mine openln9.
+
+figure ~ r raof cauHd by horizontal atreu, (Pholo:
+Frank E. Clw. Pillsbulgh AlssnM CMtar. U.S. 8utNll ol AlinM)
+
+55
+• Directionality of roof falls. Many horizontal stress
+fields are distinctly biaxial, with a maximum horizontal
+stress (O'H) much greater than the minimum horizontal
+stress (o-J. As a result, entries oriented nearly perpendicular to u H suffer much greater damage than those
+·oriented parallc1.
+• .Headgate failures. In the absence of horizontal
+stress, headgates are usually less troublesome than tailgates because they are subjected to lower vertical stresses.
+When headgates are consistently more troublesome, horizontal stress is the most likely cause. Because horizontal
+stresses cannot pass through the gob left in the wake of
+longwall mining, the horizontal stresses are relieved in
+some areas and concentrated in others. These horizontal
+stress abutment zones are located where a line drawn parallel to the maximum horizontal stress intersects a corner
+of the longwall panel without passing through the gob
+(figure 3).
+This paper summarizes the current knowledge regarding
+(1) in situ horizontal stress fields in U.S. coalfields, (2) the
+prevalence of gate entry instability that is attributable to
+horizontal stress, and (3) the effectiveness of available
+control techniques.
+
+a H (maximum)
+
++
+
+Malna
+
+L
+tvrs'"'------- Horizontal
+
+etress concentration
+
++
+
+a H <maximum)
+
+Figure 3.-Horlzontal streH concentration• or abutments H
+a result of retreat mining through the streH ffeld.
+
+HORIZONTAL STRESS FIELDS OF NORTH AMERICA
+Evidence that strong horizontal stresses were active in
+the geologic past is widespread. Mountain chains, thrust
+faults, and other features are the products of tremendous
+forces. Present-day earthquakes prove that horizontal
+stresses are still active. Today, it is widely accepted that
+horizontal stresses in the Earth's crust are closely linked
+to the movements and interactions of continental plates.
+Earlier theories that simply related horizontal stresses to
+the Poisson's effect have been completely discredited (3.7).
+Recent papers by workers associated with the World
+Stress Map Project (3~ 44-46) have summarized current
+knowledge about horizontal stress fields in North America.
+Their more than 400 data points include hydraulic fracturing stress measurements, overcoring stress measurements, borehole "breakouts" or elongations observed in oil
+and gas drilling, centerline fractures in oriented core,
+earthquake focal mechanisms, and fault-slip solutions.
+Some of these measurements were made at depths as
+great as 20 km (12 mi), but many were in the 450-1,200 m
+(1,500-4,000 ft) range.
+. Using these observations, Zoback and Zoback ( 46)
+developed the tectonic stress map of the United States
+shown in figure 4. The stress map divides the continental
+
+United States into eight stress provinces, each defmed by
+reasonably uniform horizontal stress orientations and magnitudes (relative to the vertical overburden stresses). The
+stress provinces are the result of current plate tectonic
+activity.
+The largest stress province, the Mid-Plate, encompasses
+most of the eastern two-thirds of North America, including
+all the major eastern coalfields of the United States and
+Canada. The Mid-Plate stress province is characterized
+by horizontal stresses that are very consistently oriented
+northeast to east-northeast, with some rotation toward
+east-west in the Illinois Coal Basin. The east-northeast
+stress orientation coincides with current direction of the
+North American plate as it is being pushed by the expansion of the mid-Atlantic ridge (46). The Mid-Plate stress
+regime is called compressional, because the east-northeast
+horizontal stress is the major principal stress, while the
+verlical stress is either lhe minor or the intermediate
+principal stress.
+The present-day stress field in eastern North America
+is significantly different from the ancient stress field
+responsible for the Appalachian Mountains. In fact, the
+current stress fi eld is "not noticeably affected by faulting or
+
+56
+
+,,
+
+LEGEND
+- - - - Slress province boundaries
+CC Cascade Convergent
+PNW Pacific Northwesl
+SA San Andreas
+CP Colorado Plateau Interior
+SGP Southern Great Plains
+~ U.S. cool basin
+.__. Extension (a-v > a-h)
+...,,. Compression (o-H > CTv)
+
+1,000
+
+0
+Scale, km
+
+Figure 4.-Elght neu province• of the continental United State•. Arrows Indicate the orientation of the maximum horizontal stress.
+(After Zoback and Zoback (46)).
+
+folding on a regional scale" because of its consistency
+across several geologic and physiographic provinces (38).
+The evidence "that residual stresses from past or.ogenic
+events do not appear to contribute in any substantial way
+to the modern stress field" includes the fact that •the
+modern ENE orientation is maintained in detail in
+Pennsylvania through a region where the Appalachian
+orogenic belt makes a 40 degree bend in strike" (4S).
+In the Western United States, the coalfields lie within
+three stress provinces: the Colorado Plateau Interior, the
+Cordillera Extension, and the Southern Great Plains
+(figure 4). These three stress provinces are called
+extensionaJ because the vertical stresses equal or exceed
+
+the horizontal. The Western United States is an area of
+high topography, and it is believed that recent uplift is
+responsible for the development of the extensional stress
+regimes (44, 46). The typical major horizontal stress
+orientations are west-northwest in the Cordillera Extension
+province and north-northeast in the Colorado Plateau
+Interior and the Southern Great Plains provinces, but
+there are wide locaJ variations in direction and magnitude
+(46). Parts of the eastern Wasatch Plateau-Book Cliffs
+region arc even believed lo be characterized by a
+compressive stress regime, although "the nature of these
+stresses is not well understood" (44).
+
+57
+
+STRESS MEASUREMENTS IN U.S. COAL MINES
+During the past 20 years, a significant number of stress
+measurements have been conducted in underground coal
+mines. The appendix to this paper contains a compilation
+of measuremenlc; from 47 mines taken from more than
+20 sources. Measurements from the eastern U.S. coal
+mines are presented in table A-1 in the appendix to this
+paper, while those from western U.S. coal mines are presented in table A-2.
+MEASUREMENTS IN EASTERN U.S. COAL MINES
+
+Table A-1 in the appendix to this paper presents data
+on stress measurements obtained from 5 coal mines in the
+northern Appalachian coalfields, 13 from the southern
+Appalachians, 8 from the Illinois Coal Basin, and 3 from
+Alabama. Some very clear patterns emerge from the data.
+In 69% of the measurements from mines in the Appalachian and Warrior Coal Basins, the orientation of maximum
+horizontal stress falls between N. 80° E. and N. 50° E.
+(figure 5). In the Illinois Basin, 75% of the measurements
+indicated that lhe stress field is rotated toward east-west
+by approximately 15°. These measurements confirm that
+the regional east-northeast stress field in the Mid-Plate
+
+province is predominant in the easttern U.S. coal.fields.
+The correlation between the measurements and the regional stress field is particularly remarkable, considering
+that the measurements were made by a wide variety of
+researchers using a vast range of equipment.
+Several explanations may be advanced to explain those
+measurements that do not conform to the general trend.
+The most important is perhaps surface topography. Numerous studies have shown that the presence of surface
+stream valleys can concentrate stresses in the underlying
+ground (2.1). One recent study (32) found that 52% of unstable roof at eight selected mines occurred beneath the
+bottommost part of stream valleys. Underground mapping, in situ stress measurements, and numerical modeling
+all indicated that stream valleys strongly interacted with
+the in situ stress field, sometimes rotating it or even relieving it through thrust faulting. Mines located above
+drainage, however, may operate in a largely stress-relieved
+environment. It seems likely that severe surface topography, such as in the southern Appalachians, may often
+mask the in situ stress field. Some geologic structures,
+such as faults, may influence local stress fields, but current
+research indicates that in the Eastern United States, the
+
+8
+
+KEY
+
+7
+
+E2J Northern Appalachian
+[SJ Southern A.ppalachian
+
+mm Warrior
+
+6
+
+~
+
+>5
+<.)
+
+111·ln01S
+.
+
+z
+
+w
+
+::)
+
+0
+
+4
+
+w
+
+0::
+
+LL
+
+3
+2
+
+01 85 75 65 55 45 35 25 15
+w
+
+15 25 35 45 55 65
+
+1s as
+
+I
+E
+
+crH ORIENTATION
+
+Figure 5.-0rlentatlon of maximum horizontal atrHa measured tn eastern U.S. coaJ mines.
+
+58
+effect is minim.al or nonexistent (24). Lastly, errors in
+measurement may have contributed some inconsistency to
+the data.
+Figure 6 shows that the horizontal stress exceeded the
+vertical stress in more than 90% of the observations, most
+often by a factor of two or more. Again, this conforms to
+the description of the compressional stress regime in the
+Mid-Plate stress province. Perhaps surprisingly, the seven
+highest measurements, all in excess of 21 MPa (3,000 psi),
+are from southern Appalachian coal mines. The measurements may be somewhat biased by the fact that many
+of them were conducted in mines that had been experiencing a high incidence of stress-related failures. Some of the
+measurements indicate that stresses may be relieved when
+the mine is located above the level of drainage. It also
+appears that, while the magnitude of the horizontal stress
+continues to increase with depth, the ratio of the horizontal to vertical stress tends to decrease.
+
+Colorado coal mines. In the western U.S. coal mines, the
+trends in stress field orientation (figure 1) are much less
+clear than for the eastern U.S. mines. Measurements from
+Colorado mines appear to be fairly randomly distributed,
+while those from Utah mines indicate some tendency toward the north-northwest trend predicted for the Colorado
+Plateau Interior stress province (figure 4). Generally,
+there appears to be much more variation in stress direction from mine to mine and even within individual mines.
+It seems likely that faults and other geologic structures
+may be actively influencing local stress fields to a much
+greater extent than in the East. Many mines are also
+located near the boundaries between stress provinces.
+The magnitude of the horizontal stresses, relative to the
+vertical stresses, are lower than in the East. As figure 8
+shows, in most cases the horizontal stress is almost equal
+to the vertical stress. Again, this stress ratio is what is
+expected in the extensional stress regimes prevalent in the
+western U.S. stress provinces.
+
+MEASUREMENTS IN WESTERN U.S. COAL MINES
+
+Table A-2 in the appendix to this paper presents data
+on stress measurements obtained from 8 Utah and 10
+MAXIMUM HORIZONTAL STRESS, psi
+
+1,000
+
+0
+
+2,000
+
+0
+
+0
+
+0
+
+D
+
+0
+
+E
+
+•
+
+a:::
+
+66
+
+IJJ
+
+> 300
+
+•
+
+~
+
+600
+
+6
+
+••
+•
+•
+
+stress
+KEY
+o Northern Appalachian
+• Southern Appalachian
+o Alabama
+
+-.
+~
+
+6
+
+•
+
+0
+
+()
+
+0
+
+0
+
+500
+
+_.
+
+::c 450
+Ia..
+w
+
+4,000
+
+•
+
+~
+150
+
+3,000
+
+a:::
+
+w
+1,000 >
+0
+
+•
+
+u
+
+LL.
+
+0
+
+1,500 ::c
+
+I-
+
+c..
+
+LaJ
+0
+D
+
+Illinois
+
+•
+
+2,000
+
+D
+
+750 .___ ___.._ _ _ _ _ _ _ _..___......._ ___.________ 2,500
+0
+
+7
+
+14
+
+21
+
+28
+
+MAXIMUM HORIZONTAL STRESS, MPo
+Figure S.-Relatlonahlp of O'e to depth In eastern U.S. coal mines. Vertical atreaa (g.j ahown aa .025 MPa/m
+(1.1 pal/ft).
+
+59
+4
+
+KEY
+E2] Colorado
+~ Utah
+
+3
+
+>u
+2
+
+w
+
+::::>
+
+2
+
+0
+
+w
+
+a::
+
+LI..
+
+0
+
+I a5 15 s5 55 45 35 25 1s s I 5 15 25 35 45 55 65 15 a5 I
+W
+
+N
+
+E
+
+c,-H ORIENTATION
+Figure 7.-0rlentatlon of the maximum horb:ontal .treH mea1ured In we•tern U.S. coal mines.
+
+MAXIMUM HORIZONTAL STRESS, psi
+
+0
+
+1,000
+
+0
+
+150
+
+2,000
+
+3,000
+
+4,000
+
+~
+
+300
+
+a::
+LI.I
+>
+0
+u 450
+
+0
+
+0
+
+0
+
+500
+
+0
+
+E
+
+5,000
+
+00
+0
+
+0
+
+1,000
+
+~
+
+0::
+
+LL.I
+
+>
+u
+
+0
+
+0
+
+1,500 LI..
+
+LL
+0
+
+0
+
+::c
+I2,000 a.
+w
+
+:r:
+
+tw 600
+
+0
+
+0
+
+Vertical stress
+
+750
+
+2,500
+0
+
+900&....~...i...~--1~~..1.-~.....i..~____.1...-~....1.......J.---L~~.,__~.....i...~---- 3,000
+o
+7
+14
+21
+28
+35
+MAXIMUM HORIZONTAL STRESS, MPa
+Figure 8.-Relatlonshlp of uH to depth In western U.S. coal mines. VertJcal stress (uJ shown as .025 MPa/m
+
+(t .1 pal/ft).
+
+60
+
+LONGWALL MINES AND HORIZONTAL STRESSES
+In situ hori.w ntal slresses have been observed to
+adversely affect longwall mines throughout the world, and
+they certainly are not new to U.S. coal mines. As early as
+1948, Roley (40) described a phenomenon he called pressure cutting in the Illinois mines. During the 1970's and
+1980's, U.S. Bureau of Mines (USBM) research shed considerable light on the origin and control of cutter roof (7,
+20, 26). Many of the control technologies now used in
+Australia and the United Kingdom-including stress mapping, entry orientation, sacrificial entries. and high-strength
+roof bolts-were pioneered in the United States.
+
+PITTSBURGH COAL SEAM
+The Pittsburgh Coal Seam is the most extensively longwalled coalbed in the United States, as well as the most
+recognized in terms of horizontal stress. Even before the
+advent of longwall mines, miners bad noticed that cutter
+roof and snap top seemed to occur preferentially in northsouth headings. A classic study by Dahl and Parsons in
+1972 (14') determined lhal horizontal stress was responsible for these and other directional phenomena, including
+floor heave, rib spalling, and the formation of tensile
+cracks.
+
+Based on their prelongwall mining history and some
+early poor experiences, most mines in the Pittsburgh Coal
+Seam have oriented their longwall panels nearly east-west.
+At the 8 Pitlc;burgh Seam longwaU mines composing this
+study, a total of 157 longwall panels have been extracted
+during the past 20 years. Of these, 58% were oriented
+between east-west and N. 70° W. (figure 9). No serious
+problems attributable to horizontal stress were reported to
+have occurred on any of these panels, except in crosscuts.
+Another 29% of the panels had been oriented between
+N. 70° W. and N. 60° W., with some of these experiencing
+headgate instability, which will be described in detail later.
+Only 2 of the 157 panels had been oriented north-south.
+Both of these experienced conditions so poor that the panels were abandoned before they were completed. Most
+observers seem to agree that, in general, mine roof falls
+are much less common now than 20 years ago, particularly
+in north-south headings. This improvement is often attributed to better roof bolts, which have progressed from
+mechanical anchors, through fully grouted resin, to the
+resin-anchored tension bolts used today in mosl Pitlo;burgh
+Seam longwall mines.
+Many of the mine officials noted, however, that crosscuts still tended to be troublesome on longwalls and that
+
+70
+
+60
+
+KEY
+A- H
+
+(/)
+_J
+
+w
+
+50
+
+Pittsburgh Seam·
+mine identification
+
+z
+
+'t.
+LL
+
+40
+
+0
+Q:
+
+w
+
+30
+
+Q)
+
+:i:
+:::>
+
+z
+
+20
+10
+
+0
+
+H
+
+w
+
+60
+
+30
+
+N
+
+30
+
+60
+
+PANEL ORIENTATION
+figure 9.-0rlentatlons of longwall panel• In the Pittsburgh Coal Seam.
+
+E
+
+61
+they usually added extra supporl in them. At least one
+mine bas experimented with crosscuts oriented at N. 40°
+E., N. 10° E:, and N. 20° W. No significant differences
+in performance were apparent, although theory predicts
+that N. 40° E. would be the best for the presumed castnortheast stress field.
+Surface stream valleys were correlated with entry
+stability problems at three of the mines, all in southwestern Pennsylvania. Both east-west and north-south
+streams were implicated, but the problems appeared to be
+focused in the north-south headings.
+One of the three mines had conducted a program of
+stress mapping using empty roof bolt holes. Horizontal
+stress can cause the mine roof to slip along bedding
+planes, and the movements are observed as offsclc. in the
+holes (figure 10). The direction of maximum offset should
+correspond to the direction of the maximum horizontal
+stress, while the magnitude of the offsets may be indicative
+of stress intensity (37). It was found that the great
+majority of the offsets occurred beneath stream valleys and
+that their orientation ranged between N. 85° E. and
+N. 80° W. regardless of entry direction.3
+At the time of the study, only one of the Pittsburgh
+Seam operations, designated "Mine Dtt, was experiencing
+serious ground control problems that could be attributed
+to horizontal stress. In a single year, 10 roof falls had
+occurred in headgate entries at this mine. Although the
+mine reported that cutter roof had never been a problem
+in development headings, the unique pattern and directionality of the headgate instability leaves little doubt that
+horizontal stress is responsible.
+At Mine D, panels have been extracted in both directions back to a set of mains oriented approximately
+N. 25° E. (figure 11). The headgate problems have all
+occurred in the "X-Panels," while some "Y-Panels" have
+experienced problems in the tailgates. The difference in
+behavior can be explained by a horizontal stress abutment.
+As figure 11 shows, the horizontal stress abutment moves
+with the headgate corner on the X-Pane1s, while the head
+gates on the Y side remain in the stress shadow provided
+by the gob.
+A detailed look at the behavior of an X-Panel headgate
+provides further evidence of a horizontal stress abutment
+(figure 12). As the longwall mines by a crosscut, the
+3
+Mouyard, D. P. Effect of Stress and Geologic Structure on Underground Coal Mines. Unpublished M.Sc. Thesis, WV Univ., Morgantown,
+
+WV, 12lpp.
+
+Pion view of roof
+bolt hole looking
+up from e~try
+
+.... ..
+
+(]
+
+)
+
+:::
+
+/~~:
+
+;~:
+
+,1'/ ·.
+
+;...;.>, ., ·, • •
+
+,,...,,,.
+
+Indicated direcHon
+
+..........J'> of maximum
+1..--V horizontal stress
+
+..,,,
+
+Elevation view
+
+Figure 10.-Empty roof bOlt holea uted to determine •tr•H
+orientation (after Parker (37)).
+
+Zone of
+stress
+concentration
+
+Figure 11.4forb:ontal •tr"• concentrations around longwalls at Ptttsburgh Seam Mine •o•. Expanded view la •hown In
+figure 12.
+
+crosscut roof usually collapses and mJrung proceeds
+smoothly for the next 15-18 m (50-60 ft) of longwall face
+advance. As the longwall subsequently begins to move
+beyond the stress shadow provided by the crosscut, a
+cutter begins to develop in the headgate roof along the
+pillar side. The cutter continues to worsen until the face
+passes the intersection and the crosscut fails. The entire
+cycle then repeats.
+
+62
+
+Headgate condition
+
+Support pattern
+
+A
+No cutter
+
+Cutter develops
+on pillar rib
+
+.~~1 ,~1r-:
+
+t: ~ ·:.
+Trac:J ; ~ l~eodgole
+entry
+
+0
+
+60 ft
+
+O Scale
+
+18 m
+
+I
+
+superbolt
+
+Severe cutter
+
+~~
+
+entry
+
+4,,6 m (15 f1~)
+
+0
+[ Scale,
+4 .6
+
+m (ft)
+
+( 15)
+
+I
+
+Figure 12.-Sequence of entry failure during longwall face advance at Pittsburgh Seam Mine "0".
+
+Secondary roof bolting bas brought the horizontal stress
+problem under control at Mine D , although at some expense. The primary roof support consists of three, 2.5-m
+(8-ft) long resin-anchor tension bolts and wood planks on
+1.5-m (5-ft) centers. As shown in figure 12, this is all the
+support necessary in the areas just outby the crosscuts.
+Starting about halfway between breakthroughs, a heavyduty truss bolt and a 25-mm (1-in) diameter, 4.6-m (15-ft)
+long "superbolL" are added between each row of primary
+support. Finally, in the intersection itself, a truss bolt and
+three superbolts are installed for each row of bolts.
+It is obvious to question why Mine D is unique among
+the Pittsburgh Seam mines in experiencing horizontal
+stress problems. Several nearby mines have extracted panels at similar, or even less favorable, orientations and
+several have employed the same extraction sequence as the
+X-Panels. One possible explanation is that the magnitude
+of the horizontal stresses is greater at Mine D or that the
+stress field there is rotated slightly counterclockwise.
+
+Another more likely explanation is geology. In the study,
+stratigraphic columns were constructed from observations
+of roof falls at all eight longwall mines· (A through H) in
+the Pittsburgh Coal Seam (figure 13). At the other mines,
+the immediate roof consisted primarily of drawrock, a rider coal, and/or rash (interbcdded shales and coals). At
+Mine D, both the drawrock and the rider were very thin,
+and the roof above appeared to consist entirely of finely
+laminated shale. Laminated shale may be particularly
+prone to horizontal stress failure because the many closely
+spaced, smooth, low-cohesion bedding planes greatly reduce rock strength horizontally.
+OTHER NORTHERN APPALACHIAN
+LONGWALL MINES
+
+Mines in the Pittsburgh Coal Seam are not the only
+northern Appalachian longwaU mines affected by horizontal stress. The study found that two operations in the
+
+63
+
+4.5
+
+15
+
+KEY
+
+E
+
+f.·.·>I Sandstone
+
+::1!:
+
+§
+§
+
+.
+
+<[
+
+--
+
+Laminated shale
+Interbedded shale
+and cool ( rash)
+
+L&J
+
+~
+
+<[
+
+L&J
+
+(/)
+
+(/)
+
+-
+
+Coal
+~ Drowrock
+
+...J 3.0
+<[
+
+10
+
+...J
+<[
+
+0
+
+0
+
+(.)
+
+u
+
+LLJ
+
+LLJ
+
+>
+0
+
+>
+0
+
+co
+
+CD
+
+<[
+
+LLl
+
+u
+
+<[
+
+1.5
+
+5
+
+z
+<[
+
+L&J
+
+u
+
+CJ)
+
+z
+~
+(/)
+
+0
+
+0
+
+I-
+
+0
+
+A
+
+B
+
+C
+
+D
+
+E
+
+F
+
+G
+
+H
+
+0
+
+PITTSBURGH SEAM MINE
+Figure 13.~oof lthology observed at eight longwall mine, In the Pittsburgh Coal Seam.
+
+Freeport Coal Seam-one in Pennsylvania and one in
+Maryland-displayed indications of horizontal stress.
+Other examples from the Freeport Seam in Ohio and
+Pennsylvania can be found in the literature (7, 27).
+However, the two best documented case histories of
+horizontal stresses in longwalls are from mines working
+the Lower Kittanning Coal Seam.
+The first of these is Kitt Energy Corp.'s Kitt No. 1
+Mine, which opened near Philippi, Barbour County, WV,
+in the late 1970's. Kitt struggled over the years with
+severe cutter roof and was finally closed in 1987 because
+a cost-effective solution was not found. The mine has
+since reopened, but under new owners and without the
+longwall.
+Kitt may be an example of a mine where even the minor horizontal stress exceeds the strength of the roof rock
+parallel to bedding. The immediate roof over much of
+Kitt consisted of a highly laminated shale. Several researchers noted that, although the compressive strength of
+the shale perpendicular to bedding approached 110 MPa
+(15,000 psi), it was difficult to test because the shale specimens broke so easily along laminations (30). Other areas
+
+where the roof was a channel sandstone tended to be free
+of cutters, although roof falls occurred where a crossbedded sandstone was underlain by less than 1 m (3 ft) of
+gray shale (23).
+The mine was designed with entries oriented N. 50° E.
+and N. 40° W., but running roof falls were common in
+both orientations. Overcore measurements conducted at
+Kitt indicated that the maximum horizontal stress was
+approximately 18 MPa (2,600 psi) oriented N. 66° E. (1).
+Iannacchione and others (23) mapped more than 10 km
+( 6 mi) of roof cutters at Kitt and determined thal their
+most common orientation when they occurred away from
+the rib roof interface was N. 10° E-N. 10° W, indicating a
+stress field oriented approximately east-west.
+The most direct effect of the cutter roof was to slow
+down development of new longwall panels to unacceptable
+rates. The roof in the gate entries was often badly
+damaged by cutters during development, and longwall
+stresses often caused the roof to collapse. One longwall
+panel was terminated early owing to roof falls in the headgate in a horizontal stress abutment zone.
+
+64
+
+Numerous techniques were employed at Kitt to reduce
+the incidence of roof falls. Mechanical bolts of varying
+lengths quickly gave way to fully grouted resin bolts, often
+supplemented by truss bolts. The truss bolts did not seem
+to prevent cutter Toof from occurring, but they weTc usually able to prevent the broken rock from falling. Mine
+officials also believed that the several different coal pillar
+designs that were employed had little observable effect.
+The only technique that appeared to be fully successful
+was the sacrificial entry. Du.ring the development of one
+set of gate roads, severe cutter falls developed all along
+the length of the belt entry. When a new belt entry was
+driven parallel to the first in the stress shadow of the cave,
+conditions were excellent. The decision was then made to
+use the sacrificial entry in an experimental gate road
+development concept.
+The last Iongwall mined at Kitt was developed with
+an arched center entry driven 4.6 m (15 ft) high by a U.K
+roadheading machine. This entry, driven some 20 m
+(60 ft) in advance of the outside headings, was supported
+with unblocked yieldable steel arches so that the mine roof
+could collapse an additional 3 m (10 ft) to a total height of
+8 m (2.5 ft). A series of stress measurements was conducted to determine the extent of the stress relief generated by the arched entry (4). It was found that the zone
+of stress relief extended at least 25 m (80 ft) from the
+arched entry (figure 14). Two independent researchers
+later attempted to reproduce these results using numerical
+models. Both found that slippage along horizontal bedding planes was necessary to explain the extent of the
+stress relief (4-5).
+
+In an attempt to determine the degree to which horizontal stresses were concentrated by longwall panel extraction, vibrating wire stressmeters were installed in the
+roof of a crosscut adjacent to a headgate entry (30). Figure 15 shows the results from two stressmeters installed
+within 2 m (6 ft) of the roofline, one of which was oriented parallel to the crosscut and the other perpendicular.
+The measurements indicated that horizontal stress increased by as much as 7 MPa (l,000 psi) as the face advanced into the intersection. The additional horizontal
+stress induced the formation of a Toof cutter, which in a
+matter of hours caused the roof in the crosscut to collapse.
+Conditions in the headgate protected by the stress-relief
+entry were excellent and represented the best ever observed at Kitt The panel also broke all the mine's previous longwall production records. Unfortunately, the expense of the arched entry proved too great to continue on
+a routine basis.
+Another well-documented case history of horizontal
+stress is BethEnergy Mines, Inc.'s Cambria Slope Mine
+No. 33 near Ebensburg, Cambria County, PA. Cambria
+Slope first adopted the longwall technique in the early
+l960's, largely in response to difficulties in controlling
+cutter roof falls (16). While conditions improved somewhat in -the intervening years, recent development down
+the flank of a syncline toward deeper cover has_led to the
+reemergence of the cutter roof problem.
+The predominant shale roof rock at Cambria Slope, like
+that found at Kitt No. 1 Mine, is quite strong perpendicular to bedding. Again, researchers report that ffobtaining
+and preparing test specimens was difficult because of the
+0
+
+.7
+
+14
+
+21
+
+28
+
+,__,-1--I------jli------1l----1I .
+
+0
+
+2,000
+
+MPa
+
+4,000 psi
+
+STRESS SCALE, er
+
+Hole 3
+
+Overcoring cut
+
+40 ft
+
+0
+
+I
+
+I
+
+0
+
+12 m
+
+Scale
+Figure 14.-Measurements of stress relief provided by the arched entry at Kitt No. 1 Mine (after Aggson and
+Mouyard (4)).
+.
+
+65
+0
+
+I 1,000 a. 7
+w
+w~
+
+(.!)
+
+(.!)
+
+z
+~
+u
+
+LEGEND
+
+2
+
+0
+
+<{
+
+•
+•
+
+Stressmeter R3
+Stressmeter RG
+Stressmeter
+location
+xxx Roof cutter
+
+J: 0
+
+u
+
+(/)
+(/)
+
+(/)
+(/)
+
+(/)
+
+(/)
+
++
+
+0
+
+w
+w
+~ 1,000 a:
+t- 7
+
+0
+
+Scale
+
+Belt entry
+
+A
+
+I
+
+B
+
+I
+
+C
+
+I
+
+1i I i
+
+Longwall
+face
+location
+
+Figure 15.-Measurements of the horizontal stress abutment at Kitt No. 1 Mine near Philipp!, Barbour County,
+
+WV.
+
+thinly laminated nature of the roof and the weak bonding
+of these laminations" (25). Roof falls are most common
+in the gate entries oriented N. 30° E., but also occur in the
+submain headings.
+Primary support for development entries consists of
+1.8-m (6-ft) fully grouted resin bolts on 1.5-m (5-ft)
+centers. In a typical three-entry gate, only the "uphill,tt or
+future, headgate entry has been subject to severe cutting.
+Additional support consisting of steel rails supported by
+four yielding steel posts has been necessary to carry the
+broken roof rock. Often, 8 mm (3 in) of downward displacement is recorded on the posts. Apparently, the stress
+relief provided by this heading is effective in allowing the
+other two headings to be developed with primary support
+only. Installing lhe rails and posts is expensive in lerms of
+material cQst, labor, and slowed development rates. Two
+of the posts also must be removed during longwall retreat
+to allow the stageloader to pass.
+The first part of the solution was to remove the
+problem from the headgate to the less sensitive center
+entry. By advancing the center entry 35 to 45 m (120 to
+150 ft) ahead, it became the first to contact the stress field
+(figure 16). The future headgate and tailgate entries were
+
+Stress concentrotlon
+
+N
+
+i
+Figure 16.-Softenad entry development at Cambria Slope
+Mine No. 33 near Ebensburg, Cambria County, PA.
+
+66
+
+stress-relieved. The second problem was to provide more
+economical support for the softened center heading.
+Experimentation with different bolting patterns led to a
+support plan in which the rail and two of the posts were
+replaced by a truss bolt, two additional resin bolts, and two
+superbolts. It was found that the superbolts were too stiff,
+and more reliance had shifted to trusses. It has also
+proved difficult in practice to keep the center heading
+sufficiently in advance of the other two.
+Cambria Slope also has extensive experience with sacrificial entries. Early observations indicated that entries
+developed within 90 m (300 ft) of a gob line could be advanced with little difficulty. Caving chambers were later
+employed, but the technique proved difficult.
+
+ILLINOIS COAL BASIN
+
+In the Illinois Coal Basin, the occurrence of directional
+roof falls and kink roof have been observed for decades
+(40). Horizontal stress has been acknowledged as the
+cause, however, for only about the last 10 years. Research
+conducted at a room-and-pillar operation-Inland Steel's
+No. 2 Mine (10, 19)-appears to have been responsible in
+large part for the shift in thinking. The roof at Inland No.
+2 was described as "highly laminated, with bedding planes
+[12-37 mm] 0.5-1.5 in apart" (11), and for some years the
+mine led the State of Illinois in total mine roof falls.
+Through trial and error, some measure of ground control
+was achieved at Inland No. 2 with high-strength, resinassisted mechanical bolts. The bolts were installed in a
+pattern that placed longer bolts near the ribs to suspend
+the beam created by the center bolts. Entry reorientation
+to 45° off north-south also proved to be helpful. Some
+new stress mapping techniques were also proposed, including mapping of striations within roof crush zones and
+evaluating the appearance of intersection falls (11).
+Inland No. 2 worked the Springfield (No. 5) Coal Seam,
+but until recently all of the longwall mines in Illinois have
+been in the Herrin (No. 6) Coal Seam. The early longwall
+mines tended to be oriented north-south, and the difference in gate entry conditions between those and others
+oriented east-west was noted early on. It was also observed, however, that east-west panels were more difficult
+to cut. As longwall shearing machines became more powerful, cuttability became less of a concern. Nearly all of
+the panels have been oriented east-west since the mid1980's. Measures have also been taken to upgrade the
+roof bolts. Today, resin-assisted mechanical anchors
+installed with high torques have largely replaced fully
+grouted resin bolts. It should also be noted that the most
+troublesome shale roof above the Herrin Seam, the Energy shale, contains many natural discontinuities, but is not
+noticeably laminated.
+
+SOUTHERN APPALACHIAN COALFIELDS
+With few exceptions, longwall mines in the southern
+Appalachian and Warrior Coalfields have given little notice
+to horizontal stress. The study found that among the 13
+southern Appalachian mines surveyed, panel orientations
+were evenly distributed across all points of the compass
+(figure 17). The depth of cover in the southernAppa1achians can exceed 600 m {2,000 ft), and the stability problems associated with excessive vertical loading may be
+overshadowing the effects of horizontal stress. Horizontal stress effects may also be reduced because the roof
+rock quality is generally higher, and the regional stress
+field may be extensively reoriented by the rugged surface
+topography.
+High horizontal stresses have been measured in the
+Beckley and Sewickley Coal Seams near Beckley, WV (J).
+No longwall mines are currently active in either of these
+seams, but at least one of the longwalls formerly operating
+there suffered from severe cutter roof in north-south longwall development headings (41). Other nearby room-andpillar operations experienced excessive floor heave caused
+by horizontal stress (3). Of the study mines, two located
+in south-central West Virginia reported cutter roof beneath surface stream valleys. Some indications of horizontal stre~ were also observed in several longwall mines
+near the Virginia-Kentucky border, but the degree to
+which they influenced stability remained unclear.
+
+WARRIOR COAL BASIN
+
+In Alabama, most longwall mines have been oriented
+north-south. Coa1 pillar design for tailgate protection has
+been the greatest concern at these operations, but recently
+it has become evident that some of the tailgate difficulties
+may in fact be related to horizontal stress. Cutters along
+the panel rib have been a common problem in north-south
+tailgates, and it has sometimes been necessary to install a
+second pattern of bolts, biased toward the panel side, as
+supplemental support before the panels are extracted.
+The USBM conducted a geotcchnical survey in one
+Alabama mine and found that roof guttering occurred in
+nearly 70% of leading entries ddven north-south. In contrast, only about 20% of east-west entries or lagging northsouth entries experienced guttering. The location of the
+guttering also depended on the direction of drivage and
+the location of the box cut (figure 18). It appears that the
+box cuts contact the horizontal stress field first, damaging
+the mine roof but providing stress relief for the Jagging
+entries. Tailgate conditions might be improved by adjusting the cut sequence during development.
+
+67
+
+(/)
+
+--'
+w
+
+30
+KEY
+
+z
+
+<!
+
+0..
+
+A-M
+
+20
+
+Southern Appalachian
+mine identification
+
+I.J...
+
+0
+
+0::
+
+10
+w
+(I)
+~
+
+::>
+
+z
+
+0
+
+w
+
+60
+
+30
+
+N
+
+30
+
+PANEL ORIENTATION
+Figura 17.-0rlentatlon of longwall panels at 13 southern Appalachian longw;.i!I mine~.
+
+UH
+
+Stress
+concentration
+
+cannot b e entirely ignored in this region, however. Very
+troublesome horizontal stress concentrations have developed in the headgate entries at two loogwall mines near
+Scofield, UT, and Rangely, CO. The Utah longwall now
+uses 3-m (10-ft) long, 25-mm (1-in) diameter bolts to support ils hcadgale. The Colorado longv;2ll relies on trusses
+and cable slings to back up its primary support. The major horizontal sb.-ess is oriented approximately east-west at
+both mines, indicating that they may be located just outside the boundary of the north-northwest-trending Colorado P lateau Interior stress province.
+
+LP (maximum)
+
+,&,s.,, •....
+i~
+i,......-Box
+-:'X
+.
+:
+cut
+
+N
+
+)(
+
+3 ~
+
+i;.;..; .: •,.(:f;
+
+.. X
+
+•; ~
+
+t
+
+,. X
+
+"
+
+X
+•, X
+
+~ ~
+
+.; S Guttering
+,·.
+/
+~
+.:; )(
+
+i~/
+..
+
+\ ,
+
+.:rl ·. · ~~ ..~
+
+)(
+
+·'
+·:: ~
+
+)(
+
+~~, x~ Future
+·= ~
+:. X
+
+"•.
+
+'
+
+~·'
+
+·~
+
+FOREIGN LONGWALL MINES
+
+Belt
+entry
+
+tailgate
+
+~ )(
+
+~
+
+~ )(
+
+·! )(
+
+'
+
+'J
+
+.·~·.....
+
+., _.
+
+)(
+
+~~
+
+,, X
+' X
+
+.. )(
+)(
+
+I X
+'
+
+X
+
+:., )(
+
+;· ~
+
+:'
+
+)(
+)(
+
+~,'
+
+)(
+
+,.:.y :';.\\"I,,-:,
+~
+
+~x
+:x
+;x
+
+..
+
+I
+
+Figure 18.--0evelopment of cutter roof during longwall
+development In Alabama.
+
+WESTERN U.S. COALFIELDS
+H orizontal stress bas received relatively little attention
+in th e western U.S. coalfields. F ew effects of h orizontal
+stress have been observed at most western U .S. longwall
+mines prob ably owing to the relatively low stress levels and
+the generally strong roof conditions. Horizontal stress
+
+In situ horizontal stresses have been observed to adversely affect longwall mines throughout the world. Since
+the late 1970's, Australian ground control researchers have
+been actively developing technology for delccting and controlling horizontal stress. Their approach has gained wide
+acceptance in the United Kingdom, where the trends toward retreat faces, roof bolting, and in-seam drivage of
+development headings have required fresh approaches to
+ground control. Today, in some areas of the U.K. coalfields, mine designs must be approved by a strata control
+engineer based on consideration of the i 11 situ stress field
+(39).
+A ustralian longwall mines typically operate at depths
+of 350-400 m (1,200-2,000 ft) . T he horizontal stresses
+measured there are typically 1.5 to four times the vertical
+stresses. T he region is still experiencing active tectonism.
+As a result, the stresses observed in mines are often influenced by local structural foalurcs, and there is little
+evidence of a regional stress field. The horizontal stresses
+are most destructive when the mine roof is laminate rock,
+consisting of finely interbedded sequences of mudstone,
+
+68
+shale, siltstone, and sandstone (18). Massive sandstone
+roof is reported to be impervious to the effects of horizontal stress.
+Horizontal stresses are most disruptive in Australia
+during development work. Detailed underground surveys,
+supported by numerical modeling, have shown that the
+degree of damage is determined largely by the angle between the maximum horizontal stress and the entry. A$
+shown in figure 19, conditions at two mines were found to
+be better when the angle was less than 30° and worse
+when the angle was greater than 60°. Australian strata
+control engjneers, therefore, place great emphasis on
+determining the stress field orientation throughout the
+mine by stress mapping (34).
+Perhaps the most significant contnoutions of Australian
+research relate to the use of roof bolts for controlling
+failures induced by horizontal stress. Detailed studies of
+mine roof behavior and bolt performance indicated that
+high-strength bolts encapsulated in high-strength resin
+grouts can be quite effective. Bolt length and pattern are
+optimized based on field measurements of bolt load and
+roof movement. For cases in which roof support by bolting alone does not appear feasible, the Australians have
+developed cable bolting technology as an alternative to
+standing support (11).
+Stress control techniques that attempt to modify the
+stress fields around the mine openings are also employed
+in Australia. The first of these techniques is entry
+orientation. Wherever possible, longwall panels are laid
+out parallel with the maximum stress to minimize the
+
+100
+
+KEY
+-o-Site A
+--•- - Site B
+
+80
+~
+0
+
+t.C
+
+0
+0
+
+/,,..-,,_.,
+
+60
+
+I
+
+0::
+0
+
+/
+
+w 40
+~
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+I
+
+,
+
+/
+
+I
+
+~
+20
+
+0
+
+10
+
+20 30 40 50
+
+60 70
+
+80 90 100
+
+ANGLE BETWEEN MAXIMUM STRESS
+DIRECTION AND ROADWAY
+Figure 19.-Relatlonshlp between mine roof conditions and
+angle of roadway to the prlnolpal horizontal atrMa (after Nlcholl•
+and Stone (34)).
+
+length of drivage in unfavorable directions. It has also
+been found that once an entry fails, regardless of whether
+it fully caves, the stress shadow can provide improved
+ground conditions in parallel headings driven as far as
+30-40 m (100-US ft) away. This principle has been used
+to optimize drivage sequences for longwall setup rooms
+and multientry gate systems.
+
+CONTROL OF HORIZONTAL STRESSES
+The first step to controlling horizontal stress is to
+determine its presence and direction. Many of the control
+techniques require a fairly precise determination of the
+principal stress direction. The regional stress fields
+delineated in this paper, particularly the east-northeast
+stress field in the eastern U.S. coalfields, provide a good
+starting point. More precise definitions of local stress
+direction are usually best obtained from stress mapping.
+STRESS MAPPING
+
+Horizontal stress manifests itself in a variety of features
+that can be observed underground (figure 20). Stress
+mapping is simple and inexpensive, yet can apply to a large
+
+area while detecting local changes in orientation due to
+topography or other effects. While it does not provide the
+magnitude of the stresses, it can indicate the relative
+magnitude, especially as related to the strength of the
+surrounding-rock. In situ stress measurements by overcoring can provide more precise information on stress
+magnitude and orientation, but they are expensive, timeconsuming, difficult, and possibly limited in their area of
+influence.
+Table 1 describes the features that should be mapped
+and the information they provide regarding the horizontal
+stress field. The USBM is currently refining the stress
+mapping technique.
+
+69
+Table 1.-Stress mapping features
+
+Observation noted
+
+Relationship to c,H
+
+Cutter or kink roof
+
+Location In entry, especlally tendency
+through Intersections.
+
+Tensile fractures • ..• . .•..
+Roof potting . . .•... • . •. .
+Roof bolt hole offsets ... ..
+Shear planes and rock flour
+
+Direction . .•. •• •. .. ... . ..• ....
+Dlrection of major and minor axes .•
+Direction of roof movement .. . •...
+Direction . .. .. .•.• . ... .. •..•..
+
+Striations on roof rock . •••
+Roof falls ..••. • . .• ..•. .
+
+Direction
+Location, shape, and appearance • . .
+
+Location In entry gives Indication of angle
+of mining to stress fleld. In Intersections,
+cutters are aligned with ah.
+Parallel with uH.
+Major axis is parallel with "'1>·
+Roof layers move in direction of "'H·
+Planes and rock flour lines are parallel
+with a h.
+Striations are parallel to c,H'
+Location gives clues as to the general
+directionality of the stress field. High
+angular shape usually indi'cates· horizontal stress with stepped shear failures
+usually predominate on one side.
+
+Feature
+
+uu = Maximum horizontal stress.
+ah • Minimum horizontal stress.
+
+The following principles are fundamental to the interpretation of stress mapping results and to the development of many stress control strategies:
+
+t
+!fR shape, and J.l
+i'!\ Location,
+
+~ appearance
+
++ rt/ of falls
+
+i
+
+~
+
+: ~ WJflwffe#Nf#u..'efl/J
+Low angle
+shear throu~h
+Intact roclc
+
+.r ~ Rl-X~fff~ :~
+
+~!'if Roof bolt
+
+Rock
++- flour
+
+"• rtdioo
+• datno
+
+l!{f''lfJ¥!1.w
+
+1
+ff;
++ f$
+~Il () •r.
+
+y,1/f.,
+ff:,
+
+.--;--,
+. hole offsets ~-i
+
+() ..•,
+
+•
+
+!:V. Orientation
+~ of tensile
+fractures
+.
+
+~ .i, ;.!{'::'I
+
+J
+, .
+
+t'k
+,
+
+.
+
+~
+
+fi
+
+1··
+
+.
+
+Orientation
+of roof
+cutters
+through
+Intersections
+
+i·
+
+'f, •.
+
+· 1. t'itl· . '
+
+~ . -.""JS
+~ ,tt,j1t!:fl+qff,W.J,if~Rjf~
+
+,i.1.2£1.m"'1t
+([l. -
+
+~
+
+.
+
+·
+
+\,
+
+~Roof
+W. potting
+
+~
+
+11
+
+;
+
+r., ,
+
+1~'ft1;,,;,\',s ~ ~
+
+.
+1~
+.~
+
+.
+
+OH
+
+Figure 20.-Summary of underground atres• mapping techniques.
+
+1. Less ground damage occurs the more closely the
+direction of drivage is aligned with the major principal
+horizontal stress direction.
+2. When horizontal stress damage is immediate
+( occurring with or within hours of initial mining), the
+leading entry (the first to encounter the stress field) will
+suffer th~ most damage.
+3. Once ground is damaged by horizontal stress, it will
+stress-relieve adjacent ground, minimizing or eliminating
+damage to openings driven within the stress shadow. Gob
+areas will also create stress shadows.
+4. Mining activity also creates areas of stress concentration. These occur where a line drawn parallel to the
+major horizontal stress contacts the edge of the entry or
+gob area and are typically zones of maximum roof damage.
+5. Where permitted to do so, such as crossing intersections and across openings, major failUre features, such
+as cutters and bottom heave, will try to align themselves
+with the minimum principal stress. Roof potting and shear
+failures wil) try to do th~s at all times .
+PANEL ORIENTATION AND RETREAT
+DIRECTION/SEQUENCING
+
+Proper mine desib,n is a basic control strategy where
+horizontal stress is a problem. If pos.sible, longwall mines
+should be oriented so that the gate entries closely parallel
+
+70
+the maximum horizontal stress. This orientation should
+provide the best development conditions for the gate
+roads. If crosscut damage creates problems, angling them
+in a more favorable direction toward the maximum horizontal stress is often a viable option during longwall
+development. Additionally, longwall panels create areas of
+horizontal stress concentration as they retreat into the
+stress field, as shown in figure 3. These concentrations
+will fall on either the headgate or tailgate side of a
+longwall panel and can result in consistent, occasional, or
+periodic ground control problems in these areas. Aligning
+the panels with the maximum principal stress will minimize
+Lhcse concentrations.
+I( mine design dictates that longwall panels must intersect the stress field at an angle exceeding 20° to 30°, their
+mining sequence should be such that the headgate comer
+remains within the stress shadow provided by the gob
+(figure 21). Panels may also be sequenced to locate stress
+concentrations in noncritical area<;.
+
+have application for shadowing longwall setup and/or
+bleeder entries when those critical entries must be driven
+in an unfavorable direction.
+MINE ROOF SUPPORT
+
+Roof bolts and other supports have been effective in
+many instances for horiwntal stress control. In the United
+States, best results have been achieved with high-strength,
+high-installed-torque, resin-anchored tensionable bolts.
+The goals of these developments have been to increase
+support anchorage, increase capacity, and increase installed
+bolt tension. Additionally, where normal bolt density docs
+not provide sufficient reinforcement to prohibit immediate
+roof failure, U.S. mine operators usually first opt for
+longer supports. It may also be desirable to bias the bolts
+toward the rib where the most roof damage is occurring or
+to use longer bolts that will anchor outside the cutler zone
+near the ribs. When these measures do not provide entirely satisfactory results, yielding types of support, such as
+
+STRESS SHADOWING AND SACRIFICIAL ENmlES
+
+Several control techniques employ stress shadowing
+principles. For example, the least critical entry can be
+driven into the stress field first, suffer the damage, and
+provide stress relief for neighboring entries (figure 22). In
+this softened entry technique, care must be taken to design
+the mining cycle so that the lead entry always remains in
+the lead. Otherwise, the protected entries tend to be
+brought up too rapidly because conditions in the softened
+lead entry are usually painfully slow and difficult. The
+width of the coal pillar between the lead entry and the
+protected entry is also important. Underground measure·
+meats have shown that the degree of stTcss relief decreases
+with the distance from the softened heading. The extent
+of the stress shadow is also a function of the height of
+damage ( or softening) in the sacrificial entry, with a higher
+damaged zone creating a longer shadow. Additionally, the
+problem of providing effective, rapid, and relatively inexpensive support for a softened entry has not been completely solved. Lastly, if the method is to work consistently, the mine roof in the softened heading must fail as
+soon as it is exposed. If the failure is delayed, it can
+eventually develop in one of the "protected" headings
+instead.
+Another variation of this method is to totally sacrifice
+an entry by installing only enough support to permit initial
+development, then encouraging failure by driving wider
+openings, partial pillaring, removing support, etc. Once
+the sa<.Tificial entTy has failed, an adjacent replacement
+entry can be driven. Good ground conditions can be expected in openings driven near the failed entries. Sacrificial entries may not be routinely practical, but they may
+
+0 H (maximum)
+
++
+
+Stress
+concentration
+
++
+
+(J H (maximum)
+Figure 21,-UH of pantl Mquenclng to ttreu-relleve heat.I·
+gate entrlea.
+·
+
+71
+
+Softened zone-cannot transmit stress
+
+Stress "shadow" zone
+
+~
+
+Stable entry in stress shadow
+
+Softened entry driven first
+
+Figure 22.-Development of a ttable entry In the ,1rea• thadow of a ucrlflclal entry.
+
+trusses, slings, and standing passive supports, are usually
+used to contain the failed, very immediate mine roof and
+use it to provide confinement to the higher strata to
+prevent total roof collapse.
+In Australia and the United Kingdom, where many of
+the ground control problems are related to horizontal
+stress, the development of roof support theory and
+hardware has been aimed at this particular problem. In
+these countries, the goal is to support the mine roof as
+quickly as possible with sufficient reinforcement to prohibit
+strata separation along bedding and interfaces, subsequent
+deformation, and eventual failure of the laminated roof. As
+a result, their mining and roof support systems are designed to install fully grouted, tensioned, high-capacity
+supports as close to the face as possible. As conditions
+become more difficult to control, these supports are installed in increasing density, often with as many as seven
+or eight bolts per row. To facilitate better load transfer of
+
+the strains of the rock to the support, better support anchorage through reduced hole annulus and stiffer resin is
+emphasized. The rationale is that fully grouted supports
+will best resist any lateral movement and high-installed
+bolt tensions will provide reinforcement to the weak bedding and interface planes of the strata. Fully grouted,
+torque-tension rebars like those used in the United Kingdom and Australia have not found wide acceptance in the
+United States.
+The USBM is currently investigating a variety of mine
+roof support systems in different geologic and stress environments. Measurements of roof deformations and bolt
+loading are being integrated with observations of mine
+roof quality to help identify the most significant factors
+affecting roof support performance. The ultimate goal is
+to develop support selection recommendations for horizontal stress control.
+
+CONCLUSIONS
+It appears certain that a horizontal stress field trending
+east-northeast persists throughout the eastern U.S. coalfields. Measurements indicate that the magnitude of maximum horizontal stress typically exceeds the vertical stress
+by a factor of two or more. Questions remain regarding
+the effect of surface topography on stress magnitude and
+direction. Horizontal stresses in the Western United
+States are generally lower, but less predictable.
+The effects of horizontal stresses have also been observed in longwall mines throughout the United States.
+Although the greatest stresses have been measured in the
+southern Appalachian coalfields, the most severely affected
+mines have usually been in the northern Appalachians and
+in Illinois. The intensity of horizontal stress damage,
+however, varies considerably from mine to mine. Jt
+appears that the most severely affected mines usually
+
+have a highly laminated shale immediate roof. The weakly
+bonded bedding planes within this type of rock may make
+it more susceptible to failure when loaded parallel to
+bedding. Other weak rock types may also be troublesome
+when subjected to high horizontal stress, but apparently to
+a lesser extent. Strong roof, such as massive sandstone,
+does not seem to be affected.
+Although the United States has pioneered many of the
+techniques for identifying and controlling horizontal stress,
+awareness of the problem remains low. Proper design for
+horiwntal stresses, based on site-specific mapping of the
+in situ stress field, could significantly improve day-to-day
+ground control at many longwaJI installations. Perhaps
+more importantly, it could forestall major ground control
+failures thal might otherwise occur unexpectedly.
+
+72
+
+REFERENCES
+1. Agapito, J. F. T ., S. J. Mitchell, M. P. Hardy, J. R. Aggson, and
+W. N. Hoskins. A Study of Ground C'.ontrol P.roblems in C',.oal Mines
+With High Horizontal Stresses. Paper in The State of the Art in Rock
+Mechanics. Proceedings of the 21st U.S. Symp. on Rock Mechanics
+(Rolla, MO, 1980), Univ. MO-Rolla, 1980, pp. 820-825.
+2. Agapito, J. F. T., S. J. Mitchell, M. P. Hardy, and W. N. Hoskins.
+Detcnnination of In Situ Horizontal Rock Stress on Both a Mine-Wide
+and District-Wide Basis (contract 10285020, Tosco Research, Inc., and
+J. F. T. Agapito & Associates). USBM OFR 143-80, 1980, 174 pp.; NTIS
+PB 81-139735.
+3. Aggson, J. R. Coal Mine Floor Heave in the Beckley C.oalbed, An
+Analysit;. USBM RI 8274, 1978, 32 pp.
+4. Aggson, J. R., and D. P. Mouyard. Geomechanical Evaluation of a
+Coal Mine Arched EntJ:y. Int. J. Min. Gcol. Eng., v. 6, 1988, pp. 18.5-193.
+5. Ahola, M., and N. P. Kripakov. Analysis of Cutter Roof Using
+the Boundary Element Method. Paper in Proceedings of the 6th Int.
+Conf. on Ground Control in Mining. WV Univ., Morgantown, WV,
+1987, pp. 107-117.
+6. Barron, L. R. Longwall Stability Analysis of a Deep, Bump-Prone,
+Western Coal Mine-A Case Study. Paper in Proceedings of the 9th
+Conf. on Ground Control in Mining. WV Univ., Morgantown, WV,
+1990, pp. 142-149.
+7. Bauer, E. R. Cutter Roof Failure: Six Case Studies in the
+Northern Appalachian Coal Basin. USBM IC 9266, 1990, 18 pp.
+8. Bickel, D. L Rock Stress Determinations From Overcoring-An
+Overview. USBM Bull. 694, 1993, 146 pp.
+9. Bickel, D. L., and D. A. Donato. In Situ Horizontal Stre&'>
+Determinations in the Yampa Coalfield, Northwestern Colorado.
+USBM RI 9149, 1988, 43 pp.
+10. Blevins, C. T. Coping With High Lateral Stress in an Underground Illinois Coat Mine. Paper in Proceedings of the 2nd Conf.
+on Ground Control in Mining. WV Univ. Morgantown, WV, 1982,
+pp. 137-141.
+11. _ _. Hori7.ontal Stress Problems in Illinois Basin Coal Mines.
+Paper in Proceedings of the 3rd Conf. on Ground Control Problems in
+the 11linois Basin. Southern IL Univ. at Carbondale, 1990, pp. 92-97.
+12. Bunnell, M. D., and K. C. Ko. In Situ Stress Measurements
+and Geologic Structures in an Underground Coat Mine In the Northern
+Wasatch Plateau, Utah. Paper in Rock Mechanics: Key to Energy
+Production. Proceedings of the 27th U.S. Symp. on Rock Mech.
+(Tuscaloosa, AL, 1986), Soc. Min. Eng. ATME, 1986, pp. 333-337.
+13. Campoli, A. A., T. M . Barton, F. C. Van Dyke, and M. Gauna.
+Mitigating Destructive Longwall Bumps Through Conventional Gate
+Entry Design. USBM RI 9325, 1990, 38 pp.
+14. Dahl, H. D., and R. C. Parsons. Ground Control Studies in the
+Humphrey No. 7 Mine, Christopher Coal Div., Consolidation Coal Co.
+Soc. Min. Eng. AIME Trans., v. 2.52, June 1972, pp. 211-222.
+15. Dolinar, D. R., J. R. Aggson, and V. E. Hooker. In Situ Stress
+Distributions and Related Gr.ound Control Problems. Paper in Ground
+Control in Room-and-Pillar Mining, Soc. Min. Eng. of AIME, 1982,
+pp. 3540.
+16. Ferguson, P. A. Longwall Mining Systems and Geology. Min.
+Congr. J., December 1971, pp. 32-35.
+17. Gale, W. J., S. Mathews, and M. Fabjanccyk. Strata Control and
+Rock Reinforcement in Conditions of High Lateral Stress. Paper AS in
+Proceedings of the 8th Int. Strata Control Conf., Steinkohlenbergbauverein, Federal Republic of Germany, 1989, 12 pp.
+18. Gale, W. J., J. A. Nemcik, and R. W. Upfold. Application of
+Stress Control Methods to Underground Coal Mine Design in High
+Lateral Stress Fields. Paper in Proceedings of the 6th Int Congr. on
+Rock Mech., Int. Soc. for Rock Mech., 1987, pp. 897-900.
+19. Hanna, K., K. Y. Haramy, and D. P. Conover. Effect of High
+Horizontal Stress on Coal Mine Entry Intersection Stability. Paper in
+Proceedin~ of the 5th Conf. on Ground Control in Mining. WV Univ.,
+Morgantown, WV, 1986, pp. 167-182.
+
+20. Hill, J. L., III. Cutler Roof Failure: An Overview of the Causes
+and Methods for Control. USBM IC 9094, 1986, 27 pp.
+21. _ _. The Influence of Stream Valleys on Coal Mine Ground
+Control. Paper in Proceedings of the 7th Int. Conf. on Ground Control
+in Miming. WV Univ., Morgantown, WV, 1988, pp. 247-258.
+
+22. Hoek, B., and B. T. Brown. Underground Excavations in Rock.
+Inst. Min. and Metall., London, 1980, 527 pp.
+23. lannacchione, A T., J. T. Popp, and J. A. Rulli. The Occurrence
+and Characterization of Geological Anomalies and Cutter Roof Failure:
+Their Effect on Gateroad Stability. Ch. 24 in Second International
+Conference on Stability in Underground Mining. ed. by A. B. Szwilski
+and C. 0. Brawner (Lexington, KY, Aug. 6-8, 1984). Soc. Min. Eng.
+AIME, 1984, pp. 428-445.
+24. Ingram, D. K., and G. M. Malinda. Relationship Between
+Horizontal Stresses and Geologic Anomalies in Two Coal Mines in
+Southern Illinois. USBM RI 9189, 1988, 18 pp.
+25. Khair, A. W., H. U. Lim, and S. J. Jung. An Engineering
+Approach To Reduce the Cost of Roof Support in a Coal Mine Experiencing Complex Ground Control Problems. Soc. Min. Met. Exp.
+AIME, preprint No. 90-154, 1990, 5 pp.
+26. Kripakov, N. P. Alternatives for Controlling Cutter Roof in Coal
+Mines. Paper in Proceedings of the 2nd Conf. on Ground Control in
+Mining. WV Univ., Morgantown, WV, 1982, pp. 142-151.
+27. Lizak, J. B., and J. E . Scmbourskj. Horizontal Stresses and Their
+lmpacit on Roof Stability at the Nelms No. 2 Mine. Paper in Proceedings of the 4th Conf. on Ground Control in Mining. WV Univ., Morgantown, WV, 1985, 7 pp. Available from C. Mark, USBM Pittsburgh
+Reseatch Center, Pittsburgh, PA.
+28. Malcki, H. N. Development of Modeling Procedures for Coal
+Mine Stability Evaluations. Paper in Proceedings of the 31st U.S. Symp.
+on Rock Mechanics. A. A. Balkema, 1990, pp. 85-92.
+29. Maleki, H. N., A. Weaver, and R Acre. Stress-Jnduced Stability
+Problems-A Coat Mine Case Study. Paper in Proceedin~ of the 32nd
+U.S. Symp. on Rock Mechanics. A. A. Balkema, 1991, pp. 1057-1064.
+30. Mark, C. Analysis of Longwall Pillar Stability. Ph.D. Thesis, PA
+State Univ., University Park, PA, 1987, 414 pp.
+31. McGarr, A. On the State of Lithospheric Stres.5 in the Absence
+of Applied Tectonic Forces. J. Geophys. Res., v. 93, No. BU, Nov. 10,
+1988, pp. 13609-13617.
+32. Molinda, G. M., K. A. Heasley, D. C. Oyler, and J. R. Jones.
+Effects or Horizontal Stress Related to Stream Valleys on the Stability
+of Coal Mine Openings. USBM RI 9413, 1992, 26 pp.
+33. Nelson, J. W., and R A. Bauer. Thrust Faults in Southern
+lllinois-Result of Contemporary Stress? Geo!. Soc. Am. Bull., v. 98,
+March 1987, pp. 302-307.
+34. Nicholls, B., and I. Stone. Development of Strata Control at
+Tahmoor Mine. Piiper in Proceedin~ of the Ground Movement and
+Control Related Coal Min. Symp., Aus. IMM, Illawarra Branch, August
+1988, pp. 109-117.
+35. Oyler, D. C., A. A. Campoli, and F. E. Chase. Factors Influencing
+the Occurrence of Coal Pillar Bumps at the 9-Right Section of the Olga
+Mine. Paper in Proceedings of the 6th Int. Conf. on Ground Control in
+Mining. WV Univ., Morgantown, WV, 1987, pp. 10-17.
+36. Park, D. W., R L Sanford, T. A. Simpson, and H. L. Hartman.
+Rock Characterization and Response in Deep Coal Mine Ground Control. Paper in Proceedings of the Annu. Workshop, Generic Mineral
+Technology Center for Mine Systems Design and Ground Control,
+Blacksburg, VA, 1983.
+37. Parker, J. Practical Rock Mechanics for the Miner. Part 5:
+How To Design Better Mine Openings. Epg. Min. J., December 1973,
+pp. 76-80.
+38. 'Plumb, R. A., and J. W. Cox. Stress Directions in Eastern North
+America Detennined to 4.5. km From Borehole Elongation Measurements. J. Geophys. Res., v. 92, No. B6, May 1987, pp. 4805-4816.
+
+73
+39. Pugh, W. L. Strata Control and Roof-Bolting in Western Area.
+Min. Eng. (London), June 1988, pp. 584-594.
+40. Roley, R W. Pressure Cutting: A Phenomenon of Coal Mine
+Roof Failures. Mechanization, v. 12, No. 12, 1948, pp. 69-74.
+41. Su, W. H., and S.S. Peng. Cutter Roof and Its Causes. Min. Sci.
+and Tech., v. 4, 1987, pp. 113-132.
+42. Unrug, K. F., G. Herget, and A. Smith. Ground Stresses and
+Roof Failure in Coal Mine Strata. Paper in Proceedings of the 2nd Int.
+Conf. on Stability in Underground Mining. Univ. KY, Lexington, KY,
+1984, pp. 377-408.
+43. Unrug, K. F., and R. S. Mateer. In Situ Stress in Relation
+to Topography and Major Fracture in Rocb-,An Example from Martin
+County, Eastern Kentucky. Paper in Proceedings of the Conf. on Rock
+
+Characterization Techniques (New Orleans, LA, 1986), Soc. Min. Eng.
+AIME, 1986, pp. 237-244.
+44. Wong, I. G., and J. R. Humphrey. Contempol'lllY Seismicity,
+Faulting, and the State of Stress in the Colorado Plateau. Geol. Soc. of
+Am. Bull., v. 101, September 1989, pp. 1127-1146.
+45. Zoback, M. L. First- and Second-Order Patterns of Stress in the
+Lithosphere: The World Stress Map Project. J, Gcophys. Res., v. 97,
+No. B8, July 30, 1992, pp. 11703-11728.
+46. Zoback, M. L., and M. D. Zoback. Tectonic Stress Field of
+the Continental United States. Qi. in Geophysical Fr<1mework of the
+Continental United States. Geo!. Soc. of America Memoir 172, 1989,
+pp. 523-539.
+
+74
+
+APPENDIX-STRESS MEASUREMENTS IN U.S. COAL MINES
+This appendix contains tables presenting a compilation
+of measurements from 47 U.S. coal mines gleaned from
+more than 20 published sources. Measurements from the
+eastern U.S. coal mines are presented in table A-1, while
+those from western U.S. coal mines are presented in table
+A-2. Nearly all of the measurements were conducted using overcoring techniques. The most popular instrument,
+used in 80% of the measurements, is the USBM borehole
+deformation gauge (BDG). The BDG is a mechanical device normally installed in a vertical borehole to measure
+the stresses in the horizontal plane (8). Other devices
+listed in the tables essentially allow strain gauges to be
+glued to the rock. Some of these, such as the South
+African CSIR Triaxial Cell and the more recent Australian
+CSIRO Hi Cell, can measure three-dimensional stress in
+a single hole.
+Wherever possible, the minewide values of the maximum horizontal stress, its orientation, and the ratio of the
+maximum. to minimum horizontal stress are the values
+given in the referenced publications shown in the tables.
+In some instances, data from two or more holes at the
+same mine were available. Where the results from the
+separate holes were consistent with each other, the values
+
+presented in the tables are averages. In nearly every case,
+the orientation varied by less than 20° from hole to hole,
+and the magnitude of the maxim.um horizontal stress varied by less than 7 MPa (1,000 psi). At five mines (four of
+which were located in the West), results from separate
+boreholes were not consistent with each other; these are
+therefore presented individually. In other cases, the source
+provided only individual test results. In such instances,
+values for the hole were calculated as the average of the
+individual measurements. In some holes, the measured
+stresses rotated and became more consistent farther up the
+hole. Here, it was assumed that the lower measurements
+were influenced by the presence of the mine opening, and
+these measurements were eliminated from the average.
+Because of the difficulties associated with conducting
+stress measurements, the measurements presented in the
+following tables are probably of varying quality. In
+general, the most reliable measurements of far-field
+stresses are those based on more and deeper tests and on
+more holes. The experience of the team that performed
+the tests also plays a significant function, because the
+techniques are difficult to master.
+
+Table A-1 .-Stress measurements from llllnols, Alabama, and northern and southern Appalachian coal mines
+Location and mine
+(or coal seam)
+
+Reference
+No.
+
+Eastern Kentucky:
+Hendrix 22 . . . . .. •. . .. . .. ..
+Leeco22 ............... ..
+(Coalburg Seam)4 . . . . . .. . .. .
+
+0o.• .. ............... ·.. .
+(Warfield Seam) ....•. . .....
+Western Kentucky:
+camp No. 2 . . . • . . . ........
+Southern West Virginia:
+Beckley No. 17 ••• • •••..• • ••
+Beckley No. 27 • ••••••••• • ••
+Bonny • .•.• . . . • . . . . . . .. . ..
+Maple Meadows . . . ... ... . . .
+Beckley Mini ng Co. • . . . . . . . . .
+Olga ............... . . . . . .
+Mine 132 ....... •• . . . . ....
+Do. . . • . . ...... •.•.... . .
+Northam West Virginia:
+8
+
+Kitt No. 1
+
+• • • •••••••••••• ••
+
+Humphrey No. 7 ...... . . . . . .
+(Upper Freeport Seam) . . ... ••
+Virginia:
+(Pocahontas No. 3 Seam) .... .
+Southwestern Pennsylvania:
+BethEnergy . .. .. . . . •..... . .
+Ohio:
+Nelms No. 2 .... . . . . . , . • .. .
+
+42
+42
+
+43
+
+Depth of
+
+Stress
+measurement
+tech nique1
+
+BOG
+NA
+
+cover
+
+Maximum test distance into borehole
+
+ft
+
+m
+
+ft
+
+m
+
+152
+NA
+91
+91
+
+500
+
+~.1
+
+23
+
+NA
+
+25
+16
+17
+14
+
+1/7
+1/7
+
+NA
+
+300
+300
+NA
+
+7.7
+4.9
+5.2
+4.3
+
+43
+43
+
+TAX
+TAX
+TAX
+
+42
+
+BOG
+
+91
+
+300
+
+7.1
+
+23
+
+BOG
+
+335
+335
+347
+262
+
+1,100
+1,100
+1,140
+
+4.6
+
+15
+13
+24
+25
+26
+13
+24
+24
+
+2
+2
+
+2
+2
+2
+35
+32
+32
+
+BOG
+BOG
+BOG
+BOG
+
+253
+
+BDG
+
+419
+233
+49
+
+BOG
+
+BOG
+BOG
+
+4, 8
+14
+42
+
+HF
+TAX
+
+13
+
+BDG
+
+NA
+
+Number of
+holes/tests
+
+183
+
+4.0
+7.4
+
+860
+830
+1,375
+765
+160
+
+7.7
+
+600
+"650
+
+3
+
+8.0
+4.0
+7.4
+7.4
+
+4.6
+30.0
+
+15
+
+tTH maximum
+horizontal stress
+MPa
+psi
+
+tTH/tTb
+
+Orientation
+
+Of tTH
+
+1/4
+
+4.2
+
+2,257
+741
+122
+142
+613
+
+5.6-97,57
+
+N. 75• E.
+W.
+N.
+
+f>
+so•
+
+4.1
+NA
+0.4
+0.4
+NA
+
+1/4
+
+7.9
+
+1,145
+
+1. 10
+
+N. 85" E.
+
+3.5
+
+2/8
+
+3,127
+2,026
+3,815
+
+1.79
+1.36
+1.23
+
+N. 12• E.
+
+2/7
+
+21.6
+14.0
+26.3
+
+N. 49" W.
+N. 57 " E.
+
+5/19
+4/22
+
+23.3
+23.0
+
+3/11
+2/10
+
+22.1
+
+2/6
+
+12.4
+
+3,380
+3,339
+3 ,200
+3,000
+1,800
+
+1.33
+1.39
+1.25
+2.57
+
+2.6
+1.9
+2.5
+3.6
+3.7
+
+1/3
+1/6
+
+2/NA
+
+15.6
+5.1
+0.8
+
+1.0
+
+20,7
+
+18.1
+14.5
+10.6
+
+2,624
+2,100
+1,544
+
+1.25
+
+1.48
+3.39
+2.68
+
+1.37
+
+N. 66• E.
+N. 14• E.
+
+tT.JtT/
+
+N. 68" E.
+N. 59• E.
+N. 60" E.
+N.47'W.
+
+2 .1
+3.6
+
+N. 59 " W.
+
+10.2
+
+1.98
+
+N. 66" E.
+N. 84• W.
+E.9
+N.
+
+so·
+
+2.9
+2.8
+
+1.57
+
+15
+
+3/15
+NA
+1/4
+
+NA
+
+NA
+
+1/NA
+
+23.4
+
+3,400
+
+2.14
+
+N. 76" E.
+
+1.5
+
+•500
+
+9.2
+
+30
+
+3/NA
+
+9.2
+
+1,337
+
+1.27
+
+N. 32• E.
+
+2.4
+
+152
+
+500
+
+1.5
+
+5
+
+1/3
+
+12,5
+
+1,811
+
+4.12
+
+N. 59• E.
+
+3.3
+
+BOG
+BOG
+HI
+
+152
+671
+
+500
+2,200
+
+3.7
+
+580
+
+1,875
+
+5.0
+
+12
+15
+16
+
+1/5
+NA
+2/8
+
+13.9
+9.1
+21.0
+
+2,013
+1,323
+3 ,010
+
+10.48
+1.40
+NA
+
+N. 60 " E.
+N. 78" E.
+N. 71" E.
+
+3.7
+0.5
+1.5
+
+NA
+NA
+BOG
+BOG
+WvS
+BOG
+BOG
+
+NA
+NA
+274
+
+NA
+NA
+900
+850
+
+NA
+NA
+4.9
+4.3
+NA
+1.2
+NA
+
+NA
+NA
+
+NA
+NA
+3/15
+3/16
+NA
+1/9
+NA
+
+N. 67" W.
+N. 76" E.
+N. 83 " E.
+N. 78• E.
+N. 87" E.
+N. 73 • E.
+N. 37 • E.
+
+NA
+NA
+1.4
+1.6
+2.7
+3.0
+3.6
+
+0
+
+198
+152
+
+500
+
+34.6
+
+610
+
+2,000
+
+DST
+
+•152
+
+27
+
+DST
+
+8, 15
+
+100
+
+9
+
+2.33
+
+10
+
+4.0
+
+Alabama:
+North River ... . .....• ......
+Jim Walter Resources No. 5
+Ji m Walter Resources No. 7 •..
+Illinois:
+NA . . . . • . . . . . . . . . . . . . . . . .
+NA ............ ..... . ....
+Wabash . . . . . . . . . . . . . . . . . .
+Galatia . . . . . . . . . . . . . . . . . . .
+Inland No. 2 . . . . . . . . . . . . . . .
+Peabody No. 10 . . . . . . . . . . . .
+Elkhart . . . . . . . . . . . . . . . . . . .
+Do.
+
+Same as above.
+
+NA
+
+36
+NA
+
+33
+33
+24
+24
+
+10
+19
+8
+Not available.
+
+259
+283
+110
+84
+
+930
+360
+275
+
+4.6
+
+16
+14
+NA
+4
+NA
+
+NA
+
+NA
+
+NA
+
+22.0
+
+3,191
+
+2.29
+
+9.7
+
+1,400
+
+1.75
+
+10.3
+
+1,500
+2,721
+1,207
+
+3 .00
+3 .16
+1.76
+
+1,097
+
+1.71
+
+18.8
+8.3
+7.6
+
+•estimated.
+
+1BDG • USBM borehole deformation gauge; TAX • CSIR Triaxial Cell; HF • Hydrofracture; DST 5 CSIR Doorstopper; HI • CSIRO Hi Cell; WvS • Vibrating Wire Stressmeter.
+2
+qv calculated as .025 MPa/ m (1.1 psi/ft) of depth.
+3 Lowest holes apparently influenced by entry, not included in calculation.
+4
+Above drainage, near st rip pit.
+5Highly variable.
+6
+Minus signifies tension.
+7Second hole tested 3 years after first.
+&rwo studies, 7 years apart.
+9
+Maximum stress nearest horizontaI.
+10
+Minimum principal stress nearest horizontal.
+
+~
+
+~
+
+Table A·2.-Streas meaauremeni. from western U.S. coal mines
+(Stress measurement technique in all cores was USBM borehole deformation gauge)
+Reference
+No.
+
+Location and mine
+(or coal seam)
+
+Depth of
+cover
+
+Maximum test distance Into borehole
+m
+ft
+
+m
+
+ft
+
+8, 15
+12
+12
+28
+8
+8
+8
+6,8
+
+323
+•274
+•274
+
+1,060
+
+NA
+
+NA
+
+"9oo
+
+6.2
+6.2
+NA
+NA
+
+20
+
+107
+495
+
+Oeserado ..... ..... . .....
+
+8
+8
+8
+8
+8
+9
+9
+9
+9
+9
+9
+8
+
+Southfield .... .. •..•...• •
+
+29
+
+Same as above.
+
+Not available.
+
+Number of
+holes/tests
+
+"Hmaxlmum
+horizontal stress
+MPa
+psi
+
+Orientation of
+
+"H/"b
+
+"H
+
+1.25
+
+N. 31" W.
+2
+N.
+N. 30• E.2
+N. 15• W .
+N. 22• W.
+N. 15• W.
+N. 20· E.
+N. 29• W.
+
+3.5
+1.3
+1.6
+1.0
+2.4
+1.2
+0.9
+1.0
+
+N. 59• E.
+N.83" W.
+
+3.0
+1.0
+0.7
+0.9
+1.0
+0.4
+0.6
+1.2
+0.6
+2.1
+0.7
+3.1
+1.2
+
+"H/"/
+
+Utah:
+Sunnyside ....• .... .. ..
+Utah Fuel ...........•.•
+Do. .................
+(Upper Hiawatha Seam) .. .
+
+Emery No. 50 .•.•.•...•.
+$ufco No. 1 •.......••..
+King No. 4 .. • ••.•..•...
+
+Castle Gate No. 3 ......•.
+Colorado:
+Orchard Valley •••..•.•• .
+
+Do. .. . .......... ... .
+
+Coal Basin No. 5 •.... .. ..
+Dutd1 Creek No. 1 •...•••
+Bear Mine ........ . .....
+Eagle No. 5 .....••.....
+
+Do. . . .... ...........
+Apex No. 2 .. .. , •• • • , .•.. ,
+Do. ... .. ....... . .....
+Fol del Creek .. ...........
+Rienau No. 2 .. ...........
+
+Do.
+
+.,v
+
+NA
+
+1 calculated as .025 MPa/m (1.1 psi/ft) of depth.
+2Maxlmum principal stress nearest horizontal.
+
+l-rhree-dimensional stress measured In coal.
+4Minimum principal stress nearest horizontal.
+sane hole each in roof-and-floor.
+6Measured In floor.
+7
+Two sites.
+
+NA
+
+137
+305
+
+372
+670
+
+305
+
+823
+381
+201
+201
+128
+128
+118
+224
+184
+430
+
+•900
+NA
+450
+1,000
+1,220
+2,200
+350
+
+1,625
+1,000
+2,700
+1,250
+660
+660
+420
+420
+387
+735
+605
+
+1.410
+
+•Estimated.
+
+NA
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+4.6
+4.0
+3.4
+3.7
+4.9
+5.2
+NA
+NA
+
+20
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+15
+13
+11
+12
+16
+17
+NA
+NA
+
+NA
+3/NA
+3/NA
+NA
+NA
+NA
+
+NA
+NA
+NA
+NA
+NA
+NA
+NA
+
+1/5
+2/9
+1/5
+1/4
+2/11
+1/5
+NA
+NA
+
+28.3
+2.311.0
+2.311.9
+NA
+8.1
+8.8
+7.9
+s16.1
+
+4,107
+1,593
+1,724
+NA
+1,1n
+1,282
+1,145
+2,329
+
+8.0
+122
+5.4
+17.6
+9.8
+1.6
+63.2
+3.9
+6
+1.8
+7
+5.7
+7.1
+14.1
+13.1
+
+1,165
+1,768
+
+n9
+
+2,554
+1,419
+235
+
+470
+567
+257
+830
+
+1,024
+2,044
+1.903
+
+4
+2.41
+4
+
+3.42
+2.00
+
+4.07
+1.55
+2.04
+1.19
+4.27
+2.89
+1.38
+3.11
+4.26
+1.27
+2.83
+1.15
+1.21
+1.58
+1.71
+1.37
+1.47
+
+so· w.
+
+N. 52• W.
+N. 29• W.
+N. 59• E.
+N. 12• E.
+N. 78" E.
+N. 86• W.
+N. 19• W.
+N. 71• W.
+N. ff7• W.
+
+N. n· E.
+N. 7• W.
+
+Special Publication 01-94
+
+New Technology for Longwall Ground Control
+Proceedings: U.S. Bureau of Mines Technology Transfer Seminar
+Compiled by Christopher Mark, Robert J. Tuchman,
+Richard C. Repsher, and Catherine L. Simon
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+Bruce Babbitt, Secretary
+BUREAU OF MINES
+
+Cover Photograph:
+
+The U.S. Bureau of Mines has developed highly practical technologies for
+maintaining effective ground control in the hazardous tailgate entries of tongwafl
+mining systems, which will significantly improve the safety of the Nation's
+underground mineworkers. (Photo: Alan A. Campoli, Pittsburgh Research Center,
+U.S. Bureau of Mines)
+
+For sale by the Superintendent of Documents, U.S. Government Printing Office
+Washington, D.C. 20707
+I
+
+J
+
+

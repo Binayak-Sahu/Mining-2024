@@ -1,0 +1,14311 @@
+Source: https://stacks.cdc.gov/view/cdc/206327/cdc_206327_DS1.pdf (fetched 2026-12-03; USBM IC 9387, US public domain)
+1111111111111111111111111111111
+PB94-160041
+
+jlCl93871
+
+BUREAU OF MINES
+INFORMATION CIRCULAR/1994
+
+\
+
+Coal Mine Roof Rating (CMRR):
+A Practical Rock Mass Classification
+for Coal Mines
+By Gregory M. Molinda and Christopher Mark
+
+l
+United States Department of the Interior
+
+Bureau of Mines
+
+REPRODUCED BY
+
+U.S. DEPARTMENT OF COMMERCE
+NATIONAL TECHNICAL
+INFORMATION SERVICE·
+SPRINGFIELD, VA 22161
+
+I
+
+,
+
+U. S. Department of the Interior
+Mission Statement
+As the Nation's principal conservation agency, the Department of
+the Interior has responsibility for most of our nationally-owned
+public lands and natural resources. This includes fostering
+sound use of our land and water resources; protecting our fish,
+wildlife, and biological diversity; preserving the environmental
+and cultural values of our national parks and historical places; and
+providing for the enjoyment of life through outdoor recreation.
+The Department assesses our energy and mineral resources and
+works to ensure that their development is in the best interests of
+all our people by encouraging stewardship and citizen participation in their care. The Department also has a major responsibility
+for American Indian reservation communities and for people who
+live in island territories under U.S. administration.
+
+Co}'er Photo: A U.S. Bureau of Mines geologist collects
+field data to calculate the Coal Mine Roof Rating (CMRR).
+(Photo: Da}'id K. Ingram, Pittsburgh Research Center,
+U.S. Bureau of Mines)
+
+Information Circular 9387
+
+Coal Mine Roof Rating (CMRR):
+A Practical Rock Mass Classification
+for Coal Mines
+By Gregory M. Molinda and Christopher Mark
+
+UNITED STATES DEPARTMENT OF THE INTERIOR
+Bruce Babbitt, Secretary
+BUREAU OF MINES
+
+CONTENTS
+Page
+Abstract . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Introduction . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Components of the Coal Mine Roof Rating (CMRR)
+Unit ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+She<Jr strength of discontinuities
+Cohesion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Roughness. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Intensity of discontinuities
+Spacing
+Persistence
+Number of discontinuity sets. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Compressive strength
+Moisture sensitivity. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Roof r<Jtings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Strong bed in the bolted interval . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Number of units. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Groundwater
+Overlying beds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+The CMRR procedure
+D<Jta collection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Cfo.1RR calculation and output
+Field eX<Jmple u~ing the CMRR
+Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Conclusions
+References . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Appendix A.-Summary of roof classification systems. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Appendix B.-eMRR step-by-step procedure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Appendix C.-ei\·1RR reference d<Jlab<Jse . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+1
+2
+3
+4
+5
+5
+6
+6
+6
+7
+7
+7
+8
+8
+8
+10
+10
+10
+10
+10
+14
+14
+23
+24
+25
+27
+28
+32
+
+ILLUSTRATIONS
+1.
+
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.
+II.
+12.
+13.
+
+14.
+15.
+16.
+17.
+18.
+19.
+20.
+
+Components of the CSBM Coal Mine Roof Rating (C:V1RR)
+Ci\1RR calculi:ltion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Weak bedding in <J laminated sh<Jle
+Slickensided surfaces in shale are extremely weak discontinuities in mine roof . . . . . . . . . . . . . . . . . . .
+Splilling test with a 9-cm (3.5-in) mason chisel for evaluating cohesion along bedding
+Guide for \·isually classifying the roughness of discontinuj[y surfaces
+Ball peen hammer impact test indicates compressive strength
+Iron-stained water leaking from mine roof
+....................................
+Immersion test data sheet
+Structural unit that qualifies as a strong bed . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+C:V1RR field data sheet
+OvlRR units are delined in the bolted interval . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+L!nit r<Jting calculation sheet
+Roof rating c<Jlculation sheet
+C\·IRR calculated for a roof sequence with a 1.8-m (72.in) bolt
+Completed C:V1RR field data sheet
+Completed unit rating calculation sheet for unit I . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Completed unit rating calculation sheet for unit 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Com pleted roof rating calculation sheet
+Distribution of CMRR values by region
+
+3
+4
+5
+6
+7
+7
+7
+8
+9
+10
+11
+13
+15
+16
+17
+19
+20
+21
+22
+23
+
+11
+
+ILLUSTRATIONS--Continued
+
+Page
+21.
+B·1.
+
+Relationship between the success or failure of gate road designs and CMRR/ALPS
+Broad slip plane of high persistence . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+24
+29
+
+TABLES
+
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+A-l.
+Col.
+
+Cohesion-roughness rating. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Spacing-persistence rating
+Multiple discontinuity set adjustment
+Strength rating
+Moisture sensitivity rating
+Strong bed adjustment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Unit contacts adjustment . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+Groundwater adjustment
+..........................
+Surcharge adjustment
+Summary of roof classification systems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+CMRR reference database. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .
+
+UNIT OF MEASURE ABBREVIATIONS USED IN THIS REPORT
+cm
+
+centimeter
+
+mm
+
+minute
+
+ft
+
+foot
+
+mm
+
+millimeter
+
+gal/min
+
+gallon per minute
+
+MPa
+
+megapascal
+
+h
+
+hour
+
+psi
+
+pound (force) per square inch
+
+10
+
+inch
+
+%
+
+percent
+
+L/min
+
+liter per minute
+
+m
+
+meter
+
+degree
+
+14
+14
+14
+14
+14
+18
+18
+18
+18
+27
+32
+
+COAL MINE ROOF RATING (CMRR): A PRACTICAL ROCK
+MASS CLASSIFICATION FOR COAL MINES
+
+By Gregory M. Molinda 1 and Christopher Mark 2
+
+ABSTRACT
+The Coal Mine Roof Rating (CMRR) was developed by the U.S. Bureau of Mines as an engineering
+tool to quantify descriptive geologic information for use in coal mine design and roof support selection.
+The CMRR system combines the results of many years of geologic ground control research with
+worldwide experience v,,1th rock mass classification systems. Like other classification systems, the
+CMRR begins with the premise that the structural competence of mine roof rock is determined
+primarily by the discontinuities that weaken the rock fabric. The CMRR makes four unique contributions: (1) It is specifically designed for bedded coal measure rocks, (2) it concentrates on the
+bolted interval and its ability to form a stable mine structure, (3) it is applicable to all U.S. coal seams,
+and (4) it pr0\1des a methodology for data collection. Using only simple field tests and observations,
+the CMRR can be calculated from roof falls, overcasts, and highwall exposures. This report includes
+a discussion of the principles, input parameters, and method of the CMRR. It also includes CMRR
+data from all of the major U.S. coal basins and an analysis of the data in relation to current applications.
+
+IGeologisl.
+2Mining engineer.
+Pillsburgh Research Center, U.S. Bureau of Mines, Pillsburgh. PA.
+
+2
+
+INTRODUCTION
+The U.S. Bureau of Mines (USBM), under its health
+and safety research program, has been actively studying
+coal measure roof strata for ground control. Much has
+been learned about the behavior of roof rock under many
+different mining conditions (4, 8, 11-12, 15-18, 20, 22-27,
+29, 34, 40).3 A significant portion of this research effort
+has been examining the effects of geology on mine roof
+stability, since coal mine operators often cite poor geology
+as their primary ground control problem. Numerous other
+factors, including roof span, artificial support, and in situ
+stresses, influence roof stability, but inherent structural
+competence of the rock mass is of primary importance.
+Currently, roof bolt selection and design revolve around a
+trial-and-error process, with mine operators reacting to
+adverse roof conditions by changing support type or
+increasing support density until stability is achieved.
+Improved roof bolt design methods will require an ability
+to quantify the inherent structural competence of the mine
+roof.
+The ability to quantify roof rock quality \\ill be helpful
+in many other facets of ground control design. Recent
+research has demonstrated that the selection of a stability
+factor for longwall coal pillars sbould be based on an
+evaluation of mine roof quality (24). Another example is
+the design of intersection spans, which is often based on
+equipment needs and transportation. The practice of
+sha\;ng the corners of the pillars (and thus widening the
+span) may have disastrous consequences for a less competent roof rock, but little effect where the roof is very
+competent.
+In the past, geotechnical evaluations of coal mine roof
+rock have been based largely on laboratory testing of
+rock properties, such as uniaxial compressive strength and
+direct shear. However, laboratory testing fails to consider
+the field-scale discontinuities, particularly bedding planes
+(28), that usually control the structural competence of
+the roof. For example, the uniaxial strength of a typical
+Pittsburgh coalbed stackrock is approximately 83 MPa
+(12,000 psi). Although strong uniaxially, the numerous
+mica-laden, carbonaceous bedding planes make the rock
+very weak and subject to delamination and shear. Control
+of this type of rock involves a full-column resin fIxture to
+prevent shear.
+Historically, accounts of mine roof geology have been
+highly descriptive and required interpretation for use in
+engineering design and support selection. The geologist at
+the mine typically describes the geologic conditions in the
+roof, then the engineer attempts to utilize those descriptions to design a roof support or reinforcement plan.
+31lalic numbers in parentheses refer 10 items in the lisl of references
+preceding the appendixes.
+
+What is required is a bridge between geologic description
+and quantitative engineering description. Mine engineers
+need a system to compare roof conditions with those of
+others in the fIeld and to compare the success of different
+roof support or pillar designs in conditions similar to those
+at their own mines.
+The geologic research of the USBM, although understood and acknowledged by mine operators, bas not been
+fully incorporated to date into day-to-day planning at
+many mines. Mine and support system design is still accomplished largely by trial and error. This bridge, however, has been crossed in other engineering disciplines. In
+civil engineering, rock mass classifIcation systems have
+emerged as powerful, practical methods for utilizing
+geologic data in the design of tunnels and other underground excavations. The most \\i.dely known systems, such
+as the Rock Quality Designation (RQD) (9), Rock Mass
+Rating (RMR) (3), Unified Rock Classification System
+(URCS) (42), tbe Q system (1), and others (10, 32) have
+been used extensively throughout the world. These methods have been successful because they• Improve the geologic site evaluation,
+• Provide a methodology to convert geologic data into
+engineering data, and
+• Enable better communication between geologists
+and engineers (2).
+Unfortunately, the ci...i1 engineering classifIcation systems are not readily adaptable to coal mining because they
+do not provide for the layered geology and geologic structures typical of coal mine roof. Additionally, the dimensions and stability requirements of tunnels are often very
+different from those of mines.
+Several attempts have been made to develop roof classifIcation systems specifIc to coal mining. Appendix A
+summarizes these classifications, with brief descriptions
+of the approach taken. These are diverse, but none have
+been entirely satisfactory. Some use only drill core information and exclude the many geologic features that might
+be observed underground. The end product is seldom
+quantitative and requires considerable judgment to arrive
+at specific conclusions. Most importantly, most of these
+classifIcations were developed v.ithin small geographic
+areas and are generally intended to apply to only a few
+local classes of mine roof.
+The USBM has developed the CMRR as a means to
+fulfIll these needs where pre\ious classification systems
+have been inadequate. It serves as a method for quantit)i.ng the structural competence of any coal mine roof
+sequence for ultimate use in roof support selection and
+coal pillar design (24, 30). The important roof parameters
+
+3
+
+have been identified, their influence on roof strength has
+been quantified, and a calculation has been devised to
+combine these parameters into a single, usable value.
+The principle of the CMRR is to evaluate the geotechnical, rather than the geologic, characteristics of the
+mine roof. Many times these two correspond, but the
+emphasis is on structurally weak or strong units instead
+of geologic divisions. This bridge between geology and
+engineering makes cumbersome lithologic description
+unnecessary, and emphasis is shifted to those things that
+weaken bedded coal measure rocks, such as bedding
+planes, slickensides, joints, laminations, etc. The CMRR
+evaluates the properties of roof discontinuities and how
+these properties combine to weaken the roof. As a result,
+
+the geologic origin of a discontinuity is less important than
+its engineering characteristics.
+The CMRR is intended to guide the evaluation of roof
+competence. It is impossible to consider all of the geologic associations that occur. Flexibility is encouraged in
+its application, and the workers' past experience in the
+roof sequence competence is important. For example, if
+a rock layer is known to be an important strong member
+of the roof, but is less than 15 em (6 in), it should be considered as a separate unit. The exception is based on the
+workers' experience. The CMRR provides procedures for
+(1) the complete collection of data relevant to roof competence and (2) evaluation of the rock mass properties
+that affect roof competence.
+
+COMPONENTS OF THE COAL MINE ROOF RATING (CMRR)
+The purpose of the CMRR is to identify the lithologic
+factors that influence the structural competence of mine
+roof and weigh them according to their relative im·
+portance. The sum of these individual factors should correctly account for the structural competence of the bolted
+interval of the roof sequence, all other mining influences
+being equal. Following is a summary of the CMRR, v"ith
+further details given in later sections of this report.
+The CMRR employs the familiar format of Bieniawski's
+RMR, summing various individual ratings to obtain a final
+CMRR on a 0-100 scale (3). The CMRR is also designed
+so that the CMRRjunsupported spanjstandup time relationship is roughly comparable to the relationship determined for the RMR. Certain other features have been
+adapted from classification systems proposed by Moebs
+and Stateham (28), Williamson (42), Barton (1), Kester
+
+and Chugh (21), Sickler (37), and the International Society
+for Rock Mechanics (5). Much of the field data used in
+the development of the CMRR were obtained during a
+nationwide study of ground control in longwall mines (24).
+Figure 1 shows the parameters composing the CMRR.
+In developing the CMRR, several factors were considered. First, the collection of geotechnical data must be
+relatively simple and inexpensive. This would exclude
+time-consuming, expensive laboratory analysis, such as
+rock testing and petrography. However, if laboratory
+strength data are available, they may still be used to generate the roof rating. Second, the CMRR must be a universal system, i.e., applicable to all coal measure rocks,
+regardless of depositional environment, age, rank, or geographic location.
+
+Groundwater
+adjuatment
+
+6
+
+'·S
+
+4
+
+'.2
+
+I
+
+Scale. 3
+It
+
+o
+
+0 9 Scale,
+.
+m
+
+0
+
+DISCONTINUITIES
+
+1.---.-:.------7-(
+
+Spacing
+Cohesion
+Roughness
+Persistence
+Bedding con18ct
+adjustment
+
+R C
+0 K
+STRENGTH
+Strong bed
+adjustment
+
+k------_-.J
+
+'l:=======:::l
+1--------1
+
+MOISTURE
+SENSITIVITY
+
+FIgure 1.-Componenta of the USBM Coal Mine Roor Rating (CMRR).
+
+U~itJ
+
+anTt
+2
+
+Unit
+1
+
+Bolted
+Interval
+
+4
+
+its most competent memb-:r. All of these parameters
+combined form the final CMRR. A step-by-step process
+for field data collection and CMRR calculation is presented in appendix B.
+
+Data gathering for the CMRR relies on observation and
+simple contact tests using a ball peen hammer, a 9-cm
+(3.5-in) mason chise~ a tape measure, and sample bags.
+All data can be recorded on a single data sheet. Of
+course, roof rocks must be exposed for the CMRR, and
+data sources include falls, overcasts, core, and highwalls.
+Calculation of the CMRR is illustrated in figure 2. In
+the roof exposure to be rated, all of the visible rock is
+included in the data collection. The mine roof is fust
+divided into structural units. A rating is then determined
+for each unit based primarily on an evaluation of the discontinuities and their characteristics. The compressive
+strength of the rock and its moisture sensitivity also figure
+into the unit ratings. Next, the CMRR is determined for
+the mine roof as a whole. The ratings of the units within
+the bolted interval are rust combined into a thicknessweighted average. Then a series of roof adjustment factors is applied. The most important adjustment is the one
+for a strong bed, for it has been found that the structural
+competence of a bolted mine roof is largely determined by
+!conilion I
++
+
+IRoug hnlul
+
+I
+
++
+
+Unit ratings are the building blocks of the CMRR.
+Units are defmed as rock intervals with distinct structural
+characteristics. CMRR units are usually distinct lithologic
+types, but they are distinguished by geotechnical, not geological, characteristics. For example, interbedded coals
+and shales might be treated a single unit if they have similar geotechnical properties. Units must also be at least
+15 cm (6 in) thick, because it is assumed that thinner units
+are unlikely to significantly affect the overall structural
+competence of the bolted roof. Factors entering into the
+determination of the unit rating are discussed in the
+following sections.
+
+CJ
+CJ
++
+
++
+
+Spiel";
++
+
+UNIT RATINGS
+
+I c=J
+CJ
++
+
+Multiple
+disco.
+adj.
+(·2 to ·5)
+
+Unit
+disco.
+rating
+(191070)
+
+Compressive
+Moisture
+strength
+• sensitivity
+(5 to 30)
+
+(·25 to 0)
+
+_1URl
+-~
+
++
+
+[5]
+[3]
++
+
+-
+
+GJJ·
+
+Strong
+bed
+
+adj.
+(0 to 40)
+
++
+
+Unit
+contact
+
+adj.
+(0 to ·5)
+
+Figure 2.--eMRR calculation.
+
++
+
+Groundwater
+
+adj.
+(·10 to 0)
+
+Surcharge
+
++
+
+adj.
+(·5 to 0)
+
+5
+
+Shear Strength of Discontinuities
+The ability of a discontinuity to delaminate or shear is
+a function of the cohesion and roughness of the discontinuity surfaces. Smooth, low-cohesion surfaces fail easily,
+whereas rough, high-cohesion surfaces resist shear. Shear
+strength of discontinuities accounts for as much as 35% of
+the fInal CMRR.
+
+Cohesion
+Cohesion is defmed as the maximum strength that acts
+to resist sliding along a discontinuity surface when there is
+no normal stress. For smooth (or nearly smooth) discontinuities, it is determined largely by the strength of the
+bond between the two discontinuity surfaces. The cohesion of discontinuities in coal measure rocks ranges from
+nearly zero for slickensided surfaces to as strong as or
+stronger than intact rock for well-cemented surfaces.
+Rocks that are fmely laminated and high in clay content
+are particularly susceptible to delamination and slickensides. Since clay minerals are platy and deposited in quiet
+waters, they align parallel to form bedding in shales, resulting in very low-cohesion bedding surfaces. Often, laminations can be separated by hand in core specimens. The
+
+.i
+
+_
+.
+
+.....
+
+laminations may not be visible to the naked eye, so for all
+shale or mudstones the intact rock material should be
+tested in addition to obvious bedding planes. Cohesion
+tests, therefore, are applied to both intact rock in a unit
+without discontinuities, as well as to discontinuities within
+a unit.
+With the addition of silt and sand from a higher energy
+environment, bed cohesion usually increases. Larger, less
+platy grains form an interlocking structure, which, along
+with cementation, helps to resist delamination and shear·
+ing. Some features, such as fossils or mica, can reduce the
+cohesion of bedding plane surfaces.
+Often, the cohesion of bedding surfaces can be esti·
+mated by the nature of the fractured wall of a roof fall. If
+·stairstepping" is observed, with most of the roof failure
+occurring along bedding, the cohesion is probably low. At
+the other extreme, if roof failure is observed entirely
+without regard for bedding, the strength of the bedding is
+most likely equal to or greater than that of the intact rock.
+In some instances, bedding may be only a color change
+and may not weaken the rock fabric. A rock may also
+have minor bedding that is strongly cemented and major
+bedding that is weakly cohesive (fIgure 3).
+Other discontinuities also have cohesion properties
+that must be evaluated. Shears and slickensides, whether
+
+---..;,.'.
+. .....
+'\ <'v:".",
+
+......
+
+~,:_,
+
+FIgure 3.-Weak beddIng In a lamInated lhale.
+
+6
+
+parallel to or across bedding, are already planes of failure
+and therefore have little or no cohesion (figure 4). Slickensided surfaces receive the minimum rating. Joints are
+discontinuities that are also subject to evaluation for
+cohesion. Some joints have healed surfaces of carbonate
+deposition and have strong cohesion, whereas others are
+simple tension breaks with no cohesion.
+In the CMRR, cohesion along bedding is evaluated by
+a splitting test with a 9-cm (3.5-in) mason chisel (figure 5).
+Weaker, less cohesive surfaces require fewer chisel blows
+to split.
+
+Roughness
+The roughness along a discontinuity surface constitutes
+the other component of the surface's shear strength. In
+the Cf\.IRR, roughness of a surface is estimated visually
+and classified as jagged, wary, or planar (5) (figure 6).
+This measure is to be applied on a scale ranging from
+hand-sample size to several meters across a fall exposure.
+The CMRR assumes that roughness significantly affects
+shear strength only when cohesion is in the middle range.
+When cohesion is high, the shear strength of the discontinuity is great regardless of its roughness. At the opposite
+
+extreme, a slickensided surface is always weak. When the
+cohesion is low to moderate, however, the shear strength
+of a planar discontinuity is significantly less than that of a
+rough one.
+
+Intensity of Discontinuities
+Intensity is the other factor that determines the effect
+of an individual discontinuity set on overall structural
+competence. Intensity is determined by the spacing between discontinuities and the persistence, or extent, of
+each individual discontinuity_ The more closely spaced
+and persistent a set of discontinuities, the greater the
+weakening effect on the rock mass. Like shear strength,
+intensity accounts for as much as 35% of the final CMRR.
+
+Spacing
+Spacing is the average distance between discontinuities
+v,ithin a unit (5). It is normally determined by counting
+the number of discontinuities observed along a measured
+length of exposed mine roof. Spacing is grouped into five
+classes, from very close «6 cm «2.5 in» to very wide
+(> 1.8 m (>6 ft» (5).
+
+FIgure 4.-Sllckenslded surfaces In shale are extremely weak discontinuities In mine roof. (photo: Davk1 K. Ingram, Pittsburgh ~
+search Center, U.S. But8BJl of Mines)
+
+7
+
+Persistence
+Persistence is the areal extent or size of a discontinuity
+plane. If a feature Goint, shear, etc.) is very persistent, its
+ability to weaken the mine roof is greater, which is
+reflected as a deduction in the rating. Both vertical and
+horizontal persistence are recorded. For example, a joint
+may terminate vertically after only a few centimeters.
+Such a feature weakens the roof sequence much less than
+a major joint extending several meters upward. Similarly,
+broad sloping shears may cut across roof strata along the
+boundaries of paleochannels with much greater effect than
+the short, randomly oriented slickensides that are common
+
+in drawrock. A very persistent shear, i.e., one that extends
+more than 3 m (10 ft) laterally and vertically, can form the
+boundary of a mine roof fall.
+Number of Discontinuity Sets
+Many coal measure roof rock types contain more than
+one discontinuity set. Some form of internal bedding is
+usually present, and there are _often slickensides, small
+joints or fractures, coal spars, or other discontinuities as
+well. While the most significant discontinuity set is the
+one that most weakens the integrity of the rock, the others
+may have some additional effect. In these instances, the
+CMRR employs a multiple discontinuity adjustment that
+reduces the unit rating by as much as 5 points.
+Compressive Strength
+
+Figure 5.-Spllttlng test with a 9-cm (3.5-ln) mason chisel tor
+evaluating cohesion along bedding.
+
+The uniaxial compressive strength of the rock material
+affects mine roof strength in several ways. First, it determines the ease with which new fracturing (as opposed
+to movement along preexisting discontinuities) will occur.
+Second, the compressive strength of the rock is a factor in
+the shear strength of discontinuities (5). The value of a
+rock as a strong roof bolt anchorage also depends in part
+on its compressive strength. A possible 30 points of the
+CMRR are attached to compressive strength rating.
+Several index tests have been proposed to estimate
+compressive strength. The CMRR employs an indentation
+test proposed by Williamson (42). The exposed rock face
+is struck with the round end of a ball peen hammer, and
+the resulting characteristic impact reaction is compared to
+the chart shown in figure 7 (this chart is also reproduced
+on the CMRR field data sheet, explained later). It is the
+nature of the indentation, not its magnitude, that is
+important.
+
+•
+
+Ltd!
+
+o
+
+1
+
+Rebounds
+
+I
+
+o
+
+1
+
+2
+
+I
+
+I
+
+Scale, in
+
+I
+1
+
+I
+
+Figure 6.-Gulde tor visually classifying the roughness of dis·
+continuity surfaces.
+
+/0
+
+I
+
+3
+
+1///
+
+~
+. . . . ..
+..
+
+Pits
+
+Dents
+
+103-55 MPa
+(15,000 • 8,000 psi)
+
+55·21 MPa
+(8,000 • 3,000 psi)
+
+5
+
+4
+
+3
+
+0
+
+://0
+
+" ,":, \\,' 1/i /'/',/ ...............
+/ ••
+~
+
+> 103 MPa
+(> 15,000 psi)
+
+o
+
+0
+
+a\. ... ~ \
+
+""'-
+
+Scale, em
+
+0
+
+\',///
+
+. 2 O\i l
+
+:::~~'.':'::
+
+~·:#b~.···~:~··~~g·:i;,d
+
+Craters
+
+Molds
+
+21·7 MPa
+(3,000 • 1,000 psi)
+
+<7 MPa
+(< 1,000 psi)
+
+Figure 7.-8a1l peen hammer Impact test Indicates compressive strength.
+
+8
+
+Moisture Sensitivity
+Moisture sensitivity affects a rock in two ways. First, a
+moisture reactive rock exposed to mine air humidity can
+slake and slough. Second, weathering of confined rock
+faces, as in joint face weathering, can lead to clay expansion and hydraulic fracturing or weakening of the
+sequence. When sag occurs in a mine roof, delamination
+of the shales can open up much more surface area for
+water seepage, which accelerates the disintegration of
+moisture sensitive rocks that would otherwise have been
+confined.
+Some mudrocks are so reactive to moisture that they
+disintegrate shortly after exposure to mine air. Decomposition can range from slight staining to full secondary
+mineralization and disintegration. Staining is often an iron
+rust stain due to oxidation of iron in clay minerals. This
+parameter is estimated visually in the field. A dripping or
+flow of groundwater along bedding planes or roof fractures
+can often cause weathering of mudrocks or shale streaks
+within sandstone units. Care must be taken not to mistake
+iron staining from the water itself for actual weathering
+of clay minerals (figure 8). The CMRR uses an immersion test as well as a visual estimation of moisture sensitivity (37). The degree to which a sample degrades in 24 h
+when immersed in water is a measure of its moisture
+sensitivity. Figure 9 shows the data sheet used for the
+immersion test.
+
+. Figure 8.-1ron-stalned water leaking from mine roof.
+
+The practice of leaving coal or rock below a reactive
+layer is a common and effective way to prevent exposure.
+In calculating the CMRR, a moisture sensitivity deduction
+is included only if•
+•
+
+The reactive unit is exposed to humid mine air. or
+Significant inflows of groundwater are present.
+
+The deduction can be as high as 25 points for rocks that
+rapidly disintegrate in contact with water.
+
+ROOF RATINGS
+After the individual unit ratings have been determined,
+they are combined into a single rating for the entire mine
+roof. Several factors are considered.
+
+Strong Bed in the Bolted Interval
+One of the most important concepts incorporated into
+the OvlRR is that of the strong bed. l..,lany years of
+experience with roof bolting throughout U.S. coalfields
+have found that the overall structural competence of
+bolted roof is very often determined by the quality of the
+most competent bed 'Within the bolted interval. This fact
+was early recognized with mechanical bolts. Regulations
+of the U.S. Mine Safety and Health Administration at
+30 CFR 75.204(f)(1) require that "roof bolts that provide
+support by suspending the roof from overlying stronger
+strata shall be long enough to anchor at least 12 inches
+into the stronger strata." Falls also occur when fully
+grouted resin bolts miss their anchorage in stronger strata.
+Many rules of thumb have been developed locally that
+reflect this knowledge. For example, in the Herrin (No.6)
+Coal Seam in Illinois, mine roof falls are extremely rare
+when the Brereton limestone is at least 0.6 m (2 ft) thick
+in the bolted interval (8, 21).
+The strong bed adjustment in the CMRR depends on
+several factors. The first is the contrast between the
+competence of the strong bed and the other roof units
+(figure 10). The contribution of the strong bed is most
+marked when it is significantly more competent then the
+other roof members. The second factor is the thickness
+of the wong bed. To be able to provide any additional
+support, the bed must be 30 cm (1 ft) thick, and the
+amount of the adjustment is maximum when the bed is at
+least 1.2 m (4 ft) thick. The roof bolts must also obtain at
+least 30 cm (1 ft) of anchorage for the adjustment to be
+considered. Finally, the adjustment is reduced for the
+thickness of the weak units that are suspended.
+
+9
+
+IMMERSION TEST
+Mine
+
+_
+
+Unit No.
+
+Date
+_
+
+_
+
+Tester
+
+_
+
+Sample Description (lithology, bedding, etc.)
+
+Immersion
+
+Breakabiliry
+
+Obsen.'ation
+
+Observation
+
+Appearance of Water
+Clear = 0
+Misty = -2
+Cloudy = -5
+
+No Change = 0
+Small Change =-3
+Large Change = -10
+Toral
+
+Talus Fomuuion
+None = 0
+Minor = -2
+Major = -5
+Cracking of Sample
+None = 0
+Minor-Random = -2
+Major-Preferred Orientation = -5
+Specimen Breakdown = -15
+Total
+IMMER
+Procedure for Immersion Test
+1.
+
+Seleer samplers) == hand-sized.
+
+2.
+
+Test for hand breakabiliry.
+
+3.
+
+Rinse specimen (to remove surface din, dust, etc.).
+
+4.
+
+Immerse in water for 24 h.
+
+5.
+
+Observe and rate water appearance, ralus formation, and cracking of sample.
+Sum Rating for Immersion Test Index.
+
+6.
+
+Retest for hand breakabiliry.
+Determine Breakabiliry Index.
+
+7.
+
+Use the larger negative value of the Immersion Test Index or the Breakabiliry Index as the Weatherabiliry
+Raring.
+Figure 9.~mmeralon teat data aheet.
+
+10
+
+surface (cohesion and roughness) should be noted, and
+only the weak contacts are considered in determining the
+deduction. The maximum deduction from the CMRR is
+5 points when more than four weak contacts are present.
+Groundwater
+
+Groundwater leakage is most prevalent in shallow
+mines, particularly beneath stream valleys. Groundwater
+can be introduced in several other ways, including leakage
+from pooled water in abandoned mines and fracturing of
+overlying aquifers from high-extraction mining. Groundwater can activate water-sensitive rocks or hydraulically
+wedge already fractured rocks. A deduction from the
+CMRR is made for excessive groundwater inflow leaking
+into the roof sequence at any point, not at each unit. The
+maximum deduction for flo\\ing groundwater is 10 points.
+Figure 10.-Structural unit that quallnes as a strong bed.
+
+Overlying Beds
+Number of Units
+
+Many workers have indicated that mine roof containing
+numerous lithologic contacts is less competent than roof
+consisting of a single rock type (28). When depositional
+processes change and deposit distinctly different material,
+there is generally (but not always) a sharp contact between
+units. Usually this means a relatively weak contact, as
+indicated by the fact that bed contacts are often not preserved intact in core or fallen roof rock. In other instances, the contact may be gradational and may not represent a weak plane. The characteristics of a contact
+
+The strength of rocks overlying the bolted interval \!till
+affect the stability of the bolted interval. If the rocks
+above the bolted interval are significantly weaker, they may
+apply an additional load to the roof bearn. This was
+exemplified in a western U.S. mine where 1.2 m (4 ft) of
+relatively strong top coal was overlain by 6 m (20 ft) of
+weak, rooted claystone. Because the coal needed to carry
+some of the extra weight of the incompetent claystone,
+stability was reduced. The CMRR accounts for the surcharge \\ith up to a 5-point deduction.
+
+THE CMRR PROCEDURE
+The following discussion outlines how the CMRR
+system is used and the general procedures to follow to
+compute the CMRR. Step-by-step procedures for the
+calculation are presented in appendix B.
+DATA COLLECTION
+
+Data from any and all available mine roof exposures
+should be collected for C~1RR evaluation. Underground
+exposures are primarily roof falls and overcasts. Core logs
+and borescope test holes may also be used. Procedures
+for determining the CMRR using only drill core are
+currently being developed by USBM ground control
+researchers.
+All of the data from beds exposed in any roof fall or
+other exposure are gathered and tabulated on the CMRR
+field data sheet (figure 11). While it is sound geotechnical
+. practice to document the entire exposure, normally only
+
+the rocks \\ithin and just above the bolted interval are
+included in the CMRR calculation.
+Several local geologic structures, such as paleochannel
+margins, clay veins, and faults, may cause mine roof to fail.
+Although these features may have an important effect
+on roof control, they are, on the whole, localized in occurrence. The CMRR does not attempt to average in the
+effects of these local structures. Rather, they should
+be treated as anomalies, partitioned off and evaluated
+separately.
+The fust step in calculating the CMRR is to .isually
+break the strata into individual units. Units are defIDed
+as rock intervals \\ith distinct, structural characteristics
+(figure 12). Units must also be at least 15 ern (6 in) thick.
+A coal measure roof sequence often contains numerous
+lithologic changes, but in many instances it is unnecessary
+to describe and evaluate each thin, individual rock layer.
+One example would be a sequence of "stackrock," a thinly
+
+MINE
+
+Un'1
+
+Donia
+
+11.000 poQ
+
+(S,OOO - 1.000 poll
+
+1
+
+5
+
+Heavy Drip 10-50 (2.7-12,21 4
+
+l/min (gal/min)
+
+~amp 0-5 (D-1.3}
+2 Aowlng >50 113.2}
+~9ht Drip 5-10 (1.3-2.7) 3
+
+'Dry_O
+
+4
+
+Molaiure
+S"nailivlly
+
+C.
+
+B.
+
+A.
+
+I.D.
+
+o•• co.
+
+Pits
+
+Rebounds
+
+H'/);'
+
+Severely
+SensitIve
+
+Moderately
+Sensitive
+
+2. Scaly
+
+I. Good
+
+II
+
+COMMENTS:
+
+Moderate
+(4-7)
+
+(~7)'
+
+Slronq
+
+Coheelon
+
+5
+
+4
+
+Slickensided (0)
+
+31 Weak
+(1-3)
+
+2
+
+I
+
+OF
+
+I
+
+Sp"dng
+
+Planar
+
+I
+
+I
+I
+
+6-20cm
+(2,5-8 in)
+
+<6cm
+(2.5 in)
+
+>9m
+(30 tI)
+
+3-9 m
+
+0.9-3 m
+
+0-0.9 m
+(0-3 tI)
+
+f.:) I (10-30 It)
+
+=
+
+I
+
+'.r....ence
+LalaralNert
+
+m I
+Wavy 10 .6-1.8
+(3-10 til
+(2-6 til
+
+>1.8m
+(6 til
+
+ft;l\}J~
+
+-- I
+Ja9ged
+
+Roughne..
+
+Orlenl"don
+61rik"
+Dip
+
+CMRR
+_
+
+_
+
+I
+
+I
+
+I
+
+I
+
+s.
+
+SE.
+
+E.
+
+NE.
+
+N.
+
+I
+
+I
+
+I
+
+I
+
+I
+
+Vert.
+
+Subvert.
+
+45"
+
+Subhorlz.
+
+Hariz.
+
+',:~l~;:~~~;1t:~iw~n;J:~.;i.
+
+m~
+1~~f*KftG-
+
+I
+
+UNIT DISCONTINUITIES
+
+PAGE
+
+•• Hammer blows necessary to split bedding wilh !k:m (3.5-in) chisel.
+fRool Support. etc.)
+
+D""cripdon
+
+_
+
+NAME,
+
+Figure 11.-CMRR fteld data sheet.
+
+4, Failed
+
+3. Heavy
+
+Describe condition in
+vicinity 01 'all (circle one)
+
+Molds
+
+Craters
+
+I
+
+Slightly Sensitive
+
+Not Sensitive
+
+C.
+
+B,
+
+A.
+
+... :'.:.'
+
+) ',>:',';·'Af.;
+-.'.-.;-.-:
+
+C.
+
+B,
+
+A.
+
+7f1:~~~iX~J~~:-~!;1~~;Zf?{~l~~~j:~~};c;~tal~:·~
+
+6u"nll1h
+
+LOCAnON
+
+3/ DenIs
+
+2
+
+1
+
+5
+
+Groundwater (lnllow/tO m (33 II) 01 entry length' (Circle,
+
+21·7.P.
+
+1I0ia
+<'liP.
+
+:.'?:~':t-r.::"iC
+
+~,
+
+er,'er.
+
+S
+
+4
+
+~
+S5-21 liP.
+1'.000 • S,OOO poq
+
+....
+
+PIt.
+
+> 103 liP.
+
+.. ,
+
+103-55 UP.
+(IS.OOO - ..000 poq
+
+,
+
+DHcrlpdon
+
+Rebound.
+
+r"':' '-·:':< : "',:.:;,;
+
+I!J':tfJI
+
+Sirip
+L"9
+
+('5,000 po"
+
+ONTACT
+
+ONTACT
+
+Thick""""
+
+UNIT
+
+~
+
+2
+
+3
+
+Unl1
+No.
+
+TYPE OF EXPOSURE
+
+DATE
+
+......
+
+Use criteria below e(J(;h category to classifY that
+category.
+
+Begin with a description of each unit ami use
+"strength, " "moisture sensitivity. nand "persistence"
+10 describe each bed.
+
+Next, describe each discontinuity (bedding plane,
+slickenside, inclusion, crossbed, etc.) within the bed by
+the criteria provided below e(J(:h column.
+
+Three rows are provided jar !J./l /() three discontinuities.
+
+2.
+
+3.
+
+4.
+
+5.
+
+Orientation - £stimaw the orientation l?f thl~
+discontinuity relative /() lhe Ju'ading oriefllation
+(qual/rams). Ewimale thl' dip on the discofllinuity.
+
+Roughness - Describe lhe shape 4 the discontinuity
+swface as ja~~ed, wavy, or plal/ar.
+
+Cohesion - AI/ estimation 4the abilily of a surface
+(beddin~ pIal/e. disc01uinuity) to rl~sis[ separation or
+shear l'.wim(J/ed by the number of blows fIl'ce.uary
+to !lplil the discofllinuity Wilh a 9-cm (3.5-in) chisel.
+
+Spacing - Indicate how closely spaced the discontinuities
+are.
+
+Mobiture sensitivity - Immerse sampll~ in waler for 24 h
+to delennine ilS degrel' of disintegration.
+
+Strength - nIl' compressive .wren~th of the intact rock
+within a hand sample as indicated by a hammer impact
+test.
+
+Contact - The interface between roof strata, which may
+be described as sharp or gradational.
+
+Discontinuitv - Any surface that interrupts the lateral or
+vertical continuity of a unit or sequence of units
+(bedding planes, slickensides, shears, joints).
+
+Figure 11.-<:MRR field data sheet-<:ontlnued.
+
+Apply classification to entire roof exposure (use several
+sheel!J" if necessary).
+
+J.
+
+Unit - Any distinct r()(:k bed > /5 em (> 6 in) thick that
+fonns a structural member in the roof
+
+COAL MINE ROOF RATING (CMRR) FIELD DATA SHEET
+DIRECTIONS
+tv
+
+.....
+
+13
+
+Figure 12.-eMRR units are defined In the bolted Interval. UR • unit rating.
+
+14
+
+bedded sequence of micaceous sandstone and shale that
+resembles the side view of a thick shopping catalog (hence
+the expression "catalog rock"). The correct way to apply
+the G.,lRR is to group this rock into a single structural
+unit and avoid splitting it into numerous beds.
+Data collection begins with the unit forming the immediate mine roof and works upward through the exposure. It includes visual observations, measurements,
+chisel tests, and hammer indentation tests. The CMRR
+field data sheet guides the data collection process.
+
+Table 3.-Multlple discontinuity
+set adjustment
+Two lowest individual
+discontinuity ratings
+both lower than-
+
+Adjustment
+
+·5
+
+30
+40
+50
+
+-4
+
+·2
+
+Table 4.-Strength rating
+
+CMRR CALCULATION AND OUTPUT
+
+Rating
+
+Strength, MPa (psi)
+
+After all of the data have been gathered, the C.\IRR
+can be calculated. First, unit ratings are determined for
+eaeh unit. The procedure is guided by the unit rating
+calculation sheet (figure 13). It begins by determining
+ratings for each discontinuity set within th.: unit. Ratings
+for shear strength (cohesion and roughness) and intensity
+(spacing and persistence) arc obtained from tables 1 and
+2, respectively. These ratings arc summed to obtain individual discontinuity ratings. The most significant discontinuity is the one \vith the lowest individual discontinuity rating. If more than one discontinuity set is present, a
+multiple discontinuity adjustment may be applied using
+table 3. The remaining two unit parameters, strength and
+moisture sensitivity, arc obtained from tables 4 and 5,
+respectively. All of the individual ratings arc then summed
+to obtain the unit rating. The process is repeated for each
+of the units in the sequence.
+
+(1)
+(2)
+(3)
+(4)
+(51
+
+>103 (>15,000) " " ' "
+55:0 : 03 (8,000 to 15.000)
+21 to 55 (3,000 to 8.000) .,
+7 to 2; :1 000 to 3.COO)
+< 7 « 1,OOCI .,
+
+30
+
+22
+15
+10
+
+5
+
+Table 5.-Moisture sensitivity rating
+Rating
+
+t,,1oisture sensitiviry
+
+(1)
+(2)
+(3)
+(4)
+
+Not sensitive
+Slightly sensitive
+Moderately sensitive
+Severely sensitive
+
+.
+.
+.
+.
+
+o
+·3
+-10
+·25
+
+NOTE.-Use immersion test for be:ter ac·
+curacy. Apply adjustment only if the unit is ex·
+posed as the immediate roof or flowing ground·
+water is present and if the anticipated service life
+of entry is long enough to al:ow deccmposition
+to occur.
+
+Table 1.-Cohesion·roughness rating
+
+Roughness
+
+(1)
+Strong
+cohesion
+
+(2)
+Moderate
+cohesion
+
+(3)
+Weak
+cohesion
+
+(1) Jagged. .
+(2) Wavy ...
+(3) P:anar . . .
+
+35
+35
+35
+
+29
+27
+25
+
+20
+16
+
+(~)
+
+S~ickensided
+
+2~
+
+10
+10
+10
+
+,\;CTE.-If :.mit has no bedding or discontinuities, then apply
+:est to tre intact rock. Strong cohesion :mplies that the discon·
+:,nu ties have no weakening effect on the rock,
+Table 2.-Spacing-persislence rating
+
+FIELD EXAMPLE USING THE CMRR
+
+Persistence,
+m (ttl
+
+(1)
+>1,8 m
+(>6 ttl
+
+(2)
+0,6 to
+1.8 m
+(210
+6 ttl
+
+(3)
+20 to
+61 cm
+(8 to
+24 in)
+
+(4)
+6 to
+20 cm
+(2.5 to
+8 in)
+
+(5)
+<6cm
+«2.5 in)
+
+(1) 0 to 0,9 (0 to 3)
+(2) 0.9 to 3 (3 to 10)
+(3) 3 to 9 (10 to 30)
+(4) >9 (>30) ....
+
+35
+32
+30
+30
+
+30
+27
+25
+25
+
+24
+21
+20
+20
+
+17
+15
+13
+13
+
+9
+9
+9
+9
+
+NOTE.-If unit has no bedding or discontinuities, then enter 35,
+• It coheSion is strong, then enter 35.
+
+Next, the unit ratings arc combined to obtain the
+CMRR using the roof rating calculation sheet (figure 14).
+The thickness-weighted average (RR..) of the unit ratings
+within Ihe bolted interval is determined first. Adjustments
+for the strong bed, unit contacts, groundwater, and surcharge arc then made using tables 6·9, respectively. The
+final result is the crvlRR. scaled from 0 to 100, which
+represents the structural competence of the bolted interval
+(figure 15).
+
+The follmving example, taken from a mine working the
+Clarion No.4 Seam in southeastern Ohio, illustrates the
+CMRR data collection and calculation procedures. The
+immediate mine roof in this exposure consisted of 91 em
+(36 in) of highly laminated black shale, \vith coal streaks
+and high-angle slips. The shale was overlain by 91 em
+(36 in) of massive limestone, unbedded, v.~th rare brown
+nodules. Fully grouted bolts, 1.2 m (4 ft) long, arc used
+for primary roof support.
+
+15
+
+UNIT RATING (UR)
+CALCULATION SHEET
+Mine Name
+
+_
+
+Date
+
+Location
+
+_
+
+Data Collected by
+
+1)
+
+_
+
+Unit No.
+
+Calculate the Individual Discontinuity Rating
+
+_
+
+_
+
+Disconrinuity
+Set 1
+
+Cohesion-Roughness (table 1)
+
+o
++
+
+Spacing-Persistence (table 2)
+
+Individual Discontinuity Ratings
+
+2)
+3)
+
+o
+o
+
+Enter the lowest of the Individual
+Discontinuity Ratings
+
+If there is more than one Discontinuity
+set, enter the Multiple Disconrinuity
+Adjustment from table 3. Otherwise. enrer O.
+
+4)
+
+Set 2
+
+o
+o
+o
++
+
+Set 3
+
+o
+o
+o
++
+
+D
+D
++
+
++
+
+Calculate the Unit Strength (table 4)
+
++
+5)
+
+Calculate the Unit Moisture Sensitivity (table 5)
+(this applies only to Unit 1, or if upper
+Unit is exposed to water)
+
+= Unit Rating (UR)
+Figure 13.-4Jnlt rating calculation .heel.
+
+16
+
+ROOF RATI1VG (CMRR)
+CALCULATION SHEET
+Mine Name
+
+Date
+
+_
+
+Location
+
+Data Collected by
+
+_
+
+1) Calculate the weighted
+average 1.Ahe Unit
+Ratings ( J
+
+Unit Thickness
+(m (in))
+
+UR
+
+1.
+
+2.
+3.
+4.
+
+D
+D
+D
+D
+
+Q
+
+x
+x
+
+D
+...
+
+x
+
+Bolted Interval (BI)
+
+.,.
+
+=
+
+Q
+
+x
+
+D
+D
+
+(m (in))
+
+D(RRJ
+D
+D
+
+2) Calculate Strong Bed Difference (SBD)
+Largest (UR) =
+
+D
+
+(SB) -
+
+Strong Bed (SB)
+
+RR", =
+
+D
+
+(SBD)
+
+o
+
+3) Calculate the Strong Bed Adjustment
+(table 6)
+4) Calculate the Unit Contact Adjustment
+(table 7)
+5) Calculate the Groundwater Adjusrment
+(table 8)
+6) Calculate the Surcharge Adjustment
+(table 9)
+
++
+
+CJ
+CJ
+I I
+I I
+CJ
+CJ~CJIRR~
+
+o
+D
+
+o
+= CMRR
+
+Figure 14.~ool rating calculation sheet.
+
+(81)
+
+17
+
+Figure 15.-CMRR calculated for a roof sequence with a l.8-m (72-ln) bolt. UR a unit rating.
+
+18
+
+Table 6.-5trong bed adjustment
+Thickness of strong bed,
+
+Strong bed difference
+
+m (tt)
+
+5-9
+
+10-14
+
+15·19
+
+20-24
+
+25-29
+
+30-34
+
+35-40
+
+> 40
+
+0.3 to 0.6 (1 to 2) . . . . . . . . . . . . . . . . . . . .
+0.6 to 0.9 (2 to 3)
+...........
+0.9 to 1.2 (3 to 4)
+>1.2 (>4)
+
+0
+2
+3
+4
+
+2
+4
+5
+8
+
+4
+7
+10
+13
+
+5
+9
+14
+18
+
+7
+12
+18
+23
+
+8
+14
+21
+28
+
+9
+17
+25
+
+10
+20
+30
+40
+
+34
+
+NOTE.-The strong bed adjustments should be reduced to account for the weight of the weaker rock
+suspended from it as follows:
+Thickness of weaker
+rock, m (ft)
+
+0-0.9 (0-3)
+0.9·1.8 (3-6)
+>1.8 (>6)
+
+.
+.
+
+Table 7.-Unit contacts adjustment
+Number of major
+contacts
+
+Adjustment
+
+o
+
+..
+
+o
+
+1 t02
+
+..
+
+·2
+
+3to 4
+>4
+
+.
+.
+
+-4
+
+-5
+
+NOTE.-Apply only if unit contacts are
+significant planes of weakness (persistent,
+low cohesion).
+Table 8.~roundwater adJustment
+Condition
+
+Dry
+Damp
+Ught drip
+Heavy drip
+Flowing
+
+Adjustment
+
+.
+.
+.
+.
+.
+
+o
+-2
+-4
+-7
+
+-10
+
+NOTE.-Applies only to groundwater
+present in roof (not floor or ribs).
+Table 9.-5urcharge adjustment
+Condition
+
+Upper units approximately equal in strength
+to bolted interval
+.
+Upper units significantly weaker than bolted
+interval
+.
+
+Adjustment
+
+o
+-2 to -5
+
+Figure 16 shows the completed CMRR field data sheet.
+The evaluation begins with the shale (unit I), which forms
+the immediate roof. Using the ball peen hammer impact
+test, the strength of the shale is determined to be in the
+7-21 MPa (1,000-3,000 psi) range. The shale also occa·
+sionally slakes when exposed to moisture and is rated
+moderately sensitive. Two sets of discontinuities that
+
+Multiply strong bed
+adjustment by-
+
+1.0
+0.7
+0.3
+
+weaken the rock are identified in the shale. In the first
+discontinuity, bedding has weak cohesion (as determined
+by one to three blows with the mason chisel). The bedding surface is planar. The laminated bedding is closely
+spaced «6 em «2.5 in)), flat, and persistent from
+0.9-3 m (3-10 ft). The slips, which are the second discontinuity, are moderately spaced (0.6-1.8 m (2-6 ft))
+apart, persistent (3-9 m (10-30 ft)), and are wavy and
+slickensided.
+The limestone above (unit 2) is extremely strong (compressive strength > 103 MPa (> 15,000 psi) and does not
+react to moisture. The nodules, the only discontinuity, are
+cohesive with the limestone and moderately spaced. They
+are interlocked in the bedding Gagged roughness) and
+persistent from 3-9 m (10-30 ft).
+Next, the unit rating for each unit is calculated (see
+completed unit rating calculation sheets at figures 17-18).
+The conversion tables (tables 1-5) are used to convert the
+raw data for the unit rating calculation sheet. To calculate
+the individual discontinuity rating for the bedding (set 1)
+of unit 1, refer to table 1 for cohesion-roughness. The
+corresponding value is 16. Repeat the procedure for the
+conversion of the spacing-persistence of the bedding.
+The bedding is the weakest discontinuity in the shale.
+with a rating of 25. The slip planes have an individual discontinuity rating of 35. A multiple discontinuity adjustment of -4 results from the slips. The unit rating of the
+shale is 31 without considering the effects of water on the
+shale, and 21 when the moisture sensitivity adjustment is
+included (figure 17). In this case, since the exposure is
+damp, 10 points are deducted for moisture sensitivity. The
+unit rating of the limestone (unit 2) is 83 (figure 18).
+The roof rating calculation sheet (figure 19) is used to
+determine the final CMRR. Because the roof bolts are
+1.2 m (4 ft) long, only the bottom 30 cm (1 ft) of the
+limestone is included in the calculation of the RR." of the
+unit ratings. In this case, the RR." = 36. The bolts obtain
+30 cm (1 ft) of anchorage in the limestone, however, so
+
+Slrlp
+LoV
+
+Olnll
+&5-21 alP.
+
+:'i:D··:·~~t:~:
+Moldli
+d MP.
+(1.000 poq
+
+~
+
+2t·7.PI
+(MOO - 1.000 pili
+
+Rebounds
+
+Severely
+Sensillve
+
+Moderately
+Sen9itive
+
+5
+
+Heavy Drip lo-SO (2.7-1221 4
+
+GROWing >SO (13.2J
+
+1
+
+'ghl Drip 5-10 (13-2.7) 3
+
+'Damp 0-5 (0-1.3)
+
+0
+
+L/min (gal/min)
+
+2. Scaly
+
+II
+
+ISilL'S
+
+"'"J,
+
+Spadnv
+
+Slicken·
+sided (0)
+
+Weak
+(1·3)
+
+Moderate
+(4-7)
+
+Siron'!
+(> 7)"
+
+I
+
+Planar
+
+wi.-;;Y
+
+<6cm
+(2.5 In)
+
+6-20cm
+(2.~in)
+
+fnl
+
+I
+
+I~ I
+
+0&-t.8 m
+(2-6 It)
+
+>1.8m
+(6 It)
+
+(30 It)
+
+>9m
+
+(10-30 It)
+
+3-9 m
+
+0.9-3 m
+(3-10 It)
+
+o-o.g m
+(0-3 It)
+
+I 3
+J8QQ;d
+
+1 .5" 1 :2.
+3
+d
+
+Lf
+
+3
+
+Pe,..latence
+lataral"'art
+
+....
+-.J
+
+j J.
+
+II. ::>
+
+n•••
+
+RouVh-
+
+3
+
+J.
+
+Cotoe.ion
+
+;.
+
+1
+
+3
+
+S
+
+SE
+
+E
+
+NE
+
+N
+
+I
+
+I
+
+I
+
+I
+
+I
+
+Vert.
+
+Subvert.
+
+45"
+
+Subhorlz.
+
+Ho,iz.
+
+=~»""""~~'~I
+1.10'".
+~;•.", ) i.b .'"
+•••
+,.,,,'.'''''~<'m1i
+._• '~"
+
+t ..
+
+Orientation
+Strlka
+Dip
+
+CMRR.s
+
+":~"~:~:'~:>~~r":-'''''''~''''''"
+I
+'''D''I~"",... "t.~tM~.{'"!,,,.,,, ,~ .... (-.:;.
+
+I
+
+•• Hammer blows necessary to split bedding with 9 cm (3.5 In) chisel
+(Root Support, elc.)
+
+5
+
+4
+
+31
+
+2
+
+1
+
+.J
+
+I
+
+I
+
+OF
+
+UNIT DISCONTINUITIES
+
+r"-'"
+
+/
+
+full; G V'ovf (1 8o(fs
+-..Jh,x!p_ SlkkF'S a_V'ou."J 100 if s
+
+COMMENTS:
+
+C.
+
+B.
+
+I" +
+
+Delcripllon
+
+PAGE
+- ....... 1
+
+Figure 16.-Completed CMRR field data sheet
+
+4. Failed
+
+3. Heavy
+
+1. Good
+
+I
+
+Slightly Sen.~ive
+
+Not Sensitive
+
+:3
+
+lOry
+
+Molds
+
+Cralers
+
+Den's
+
+Pi's
+
+C.
+
+B.
+
+A-
+
+Dileo.
+1.0.
+
+IIlNr~JlU:~lI~L
+
+Describe condition In
+vicinity or lall (circle one)
+
+5
+
+4
+
+31
+
+2
+
+1
+
+4
+
+WW
+
+Strenlflh
+
+Mot-lure
+Senoltlvlty
+
+NAME
+
+Sov11J("l~tcol Qt" ()
+
+Ground Waler (inllow/'0 m (33 It) or entry leng'h) (Circle)
+
+Cr•••r.
+
+6
+
+,
+
+(.,000 • J.OOO poq
+
+PIt.
+
+lu.... • •.ooopoq
+
+tOJ.-1S UP.
+
+c'/'.L><
+
+Rebound.
+
+J
+
+I
+
+II., ., .... ;.0
+
+J-- lsi r(~,-I:..s. /0 "", ...".1'1
+
+C~,;"l
+
+>10:1M'.
+118,000 p.l)
+
+-
+
+<.tI, ~
+
+<.....,.\.."._ Jl
+
+D••crlptlon
+
+UNIT
+
+~
+
+3~"
+
+j-
+
+ONTACT Eh~W
+
+Unit
+Thlckna••
+
+2~~
+
+2
+
+3
+
+Unit
+No.
+
+LOCATION
+
+Reer til U
+
+!1,n.e. 1td...
+
+TYPE OF EXPOSURE
+
+DATE1.b:9JMINE
+
+....
+
+\0
+
+20
+
+UNIT RATING (UR)
+CALCULATION SHEET
+Mine Name _:.....Jvf'-'I.u.&='£'---#--"'-2~
+
+_
+
+Location _. J-i- -'M. . :.- o. :. . ;:'-!J- 'ft. . L'W"-'_=;:-. . :S. .:. /_"-#.L:. .Zi.J. -'·/c:. ;.~'- '1::::...-
+
+1)
+
+Date
+
+): .10 - 9cZ
+
+Data Collected by U;
+
+_
+
+lifc,<..!.V,VA
+
+Unit No. ;' 5fu£j...£
+
+Calculate the Individual Discontinuity Rating
+
+Discontinuity
+Set 1
+
+Set 2
+
+Set 3
+
+lliJ
+
+[L£]
+
++
+
++
+
+Spacing-Persistence (table 2)
+
+[j]
+
+1m
+
+Individual Discontinuity Ratings
+
+I;s I
+
+IJ~I
+
+D
+D
+D
+
+Cohesion-Roughness (table 1)
+
+2)
+3)
+
+Enter the lowest of the Individual
+Discontinuity Ratings
+
++
+
++
+
+If there is more than one Discontinuiry
+set, enter the Multiple Disconrinuiry
+Adjustment from table 3. Orherwise, enter O.
+
+4)
+
+Calculate the Unit Strength (table 4)
+
+5)
+
+Calculate the Unit Moisture Sensitivitv (table 5)
+(this applies only to Unir 1, or if upper
+Unit is exposed ro warer)
+
+= Unir Raring WR)
+Figure 17.-Completed unit rating calculation sheet for unit 1.
+
+21
+
+UNIT RA TING (UR)
+CALCULATION SHEET
+Mine Name
+
+/1llv'E:t;Z
+
+Locacion ---.11-'_AIoeTHW£:rr
+
+1)
+
+';- YO - 9;z.
+
+Dale
+
+Daca Collecced by G. 110M/VDA
+
+IVA//li;;
+
+Unic No. ;2 ,( 11.(£5/oN£
+
+Calculate che 1ndividual Disconcinuiry ROling
+
+Discontinuity
+
+Cohesion-Roughness (table 1)
+
+Set 1
+
+Set 2
+
+Set 3
+
+[ill
+
+0
+0
+0
+
+0
+0
+0
+
++
+Spacing-Persiscence (cable 2)
+
+Individual Disconcinuily Ratings
+
+2)
+3)
+
+la
+IS31
+
+Enter the lowest of the Individual
+Disconcinuiry Rarings
+
++
+
++
+
++
+
+If there is more than one Discontinuiry
+set, enter the Multiple Discontinuiry
+Adjuslment from table 3. Otherwise, enter O.
+
+4)
+
+Calculate the Unit Strength (table 4)
+
+5)
+
+Calculate the Unit Moisrure Sensitiviry (rable 5)
+(rhis applies only to Unit 1, or if upper
+Unit is exposed ro warer)
+=
+
+Figure 18.-Completed unit rating calculation sheet for unit 2.
+
+Unir Raring (UR)
+
+22
+
+ROOF RATING (CMRR)
+CALCULATION SHEET
+;/1//'0/ C
+
+Mine Name
+Location
+
+Cf
+
+-# ;Z
+
+Date
+
+/'v'J£Tl/u,)cSi
+
+1) Calculate the weighted
+average (lAhe Unit
+,)
+Ratings
+
+/>1/9//\./5
+
+UR
+
+1.
+2.
+
+3.
+
+4.
+
+1 - .3 v' - 7:<'
+
+Data Collected by
+
+G- mOL./jI,'j)/1
+
+Unir Thickness
+(m (in))
+
+[2]
+
+m:J
+-) ~
+
+x
+
+I:m
+D
+D
+
+....
+
+[EI
+
+x
+
++
+
+D
+D
+
+x
+x
+
+1'IS 1
+
+Bolred Interval (BI)
+(m (in))
+
+1/ 75;<1
+
+em =[][}RRJ
+Lf8
+
+~(RR~')
+2) Calculate Strong Bed Difference (SBD)
+
+Largest (UR) =
+
+Ig..31
+
+Strong Bed (5B)
+
++
+
+3) Calculate the Strong Bed Adjustment
+
+[m
+
+(table 6)
+
++
+
+4) Calculate the Unit Contact Adjusrment
+
+(table 7)
+5) Calculate the Groundwater Adjustment
+
+(table 8)
+6) Calculate the Surcharge Adjuscmenr
+
+(table 9)
+
++
+
+I2l
+r:zl
+
+m
++
+
+= CMRR
+
+Figure 19.-Completed roof rating calculation sheet
+
+(BI)
+
+23
+
+the entire thickness of the limestone is included in the
+determination of the strong bed adjustment (table 6).
+First, the strong bed difference (SBD) is found to be 47 by
+subtracting the RR,.. from the unit rating of the limestone.
+Using table 6, the strong bed adjustment is found to be 30.
+This adjustment is reduced to account for the dead weight
+of the shale using the formula noted beneath table 6. The
+
+final strong bed adjustment is 21 points. Other adjustments are then made: -2 points for the contact between
+the shale and limestone (table 7), and -2 points for damp
+groundwater conditions (table 8). In this example, there
+is no surcharge adjustment (table 9). The final CMRR is
+
+53.
+
+APPLICATIONS
+Currently, the CMRR has been determined for 97 roof
+exposures from 75 coal mines across the United States.
+These mines range in sizc from a small, new mine in
+southern West Virginia to some of the largest longwall
+operations in the Nation. All of the major U.S. coal
+basins arc represented, and the distribution by region
+approximately reflects the extent of mining activity in that
+region. The data can be partitioned to reflect the following three broad classes of roof based on a scale of 0 to
+100: weak (0-45), moderate (45-65), and strong (65-100)
+(figure 20). The database was further partitioned by both
+region and CMRR. Ninety-five percent of the data from
+the northern Appalachian region falls within the moderate
+to Ileak categories. Roof rocks from this region generally
+arc weaker because of the higher percentage of claystones
+
+and mudrocks. Seventy-six percent of CMRR values from
+the southern Appalachian region fall within the moderate
+to strong categories. The southern Appalachian region is
+generally characterized by more sand in the roof sequence,
+resulting in stronger roof rocks. Most of the CMRR
+values from Utah mines fall \Vithin the strong range. This
+supports past observations that roof rocks in the Western
+United States are generally stronger than rocks composing
+the eastern U.S. roof sequences. These observations
+remain preliminary and must await a larger database for
+confirmation.
+The development of the Analysis of Longwall Pillar
+Stability (ALPS) program has constituted a significant
+advance in the design of chain pillars for long-.~'all gate
+roads (23). This program pro'vides a safety factor for
+
+60
+55
+50
+(J)
+
+45
+
+0
+
+40
+
+z
+
+~
+
+a:
+
+llJ
+
+(J)
+
+N = 97
+
+KEY
+
+c::JSouthern Appalachia
+r:I Northern Appalach ia
+Dillinois
+DAlabama
+.Colorado, Wyoming, New Mexico DUtah
+
+35
+30
+
+CO
+
+0
+
+Ll..
+
+0
+ci
+
+z
+
+25
+20
+15
+10
+5
+0
+
+0-45
+
+45-65
+
+65-100
+
+(Weak)
+
+(Moderate)
+
+(Strong)
+
+COAL MINE ROOF RATING (CMRR)
+Figure 2O.-Dlstrlbutlon of CMRR values by region.
+
+24
+
+90
+o
+(,!)
+
+z
+
+80
+
+!;i 70
+
+0:::
+IL.
+0
+0
+0:::
+W
+Z
+
+::!E
+
+60
+
+••
+Lower bound of borderline region
+
+0
+
+Discriminant equation
+Design equation
+
+•
+
+0
+
+•
+
+CI:J
+
+•
+
+50
+
+....J
+
+•
+
+•
+
+0
+
+••
+
+0
+
+•
+
+<[
+
+0
+
+u 40
+
+•
+
+o
+
+•
+
+•
+
+2 0 L..-.............l...---'"....l...-.L...-.............l...---'-_.L..-~--l..l.........~.L...-"""'-----"----l.----'
+0.2
+0.4
+0.6
+0.8
+1
+1.2
+1.4
+1.6
+1.8
+ALPS STABILITY FACTOR
+
+KEY
+• Satisfactory cases
+
+o Unsatisfactory cases
+Figure 21.-Relatlonshlp between the success or failure of gate road designs and CMRR/ALPS.
+
+given coal pillar sizes based on the applied loads and
+strength of the proposed pillar. By integrating the CMRR
+into the ALPS program, the accuracy of the program in
+evaluating the success or failure of different gate road
+designs has been significantly improved (24). By using
+only the ALPS safety factor and the CMRR, the likelihood
+of success or failure of a gate road design can be reliably
+predicted (figure 21).
+Numerous applications are anticipated for the CMRR.
+Research is currently underway to develop a database of
+
+influence factors related to mine roof falls (intersection
+spans, valley effects, roof bolt type, depth of cover, etc.).
+These variables will be analyzed statistically to determine
+a formula for the probability of failure of a given roof
+type. These probabilities can then be calculated into a
+hazard map. The CMRR will be the variable used to represent the roof geology as one of the influence factors.
+Other applications include using the CMRR as a criterion
+for roof bolt selection and extended/wide cuts.
+
+CONCLUSIONS
+The CMRR developed by the USBM responds to a
+longstanding need in the coal mining industry to translate
+qualitative geologic description of roof rocks into quantitative engineering data for analysis. The system provides
+direction for the collection of geotechnical data and a
+methodology for converting those data into a CMRR. The
+system is designed to eliminate wordy geologic description
+of roof sequ~nces. It provides to technical mine personnel,
+even those without extensive geologic training, a simple
+methodology for rating the inherent structural competence
+,of coal mine roof rocks. Armed with this information, the
+
+engineer can begin to predict roof stability, then design
+support to ensure it.
+The underlying concept of the system is that discontinuities in bedded coal measure rocks largely determine
+their structural integrity. Other important geotechnical
+parameters are the unconfmed compressive strength of the
+intact rock and its moisture sensitivity. These parameters
+form the base roof rating of the roof sequence, which is
+then modified to account for the presence of a strong bed,
+surcharge, unit contacts, and groundwater inflow. Procedures have been developed for field data collection and
+
+25
+
+calculation of CMRR values. All of these procedures are
+facilitated with field data sheets, conversion tables, and
+calculation sheets. With practice, the entire evaluation of
+a roof exposure, from data collection to final roof rating
+calculation, can be accomplished in 30 min.
+Field testing of the CMRR confirms that the roof rating
+values that are generated accurately represent the structural competence of roof sequences. The CMRR has already made an important contribution to longwall gate
+
+entry design. In the future, the CMRR promises to provide the missing link between geology and roof support
+selection and design. Other research is studying the application of the CMRR to hazard analysis, extended-cut
+evaluation, and roof cavability for coal pillar extraction.
+The integration of the CMRR into many facets of ground
+control design will significantly contribute to a safer work
+environment for the Nation's underground mineworkers.
+
+REFERENCES
+1. Barton, :-.:., R Lien, and J. Lunde. Engineering Classification of
+Rock Masses for the Design of Tunnel Support. Rock Mechanics, v. 6,
+1974, pp. 189-236.
+2. Bienia\\'Ski, Z. T Rock :'vfass Classification as a Design Aid in
+Tunnelling. Tunnels and Tunnelling, July 1988. 19-23 pp.
+3. _ _
+Rock Mechanics Design in Mining and Tunneling.
+Balkema, Rotterdam, 1984, pp. 55-92.
+4. Bienia\\-'Ski, Z. T, F. Raffia, and D. A. Ne....man. Ground Control
+Investigalions for Assessment of Roof Conditions in Coal ~fines. Paper
+in Proceedings of the 21st U.S. S>mp. on Rock Mechanics, Univ. MoRolla. 1980. pp. 691-700.
+5. Brown, E. T (ed.). Suggested Methods for Rock Characterization,
+Testing, and Monitoring. Int. Soc. for Rock ~echanics. Pergamon
+Press, London, 1982.
+6. Buddery, P. S., and D. C. Oldroyd. Development of a Roof and
+Floor Classification Applicable to Collieries. Paper 35 in Proceedings of
+the Eurock '92 Conf. T Telford, London, 1992, pp. 197-202.
+7. Caudle. R D. Mine Roof Stability. Paper in Ground Control
+Aspects of Coal Mine Design. Proceedings: Bureau of Mines Technology Transfer Seminar. Lexington, Ky.; ~arch 6, 1973. USB~
+IC 8630, 1974, pp. 79-85.
+8. Damberger. H. H., W. J. Nelson, and H. F. Krausse. Effect of
+Geology on Roof Stability in Room-and-Pillar Mines in the Herrin
+C"o. 6) Coal of Illinois. Paper in Proceedings of the 1st Conf. on
+Ground Control Problems in the Illinois Coal Basin. Southern IL Univ.
+at Carbondale, June 1980, pp. 14-32.
+9. Deere, D. U. Rock Quality Designation (RQD) After Twenty
+Years. Contract Report GL-89·1, Rocky Mountain Consultants, Inc.
+Longmonl, CO, february 1989, 61 pp.
+10. Deere, D. U., and R P. Miller. Engineering Classification and
+Index Properties For Intact Rock. Technical Report No. AFWL-TR-65116, Air Force Weapons Laboratory, Dec. 1966.
+11. Ealy, D. L.. R E. Mazurak, and E. L. Langrand. A Geological
+Approach for Predicting Unstable Roof and Floor Conditions in
+Advance of Mining. Min. Congr. J., Mar. 1979, pp. 17-23.
+12. Ferm, 1. c., R A. Melton, G. D. Cummins, D. Mathew, L.
+McKenna, C. Muir, and G. Norris. A Study of Roof Falls in Underground \lines on the Pocahontas #3 Seam, Southern West Virginia and
+Southwestern Virginia (contract H0230028, Univ. SC). USBM OFR 3&
+80, 1978, 34 pp.; NTIS PB 80-158983.
+13. Hsuing, S. M., Y. M. Jiang, and S. S. Pengo ~ethod of Selecting
+Suitable Types of Powered Supports at Longwall Faces. Paper in
+Proceedings of the 7th Int. Conf. on Ground Control in ~ining. WV
+Ll niv., Morgantov.", Vo/V, Aug. 1988, pp. 51-61.
+14. Hylbert, D. K. The Classification, Evaluation, and Projection of
+Coal Mine Roof Rocks. Min. Eng., v. 30, No. 12, 1978, pp. 1667-1676.
+15. _ _. Developing Geological Structural Criteria for Predicting
+Unstable Mine Roof Rocks (contract H0133018, Appalachian Coal
+Mining Inst., Morehead State Univ.). USBM OFR 9-78, 1977, 249 pp.
+
+16. lannacchione, A. T., 1. P. Ulery, D. M. H>man, and F. E. Chase.
+Geologic Factors in Predicting Coal Mine Roof·Rock Stability in the
+Upper Kittanning Coalbed, Somerset County, Pol. USBM RI 8575, 1981,
+41 pp.
+17. Ingram. D. K, and F. E. Chase. Effects of Ancient Stream Channel Deposits on Mine Roof Stability. A Case Study. USBM RI 9092,
+1987,33 pp.
+18. Kane, W. F. Geologic and Geotechnical Controls on the Stability
+of Coal Mine Entries. Ph.D. Thesis, VA Polytechnic Inst. and State
+Univ., Blacksburg, VA, 1985, 303 pp.
+19. Karmis, M., and W. Kane. An Anal>-sis of the Geomechanical
+Factors Influencing Coal Mine Roof Stability in Appalachia. Paper in
+Proceedings of the Second Int. Conf. on Stability in Underground
+Mining, Lexington. KY, Aug. 6-8, 1984, pp. 311-328.
+20. Kertis, C. A. Reducing Hazards in Underground Coal Mines
+Through the Recognition and Delineation of Coalbed Discontinuities
+Caused by Ancient Channel Processes. tJSBM RI 8987, 1985, 23 pp.
+21. Kester, W. 1'.1., and Y. P. Chugh. Premining Investigations and
+Their Use in Planning Ground Control in the Illinois Coal Basin. Paper
+in Proceedings of the 1st Conf. on Ground Control Problems in the
+Illinois Coal Basin. Southern IL Univ. at Carbondale, June 1980,
+pp. 33-43.
+22. Kidybinski, A. Classification of Roofs of Coal Seams on the Basis
+of Bed Separation Resistance. Central Mining Institute, Katowice,
+Poland. Available from G. Molinda, liSBM Pittsburgh Research Center,
+Pittsburgh, PA.
+23. Mark, C. Pillar Design Methods for Longwall Mining. USB~f
+IC 9247, 1990, 53 pp.
+24. Mark, C.. and F. E. Chase. Gate Entry Design for Longwalls
+Using the Coal Mine Roof Rating. Paper in Proceedings of the 12th
+Conf. on Ground Control in ~ining, ed. by S. S. Peng (Morgantown,
+WV, Aug. 3-5, 1993). Dept. of Min. Eng., WV Univ., Morgantown, v.'V,
+1993, in press.
+25. Martin, E. 1'.1., F. Carr, and G. Hendon. Strata Control Advances
+at Jim Walter Resources. Paper in Proceedings of the 7th Int. Conf. on
+Ground Control in Mining. WV tJniv., Morgantov.", WV, Aug. 1988,
+pp.66-75.
+26. Milici, R c., T. M. Gathright, B. W. Miller, and M. R (Jv,in.
+Geologic Factors Related to Coal ~ine Roof Falls in Wise County,
+Virginia. Appalachian Regional Commission, contract No. CO·7232-801-302-0206, 1982, 103 pp.
+27. Moebs, N. N., and J. C. Ferm. The Relation of Geology to Mine
+Roof Conditions in the Pocahontas No.3 Coalbed. USBM IC 8864,
+1982,8 pp.
+28. Moebs. N. ~., and R M. Stateham. The Diagnosis and Reduction
+of Mine Roof Failure. Coal Mining, Feb. and Mar. 1985.
+29. Molinda, G. M., and D. K Ingram. Effects of Structural Faults on
+Ground Control in Selected Coal Mines in Southwestern Virginia.
+USBM RI 9289, 1989, 25 pp.
+
+26
+
+30. Molinda. G. M.. and C. Mark. The Coal ~1ine Roof Rating: A
+Practical Rock Mass Classification for Coal Mines. Paper in Proceedings of the 12th Conf. on Ground Control in ~1ining. cd. by S. S. Peng
+(:-"1organtown, \ltV. Aug. 3-5, 1993). Depl. of Min. Eng.. WV Univ.,
+Morgantown, \ltV, 1993, pp. 92-103.
+31. Ne""man, D. A, and Z. T. Bienla-,..-ski. Modified Ven;ion of the
+Geomechanics Classification for Entry Design in lJnderground Coal
+:-"1ines. Trans. Soc. Min. Eng. AIME, v. 280. 1986, pp. 2134-2138.
+32. l\'icholson. G. A A Case History Review from a Pen;pective of
+Design by Rock Mass Classification Systems. U.S. Army Engineer
+Waterways Experiment Station.
+33. Patrick, W. c., and :-J. 11 Aughenbaugh. Classification of Roof
+Falls in Coal 7Y1ines. ;'>,Iin. Eng., v. 31, :'\0. 3. Mar. 1979, pp. 279-283.
+34. Pengo S. S. usc Studies Illustrate the :\eed for a :'\ew Concepl
+of Coal Pillar Design. Min. Eng., v. 38, i'\o. 1I. 1986. pp. 1033-1035.
+35. Schaffer, J. F. Roof Fall Prediction al an Illinois Underground
+:-"1ine. Paper in Proceedings of the 2nd Conf. on Ground ControlProb·
+lems in the Illinois Coal Basin. Southern II. lJniv. at Carhondale, \Iay
+19B5. pp. 55-63.
+36. Shepherd, J., and R. J. Bun;lOn. :-"1aps of faUlting and Roof failure at Aberdare East Colliery, Cessnock, i'\.S.W. Investigation Report
+122. CSI RO Div. of Mineral Physics, Feb. 1977.
+
+37. Sickler, R. A Engineering Classification of Shales. Paper in
+Proceedings of Ihe 5th Inl. Conf. on Ground Control in :-"1iT1lng. WV
+Univ.. ;'>,1organlown, WV. June 1986, pp. 221-233.
+38. Sinha, A. Y. Venkateswarlu, and others. GeomechaT1lcs Classification for Support Selection in Indian Coal :-"fines-Case Studies.
+Paper in Proceedings of the Fifth Inl. Congr. of the Int. Assn. of Eng.
+Geol.. v. 1, OCI. 20-25, 19B6. pp. 159-164.
+39. Stingelin, R. W., 1. R. Kern. and S. L. Morgan. Pre-\Iin:ng Identification of Hazards Associated With Coal Mine Roof Measures (con·
+tract J0177038, HRB-Singer, Inc.). USB:-"f OFR 167-81, 1979.208 pp.;
+i\llS PB 82-140344.
+40. Yenkateswarlu. Y.. and :---I. \1. Raju, Support Design for "-line
+Roadways-A Geotechnical Approach in Improvement of \Iine Producti,;ty and Overall Economy by \Iodcrr. Technology (ed. by G. Almgren).
+1987. pp. 857-864 .
+.<1. Weir, C. E. Factors ,\ffectlng Coal Roof Rock in Sulli,an COJnty.
+1\1. Proceedings of Ihe Indiana Acad. of SCI., v. 70. 1')(,'), PI'. 2(13-2W,
+42. Williamson. D. A LT1lf'cd Rock ClaSSification System. Bull. of
+the A,sn, of Eng. Geologists, v. 21, '-:0. 3, 19~. pp 3-15-354.
+43, Zhou. Y., C. Haycocks. and W, Wu. Geo"Tlechanlcs Classifications
+for ;-'Iultipie Scam "'lining. Presented at the S",IE Annu. i\lcet ..
+Jan. 25-28. 1988, Phoenix. AZ. PI'. 10.
+
+27
+
+APPENDIX A.-SUMMARY OF ROOF CLASSIFICATION SYSTEMS
+variables to arrive at final classifications for different purposes. It is from this body of important work that the
+CMRR was developed.
+
+Table A-I summarizes diverse roof classification systems that were developed for coal mining prior to the
+Cl\:1RR, giving brief descriptions of the approach taken.
+These systems consider both engineering and geologic
+
+Table A-1.-Summary of roof classification systems
+Author and reference No.
+
+Year
+
+Description
+
+Approach
+
+Buddery and Oldroyd (6)
+
+1992
+
+Geotechr.ical
+
+Caudle (7)
+
+1974
+
+Geotecnnical
+
+Damberger and others (8,\
+
+1980
+
+Geologic
+
+Ferm and others (12)
+
+1978
+
+Geologic/statistical ...
+
+Hsuing and others (131 .
+
+1988
+
+Geotechnical
+
+Hylbert (14)
+
+1978
+
+Geologic
+
+1984
+
+Geotechnical ., .....
+
+Kester and Chugh (21)
+
+1980
+
+Geologic
+
+Milici and others (26)
+
+1982
+
+Geologic
+
+Moebs and Stateham (28)
+
+1985
+
+Geologic
+
+Newman and Bieniawski (31) ..
+
+1986
+
+Geotechnical
+
+Patrick a.~= Augr.erba.Jgh (33)
+Scha'fer (35)
+
+1979
+1985
+
+Roof tal' ..
+Geologic
+
+Shepherd and Burston (361
+
+1977
+
+Roof fall
+
+Sinha and others (38)
+
+1986
+
+Geotechnical
+
+1979
+
+Geologic
+
+1969
+
+Geologic/roof fall ....
+
+1988
+
+Geotechnical
+
+....
+
+Karmis and Kane (19)
+
+Stingel,r, and others (39)
+Weir (41)
+Zhou and others (43)
+
+_
+
+... ,
+_
+
+.
+
+.
+
+Roof classified by testing strength of bedding planes with im·
+pact splitter.
+Roof falls are classified by their mechanism of failure, and
+support is recommended,
+Identified two major roof types over Herrin (No.6) Coal bed in
+Illinois and evaluated roof quality of each.
+Statistically correlated between Virginia roof lithologies and
+roof conditions.
+Classifies main and immediate roofs for use in selection of
+powered supports for longwall faces.
+Kentucky coal mine roof is classified into four lithologic types
+and relates to falls.
+A roof classification is developed for use in a statistical study
+of roof failures in Virginia mines.
+Evaluates a number of geologic properties from Illinois cores
+and devises a ratings system.
+Devised a roof instability index (RII) (favorable types/ nonfa·
+vorable types) from extensive mapping of Virginia coalfields.
+Roof falls are classified by cause into seven groupS-four reo
+lated to geology and three to stress.
+Modifies Bieniawski's Rock Mass Rating (RMR) by adding
+multipliers for stress, weatherability, and roof reinforcement.
+Roof falls are classified strictly by their geometry.
+Local classification for Illinois based on clay dike size, orien·
+tation, and roof type.
+Proposed a roof lall classification based on height and shape,
+as well as a six·level roof condition index.
+Classification based on Bieniawski's Rock Mass Rating (RMR)
+and modified mining methods, and reflects problems of
+mines in India.
+Roof fall data and drill cores were used to produce roof haz·
+ard maps in the northern Appalachian Basin.
+Classified roof fa:ls with a combination of shape and lithologic
+descriptors.
+Developed a roof rating to predict roof damage in multiple·
+seam mining using geologic and spatial parameters.
+
+28
+
+APPENDIX B.--eMRR STEP-BY-STEP PROCEDURE
+The following discussion is a step-by-step procedure on
+how to•
+•
+
+Collect the field data and
+Calculate the CMRR.
+
+Data sources for the CMRR may include overcasts,
+core, highwall, and borescopes, but the roof fall is the best
+source of data. Equipment needed includes a ball peen
+hammer, a 9-cm (3.5-in) mason chisel, a tape measure,
+and sample bags.
+FIELD DATA COLLECTION
+Upon identifying the exposure to be rated, one must
+include all of the data available. If a 3-m (lO-ft) high roof
+fall is to be evaluated, include all 3 m (10 ft) of rock, even
+though a 1.8-m (6-ft) roof bolt may be planned for the
+area. These data are necessary to calculate the surcharge
+adjustment. It will also be necessary if onc wishes to recalculate the CMRR for longer or shorter bolts.
+Determine the Number of Units
+
+First, one determines how many units are to be considered in the bolted interval (figure 12). A unit is deflDed
+as a distinct structural entity. Designate as a unit that
+lithologic bed or sequence of beds forming a distinct
+strong or weak interval. In coal measure rocks, thin beds
+are often common, but it is preferable to group beds of
+like physical properties into one unit.
+CMRR Field Data Sheet
+
+The CMRR field data sheet can now be completed (figure 11). The general directions for collecting data and
+completing the field data sheet are given on the reverse of
+the sheet. There is a space for three structural units on
+each sheet labeled Unit No.1, 2, and 3. If more units are
+identified, additional sheets should be used. Begin \\-ith
+the bed immediately above the coal seam as unit No.1,
+then work up the sheet as though looking from the coalbed to the top of the roof fall. The field data sheet is
+di\ided into two large categories at the top designated
+"UNIT' and "UNIT DISCONTINUITIES." The worker is
+asked to:
+1. Record the characteristics of the unit, then
+2. Describe the discontinuities that disrupt the bed.
+Categories are provided for most of the characteristics
+described on the field data sheet. For example, observa. tions of discontinuity surface roughness are divided into
+
+three categories: jagged, wavy, or planar. Interpolation
+between categories is permitted and encouraged.
+Unit Properties
+
+Starting with the first unit above the coalbed, measure
+(or estimate) its thickness. Then use common geologic
+symbols to draw the unit and features in the strip log
+column. Use symbols to represent features such as fossils,
+crossbedding, slickensides, etc., as observed. A written
+description in the next column to the right can further
+characterize the unit. Next, estimate the unconfined compressive strength of the unit by striking the exposed rock
+face or a sample with the round end of the ball peen hammer. The resulting characteristic impact reaction, compared with the five types of reactions illustrated on the
+lower left of the CMRR field data sheet, indicates the
+compressive strength (an enlarged view of the five reactions is shown at figure 7). The nature of the reaction, not
+its magnitude, is what is important. The hammer blow
+should be a medium strike-not enough to shatter the sample, but sufficient to create an indentation. Identification
+of the type of indentation can be aided by frngering the
+sample.
+Next, estimate the degree of moisture sensitivity of the
+rock using the standard in the bottom part of that column
+on the field data sheet (the range is "not sensitive" to
+"severely sensitive"). Moisture sensiti\ity is estimated by
+(1) visually estimating rust staining on rocks and (2) con·
+ducting an immersion test. Figure 9 shows the data sheet
+used for the immersion test. This slaking test requires a
+hand sample of rock to be immcrsed in water for 24 h.
+The degree of disintegration of the sample is a measure of
+its moisture sensiti\'ity. The immersion test data sheet
+guides the observation of the sample degradation. Clay
+absorption of water varies from immediate to none at all.
+If a slake test is impossible, a visual estimate of the degree
+of physical degradation (flaking debris) or staining can be
+made.
+Unit Discontinuity Properties
+
+At this point, the discontinuities within the bed are evaluated. There is space for three different discontinuities
+for each unit on the CMRR field data sheet, if necessary.
+However, only the two weakest enter into the calculation.
+Discontinuities include bedding, joints, slickensides,
+laminations, crossbedding, lag deposits, and an)1hing internal to the unit that serves to disrupt continuity. In coal
+measure rocks, bedding is nearly always present. Therefore, an evaluation of the bedding characteristics is almost
+always appropriate. The only discontinuities to be ana·
+lyzed are those that weaken the rock. For example,
+
+29
+bedding may be evident by a color change, but if there is
+no associated fabric weakness, it should not be evaluated
+as a discontinuity.
+The cohesion along the identified discontinuities is evaluated by striking a hand sample of rock parallel to bedding with a 9-em (35-in) mason chisel (figure 5). The
+number of blows necessary to split the sample is the measure of its cohesiveness. Again, the standard is shown in
+the bottom of that column on the field data sheet and
+ranges from strong to slickensided. For cohesion to be
+rated as strong, the discontinuity must have no weakening
+effect on the rock unit. If no bedding or other discontinuities are present in the sample, the intact rock is tested
+for cohesion with a chisel.
+The next column to the right is for recording roughness.
+Roughness refers to the texture of the discontinuity surface (figure 6). The scale of interest ranges from approximately 5-30 em (2-12 in). If the surface is planar and
+subjected to shear forces, it is more likely to slip. If the
+surface is wavy or jagged, the surface is more likely to
+resist shearing. The surface of a slickenside has an extremely low coefficient of friction and has, in fact, already
+
+failed in shear. As before, the standard is shown in the
+bottom of that column on the field data sheet.
+The spacing between the discontinuities is measured
+and assigned a value using the ranges shown in the bottom
+of that column. An average spacing is used for clustered
+discontinuities. For example, bedding within a shale may
+occur every 13-25 mm (0.5-1.0 in). A value of 5 would be
+entered in the spacing column (figure 16). Spacing can
+apply to other discontinuities, such as joints. Often, bedding, cohesion, and spacing are indicated by the ragged
+edge of a mine roof fall. IT bedding is closely spaced and
+weak, the fall edge will be closely ·stairstepped."
+Persistence is recorded in the next column to the right.
+This refers to the degree at which a discontinuity persists
+or extends over an area. An example would be large
+broad slip planes that sweep down from a bedding contact
+at 45 0 and often flatten out to bedding plane slips on the
+lower contact (figure B-1). The degree to which these slip
+planes are vertically and laterally continuous determines
+their impact on roof stability. The standard shown in the
+bottom of that column on the field data sheet groups the
+distances and assigns a ranking value.
+
+Figure B-1.-8road slip plane of high persistence.
+
+30
+
+The remaining column to the right, discontinuity orientation, which includes strike and dip, refers to nonhorizontal breaks in the rock. The orientation of linear roof
+breaks relative to direction of drivage is important to mine
+roof failure. Joints, slip planes, or faults that are undermined by openings parallel to their strike are the most
+hazardous.
+On the CMRR field data sheet, each main row rel1ects
+the individual units in the sequence. Between these rows,
+space is provided to characterize the contacts between units
+in much the same way that the internal units were characterized. Delamination and shearing along these contacts
+are often observed and frequently cause roof falls. Only
+the cohesion and roughness of these contacts are evaluated. Since it is difficult to find a hand sample of bed
+contacts, it is usually necessary to estimate these parameters visually. Three types of contacts exist between beds:
+(1) sharp, (2) graded, and (3) alternating.
+This completes the data collection process for the
+CMRR. The evaluation of the above parameters provides
+the data necessary to calculate the unit rating. This evaluation is repeated for each subsequent unit and contact in
+the mine roof sequence.
+UNIT RATING CALCULATION
+
+Using the raw field data, a unit rating is calculated for
+each of the units in the roof fall. This unit rating indicates
+the relative strength of the individual units in the sequence. The next calculation-the roof rating-adds in the
+properties of the entire bolted sequence to yield the final
+C~1RR.
+
+in this conversion table, represent the intensity of the
+discontinuity that weakens the unit. This ranges from a
+closely bedded, very persistent bedding such as in a laminated shale (9) to an unbedded massive rock such as a
+limestone (35). If a rock has no bedding and is very cohesive (cohesion = strong), then enter a 35 as the highest
+value in the Spacing-Persistence block on the unit rating
+calculation sheet.
+The sum of cohesion-roughness and spacing-persistence
+equals the individual discontinuity rating. After the individual discontinuity ratings for each unit are calculated> the
+lowest of these values is entered in the space next to item
+(2). This lowest value is used to compute the unit discontinuity rating.
+Multiple Discontinuity Adjustment
+
+The indi...i dual discontinuity rating also takcs into
+account a second discontinuity in each bed. Multiple discontinuities are knov:n to further weaken the rock. For
+example, a laminated shale may also have very persistent,
+angled slickensides as a second discontinuity. The discontinuity that grades out the lowest is the basic rating and is
+reduced by the second discontinuity. This effect is calculated by using table 3.
+Unit Strength
+
+The unit strength rating is calculated by using tahle -i
+and is entered on the unit rating calculation sheet. The
+highest possible rating for rock strength is 30, which would
+correspond to a strong limestone or crystalline sandstone
+(uniaxial compressive strength> 103 MPa (> 15,000 psi)).
+
+Individual Discontinuity Rating
+Unit Moisture Sensitivity
+
+One unit rating calculation sheet (ligure 13) is used for
+each of the units in the mine roof sequence. First, the
+indi...i dual discontinuity rating is calculated within the individual unit. The individual discontinuity rating represents the total effect of all of the bed discontinuities on
+unit strength. This number, as well as the other converted
+values, is calculated by applying the lield data to a series
+of conversion tables (tables 1-9), then entering the table
+value on the calculation sheet. The effects of discontinuity
+cohesion and roughness are combined into a matrix (table 1), and, for example, the combination of weak cohesion and a wavy roughness yields a value of 20. This combination of cohesion and roughness is a measure of the
+shear strength of the discontinuity surface. The end members of the range for shear strength are a very cohesive,
+jagged surface (strong) to a slickensided, planar surface
+(weak).
+Discontinuity spacing and persistence arc handled
+similarly with table 2. These two parameters, combined
+
+The last calculation in the unit rating is that of unit
+moisture sensiti\ity. This test can be applied to a rock in
+two ways:
+1. Conduct an immersion test;
+2. Visually estimate the staining or slaking on the rock
+surface.
+If possible, a small hand sample is immersed in water
+for 24 h, and its water sensitivity is evaluated (see immersion test data sheet at ligure 9). The effects of water absorption, swelling and cracking, and debris suspension are
+observed, and a determination of the moisture sensiti...ity
+is made. If no hand sample is available, then the moisture
+sensitivity is evaluated by ...isually observing the amount of
+oxidation staining on the rock. Table 5 is used to make
+the conversion of the lield moisture sensitivity data to the
+unit rat ing calculation sheet.
+
+31
+
+The CMRR recognizes that it does not matter if a
+rock is water-sensitive if it is not exposed to moisture.
+Therefore, even if the rock in question is highly watersensitive, the moisture sensitivity rating is entered only if
+the rock forms the immediate mine roof or if it is exposed
+to groundwater leakage. Thus, the rating system deducts
+only for water-sensitive rocks that are exposed to water.
+Lastly, all of the data sheet values are summed to calculate the unit rating. This procedure is repeated on
+separate sheets for each of the units present.
+CMRR CALCULATION
+
+The roof rating calculation sheet generates the fmal
+CMRR by applying adjustments to the base unit rating
+weighted average (figure 19). While the unit rating involves individual unit properties, the adjustments deal with
+effects on the strength of the whole sequence. Finally, the
+sum of the RRw of unit rating and the adjustments comprises the fmal CMRR.
+
+Thickness-Weighted Average
+First, the thickness-weighted average of unit ratings is
+computed. Consider only the units that fall into the range
+of the bolted interval. If the bolt extends part way into a
+unit, use only that part of the unit in which the bolt will be
+anchored. For example, if you plan to use a 1.8-m (6-ft)
+bolt in a mine roof composed of 0.9 m (3 ft) of shale and
+1.2 m (4 ft) of sandstone, then use both beds as units, but
+use only 0.9 m (3 ft) of the sandstone as the second unit
+when entering the bolt interval (BI).
+After the thickness-weighted average of unit rating is
+calculated, the final CMRR is calculated by adding the
+
+adjustments to the thickness-weighted average of all of the
+units (RRw).
+
+Adjustments
+There are four adjustments to compute the fmal
+CMRR. The first adjustment-the strong bed adjustmentis designed to add points to the rating to recognize the
+added strength value of a significantly strong bed in the
+bolted interval. It is determined by comparing the largest
+unit rating of units greater than 30 em (1 ft) to the
+weighted average of unit ratings (RR",). If the difference
+between the largest unit rating and the RRw is greater than
+5 points and the unit is at least 0.3 m (12 in) thick, then
+the strong bed adjustment is assigned according to table 6.
+The value from table 6 may be reduced if the thickness of
+weak material that must be supported by the strong bed is
+greater than 0.9 m (3 ft) (see adjustment formula noted
+beneath table 6).
+The unit contacts adjustment is assigned similarly.
+Total the number of contacts in the bolted interval and
+determine the adjustment in table 7. For example, if there
+are three units in the bolted interval, then there are two
+contacts, yielding a 2-point deduction. Only significant
+weakness planes are considered.
+The groundwater adjustment is based on the water
+conditions observed in the field and is converted into a
+deduction using table 8.
+The fmal adjustment is the surcharge adjustment. The
+surcharge refers to the loads that may be applied to the
+bolted interval by rocks that may have separated above the
+bolted interval. Compare the unit ratings of overlying
+rocks with the weighted average of the strength of the
+rocks in the bolted interval. If overlying units are significantly less competent than the bolted interval, deduct
+2 to 5 points (table 9).
+
+32
+
+APPENDIX C.-eMRR REFERENCE DATABASE
+This appendix represents the current USBM database
+of CMRR values for U.S. coal mines. These data have
+been collected from all of the major U.S. coalfields and
+are intended to serve as a reference for coal mine operators. There are 97 individual cases representing 75 coal
+mines.
+O\\1ng to the wide variation in coal mine roof geology,
+it is recommended that the mine operator collect field data
+and calculate the CMRR specific to the operator's area.
+However, if site-specific data are unavailable, this database
+can pr0\1de an example of the CMRR for a particular coal
+seam of interest.
+Table Col presents a summary of the data collected
+by State, coal scam, CMRR, and individual groundwater
+
+condition. In some cases, generally where conditions are
+variable, multiple values were calculated for the same
+mine. These are reflected by the addition of the letlers
+"A," "B," and "C" to the mine ID number. Following table Col, the complete datasets coilected at each mine are
+presented on the CMRR field data sheets. The CMRR
+values are calculated for a 1.8-m (72.in) bolt height, but all
+of the mine roof data are presented for the calculation of
+larger-bolted intervals. The data are not intended to cover
+the full range of possible C;vlRR's for every coalbed or
+State, but rather reflect the USB~rs experience at individual mines. Unit ratings are pr0\1ded and can be used
+to construct a CivtRR from individual units of different
+cases.
+
+Table C·l.-CMRR reference database
+State
+
+Coal seam
+
+Mine 10
+
+Coal Mine Roof
+Rating (CMRR)
+
+Groundwater
+cor,dit.on I
+
+Alabama .. , . , .... ,
+Alabama
+Colorado
+Cclorado
+Colorado
+Colorado
+Illinois
+illinois
+Illinois
+Illinois
+...... , ..
+Illinois _ ........ , ....
+IIl:nois .. - .......... Illinois , . . . . . . . . . . . . . .
+Illinois . . . . . . . . . . . . . . .
+Kentucky · . . . . . . . . . . . .
+Kentucky ............ .
+Kentucky .............
+Kentucky · . , . . . , . . . . . ,
+Kentucky ..... - ..
+Kentucky
+Kentucky · - .......
+Kentucky · . . . , . , . . , . . .
+Kentucky .. , ..........
+Kentucky ... - .........
+Maryland .............
+Maryland · - . . . . . . . - . . .
+New Mexico ., .........
+Ohio . . . . . . . , . . . . . . . .
+, ... - ..... ,
+Ohio
+.. , . , ..... ,
+Ohio
+.....
+Ohio
+Ohio
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania ..........
+Pennsylvania ..........
+
+Blue Creek
+· . do.
+Maxwell
+o Seam
+. do. · .
+Wadge
+Herrin (No 6)
+· . do.
+· . do.
+· . do.
+· . do. ........ , .. ,
+· . do. . , ..........
+· . do. · . . . . . . . . . . .
+.. do. . ....... , ...
+Lower Elkhorn ......
+· . do. ....... , .. ' .
+Hazard No.4
+Wallins Creek ....
+Harlan
+Harlan
+Harlan
+Harlan
+Alma ............
+Lower Elkhorn ......
+Upper Freeport
+· . do. · . . . . . . . , . . .
+York Canyon .......
+Clarion 4A .......
+· . do. · . . . .
+· . do. · . . . .
+Pittsburgh.
+Pittsburgh.
+Lower Freeport
+· . do. .....
+· . do.
+Lower Kittanning
+Sewickley ........
+Pittsburgh ........
+Pittsburgh .........
+
+1
+2
+3
+4
+5
+6
+7
+8
+9
+10
+lOA
+11
+12
+12A
+13
+13A
+14
+15
+16
+16A
+17
+17A
+18
+19
+20
+20A
+21
+22
+23
+24
+25
+25A
+26
+26A
+2€B
+27
+28
+29
+30
+
+47
+70
+42
+47
+51
+72
+85
+22
+53
+69
+82
+61
+40
+42
+48
+90
+26
+58
+56
+72
+81
+58
+56
+48
+55
+42
+31
+46
+31
+24
+67
+45
+53
+40
+45
+42
+48
+46
+41
+
+1
+
+,
+
+•
+
+See explanatory notes at end of table.
+
+1
+
+1
+1
+1
+1
+
+2
+2
+1
+1
+1
+1
+1
+1
+1
+1
+2
+2
+1
+1
+1
+1
+1
+1
+1
+1
+
+1
+1
+1
+
+3
+1
+1
+
+3
+1
+
+3
+2
+2
+1
+
+1
+
+33
+
+Table C-1.-CMRR reference database-Contlnued
+State
+
+Coal seam
+
+Mine 10
+
+Coal Mine Roof
+Rating (CMRR)
+
+Groundwater
+condition I
+
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+_. . .
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Pennsylvania
+Tennessee
+Utah . _. . . . . . . . . . . . .
+Utah
+Utah
+Utah
+Utah
+Virginia
+Virginia
+,.......
+Virginia
+Virginia
+Virginia
+Virginia ..
+Virginia
+West Virginia
+Do.
+Do.
+Do.
+Do.
+Do. .
+"
+,..
+Do.
+Do.
+Do.
+Do.
+. .. ".........
+Do.
+Do.
+Do.
+Do.
+Do. .
+,........
+Do.
+Do.
+Do.
+Do.
+Do.
+Do.
+Do.
+Do. . .. ,...........
+Do. .
+,........
+Do.
+Do.
+Do.
+Do.
+Do.
+Wyoming . . . . . . . . . . . . .
+
+Pittsburgh. . . . . . . . .
+Pittsburgh. . . . . . . . .
+Pittsburgh. . . . . . . .
+Pittsburgh. . . . . . . . .
+Lower Kittanning . . . .
+Upper Kittanning. . . .
+Sewickley . . . . . . . . .
+Upper Kittanning "
+. . do.
+Upper Freeport . . . . .
+. do
+,......
+. . do.
+....
+Sewickley. . . . . . . .
+Pittsburgh. . . . . . . . .
+Pittsburgh . . . . . . . . .
+Beech Grove. . . . . . .
+Castlegate
+Upper O'Connor ..
+Hiawatha
+Blind Canyon
+Wattis . . . . . . . . . . . .
+Dorchester
+Dorchester
+Jawbone. . . . . . . . . .
+Jawbone. . . . . . . . . .
+Pocahontas No.3. .
+Taggart. . . . . . . . . .
+Lower Banner . . . . . .
+Fire Creek. . . . . . . . .
+NO.2 Gas . . . . . . . . .
+. . do.
+......
+Pittsburgh. . . . . . . . .
+Pittsburgh. . . . . . . . .
+Upper Freeport . . . . .
+.. do.
+. . do.
+. . do,
+..
+Eagle
+Eagle
+Cedar Grove . . . . . . .
+. . do.
+....
+Eagle .. . . . . . . . . . .
+Campbell Creek
+.. do.
+Alma. . . . . . . . . . . . .
+Beckley
+Lower Kittanning. . . .
+Coalburg
+Coalburg
+Coalburg
+,
+Stockton. . . . . . . . . .
+Lower Cedar Grove . .
+Coalburg
+Pocahontas No.4. . .
+Upper Freeport .. . .
+. . do.
+. . do. . . . . . . . . . . . .
+Hanna
+
+31
+32
+33
+34
+35
+36
+37
+
+34
+
+1
+1
+1
+
+Do. Same as above.
+11 a Dry; 2 a damp; 3 • light drip; 4 • heavy drip; and 5 = flowing.
+
+39
+
+44
+36
+48
+
+1
+1
+
+56
+
+1
+
+54
+
+1
+
+38
+
+53
+
+38A
+39
+39A
+39B
+40
+41
+42
+43
+044
+45
+46
+47
+48
+49
+49A
+
+50
+33
+50
+32
+46
+40
+41
+49
+81
+65
+76
+81
+70
+53
+45
+65
+54
+78
+59
+45
+73
+63
+60
+40
+39
+45
+78
+38
+42
+54
+44
+
+2
+1
+3
+2
+3
+
+50
+50A
+51
+52
+53
+54
+55
+55A
+56
+57
+58
+
+58A
+58B
+
+sac
+
+59
+59A
+60
+60A
+61
+62
+63
+64
+65
+
+66
+67
+67A
+68
+
+69
+70
+71
+72
+73
+73A
+73B
+74
+
+1
+1
+1
+
+2
+1
+1
+1
+1
+1
+1
+
+1
+1
+
+1
+1
+1
+1
+
+4
+1
+1
+1
+1
+
+1
+1
+
+2
+1
+1
+
+5
+
+40
+48
+
+1
+
+55
+52
+38
+63
+53
+31
+96
+
+1
+1
+
+53
+43
+75
+
+36
+74
+60
+39
+39
+
+1
+
+1
+
+3
+2
+1
+
+1
+
+2
+1
+1
+2
+2
+2
+1
+
+2
+
+66
+
+1
+
+37
+
+1
+
+34
+
+DATE
+
+MINE
+
+---'-
+
+LOCATlON,__A",LA=BAMA=
+
+PAGE_I_ OF _ I CMRR.-...!L
+
+COAL SEAM _-"B""LU::>E'-C::::R,..[""EI(~
+
+Urft
+
+s....
+
+No.
+
+Thdln..
+
+log
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UoWI
+
+NAME
+
+_
+
+_
+...
+StnnvtI> Senoitivity
+
+Unit
+Raling
+
+llioco.
+I D.
+A.
+
+NOJ"'f~tion
+
+2.5
+
+3
+
+2
+
+3
+
+a.
+
+3Oi"
+
+73
+
+c.
+
+CONTACT IM~.
+A.
+4
+
+a.
+
+3
+
+SiJrrt~
+
+24;"
+
+-Itfl
+3
+
+3
+
+3.5
+
+'.5
+
+66
+
+c
+
+CONTACT ~?~
+A.
+
+4
+
+4
+
+a.
+
+4
+
+72in
+
+No infOl"".tion
+
+38
+
+c.
+
+CONTACT Ii\l:~
+R..h
+
+18 in
+
+a.
+
+3.5
+
+..--..
+
+c.
+
+~-·C·O·N·T·A·C·T·~II!:Ji!l!;J~.; ..-----'m!\:'lilllll:t~I!!I~~!~:'::.I!I!~~:III~~klll!<!:l!l!:.t!l!~;/!IE·~------
+
+--,~·I!II;~:1i!I11!!1~?!j~!!I;~ ...---'.lll~\III:~:III.(~"\\("~:II).~lIIn·h·:i...:t·:~ ~I I ~tl l }.(lI t·7~(
+
+3.5
+
+A.
+
+36,."
+
+5
+
+2
+
+A.
+
+1.5
+
+25
+
+4
+
+a
+
+3.5
+
+57
+
+c.
+
+DATE
+
+_
+
+MINE
+
+LOCATION_"'-'A""LA""BAMA=
+
+~2
+
+PAGE_I_ OF _ I CMRR---lQ...
+
+COAL SEAM __B~L::!U.!:..E~C~RE~E~I(
+
+_
+
+Is·...
+No. Thdln.. lOll
+UoWI
+
+[)eoa;ption
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UoWI
+
+NAME
+
+S"-,,,
+
+Moistlle
+~ivity
+
+Disco
+I.D.
+
+Des~lion
+
+Cohesion R~na.
+
+Spocing
+
+Penis1ence
+LA~""iVert
+
+OrientatIOn
+
+Sl.... e
+
+Unit
+Rating
+
+~
+
+A
+a.
+
+3
+
+C.
+
+CONTACT HtJ
+2
+
+24 ill
+
+II
+
+P?
+
+SMtd.,_
+
+A.
+1
+
+1
+
+[/)0:;::\"" ·:t/ti··
+
+'f'/).:;;
+No infOlm.tion
+
+3
+
+2.5
+
+2
+
+.•.•••) . ':':'!\
+
+3
+
+a,
+
+n
+
+c,
+
+CONTACT It\ti
+
+,
+
+24 in
+
+I{,):;'·::::;, I"~"~ """""., 1,'0"""",",
+Si1l.,..-
+
+3
+
+7
+
+::' ~:~ :O:/",i
+
+",:,,:,::.(,
+
+A.
+
+/kJdaltfl
+
+1
+
+I
+
+7
+
+,
+
+a,
+
+Joi"t.
+
+3
+
+3
+
+7
+
+7
+
+C.
+
+'
+
+, ',: 'i'>::':':."'.;.'
+66
+
+35
+DATE
+
+MINE
+
+_ LOCATION_-"-CO"-'L"'O""RA""O.=..O
+
+....::3~
+
+COAL SEAM _---"MAX=W:.=.E"'LL'--
+
+PAGE_I_ OF _ I CMRR~
+_
+
+UNIT
+Unit
+
+Unit
+
+No
+
+~.
+
+Strip
+Log
+
+Desaif,Jtion
+
+SlreJlylh
+
+Moistwe
+
+DIsco
+
+SenSI(i .... lty
+
+10
+A
+
+D,.wrocA
+
+24 in
+
+35
+
+B
+C
+
+CONTACT
+
+:.'"
+A.
+
+36 in
+
+ShoJe
+
+3
+
+B
+C
+
+CONTACT
+
+: ~;. :.
+
+:.:.: ....
+
+,
+A
+
+60;"
+
+O'.tMIOC'
+
+B
+
+35
+
+C
+
+DATE
+
+_
+
+MINE
+
+---..:4=--
+
+LOCATION_-"-C"-'OL"'O.:.:<RA""O"'-O
+
+_
+
+COAL SEAM _-'O~Sl='EAM""_
+
+_
+
+UNIT
+Unit
+No.
+
+Unit
+
+Thodo.net.
+
+3
+
+48;"
+
+SUlp
+Log
+
+De!IIalption
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+Suenyth
+
+MOlsl..e
+Sensiti.. itv
+
+3
+
+I
+
+OISCO
+
+10
+A
+
+Sih.,~
+
+PAGE_I_ OF _ I CMRR~
+
+D~crilJ(lon
+
+Cohesion
+
+Rough·
+ness
+
+Spacing
+
+Persistence
+La(eratVen
+
+No mlclm.lJon
+
+3
+
+25
+
+2
+
+3
+
+Orient al ion
+Stnlle
+Dip
+
+B
+
+Unit
+Rating
+
+58
+
+C.
+
+..
+':-c:.'' ':'.:..':' ,::'o":j:.{
+""""'"".,.,..." ·'.::''::fi)·:'
+
+CONTACT
+A
+
+2
+
+72 in
+
+Coal
+
+<I
+
+I
+
+No m/cumlllion
+
+35
+
+1.5
+
+<I
+
+<I
+
+B
+
+38
+
+C.
+
+:::.=:::'.:
+
+CONTACT
+A
+1
+
+48 in
+
+Mud.rone,
+~.,bofl.CtJOIJ'
+
+3
+
+1
+
+B
+C
+
+5jch
+
+<I
+
+2.5
+
+5
+
+""iii:':. i'
+
+<I
+
+34
+
+36
+
+DATE
+
+MINE
+
+--=-5
+
+LOCATION
+
+COLORADO
+
+PAGE_1_ OF _1 CMRR_SI_
+
+COAL SEAM _=-D-=S""EAM=-
+
+_
+
+UNIT
+Unic
+
+Unic
+
+No.
+
+1l'OcIu-.
+
+NAME,
+
+_
+
+UNIT DISCONTINUITIES
+
+.s...
+
+Unit
+Rating
+
+Lov
+
+A.
+
+5
+
+B.
+
+c.
+CONTACT ~l.
+
+..:....;: ....
+
+?-.::-
+
+.
+
+A,
+
+4
+
+...
+3
+
+48 in
+
+3
+
+No infomNrion
+
+3
+
+'.5
+
+B.
+
+58
+
+C.
+
+CONTACTW
+
+A.
+
+3
+
+3
+
+No inlonn.tion
+
+5
+
+'.5
+
+B.
+C
+
+CONTACT
+
+ll!¥I.
+
+48;"
+
+B.
+
+c.
+bi""""""
+
+r:ilt¥@
+
+CONTACT.
+
+--.
+---
+
+11;"
+
+DATE
+
+MINE
+
+A.
+3
+
+No inft1JnrNtion
+
+C.
+
+LOCATION--"C""OL."O""RA""DO::...-
+
+--'6~
+
+_
+
+Urit
+
+PAGE_l_ OF _1 CMRR----ZL.
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+No.
+
+5
+
+B.
+
+COAL SEAM _....:\/~A~D6~E
+
+Unic
+
+'.5
+
+Slr~
+L"Il
+
+Disco.
+1.0.
+
+Unit
+Rating
+
+A,
+
+3
+
+B,
+
+c.
+CONTACT
+
+Rii1
+
+72 in
+
+36 in
+
+Sh_
+
+,
+
+A.
+
+•
+
+C.
+
+3.5
+
+3
+
+'.5
+
+3
+
+B
+
+65
+
+I;
+A,
+
+L.".'n.tion
+
+B.
+
+Jointl
+
+C,
+
+.
+
+.
+
+..
+
+.
+
+62
+
+37
+DATE
+
+MINE
+
+......:..7
+
+PAGE_I_ OF _ I CMRR~
+
+LOCATlON_---!lc!o.l~l1~N~OI!..:!S
+
+COAL SEAM _""HE""R::,:.RI:.:;N:....;N:.:.:0,.,......:6'--
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+Disco.
+1.0.
+
+1.5
+
+A.
+360 in
+
+1.5
+
+3
+
+3
+
+s.
+
+2
+
+Unit
+Rating
+
+77
+
+c.
+
+72 in
+
+s.
+
+1,5
+
+c,
+CONTACT
+
+N
+
+.t1~
+
+24 in
+
+2
+
+4
+
+A.
+
+-1IfI
+
+4
+
+3
+
+4
+
+2
+
+s,
+
+Jc.,,'
+
+3
+
+3
+
+5
+
+4
+
+27
+
+C,
+
+8
+MINE _ _ _~
+
+DATE
+
+NAME
+
+HERRIN NO. 6
+
+COAL SEAM
+
+UNIT
+UrWI
+No,
+
+UrWI
+~
+
+PAGE_I_ OF _ I CMRR..lL
+
+LOCATlON_---!.!ll",:l..!.:IN~O~IS:!..._
+
+Sl~
+Log
+
+~
+
+_
+
+UNIT DISCONTINUITIES
+Strw>gth
+
+Maiot....
+
+_
+
+.... y
+
+Diooo.
+I,D.
+
+Unit
+Rating
+
+A.
+
+s,
+
+3
+
+c.
+CONTACT ft):~
+:0. "::~ .
+
+A.
+180m
+
+SlIM
+
+4
+
+2
+
+3
+
+3
+
+4
+
+s
+
+36
+
+c.
+CONTACT
+
+r;:i\1
+A,
+
+68 in
+
+SlIM
+
+4
+
+3
+
+s.
+c.
+
+3
+
+3
+
+5
+
+25
+
+38
+DATE
+
+MINE
+
+---=:.9
+
+LOCATION
+
+ILLINOIS
+
+PAGE_I_ OF _1 CMRR....&-
+
+COAL SEAM _....:H..:l:E~RR"-'I"'"Il....:II~O"'_.-"6'--
+
+NAME
+
+_
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+
+Unit
+Rating
+
+A.
+
+B.
+C.
+
+A.
+
+B.
+C.
+
+300 in
+
+3
+
+A.
+
+She...
+
+3.5
+
+2
+
+2
+
+3
+
+B.
+
+~ng
+
+3
+
+3
+
+2
+
+2.5
+
+53
+
+C.
+
+DATE
+
+MINE
+
+.....1-"-O
+
+LOCATlON----'I-"-LL"-'I"'-NO"-'I""S
+
+PAGE_l_ OF _1 CMRR--...2i..
+
+COAL SEAM _.:,:,HE""R:::.R""'IIl:..IIO=.:......:6~
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unit
+No
+
+Unit
+
+Strip
+
+~
+
+~
+
+NAME
+
+A.
+
+~Iion
+
+CotIesion
+
+Joint.
+
+2
+
+_.
+
+utniV....
+
+3
+
+4
+
+fIcuvh· Sp..,.,..
+
+pl!ll"'listenoe
+
+Orient.llOn
+!l'Ip
+Sl'*e
+
+B.
+
+Unit
+Rating
+
+85
+
+C.
+CONTACT ~>~i
+
+3ain
+
+\J::::P
+_.bled
+
+3
+
+·;::~:9r.:1::·
+
+A.
+
+Joint.
+
+3
+
+3
+
+4
+
+3
+
+B.
+
+SlJddng
+
+3
+
+2
+
+2.5
+
+4
+
+Ir(>":::('"
+42
+
+C
+
+24 in
+
+.••:.c....,..,••. ;•.
+
+W+?>~
+
+CONTACT tt!~
+
+_ . groy
+
+3
+
+A.
+
+She"'.
+
+B
+
+-ng
+
+c.
+
+3
+
+2
+
+2
+
+:+Hi/ .\.~'~):::: :;: f ..
+
+3
+60
+
+39
+DATE
+
+MINE
+
+LOCATION
+
+~lO~A
+
+ILLINOIS
+
+COAL SEAM _""'HE""R.".R""'N'-'N""O:.:,.,-'6'--
+
+_
+
+UNIT
+um
+No
+
+_
+
+um
+
+PAGE_l_ OF _ I CMRR-.R
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+....
+log
+
+Diooo
+
+Unit
+Rating
+
+I.D.
+A.
+
+B
+
+c.
+
+A.
+
+Joinr,
+
+3
+
+B.
+
+85
+
+C.
+
+-.-
+
+36 in
+
+DATE
+
+MINE
+
+A.
+
+Jaint.
+
+B.
+
+3
+
+::.:l1'--
+
+_
+
+LOCATION
+
+um
+
+S'"
+Log
+
+:/.5
+
+--'I""L""LI:.:.;N""O:.::IS'-_
+
+UNIT
+_
+
+•
+
+3
+
+3
+.:/
+
+C.
+
+COAL SEAM _~H~ER~Rc!,;IN~N.:!.O,~6
+
+Uno!
+No
+
+3
+
+PAGE_l_ OF _ I CMRR----E.!....
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+StrenQIh
+
+MoiI1:we
+SenoitiYil y
+
+Dttco.
+
+Unit
+Rating
+
+I. D.
+A
+
+B
+
+CONTACT
+
+;Y¥
+
+720 in
+
+-."..,
+
+3
+
+B
+
+65
+
+C.
+CONTACT R\~
+
+A.
+8
+
+In
+
+CoM
+
+•
+
+B
+C
+
+No infOl'r'Mtiott
+
+•
+
+3
+50
+
+40
+
+DATE
+
+MINE
+
+~1...
+2 ,--
+
+PAGE_I_ OF _I CMRR---iQ..
+
+LOCATION_..!.!IL~L..!.!I":>oO.!.:IS,--
+
+COAL SEAM _..:.;H""ER""R'"'-I"-"..:.;""'-O.:.,.
+. ..:6
+
+NAME
+
+_
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Dioco.
+1.0
+
+Unit
+Rating
+
+~Iion
+
+A.
+B.
+
+····-.t
+
+··j1C·O·NT·A·C·T'tf!l!l~~". . . .
+
+C.
+
+h~
+A.
+
+B.
+
+c.
+
+S_._"";'h
+
+Min
+
+~,t"",
+
+3
+
+3
+
+B.
+
+Joint.
+
+3
+
+4
+
+2
+
+C.
+
+DATE
+
+MINE
+
+---'1...2"'-A
+
+LOCATION,_-.:.:IL'--"L...,I".:.=O""IS"--
+
+PAGE_I_ OF _ I CMRR---R.
+
+COAL SEAM _--'-"HE""R",R.o..:I"~"O""'.'--"-6
+
+_
+
+UniI
+
+Thid<neo.
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unit
+No
+
+NAME
+
+Isl~
+
+Unit
+Rating
+
+Disco
+1.0.
+
+Log
+
+A.
+
+B.
+C.
+CONTACT
+
+-/m
+A.
+
+2
+
+60;"
+
+S_
+
+3
+
+4
+
+B.
+
+_ng
+Jom'
+
+Wtf4'if' .~~\?;:: ,..... ..•....... ..,.
+
+H';:J'~M
+2
+
+3
+
+5
+
+3
+
+3
+
+2
+
+..
+
+"
+
+4
+47
+
+C
+
+CONTACT ~:~~
+A.
+
+36;"
+
+~.gr• .,
+
+3
+
+3
+
+_ng
+
+~>:Li:\:: •.
+
+fi.\·:;l!
+2
+
+3
+
+5
+
+B.
+
+Jain"
+
+2
+
+3
+
+2
+
+c.
+
+Joint.
+
+2
+
+3
+
+2
+
+4
+
+·:'V» ·;;iA:·::'.
+
+41
+DATE
+
+MINE
+
+LOCATION,---..:K£=NT:..=UC:=.;O"-'-
+
+---:.:13=--
+
+PAGE_l_ OF _ 1 CMRR~
+
+COAL SEAM _~LOW=[,,-R~[""LIailJ=""RN"--
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+un.
+
+un.
+
+,~
+
+Dooc:o.
+
+No.
+
+~
+
+Log
+
+1.0
+
+Unit
+Raling
+
+A.
+
+B
+C
+
+A
+
+1
+
+140
+
+3.5
+
+1
+
+B.
+
+48
+
+C.
+
+DATE
+
+MINE
+
+....13""A'---
+
+_
+
+LOCATION_.:>.KI""N:.:..TUC=K.:...T
+
+COAL SEAM _-"LOW=["-R~[""LIailJ=R:.:.:.N=---
+
+PAGE_l_ OF _ 1 CMRR---1Q..
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+0;"""
+
+10
+
+Desaiptian
+
+Rough
+
+C_ _.' $p8cinv
+
+Lm_=
+PW'Iis1:
+
+Orient_ion
+
+I-""StriL~e==""Dip""'-
+
+Unit
+Rating
+
+A.
+
+B.
+
+C.
+CONTACT
+
+ttit
+A
+
+1.5
+
+B4i"
+
+IntKt lock
+
+B.
+
+96
+
+C.
+
+CONTACT
+
+I)';:i!
+
+."""".,.,,
+A.
+
+361"
+
+1
+
+B.
+
+c.
+
+1
+
+3
+
+"::":""".'..>"':
+
+35
+67
+
+42
+
+DATE
+
+MINE
+
+-'-1..:..4
+
+LOCATION_---:;K""EN""'T-"'UC::.:;K:.:..Y
+
+PAGE_1_ OF _1 CMRR--.f.§...
+
+COAL SEAM __HAZAR==D,-,N""O,,-,-"4'--
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+Unit
+Rating
+
+A.
+
+B.
+
+c.
+
+A.
+
+B.
+
+2
+
+480;"
+
+3
+
+Croul»d
+
+3
+
+72
+
+2
+
+3
+
+A.
+
+3
+
+J
+
+3
+
+3
+
+B.
+
+3
+
+3
+
+5
+
+3
+
+c.
+CONTACT
+
+72;"
+
+4
+
+SMJIo. fo'"
+
+2
+
+28
+
+C
+
+DATE
+
+MINE
+
+~1.::!.5
+
+PAGE_1_ OF _1 CMRR~
+
+LOCATION_----:I(~E~NT~lJC:l:::I(Y~
+
+COAL SEAM _-="""Al""l"'-'::,:NS<--
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+llioco.
+
+I D.
+A.
+
+B.
+C.
+CONTACT
+
+W~
+A.
+
+B,
+
+C.
+
+it+i$; ktt:*tf.
+A.
+
+720 in
+
+15-. fouilo
+
+3
+
+3.5
+
+B.
+C.
+
+2
+
+J
+
+4
+
+Unit
+Rating
+
+43
+
+DATE,
+
+MINE,
+
+_
+
+...!1~6
+
+COAL SEAM _-,HA~RlAN=
+
+_
+
+UniI
+
+'rip
+
+~
+
+~.
+
+Lou
+
+PAGE_I_ OF _ I CMRR-.2§...
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UniI
+
+_
+
+LOCATION,_~I::E~"~TlJC~I::Y.:....-
+
+Sttengt!l
+
+..........
+Sonoiti"y
+
+lMoo,
+I,D,
+
+Dec:ripIGl
+
+Unit
+Rating
+
+A,
+
+B.
+
+c,
+
+, 5
+
+C",ubed
+
+3
+
+3
+
+Sic"
+
+4
+
+2
+
+B.
+
+c.
+
+A,
+
+B.
+
+3
+
+36
+
+c.
+
+DATE
+
+MINE
+
+~I6A=-
+
+COAL SEAM _-'HA=RLA=::."
+
+_
+
+UNIT
+UniI
+
+UniI
+
+~,
+
+~
+
+Is trip
+Lou
+
+PAGE_I_ OF _ I CMRR--...ll....
+
+LOCATION_,::,I::E~"~TlJC~I::.!...Y
+
+Sttengt!l
+
+_i..
+
+NAME
+
+UNIT DISCONTINUITIES
+
+.._....
+
+lMoo
+
+y
+
+I D.
+
+_
+
+Unit
+Rating
+
+A,
+
+B
+
+C
+CONTACT ~~m
+A
+
+B.
+
+180jfl
+
+2
+
+B.
+
+C.
+
+72
+
+44
+
+DATE
+
+MINE,
+
+---"'17'--
+
+PAGE_l_ OF _1 CMRR~
+
+LOCATION---::I(""EH"-'T-"'UC""I('f"--
+
+COAL SEAM _-'HAll=l.AII==-
+
+NAME
+
+_
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+
+Unit
+Rating
+
+A.
+B.
+
+C.
+
+1.5
+
+A.
+
+lUin
+
+B.
+C.
+
+36 in
+
+A.
+
+2
+
+B.
+
+1.5
+
+2.5
+
+3
+2
+
+3
+
+72
+
+C.
+
+DATE
+
+MINE
+
+LOCATlON_ _~I([~H:..:.TUC=I('f~
+
+---"'17""A:--
+
+COAL SEAM _-'HA=R=l.AII.:.:-
+
+PAGE_l_ OF _1 CMRR~
+_
+
+UNIT
+
+NAME,
+
+_
+
+UNIT DISCONTINUITIES
+M-....
+
+strw>gth Senoitivily
+
+Dioco.
+I D.
+
+Unit
+Rating
+
+A.
+
+B.
+C,
+
+CONTACT.
+A.
+
+B
+
+c
+
+~-t--~!!Il!!I
+..- - - - ~~~~ ,'~r~
+.,"~,",.~"', .~,:~.,; :'~>:::-;~t.~(
+!II!'' :.'~ ,.-:,':.,P
+~,: .'.'.,:~.,!I !,~..'.:~,!:.~:~:
+,I",..!1!!
+,":. .- - - - CONTACT ~:~1
+"'!II!.,','.".>
+;.II]I!,
+..,•.,.,.:,'
+. ..
+
+,',',',',.,'..."
+":!I!!!. ,. :':!!!!."'
+.. I!!!,,":.> ..'
+
+',
+
+r
+
+A.
+
+2.5
+
+B.
+C.
+
+- -. .- ;
+2
+
+3
+
+lIIIII!IIIIr"--"'IIIII!I~~IIIIII,IIII!II"lIIIIII!lIII!IIIIli!!I!!lfl
+\ltffii~.¥Y \:~i1/ttt ;?}¥iJ&,t~\~~
+:1
+
+63
+
+45
+DATE,
+
+_
+
+MINE
+
+----!.CIB~
+
+_
+
+LOCA TION,_---!::K:=.EN~T~U:;:.C~~y'__
+
+_
+
+COAL SEAM _~A~LHA~
+
+_
+
+PAGE_I_ OF _ I CMRR--.J.L
+
+NAME,
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Suellgth
+
+Moisture
+SeflSiliyily
+
+CISCO.
+
+Cohesion
+
+10
+
+Rough-
+
+nen
+
+Spacing
+
+~:~.: t-..,S""lrik.;;o'-'~e-l='.::.:I"'ion:.;Dip"'--
+
+Unit
+Rating
+
+A,
+
+B,
+C
+CONTACT
+
+",:'
+
+A
+
+B,
+
+C_
+CONTACT
+
+f.::(
+
+!2TI'::
+3
+
+240 in
+
+A
+
+2
+
+B
+
+2
+
+3
+
+4
+
+3
+
+3
+
+3
+
+56
+
+C
+
+DATE
+
+_
+
+MINE
+
+....!1.:!..9
+
+_
+
+COAL SEAM _.!o.lOll~E~R....!E~l:::>!KH~O~RN:.:...._
+
+_
+
+Unit
+Thclu1es.
+
+Strip
+
+LOll
+
+Oesaiption
+
+PAGE_I_ OF _1 CMRR~
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+linn
+No
+
+_
+
+LOCATION_-----!::K~EN~T~U~CK::..:Y
+
+StJElIlglh
+
+Moisture
+Sel!llivll'f
+
+DIsco
+10
+
+Unit
+Rating
+
+Rouyllness
+
+OesCl"l~tiQIl
+
+B
+
+C
+CONTACT
+
+1<:'
+A
+
+B
+C
+
+'-':-l:<:i-'
+
+CONTACT
+A
+
+'20 in
+
+2
+
+B
+C
+
+35
+
+3
+
+4
+
+4
+48
+
+46
+
+DATE
+
+MINE
+
+----"-'zO'---
+
+LOCATION_--'HA=RY'-"l.1I"-'.H"-'O'---
+
+_
+
+COAL SEAM _~UC!:.PP!..!E~R'-F~R~Eo=.E!..!PO~R~T
+
+_
+
+UNIT
+
+PAGE_1_ OF _ l CMRR..2L
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+_.
+
+Rough.
+
+Disco
+10.
+
+Unt
+No
+
+Unrt
+Rating
+
+A.
+
+C
+CONTACT ~fj.
+
+25
+
+3
+
+A
+
+1.5
+
+/SO ..
+
+2
+
+B.
+
+80
+
+C.
+CONTACT t?;~
+A.
+
+50 ..
+
+B.
+
+3
+
+Jamt.
+
+.
+
+3
+
+5
+
+3.5
+
+3
+
+2
+
+2
+
+32
+
+C
+
+DATE
+
+_
+
+MINE
+
+--"'ZO:::.A:....-
+
+_ LOCATION._--:..::
+HAc.::.R:..;.Y-"'l.1I-"'H"'-O
+
+_
+
+COAL SEAM _~UP!..!P_=E~R....!.Fll~E!:.!Eo!..PO~R~T
+
+_
+
+UNIT
+Unt
+No
+
+Unit
+
+ThM:i<neo.
+
+Strip
+log
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+0;.00
+
+Oe:saiption
+
+CohesOJn
+
+ROUQh·
+
+SpocO>g
+
+-"11
+
+3
+
+3
+
+5
+
+-"11
+
+3
+
+3
+
+-"11
+
+3
+
+10.
+A
+
+SIWo. I"Y
+
+30 in
+
+PAGE_1_ OF _1 CMRR--!L
+
+B.
+
+3
+
+Unrt
+Rating
+
+C
+CONTACT
+
+37
+
+:::;·:::·::::.:,~::t:·::::
+
+~W;:
+
+li.·(/,U% "'q'':'i'W!'"
+
+.::;.'.::: :~~: ;"
+
+A
+
+.
+
+~, ..M>c.t
+
+B.
+
+2.25
+
+H/}I%
+
+.~~f.'"!:~:
+
+5
+
+42
+
+C.
+CONTACT
+
+t1%
+A
+
+35 ill
+
+s_. bl«i
+
+2.5
+
+2
+
+B
+C
+
+!i(~:'):""
+3
+
+5
+
+4
+44
+
+48
+
+OATE
+
+MINE
+
+-"2:..3
+
+_
+
+LOCATION_---'O"'Hc.:..;10"--
+
+COAL SEAM _...;C""LA"-"-"RI:..::O::..:."...;4"'A
+
+NAME
+
+_
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+Dosco.
+
+C"'f" OIWJ •
+
+36",
+
+PAGE_l_ OF _1 CMRR_3_1_
+
+5
+
+.n~"M
+
+5
+
+ID
+
+Desaipticn
+
+A
+
+Sicb
+
+P..-<enoo
+utenf,:Ven
+4
+
+Unit
+Rating
+
+Onenletm
+
+s,...
+
+~
+
+2
+
+5
+
+B.
+
+29
+
+aScII.
+
+C
+CONTACT ~~
+A.
+
+NoduliJ.
+
+15
+
+2
+
+2
+
+3
+
+um..,~.
+
+m., ..... .,11
+
+72 in
+
+-...
+
+B
+
+83
+
+C.
+CONTACT ~;~
+
+~~~t~¥t
+S_,
+
+1MnJ.,..,ed with
+coM rt,....
+
+72'-"
+
+4
+
+A.
+
+-"fI
+
+3
+
+3
+
+5
+
+3
+
+B
+
+Sip.
+
+4
+
+2
+
+2
+
+3
+
+37
+
+C.
+
+OATE
+
+_
+
+MINE
+
+-"'24"---
+
+LOCATION__O~H~I~O
+
+_
+
+_
+
+COAL SEAM _~CLA=R..!..llO~":....4::.:A"___
+
+_
+
+UNIT
+
+PAGE_I_ OF _ I CMRR--?.L
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+Unit
+Rating
+
+[);sec
+
+Deaiption
+
+I D.
+A
+
+SMJd"~. roof of
+(01
+
+2
+
+3
+
+3
+
+3
+
+3
+
+B
+
+C.
+CONTACT
+
+ItK
+
+!),t;·
+
+!/;:Miii
+4
+
+3
+
+B
+
+Jomt,
+
+3
+
+3
+
+3 5
+
+3
+
+.,.,...
+
+.,., ".. "..,
+
+)·t~1~f.-i;J/
+
+2
+27
+
+3
+
+C
+
+CONTACT
+
+60 in
+
+kW;
+
+...
+
+SMdltone. c"'r
+
+,r,ittge'. coM
+
+.,,.
+
+A.
+
+3
+
+3
+
+B
+
+C
+
+-"fI
+
+ki:,:· '{)})
+
+Ft):::/·
+3
+2
+
+2 5
+
+5
+
+4
+
+2
+
+2
+
+...
+
+:-.c,., ..'
+
+. ':0-
+
+", ..,.,.",
+
+.. .
+
+32
+
+:.~
+
+49
+DATE
+
+MINE
+
+--"2..::.S
+
+_
+
+PAGE_I_ OF _1 CMRR..!Z.......
+
+LOCATION_----:O~H~ro~
+
+COAL SEAM _-'-p.....ln'--'-"S"'BU""Il""GH:.:-
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+u...n
+
+Strip
+
+lla<:o
+
+TlWci<nM.
+
+Log
+
+10.
+
+Unit
+Rating
+
+....
+
+Rough.
+
+A.
+
+e
+C.
+CONTACT ~
+4
+
+A.
+
+e.
+
+3t5 in
+
+100
+
+C
+CONTACT ~i~
+~"'.' '.;
+
+A.
+
+CJ.y·'one. ......
+
+<18 in
+
+slCM".,jdtHJ
+
+5
+
+4
+
+Sic••
+
+e
+
+3
+
+2
+
+5
+
+3
+
+1.5
+
+5
+
+C
+
+DATE
+
+MINE
+
+-.:2""'S::..:.A
+
+LOCATION_-=OH.:.,:I..::.O
+
+_
+
+PAGE_I_ OF _ I CMRR~
+
+COAL SEAM _--'P-'I..:..TT.:..:S"'B""UIl.;.:G""H
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+lMoo
+10
+
+Unit
+Rating
+
+Rough.
+
+De:scriphon
+
+A
+
+e
+C
+
+CONTACT
+
+~f'
+A
+Ljme.'~. wit"
+
+36 in
+
+cMr
+
+"""'fJ'II"
+
+3
+
+2
+
+e
+
+-"Il
+
+fiHtHN
+2
+
+2
+
+3
+
+'.",,':',
+"':':":""",'"",. ":ir;'8W':
+
+;j}J\44iJ
+
+2
+
+63
+
+C
+CONTACT
+
+'0,",;:):'
+
+f{}
+A.
+
+Ct.y.ton.. UJfr
+",,;'/1 'trwutone
+
+_It..
+
+5
+
+Slclt.
+
+3
+3
+
+3
+
+c
+
+15
+
+.':)
+
+":', ::.:::
+
+)',',"
+
+;,",
+
+,;>i)(
+
+5
+5
+
+4
+
+J2
+
+50
+DATE
+
+MINE
+
+~26:!.-
+
+_
+
+LOCATION_--'P'-'E"'-NN:.:.,:S'-'-Y"'-lV:.:;A::..:.N.:..:.IA'---
+
+COAL SEAM _--"-'lOW=ER~FR",E""E"'POo«R'-'-T
+
+PAGE_1_ OF _1 CMRR..2L
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+Diaca.
+
+Unit
+Rating
+
+10.
+
+3
+
+A.
+
+3t1in
+
+3
+
+5
+
+4
+
+B.
+
+4
+
+35
+
+c.
+
+CONTACT . .
+
+24'"
+
+7.5
+
+A.
+
+7.5
+
+3
+
+3.5
+
+4
+
+B.
+
+7.5
+
+3
+
+3
+
+4
+
+3
+
+3
+
+5
+
+4
+
+73
+
+c.
+
+~_+C.O.NT_A.C.T.~iiii:':iii··.
+
+.ii'·~
+.'.. .
+·~~'.li@:; ~lijj
+A.
+
+ShM• •,.,
+';'11 ....-d.tOlW
+
+36 in
+
+B.
+
+3
+
+.tn""f1III'
+
+c.
+
+DATE
+
+MINE
+
+---=2:.::6A:..:...-
+
+LOCATION
+
+PENNSYLVANIA
+
+PAGE_1_ OF _1 CMRR---!Q...
+
+COAL SEAM _""lOW=ER"-'-FR".,E""E.:..;PO""R:.:..T
+
+_
+
+UNIT
+u-.iI
+
+UnilI
+
+No.
+
+Thic:lu>eI
+
+Isl~
+
+_
+
+UNIT DISCONTINUITIES
+Maid...
+Strength Sensil,viI y
+
+LOV
+
+NAME
+
+Daco
+I D.
+
+A.
+B.
+
+c.
+
+CONTACT
+
+II
+A.
+
+B.
+
+c.
+
+tW1tW~ M;m*:~H1ii lit
+A.
+
+744- ill
+
+SlIM. pM,.,
+
+3
+
+B.
+
+c.
+
+3
+
+3
+
+5
+
+3
+
+Unit
+Rating
+
+51
+DATE
+
+MINE
+
+LOCATION
+
+~2~6B!!..-
+
+PENNSYLVANIA
+
+PAGE_l_ OF _1 CMRR-.&.
+
+COAL SEAM _~LllW=E.::.R...:.FR.::.E~E:.:..PO~R:.:.T
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+3
+
+A.
+
+3.5
+
+3IJ in
+
+A.
+
+28
+
+_ng
+
+I~.
+
+B.
+
+2
+
+38;"
+
+3
+
+B.
+
+CONTACT
+
+Unit
+Rating
+
+3
+
+2.5
+
+3
+
+3
+
+2.5
+
+3
+
+3
+
+3
+
+".5
+
+C.
+
+"
+
+"
+
+56
+
+CONTACT I~
+A
+
+B.
+
+3
+
+51;"
+
+"2
+
+C.
+
+DATE
+
+MINE
+
+----'2"-'7
+
+COAL SEAM
+
+llJllER I(ITIANNING
+
+LOCATlON_-'-'PE"'-N:.:.:N.=..SY:..::L'-"VA'-"N:.:.I:.:.A
+NAME
+
+UNIT
+Uri<
+No.
+
+Uri<
+
+Sl~
+
+~.
+
+Log
+
+o-a;ption
+
+PAGE_l_ OF _1 CMRR-R.
+_
+
+UNIT DISCONTINUITIES
+Mai:I1we
+
+SI,8'lgth s..oitivily
+
+Disco
+1.0.
+
+Unit
+Rating
+
+A.
+
+B
+
+3
+
+C.
+CONTACT Et~h~
+~:~
+
+A
+
+5
+
+3
+
+2
+
+B
+
+5
+
+'"
+
+C.
+
+CONTACTS~
+A.
+
+B4 in
+
+7.5
+
+B
+
+C.
+
+2
+
+3
+
+50
+
+52
+DATE
+
+MINE
+
+---=2o.:8'--
+
+LOCATION
+
+PAGE_l_ OF _1 CMRR~
+
+PENNSYLVANIA
+
+COAL SEAM _.:O.:SEW=.:..!.:IC:o:::IQ=.!E:.:.Y
+
+_
+
+UNIT
+Unit
+
+Unit
+
+No
+
+~
+
+NAME
+
+_once
+
+UNIT DISCONTINUITIES
+
+trip
+Lag
+
+Strw>gch
+
+..........
+
+_\lily
+
+DioGo.
+1.0.
+
+Oeo<riplian
+
+c_ .-
+
+Rough.
+
+Sp-*'II
+
+..
+
+lAt~v
+
+Orient.tian
+SlIi<.
+Dip
+
+Unit
+Rating
+
+A.
+
+3
+
+B.
+C.
+
+CONTACT
+
+lUin
+
+Z
+
+B.
+
+-.
+
+...".
+Z
+
+3
+
+4
+
+C.
+-
+
+CONTACT
+
+0.
+
+~"':.-::'''.~
+
+."
+. ':;
+
+K ;" ~";:~ .... -:;;;:Ii"i<~ ."';.~~
+
+.~~~.
+A.
+
+7Zin
+
+B.
+
+3
+
+C.
+
+DATE
+
+MINE
+
+---'='29'--
+
+_
+
+LOCATION _ _--'P-=E""NN:.::S.:.:YL:.:.V~AN"_'I.:;:.A
+
+COAL SEAM _-'-PI...,n..:,.S=-=B""UR""6H::.:...
+
+_
+
+UNIT
+Unit
+
+Unit
+
+No.
+
+~
+
+5
+
+IZOin
+
+CONTACT
+
+4
+
+CONTACT
+
+_
+
+DioGo
+
+Unit
+Rating
+
+1.0.
+
+-
+
+4in
+
+NAME
+
+UNIT DISCONTINUITIES
+
+Strip
+Lag
+
+,:-:::::
+~~
+
+PAGE_l_ OF _ I CMRR~
+
+_. -
+
+5
+
+A.
+
+3.5
+
+1.5
+
+B.
+
+47
+
+C.
+
+A.
+
+1.5
+
+No i"fonrNtion
+
+B.
+C.
+
+•
+
+Z
+
+A.
+
+3.5
+
+IS in
+
+5
+
+1.5
+
+B.
+
+47
+
+C.
+
+CONTACT
+
+II
+
+8in
+
+B.
+
+Ct»l
+
+51
+
+CONTACT ~I
+:":-:".
+
+"ill
+
+-
+
+7.5
+3.5
+
+B.
+
+C.
+
+Jaint.
+
+Z
+
+3
+
+47
+
+53
+DATE.
+
+_
+
+MINE.
+
+~30=--
+
+_
+
+_
+
+LOCATIONI_..!P:£.EN!!!N~S.!.JYlo..!Y:!:!.AN!l.!Il.!lA,--
+
+COAL SEAM _-,-p",-[n~SB""U""R6H=-
+
+_
+
+PAGE_l_ OF _1 CMRR-!L
+
+NAME.
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Maiot....
+Strongm $enoici'lity
+
+Diooo.
+I.D.
+
+Deocriplian
+
+Unit
+Rating
+
+A.
+
+B
+C
+CONTACT.
+
+3
+
+A.
+
+24Oi"
+
+3
+
+(jilt
+
+3.5
+
+B
+
+Jaint.
+
+3
+
+4.5
+
+3
+
+3
+
+B
+
+34
+
+C
+
+DATE.
+
+MINE
+
+_
+
+_
+
+~3~1
+
+_
+
+LOCATION_-'-P~[N~N~SY.:.>L'"'"Y""AN~[~A
+
+COAL SEAM _-'-P-'-lT'-'T""S""BU"'R""G""'H
+
+_
+
+PAGE_l_ OF _1 CMRR---l.L
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Dtsco.
+
+Unit
+Rating
+
+ID.
+A
+
+B
+
+C.
+
+fi%~; h~?t·~.
+
+CONTACT Ii~
+
+A.
+
+3
+
+48 in
+
+3
+
+3
+
+4
+
+2
+
+2
+
+B.
+C.
+
+CONTACT
+
+Il'ffil.
+.;
+
+3
+
+3
+
+4
+
+Sic"
+
+4
+
+3
+
+4
+
+Sic*,
+
+4
+
+A
+
+3
+
+60 in
+
+B
+C.
+
+CONTACT
+
+.~t:~
+A.
+
+8 in
+
+D,••rodr
+
+4
+
+5
+
+4
+
+29
+
+B.
+C
+
+CONTACT
+A.
+
+6i"
+
+C~I
+
+4
+
+B
+C
+
+2
+
+7.5
+
+4
+
+4
+
+54
+DATE
+
+MINE
+
+LOCATION
+
+~3Z=----
+
+PENNSYLVANIA
+
+COAL SEAM ~P~IT.l-'T~S~BU::::R~GH~
+
+Unit
+
+~
+
+No.
+
+NAME
+
+_
+
+UNIT
+Unit
+
+PAGE_I_ OF _ I CMRR-li..
+_
+
+UNIT DISCONTINUITIES
+
+S""
+l"II
+
+Pwtist.....
+
+Diooo
+I.D.
+A.
+
+720 in
+
+Orient.em
+
+,..;·"'.=='=Dip,..·-
+
+La.....IV.., t-~5...
+
+3
+
+3
+
+3
+
+7.5
+
+3
+
+3
+
+5
+
+2
+
+5
+
+2
+
+Unit
+Rating
+
+B.
+
+3
+
+c.
+
+A.
+
+CoM
+
+•
+
+B.
+
+c.
+
+A.
+
+3tSin
+
+L.".". rjon.
+
+B.
+
+3
+
+40
+
+c
+
+DATE
+
+MINE
+
+--"'33"--
+
+_
+
+LOCATION
+
+PAGE_I_ OF _1 CMRR~
+
+PENNSYLVANIA
+
+COAL SEAM _~p~In"'"""SB."UR""GH""'_
+
+_
+
+No.
+
+Unit
+~
+
+Is....
+
+5••ength
+
+l"II
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unit
+
+NAME
+
+M.......
+
+_vi< y
+
+Disco.
+I D.
+
+Description
+
+C - . Rough·
+
+~
+
+__ _. 5....
+
+~~.~~V- f-=::Orien'f:"",,-,-,~
+••~icn~_
+Dip
+~
+
+Unit
+Rating
+
+A.
+B.
+
+C.
+
+,....,., .".".
+
+CONTACT • .
+
+3
+
+A.
+
+3.5
+
+40 in
+
+B.
+
+Jain"
+
+3
+
+No infOJm14tion
+
+3
+
+3
+
+3
+
+C.
+CONTACT
+
+R
+A.
+
+12 ill
+
+CoM
+
+B.
+
+c.
+
+75
+
+42
+
+55
+
+DATE.
+
+MINE.
+
+.....:<.:34'--
+
+_
+
+LOCATION
+
+PAGE_l_ OF _1 CMRR--..l§..
+
+PENNSYLVANIA
+
+COAL SEAM _..!..P.!..IT!..!.T~SB~U~RG~Hl.--
+
+_
+
+NAME,
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+A.
+B,
+C,
+
+CONTACT
+
+I
+
+ftP
+
+A.
+
+11..11
+
+3Si"
+
+B.
+
+3.5
+
+-1tf1
+
+3
+
+3
+
+L~""rion.
+
+3
+
+3
+
+NQ ;nfO'm.aon
+
+3
+
+7.5
+
+3
+
+4
+
+36
+
+C,
+
+CONTACT.
+A
+
+B.
+
+CtMI
+
+1Bin
+
+42
+
+--•
+-•
+
+C
+
+CONTACT
+
+lin
+
+'-'FF
+3
+
+12;n
+
+A
+
+4
+
+2.5
+
+5
+
+B.
+
+3
+
+25
+
+5
+
+C.
+
+mit
+
+CONTACTm
+7.5
+
+3
+
+A
+
+4
+
+4
+
+B
+
+CtMI
+
+5ift
+
+I,:",,':/t\::./'::"::
+
+29
+
+,\t:ftt'(
+42
+
+C,
+
+DATE
+
+MINE
+
+.....::.:35::...-
+
+LOCATION
+
+PENNSYLVANIA
+
+COAL SEAM _---.:L~OW~E=::R'-'K""Ic.:.n~A~N""NI'_"N",.G
+
+_
+
+Is'~
+Log
+~
+UniI
+
+o....,tian
+
+NAME.
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UniI
+No
+
+PAGE_l_ OF _1 CMRR-i§...
+
+Moistlle
+
+Stnngth
+
+Sensitivity
+
+Oaco.
+I.D
+
+o.""tion
+
+C_
+
+Roo9l'
+
+MS.
+
+SpecW>g
+
+p..u.tence
+lAt_iV. .
+
+Unit
+Rating
+
+OrielIB.KJn
+
+S"'.
+
+Dip
+
+A,
+
+3
+
+CONTACT
+
+•
+
+110
+
+~{\
+
+2
+
+=- ..
+
+B.
+C.
+
+r:),}:,
+',:0;"',;0A
+
+B.
+C,
+
+CONTACT
+
+b<i
+
+"""\\,F
+
+: :.:.
+A
+
+,
+
+780;11
+
+S_
+
+3
+
+7
+
+B
+C
+
+~
+L.rr.".tiOll.
+
+3
+
+3
+
+4
+
+7
+
+Sh'"
+
+3
+
+3
+
+7
+
+7
+
+--
+
+'
+
+.. ".,,: ,',:"",',""',
+
+48
+
+56
+DATE
+
+MINE,
+
+~36~
+
+LOCATION
+
+PENNSYLVANIA
+
+PAGE_I_ OF _1 CMRR~
+
+COAL SEAM _...:U",-P",-,PE:::R,-K~I~n~AN=NI!..::N~G
+
+NAME
+
+_
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+1M""
+
+1D
+
+Oesaiption
+
+Unit
+Rating
+
+C"'-'on
+
+B
+
+c,
+
+~"'CIIO"NTIIIA·CT.~"::":, -----t!~!;,"lti!l.!¥f>,!!}j't!rWI;~!I.!:&",},.{PI '" ",.----~~-..-.,.~ ---!k:II!I.
+
+,i.III.,:" :, , . .
+,>11I,11I,,/
+
+i';~;::
+
+,.::,•';,.}.
+
+B.
+C,
+
+144 in
+
+B
+
+2
+
+Jo,""
+
+3
+
+2
+
+56
+
+C.
+
+DATE
+
+MINE
+
+---=:.;37'---
+
+LOCATlON_""""'-'PE""N""NS"-'Y""L.:.,:VA""N"'IA"--
+
+PAGE_l_ OF _1 CMRR-2L
+
+COAL SEAM ---=S~E\I:.:I,-=C:.=K.L==E,,-Y
+
+_
+
+UrWt
+~
+
+Is·...
+Lov
+
+~licrl
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+LInit
+No
+
+NAME
+
+Strength
+
+Moist..e
+s..itiYity
+
+1M""
+
+I.D.
+
+Des~lterl
+
+C"'-'on Flaugh'
+ne..
+
+SpecW.g
+
+Penis1ence
+Lat.... iVert
+
+Orientlltm
+
+s.....
+
+Unit
+Rating
+
+~
+
+A.
+3
+
+B.
+
+C
+
+CONTACT ~,(~
+
+~?/~tftS~
+
+2
+
+CONTACT
+
+,
+
+60 in
+
+VI
+
+~lj;{ft:
+ShM.
+
+_""'ted
+
+2
+
+•
+7
+
+[:::,::)t}
+
+iii}):' h+:(
+
+:ttt:::{
+
+!j:rt(:(::' i::::'::(;' .~. 1'.~::::i:(A i
+
+.,'''::'.,'::;, .:::'.\.~
+
+A.
+B.
+
+C.
+
+: rtt,}~'j
+A.
+
+COM ,,"'._
+
+3
+
+3
+
+,
+
+B.
+
+Jaint.
+
+3
+
+2
+
+7
+
+,
+
+C.
+
+Beddng
+
+2
+
+3
+
+5
+
+4
+
+2
+
+54
+
+57
+DATE,
+
+_
+
+MINE
+
+_
+
+-=3~8
+
+LOCATION
+
+PENNSYLVANIA
+
+PAGE_l_ OF _1 CMRR-ll..
+
+COAL SEAM _~U~PP~E~R....:K::..ol..:..TT,-"A",N,,-NI~N~G
+
+_
+
+UNIT
+Um
+No,
+
+NAME
+
+_
+
+UNIT DISCONTINUlTIES
+
+Description
+
+Strenylh
+
+MQislure
+Sens.illvily
+
+CISCO
+
+10
+
+CohesU)1l1
+
+Description
+
+Unit
+Rating
+
+Rooyhneso
+
+A
+
+C
+CONTACT
+
+r/'i:
+Sh.Jo. highly
+
+36 in
+
+l'}"",::'/\"" :,i:::':::::'
+
+r:(?\\
+J.5
+
+jOint«J
+
+A
+
+JOints
+
+J
+
+2
+
+4
+
+B
+
+Joint,
+
+J
+
+3
+
+4
+
+"",>"""
+
+p"
+
+',:?::\\:
+59
+
+C,
+
+]:
+
+:' :~: ~:
+
+CONTACT
+
+4
+
+6ift
+
+J
+
+(?:C'ff', F:""/'::':': . ': t:'}\'\?
+
+A
+
+Cleil!
+
+3
+
+3
+
+5
+
+2
+
+B
+
+Bedding
+
+3
+
+3
+
+5
+
+2
+
+27
+
+C
+
+MINE
+
+DATE
+
+38A
+
+LOCATION
+
+PENNS Yl VAN [A
+
+UPPER KITTANNING
+
+COAL SEAM
+
+UrVt
+Thid<neoo
+
+Strip
+Log
+
+Detlaiplion
+
+OF _ 1 CMRR ~
+
+NAME
+
+UNIT DISCONTINUlTIES
+
+UNIT
+Unit
+No,
+
+PAGE _1_
+
+Slrerlgl11
+
+MOIsture
+SensItivity
+
+DIsco
+10
+
+OescripllOfl
+
+Cohesion
+
+Rouyh·
+
+ness
+
+Spacing
+
+Persistence
+lateral:Vert
+
+Orientation
+
+Strike
+
+Unit
+Rating
+
+Oop
+
+A
+
+2,
+C
+
+. :":::':;::'
+
+CONTACT
+~.
+
+36 in
+
+Shola. c/o.,.ty
+lpM:tJd jam's
+
+Beddmg
+
+J
+
+2
+
+5
+
+Joints
+
+2
+
+3
+
+5
+
+::::,,'\
+
+J
+
+60
+
+C
+
+.::,:: :::':.j .(.~::
+
+CONTACT
+A
+
+77 in
+
+Rids, coal.
+d,.wtocJ(
+
+4
+
+2
+C
+
+BetlcJ.ng
+
+3
+
+2
+
+5
+
+4
+
+elBat
+
+3
+
+2
+
+5
+
+4
+
+1<::: :'
+37
+
+58
+
+DATE,
+
+MINE
+
+~3:::..9
+
+COAL SEAM _~U,-,PP..!:.E~R..:..FR~E~E~PO~R:.:..T
+
+_
+
+UniI
+
+Tl-Od<r-.
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UniI
+No.
+
+PAGE_l_ OF _1 CMRR..lL..
+
+LOCATION,_.....!..!PEo.!!N~NS~Y~lV:.!:A~NI!.!lA'--
+
+fs..-
+
+Disco.
+
+Loa
+
+Unit
+Rating
+
+I.D.
+A.
+
+B.
+C.
+CONTACT . . .
+A.
+
+B.
+
+c.
+
+lil,I¥~IM%1¥
+3
+
+A.
+
+3
+
+96i"
+
+3
+
+5
+
+4
+
+B.
+
+2
+
+37
+
+C.
+
+DATE
+
+MINE
+
+"""'"""39:::;A'--
+
+LOCATION
+
+PENNSYlVANIA
+
+COAL SEAM _-'U=..:.P"'-'PE""R'-'-'FR:.::E""EPO
+........
+RT~
+
+_
+
+UniI
+~.
+
+S'rip
+
+Loa
+
+~'ion
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UniI
+No.
+
+PAGE_l_ OF _1 CMRR-2Q...
+
+Strength
+
+Mois1l1e
+S<nsiti.nf
+
+Disco.
+I.D
+
+Unit
+Rating
+
+A.
+
+B.
+
+c.
+CONTACT
+
+~t%t%MW1&1.
+
+E%I
+
+A.
+
+B.
+
+c.
+
+A.
+
+96 in
+
+$"'.
+.,."" ...-d.tone
+IFNI""
+
+2.5
+
+2
+
+B.
+
+.tl'Nlt.
+
+c
+
+L."."n.tion.
+
+3
+
+3
+
+5
+
+3
+
+3
+
+4
+
+52
+
+59
+DATE.
+
+_
+
+MINE
+
+-=3:::;9B"--
+
+_
+
+LOCATION'_ _!:2PE~N~NS~Y~l~VA~N~IA!!-
+
+COAL SEAM _..!!U~PP!:..!E;.:lR...!Fll~E~EPO~RT~
+
+_
+
+PAGE_l_ OF _1 CMRR..lL
+
+NAME.
+
+_
+
+='=
+
+UNIT DISCONTINUITIES
+
+UNIT
+Mcat...
+Stranvth S<noitillity
+
+Disco
+I.D.
+4
+
+A.
+
+5
+
+Bin
+
+_
+
+I--.s""':-t".""
+=a.",ion""Dip""'_
+
+5
+
+3
+
+B
+
+3
+
+Unit
+Rating
+
+74
+
+c.
+CONTACT.
+
+3
+
+A.
+42 in
+
+3
+
+2
+
+B
+
+12 in
+
+3
+
+3
+
+B.
+
+5
+
+2
+
+47
+
+C.
+
+DATE
+
+MINE
+
+--"'40"--
+
+LOCATION_ _..:.P-"'EN::.,:.N"'S-'-'YL=.::V-'-'AN"'I"'Ae-
+
+COAL SEAM ~S.!.!EW!.!I~CKl.~E.!..Y
+
+_
+
+PAGE_l_ OF _ I CMRR~
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+~'ion
+
+A.
+
+B.
+C.
+
+CONTACT
+
+u;r":;X'::': .::-;.:. :,'.:~,."..•''·.~;.' ~h,' ,·: ,.'~ ,.~ : ,;:., ~.:' ".' ,'.} :'.
+I!'Wl¥b:
+"=.,."'," H<Wi
+
+H
+
+..
+
+...
+
+A.
+B
+
+C.
+
+CONTACT
+
+hrij
+A.
+
+72 in
+
+ShMa.1ighIy
+jointed, .......
+fo••a
+
+4
+
+2
+
+-ng
+
+I:i\j.:~:,>
+
+AH~~~~lA
+
+2
+
+3
+
+4
+
+3
+
+B.
+
+Jamt
+
+2
+
+3
+
+3
+
+3
+
+c.
+
+Joint
+
+2
+
+3
+
+3
+
+3
+
+60
+
+DATE
+
+MINE
+
+LOCATlON_":,P"",EH"-,,H,,,-ST~L,-,-Y~AH,-,I.:;:.A
+
+---'-'41'--
+
+PAGE_l_ OF _ I CMRR~
+
+COAL SEAM _.:...P~lT~T=,SB~U~R.G::!:H.:....-
+
+_
+
+UNIT
+Uni<
+No.
+
+Uni<
+~
+
+S'np
+log
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+Unit
+Rating
+
+lMco.
+
+~,-
+
+10.
+A
+B
+
+C
+CONTACT
+
+:&}l
+A.
+
+14 in .
+
+2
+
+2
+
+2
+
+so
+
+B.
+
+3.5
+
+C.
+CONTACT
+
+. .......:...
+~
+
+~.~*.
+
+.::~.~.::.
+
+A.
+
+-"fI
+
+B.
+
+581"
+
+3
+
+3
+
+5
+
+2
+
+3
+
+4
+
+3
+
+33
+
+C.
+
+DATE
+
+_
+
+MINE
+
+.:.:42'--
+
+_
+
+LOCATION_"'""""-'PE""H::.:.HS""'T""L.:.:YA""N""IA::.-
+
+COAL SEAM _-'-P'-'ITT..:.S::.::B""U:.:.:R6H=-
+
+_
+
+Uni<
+Thid<nes.
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Uni<
+No
+
+PAGE_I_ OF _ I CMRR_4_1
+
+Islog
+
+Unit
+Rating
+
+0;"""
+
+I ""
+
+10
+
+A.
+
+B
+C
+CONTACT
+
+W@
+
+h':::::<:i)'
+
+k:Y\\U
+
+3:6 in
+
+2
+
+5
+
+5
+
+2
+
+4
+
+2
+
+3
+
+2
+
+t .•:":"""., '::' ,.:/~,
+
+C.
+CONTACT
+
+Htt:i
+A
+RJcJe, coM . 76'-n
+
+36",
+
+..
+
+mt:<;/: 1::":::"\,·'· ... :::,.,:'.:....
+
+I/:X)$
+Sh... . Bin
+Top ctMI - 72 in
+
+3
+
+B
+
+C.
+
+Cl..t
+
+3
+
+3
+
+5
+
+2
+
+3
+
+2
+
+5
+
+2
+
+35
+
+61
+
+DATE
+
+MINE
+
+4""3'--
+
+LOCATION
+
+PAGE_I_ OF _ I CMRR~
+
+HNN£SS££
+
+COAL SEAM ~B"'£~£C:::;H:....G""R"'O_'_'VE=__
+
+_
+
+UNIT
+u.v.
+
+Slrip
+
+Tl-OcknM.
+
+lov
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+1.0
+
+2
+
+A.
+480 ;n
+
+2
+
+3
+
+Unit
+Rating
+
+Disco
+
+SIrwlg<h
+
+4
+
+3
+
+4
+50
+
+B.
+
+c.
+CONTACT ~I~
+
+35
+
+A.
+
+4.5
+
+3.5
+
+3
+
+B
+
+72
+
+c
+CONTACT
+
+tWH
+A.
+
+B
+
+7.5
+
+8m
+
+_ng
+
+c
+
+DATE
+
+_
+
+MINE
+
+4::.:4'----
+
+LOCATION----':UT""A:;::.H'----
+
+R
+COAL SEAM _---'C""A"'-ST'-'L"'£:::GA.:.,:T-""E_R.",Oe-
+
+_
+
+Unit
+
+Slrip
+
+No
+
+Tl-OcknM.
+
+log
+
+Des~tian
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+u.v.
+
+PAGE_I_ OF _ I CMRR---ill...-
+
+Slrengttl
+
+Maistlle
+Sensitivny
+
+Dac:o.
+10
+
+Delcnplion
+
+C_
+
+1Iaud>.
+ne..
+
+Sp"'*'g
+
+P.....tenoe
+LA.enI:V..,
+
+Orient.tion
+Strile
+Dip
+
+Unit
+Rating
+
+A
+
+3
+
+B
+
+C
+CONTACT
+
+2
+
+72'"
+
+r:::!:jiU· I'K.thC .:::,(::::
+
+::::j
+~r«.voc"
+
+2
+
+,
+
+A
+
+-ng
+
+\t::\(,:'.
+
+[tim
+7
+
+r
+
+7
+
+.:::::\J>:: 1:·,,::·,:;,,<./::,<:,
+
+7
+
+85
+
+B
+
+C
+
+k}::;·{'·' :::.:'<'... :. :i:')
+
+CONTACT
+
+A
+1
+
+12,n
+
+Mudstone
+
+3
+
+7
+
+B
+
+C
+
+:.", ..::,.",>,:""". [)""."".:<." ..
+
+!:\{·r \>
+She."
+
+3
+
+2
+
+4
+
+' ' ,.' .:"."
+
+::::.:://\
+
+2
+50
+
+62
+DATE
+
+_
+
+MINE
+
+~45~
+
+_
+
+_
+
+lOCATION_~UT~AH~
+
+COAL SEAM _-"U"-P'-'PE"'R'-O"-'-"C"'-OH::.,:H""O"'-R
+
+_
+
+PAGE_l_ OF _1 CMRR~
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Oooco
+ID
+
+~l","
+
+Cot-ln
+
+Unit
+Rating
+
+f\ouvh.
+
+A
+
+B
+
+c.
+CONTACT
+
+4
+
+.....
+J#~
+
+6Cin
+
+A.
+
+_ng
+
+B
+
+Si/tltQ#W
+
+~!;'il
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+C.
+CONTACT
+
+JiUi~
+
+~;;*JH<
+A.
+
+SMtd.,~
+
+72 Ut
+
+, 5
+
+C,oubMJ.
+
+3
+
+3
+
+,- -.~
+
+.. ":..: ~~'.;~
+-',''''
+
+.;~ .. :.~.:.,::~
+
+2 5
+
+B
+
+60
+
+c
+COKTACT
+
+~
+A
+
+B.
+
+Si1t.t~
+
+6Cin
+
+Joint.
+
+3
+
+3
+
+3
+
+3
+
+3
+
+3
+
+35
+
+2
+
+5
+
+68
+
+c
+CONTACT
+
+~H~
+A
+
+._.
+Mud.t~.
+
+12 i"
+
+2
+
+B.
+
+3
+
+39
+
+c.
+
+DATE
+
+MINE
+
+COAL SEAM
+
+HIAIIATHA
+
+lOCATlON_---"-UT'-"A"-'H
+
+46
+
+_
+
+PAGE_l_ OF _1 CMRR---..Z.§...
+
+NAME
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unt
+
+Unil
+
+Strip
+
+Dosco
+
+No
+
+~.
+
+Loa
+
+ID
+
+_
+
+Unit
+Rating
+
+A.
+
+B
+C
+CONTACT ~r}1
+A.
+
+B
+
+C
+
+CONTACT
+
+108
+
+Vb
+
+..:
+..:.: ......
+
+2
+
+B
+
+C
+
+Jo"."
+
+J
+
+, 5
+
+76
+
+63
+
+DATE
+
+MINE
+
+--:.;47'--
+
+lOCATION_-"U"-'TAH"'-'--
+
+PAGE_I_ OF _ I CMRR_8_1
+
+COAL SEAM _ _B""'L'"'I.::.N"-D-"C""A~NY~O::.:N
+
+NAME
+
+_
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+Di:lco.
+
+Desc:npl ion
+
+Unit
+Rating
+
+10
+A
+
+B.
+
+c.
+
+A
+
+115
+
+Jam',
+
+2
+
+B
+
+96
+
+c
+{~.:.:. ',':' :
+
+:
+
+'
+
+~~; ~~~.f-.:~{~~~~,:
+
+A.
+
+3
+
+No inf0t'7n4l>cw'1
+
+2
+
+2
+
+4
+
+so
+
+B
+
+3
+
+c
+
+DA TE
+
+MINE
+
+. : c4:: . .8
+
+_
+
+lOCATION-----'U:..:.T:;::AH.:....-..
+
+COAL SEAA _-=W::.:.AT'-'T~[~S
+
+_
+NAME
+
+_
+
+UNIT
+
+PAGE_I_ OF _ I CMRR~
+_
+
+UNIT DISCONTINUITIES
+[);sco
+
+10.
+
+Cohesion
+
+~.
+
+Unit
+Rating
+
+A.
+
+8
+
+c.
+CONTACT
+
+". ~:
+
+":
+A
+
+72011'I
+
+3
+
+215
+
+3
+
+B
+
+73
+
+c
+CONTACT
+
+ill
+
+00-
+
+. -: : :., .:::: .: .:- :::..~:. :::
+
+U Ittj---l::'t ill: I tj
+
+67
+
+64
+
+DATE
+
+MINE
+
+-"'49::..-
+
+LOCA T10N_.....:.,;VI~R"'-G'_"I~'_'_IA::.....
+
+_
+
+COAL SEAM _--=OO=RC",-H:.:.E::..;ST,-,,[~R
+
+_
+
+UNIT
+
+PAGE_l_ OF _1 CMRR--..2..L
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+Unit
+Rating
+
+Dioco
+
+1.0
+A.
+
+B.
+C.
+CONTACT !i,~
+A
+
+B.
+
+2
+
+SMtd.rorw
+
+Sh. .,.
+
+MINE_ _---:4""9"-A
+
+3
+
+5
+
+1.75
+
+3
+
+3.5
+
+2
+
+3
+
+3
+
+C.
+
+DATE
+
+3
+3
+
+LOCAT10N_ _-'V.,;IR""G'_'_I"-'N1c:.:Ae....-
+
+_
+
+COAL SEAM _-"'OO"'R""C::..:;HE""S'-'-T""ER"---
+
+_
+
+~
+
+Unit
+ThM:I<nM.
+
+s"ip
+lDQ
+
+~
+
+PAGE_l_ OF _1 CMRR~
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+UnrI
+
+45
+
+St,'"'9'!>
+
+Moi:st:~e
+
+Sensiti..-ity
+
+Dioco.
+10
+
+o-aiption
+
+Cot-ion
+
+_.
+
+fIouW1.
+
+Sp~
+
+Orient.tia"l
+Strir.e
+DIp
+
+",,",",enco
+
+LaterW;Vs1.
+
+Unit
+Rating
+
+A
+
+3
+
+B
+C.
+
+CONTACT
+
+V':·i} , ':=::' ",.,.
+
+~){il
+
+~t?i<j
+
+r{·/}r.~, .•i:{(p·:
+
+·,,··~.::··,.,/·'7·
+
+A
+2
+
+B
+C.
+CONTACT
+
+,
+
+h/nv··
+
+HiM
+
+A
+
+240 ill
+
+S..d"",.
+
+2
+
+,
+
+B.
+C
+
+-"9
+She."
+
+t",·;://+
+3
+
+2
+
+5
+
+,
+
+3
+
+, 75
+
+3
+
+35
+
+~". ,.-
+
+,
+
+,
+
+. " ... ..
+
+.. .",
+
+(,.,.....
+,.. ,., "'...
+
+·':·/:,:,'.',<W
+45
+
+65
+DATE
+
+_
+
+MINE
+
+_
+
+.....::lSO~
+
+LOCA T10N_----!..V~IR~G_'_'I"'_'_I~A
+
+_
+
+COAL SEAM _-"'JA"'WBO="""E'--
+
+_
+
+PAGE_l_ OF _ I CMRR~
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+Dooco.
+10.
+A
+
+B
+
+C
+CO'lTACT
+
+f/j,l
+A
+
+B.
+C
+CONTACT J~:
+
+t
+A
+
+Cro • .J»d,
+
+35
+
+B
+
+120 in
+
+2.5
+
+25
+
+2
+
+2.5
+
+C
+
+DATE
+
+_
+
+MINE
+
+----'S:.::O""A
+
+LOCATION_...:.V""IR~G~I"-'-'I~A
+
+_
+
+_
+
+COAL SEAM _-'!J~AIIB=O"~E'--
+
+_
+
+Unit
+
+No
+
+n.do.nes,
+
+3
+
+"Om
+
+s,~
+L"Il
+
+De:sa;ptlOn
+
+SMWi.r~
+
+Strength
+
+Mois·u..e
+Sensiti"';'y
+
+1
+
+1
+
+DIsoo
+10
+
+..".
+
+h<~
+
+",'
+
+2
+
+1
+
+Oescripticrl
+
+c _ Roughne..
+
+u.....:v""
+
+35
+
+2.5
+
+2
+
+3
+
+She."
+
+3
+
+1.25
+
+25
+
+3
+
+3
+
+3
+
+2
+
+1
+
+..,..,:,.,
+
+-""
+She."
+
+Orient.llo(Wl
+
+Per"Sislence
+
+Sp.ang
+
+Croubed
+
+I·'
+
+$l1t.rcw-
+
+36,"
+
+_
+
+B
+
+A
+
+2
+
+NAME
+
+A.
+
+C.
+
+CONTACT
+
+PAGE_I_ OF _1 CMRR~
+
+UNIT DISCONTINUITIES
+
+UNIT
+lJfYt
+
+65
+
+2
+
+Strike
+
+15
+
+3
+
+[),p
+
+67
+
+:).)\:
+3
+
+Unit
+Rating
+
+",,-,,.".'.,
+
+,...... ;\: .;:J;:b
+
+3
+
+B
+
+54
+
+C
+CONTACT
+
+--. f,;,::···
+
+:".".: ~
+
+A
+
+4<1,"
+
+Shoe
+
+3
+
+1
+
+e
+C
+
+-"9
+SI"""
+
+--:
+3
+
+25
+
+35
+
+,
+
+3
+
+15
+
+3
+
+2
+
+,.,:\"'''''''''
+
+,
+i
+52
+
+66
+
+DATE
+
+MINE
+
+COAL SEAM
+
+POCAHllHTAS NO.3
+
+_
+
+~51,--
+
+LOCATION_-'-V""'IR""G-'-'IN"'-'I."-A
+
+_
+
+PAGE_I_ OF _1 CMRR~
+
+NAME
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+Dooco
+
+UnIt
+No
+
+CoI>eoian
+
+1 D.
+
+FIaoq>.
+
+Orient.11Of1
+
+St"'e
+
+Unit
+Rating
+
+~
+
+A
+
+a.
+C.
+CONTACT ~d)1
+
+A.
+
+Uin .
+
+Sill..,,,,.
+
+s.ddng
+
+a.
+
+2
+
+82
+
+C.
+CONTACT
+
+~
+5
+
+A.
+
+a.
+
+3
+
+6in
+
+:u
+
+C.
+CONTACT
+
+}1~
+
+a.
+
+2
+
+82
+
+C.
+CO~TACT .~~/~
+
+.'~-::.~
+
+5
+
+3
+
+A.
+
+a.
+
+6in
+
+:u
+
+C
+
+DATE
+
+MINE
+
+-=5~2
+
+LOCATION
+
+PAGE_I_ OF _1 CMRR~
+
+VIRGINIA
+
+COAL SEAM _~TA:!l:GGAR~~T
+
+_
+
+No
+
+Unit
+
+n-o.:an-.
+
+Strip
+Log
+
+s-.,_
+
+'2 in
+
+CONTACT
+
+JHM:
+
+goM
+
+ShM
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unit
+
+NAME
+
+Description
+
+A.
+
+No ",'on'IMtion
+
+3
+
+25
+
+2
+
+Unit
+Rating
+
+3
+
+a.
+
+:1
+
+•
+
+Dioco
+10.
+
+67
+
+C
+
+I," ':'i·t".",··:,::
+
+:~ti.W<
+A.
+
+~(,:,/} (\
+
+l/t·P4ti
+L""'fI4tion.
+
+3
+
+2
+
+5
+
+/»,:; . >
+
+2
+
+a.
+
+3
+
+, .'. :: \.~:
+
+u
+
+C.
+
+CONTACT
+
+t;.(}W\ :"'.:"':'~.
+
+~crW
+
+'::,1:,
+
+.
+
+A
+
+36m
+
+Send.,OI'e
+
+:1
+
+a
+C
+
+Jain"
+
+3
+
+2
+
+C'O.M.d.
+
+3
+
+2
+
+2
+2
+
+2
+
+65
+
+67
+
+DATE
+
+_
+
+COAL SEAM
+
+MINE
+
+~53,,---
+
+_
+
+lOCA T10N_V!.2I~R~G!.!:IN!.!.I~A
+
+No
+
+lkwt
+Thoc:I<nM.
+
+PAGE_'_ OF _ ' CMRR-.!2.-
+
+NAME,
+
+LOWER BANNER
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+lkwt
+
+_
+
+fst~
+
+Unit
+Rating
+
+0..00,
+10
+
+log
+
+A
+
+24
+
+B,
+
+3
+
+In
+
+42
+
+C,
+
+COOITACT
+
+ftfd
+7,5
+
+A,
+
+72;"
+
+B,
+
+4
+
+33
+
+C
+CONTACT I/~
+
+3
+
+60 in
+
+DATE
+
+_
+
+MINE
+
+-""5.o1.:.....-
+
+B.
+
+She."
+
+C.
+
+Jamt.
+
+~,~
+
+No
+
+Thid<neo.
+
+log
+
+so
+
+_
+
+PAGE_I_ OF _ ' CM RR----'2.NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Uni1
+
+3
+
+lOCA T10N_-'\/~Eo=.S.!..T..!V..!.21R~G!.!.I!!;NI~A"-
+
+_
+
+COAL SEAM _----IF....!.I~RE~C~RE~E~K
+
+Uni1
+
+2
+
+3
+
+A
+
+S"ongth
+
+Unit
+Rating
+
+Disco
+
+Monla..e
+SensitIvity
+
+I0
+A,
+
+B,
+
+C
+CONTACT
+
+k<)i
+
+'is Ji:~j~~~
+
+L: ""'."""
+
+A
+B
+
+C
+CONTACT
+
+"',.,
+
+.. :
+
+.,' )/i·
+
+"
+
+,.::}(
+.
+. :~: ".':
+.
+;'.
+
+'
+
+".::
+
+A
+
+288",
+
+!:;}O'::',
+
+.~
+
+:.'
+
+B
+
+C
+
+-ng
+
+Cloubed.
+
+25
+
+3
+
+75
+
+3
+
+:::,
+
+",:"
+
+3
+3
+
+4
+
+80
+
+68
+
+DATE
+
+MINE
+
+---'5~5~
+
+lOCATION_----'W"'E.::.ST:......:.V-'-"R,."G.. .,IN"-"-'"'A
+
+COAL SEAM _ _--'N""O"-,....!Z~GA:::::S~
+
+No
+
+Unit
+
+~.
+
+NAME
+
+_
+
+UNIT
+Unit
+
+PAGE_I_ OF _ I CMRR---li..
+_
+
+UNIT DISCONTINUITIES
+
+Is'""
+Log
+
+Oioeo
+
+Unit
+Rating
+
+10.
+A
+
+B
+C
+
+A.
+B
+
+C
+
+CONTACT
+
+~r~
+A
+
+720;"
+
+3
+
+25
+
+3
+
+2
+
+B.
+
+63
+
+C
+
+DATE
+
+MINE
+
+-=5""5A-'--
+
+LOCATION
+
+WEST VIRGINIA
+
+PAGE_I_ OF _ I CMRR~
+
+COAL SEAM _.=NO~.~Z~GA~S~
+
+_
+
+UNIT
+Unit
+
+No
+
+Unit
+Tl-Odu>es.
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+5'""
+Log
+
+Disco
+
+10
+
+Cahesoan
+
+......
+
+Rough.
+
+Unit
+Rating
+
+A
+
+B
+
+C
+CONTACT ~H?~
+A.
+
+B.
+
+C.
+CONTACT
+
+JA
+A
+
+720 in
+
+Send.tOltd
+
+2
+
+B
+
+C
+
+2
+
+5
+60
+
+69
+DATE
+
+_
+
+MINE
+
+~56:::..--
+
+LOCATlON_-=\/c::.ES::..;Tc....:..V:.:.IR"'G.:.:IN""I.:.:.A
+
+_ PAGE_I_ OF _ I CMRR-iQ...
+
+COAL SEAM _--'-'PI~T..:.TS"-'B.."U""R6H"'-'-
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+Caheoion
+
+FLaugh
+.-'
+
+Sp-.g
+
+3
+
+3
+
+•
+
+[);scg.
+
+1.0
+
+Pwat
+
+Orient.,ion
+
+l.8t.-J~ t-.s;::trik'E.=="'o;pO:':-
+
+Unit
+Rating
+
+A.
+
+5
+
+B,
+C,
+
+CONTACT
+
+Ilia
+A,
+
+4
+
+3
+
+2
+
+B.
+
+c.
+
+Co./
+
+78 ill
+
+•
+
+B
+
+42
+
+C
+CONTACT ~;;Q
+
+pr.':~
+
+A.
+
+14 in
+
+3
+
+B
+
+F,.etu""
+
+5
+
+4
+
+4
+
+2
+
+•. 5
+
+4
+
+3
+
+7.5
+
+4
+
+4
+
+3
+
+32
+
+C,
+
+CONTACT ~~
+A.
+(Jill
+
+Co./
+
+4
+
+B,
+
+C
+
+42
+
+70
+
+DATE
+
+_
+
+MINE
+
+~57,--
+
+_
+
+LOCA T10N_-=\/.:;ES"-,T~Y,-,'Il",G-,,,1"""''''A
+
+PAGE_l_ OF _1 CMRR-.l1...
+
+COAL SEAM ~P~I_'_TT'_"S"'_BU~R"'6'_'H
+
+_
+
+UNIT
+
+NAME.
+
+_
+
+UNIT DISCONTINUITIES
+Disco.
+
+Unit
+Rating
+
+10.
+A.
+
+s
+
+B.
+C.
+CONTACT
+
+fI¥W
+3
+
+3
+
+4
+
+2
+
+3
+
+3
+
+4
+
+2
+
+3
+
+3
+
+3
+
+75
+
+3
+
+A.
+24;" .
+
+B.
+C.
+
+CONTACT
+
+f.i44
+A.
+
+Slcl..
+
+B.
+
+2
+
+C.
+CDHTACT
+
+Il@lj
+A.
+
+24 in
+
+CoM
+
+4
+
+4
+
+4
+
+B.
+
+45
+
+C.
+CONTACT k~
+A.
+12 in
+
+3.5
+
+B.
+C.
+
+51,;..
+
+4
+
+25
+
+4.5
+
+3
+36
+
+71
+
+DATE
+
+MINE
+
+COAL SEAM
+
+UPPER FREEPORT
+
+LOCATION
+
+-"58"'--
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unit
+
+Unit
+
+s.rip
+
+Diooo
+
+No.
+
+~
+
+Log
+
+10.
+
+3
+
+3
+
+5
+
+:1
+
+A.
+
+3
+
+3
+
+5
+
+3
+
+B.
+
+2.5
+
+2
+
+3
+
+:1
+
+3
+
+5
+
+3
+
+2
+
+A
+
+84 in
+
+PAGE_I_ OF _ I CMRR~
+
+IIEST VIRGINIA
+
+Unit
+Rating
+
+B.
+
+3
+
+C
+
+"':'.
+
+Send, tOt.- witlt
+ahMI .t,.."
+
+:1
+
+45
+
+C.
+CONTACT
+
+e
+A.
+
+3
+
+B.
+
+:1
+
+C"./_.
+
+2
+
+47
+
+C.
+
+DATE
+
+MINE
+
+COAL SEAM
+
+UPPER FREEPORT
+
+....:58:>eA"--_ _ LOCATION
+
+IIEST VIRGINIA
+
+NAME
+
+UNIT
+Unil
+
+Unit
+
+No.
+
+~
+
+~~
+Log
+
+Deocription
+
+PAGE_I_ OF _ ' CMRR..lL.
+_
+
+UNIT DISCONTINUITIES
+Strength
+
+M. . .e
+SeNitivity
+
+Dilco.
+10
+
+o-~lion
+
+c _ Rough.
+....... s..-.g
+
+P"""ence
+
+L,o._iV""
+
+Unit
+Rating
+
+Ori«!t8tiol'l
+
+s....
+
+0iII
+
+A
+
+3
+
+B
+C
+
+'.'
+
+',,: ", ",:,.;. ,~
+r\·~i~:::.·,:," """:"::,' ~:~ ~;t:f;
+
+CONTACT ~,pj
+
+'.
+
+'.
+
+A
+2
+
+Sand. tone, drty.
+
+240m
+
+",..",.".
+
+:1
+
+:1
+
+~)+.:t:(L
+Int.ct locle
+
+I
+
+I
+
+1
+
+.,....::,.-..;.""\,.'.::.,,:
+I
+
+B.
+
+9:1
+
+C
+CONTACT
+
+,
+
+~)::: :ii/ :::\'(\ r·::(",·
+
+)'::j
+
+A.
+34;1'1
+
+Shalo. finely
+
+'-'-""ted
+
+3
+
+I
+
+B
+C
+
+hi::::,
+
+-"11
+
+3
+
+3
+
+5
+
+1:0': '::;'>.' ....... ..:::...
+".;
+
+;
+
+;.
+
+.:.:.. :: ::\{):.:
+
+2
+40
+
+72
+
+DATE,
+
+_ MINE.
+
+..:!.58~8~
+
+_
+
+LOCATION
+
+PAGE_1_ OF _ I CMRR--..1.§...
+
+WEST VIRGINIA
+
+COAL SEAM _~U~PP~E~R~FR~EE:.!..PO~R~T
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+Daco.
+1.0.
+A.
+
+B.
+
+A.
+
+Z
+
+Z
+
+In,,,,,, todr
+
+B.
+
+89
+
+c.
+A.
+
+3.5
+
+100 in
+
+_ng
+
+~*'tt
+
+B.
+
+Z.5
+
+3
+
+5
+
+4
+
+Z.5
+
+Z
+
+3
+
+Z
+
+c.
+
+DATE
+
+MINE
+
+COAL SEAM
+
+UPPER FREEPORT
+
+---:58C=.
+
+LOCATION
+
+Unit
+'IlOdu-.
+
+3
+
+7Z in
+
+PAGE_I_ OF _1 CMRR-R
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unit
+No.
+
+WEST VIRGINIA
+
+Istrip
+
+Daco.
+1.0.
+
+I.a9
+
+Pwsistence
+
+3
+
+A.
+
+3.Z
+
+Onent8tion
+
+....-Jv.. I-~s,,*~.=~!.;,~-'-
+
+Unit
+Rating
+
+5
+
+B.
+
+c.
+CONTACT ~*-
+
+A.
+
+3
+
+Z.5
+
+3.5
+
+3
+
+Z
+
+B.
+
+IZin
+
+c.
+CONTACT
+
+R
+A.
+
+3.Z
+
+B
+
+c.
+
+5
+
+37
+
+73
+
+DATE
+
+MINE
+
+COAL SEAM __
+
+LOCATION_~W!.!:E~S.:..T ....!.V~IR~G'-'-I""NI"'A'__
+
+.....;5""9'--
+
+PAGE_I_ OF _ I CMRR-2!..
+_
+
+EA~6~lE=__
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+Dioeo.
+
+I.D.
+A.
+
+B.
+C.
+
+~
+
+. .C.O.NT.A.CT.jiiIii.<'.
+
+•
+A.
+
+B.
+C.
+
+CONTACT
+
+II
+
+7:1;"
+
+DATE
+
+MINE
+
+A.
+
+-.
+
+:1
+
+:1
+
+B
+
+Fa...
+
+3
+
+:1.5
+
+3
+
+C.
+
+Croll IJMJdng
+
+:1
+
+:1
+
+5
+
+LOCATION
+
+. . .;5""9;.:.:A
+
+!II
+5
+
+WEST VIRGINIA
+
+'-:"':"::=;('
+
+:1
+
+54
+:1
+
+PAGE_I_ OF _ I CMRR~
+
+COAL SEAM _...:EA~6l!o.!E'__
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Stnng<h
+
+M........ Disc:o.
+
+SeaitiYity
+
+Cahesicn
+
+I D.
+
+~.
+
+Sp-*'g
+
+r:~e: I-"'s....
+,..:on.rt;::."'·
+="'' '"' '=';Dip,",.-.
+
+Unit
+Rating
+
+A.
+
+B.
+
+C.
+
+CONTACT ~$
+A.
+
+B.
+C.
+
+s.nd.,~. coM
+
+72 in
+
+.t~M••
+
+r,..
+
+:1
+
+A.
+
+:1
+
+:1
+
+5
+
+B
+
+3
+
+:15
+
+3
+
+:1
+
+:1
+
+5
+
+:1
+
+54
+
+fo'"
+
+C
+
+e,ou t.ddng
+
+2
+
+74
+DATE.
+
+_
+
+MINE.
+
+_ LOCA T10N_~\I.:;ES:!.!T~VI~R~G~I
+N~I~A
+
+~6~O
+
+COAL SEAM _..!:.C!o.!ED!!!A~R~G~RO~V..!:.E
+
+IJr01
+
+No.
+
+~
+
+Is~
+Log
+
+_
+
+UNIT DISCONTINUITIES
+
+Deoc:nptian
+
+Slr'"'ll'h
+
+Moisll.•e
+SEI\9iti"ity
+
+Unit
+Rating
+
+Disco
+1.0
+
+A.
+
+Sh.... 1iJry.
+undy cluu_
+
+Bin
+
+NAME,
+
+_
+
+UNIT
+IJr01
+
+PAGE_1_ OF _1 CMRR~
+
+_
+
+Baddmg
+
+3
+
+3
+
+5
+
+4
+
+8IIdcJing
+
+3
+
+3
+
+5
+
+4
+
+B.
+
+3
+
+beddng
+C.
+CONTACT
+
+......: .. :
+
+1:;::\1
+
+....
+
+:..
+
+A
+
+C.... lop_h
+
+7B in
+
+ofC~
+
+B.
+
+3
+
+Gro".
+
+C.
+CONTACT
+
+.... : ..' :: ,[} . . :., ·i(·'·:'
+
+~~ =:: ;~~ :~~ ;::: :::
+
+!,"':1/
+
+A.
+
+Sh.... .Iry·..ndy
+cluu_beddng
+
+IBO in
+
+Bedding
+
+B
+
+3
+
+3
+
+2
+
+5
+
+4
+
+2
+
+15
+
+5
+
+2
+
+foui.
+
+C
+
+DATE,
+
+_
+
+MINE
+
+COAL SEAM
+
+---"'60""A'--
+
+_ LOCATION_ _\1"-,E,-"S,,-T--,V,-,I-,,-R,,-GI,-,,N,-,-[~A
+_
+
+C!:.!E~D~AR~GR~O!.!.V!o.E
+
+Unol
+
+No.
+
+~
+
+1s1~
+Log
+
+o.c:np.iGn
+
+PAGE_1_ OF _1 CMRR~
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+IJr01
+
+_
+
+Strength
+
+Moislwe
+Sensill .... lty
+
+DISCO
+
+10
+
+Cohesion
+
+Rough·
+
+2
+
+3
+
+Unit
+Rating
+
+ness
+
+A.
+
+C.
+CONTACT
+
+Ii.::-:;;
+A.
+
+4
+
+5
+
+3
+
+49
+
+B.
+
+3
+
+14 in
+
+Bedding
+
+C
+CONTACT
+
+ItiM
+
+···F.··:.:::··;·
+A
+
+6;"
+
+undy
+.,jtJt.mica
+
+Sodding
+
+2
+
+3
+
+5
+
+3
+
+B.
+
+3
+
+49
+
+C.
+
+CONTACT
+
+I'··.·::•••·.,.··...
+I'··::···:····,··:;',·,'·
+
+htH
+
+I({>'
+A.
+
+SMWI"~.
+
+38 in
+
+nKluocJ(
+
+3
+
+Bedding
+
+2
+
+3
+
+5
+
+3
+
+49
+
+B.
+C.
+
+CONTACT
+
+.... :: ...
+
+?j ::~
+A
+
+Sin
+
+ShdJ.••ndy
+with M'c.
+
+3
+
+B
+C.
+
+Bsdu,ng
+
+2.5
+
+3
+
+5
+
+3
+44
+
+75
+_ MINE,
+
+OATE.
+
+_
+
+....:6~1
+
+LOCATION
+
+NAME
+
+UNIT DISCONTINUITIES
+
+UNIT
+_ Urit
+
+Uri<
+
+No.
+
+PAGE_I_ OF _ I CMRR-.2i.
+
+IIEST VIRGINIA
+
+EAGLE
+
+COAL SEAM
+
+!s,rip
+Lag
+
+Dioco
+I.D,
+
+CaheDon
+
+Unit
+Rating
+
+....
+
+Rough,
+
+A.
+
+B,
+
+CDNTACT ~
+A,
+
+B.
+
+c.
+CDNTACT I~
+
+3
+
+A,
+
+84 in
+
+B
+
+3
+
+Sich
+
+4
+
+2,25
+
+55
+
+c
+
+DATE
+
+MINE
+
+-"'6Z'--
+
+COAL SEAM _-"C""AM;::.P..:::B""EL""'L_'C""R"'E""EK"--
+
+_
+
+No
+
+lJM
+ThicI<neo.
+
+!strip
+Lov
+
+Deoclrip.ion
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Uri<
+
+PAGE_I_ OF _ I CMRR---2L
+
+LOCATION_~IIE:.::S'_'_T_'V~I~RG=:..!J..::.H~JA:l__
+
+Mcat.. e
+S'ronqth 5oerl:sftivity
+
+o;,co
+I.D
+
+Description
+
+C"'-'on
+
+.....
+
+Raugh.
+
+St>oq
+
+Persis1SlOl!!l
+Lat...., Vert
+
+Orient.tion
+St'*e
+Dill
+
+Unit
+Rating
+
+A.
+
+3
+
+B
+
+C
+CONTACT
+
+..
+
+"','
+
+,
+
+",
+
+. :;;':" .
+A
+
+2
+
+192;n
+
+Shole
+
+2,5
+
+7
+
+-ng
+
+f:/i{\\'·•l.f:;,,:U· • ,'.."."".
+
+!,,\:XYi
+3
+
+3
+
+3
+
+"~'c
+
+...
+
+7
+
+B
+
+58
+
+C
+
+F"/\, .·I":·i:'" '
+
+CONTACT :::':'
+
+A.
+
+48 in
+
+Shole
+
+3.5
+
+7
+
+B.
+C
+
+-ng
+
+10T0
+3
+
+3
+
+4.5
+
+L?\«· ....'.'.':','," ..
+,
+
+: ".'..":
+""""""",,,
+
+7
+42
+
+76
+
+DATE
+
+MINE
+
+.::63::.......
+
+LOCATION
+
+\lEST VIRGINIA
+
+COAL SEAM _....lCAM=P~B~EL!o.!L'-C!::Rl.!:E.!::EK~
+
+PAGE_l_ OF _ I CMRR~
+NAME
+
+_
+
+UNIT
+
+_
+
+UNIT DISCONTINUITIES
+SlrW>gth
+
+Moistww
+SenoitiYity
+
+Di:too.
+1.0.
+
+Unit
+Rating
+
+A.
+
+B.
+C.
+
+CONTACT
+
+II
+A.
+
+B.
+C,
+
+CONTACT_~---I_w; \NIf
+A,
+
+Min
+
+SNIo. "..,
+
+3.5
+
+2,75
+
+5
+
+B,
+
+3
+
+38
+
+C,
+
+DATE
+
+MINE
+
+.....!!:!...-
+
+LOCATION_--=\I""E::.;ST'--'-'Vl:..:.:R""GI:..:.:Nc:..:IA..:..-
+
+COAL SEAM _:;::AL","MA~
+
+PAGE_l_ OF _1 CMRR---ll..
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+Str~
+
+MoiI1...
+Scnsit ivit 'f
+
+Disco.
+10
+
+Description
+
+Unit
+Rating
+
+A,
+
+B.
+
+C
+
+CONTACT ~~
+A,
+
+B,
+C,
+
+CONTACT
+
+jjill
+A,
+
+72 in
+
+2
+
+B,
+C,
+
+2
+
+3
+
+3
+
+3
+67
+
+77
+
+DATE.
+
+_
+
+MINE,
+
+6=..:S'--
+
+_
+
+_ PAGE_I_ OF _ I CMRR---2...
+
+LOCATION,_---!.II=..:ES!.!.T--:V!..!l.!!.RG!!.!l~N~lA~
+
+COAL SEAM _-.!!.BE~C:.::Kl~E:..:Y
+
+_
+
+NAME.
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+A.
+
+B.
+C.
+CONTACT.
+A
+
+B
+C.
+CONTACT ~k~
+A
+
+.--.
+",...
+
+SIJIW/.'OIW .,,,
+
+7:1 in
+
+....
+
+c~,.,
+
+B.
+
+1.5
+
+3
+
+:1.5
+
+3
+
+3
+
+35
+
+3
+
+55
+
+C.
+
+DATE
+
+_
+
+MINE
+
+~66=---
+
+_
+
+LOCATION
+
+IIEST VIRGINIA
+
+PAGE_I_ OF _ I CMRR_3_1
+
+COAL SEAM _----!l~OW~E:..!:R~1(1!.lT..!.;TA~N!!!N..!.21N~G!...__
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Da...
+1.0
+
+Unit
+Rating
+
+A
+
+B
+C.
+
+1.5
+
+lBin
+
+B.
+
+60
+
+C.
+
+CONTACT
+
+l\'¥
+$hMo. _ _
+
+3:lin
+
+,ed.
+
+tMith aMtd.tone
+
+3.5
+
+A
+
+3
+
+3
+
+5
+
+B
+
+3
+
+3
+
+4
+
+:1
+
+3
+
+5
+
+33
+
+.,~
+
+C
+CONTACT W::;~
+A
+
+6in
+
+1.5
+
+C.,bon~,
+
+,rl'8a11..
+
+B.
+
+60
+
+C
+
+::~:<:',:t::~~:~
+
+CONTACT ~
+
+35
+C
+
+3
+
+3
+
+5
+
+3
+
+3
+
+3
+
+4
+
+4
+
+33
+
+78
+
+DATE
+
+MINE
+
+--"'67'--
+
+LOCATION_--,\I,""E~ST:......:.V...,IR""G"",I",,-,I,,,A
+
+COAL SEAM _-"'CO::.A""L"'BUR=6
+
+NAME
+
+_
+
+UNIT
+No. _ '""'
+'""'
+
+PAGE_I_ OF _ I CMRR~
+_
+
+UNIT DISCONTINUITIES
+
+Log
+Istrip
+
+Dioco
+I.D
+
+Unit
+Rating
+
+D_aiptian
+
+A.
+
+B.
+C
+CONTACT
+
+k,1lJ
+A.
+
+B.
+C.
+CONTACT
+
+Mt
+A.
+
+1.5
+
+2.5
+
+CrtJuJ»d
+
+B.
+
+1.5
+
+C
+
+DATE
+
+MINE
+
+--"'67:..:;A'--
+
+LOCAT10N_....:;\IE=.::S:.:.T--,V:.:.I.:.:;RG:.:I","...,1A.:..-
+
+COAL SEAM _~CO~A~L!!lBU~R~6
+
+_
+
+UNIT
+Uno!
+No.
+
+_ PAGE_I_ OF _ I CMRR~
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+Maistwe
+Sensitivity
+
+'""'
+
+!strip
+~.
+Log
+
+Disco.
+I.D.
+
+Oe!aiption
+
+Unit
+Rating
+
+.-.
+
+C"'-ion Rough-
+
+A.
+
+B
+C.
+
+o';';::;/} .()/\
+
+l'':;·f;:)jj
+A.
+
+'.5
+
+Croub«J
+
+2.5
+
+1.5
+
+."j:.i:////
+
+4
+
+B.
+
+96
+
+C.
+CONTACT Rt~
+
+~:j:)l/4.
+3
+
+51in
+
+C.
+
+'.",:",:
+
+3
+
+5
+
+3
+
+3
+
+2
+
+3
+
+. ':3'.?~.,••,.,.
+
+...,., ..,,,,,.,., ."
+
+"'"
+
+4(J
+
+,.
+
+79
+DATE
+
+_
+
+MINE
+
+---"'68:<...-
+
+LOCAT10N__I/:2£""S,,-T--,V,-,-1",RG::.:.I.:.:.N""IA'--
+
+COAL SEAM _-'C""O::;,.Al"'B""U"'RG'--
+
+_
+
+_
+
+PAGE_I_ OF _ I CMRR---.!L
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+
+Unit
+Rating
+
+A,
+
+e,
+C.
+CONTACT
+
+rtfJ;i,
+A,
+
+18 in
+
+s...nd.tone
+
+2
+
+35
+
+C,oubed
+
+3
+
+e,
+
+52
+
+C.
+CONTACT
+
+II
+
+~tjf~
+A
+
+35
+
+18i"
+
+e,
+C.
+
+DATE
+
+MINE
+
+6l!.:9~
+
+JDimU
+
+LOCATION
+
+51."
+
+3
+
+3
+
+4
+
+2
+
+3
+
+3
+
+4
+
+2
+
+4
+
+2
+
+4
+
+2
+
+I/£ST VIRGINIA
+
+COAL SEAM _..:!.ST.:..lOC~KT~O~N
+
+PAGE_I_ OF _ I CMRR---li..
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Disco
+10
+
+34
+
+Desa;p1ion
+
+Unit
+Rating
+
+A.
+
+e,
+C,
+
+CONTACT
+
+ij\i*~
+A.
+
+2,5
+
+3
+
+2
+
+e
+
+88
+
+C.
+CONTACT
+
+kH
+A
+
+36 in
+
+Sloe/" IMnIiNtod
+fQ. ."ff«OlJ.
+
+3.5
+
+2
+
+3
+
+4
+
+3
+
+51
+C,
+
+80
+
+DATE
+
+MINE
+
+---'-'70:...-
+
+LOCATION
+
+\lEST VIRGINIA
+
+PAGE_I_ OF _1 CMRR-2§...
+
+COAL SEAM _..::l",OW""E",-R..."C",E",DARc::.:....",GR.:.:0c:.V,,-E
+
+_
+
+UNIT
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+11I-....
+
+S"-'lI'h _
+
+.... y
+
+Disco
+
+1.0.
+
+Unit
+Rating
+
+A.
+
+B.
+C.
+CONTACT ~
+F~
+
+A.
+
+InrKr
+
+:1
+
+:1
+
+:1
+
+B.
+
+:1
+
+9:1
+
+C.
+CONTACT ~l~
+A
+
+3.5
+
+:1
+
+3
+
+3
+
+5
+
+B.
+
+35
+
+C.
+
+DATE.
+
+MINE
+
+---'-llo..-
+
+LOCATION__\1""'E""ST.:.....:.V""'IR""G""'IN",.I.:;:.A
+
+COAL SEAM _--'C",OA"'l""B"'IJR.:.:G:....-
+
+_
+
+UNIT
+Unil
+No.
+
+PAGE_I_ OF _ I CMRR---.Z.!..
+NAME
+
+UNIT DISCONTINUITIES
+
+Unil
+
+S....
+
+Disco.
+
+1hic:IlI-.
+
+Log
+
+10.
+
+_
+
+Unit
+Rating
+
+A.
+
+J
+
+B
+
+C.
+
+..
+
+CONTACT ~.~
+
+,.:;,,;.
+
+A.
+
+B.
+C.
+
+:176 in
+
+B.
+C.
+
+76
+
+81
+
+DATE
+
+MINE
+
+LOCATION
+
+--'-7Z~
+
+PAGE_I_ OF _ I CMRR~
+
+WEST VIRGINIA
+
+COAL SEAM _.:..:POCAHO==NT"'-'A""S..."N""O"-.....;:4:....-
+
+NAME
+
+_
+
+_
+
+UNIT DISCONTINlJITIES
+
+UNIT
+
+Unit
+Rating
+
+A.
+
+B.
+C
+CONTACT
+
+II
+....
+B.
+C.
+
+CON'T"'CT
+
+~
+
+...
+
+3.5
+
+2.5
+
+3.5
+
+B.
+
+1.5
+
+96i"
+
+3
+
+62
+
+C.
+
+DATE
+
+MINE
+
+-=-7.:..3
+
+_
+
+LOCATION
+
+PAGE_I_ OF _ I CMRR---li..
+
+WEST VIRGINIA
+
+COAL SEAM _~U.:..:pp~E~R~F~R~EE:.!.POIl_""_T:...._
+
+_
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Strength
+
+MaiIt~e
+
+s..itivity
+
+Unit
+Rating
+
+Disco.
+1.0
+
+....
+B.
+C.
+
+j): ':~;'ij::j
+
+-.--
+
+...
+2.5
+
+2
+
+8«Jd1tfl
+
+2.5
+
+3
+
+II
+44
+
+~,t{:,i)
+
+4
+
+2
+
+B.
+C
+
+CON'TAC T/\~l
+
+Bin
+
+5
+
+A.
+
+C••,
+
+3
+
+3
+
+5
+
+B
+
+8«Jd1tfl
+
+3
+
+3
+
+5
+
+c
+
+;;;;
+
+•
+
+'.,
+
+'y
+
+30
+
+82
+DATE
+
+_
+
+COAL SEAM
+
+Unil
+No.
+
+_ Unil
+
+MINE
+
+LOCATION
+
+---:.;73~A~
+
+WEST VIRGINIA
+
+PAGE_l_ OF _ I CMRR---ll...
+
+UPPER FREEPORT
+
+NAME
+
+UNIT
+
+UNIT DISCONTINUITIES
+
+S'"
+Lou
+
+_
+
+Unit
+Rating
+
+Disco
+
+I.D.
+A.
+
+5
+
+B.
+C.
+
+CONTACT
+
+A
+
+60;"
+
+_""
+
+B.
+
+2
+
+2
+
+2
+
+62
+
+3
+
+C.
+
+~1tMW
+
+CONTACT.
+
+23;"
+
+B.
+
+15
+
+2
+
+2
+
+5
+
+3
+
+2 5
+
+2
+
+3
+
+2
+
+3
+
+2.5
+
+5
+
+2
+
+56
+
+C.
+
+84.,
+
+CONTACT.
+
+'-.: :
+
+:.~
+
+..
+
+A.
+
+4
+
+2
+
+37
+
+B.
+C
+
+CONTACT ~
+A.
+
+6in
+
+4
+
+CIII.,
+
+B
+
+3
+
+3
+
+4
+
+3
+
+3
+
+5
+
+C.
+
+DATE.
+
+MINE
+
+..!.7.:l3B~
+
+LOCATION
+
+WEST VIRGINIA
+
+PAGE_1_ OF _1 CMRR~
+
+COAL SEAM _~U:",:PP...l:E~R..:.FR~E:.::E.:.;POR~T
+
+_
+
+No.
+
+_
+
+Unit
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+Unil
+
+NAME.
+
+Unit
+Rating
+
+Strip
+
+Lou
+
+A.
+
+3
+
+B.
+C.
+
+il\'tf?'j
+
+CONTACT IIIilillII
+~
+
+I 5
+
+78 in
+
+2.5
+
+3
+
+5
+
+~ -",
+
+.'" ".,. ..,.• 'iFf: •.' ."""'?'::"/'.::"
+
+2
+
+B.
+
+72
+
+C.
+CONTACT
+
+Sin
+
+tt~~~
+
+::)(\;:.,:!
+4
+
+A.
+
+3
+
+3
+
+5
+
+B.
+
+3
+
+3
+
+5
+
+C
+
+.;:;
+
+2
+
+//}. );;i)
+
+':':' (i}()
+25
+
+83
+
+DATE
+
+MINE
+
+. :. 7. :. 4
+
+_
+
+LOCATlON_~IIY~OM~IN!l!G
+
+COAL SEAM _ _....:HAH.=.=NA.::.:....
+
+_
+
+PAGE_I_ OF _ I CMRR--..lL
+
+NAME
+
+_
+
+UNIT DISCONTINUITIES
+
+UNIT
+00.-.
+
+Unit
+Rating
+
+I D.
+A.
+
+5
+
+B.
+
+C.
+CONTACT
+
+1.5
+
+A
+
+60 in
+
+3.5
+
+60 in
+
+4
+
+5
+
+3
+
+:u
+
+B.
+
+1.5
+
+SIc..
+
+2
+
+A
+
+L.,"i,..tion.
+
+15
+
+B.
+
+SlcJu
+
+2
+
+B
+
+33
+
+c
+CONTACT
+
+R
+4
+
+3t6 in
+
+2.5
+
+5
+4
+
+19
+
+c.
+
+Yt@:+~
+
+CONTACT.
+A
+
+24;n
+
+C...J
+
+CI..,
+
+B.
+C.
+
+Sh. .,
+
+2
+
+3
+
+4.5
+
+4
+
+3
+
+2
+
+4
+
+2
+
+3
+
+2
+
+3
+
+INT.BU.OF MINES,PGH.,PA 29909
+
+

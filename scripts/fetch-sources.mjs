@@ -20,6 +20,11 @@ const PRIVATE = {
   "barczak-shield": "https://stacks.cdc.gov/view/cdc/220346/cdc_220346_DS1.pdf",
   "zipf-hwm-2005": "https://stacks.cdc.gov/view/cdc/220988/cdc_220988_DS1.pdf",
   "usbm-caving-1984": "https://stacks.cdc.gov/view/cdc/206749/cdc_206749_DS1.pdf",
+  // ---- p16 run 7: U3A ----
+  "hoek-pre-ch3": "https://static.rocscience.cloud/assets/resources/learning/hoek/3.-Intact-rock-strength_2023-06-30-120556_xiuv.pdf",
+  "hoek-pre-ch5": "https://static.rocscience.cloud/assets/resources/learning/hoek/5.-Rock-mass-properties_2023-06-30-120618_sdtd.pdf",
+  "hoek-pre-ch12": "https://static.rocscience.cloud/assets/resources/learning/hoek/12.-Rock-mass-classification_2023-06-30-120742_yute.pdf",
+  "hoek-pre-ch19": "https://static.rocscience.cloud/assets/resources/learning/hoek/19.-Tensile-failure-and-spalling-in-tunnels-and-boreholes_2023-06-30-120904_symu.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");

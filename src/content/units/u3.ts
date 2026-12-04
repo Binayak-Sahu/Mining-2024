@@ -1,4 +1,5 @@
 import type { Unit } from "@/lib/types";
+import { U3L1_FLOW } from "../flows/u3-l1";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -22,32 +23,38 @@ export const U3: Unit = {
           kind: "theory",
           title: "An opening diverts the stress flow",
           lines: [
-            "Cut a round hole in loaded rock and the walls carry up to three times the stress the rock carried before.",
-            "Rock carries vertical stress from overburden and horizontal stress from confinement and tectonics (ratio K = σh/σv).",
+            "Cut a round hole in loaded rock and the walls carry up to three times the far-field stress.",
+            "Rock carries vertical stress from the weight of the strata above and horizontal stress, largely tectonic (ratio K = σh/σv).",
             "Cutting a hole forces those stress 'flow lines' around it, concentrating them on the boundary — up to 3× in the sidewalls of a circular opening.",
           ],
           sim: "u3-kirsch",
           hotspots: [
-            { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Low K puts the roof in tension (fall of laminated roof); high K overloads it in compression (guttering, shear)." },
-            { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the ribs carry up to 3p — spalling and rib slabbing." },
-            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Indian coalfields often show horizontal stresses exceeding vertical at shallow depth." },
-            { x: 368, y: 62, title: "Failure map", body: "Compare boundary stress with UCS (compression) and tensile strength — the basis of support design." },
+            { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Below K ≈ 0.33 the crown is in tension; high horizontal stress overloads it in compression — cutter roof or guttering in laminated shale." },
+            { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the sidewalls carry up to 3p, and spalls start at these points of peak compression." },
+            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Measured K is high near the surface and falls with depth; the major horizontal stress is often two to three times the vertical." },
+            { x: 368, y: 62, title: "Failure map", body: "Tension cracks come first, at low stress. Spalling starts once boundary compression passes about 45 % of the intact UCS." },
           ],
           drawers: [
-            { q: "Elastic, plastic, viscoelastic — which applies?", a: "Hard rock near openings is elastic until yield; beyond yield a plastic (broken) zone forms. Coal, shale and evaporites also creep — time-dependent (viscoelastic) deformation, so roadway convergence continues for weeks after excavation." },
-            { q: "Where does horizontal stress come from?", a: "Partly Poisson's effect (lateral confinement, K₀ = ν/(1−ν) ≈ 0.25–0.33) but mostly tectonic: plate forces, erosion of overburden locking in stress, and thermal effects. That is why measured K is often > 1 near surface." },
-            { q: "Why only up to 3?", a: "Kirsch (1898) solved the elastic stress field around a circular hole in an infinite plate. Under uniaxial load p, tangential stress at the boundary is p(1 + 2cos2θ): 3p at the sides, −p at the crown." },
+            { q: "Which failure comes first?", a: "In massive rock, tension cracks form first, at much lower stress than spalling, and stop at a stable length. Spalling starts later, at the points of peak compression, once the boundary stress passes about 45 % of the intact UCS." },
+            { q: "Where does horizontal stress come from?", a: "The old estimate from the rock's own weight and Poisson's ratio, K = ν/(1−ν), proved inaccurate. Horizontal stress is linked to plate tectonics. Measured K tends to be high near the surface and falls with depth, and the two horizontal stresses are seldom equal." },
+            { q: "Why only up to 3?", a: "Kirsch (1898) solved the elastic stress field around a circular hole in a plate. The peak boundary stress is (3 − k) times the major stress, where k is minor/major. With no minor stress at all (k = 0) that is 3p at the sides, and the crown goes to −p, tension." },
           ],
           codex: {
             id: "u3-kirsch",
             title: "In-situ stress & Kirsch",
-            bullets: ["σv = γH ≈ 0.025H MPa; σh = K·σv", "Circular opening, sidewall: σθ = p(3 − K)", "Crown: σθ = p(3K − 1) → tension if K < ⅓", "K = 1 → uniform 2p around the boundary", "Orient roadways parallel to σH to reduce roof guttering"],
+            bullets: ["σv = γH ≈ 0.027 MPa per metre of depth; σh = K·σv", "Circular opening, sidewall: σθ = p(3 − K)", "Crown: σθ = p(3K − 1) → tension if K < ⅓", "K = 1 → uniform 2p around the boundary", "Drive roadways along σH: headings across it suffer more roof damage"],
             formulas: [
-              { expr: "σθ = p[(1+K) + 2(1−K)cos 2θ]", meaning: "Kirsch boundary stress, θ from horizontal axis" },
               { expr: "σθ(wall) = p(3 − K)", meaning: "Sidewall tangential stress" },
+              { expr: "σθ(crown) = p(3K − 1)", meaning: "Crown tangential stress" },
             ],
             tags: ["stress", "Kirsch", "elasticity"],
           },
+          flow: U3L1_FLOW,
+          flowSummary: [
+            "Rock at depth carries vertical stress (weight × depth) and horizontal stress, largely tectonic, that is often bigger near the surface.",
+            "An opening crowds stress onto its boundary: up to p(3 − K) at the sidewalls, p(3K − 1) at the crown, which turns tensile below K ≈ 0.33.",
+            "High horizontal stress loads roof and floor: drive headings along it, because those across it suffer cutter roof in laminated shale.",
+          ],
         },
         {
           kind: "sim",
@@ -56,7 +63,7 @@ export const U3: Unit = {
           sim: "u3-kirsch",
           start: { K: 0.2 },
           goal: { text: "Crown stress between 0 and 0.06·p (just compressive)", test: (_, o) => o.roof >= 0 && o.roof <= 0.06 * o.p },
-          insight: "At K = ⅓ the crown is stress-free. A little horizontal stress clamps laminated roofs — too much crushes them.",
+          insight: "At K = ⅓ the crown is stress-free. Below it the crown is in tension; far above it, horizontal stress overloads the roof in compression.",
           concept: "Crown stress vs K",
         },
         {
@@ -69,7 +76,7 @@ export const U3: Unit = {
           question: "Where does damage migrate?",
           options: ["Still the sidewalls", "To the roof and floor — compressive shear (guttering)", "Nowhere — stresses cancel", "Only the corners"],
           answer: 1,
-          optionWhy: ["Sidewall stress is p(3 − K); with high K it relaxes, so damage leaves the sidewalls.", "", "Stresses redistribute around the opening; they never cancel to zero.", "Corners concentrate stress in square openings; this circular opening's peaks sit at the crown and floor."],
+          optionWhy: ["Sidewall stress is p(3 − K); with high K it relaxes, so damage leaves the sidewalls.", "", "Stresses redistribute around the opening; they never cancel to zero.", "Corner peaks belong to shapes like the horseshoe; this circular opening's peaks sit at the crown and floor."],
           explain: "Crown stress jumps from 5 to 50 MPa (= UCS) while sidewalls relax to 10 MPa. High horizontal stress fails roof and floor.",
           concept: "High-K roof failure",
         },
@@ -93,7 +100,7 @@ export const U3: Unit = {
           ],
           steps: [
             { prompt: "Vertical stress p", answer: 12.5, unit: "MPa", hint: "0.025*H", explain: "12.5 MPa." },
-            { prompt: "Crown stress p(3K − 1)", answer: 12.5 * 3.5, unit: "MPa", hint: "s1*(3*K-1)", explain: "43.75 MPa > 40 MPa UCS → roof shear failure (guttering)." },
+            { prompt: "Crown stress p(3K − 1)", answer: 12.5 * 3.5, unit: "MPa", hint: "s1*(3*K-1)", explain: "43.75 MPa > 40 MPa UCS → roof overstressed in compression: guttering risk." },
             { prompt: "Sidewall stress p(3 − K)", answer: 12.5 * 1.5, unit: "MPa", hint: "s1*(3-K)", explain: "18.75 MPa — ribs are fine; the roof is the problem." },
           ],
           concept: "Kirsch numerical",
@@ -115,7 +122,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "Why only the E–W roadways?",
               options: [
-                { text: "E–W drives are perpendicular to σH, so the maximum horizontal stress concentrates in their roof and floor", correct: true, why: "Roadways parallel to σH 'see' only the minor horizontal stress." },
+                { text: "E–W drives run across σH, so the major horizontal stress concentrates in their roof and floor", correct: true, why: "Headings across the major horizontal stress suffer far more damage than those along it." },
                 { text: "E–W roadways are wider", why: "No evidence; geometry is the same." },
                 { text: "Water inflow along E–W joints", why: "Guttering is a stress-driven shear failure." },
               ],
@@ -124,9 +131,9 @@ export const U3: Unit = {
               label: "Statutory & engineering action",
               prompt: "What do you do?",
               options: [
-                { text: "Withdraw persons from affected roof, support it before re-entry, re-orient future headings toward σH and get the Systematic Support Rules reviewed for the new conditions", correct: true, why: "No working under unsupported/unsafe roof; support rules must reflect actual strata conditions." },
-                { text: "Continue drivage and add props later", why: "Working under a failing roof is a statutory violation." },
-                { text: "Blast the guttered roof down and carry on", why: "Uncontrolled and exposes persons." },
+                { text: "Withdraw persons, support the roof before re-entry, turn future headings toward σH and revise the support plan", correct: true, why: "A danger that cannot be removed at once means withdrawing persons, and the support plan must be revised when conditions change." },
+                { text: "Continue drivage and add props later", why: "Persons keep working under roof that is already failing, and the support plan no longer fits the conditions." },
+                { text: "Blast the guttered roof down and carry on", why: "Uncontrolled, it puts persons at risk and leaves the stress problem in place." },
               ],
             },
           ],

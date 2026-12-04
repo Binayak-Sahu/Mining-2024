@@ -784,6 +784,132 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u3-l1": {
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "the weight of the overlying strata and from locked in stresses of tectonic origin",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the vertical stress on the element is 2,700 tonnes/m2 or 27 MPa",
+        "location": "In situ stresses, eq. 1"
+      },
+      {
+        "excerpt": "confirm that this relationship is valid although",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the ratio of the average horizontal stress to the vertical stress is denoted",
+        "location": "In situ stresses, eq. 2"
+      },
+      {
+        "excerpt": "it proved to be inaccurate and is seldom used today",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the ratio k tends to be high at shallow depth and that it decreases",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "why the two horizontal stresses are seldom equal",
+        "location": "In situ stresses (Sheorey)"
+      },
+      {
+        "excerpt": "it is recommended that the in-situ stresses should be measured",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the stresses in the vicinity of the new opening are re-distributed",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "approximately three times the radius from the centre of the hole",
+        "location": "Analysis of induced stresses, Fig. 7"
+      },
+      {
+        "excerpt": "An analytical solution for the stress distribution in a stressed elastic plate",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "They are of limited practical value.",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "high stress concentrations at the corners where the sidewalls meet the floor",
+        "location": "Tunnel shape"
+      }
+    ],
+    "hoek-pre-ch19": [
+      {
+        "excerpt": "where k is the ratio of minor to major principal stresses",
+        "location": "Eq. 1 and text above it"
+      },
+      {
+        "excerpt": "If the value of k < 0.33, then tensile stress zones will be induced",
+        "location": "Failure initiation, Fig. 1"
+      },
+      {
+        "excerpt": "tensile failure occurs at much lower stress levels than spalling",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "can initiate at approximately 45% of the uniaxial compressive strength",
+        "location": "Failure initiation"
+      },
+      {
+        "excerpt": "points of maximum compressive stress",
+        "location": "Failure initiation"
+      },
+      {
+        "excerpt": "propagate a limited distance before stopping and becoming completely stable",
+        "location": "Failure initiation"
+      }
+    ],
+    "mark-mucho-1994": [
+      {
+        "excerpt": "persistent compressive-type roof failure called cutter roof, roof guttering",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "appear to be at the greatest risk",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "progressive layer-by-layer crushing and buckling of individual beds",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "is often two to three times that of the vertical stress",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "be in close proximity to the immediate roof-and-floor",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "suffer much greater damage than those",
+        "location": "Introduction, directionality"
+      },
+      {
+        "excerpt": "to the Poisson's effect have been completely discredited",
+        "location": "Horizontal stress fields"
+      },
+      {
+        "excerpt": "Control techniques discussed include panel orientation, cut sequencing",
+        "location": "Abstract"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {
