@@ -1084,6 +1084,168 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u4-l3": {
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "this is the crush zone",
+        "location": "Lecture 15, burden and spacing"
+      },
+      {
+        "excerpt": "this is becoming the tension slabbing zone",
+        "location": "Lecture 15"
+      },
+      {
+        "excerpt": "fragmented rocks have started moving because of the gas pressure",
+        "location": "Lecture 19, video of a blast"
+      },
+      {
+        "excerpt": "It may increase vibration level also",
+        "location": "Lecture 15, sub drilling"
+      },
+      {
+        "excerpt": "it will generate larger sized boulders at this position",
+        "location": "Lecture 15, stemming length"
+      },
+      {
+        "excerpt": "first model was given by Kuznetsov in the year 1973",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "hard and highly fissured rock it is 10",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "The fragment size distribution for that this model remains silent",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "n is called uniformity index",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "w is the standard deviation of the drilling accuracy",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "The dispersion is much, much lesser in case of second curve",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "we are interested for fragment size distribution",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "if the uniform boulder size is available obviously the shovel efficiency increased",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "the most preferred estimation process is that image processing",
+        "location": "Lecture 19"
+      }
+    ],
+    "u4-ic8925": [
+      {
+        "excerpt": "creates many of the Initial cracks needed for fragmentation",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "Explosives function best when there is a free face",
+        "location": "Ch. 4, introduction"
+      },
+      {
+        "excerpt": "there must be adequate space into which the broken rock can move and expand",
+        "location": "Ch. 4, introduction"
+      },
+      {
+        "excerpt": "Excessive confinement of explosives is the leading cause",
+        "location": "Ch. 4, introduction"
+      },
+      {
+        "excerpt": "the normal burden is approximately 25 times the charge diameter",
+        "location": "Ch. 4, Burden"
+      },
+      {
+        "excerpt": "the normal burden is approximately 30 times the charge diameter",
+        "location": "Ch. 4, Burden"
+      },
+      {
+        "excerpt": "All other blast dimensions are a function of the burden",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "Too large a burden will give inadequate fragmentation",
+        "location": "Ch. 4, Burden"
+      },
+      {
+        "excerpt": "good first approximation for subdrilling under average conditions is 30 pet of the burden",
+        "location": "Ch. 4, Subdrilling"
+      },
+      {
+        "excerpt": "should not exceed 50 pet of the burden",
+        "location": "Ch. 4, Subdrilling"
+      },
+      {
+        "excerpt": "Collar distances greater than the burden are seldom necessary",
+        "location": "Ch. 4, Stemming"
+      },
+      {
+        "excerpt": "Too small a collar distance",
+        "location": "Ch. 4, Stemming"
+      },
+      {
+        "excerpt": "As the collar distance increases, the powder distribution becomes poorer",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "crushed, sized rock works best as stemming",
+        "location": "Ch. 4, Stemming"
+      },
+      {
+        "excerpt": "Too close a spacing causes crushing and cratering between holes",
+        "location": "Ch. 4, Spacing"
+      },
+      {
+        "excerpt": "with 1.5 being a good first approximation",
+        "location": "Ch. 4, Spacing"
+      },
+      {
+        "excerpt": "they tend to give coarser fragmentation",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "the fragmentation will be finer and more uniform",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "A higher powder factor will seldom correct this problem",
+        "location": "Ch. 4, Properties and geology"
+      },
+      {
+        "excerpt": "use smaller blastholes with smaller blast pattem dimensions",
+        "location": "Ch. 4"
+      },
+      {
+        "excerpt": "Close jointing usually results in good fragmentation",
+        "location": "Ch. 4, jointing"
+      },
+      {
+        "excerpt": "the more free faces a blast has to break",
+        "location": "Ch. 4, Powder factor"
+      },
+      {
+        "excerpt": "powder factor is a necessary calculation for cost accounting purposes",
+        "location": "Ch. 4, Powder factor"
+      },
+      {
+        "excerpt": "Savings realized through indiscriminate cost cutting",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "higher loading, hauling, and crushing costs",
+        "location": "Ch. 4, Blasthole diameter"
+      }
+    ]
+  },
   "u5-l1": {
     "nptel-smt": [
       {

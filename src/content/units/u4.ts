@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { kuzRam, penetration } from "../sims/u4";
 import { U4L1_FLOW } from "../flows/u4-l1";
 import { U4L2_FLOW } from "../flows/u4-l2";
+import { U4L3_FLOW } from "../flows/u4-l3";
 
 export const U4: Unit = {
   id: "u4",
@@ -256,29 +257,35 @@ export const U4: Unit = {
           kind: "theory",
           title: "Shock cracks, gas heaves",
           lines: [
-            "Most rock in a blast is not broken by the bang but by tension, the shock wave bouncing back off the free face.",
-            "The detonation shock crushes the borehole wall and drives radial cracks; reflected tensile waves from the free face spall the burden.",
-            "Gas pressure then wedges into the cracks and heaves the broken burden — fragment size depends on how much energy each tonne receives.",
+            "A blast breaks rock in zones: crushed next to the charge, radially cracked beyond, and slabbed in tension where the wave reflects from the free face.",
+            "The shock makes the first cracks; the gas pressure then pushes the broken burden out, which needs a free face and room to swell.",
+            "Fragment size depends on how evenly the powder is spread through the rock: burden, spacing, stemming, hole size and the rock's joints.",
           ],
           sim: "u4-kuzram",
           hotspots: [
-            { x: 78, y: 85, title: "Explosive column", body: "Charge length = bench height + sub-drill − stemming. Charge per hole Q drives X50 weakly (Q^1/6)." },
-            { x: 78, y: 50, title: "Stemming", body: "Inert material confining gases (~0.7–1.0 B). Too short → flyrock and airblast; too long → boulders from the collar zone." },
-            { x: 300, y: 100, title: "Size distribution", body: "Rosin–Rammler curve: X50 sets the middle, uniformity n the steepness. High n = few fines and few boulders." },
-            { x: 328, y: 60, title: "Oversize", body: "Fraction > 1 m needs secondary breaking — costly delays for the shovel and crusher." },
+            { x: 78, y: 85, title: "Explosive column", body: "Charge length = bench height + subdrill − stemming. Subdrill starts near 30 % of the burden (never above half) so the floor pulls clean." },
+            { x: 78, y: 50, title: "Stemming", body: "Inert material above the charge, about 0.7 to 1 times the burden. Too short and the gas vents as flyrock and airblast; too long and the top of the bench comes down as boulders." },
+            { x: 300, y: 100, title: "Size distribution", body: "Rosin–Rammler curve: the mean size sets its middle, the uniformity index n its steepness. A steeper curve means fewer fines and fewer boulders." },
+            { x: 328, y: 60, title: "Oversize", body: "Fragments too big for the crusher need secondary breakage, and coarse muck raises loading, hauling and crushing costs." },
           ],
           drawers: [
-            { q: "Why does powder factor dominate?", a: "X50 ∝ K^−0.8: more explosive energy per m³ creates more crack surface. But beyond the optimum, energy goes into fines, throw, vibration and flyrock." },
-            { q: "What controls uniformity n?", a: "Geometry: B/d (burden relative to hole size), S/B ratio, drilling accuracy and the proportion of the bench that is charged (L/H). Precise drilling and S/B ≈ 1.15–1.3 increase n." },
-            { q: "Rock factor A?", a: "Captures blastability: 7 for soft/friable, 10 for medium-hard jointed, up to 13 for hard massive rock (Lilly's blastability index)." },
+            { q: "Is more powder the answer?", a: "Seldom on its own. The Bureau of Mines manual treats powder factor as a cost-accounting figure rather than a design basis. Where hard rock alternates with weak zones, more powder mostly throws the blocks farther; smaller holes on a smaller pattern spread it better. Too small a burden overloads the rock and throws flyrock." },
+            { q: "What controls uniformity n?", a: "In Cunningham's version of the model, n depends on the burden relative to hole diameter, the spacing-to-burden ratio, drilling accuracy, and the charge length relative to the bench height." },
+            { q: "Rock factor A?", a: "Kuznetsov's measure of how hard the rock is to fragment: about 7 for medium rock, 10 for hard, highly fissured rock and 13 for hard, weakly fissured rock." },
+          ],
+          flow: U4L3_FLOW,
+          flowSummary: [
+            "Rock breaks in zones (crushed, cracked, tension slab) and gas pushes it out; it needs a free face and room, since over-confinement spoils blasts.",
+            "Burden is the master dimension (about 25–30 charge diameters); stemming, subdrill and spacing follow it, and each has a failure on either side.",
+            "Kuz-Ram gives the mean size and a uniformity index n; more powder seldom cures blocky muck, better powder distribution does.",
           ],
           codex: {
             id: "u4-kuzram",
             title: "Kuz-Ram fragmentation",
-            bullets: ["X50 = A·K^−0.8·Q^(1/6)·(115/RWS)^(19/20) (cm)", "R(x) passing = 1 − exp[−0.693(x/X50)^n]", "n rises with smaller B/d, good S/B and drilling accuracy", "Stemming ≈ 0.7–1.0 B; sub-drill ≈ 0.3 B", "Oversize ⇒ secondary breaking; fines ⇒ waste/dust"],
+            bullets: ["Zones: crushed, radially cracked, tension slab; gas moves the rock", "Burden ≈ 25 d (ANFO) to 30 d (denser explosives)", "Stemming ≈ 0.7–1.0 B; subdrill ≈ 0.3 B (≤ 0.5 B); S ≈ 1.5 B with ms delays", "Kuznetsov: mean size from charge and rock factor; Rosin–Rammler n gives the spread", "n depends on B/d, S/B, drilling accuracy, charge length / bench", "Oversize ⇒ secondary breaking and higher dig-haul-crush cost"],
             formulas: [
               { expr: "K = Q / (B·S·H)", meaning: "Powder factor kg/m³" },
-              { expr: "X50 = A·K^−0.8·Q^(1/6)·(115/E)^(19/20)", meaning: "Kuznetsov mean fragment size" },
+              { expr: "X50 = A·K^−0.8·Q^(1/6)·(115/E)^(19/20)", meaning: "Kuznetsov mean fragment size (Bonus form)" },
             ],
             tags: ["fragmentation", "Kuz-Ram", "blast design"],
           },
@@ -289,7 +296,7 @@ export const U4: Unit = {
           brief: "The crusher gap is 1 m. Redesign the round so oversize ≤ 3 % without exceeding 0.6 kg/m³ powder factor.",
           sim: "u4-kuzram",
           goal: { text: "Oversize ≤ 3 % and powder factor ≤ 0.6 kg/m³", test: (_, o) => o.over <= 3 && o.K <= 0.6 },
-          insight: "Tightening the pattern a little, using denser/stronger explosive, or a smaller burden-to-diameter ratio all raise X50 control and uniformity — throwing more powder at it is the least efficient lever.",
+          insight: "A tighter pattern spreads the powder through more of the rock. Simply adding powder is the weak lever: in blocky ground it mostly throws the blocks farther.",
           concept: "Blast optimisation",
         },
         {
@@ -302,14 +309,14 @@ export const U4: Unit = {
           question: "Fragmentation will…",
           options: ["Improve", "Coarsen: K falls, uniformity falls, oversize jumps", "Stay the same", "Produce more fines"],
           answer: 1,
-          optionWhy: ["Wider burden and spacing put less energy into each tonne of rock, so fragmentation cannot improve.", "", "Less explosive per tonne always coarsens the muck.", "Fines come from high powder factor; lowering it does the opposite."],
-          explain: "Powder factor drops, B/d rises (n falls), and oversize climbs several-fold. Drill savings are lost at the shovel and crusher.",
+          optionWhy: ["Too large a burden gives poor fragmentation; it cannot improve it.", "", "A burden that grows by a third changes the breakage; the sim shows oversize rising.", "Too large a burden coarsens the muck; it does not make it finer."],
+          explain: "In the sim the powder factor drops, uniformity falls and oversize climbs several-fold. Too large a burden gives poor fragmentation, toe problems and more vibration, and drill savings are lost in loading, hauling and crushing.",
           concept: "Burden effect",
         },
         {
           kind: "equation",
           title: "Forge Kuznetsov's equation",
-          intuition: ["Harder rock (A) → coarser", "More powder factor K → finer (∝ K^−0.8)", "Bigger charge per hole Q → slightly coarser (∝ Q^1/6)", "Stronger explosive E → finer"],
+          intuition: ["Harder rock (larger A) → coarser", "In the model, more powder factor K → finer", "In the model, a bigger charge per hole Q → slightly coarser", "In the model, a stronger explosive E → finer"],
           target: ["X50", "=", "A", "·", "K^−0.8", "·", "Q^(1/6)", "·", "(115/E)^(19/20)"],
           distractors: ["K^0.8", "Q^6", "+"],
           formula: { expr: "X50 = A·K^−0.8·Q^(1/6)·(115/E)^(19/20)", meaning: "Mean fragment size (cm).", vars: "A rock factor · K kg/m³ · Q kg/hole · E RWS (ANFO = 100)" },
@@ -339,11 +346,11 @@ export const U4: Unit = {
           title: "Blast design rules",
           seconds: 50,
           cards: [
-            { text: "Increasing powder factor generally reduces mean fragment size.", truth: true, why: "X50 ∝ K^−0.8." },
+            { text: "More powder reliably cures blocky muck from widely jointed rock.", truth: false, why: "It mostly throws the blocks farther; smaller holes on a smaller pattern help." },
             { text: "Short stemming increases the risk of flyrock and airblast.", truth: true, why: "Gases vent through the collar." },
             { text: "Higher uniformity index n means more boulders and more fines.", truth: false, why: "Higher n = narrower distribution: fewer of both." },
-            { text: "Accurate drilling improves fragmentation uniformity.", truth: true, why: "Deviation term (1 − W/B) in n." },
-            { text: "Sub-drilling is done to avoid toe problems at the bench floor.", truth: true, why: "Ensures breakage to grade." },
+            { text: "Drilling accuracy is one of the inputs to the uniformity index n.", truth: true, why: "Cunningham's n uses the standard deviation of drilling accuracy." },
+            { text: "Sub-drilling is done to avoid toe problems at the bench floor.", truth: true, why: "It shears the floor off cleanly; too much adds vibration." },
           ],
           concept: "Blast design",
         },
