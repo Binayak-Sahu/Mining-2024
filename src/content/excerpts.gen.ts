@@ -902,6 +902,72 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l3": {
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "intersection of the fault plane and a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The dip is the angle the fault plane makes with a horizontal surface.",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "reorienting entries so that they are not parallel to the direction of maximum dip",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Degree of dip can change from place to place within the fold.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Steep grades complicate transportation and haulage.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "there is still an adequate gradient to propel ground water down dip",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "extensive pumping and piping systems may be required",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Mining in the up-dip direction allows water to flow away from the face.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Surface outcrops provide strike and dip information",
+        "location": "Folds, Predictive techniques"
+      },
+      {
+        "excerpt": "water softens the floor and causes slippery conditions for machinery and personnel",
+        "location": "Folds, Effects on mining"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "the general direction and rate of dip of the strata",
+        "location": "Reg. 65(1)(b)(iv), PDF page 36"
+      },
+      {
+        "excerpt": "the nature of the roof, and the rate and direction of dip",
+        "location": "Reg. 112(2), PDF page 62"
+      },
+      {
+        "excerpt": "shall be straight and of regular gradient",
+        "location": "Reg. 92(2)(a), PDF page 52"
+      },
+      {
+        "excerpt": "stop-blocks, runway switches and other safety devices are fixed and used",
+        "location": "Reg. 47(5)(f)"
+      },
+      {
+        "excerpt": "drag or back-stays are provided and regularly used behind tubs ascending inclines",
+        "location": "Reg. 47(5)(f)"
+      }
+    ]
+  },
   "u10-l3": {
     "niosh-hoc": [
       {

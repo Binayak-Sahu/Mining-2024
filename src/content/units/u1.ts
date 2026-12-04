@@ -1,5 +1,6 @@
 import type { Unit } from "@/lib/types";
 import { U1L1_FLOW } from "../flows/u1-l1";
+import { U1L3_FLOW } from "../flows/u1-l3";
 
 const deg = Math.PI / 180;
 
@@ -240,28 +241,34 @@ export const U1: Unit = {
           title: "A seam dips most steeply in one direction only",
           lines: [
             "Drive a gallery one way along a dipping seam and it stays dead level; turn 90° and it climbs as steeply as the bed itself.",
-            "Strike is the horizontal line on a bed; true dip is the steepest slope, measured at right angles to strike.",
+            "Strike is the line where the bed meets a horizontal plane; true dip is the bed's angle to the horizontal, measured at right angles to strike.",
             "Any other section through the bed shows a smaller, apparent dip — zero along strike.",
           ],
           sim: "u1-dip",
           hotspots: [
             { x: 67, y: 136, title: "Strike line", body: "Intersection of the bed with a horizontal plane. Level galleries in a dipping seam are driven along strike." },
-            { x: 87, y: 168, title: "True dip direction", body: "Perpendicular to strike, down the steepest slope. Dip galleries and inclines follow this line." },
+            { x: 87, y: 168, title: "True dip direction", body: "At right angles to strike, down the steepest slope. Entries driven along it get the steepest grade; turning them off it eases haulage." },
             { x: 61, y: 78, title: "Section line at angle β", body: "Any oblique line — a cross-measure drift, a borehole section, a haul road — sees only the apparent dip." },
             { x: 330, y: 150, title: "Apparent dip in section", body: "tan α = tan δ · sin β. At β = 90° (dip direction) α = δ; at β = 0° (strike) α = 0." },
           ],
           drawers: [
             { q: "Where does tan α = tan δ·sin β come from?", a: "Go a horizontal distance L along the section. Its component perpendicular to strike is L·sin β, so the bed drops L·sin β·tan δ. Vertical drop ÷ horizontal distance = tan α = tan δ·sin β." },
-            { q: "Why do Indian mines talk of '1 in 4'?", a: "Gradient 1 in n means 1 m vertical per n m horizontal: n = 1/tan(dip). 1 in 4 ≈ 14°. Haulage, conveyor and equipment limits are specified as gradients." },
+            { q: "Why do Indian mines talk of '1 in 4'?", a: "Gradient 1 in n means 1 m vertical per n m horizontal: n = 1/tan(dip). 1 in 4 ≈ 14°. CMR 2017 writes its rules for machines, tubs and locomotives on slopes as gradients of this form." },
           ],
           codex: {
             id: "u1-dip",
             sims: ["u1-dip3"],
             title: "Dip, strike & apparent dip",
-            bullets: ["Strike ⟂ true dip; true dip is the maximum slope", "Apparent dip < true dip for any oblique section", "Along strike: α = 0 (level roads)", "Gradient 1 in n: n = cot(dip)"],
+            bullets: ["Strike ⟂ true dip; true dip is the maximum slope", "Apparent dip < true dip for any oblique section", "Along strike: α = 0 (level roads)", "Gradient 1 in n: n = cot(dip)", "Mine plans show the direction and rate of dip (CMR 2017)"],
             formulas: [{ expr: "tan α = tan δ · sin β", meaning: "Apparent dip α for a section at β from strike", vars: "δ true dip" }],
             tags: ["structural geology", "surveying"],
           },
+          flow: U1L3_FLOW,
+          flowSummary: [
+            "Strike is where a bed meets the horizontal, so a road along it is level; true dip is the bed's angle to the horizontal, at right angles to strike.",
+            "Any road between the two climbs at a smaller apparent dip, tan α = tan δ · sin β; turning entries off the maximum dip eases haulage.",
+            "Dip steers water down dip to down-dip faces, can change within a fold, and must be shown on the mine plan.",
+          ],
         },
         {
           kind: "sim",
@@ -270,7 +277,7 @@ export const U1: Unit = {
           sim: "u1-dip",
           start: { delta: 40, beta: 80 },
           goal: { text: "With δ = 40°, set β so apparent dip ≈ 20°", test: (p, o) => p.delta === 40 && Math.abs(o.alpha - 20) < 0.5 },
-          insight: "β ≈ 26° from strike. Diagonal (oblique) roadways are a standard trick to give haulage a workable gradient in steep seams.",
+          insight: "β ≈ 26° from strike. Steep grades complicate haulage, so entries on a steep limb are turned off the direction of maximum dip.",
           concept: "Apparent dip geometry",
         },
         {
@@ -293,7 +300,7 @@ export const U1: Unit = {
           options: ["30°", "15°", "Level (0°)", "Depends on seam thickness"],
           answer: 2,
           optionWhy: ["30° would be a drive straight down dip; a strike drive runs at right angles to that.", "15° would need a section partway between strike and dip; along strike β = 0.", "", "Gradient comes from dip and direction only; seam thickness does not enter tan α = tan δ · sin β."],
-          explain: "sin 0° = 0 ⇒ α = 0. Strike drivages are level — the classic 'level' in bord and pillar layouts.",
+          explain: "sin 0° = 0 ⇒ α = 0. A drivage along strike is level, however steep the seam.",
           concept: "Strike = level",
         },
         {
@@ -337,7 +344,7 @@ export const U1: Unit = {
               label: "Diagnosis",
               prompt: "What went wrong geologically?",
               options: [
-                { text: "True dip steepened across the roll, so the diagonal's apparent dip increased", correct: true, why: "α depends on δ: a local steepening raises the road gradient for the same β." },
+                { text: "True dip steepened across the roll, so the diagonal's apparent dip increased", correct: true, why: "Dip can change from place to place, and α depends on δ: a local steepening raises the road gradient for the same β." },
                 { text: "Strike rotated 90°, making the road level", why: "A level road cannot cause a runaway." },
                 { text: "Seam thinning reduced friction", why: "Seam thickness does not govern gradient." },
               ],
@@ -346,13 +353,13 @@ export const U1: Unit = {
               label: "Statutory action",
               prompt: "Before haulage resumes, you must…",
               options: [
-                { text: "Stop haulage, fence the road, and install runaway safety devices (stop blocks, drags/back-stays, runaway switches) as required for the new gradient before restart", correct: true, why: "Rope-haulage roads on gradients need devices to stop runaway tubs; the plan must reflect the true gradient." },
+                { text: "Stop haulage and fit stop-blocks, runaway switches and back-stays for the real gradient before restart", correct: true, why: "CMR 2017 has the overman ensure stop-blocks, runaway switches and other safety devices are fixed and used, with drags or back-stays behind tubs going up inclines." },
                 { text: "Resume haulage with a warning sign", why: "Signs do not arrest a runaway; this exposes persons to danger." },
                 { text: "Reduce tub load by 10 % and continue", why: "Lighter tubs still run away on 1 in 3.5." },
               ],
             },
           ],
-          debrief: "Re-survey the true dip and strike after every geological disturbance. Apparent dip is only as good as the δ you feed into it.",
+          debrief: "Dip can change from place to place, so keep the plan's direction and rate of dip current. Apparent dip is only as good as the δ you feed into it.",
           concept: "Gradient & haulage safety",
         },
       ],
