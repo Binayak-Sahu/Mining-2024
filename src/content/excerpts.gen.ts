@@ -2100,6 +2100,540 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l1": {
+    "u1-nptel-fuels-l1": [
+      {
+        "excerpt": "spongy, water-saturated, plant-derived organic material, known as peat",
+        "location": "Lecture 1, §1.1.1, p. 2"
+      },
+      {
+        "excerpt": "buried by sand, silt and mud",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "various types of degradation and decay due to some fungal and bacterial action",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "slower process of aging under substantially anaerobic condition, higher pressures",
+        "location": "§1.1.1, p. 2"
+      },
+      {
+        "excerpt": "the heat that increases with depth, as well as the length of exposure",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "pressure exerted by the weight of the overlying sediments",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "Increasingly deeper burial under hundreds to thousands of feet of younger sediment",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "the carbon content increases but, moisture, volatile matter and oxygen contents decrease",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "The carbon content increases from 70% to 95% from lignite to anthracite",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "a high percentage of moisture, ranging from 30",
+        "location": "p. 4–5, lignite"
+      },
+      {
+        "excerpt": "relatively dustless solid coal and burns with a smokeless flame",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Black lignite grades are the preliminary stage of sub-bituminous coal",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "fossil trees is found standing erect with their roots protruding into the underclays",
+        "location": "p. 3, in-situ theory"
+      },
+      {
+        "excerpt": "plant material was transported with the stream of water",
+        "location": "p. 3, drift theory"
+      },
+      {
+        "excerpt": "The coal seams of India are of drift origin.",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "More than 98% coal is obtained from Gondwana coal field.",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "Damodar valley of Jharkhand and Bihar are the chief source of metallurgical coal",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "they are observed to branch out",
+        "location": "p. 4, drift theory"
+      },
+      {
+        "excerpt": "the rocks associated with the coal seams are of distinctly",
+        "location": "p. 3–4, drift theory"
+      }
+    ],
+    "u1-nptel-fuels-l4": [
+      {
+        "excerpt": "Proximate analysis reports moisture, volatile matter, ash and fixed carbon content",
+        "location": "Lecture 4, §1.3.1, p. 2"
+      },
+      {
+        "excerpt": "as the maturity of coal increases, volatile matter decreases",
+        "location": "p. 4, Volatile matter"
+      },
+      {
+        "excerpt": "In anthracite, the values of fixed carbon and total carbon are almost equal",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "amount of ash of coal is always less than its mineral matter content",
+        "location": "p. 3–4, Ash content"
+      },
+      {
+        "excerpt": "Some types of bituminous coals are caking in nature.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "lose their water of hydration and also emit carbon dioxide, sulfur dioxide",
+        "location": "p. 4, Ash content"
+      },
+      {
+        "excerpt": "results in the oxides of silicons and metals",
+        "location": "p. 3, Ash content"
+      }
+    ],
+    "niosh-ic9486-ch6": [
+      {
+        "excerpt": "This coalification process produces large quantities of byproduct gases, such as methane",
+        "location": "ch. 6, p. 77, Origins of coalbed methane"
+      },
+      {
+        "excerpt": "The amount of these byproducts increases with the rank of coal.",
+        "location": "ch. 6, p. 77"
+      },
+      {
+        "excerpt": "Most of these gases escape to the atmosphere during the coalification process",
+        "location": "ch. 6, p. 77"
+      }
+    ],
+    "u1-ic9486-ch7": [
+      {
+        "excerpt": "cause an alteration and increase in the thermal maturity (rank) of nearby coalbeds",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "including the intrusion's temperature, thickness, distance from the coal",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "can be expected to have higher gas contents than normal",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "discordant features such as dikes, which cut across bedding planes",
+        "location": "ch. 7, Igneous intrusions"
+      },
+      {
+        "excerpt": "they can also act as a barrier or “dam” to gas",
+        "location": "ch. 7, Igneous intrusions, p. 107"
+      },
+      {
+        "excerpt": "horizontal bore-holes drilled from the face to penetrate the dike",
+        "location": "ch. 7, p. 107"
+      }
+    ],
+    "u1-ic9486-ch8": [
+      {
+        "excerpt": "vitrinite and liptinite, which usually offer high methane storage capacity",
+        "location": "ch. 8, gas content and coal composition"
+      },
+      {
+        "excerpt": "no obvious relationship was observed with the inertinite content",
+        "location": "ch. 8"
+      }
+    ],
+    "u1-lawson-2020": [
+      {
+        "excerpt": "vitrinite reflectance-a common measure of kerogen maturity",
+        "location": "§1, coal composition"
+      },
+      {
+        "excerpt": "liptinite does not survive the process of diagenesis as well as other maceral groups",
+        "location": "§3.2"
+      },
+      {
+        "excerpt": "liptinite decreases with increasing vitrinite reflectance",
+        "location": "§3.2, Fig. 6"
+      }
+    ]
+  },
+  "u1-l3": {
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "intersection of the fault plane and a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The dip is the angle the fault plane makes with a horizontal surface.",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "reorienting entries so that they are not parallel to the direction of maximum dip",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Degree of dip can change from place to place within the fold.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Steep grades complicate transportation and haulage.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "there is still an adequate gradient to propel ground water down dip",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "extensive pumping and piping systems may be required",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Mining in the up-dip direction allows water to flow away from the face.",
+        "location": "Folds, Effects on mining"
+      },
+      {
+        "excerpt": "Surface outcrops provide strike and dip information",
+        "location": "Folds, Predictive techniques"
+      },
+      {
+        "excerpt": "water softens the floor and causes slippery conditions for machinery and personnel",
+        "location": "Folds, Effects on mining"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "the general direction and rate of dip of the strata",
+        "location": "Reg. 65(1)(b)(iv), PDF page 36"
+      },
+      {
+        "excerpt": "the nature of the roof, and the rate and direction of dip",
+        "location": "Reg. 112(2), PDF page 62"
+      },
+      {
+        "excerpt": "shall be straight and of regular gradient",
+        "location": "Reg. 92(2)(a), PDF page 52"
+      },
+      {
+        "excerpt": "stop-blocks, runway switches and other safety devices are fixed and used",
+        "location": "Reg. 47(5)(f)"
+      },
+      {
+        "excerpt": "drag or back-stays are provided and regularly used behind tubs ascending inclines",
+        "location": "Reg. 47(5)(f)"
+      }
+    ]
+  },
+  "u1-l4": {
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "of rock above the fault plane is known as the hanging wall",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "the block below the fault plane is known as the footwall",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "High-angle faults have a dip greater than 45°",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The vertical component of dip separation is known as the throw",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "the horizontal component is known as heave",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "In normal faults, the hanging wall has moved downward relative to the footwall.",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "the principal stress component perpendicular to the fault planes is tensional",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "but the hanging wall has moved upward relative to the footwall",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "A thrust fault is a low-angle reverse fault",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "lag fault - normal fault dipping at less than 45°.",
+        "location": "Glossary"
+      },
+      {
+        "excerpt": "movement is parallel to the strike of the plane",
+        "location": "Faults"
+      },
+      {
+        "excerpt": "striations along the slickensides are believed to be parallel to the",
+        "location": "Faults, Associated features"
+      },
+      {
+        "excerpt": "Pulverized rock of a claylike consistency",
+        "location": "Faults, Associated features"
+      },
+      {
+        "excerpt": "The amount of displacement and the direction of movement can vary along the strike",
+        "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "abrupt termination of the coal seam at a rock wall",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "may be dangerous for mining personnel",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "large blocks of coal reserves must be abandoned",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Roof conditions are commonly unstable along a complementary fracture zone",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Faults also provide a conduit for water and gas flow.",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "When an aquifer is intersected, water can flow downward into the mine workings.",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "Thrust faults can be fairly common and present more of a hazard",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "more associated fractures and broken rock occur in the roof",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "orient direction of mining through the fault in the most direct manner",
+        "location": "Recommendations for roof support"
+      },
+      {
+        "excerpt": "either the roof rock or the floor rock, depending on which unit is softer",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "gradually ramping upward or downward in advance of encountering the fault zone",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "angled bolts anchored in the hanging wall may stabilize the",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Exploratory holes drilled down to the mine level",
+        "location": "Predictive techniques"
+      },
+      {
+        "excerpt": "will be mined along with coal, increasing the ash content",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "minimizing the area of workings to be driven through fractured, unstable ground",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "reduce effort required by mining personnel and equipment to negotiate a steep slope",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "fault planes splaying into additional planes",
+        "location": "Effects on mining"
+      },
+      {
+        "excerpt": "are usually normal faults",
+        "location": "Faults, Definition and description"
+      }
+    ],
+    "u1-ic9486-ch7": [
+      {
+        "excerpt": "these large faults may act as barriers to gas flow",
+        "location": "ch. 7, Large- and small-scale faulting"
+      },
+      {
+        "excerpt": "the potential for sudden, excess gas emissions must be addressed",
+        "location": "ch. 7, p. 101"
+      },
+      {
+        "excerpt": "underground cross-measure boreholes designed to penetrate the fault zone",
+        "location": "ch. 7"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "every fault with the amount and direction of its throw and hade",
+        "location": "Reg. 65(1)(b)(vi), PDF page 36"
+      },
+      {
+        "excerpt": "approaching a fault passing through an upper seam or section",
+        "location": "Reg. 150(2)(iii)"
+      },
+      {
+        "excerpt": "a scheme of working designed to prevent eruption of water",
+        "location": "Reg. 150(2)"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped",
+        "location": "Reg. 150(6), PDF page 86"
+      },
+      {
+        "excerpt": "the Chief Inspector and the Regional Inspector shall forthwith be informed",
+        "location": "Reg. 150(6)"
+      },
+      {
+        "excerpt": "sufficient flank bore-holes on each side",
+        "location": "Reg. 150(7)"
+      }
+    ]
+  },
+  "u1-l5": {
+    "u1-hoek-ch3": [
+      {
+        "excerpt": "quantitative estimate of rock mass quality from drill core logs",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "percentage of intact core pieces longer than 100 mm (4 inches)",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "at least NW size (54.7 mm or 2.15 inches in diameter)",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "drilled with a double-tube core barrel",
+        "location": "RQD index, p. 3"
+      },
+      {
+        "excerpt": "caused by handling or the drilling process, are identified and ignored",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "RQD is a directionally dependent parameter",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "when no core is available but discontinuity traces are visible",
+        "location": "RQD index, p. 4"
+      },
+      {
+        "excerpt": "use of RQD is as a component of the RMR and Q",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "A. Very poor … B. Poor … C. Fair … D. Good … E. Excellent",
+        "location": "Table 6"
+      },
+      {
+        "excerpt": "1. Uniaxial compressive strength of rock material.",
+        "location": "RMR parameters"
+      }
+    ],
+    "u1-cmrr-2003": [
+      {
+        "excerpt": "dividing combined length of core pieces that are greater than four",
+        "location": "Modified procedures for drill core"
+      },
+      {
+        "excerpt": "counting the core breaks in a particular unit",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "greater than about 1 ft, the RQD is not very sensitive",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "highly broken or lost, the RQD appears to be the better measure",
+        "location": "Modified procedures"
+      },
+      {
+        "excerpt": "RQD = 100 e-0.1L (0.1L+1)",
+        "location": "Modified procedures, eq. 2"
+      }
+    ],
+    "usbm-caving-1984": [
+      {
+        "excerpt": "introduced by Deere",
+        "location": "RQI review"
+      },
+      {
+        "excerpt": "RQD is essentially a measure of fracturing",
+        "location": "RQI review"
+      },
+      {
+        "excerpt": "split, with half sent to assay",
+        "location": "Recommendations, item 5"
+      },
+      {
+        "excerpt": "at least log RQD, photograph the core before it is split",
+        "location": "Recommendations, item 5"
+      }
+    ],
+    "u1-niosh-ic9466": [
+      {
+        "excerpt": "It is almost impossible to recognize and project geologic defects",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "when exploratory drillholes are limited and widely spaced",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "recognition and projection of features occurs by close underground observation",
+        "location": "Introduction"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "intersected by a drill hole only by chance",
+        "location": "Sedimentary features"
+      },
+      {
+        "excerpt": "based on previously conducted tests on drill cores",
+        "location": "Faults, Recommendations"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be effectively sealed or plugged so as to prevent any leakage of gas",
+        "location": "Reg. 219(4), PDF page 111"
+      },
+      {
+        "excerpt": "direction of every section of the borehole, extent of water, gas",
+        "location": "Reg. 219(3)"
+      },
+      {
+        "excerpt": "every bore-hole and shaft with depth",
+        "location": "Reg. 65(1)(b)(ii), PDF page 36"
+      }
+    ]
+  },
   "u10-l3": {
     "niosh-hoc": [
       {
@@ -2153,6 +2687,3160 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "While other controls are under development",
         "location": "PPE"
+      }
+    ]
+  },
+  "u2-l1": {
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "Access are basically constructed for ingress and egress of man and material",
+        "location": "Lecture 12, what is access"
+      },
+      {
+        "excerpt": "there must be at least two access to be provided for an underground mine",
+        "location": "Lecture 12, purpose of access"
+      },
+      {
+        "excerpt": "we need not to install any pumping there",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "this adit is possible when there is a hilly terrain exists",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "200 by sin 30 so that is 400 meter",
+        "location": "Lecture 14, comparison with shaft"
+      },
+      {
+        "excerpt": "transportation cost, plus construction cost and the maintenance",
+        "location": "Lecture 14, cost analysis"
+      },
+      {
+        "excerpt": "for all the deep seated deposit, we must have the vertical shaft",
+        "location": "Lecture 15, applicability"
+      },
+      {
+        "excerpt": "carried out in the footwall site because it is much more stable",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "It must be positioned such that this cross cut distances should be minimum",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "shaft pillar that is the rock required to support the shaft",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "it must be carried out in a competent rock mass",
+        "location": "Lecture 15, location"
+      },
+      {
+        "excerpt": "the stability of the headgear",
+        "location": "Lecture 15, location"
+      }
+    ],
+    "usbm-ic9403": [
+      {
+        "excerpt": "The angle of draw defines the outer limit of subsidence",
+        "location": "Ground control, angle of draw (p. 19 area)"
+      },
+      {
+        "excerpt": "between 15° and 25° for flat-lying coalbeds",
+        "location": "Ground control, angle of draw"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "unless the working is provided with at least two shafts, inclines or other outlets",
+        "location": "Reg. 71(1), Gazette p. 198"
+      },
+      {
+        "excerpt": "which do not have their surface openings in the same building",
+        "location": "Reg. 71(1)(b), Gazette p. 198"
+      },
+      {
+        "excerpt": "Surface and seepage water shall be channeled in such a way",
+        "location": "Reg. 72(4), Gazette p. 199"
+      },
+      {
+        "excerpt": "Every shaft in use or in course of being sunk and every incline",
+        "location": "Reg. 72(2), Gazette p. 199"
+      },
+      {
+        "excerpt": "he shall immediately withdraw all persons from the mine or district",
+        "location": "Reg. 130(1)–(2)"
+      }
+    ]
+  },
+  "u2-l2": {
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "and mucking, and a fourth step, lining, which is also commonly used",
+        "location": "II-1, Introduction"
+      },
+      {
+        "excerpt": "approximately 45 feet per month in coal shafts",
+        "location": "II-1, Introduction"
+      },
+      {
+        "excerpt": "significantly more dangerous than underground mining",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "This method is generally preferred when using mechanical mucking equipment",
+        "location": "II-5, Blasting"
+      },
+      {
+        "excerpt": "half of the face is drilled and blasted in each shot",
+        "location": "II-5, Blasting"
+      },
+      {
+        "excerpt": "unless the proper agent is used, misfires may result",
+        "location": "II-6, Blasting"
+      },
+      {
+        "excerpt": "to locate any misfired charges left from the previous blast",
+        "location": "II-4, Drilling"
+      },
+      {
+        "excerpt": "bucket being hoisted and dumped while the second is being",
+        "location": "II-7, Mucking"
+      },
+      {
+        "excerpt": "bucket off the bottom and steady it prior to hoisting",
+        "location": "II-7, Mucking"
+      },
+      {
+        "excerpt": "Nearly all modern shafts are concrete lined to",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "There is, however, the danger of wall deterioration",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "becomes costly since a large workforce and complex equipment",
+        "location": "II-8, Lining"
+      },
+      {
+        "excerpt": "exposed to hazards of falling rock and other materials",
+        "location": "II-9, Lining"
+      },
+      {
+        "excerpt": "Canada is the method of alternating sinking and lining",
+        "location": "II-9, Lining"
+      },
+      {
+        "excerpt": "More elaborate multi-deck Galloway stages remain",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "The platforms are suspended by ropes",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "The top deck provides overhead protection for the workmen",
+        "location": "III, Platforms"
+      },
+      {
+        "excerpt": "time is allowed for the ventilation system to remove the dust and fumes",
+        "location": "II-7, after blasting"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "water resistive explosive",
+        "location": "Lectures 15–16, blasting in shaft"
+      },
+      {
+        "excerpt": "So, this is a cactus grab which is compressed air operated",
+        "location": "Lecture 16, mucking"
+      },
+      {
+        "excerpt": "scaffold are designed to allow the sinking and walling operations at the same time",
+        "location": "Lecture 16, walling scaffold"
+      },
+      {
+        "excerpt": "laser operated central lines",
+        "location": "Lecture 15, sinking"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "after each round of shots, and at the beginning of every shift",
+        "location": "Reg. 129(9)(c)"
+      },
+      {
+        "excerpt": "no work other than that of locating or relieving the misfire shall be done",
+        "location": "Reg. 204(2)"
+      },
+      {
+        "excerpt": "a second charge shall not be placed in the same hole",
+        "location": "Reg. 204(4)"
+      },
+      {
+        "excerpt": "the new hole shall be bored in the presence of a shot-firer",
+        "location": "Reg. 204(6)"
+      },
+      {
+        "excerpt": "a careful search for cartridges and detonators",
+        "location": "Reg. 204(7)"
+      },
+      {
+        "excerpt": "bore out a hole that has once been charged",
+        "location": "Reg. 192(18)"
+      }
+    ]
+  },
+  "u2-l3": {
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "very loose or unstable ground such a sand, mud",
+        "location": "Lecture 17, special methods"
+      },
+      {
+        "excerpt": "Very extremely watery strata where inrush of water is very high",
+        "location": "Lecture 17, special methods"
+      },
+      {
+        "excerpt": "One is piling system, caisson system, freezing method, cementation process",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "In fact, nowhere in India it is practised",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "the interlocking steel piles are used",
+        "location": "Lecture 17, piling"
+      },
+      {
+        "excerpt": "basically gravitated down by its own weight",
+        "location": "Lecture 17, caisson"
+      },
+      {
+        "excerpt": "So, in those cases skin friction has to be avoided",
+        "location": "Lecture 17, forced drop"
+      },
+      {
+        "excerpt": "This is generally not very commonly used in mining cases",
+        "location": "Lecture 17, pneumatic caisson"
+      },
+      {
+        "excerpt": "Freezing method is used where there is huge inrush of water",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "the freezed rock is basically act as the lining",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "some thawing of the freezing rock is carried out",
+        "location": "Lecture 17, freezing"
+      },
+      {
+        "excerpt": "Cementation process is method is now basically replaced all these three methods",
+        "location": "Lecture 17, cementation"
+      },
+      {
+        "excerpt": "fills the pores and points inside the rock",
+        "location": "Lecture 17, cementation"
+      },
+      {
+        "excerpt": "in this consolidation grouting, basically this strengthen the periphery rock",
+        "location": "Lecture 17, cementation"
+      }
+    ],
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "freezing may be employed to form an impervious ice barrier",
+        "location": "II-3, site preparation"
+      },
+      {
+        "excerpt": "The ice barrier must be firmly anchored into an impervious",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "the rate of ground water flow must be relatively low",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "a circle concentric with the proposed shaft centerline",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "The refrigerant is usually a brine such as a calcium chloride solution",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "The fluid is pumped down through the inner pipe",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "grows until the zones from adjacent pipes merge",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "the remaining unfrozen water at the shaft center is forced upward",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Extreme care must be taken to prevent damage to the ice wall",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Placement of concrete lining is usually not seriously affected",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "thawed naturally or artificially by circulating warm fluids",
+        "location": "II-3"
+      },
+      {
+        "excerpt": "Grouting is the injection of a cementing agent",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "Chemical grouts are also available",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "often at a variety of angles",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "will destroy the grouting effect",
+        "location": "II-2"
+      },
+      {
+        "excerpt": "Grouting had been only partially successful",
+        "location": "II-2 to II-3"
+      }
+    ]
+  },
+  "u2-l4": {
+    "u2-nptel-dbt": [
+      {
+        "excerpt": "the advancement or pull is also required",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "which is called hole utilization factor",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "this portion of hole remain they are as a hole mark which is called socket",
+        "location": "Lecture 31, objectives"
+      },
+      {
+        "excerpt": "empty hole is basically act as the free face for this loaded holes",
+        "location": "Lecture 31, burn cut"
+      },
+      {
+        "excerpt": "gradually we are increasing the free area or opening area",
+        "location": "Lecture 32, burn cut principle"
+      },
+      {
+        "excerpt": "remain same for the wedge cut and burn cut",
+        "location": "Lecture 32, other holes"
+      },
+      {
+        "excerpt": "burden for lifter hole and roof holes are fixed",
+        "location": "Lecture 32, design sequence"
+      },
+      {
+        "excerpt": "the length of the drilling is basically, dictated by the width of the opening",
+        "location": "Lecture 32, wedge cut drawbacks"
+      },
+      {
+        "excerpt": "this angling drilling is very difficult",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "the length of the hole depends on the empty hole dia",
+        "location": "Lecture 32, cut location"
+      },
+      {
+        "excerpt": "wedge cut is very popular because the explosive requirement is less",
+        "location": "Lecture 31, close"
+      },
+      {
+        "excerpt": "this first burden distance is 1.5 d r for this hole",
+        "location": "Lecture 32, burn cut design"
+      },
+      {
+        "excerpt": "Basically, this 1.5 acts good, for hard rock condition",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "it is wiser to move the cut area in the repeated round",
+        "location": "Lecture 32, cut location"
+      },
+      {
+        "excerpt": "empty hole is basically act as the free face for this loaded holes",
+        "location": "Lecture 31, burn cut"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "those will act as the free phase for the nearest charge holes",
+        "location": "Lecture 18, burn cut"
+      },
+      {
+        "excerpt": "this is cut spreader area, this is stoping area and these are the contour area",
+        "location": "Lecture 18, terminology"
+      },
+      {
+        "excerpt": "it is finally taking the proper periphery charged with the final periphery holes",
+        "location": "Lecture 18, wedge cut"
+      },
+      {
+        "excerpt": "theoretically burn cut can be practiced for infinite long length",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "charge requirement in the initial part is very high because the confinements are much, much higher",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "burn cut is a very popular method of a blasting pattern practiced in the horizontal drivages",
+        "location": "Lecture 18"
+      },
+      {
+        "excerpt": "you can achieve maximum 30 to 40 meter advancement per month",
+        "location": "Lecture 19, disadvantages"
+      },
+      {
+        "excerpt": "sharp bends can be negotiated with this method",
+        "location": "Lecture 19, advantages"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "after shots have been fired, all loose rock shall be removed from the face",
+        "location": "Reg. 205(a)"
+      },
+      {
+        "excerpt": "if any socket is found, it shall be dealt with in the manner provided",
+        "location": "Reg. 205(b)"
+      },
+      {
+        "excerpt": "deepen or tamper with empty holes or sockets",
+        "location": "Reg. 192(18)"
+      }
+    ]
+  },
+  "u2-l5": {
+    "usbm-ri9123": [
+      {
+        "excerpt": "The specific energy of an excavation process is defined as the energy required",
+        "location": "p. on cut area vs SE"
+      },
+      {
+        "excerpt": "deeper cuts produce more large chips and fewer small chips",
+        "location": "depth-of-cut results"
+      },
+      {
+        "excerpt": "large chips, less total fracture surface",
+        "location": "depth-of-cut results"
+      }
+    ],
+    "usbm-ri9193": [
+      {
+        "excerpt": "cutting and normal forces for rock have been found to increase approximately linearly",
+        "location": "background"
+      },
+      {
+        "excerpt": "compressive strength and Shore hardness are good indicators",
+        "location": "background"
+      },
+      {
+        "excerpt": "found to be 15 to 20 times more abrasive",
+        "location": "background"
+      },
+      {
+        "excerpt": "higher quartz content of the sedimentary rocks",
+        "location": "background"
+      },
+      {
+        "excerpt": "tool wear may be expected to increase with abrasiveness and quartz content",
+        "location": "background"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "Roadheader is most widely used under round partial face mechanical excavator",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "the cutter heads are equipped with a point attack tool",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "this gathering arm is basically shifting the material into the chain conve",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "it is applicable for soft to medium hard rock",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "hard material the performance decreases",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "Now, roadheader performance depends on the rock parameter",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "weight is basically giving the normal force",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "heavy duty roadheader are used which are off 80 tons",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "if you are not using the water, the pick will be hot",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "similar machine of the roadheader very commonly used for the excavation of the coal",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "Instantaneous cutting rate as the lost hours are not considered",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "TBM is applicable only for the circular shape of opening",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "A cost of a TBM is ranging from 100 to 500 crores",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "almost 5 to 6 months time are required for installing the machine",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "if the length of the opening is in kilometers",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "that is why this is very, very safe and useful machine",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "TBM is not a very common excavation system",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "roadheader does not need a long time of installation",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "this reamer raise head basically moving towards upward direction",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "the rock pieces which are cut that is automatically gravitated down",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "but it has a very long time for a preparatory work",
+        "location": "Lecture 25"
+      },
+      {
+        "excerpt": "it can be adapted to any type of rock",
+        "location": "Lecture 19, advantages"
+      }
+    ],
+    "u2-usbm-shaft-safety": [
+      {
+        "excerpt": "The drilling machine then pulls the drill bit to the surface",
+        "location": "shaft boring section"
+      },
+      {
+        "excerpt": "Cuttings and broken rock fall to the bottom and are removed",
+        "location": "shaft boring section"
+      },
+      {
+        "excerpt": "holes downward from the surface with the cuttings being",
+        "location": "shaft boring section"
+      }
+    ],
+    "usbm-ic9251": [
+      {
+        "excerpt": "Frictional ignition with a mining bit always involves a worn bit",
+        "location": "summary"
+      },
+      {
+        "excerpt": "almost always involve a metal bit cutting into sandstone",
+        "location": "introduction"
+      },
+      {
+        "excerpt": "The worn bit forms hot spots on the surface of the sandstone",
+        "location": "mechanism"
+      },
+      {
+        "excerpt": "A small wear flat forms a small hot spot",
+        "location": "mechanism"
+      },
+      {
+        "excerpt": "was never obtained with a new, sharp bit",
+        "location": "test results"
+      },
+      {
+        "excerpt": "must contain at least 20 pct quartz",
+        "location": "test results"
+      },
+      {
+        "excerpt": "much easier to obtain with steel than with a tungsten-carbide",
+        "location": "test results"
+      },
+      {
+        "excerpt": "less likely to occur with a lower bit velocity",
+        "location": "test results"
+      },
+      {
+        "excerpt": "by using a water spray nozzle in back of each bit",
+        "location": "controls"
+      },
+      {
+        "excerpt": "A bit replacement schedule must be used",
+        "location": "controls"
+      }
+    ]
+  },
+  "u3-l1": {
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "the weight of the overlying strata and from locked in stresses of tectonic origin",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the vertical stress on the element is 2,700 tonnes/m2 or 27 MPa",
+        "location": "In situ stresses, eq. 1"
+      },
+      {
+        "excerpt": "confirm that this relationship is valid although",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the ratio of the average horizontal stress to the vertical stress is denoted",
+        "location": "In situ stresses, eq. 2"
+      },
+      {
+        "excerpt": "it proved to be inaccurate and is seldom used today",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the ratio k tends to be high at shallow depth and that it decreases",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "why the two horizontal stresses are seldom equal",
+        "location": "In situ stresses (Sheorey)"
+      },
+      {
+        "excerpt": "it is recommended that the in-situ stresses should be measured",
+        "location": "In situ stresses"
+      },
+      {
+        "excerpt": "the stresses in the vicinity of the new opening are re-distributed",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "approximately three times the radius from the centre of the hole",
+        "location": "Analysis of induced stresses, Fig. 7"
+      },
+      {
+        "excerpt": "An analytical solution for the stress distribution in a stressed elastic plate",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "They are of limited practical value.",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "high stress concentrations at the corners where the sidewalls meet the floor",
+        "location": "Tunnel shape"
+      }
+    ],
+    "hoek-pre-ch19": [
+      {
+        "excerpt": "where k is the ratio of minor to major principal stresses",
+        "location": "Eq. 1 and text above it"
+      },
+      {
+        "excerpt": "If the value of k < 0.33, then tensile stress zones will be induced",
+        "location": "Failure initiation, Fig. 1"
+      },
+      {
+        "excerpt": "tensile failure occurs at much lower stress levels than spalling",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "can initiate at approximately 45% of the uniaxial compressive strength",
+        "location": "Failure initiation"
+      },
+      {
+        "excerpt": "points of maximum compressive stress",
+        "location": "Failure initiation"
+      },
+      {
+        "excerpt": "propagate a limited distance before stopping and becoming completely stable",
+        "location": "Failure initiation"
+      }
+    ],
+    "mark-mucho-1994": [
+      {
+        "excerpt": "persistent compressive-type roof failure called cutter roof, roof guttering",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "appear to be at the greatest risk",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "progressive layer-by-layer crushing and buckling of individual beds",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "is often two to three times that of the vertical stress",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "be in close proximity to the immediate roof-and-floor",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "suffer much greater damage than those",
+        "location": "Introduction, directionality"
+      },
+      {
+        "excerpt": "to the Poisson's effect have been completely discredited",
+        "location": "Horizontal stress fields"
+      },
+      {
+        "excerpt": "Control techniques discussed include panel orientation, cut sequencing",
+        "location": "Abstract"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      }
+    ]
+  },
+  "u3-l2": {
+    "hoek-pre-ch3": [
+      {
+        "excerpt": "25 to 50 MPa for sedimentary rock such as claystone",
+        "location": "Triaxial confining stresses"
+      },
+      {
+        "excerpt": "These strengths may increase by factors of 3 to 5 with confinement",
+        "location": "Triaxial confining stresses"
+      },
+      {
+        "excerpt": "using Griffith (1924) theory as a starting point",
+        "location": "The Hoek-Brown failure criterion"
+      },
+      {
+        "excerpt": "The Hoek-Brown criterion is only applicable to shear failure",
+        "location": "Uniaxial testing"
+      },
+      {
+        "excerpt": "which is adequately described by the linear Mohr-Coulomb criterion",
+        "location": "Fig. 3 discussion"
+      },
+      {
+        "excerpt": "the transition occurs in the range 3",
+        "location": "Brittle-ductile transition"
+      },
+      {
+        "excerpt": "This occurs at the transition between compressive shear failure and tensile splitting",
+        "location": "Uniaxial testing"
+      },
+      {
+        "excerpt": "a minimum of 3, but preferably 5 triaxial",
+        "location": "Triaxial testing programme"
+      },
+      {
+        "excerpt": "this suggestion was incorrect",
+        "location": "Tension cutoff"
+      },
+      {
+        "excerpt": "confining stresses that are appropriate for the problem being analyzed",
+        "location": "Triaxial confining stresses"
+      }
+    ],
+    "hoek-pre-ch5": [
+      {
+        "excerpt": "s and a are constants which depend upon the rock mass characteristics",
+        "location": "Generalised Hoek-Brown criterion"
+      },
+      {
+        "excerpt": "interlocking of rock blocks and the condition of the surfaces",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "provides a number which, when combined with the intact rock properties",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "this correlation has proved to be unreliable",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "consistently underestimate the intact strength",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "the discontinuities should be treated individually",
+        "location": "GSI applicability"
+      },
+      {
+        "excerpt": "depends upon the degree of disturbance due to blast damage and stress",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "Note that the factor D applies only to the blast damaged zone.",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "unnecessarily pessimistic results",
+        "location": "Eq. 6–8"
+      },
+      {
+        "excerpt": "The influence of blast damage on the near surface rock mass properties",
+        "location": "Eq. 6–7 (equations themselves are math-font)"
+      },
+      {
+        "excerpt": "equivalent angles of friction and cohesive strengths for each rock mass and stress range",
+        "location": "Mohr-Coulomb parameters"
+      },
+      {
+        "excerpt": "must be determined for each individual case",
+        "location": "Mohr-Coulomb parameters"
+      },
+      {
+        "excerpt": "The equivalent plot, in terms o the major and minor principal stresses",
+        "location": "Eq. 13–14"
+      },
+      {
+        "excerpt": "Failure initiates at the boundary of an excavation",
+        "location": "Rock mass strength"
+      }
+    ]
+  },
+  "u3-l3": {
+    "hoek-pre-ch12": [
+      {
+        "excerpt": "using the classification scheme as a checklist",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "their use does not (and cannot) replace some of the",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the use of the rock mass classification schemes should be updated",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "it is recommended that at least two methods be used",
+        "location": "Engineering rock mass classification"
+      },
+      {
+        "excerpt": "the percentage of intact core pieces longer than 100 mm",
+        "location": "RQD"
+      },
+      {
+        "excerpt": "The following six parameters are used to classify a",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "the rock mass is divided into a number of structural",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "These ratings are summed to give a value of RMR.",
+        "location": "Geomechanics Classification"
+      },
+      {
+        "excerpt": "Very rough surfaces",
+        "location": "Table 4 A.1–A.5 (rating rows 15 / 20 / 20 / 30 / 15)"
+      },
+      {
+        "excerpt": "Completely dry",
+        "location": "Table 4 A.5"
+      },
+      {
+        "excerpt": "Slickensided surfaces Soft gouge >5 mm",
+        "location": "Table 4 A.4"
+      },
+      {
+        "excerpt": "10 hrs for 2.5 m span",
+        "location": "Table 4 C–D"
+      },
+      {
+        "excerpt": "a 10 m span horseshoe shaped",
+        "location": "RMR support guidelines"
+      },
+      {
+        "excerpt": "a great deal of judgement is needed",
+        "location": "RMR support guidelines"
+      },
+      {
+        "excerpt": "the mining industry tended to regard the",
+        "location": "Modifications to RMR for mining"
+      },
+      {
+        "excerpt": "varies on a logarithmic scale from 0.001",
+        "location": "Tunnelling Quality Index Q"
+      },
+      {
+        "excerpt": "Inter-block shear strength",
+        "location": "Q, after eq. 2"
+      },
+      {
+        "excerpt": "the lack of a stress parameter in the RMR system",
+        "location": "Using rock mass classification systems"
+      },
+      {
+        "excerpt": "rock mass weathering and the influence of water usually are not significant",
+        "location": "Engineering rock mass classification"
+      },
+      {
+        "excerpt": "The first quotient (RQD/Jn), representing the structure of the rock mass",
+        "location": "Q, after eq. 2"
+      }
+    ],
+    "hoek-pre-ch5": [
+      {
+        "excerpt": "this correlation has proved to be unreliable",
+        "location": "Geological Strength Index"
+      },
+      {
+        "excerpt": "the Groundwater Rating is set to 15",
+        "location": "Geological Strength Index"
+      }
+    ],
+    "usbm-ic9387": [
+      {
+        "excerpt": "do not provide for the layered geology and geologic structures",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "it concentrates on the bolted interval",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "determined primarily by the discontinuities that weaken the rock fabric",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "very weak and subject to delamination and shear",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "laboratory testing fails to consider the field-scale discontinuities",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the CMRR can be calculated from roof falls, overcasts",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "Slickensided surfaces receive the minimum rating.",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "are particularly susceptible to delamination and slickensides",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "The deduction can be as high as 25 points",
+        "location": "Moisture sensitivity"
+      },
+      {
+        "excerpt": "accounts for as much as 35% of",
+        "location": "Shear strength of discontinuities"
+      }
+    ],
+    "mark-2000-bolts": [
+      {
+        "excerpt": "the geology, represented by the CMRR, was the most important variable",
+        "location": "Guidelines for roof bolt design"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "with due regard to the engineering classification of strata",
+        "location": "Reg. 123(2), Gazette p. 224"
+      },
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      }
+    ]
+  },
+  "u3-l4": {
+    "mark-2000-bolts": [
+      {
+        "excerpt": "The principal objective of roof bolting is to help the rock mass support itself.",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "the reinforcement mode is actually dictated to the bolts by the ground",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "Four levels of support, each using a different support mechanism",
+        "location": "Reinforcement mechanisms"
+      },
+      {
+        "excerpt": "a thin layer of weak, immediate roof can be suspended from an overlying thick",
+        "location": "Suspension"
+      },
+      {
+        "excerpt": "suspension becomes more difficult if the weak layer is more than 1 m",
+        "location": "Suspension"
+      },
+      {
+        "excerpt": "maintaining friction on bedding planes, keying together blocks of fractured rock",
+        "location": "Beam building"
+      },
+      {
+        "excerpt": "it is much more difficult for roof bolts to build a beam",
+        "location": "Beam building"
+      },
+      {
+        "excerpt": "cable bolts, cable trusses, or standing support may be necessary",
+        "location": "Supplemental support"
+      },
+      {
+        "excerpt": "the transition between suspension and beam building depends heavily on the level of stress",
+        "location": "Mechanisms"
+      },
+      {
+        "excerpt": "Wider spans also reduce the self-supporting ability of the roof",
+        "location": "Mechanisms"
+      },
+      {
+        "excerpt": "bolts should obtain at least 300 mm (1 ft) of anchorage in the solid strata",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "clamp thinly laminated roof beds into a thick beam that is more resistant to bending",
+        "location": "Installed tension"
+      },
+      {
+        "excerpt": "results in a confining stress of only 70 kPa",
+        "location": "Installed tension"
+      },
+      {
+        "excerpt": "Fully grouted bolts are loaded by movement of the rock.",
+        "location": "Anchorage mechanism"
+      },
+      {
+        "excerpt": "lose their installed tension are almost entirely ineffective",
+        "location": "Anchorage mechanism"
+      },
+      {
+        "excerpt": "the fall rate was lower for the longer bolts 84% of the time",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "intersections are as much as 10 times more likely to collapse",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "wider spans require longer bolts for beam building",
+        "location": "Bolt length"
+      },
+      {
+        "excerpt": "The longer a roof remains unbolted, the more likely that some",
+        "location": "Timing of installation"
+      },
+      {
+        "excerpt": "Protecting miners from small rocks that could fall between the bolts",
+        "location": "Skin support"
+      },
+      {
+        "excerpt": "a combination of plates, headers, mats, straps, mesh and sealants",
+        "location": "Skin support"
+      },
+      {
+        "excerpt": "provides a false sense of security",
+        "location": "Installation quality"
+      },
+      {
+        "excerpt": "The bolts are too short, allowing the roof to fail above them",
+        "location": "Roof bolt failure mechanics"
+      },
+      {
+        "excerpt": "The oldest, simplest, and probably still most widely used equation for bolt",
+        "location": "Dead-weight design, eq. 5"
+      },
+      {
+        "excerpt": "horizontal forces can greatly increase the loads applied to roof bolts",
+        "location": "Dead-weight design"
+      },
+      {
+        "excerpt": "measured loads on roof bolts are often twice what would be",
+        "location": "Dead-weight design"
+      },
+      {
+        "excerpt": "one that shows displacement within the bolted height",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "are required every 20 m (65 ft) in bolted roadways and in all intersections",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "typical action levels are 25 mm (1 in) within the bolted horizon",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "Cable bolts when 75 mm (3 in) of displacement is observed.",
+        "location": "Roof monitoring"
+      },
+      {
+        "excerpt": "above the highest level in the roof where failure is occurring",
+        "location": "Design by measurement"
+      },
+      {
+        "excerpt": "Special features, such as faults or major geologic transition zones",
+        "location": "Guidelines, step 1"
+      },
+      {
+        "excerpt": "can sometimes be intensified by stream valleys or by driving in",
+        "location": "Guidelines, step 2"
+      },
+      {
+        "excerpt": "intensified by retreat mining or multiple seam interactions",
+        "location": "Guidelines, step 3"
+      },
+      {
+        "excerpt": "the next most important parameter was the depth of cover",
+        "location": "Guidelines for roof bolt design"
+      },
+      {
+        "excerpt": "due to pillar sloughing",
+        "location": "Guidelines, step 4"
+      },
+      {
+        "excerpt": "there are no reliable methods for designing roof",
+        "location": "Guidelines for roof bolt design"
+      },
+      {
+        "excerpt": "engineers cannot specify the properties of the materials that they",
+        "location": "Numerical modeling"
+      },
+      {
+        "excerpt": "be used as controlled experiments to investigate the qualitative",
+        "location": "Numerical modeling"
+      },
+      {
+        "excerpt": "Significant changes in the geology",
+        "location": "Design by measurement"
+      },
+      {
+        "excerpt": "where entries were unfavorably oriented relative to the horizontal stress",
+        "location": "Roof monitoring"
+      }
+    ],
+    "usbm-ic9387": [
+      {
+        "excerpt": "determined by the quality of the most competent bed",
+        "location": "Strong bed in the bolted interval"
+      },
+      {
+        "excerpt": "Falls also occur when fully grouted resin bolts miss their anchorage",
+        "location": "Strong bed in the bolted interval"
+      },
+      {
+        "excerpt": "resulting in very low-cohesion bedding surfaces",
+        "location": "Cohesion"
+      },
+      {
+        "excerpt": "may have disastrous consequences for a less competent roof rock",
+        "location": "Introduction"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Where roof bolts are used for support, the bolts shall be securely fixed in place.",
+        "location": "Reg. 124(17), Gazette p. 226"
+      },
+      {
+        "excerpt": "shall exceed three meters in height or",
+        "location": "Reg. 111, Gazette p. 219"
+      },
+      {
+        "excerpt": "withdraw all persons from such place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "monitoring of the support performance, measurement of strata behaviour",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "based on scientific study considering the geotechnical data",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "the type and specifications of supports and their intervals",
+        "location": "Reg. 123(2), Gazette p. 224"
+      },
+      {
+        "excerpt": "require such modification in the plan as he may specify therein",
+        "location": "Reg. 123(3), Gazette p. 224"
+      },
+      {
+        "excerpt": "provision of temporary support, replacement of old",
+        "location": "Reg. 123(6), Gazette p. 224"
+      },
+      {
+        "excerpt": "shall be subject to revision with change in condition",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      }
+    ],
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "it may be necessary to use a circular tunnel profile",
+        "location": "Tunnel shape"
+      },
+      {
+        "excerpt": "stress problems may not be significant",
+        "location": "Developing a stress measuring programme"
+      },
+      {
+        "excerpt": "it is probably justifiable to set up a stress measurement project",
+        "location": "Developing a stress measuring programme"
+      }
+    ],
+    "hoek-pre-ch12": [
+      {
+        "excerpt": "expected to undergo large mining",
+        "location": "RMR support guidelines"
+      }
+    ],
+    "mark-mucho-1994": [
+      {
+        "excerpt": "suffer much greater damage than those",
+        "location": "Introduction, directionality"
+      }
+    ]
+  },
+  "u3-l5": {
+    "mark-pillar-sota": [
+      {
+        "excerpt": "Estimating the pillar load using tributary area theory",
+        "location": "Introduction, step 1"
+      },
+      {
+        "excerpt": "the pillar's width-to-height ratio",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "which are subject to sudden collapse",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "dominated by entry failure (rib, roof, or floor) and coal bumps",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "pillar squeezes seem to be the",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "crushing of the pillars, caving of the roof, and heaving of the bottom",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "a build-up of confinement around a",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the gate roads became unservicable",
+        "location": "Introduction"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "provides a first-order estimate of the average pillar stress",
+        "location": "§59.2.1"
+      },
+      {
+        "excerpt": "assumes that the mined area is extensive",
+        "location": "§59.2.1"
+      },
+      {
+        "excerpt": "rock strength diminishes as specimen size increases",
+        "location": "§59.2.2"
+      },
+      {
+        "excerpt": "rock strength increases as width-to-height ratio",
+        "location": "§59.2.2"
+      },
+      {
+        "excerpt": "Salamon and Munro … 0.46 … 0.66 SA coal mines",
+        "location": "Table 59.2"
+      },
+      {
+        "excerpt": "An acceptable safety factor depends on the tolerable",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "A safety factor of 2 is typical for pillars in main",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "or until a substantial barrier pillar or other",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "the failure occurs so rapidly that men and",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "destroying ventilation stoppings, seals, and fan housings",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "437 miners perished",
+        "location": "§59.3"
+      },
+      {
+        "excerpt": "Width-to-height ratio of pillars is always less than 3 for",
+        "location": "§59.3, item 2"
+      },
+      {
+        "excerpt": "will have little residual load bearing capacity",
+        "location": "§59.3, item 2"
+      },
+      {
+        "excerpt": "Minimum panel widths for CPF are at least",
+        "location": "§59.3, item 3"
+      },
+      {
+        "excerpt": "The primary function of barrier pillars is to limit",
+        "location": "Containment approach"
+      },
+      {
+        "excerpt": "Sizing a pillar too small risks pillar failure",
+        "location": "Introduction"
+      }
+    ],
+    "esterhuizen-2008": [
+      {
+        "excerpt": "estimated by the tributary area method as follows",
+        "location": "Pillar Stress, eq. 3"
+      },
+      {
+        "excerpt": "This provides an upper limit of the pillar stress",
+        "location": "Pillar Stress"
+      },
+      {
+        "excerpt": "numerical models such as",
+        "location": "Pillar Stress"
+      },
+      {
+        "excerpt": "maximum resistance of a pillar to axial compression",
+        "location": "Pillar Strength"
+      },
+      {
+        "excerpt": "only applicable for conditions similar to those under which they were developed",
+        "location": "Pillar Strength"
+      },
+      {
+        "excerpt": "The factor of safety (FOS) relates the average",
+        "location": "Background"
+      },
+      {
+        "excerpt": "it must compensate for the variability and uncertainty",
+        "location": "Background"
+      },
+      {
+        "excerpt": "causing the weaker pillars to fail",
+        "location": "Background"
+      },
+      {
+        "excerpt": "spalling can occur at the pillar corners and perimeter",
+        "location": "Background"
+      },
+      {
+        "excerpt": "develop open fractures and rib sloughing",
+        "location": "Background"
+      },
+      {
+        "excerpt": "progressive spalling at much lower stress than the compressive",
+        "location": "Weak bedding bands"
+      },
+      {
+        "excerpt": "overload adjacent pillars, resulting in wide-area failure",
+        "location": "Background"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be such as to ensure stability during the formation and extraction",
+        "location": "Reg. 111(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "exceed three meters in height or 4.8 meters in width",
+        "location": "Reg. 111(2)"
+      },
+      {
+        "excerpt": "distance between the centres of any two adjacent pillars",
+        "location": "Reg. 111(4)"
+      },
+      {
+        "excerpt": "crushing of pillars or the premature collapse",
+        "location": "Reg. 111(7), Gazette p. 220"
+      },
+      {
+        "excerpt": "withdraw all persons from such place and shall not leave the place",
+        "location": "Reg. 48(3), Gazette p. 186"
+      },
+      {
+        "excerpt": "reduce the dimensions of the resultant pillars below those required by regulation 111",
+        "location": "Reg. 112(4)"
+      },
+      {
+        "excerpt": "the mine or district is dangerous, he shall immediately",
+        "location": "Reg. 130(1)–(2), Gazette p. 228"
+      }
+    ]
+  },
+  "u3-l6": {
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "Slope stability accidents are one of the leading causes of fatalities",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "approximately 15% of all surface mine fatalities",
+        "location": "Consequences of slope failures"
+      },
+      {
+        "excerpt": "even slopes with conservative slope designs may experience unexpected failure",
+        "location": "Consequences"
+      },
+      {
+        "excerpt": "dips into the excavation at an angle steeper than the angle of friction",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "their line of intersection daylights in the face",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "vertical or near-vertical structures dip toward the pit",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "approximately equal to the bench width",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "the tensile failure of the intact rock connecting",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "small rockfalls, not massive failures",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "and the cut face of the slope on a stereonet",
+        "location": "Failure geometry"
+      },
+      {
+        "excerpt": "Cracks form when slope material has moved toward the pit",
+        "location": "Tension cracks"
+      },
+      {
+        "excerpt": "Frequent inspections may be necessary during periods of heavy precipitation",
+        "location": "Tension cracks"
+      },
+      {
+        "excerpt": "blockage of drain channels can also trigger slope failures",
+        "location": "Abnormal water flows"
+      },
+      {
+        "excerpt": "will decrease the resisting forces and will increase the driving forces",
+        "location": "Piezometers"
+      },
+      {
+        "excerpt": "indicate creep or slow subsurface movement of the slope",
+        "location": "Bulges or creep"
+      },
+      {
+        "excerpt": "target prisms placed on and around areas of anticipated instability",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "can be programmed to set off alarms",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "Determine whether shearing is planar or rotational",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "keep personnel off the unstable portion of the slide",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "detect instability at an early, noncritical stage",
+        "location": "Implementing a monitoring plan"
+      },
+      {
+        "excerpt": "Plotting the rate of movement is the most important variable to track",
+        "location": "Data reduction"
+      },
+      {
+        "excerpt": "If the rate of movement increases, slope failure may be pending",
+        "location": "Data reduction"
+      },
+      {
+        "excerpt": "personnel must immediately be pulled out of the hazardous area",
+        "location": "Pre-planned response"
+      },
+      {
+        "excerpt": "Slope failures very rarely occur without some warning",
+        "location": "Pre-planned response"
+      },
+      {
+        "excerpt": "flattening the slope to a more favorable angle",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "build a buttress at the toe",
+        "location": "Support the material"
+      },
+      {
+        "excerpt": "where unloading actually decreased the stability",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "dewatering using horizontal or vertical wells is a powerful means",
+        "location": "Remove the hazard"
+      },
+      {
+        "excerpt": "reinforcement has only served to tie several small failures together",
+        "location": "Support the material"
+      },
+      {
+        "excerpt": "interferometric synthetic aperture radar",
+        "location": "Future monitoring technologies"
+      }
+    ],
+    "usbm-spoil-1983": [
+      {
+        "excerpt": "dividing the slope into many slices",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The forces resisting movement are divided by the forces tending to cause movement",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "Bishop Method",
+        "location": "§2.0, eq. 2-1 to 2-3"
+      },
+      {
+        "excerpt": "allow the evaluation of many potential failure surfaces",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The pore pressure constant, termed Ru value",
+        "location": "§3.4, eq. 3-3"
+      },
+      {
+        "excerpt": "Dense spoil tends to retain water longer than loose spoil",
+        "location": "§3.4.1"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "determined by the natural angle of repose of the material being",
+        "location": "Reg. 108(2)"
+      },
+      {
+        "excerpt": "No person shall approach or be permitted to approach the toe of an active spoil bank",
+        "location": "Reg. 108(7), Gazette p. 219"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "geo-mechanical properties of rock-mass, ground water",
+        "location": "Scientific-study guidelines, §3.1"
+      },
+      {
+        "excerpt": "Minimum Factor of Safety to be considered for design of pit, bench & dump",
+        "location": "§3.2"
+      },
+      {
+        "excerpt": "like Warning Level, Withdrawal Level, etc.",
+        "location": "§4.1(iii); slope monitoring §1.3"
+      },
+      {
+        "excerpt": "ensuring timely withdrawal of men and machinery",
+        "location": "Slope monitoring §1.1"
+      },
+      {
+        "excerpt": "headed by a slope monitoring officer",
+        "location": "Slope monitoring §3.1"
+      },
+      {
+        "excerpt": "bound-paged register or in tamper-proof electronic form",
+        "location": "Slope monitoring §2.0"
+      },
+      {
+        "excerpt": "none adherence to the bench parameters",
+        "location": "Recommendation (vii)"
+      },
+      {
+        "excerpt": "pre-mining hydrostatic depressurization of bench slope, provision of weep holes",
+        "location": "Scientific-study guidelines §2.1(ix)"
+      }
+    ]
+  },
+  "u3-l7": {
+    "usbm-ic9194": [
+      {
+        "excerpt": "was 68 pet of the mining thickness",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "The average angle of draw was 30°",
+        "location": "Abstract; conclusions"
+      },
+      {
+        "excerpt": "The angle of draw from a vertical reference",
+        "location": "Angle of draw, p. 10"
+      },
+      {
+        "excerpt": "very sensitive to the accuracy of the surveys",
+        "location": "Angle of draw"
+      },
+      {
+        "excerpt": "thus resulting in larger calculated angles of draw",
+        "location": "Angle of draw"
+      },
+      {
+        "excerpt": "required to cause maximum possible subsidence",
+        "location": "Critical width, p. 12"
+      },
+      {
+        "excerpt": "in British coalfields the critical width is 1.4 times",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "assumes a characteristic flatbottomed shape",
+        "location": "Critical width, p. 13"
+      },
+      {
+        "excerpt": "the critical width is at least 1.6 times the depth",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "results in a contradiction when compared to existing definitions",
+        "location": "Critical width"
+      },
+      {
+        "excerpt": "Subsidence at the center of the first panel continued for 46 months",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "The absence of tension cracks can be attributed, in part",
+        "location": "Conclusions"
+      }
+    ],
+    "usbm-ic9347": [
+      {
+        "excerpt": "3.0 ft, or 40 pet of the extraction height",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "immediate roof collapse, pillar crushing, pillar punching, overburden failure",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "area of high tension on the surface, immediately above a panel edge",
+        "location": "Summary"
+      },
+      {
+        "excerpt": "The ability of the barrier pillars to protect the creek was apparent",
+        "location": "Third-west section"
+      },
+      {
+        "excerpt": "Directly below the stream, mining averaged approximately 50 pet extraction",
+        "location": "Third-west section"
+      },
+      {
+        "excerpt": "Barrier pillars were used to reduce subsidence beneath these structures",
+        "location": "Summary"
+      }
+    ],
+    "nptel-backfill": [
+      {
+        "excerpt": "mitigates the risk of surface subsidence",
+        "location": "Lecture 45"
+      }
+    ],
+    "usbm-ri9225": [
+      {
+        "excerpt": "the violent, rapid failure of coal and rock around a mine excavation",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "a bump that is accompanied by rapid release of a large volume of gases",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Deep coal mines with strong roof and floor rocks and high-stress conditions",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "the severity and frequency of bumps increase with depth",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "bumps in shallow mines occur infrequently and are not as severe",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Coal has the capacity to store large amounts of strain energy before failing",
+        "location": "Strain energy"
+      },
+      {
+        "excerpt": "Strain energy is proportional to the fifth power of the beam",
+        "location": "Strain energy"
+      },
+      {
+        "excerpt": "crush without a violent bump",
+        "location": "Physical properties"
+      },
+      {
+        "excerpt": "coal from 13 seams was made to bump regardless of the strength",
+        "location": "Physical properties"
+      },
+      {
+        "excerpt": "approximately 80 pct of the documented coal bumps occurred near pillar lines",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "three times more frequently",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "Remnant pillars left unmined in the seam being extracted",
+        "location": "Mine design"
+      },
+      {
+        "excerpt": "exceeds the ability of the coal to store strain energy",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Such methods have proven effective in reducing bump occurrences",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "they do not eliminate the basic cause of the high stress",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "the length of the roof beam has increased by 5 ft",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "The apparent solution is to induce regular caving in",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "increase shield setting pressures to fracture the roof",
+        "location": "Recommendations"
+      },
+      {
+        "excerpt": "Since reliable prediction is nearly impossible",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "careless use of stress-relief methods may increase the potential",
+        "location": "Conclusions"
+      },
+      {
+        "excerpt": "none is completely reliable",
+        "location": "Bump detection methods"
+      },
+      {
+        "excerpt": "damaged 40 longwall shield supports",
+        "location": "Bump occurrences"
+      },
+      {
+        "excerpt": "A pillar-line point is a highly stressed area of a pillar",
+        "location": "Mine design"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "an instantaneous failure of a pillar, part of a pillar or several pillars",
+        "location": "Reg. 8(1)(b)(viii), Gazette p. 165"
+      },
+      {
+        "excerpt": "the extension of a collapse or subsidence of the goaf over pillars",
+        "location": "Reg. 112(3), Gazette p. 220"
+      },
+      {
+        "excerpt": "of any public road or building, or of other permanent structure",
+        "location": "Reg. 119(1), Gazette pp. 222–223"
+      },
+      {
+        "excerpt": "in the case of a railway, to the railway administration concerned",
+        "location": "Reg. 119(3)"
+      },
+      {
+        "excerpt": "shall not be endangered until it has been dismantled, diverted or vacated",
+        "location": "Reg. 119(4)"
+      },
+      {
+        "excerpt": "a subsidence of the surface has taken place or is likely to take place",
+        "location": "Reg. 128(3), Gazette p. 226"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "inspection of surface area over the depillared panels and old workings",
+        "location": "Inundation circular 2024, item 9"
+      }
+    ],
+    "mark-pillar-sota": [
+      {
+        "excerpt": "dominated by entry failure (rib, roof, or floor) and coal bumps",
+        "location": "Abstract"
+      }
+    ]
+  },
+  "u3-l8": {
+    "niosh-larson-2000": [
+      {
+        "excerpt": "pillar and entry safety factors are only a little above the critical point",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "measuring deformation, strain, stress, and/or",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "can warn mine staff of impending ground",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "the configuration and sequencing of mining excavations",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "they can be useful in verifying and tuning numerical models",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "A fundamental understanding of the overall rock mechanics, geology",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Identification of the critical mechanisms or geotechnical",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Clearly defined objectives for each of the measurements",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Estimates of the magnitude or anticipated range",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "Availability of experienced personnel to install, troubleshoot",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "instruments should not be installed until appropriate",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "ends with implementing the decisions derived from interpretations of the data",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "displacement transducers should be recalibrated after they have been received",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "factory calibrations are generally sufficient",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "where the expected parameter changes can be measured accurately",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "along the modeled cross section to provide calibration points",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "Installing two instruments that measure different parameters",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "a biaxial stressmeter and a displacement measuring instrument",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "Clustering also provided backup data",
+        "location": "p. 255"
+      },
+      {
+        "excerpt": "usually taken too infrequently",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "to verify the datalogger measurements",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "associate trends in the instrument data with discrete mining events",
+        "location": "Sensors and monitoring"
+      },
+      {
+        "excerpt": "a homogeneous continuum model may not be",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Selection of instruments, transducers, and data acquisition",
+        "location": "Instrumentation planning"
+      },
+      {
+        "excerpt": "which measures pillar dilation",
+        "location": "p. 255"
+      }
+    ],
+    "niosh-minoski-2024": [
+      {
+        "excerpt": "These measures include displacement, stress, and load",
+        "location": "Instrumentation and installation"
+      },
+      {
+        "excerpt": "those that measure convergence",
+        "location": "Displacement instrumentation"
+      },
+      {
+        "excerpt": "used to measure convergence",
+        "location": "Roof-to-floor extensometers"
+      },
+      {
+        "excerpt": "either bolted horizons or specific stratigraphic horizons",
+        "location": "Instrumentation and installation"
+      },
+      {
+        "excerpt": "consists of four anchor points",
+        "location": "Multipoint roof extensometers"
+      },
+      {
+        "excerpt": "Typically installed into the pillar or rib",
+        "location": "MPBX"
+      },
+      {
+        "excerpt": "geophones are typically the seismic",
+        "location": "Geophones"
+      },
+      {
+        "excerpt": "measure the change in strain in the surrounding rockmass",
+        "location": "Vibrating wire biaxial stressmeters"
+      },
+      {
+        "excerpt": "in proximity to active mining zones",
+        "location": "Stressmeters"
+      },
+      {
+        "excerpt": "measuring three-dimensional stress in rock and concrete",
+        "location": "HI cell"
+      },
+      {
+        "excerpt": "designed to detect changes in rock stress",
+        "location": "Borehole pressure cells"
+      },
+      {
+        "excerpt": "Load cells installed on roof and rib bolts",
+        "location": "Support load instrumentation"
+      },
+      {
+        "excerpt": "how well a support is performing",
+        "location": "Standing support load cell"
+      },
+      {
+        "excerpt": "reduce labor, potential exposure, and collect more accurate data",
+        "location": "Data acquisition"
+      },
+      {
+        "excerpt": "can be used to validate numerical models",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "If installing on top of the standing support",
+        "location": "Standing support load cell"
+      }
+    ],
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "target prisms placed on and around areas of anticipated instability",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "permanent control points for the survey stations are placed on stable ground",
+        "location": "Survey network"
+      },
+      {
+        "excerpt": "spray paint or flag the ends",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "keep personnel off the unstable portion of the slide",
+        "location": "Tapes, crack meters"
+      },
+      {
+        "excerpt": "behind the last tension crack",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "set off alarms if the displacement reaches certain threshold limits",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "limited to approximately 60 m",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "simultaneous temperature readings",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "birds often land on the wires of extensometers",
+        "location": "Wireline extensometers"
+      },
+      {
+        "excerpt": "Locate shear zones",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "the instrument may “float” in the failure zone",
+        "location": "Inclinometers"
+      },
+      {
+        "excerpt": "The end of the casing is assumed to be fixed",
+        "location": "Inclinometers"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Strata Control and Monitoring Plan (SCAMP) based on scientific study",
+        "location": "Reg. 123(1)(a), Gazette p. 224"
+      },
+      {
+        "excerpt": "monitoring of the support performance",
+        "location": "Reg. 123(6)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "shall be decided based on a scientific study",
+        "location": "Slope-monitoring guidelines §1.2, compilation p. 100"
+      },
+      {
+        "excerpt": "like Warning Level, Withdrawal Level, etc., based on which a trigger",
+        "location": "§1.3"
+      },
+      {
+        "excerpt": "in a bound-paged register or in tamper-proof electronic form",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "analyzed by the slope monitoring officer",
+        "location": "§2.0, §3.1"
+      },
+      {
+        "excerpt": "real time information about the loads and strains on benches and dumps",
+        "location": "Court of Inquiry recommendations (vi), compilation p. 44"
+      }
+    ]
+  },
+  "u3-l9": {
+    "hoek-pre-ch6": [
+      {
+        "excerpt": "for the testing and calibration of numerical models",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "restricted to very simple geometries and material models",
+        "location": "Analysis of induced stresses"
+      },
+      {
+        "excerpt": "faults and dykes",
+        "location": "Numerical methods of stress analysis"
+      },
+      {
+        "excerpt": "obtaining approximate solutions",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "Boundary discretization methods, in which only the boundary",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "normally restricted to elastic analyses",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "Domain discretization methods, in which the interior of the rock mass",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "domain techniques which treat the rock mass as a continuum",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "models each individual block of rock as a unique",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "combined in the form of hybrid models",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "outer boundaries of the model must be placed sufficiently far",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "no outer boundaries are required",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "difficult to incorporate variable material properties",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "fewer elements are required in the boundary method",
+        "location": "Numerical methods"
+      },
+      {
+        "excerpt": "modelling of tabular ore bodies",
+        "location": "Boundary element method"
+      },
+      {
+        "excerpt": "often better handled by one of the domain methods",
+        "location": "Boundary element method"
+      },
+      {
+        "excerpt": "well suited to solving problems involving heterogeneous or nonlinear",
+        "location": "Finite element and finite difference methods"
+      },
+      {
+        "excerpt": "not well suited to modelling infinite boundaries",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "implicit techniques tend to perform faster",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "highly non-linear problems are best handled",
+        "location": "FEM/FDM"
+      },
+      {
+        "excerpt": "of the same order of magnitude as the excavation dimensions",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "arbitrarily large relative displacements at the contact may occur",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "explicit solution techniques are favoured for distinct element codes",
+        "location": "Distinct element method"
+      },
+      {
+        "excerpt": "linked at its outer limits to a boundary element model",
+        "location": "Hybrid approaches"
+      },
+      {
+        "excerpt": "much larger than its cross-sectional dimensions",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "the effect of the end walls cannot be neglected",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "a preliminary elastic analysis be carried out",
+        "location": "2D and 3D models"
+      },
+      {
+        "excerpt": "best to leave this type of modelling in the hands of these specialists",
+        "location": "2D and 3D models"
+      }
+    ],
+    "niosh-larson-2000": [
+      {
+        "excerpt": "poor information if erroneous assumptions or poor input values are used",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "a homogeneous continuum model may not be",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "Verification and tuning of models is a step that is quickly forgotten",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "along the modeled cross section to provide calibration points",
+        "location": "p. 255"
+      }
+    ],
+    "niosh-minoski-2024": [
+      {
+        "excerpt": "can be used to validate numerical models",
+        "location": "Abstract"
+      }
+    ],
+    "mark-pillar-sota": [
+      {
+        "excerpt": "underlie nearly all modern numerical models",
+        "location": "Introduction, p. 1"
+      },
+      {
+        "excerpt": "Sophisticated numerical",
+        "location": "Abstract, p. 1"
+      },
+      {
+        "excerpt": "a build-up of confinement around a highstress core",
+        "location": "Introduction, p. 1"
+      }
+    ],
+    "esterhuizen-2008": [
+      {
+        "excerpt": "In condiiions where the tributary",
+        "location": "Pillar stress"
+      },
+      {
+        "excerpt": "only applicable for conditions similar to those",
+        "location": "Introduction"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "quasi-three-dimensional BEM programs such as MULSIM/NL",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "applies especially well to thin, bedded-type deposits",
+        "location": "§59.6.1"
+      },
+      {
+        "excerpt": "can provide an estimate of barrier",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "are needed to calculate changing pillar stresses across a panel",
+        "location": "§59.2"
+      }
+    ],
+    "usbm-ri9225": [
+      {
+        "excerpt": "used a two-dimensional finiteelement model",
+        "location": "Numerical modeling analysis"
+      },
+      {
+        "excerpt": "it was necessary to expand the analysis using the three-dimensional MULSIM model",
+        "location": "Numerical modeling analysis"
+      },
+      {
+        "excerpt": "All data used were representative of actual mining conditions",
+        "location": "Finite-element analysis"
+      },
+      {
+        "excerpt": "redistributed the stresses from the des tressed areas to adjacent locations",
+        "location": "MULSIM analysis results"
+      },
+      {
+        "excerpt": "high-stress peaks on the face in areas adjacent",
+        "location": "MULSIM analysis results"
+      },
+      {
+        "excerpt": "destressing or transferring highstress concentrations",
+        "location": "Destressing"
+      }
+    ]
+  },
+  "u4-l1": {
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "the purpose of drilling is to place the explosive inside the rock mass",
+        "location": "Lecture 11, purpose of drilling"
+      },
+      {
+        "excerpt": "one is the rotary percussive drilling and another is the rotary drilling",
+        "location": "Lecture 11, classification"
+      },
+      {
+        "excerpt": "rotary percussive drilling is carried out using basically 4 actions",
+        "location": "Lecture 11, four actions"
+      },
+      {
+        "excerpt": "after each hammering action, you have to rotate the bit little bit",
+        "location": "Lecture 11, rotation"
+      },
+      {
+        "excerpt": "so, that it can always be in touch with the rock surface",
+        "location": "Lecture 11, feed"
+      },
+      {
+        "excerpt": "two purposes of the flushing one is to take out that sludge",
+        "location": "Lecture 11, flushing"
+      },
+      {
+        "excerpt": "second purpose is to cool down the bit",
+        "location": "Lecture 11, flushing"
+      },
+      {
+        "excerpt": "hammer is provided just above the drill bit",
+        "location": "Lecture 11, top hammer vs DTH"
+      },
+      {
+        "excerpt": "because the hammering action will become inefficient",
+        "location": "Lecture 11, comparison of three systems"
+      },
+      {
+        "excerpt": "the penetration rate often low for deep holes",
+        "location": "Lecture 12, factors influencing penetration"
+      },
+      {
+        "excerpt": "it is little bit effective for a better deep holes",
+        "location": "Lecture 11, comparison of three systems"
+      },
+      {
+        "excerpt": "rotary drill is basically penetrating by eroding the rock through abrasion",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "on rolling with the rock it is shearing the rock",
+        "location": "Lecture 12, tricone roller bit"
+      },
+      {
+        "excerpt": "after the hammering the rock at this position is basically fractured",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "So deep and large dia holes, you can opt for the rotary drilling",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "we go for rotary percussive drilling specially designed for the hard rocks",
+        "location": "Lecture 11, rotary percussive"
+      },
+      {
+        "excerpt": "deviation occurs very high because of the percussive actions",
+        "location": "Lecture 11, comparison"
+      },
+      {
+        "excerpt": "strength, abrasivity, grain size and shape and hardness",
+        "location": "Lecture 12, rock properties"
+      },
+      {
+        "excerpt": "rock strength is high the penetration rate you will obtain is less",
+        "location": "Lecture 12"
+      },
+      {
+        "excerpt": "if the abrasivity is high, then your tip loss is more",
+        "location": "Lecture 12"
+      },
+      {
+        "excerpt": "if the low thrust is given then the penetration rate will suffer",
+        "location": "Lecture 12, machine parameters"
+      },
+      {
+        "excerpt": "diameter is more than the penetration will be less",
+        "location": "Lecture 12"
+      },
+      {
+        "excerpt": "drilling rate is basically a little bit lower than the penetration rate",
+        "location": "Lecture 13, penetration vs drilling rate"
+      },
+      {
+        "excerpt": "cross bits is very very commonly used in the hard rock conditions",
+        "location": "Lecture 12, drill bits"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "using bits which are sharp and of proper shape",
+        "location": "Reg. 143(13)(b)(i), Gazette p. 237"
+      },
+      {
+        "excerpt": "a jet of water shall be directed on to the cutting edge",
+        "location": "Reg. 143(13)(b)(ii)"
+      },
+      {
+        "excerpt": "water shall be turned on before turning on compressed air to the drill",
+        "location": "Reg. 143(13)(b)(ii)"
+      }
+    ],
+    "niosh-ri9689": [
+      {
+        "excerpt": "The best method for dust control in surface drilling is to use wet drilling",
+        "location": "Ch. 3, Wet Drilling, p. 80"
+      },
+      {
+        "excerpt": "water droplets trap dust particles",
+        "location": "Ch. 3, p. 81"
+      },
+      {
+        "excerpt": "too much water creates operational problems",
+        "location": "Ch. 3, pp. 81–82"
+      },
+      {
+        "excerpt": "shortens their lives by 50 percent or more",
+        "location": "Ch. 3, Disadvantages to Wet Drilling, p. 82"
+      },
+      {
+        "excerpt": "the use of water may improve the penetration rate of percussion drilling",
+        "location": "Ch. 3, Advantages to Wet Drilling, p. 81"
+      }
+    ]
+  },
+  "u4-l2": {
+    "u4-ic8925": [
+      {
+        "excerpt": "undergoes a very rapid decomposition when initiated by",
+        "location": "Ch. 1, Chemistry and physics of explosives, p. 1"
+      },
+      {
+        "excerpt": "it is these pressures that cause the rock to be fragmented",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "faster than the speed of sound in the explosive (detonation)",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "The most common oxidizer is ammonium nitrate",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "energy release is optimized at zero oxygen balance",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "sufficient oxygen to completely oxidize all the fuels it contains",
+        "location": "Ch. 1, p. 1"
+      },
+      {
+        "excerpt": "None of the detonation gases are poisonous",
+        "location": "Ch. 1, eq. 1, p. 2"
+      },
+      {
+        "excerpt": "oxidized only to CO … a poisonous gas",
+        "location": "Ch. 1, eq. 2, p. 2"
+      },
+      {
+        "excerpt": "which will react with oxygen in the atmosphere to form … extremely toxic N02",
+        "location": "Ch. 1, eq. 3, p. 2"
+      },
+      {
+        "excerpt": "heat robbers;",
+        "location": "Ch. 1, p. 1–2"
+      },
+      {
+        "excerpt": "a slight oxygen deficiency is preferable",
+        "location": "Ch. 1, p. 2"
+      },
+      {
+        "excerpt": "can seriously reduce sensitivity to initiation",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "primary reaction occurs between a shock front at the leading edge",
+        "location": "Ch. 1, detonation process, p. 2"
+      },
+      {
+        "excerpt": "High explosives, which have short reaction zones, have smaller critical diameters",
+        "location": "Ch. 1, p. 2"
+      },
+      {
+        "excerpt": "An insensitive explosive may fail to propagate throughout",
+        "location": "Ch. 1, Sensitivity and sensitiveness"
+      },
+      {
+        "excerpt": "The critical diameter is near 1 in",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "at diameters below 2 in the velocity is less than half",
+        "location": "Ch. 1, Detonation velocity"
+      },
+      {
+        "excerpt": "the detonation velocity approaches 15,000 tps in large charge diameters",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "It ranges from about 5,500 to 25.000 Ips for products used commercially",
+        "location": "Ch. 1, Properties: detonation velocity"
+      },
+      {
+        "excerpt": "gives the explosive its shattering action",
+        "location": "Ch. 1, p. 2"
+      },
+      {
+        "excerpt": "primarily a function of the detonation velocity squared times the density",
+        "location": "Ch. 1, Detonation pressure"
+      },
+      {
+        "excerpt": "Detonation pressures for commercial products range from about 5 to over 150 kb",
+        "location": "Ch. 1, Detonation pressure"
+      },
+      {
+        "excerpt": "play the dominant role in breaking most rocks",
+        "location": "Ch. 1, Borehole pressure"
+      },
+      {
+        "excerpt": "Many AN-FO mixtures",
+        "location": "Ch. 1, Borehole pressure"
+      },
+      {
+        "excerpt": "a higher velocity explosive",
+        "location": "Ch. 1, Detonation pressure"
+      },
+      {
+        "excerpt": "The product of its unit density and its sonic velocity.",
+        "location": "Appendix B, Glossary"
+      },
+      {
+        "excerpt": "AN-FO has no water resistance",
+        "location": "Ch. 1, AN-FO water resistance"
+      },
+      {
+        "excerpt": "Excess water adversely affects the velocity, sensitivity, fume class",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "positive protection in the form of a waterproof package or a borehole liner",
+        "location": "Ch. 1, AN-FO, p. 8"
+      },
+      {
+        "excerpt": "often indicates inefficient detonation frequently caused by water deterioration",
+        "location": "Ch. 1, Water resistance"
+      },
+      {
+        "excerpt": "Insufficient charge diameter, inadequate priming",
+        "location": "Ch. 1, Fume class"
+      },
+      {
+        "excerpt": "poor blasting agent mixtures",
+        "location": "Ch. 5, Dust and gases"
+      },
+      {
+        "excerpt": "Poured bulk products are completely coupled",
+        "location": "Ch. 1, AN-FO"
+      },
+      {
+        "excerpt": "flame depressants are used in permissible explosives",
+        "location": "Ch. 1, Permissible explosives"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "is not a permitted explosive",
+        "location": "Reg. 198(1), Gazette p. 261"
+      },
+      {
+        "excerpt": "until the atmosphere in the area is free from dust, smoke or fumes",
+        "location": "Reg. 203(1), Gazette p. 262"
+      },
+      {
+        "excerpt": "make a careful examination and with his assistants, if any, make the place safe",
+        "location": "Reg. 203(1) proviso"
+      }
+    ],
+    "u4-npg-no2": [
+      {
+        "excerpt": "reddish-brown gas",
+        "location": "Physical description"
+      },
+      {
+        "excerpt": "pulmonary edema",
+        "location": "Symptoms; First aid"
+      }
+    ]
+  },
+  "u4-l3": {
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "this is the crush zone",
+        "location": "Lecture 15, burden and spacing"
+      },
+      {
+        "excerpt": "this is becoming the tension slabbing zone",
+        "location": "Lecture 15"
+      },
+      {
+        "excerpt": "fragmented rocks have started moving because of the gas pressure",
+        "location": "Lecture 19, video of a blast"
+      },
+      {
+        "excerpt": "It may increase vibration level also",
+        "location": "Lecture 15, sub drilling"
+      },
+      {
+        "excerpt": "it will generate larger sized boulders at this position",
+        "location": "Lecture 15, stemming length"
+      },
+      {
+        "excerpt": "first model was given by Kuznetsov in the year 1973",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "hard and highly fissured rock it is 10",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "The fragment size distribution for that this model remains silent",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "n is called uniformity index",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "w is the standard deviation of the drilling accuracy",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "The dispersion is much, much lesser in case of second curve",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "we are interested for fragment size distribution",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "if the uniform boulder size is available obviously the shovel efficiency increased",
+        "location": "Lecture 19"
+      },
+      {
+        "excerpt": "the most preferred estimation process is that image processing",
+        "location": "Lecture 19"
+      }
+    ],
+    "u4-ic8925": [
+      {
+        "excerpt": "creates many of the Initial cracks needed for fragmentation",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "Explosives function best when there is a free face",
+        "location": "Ch. 4, introduction"
+      },
+      {
+        "excerpt": "there must be adequate space into which the broken rock can move and expand",
+        "location": "Ch. 4, introduction"
+      },
+      {
+        "excerpt": "Excessive confinement of explosives is the leading cause",
+        "location": "Ch. 4, introduction"
+      },
+      {
+        "excerpt": "the normal burden is approximately 25 times the charge diameter",
+        "location": "Ch. 4, Burden"
+      },
+      {
+        "excerpt": "the normal burden is approximately 30 times the charge diameter",
+        "location": "Ch. 4, Burden"
+      },
+      {
+        "excerpt": "All other blast dimensions are a function of the burden",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "Too large a burden will give inadequate fragmentation",
+        "location": "Ch. 4, Burden"
+      },
+      {
+        "excerpt": "good first approximation for subdrilling under average conditions is 30 pet of the burden",
+        "location": "Ch. 4, Subdrilling"
+      },
+      {
+        "excerpt": "should not exceed 50 pet of the burden",
+        "location": "Ch. 4, Subdrilling"
+      },
+      {
+        "excerpt": "Collar distances greater than the burden are seldom necessary",
+        "location": "Ch. 4, Stemming"
+      },
+      {
+        "excerpt": "Too small a collar distance",
+        "location": "Ch. 4, Stemming"
+      },
+      {
+        "excerpt": "As the collar distance increases, the powder distribution becomes poorer",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "crushed, sized rock works best as stemming",
+        "location": "Ch. 4, Stemming"
+      },
+      {
+        "excerpt": "Too close a spacing causes crushing and cratering between holes",
+        "location": "Ch. 4, Spacing"
+      },
+      {
+        "excerpt": "with 1.5 being a good first approximation",
+        "location": "Ch. 4, Spacing"
+      },
+      {
+        "excerpt": "they tend to give coarser fragmentation",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "the fragmentation will be finer and more uniform",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "A higher powder factor will seldom correct this problem",
+        "location": "Ch. 4, Properties and geology"
+      },
+      {
+        "excerpt": "use smaller blastholes with smaller blast pattem dimensions",
+        "location": "Ch. 4"
+      },
+      {
+        "excerpt": "Close jointing usually results in good fragmentation",
+        "location": "Ch. 4, jointing"
+      },
+      {
+        "excerpt": "the more free faces a blast has to break",
+        "location": "Ch. 4, Powder factor"
+      },
+      {
+        "excerpt": "powder factor is a necessary calculation for cost accounting purposes",
+        "location": "Ch. 4, Powder factor"
+      },
+      {
+        "excerpt": "Savings realized through indiscriminate cost cutting",
+        "location": "Ch. 4, Blasthole diameter"
+      },
+      {
+        "excerpt": "higher loading, hauling, and crushing costs",
+        "location": "Ch. 4, Blasthole diameter"
+      }
+    ]
+  },
+  "u4-l4": {
+    "u4-ic8925": [
+      {
+        "excerpt": "To assure that a proper free face is developed",
+        "location": "Ch. 4, Delays"
+      },
+      {
+        "excerpt": "To reduce the ground vibrations created by the blast",
+        "location": "Ch. 4, Delays"
+      },
+      {
+        "excerpt": "The delay time between rows should be two to three",
+        "location": "Ch. 4, Delays (Andrews)"
+      },
+      {
+        "excerpt": "movement in the back rows will be upward",
+        "location": "Ch. 4, Delays"
+      },
+      {
+        "excerpt": "Cutoffs may be a problem with surface delay connectors",
+        "location": "Ch. 2, Delay systems"
+      },
+      {
+        "excerpt": "This may cause a subsequent hole to misfire",
+        "location": "Ch. 2"
+      },
+      {
+        "excerpt": "would be actuated before the first hole detonates",
+        "location": "Ch. 2, Primadet / in-hole delays"
+      },
+      {
+        "excerpt": "thus alleviating the cutoff problem",
+        "location": "Ch. 2"
+      },
+      {
+        "excerpt": "length and burning rate of the delay powder column",
+        "location": "Ch. 2, Delay series"
+      },
+      {
+        "excerpt": "skip a delay period",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "Most predictive schemes and regulatory agencies use a guide of 8 or 9 ms",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "Nonel shock tube assemblies should never be cut or trimmed",
+        "location": "Ch. 2, Nonel system"
+      },
+      {
+        "excerpt": "electrical storms are a hazard with any initiation system",
+        "location": "Ch. 2, Nonel system"
+      },
+      {
+        "excerpt": "an area of the blast that has not broken or pulled properly",
+        "location": "Ch. 6, Postshot safety"
+      },
+      {
+        "excerpt": "Leg wires, detonating cord, or tubes extending from a borehole may indicate a",
+        "location": "Ch. 6"
+      },
+      {
+        "excerpt": "a trained eye is often required to detect one",
+        "location": "Ch. 6"
+      },
+      {
+        "excerpt": "Most often this involves drilling into holes containing explosives",
+        "location": "Ch. 6, Principal causes"
+      },
+      {
+        "excerpt": "Excessive f1yrock is likely to result",
+        "location": "Ch. 6, Disposing of misfires"
+      },
+      {
+        "excerpt": "Vehicles should never pass over a loaded hole",
+        "location": "Ch. 2, Detonating cord"
+      },
+      {
+        "excerpt": "The extreme result is a",
+        "location": "Ch. 1, AN-FO"
+      }
+    ],
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "burden movement speed is 4 to 6 millisecond per meter",
+        "location": "Lecture 16, delay design"
+      },
+      {
+        "excerpt": "surface Nonels cannot be used as down the hole Nonel",
+        "location": "Lecture 17, NONEL options"
+      },
+      {
+        "excerpt": "surface Nonels cannot be used as down the hole Nonel",
+        "location": "Lecture 17"
+      },
+      {
+        "excerpt": "are blasting between 15 to 35 millisecond",
+        "location": "Lecture 17, delay scatter"
+      },
+      {
+        "excerpt": "it has been found that the electronic delays are very, very accurate",
+        "location": "Lecture 17"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "when the tube has broken under tension",
+        "location": "DGMS Tech. Circular (SME/SMS), 2020, item B(ii), PAGE 54"
+      },
+      {
+        "excerpt": "Drilling in misfire shots may be another reason for accidental detonation",
+        "location": "same circular, item C(xiii), PAGE 55"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "“misfire” means the failure to explode of an entire charge of explosives",
+        "location": "Reg. 2(zp)"
+      },
+      {
+        "excerpt": "the source of electricity has been disconnected from the cable",
+        "location": "Reg. 204(1)"
+      },
+      {
+        "excerpt": "an all-clear signal shall be given except in the case of a misfire",
+        "location": "Reg. 203(3)"
+      },
+      {
+        "excerpt": "no work other than that of locating or relieving the misfire",
+        "location": "Reg. 204(2)–(3)"
+      },
+      {
+        "excerpt": "mark the place of the misfire with a red flag",
+        "location": "Reg. 204(3)"
+      },
+      {
+        "excerpt": "a second charge shall not be placed in the same hole",
+        "location": "Reg. 204(4)"
+      },
+      {
+        "excerpt": "another shot shall be fired in a relieving hole",
+        "location": "Reg. 204(6)"
+      },
+      {
+        "excerpt": "or bore out a hole that has once been charged",
+        "location": "Reg. 192(18)"
+      },
+      {
+        "excerpt": "a bound paged book kept for the purpose",
+        "location": "Reg. 204(10)(b)"
+      },
+      {
+        "excerpt": "The shot-firer of the next shift shall locate and blast the misfired hole",
+        "location": "Reg. 204(11)"
+      },
+      {
+        "excerpt": "shall draw up a plan which shall instruct all shot-firers",
+        "location": "Reg. 204(12)"
+      }
+    ],
+    "u4-gsr985": [
+      {
+        "excerpt": "for unexploded charges that a drill may strike",
+        "location": "para 6.0"
+      },
+      {
+        "excerpt": "shall be inserted in butts of old deep holes",
+        "location": "para 7.0"
+      }
+    ]
+  },
+  "u4-l5": {
+    "u4-ic8925": [
+      {
+        "excerpt": "primarily determined by the maximum weight of explosives",
+        "location": "Ch. 5, Ground vibrations: Causes"
+      },
+      {
+        "excerpt": "The delays in a blast break it up into a series of",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "there is n0thing magical about the 8- or 9-ms interval",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "at 1,000 ft, 400 Ib",
+        "location": "Ch. 5, Scaled distance equation"
+      },
+      {
+        "excerpt": "Ground vibrations are measured with seismographs",
+        "location": "Ch. 5, Ground vibrations"
+      },
+      {
+        "excerpt": "The damage level depends on the",
+        "location": "Ch. 5, Prescribed vibration levels"
+      },
+      {
+        "excerpt": "People tend to complain about vibrations far below ihe' damage level",
+        "location": "Ch. 5, Prescribed vibration levels"
+      },
+      {
+        "excerpt": "A charge with a properly designed burden will produce less vibration",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "An excessive amount of subdrilling",
+        "location": "Ch. 5, Causes"
+      },
+      {
+        "excerpt": "reducing the number of blastholes fired on each delay",
+        "location": "Ch. 5, Reducing ground vibrations, item 1"
+      },
+      {
+        "excerpt": "several delayed decks in each blasthole can be used",
+        "location": "item 1"
+      },
+      {
+        "excerpt": "the shot should be propagated in a direction away from the structure",
+        "location": "item 4"
+      },
+      {
+        "excerpt": "is the most hazardous effect of blasting",
+        "location": "Ch. 5, Flyrock"
+      },
+      {
+        "excerpt": "It is a leading cause of onsite fatalities and equipment damage",
+        "location": "Ch. 5, Flyrock"
+      },
+      {
+        "excerpt": "Excessive f1yrock is most often caused by an improperly",
+        "location": "Ch. 5, Causes and alleviation"
+      },
+      {
+        "excerpt": "A burden dimension less than 25 times the charge diameter",
+        "location": "same"
+      },
+      {
+        "excerpt": "an excessively large burden may cause violence in the collar zone",
+        "location": "same"
+      },
+      {
+        "excerpt": "Zones of weakness and voids are often causes of flyrock",
+        "location": "same"
+      },
+      {
+        "excerpt": "Placing a few feet of stemming, rather than explosive, in this area",
+        "location": "same"
+      },
+      {
+        "excerpt": "If buildup is abnormally slow, the zone should be stemmed",
+        "location": "same"
+      },
+      {
+        "excerpt": "Top initiation is a particularly poor practice where f1yrock is a problem",
+        "location": "same"
+      },
+      {
+        "excerpt": "Abnormally long flyrock distances should be measured and recorded",
+        "location": "Ch. 5, Protective measures"
+      },
+      {
+        "excerpt": "are seldom adequate for blast guarding",
+        "location": "Ch. 5, Protective measures"
+      },
+      {
+        "excerpt": "uncovered detonating cord trunklines",
+        "location": "Ch. 5, Airblast: Causes"
+      },
+      {
+        "excerpt": "inadequately confined borehole charges",
+        "location": "same"
+      },
+      {
+        "excerpt": "locations in tront ot the free tace receive higher airblast levels",
+        "location": "same"
+      },
+      {
+        "excerpt": "cannot be heard effectively by the human ear",
+        "location": "Ch. 5, Airblast"
+      },
+      {
+        "excerpt": "It is, however, frequently the cause of complaints",
+        "location": "Ch. 5, Airblast"
+      },
+      {
+        "excerpt": "134 peak",
+        "location": "Ch. 5, Table 11"
+      },
+      {
+        "excerpt": "Where surface detonating cord is used it should be buried",
+        "location": "Ch. 5, Reducing airblast, item 1"
+      },
+      {
+        "excerpt": "Collar priming should be avoided where airblast is a problem",
+        "location": "item 6"
+      },
+      {
+        "excerpt": "when temperature inversions are most likely, should be avoided",
+        "location": "item 7"
+      },
+      {
+        "excerpt": "tront row ot holes usually creates more airblast",
+        "location": "item 2"
+      },
+      {
+        "excerpt": "the noon hour",
+        "location": "Ch. 5, Reducing ground vibrations, item 5"
+      }
+    ],
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "this is called square root scaled distance",
+        "location": "Lecture 20, ground vibration predictors"
+      },
+      {
+        "excerpt": "a regression analysis is carried out to find out the K and alpha value",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "it is now mandatory to measure the ground vibration for all the blasts",
+        "location": "Lecture 20"
+      },
+      {
+        "excerpt": "inadequate burden, improper stemming",
+        "location": "Lecture 19, fly rock"
+      }
+    ],
+    "u4-ri8507": [
+      {
+        "excerpt": "the propagation from individual sites could reliably be quantified",
+        "location": "Generation and propagation; Vibration comparisons"
+      },
+      {
+        "excerpt": "Particularly serious are the low-frequency vibrations",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "4 to 12 Hz for whole structures and 10 to 25 Hz for midwalls",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "Frequencies below 10 Hz produce large ground displacement",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "create long-duration, low-frequency wave trains",
+        "location": "Introduction"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "within a radius of 500 meters from the place of firing",
+        "location": "Reg. 196(2)(b)"
+      },
+      {
+        "excerpt": "unless two persons are posted, one each in either direction",
+        "location": "Reg. 196(2)(c)"
+      },
+      {
+        "excerpt": "intimated clearance of traffic to the shot-firer",
+        "location": "Reg. 196(2)(c)"
+      },
+      {
+        "excerpt": "on the basis of a scientific study",
+        "location": "Reg. 196(3)"
+      },
+      {
+        "excerpt": "adequate shelters or other protection shall be provided",
+        "location": "Reg. 196(5)"
+      }
+    ],
+    "u4-gsr985": [
+      {
+        "excerpt": "vibration observed (ppv, frequency & air over pressure)",
+        "location": "para 29.0"
       }
     ]
   },
@@ -2497,6 +6185,916 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "suitable blind spot mirrors or cameras to cover all blind",
         "location": "Circular No. 22 of 2024, findings list, item 8"
+      }
+    ]
+  },
+  "u5-l4": {
+    "usbm-ic8758": [
+      {
+        "excerpt": "the combination of forces a vehicle must overcome to move on a specified surface",
+        "location": "p. 21, Surface materials"
+      },
+      {
+        "excerpt": "bearing friction losses resulting from tires sinking in loose material",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "coefficient of rolling resistance of 0.2 or 400 ppt (pounds per ton)",
+        "location": "p. 45, Escape lanes"
+      },
+      {
+        "excerpt": "a good road surface will, in many cases, decrease operational costs",
+        "location": "p. 21"
+      },
+      {
+        "excerpt": "a reduction in grade significantly increases a vehicle's attainable uphill speed",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "safety and performance are complementary rather than opposing factors",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "haulage road grades must be designed to accommodate the braking capabilities",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "it does not replace effective service brakes",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "wheel brakes become the deciding factor between a halted or runaway vehicle",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "function by dissipating the energy developed during descent in the form of heat",
+        "location": "p. 11"
+      },
+      {
+        "excerpt": "possible to overheat either system if the combination of grade and length is excessive",
+        "location": "p. 11"
+      },
+      {
+        "excerpt": "illustrate their controllability on downgrades",
+        "location": "p. 10"
+      },
+      {
+        "excerpt": "The superelevation rate and the side friction factor",
+        "location": "p. 13, Superelevation rate"
+      },
+      {
+        "excerpt": "slow travelling vehicles could slide down the cross slope",
+        "location": "p. 13"
+      },
+      {
+        "excerpt": "equivalent to one half the vehicle width",
+        "location": "p. 26, Haulageway width"
+      },
+      {
+        "excerpt": "equal to or greater than the rolling radius of the vehicle's tire",
+        "location": "p. 29, Berms"
+      },
+      {
+        "excerpt": "approximately equal to the height of the tire",
+        "location": "p. 29"
+      },
+      {
+        "excerpt": "A poorly designed or badly maintained berm could conceivably be worse than no berm at all",
+        "location": "p. 29"
+      },
+      {
+        "excerpt": "deceleration of a runaway. vehicle is that of reverse grade",
+        "location": "p. 44, Escape lanes"
+      },
+      {
+        "excerpt": "Escape lanes are most functional when rolling resistance is high",
+        "location": "p. 45"
+      },
+      {
+        "excerpt": "collision berms are constructed of non-consolidated screened fines",
+        "location": "p. 42"
+      },
+      {
+        "excerpt": "a 1/4 inch to 1/2 inch drop for each foot of width",
+        "location": "p. 27, Cross slope"
+      },
+      {
+        "excerpt": "substantial damage to the vehicle can result from its use",
+        "location": "p. 28, Berms"
+      },
+      {
+        "excerpt": "transform a normal cross slope section into a superelevated section",
+        "location": "p. 14, Superelevation runout"
+      }
+    ],
+    "usbm-ofr114": [
+      {
+        "excerpt": "Cement, Asphalt, Soil Cement 0.8 40",
+        "location": "Table II-3, p. II-15"
+      },
+      {
+        "excerpt": "Loose Gravel and Muddy Rutted Material 0.4 200-400",
+        "location": "Table II-3"
+      }
+    ],
+    "u5-nptel-vehicle": [
+      {
+        "excerpt": "its weight produces a component of force that is always directed downwards",
+        "location": "page 5, Grading resistance"
+      },
+      {
+        "excerpt": "When the vehicle goes down the grade, this force component aids the vehicle motion",
+        "location": "page 5"
+      },
+      {
+        "excerpt": "tire rolling resistance and the grading resistance taken together and are called road resistance",
+        "location": "page 5"
+      },
+      {
+        "excerpt": "may be used to calculate the power required",
+        "location": "page 6"
+      },
+      {
+        "excerpt": "the driven wheels will spin on the ground",
+        "location": "page 8"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "specified in a general order in writing, by the Chief Inspector",
+        "location": "Reg. 101, Gazette p. 215"
+      },
+      {
+        "excerpt": "embankments or berms, to be provided along the edge",
+        "location": "Reg. 101"
+      },
+      {
+        "excerpt": "not operate the truck, tipper or dumper in reverse unless he has a clear view",
+        "location": "Reg. 63(1)(h), Gazette p. 192"
+      },
+      {
+        "excerpt": "an accident causing loss of life or serious bodily injury",
+        "location": "CMR 2017, \"Notice of dangerous occurrence or accident\" regulation (no number taught)"
+      }
+    ],
+    "nptel-smt": [
+      {
+        "excerpt": "directly related to the radius of the curve and the speed of the vehicle",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "a 5 percent super elevation is provided and can be considered as the maximum",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "for single length it must be greater than 2w",
+        "location": "Lecture 48, road width"
+      },
+      {
+        "excerpt": "this is 3.5 w",
+        "location": "Lecture 48"
+      },
+      {
+        "excerpt": "safety berm is provided, so, that no dumper can topple down",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "then there must be an escape lane",
+        "location": "Lecture 47"
+      },
+      {
+        "excerpt": "maintaining of the good drainage itself can reduce 20 to 30 percent maintenance cost",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "Cross slope is basically provided to give the or direct the water towards the drain",
+        "location": "Lecture 47"
+      },
+      {
+        "excerpt": "wearing surface, second is base, third is sub base and fourth this sub grade",
+        "location": "Lecture 47"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "suitably guarded by berm/ parapet wall against the vehicle drivers",
+        "location": "Inundation circular, item 8, compilation p. 32"
+      },
+      {
+        "excerpt": "8% by toppling",
+        "location": "Circular 22 of 2024, para 1"
+      }
+    ]
+  },
+  "u5-l5": {
+    "cmr-2017": [
+      {
+        "excerpt": "determined by the natural angle of repose of the material being deposited",
+        "location": "Reg. 108(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "recommended as a result of a scientific study",
+        "location": "Reg. 108(2) proviso"
+      },
+      {
+        "excerpt": "shall be benched so that no bench exceeds",
+        "location": "Reg. 108(4)"
+      },
+      {
+        "excerpt": "the overall slope shall not exceed",
+        "location": "Reg. 108(4)"
+      },
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2)"
+      },
+      {
+        "excerpt": "dumped in such a manner that there is no possibility of dumped material sliding",
+        "location": "Reg. 108(3)"
+      },
+      {
+        "excerpt": "approach the toe of an active spoil bank",
+        "location": "Reg. 108(7)"
+      },
+      {
+        "excerpt": "Adequate precautions shall be taken to prevent failure of slopes",
+        "location": "Reg. 108(8)"
+      },
+      {
+        "excerpt": "the top soil shall be stacked at a separate place",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      }
+    ],
+    "usbm-ofr52-84": [
+      {
+        "excerpt": "often involved the virgin soils supporting the spoil",
+        "location": "§3.3 Natural ground strength"
+      },
+      {
+        "excerpt": "cohesion intercept is taken as zero",
+        "location": "§3.4, Eq 3-2"
+      },
+      {
+        "excerpt": "The effective overburden pressure depends on the post recl amati on groundwater table",
+        "location": "§3.4"
+      },
+      {
+        "excerpt": "The pore pressure constant, termed Ru value",
+        "location": "§3.4, Eq 3-3"
+      },
+      {
+        "excerpt": "Ru value would increase as the drainage area that contributes flow",
+        "location": "§3.4.3"
+      },
+      {
+        "excerpt": "Dense spoil tends to retain water longer than loose spoil",
+        "location": "§3.4.1"
+      },
+      {
+        "excerpt": "minimize the infiltration of groundwater into the spoil fill",
+        "location": "§3.4.6"
+      },
+      {
+        "excerpt": "occur several months to years after reclamation",
+        "location": "§3.2 Spoil strength"
+      },
+      {
+        "excerpt": "A mi nimum safety factor of 1. 3 is",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "The forces resisting movement are divided by the forces tending to cause movement",
+        "location": "§2.0"
+      },
+      {
+        "excerpt": "removal of natural ground soils, benching into decomposed rock",
+        "location": "§4 example"
+      },
+      {
+        "excerpt": "lined diversion ditches above the slide area to intercept overland flow",
+        "location": "§4 example"
+      },
+      {
+        "excerpt": "A rock toe and drainage system",
+        "location": "§4 example 2"
+      }
+    ],
+    "u5-nptel-smt3": [
+      {
+        "excerpt": "in mining generally occurred in overburden dump",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "Base failure occurs when the floor material is very very weak",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "in loose soil, in rainy season, this type of failure occurs",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "due to the buoyancy, it is reducing the w cos alpha",
+        "location": "Lecture 56"
+      },
+      {
+        "excerpt": "Formation of cracks in the surface are tried to be monitored",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "the withdrawal of the men, machines to save their life",
+        "location": "Lecture 58"
+      },
+      {
+        "excerpt": "increase in this weight because of the moisture content or the saturation",
+        "location": "Lecture 58"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "instant sliding of dump, about 600m X 100m in size",
+        "location": "Circular (Tech) 02/2022, p. 44"
+      },
+      {
+        "excerpt": "burying 23 workers employed thereat",
+        "location": "p. 44"
+      },
+      {
+        "excerpt": "none adherence to the bench parameters",
+        "location": "Recommendation (vii), p. 45"
+      },
+      {
+        "excerpt": "geological disturbances including hydrological effects",
+        "location": "p. 45"
+      },
+      {
+        "excerpt": "dump monitoring for deeper opencast mines and dumps",
+        "location": "Recommendation (vi), p. 45"
+      },
+      {
+        "excerpt": "coursed away from the mine through a system of garland drains",
+        "location": "Inundation circular, item 3, p. 32"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "geotextile is used for ensuring the greens, controlling the erosion",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "These are the waste dump reclamation",
+        "location": "Lecture 60"
+      }
+    ]
+  },
+  "u5-l6": {
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "continuous excavation plus continuous transportation is carried out",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "production rate will be very high",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "productivity is also very high because your manpower requirement is less",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "initial capital requirement is high, but the operating cost is less",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the stopping of the excavation will also stop the transportation",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "bucket wheel excavator which is very commonly used as the continuous mining system",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "stoppage in one does not hampering the performance of another one",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "its production rate is less and it is a product, manpower requirement is high",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "it is basically a compromising between the continuous and discrete systems",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "this miner is dumping the material on a dumper",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the excavator is dumping the material on a mobile crusher",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "this both transportation system demands the sized material",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "it is telling how easy a rock to be ripped",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "this is the interaction between the rock, rock moss and the ripper",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "700 hp engine power then the rock up to 2700 meter per second",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "if it is up 300 hp, then it is 1900",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "this table is silence about the machine properties",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "ripper is applicable either for soft material or soft rock or for highly jointed rock",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "for no blasting zones",
+        "location": "Lecture 22"
+      },
+      {
+        "excerpt": "the ripper in in general is fitted in the back side of the dozer blade",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "ripper scrapper combination is considered to be a very good combinations",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "the scraper is being pushed by the dozer",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "scrapper does not have a very good force because it is a wheel mounted",
+        "location": "Lecture 21"
+      },
+      {
+        "excerpt": "we can go for the blast free mining system",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "the limestone and coal deposits which are basically bedded deposits",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "this is creating a crushing chamber here",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "very sized material and that is why it is conveyable also",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "this smooth floor surface is allowing the better tire life",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "that is why it is called conveyor loading system",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "larger working area required for truck maneuvering",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "truck exchange time",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "material is prone to absorb water",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "covered conveyor is used so that dust can be suppressed",
+        "location": "Lecture 32"
+      },
+      {
+        "excerpt": "wide it is homogeneous and in block cut we are excavating the grades separately",
+        "location": "Lecture 33"
+      },
+      {
+        "excerpt": "the most popular method of operation is turn back method",
+        "location": "Lecture 33"
+      },
+      {
+        "excerpt": "it is preferred to be used with the soft and semi hard material",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "The performance of bucket wheel excavator will reduce significantly",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "In India, we are using it is in lignite mines",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "terrace cut is basically cutting in the front direction drop cut",
+        "location": "Lecture 43"
+      },
+      {
+        "excerpt": "Delivery conveyor may directly unload the material to the shiftable conveyor",
+        "location": "Lecture 42"
+      },
+      {
+        "excerpt": "that is called full block working",
+        "location": "Lecture 43"
+      }
+    ]
+  },
+  "u5-l7": {
+    "niosh-ic9465": [
+      {
+        "excerpt": "Overburden drilling generates most of the respirable dust that affects workers at surface mines",
+        "location": "Ch. 5 intro, p. 73"
+      },
+      {
+        "excerpt": "Wet systems can be more efficient, but may freeze",
+        "location": "Ch. 5, Drill dust control"
+      },
+      {
+        "excerpt": "Wet drilling systems pump water into the bailing air",
+        "location": "Ch. 5, Wet suppression"
+      },
+      {
+        "excerpt": "particularly under dry and windy conditions",
+        "location": "Ch. 5 intro"
+      },
+      {
+        "excerpt": "Tightly enclosed cabs with dust filtration systems",
+        "location": "Ch. 5 intro"
+      },
+      {
+        "excerpt": "Haul road dust control can be achieved by water application or chemical application",
+        "location": "Ch. 5"
+      },
+      {
+        "excerpt": "Salts increase roadway surface moisture by extracting moisture from the atmosphere",
+        "location": "Ch. 5, Haul road dust control"
+      },
+      {
+        "excerpt": "form coherent surface layers that seal the road",
+        "location": "Ch. 5"
+      },
+      {
+        "excerpt": "watering once per hour resulted in a control efficiency of about 40%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "Doubling the application rate increased the control effectiveness by about 15% to 55%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "the highest control efficiency measured for a chemical dust suppressant, 82%",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "in mines where spillage cannot be controlled, watering alone is better",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "the material spilled is subject to reentrainment",
+        "location": "Ch. 5, p. 79"
+      },
+      {
+        "excerpt": "no dust suppression program is effective, and the road should be rebuilt",
+        "location": "Ch. 5, p. 80"
+      },
+      {
+        "excerpt": "Dry systems require careful maintenance of the drill deck shroud",
+        "location": "Ch. 5, Drill dust control"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "haul road is the main source of the dust generation",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "sump pit is the place where all the waters are allowed to accumulate",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "can be discharged into the live streams like river",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "as per the guidelines of the Ministry of Environment",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "less than 50 percent shock energy is utilised",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "generating huge noise frightening the nearby inhabitants",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "Pop shooting is in general preferred mostly in the mines",
+        "location": "Lecture 45"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "minimising of emissions of dust and for the suppression of dust",
+        "location": "Reg. 143(1), Gazette p. 236"
+      },
+      {
+        "excerpt": "any workplace belowground or on surface",
+        "location": "Reg. 143(1)"
+      },
+      {
+        "excerpt": "once at least in every month thereafter",
+        "location": "Reg. 143(3)"
+      },
+      {
+        "excerpt": "within one meter of the normal working position",
+        "location": "Reg. 143(4)"
+      },
+      {
+        "excerpt": "immediate steps shall be taken to minimise the emission of dust and to notify",
+        "location": "Reg. 143(9), Gazette p. 237"
+      },
+      {
+        "excerpt": "the relevant operation or operations causing excessive dust shall cease",
+        "location": "Reg. 143(10)"
+      },
+      {
+        "excerpt": "until improvements have been made in the prevention and suppression of dust",
+        "location": "Reg. 143(11)"
+      },
+      {
+        "excerpt": "the sampler shall be positioned on the return side of the point of dust generation",
+        "location": "Reg. 143(4)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "coursed away from the mine through a system of garland drains",
+        "location": "Inundation circular, item 3"
+      }
+    ]
+  },
+  "u5-l8": {
+    "usbm-ic8857": [
+      {
+        "excerpt": "Tailings are commonly deposited using hydraulic methods",
+        "location": "Lucia et al., Soil behavior at liquefaction"
+      },
+      {
+        "excerpt": "if they are deposited in a loose condition and they are saturated",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "due to very minor disturbances",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "which results in nearly complete loss of strength, is called liquefaction",
+        "location": "Lucia et al."
+      },
+      {
+        "excerpt": "failed due to excessive seepage and subsequent erosion",
+        "location": "Lucia et al., case histories"
+      },
+      {
+        "excerpt": "about 24 km from the disposal site",
+        "location": "Lucia et al., case histories"
+      },
+      {
+        "excerpt": "Buffalo Creek in West Virginia failed in 1972",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "over 100 fatalities, 1,100 injuries, 1,500 houses demolished",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "received no engineering design consideration",
+        "location": "Lucia et al., introduction"
+      },
+      {
+        "excerpt": "legislative action requiring proper design of waste impoundments",
+        "location": "Introduction"
+      }
+    ],
+    "usbm-ofr50-75": [
+      {
+        "excerpt": "equally distributing materials on both sides of the original starter dam centerline",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "advancing in a general upstream direction",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "slopes have inclinations that permit maximum storage within a given area",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "inability to control the location of the phreatic surface",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "thereby causing saturation of a major portion of the dam",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "founded on a mixture of fine sands and silts",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "constitute potential planes of weakness and areas of concentrated seepage",
+        "location": "Ch. III, Upstream method"
+      },
+      {
+        "excerpt": "coarse-grained cyclone underflow is distributed in a downstream direction",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "fine-grained overflow is distributed upstream where retained water may be reclaimed",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "effective in preventing saturation of the downstream half of the dam",
+        "location": "Ch. III, Centerline method"
+      },
+      {
+        "excerpt": "placing coarser fractions of the separated tailings on the crest and downstream face",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "the slime layers are not allowed to mix into the peripheral embankment",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "each successive lift requires proportionately more material for construction",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "The method least commonly used for construction of peripheral embankments",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "subject to water and wind erosion",
+        "location": "Ch. III, Downstream method"
+      },
+      {
+        "excerpt": "The upstream method of construction appears to be the most critical",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "the downstream method the most stable",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "identified as a significant mode of failure for tailings dams",
+        "location": "Conclusions, p. 10"
+      },
+      {
+        "excerpt": "if major portions of the dam are saturated",
+        "location": "Summary item 9"
+      },
+      {
+        "excerpt": "six major structures using the upstream method of construction",
+        "location": "Summary item 1"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "Abandoning means it is a temporary closing of the mine",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "the mine accesses should be maintained",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "closure is a permanent matter where there is no temporary closing",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "we have to withdraw all the machineries",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "it is a mandatory part during the feasibility study",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "establishing effective physical and chemical stability of the disturbed areas",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "reduce the need for long-term monitoring and maintenance",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "consistent with the pre-determined end land use objectives",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "mine closure funding needs to be secured from the early stage",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "that time earning is in negative condition",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "progressive mine closure plan and final mine closure plan",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "closing fund has to be placed in this escrow account",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "all the entries has to be closed permanently",
+        "location": "Lecture 59"
+      },
+      {
+        "excerpt": "handed over to the local administration",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "dangerous structures that has to be demolished",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "give some source of sustainability to this community",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "waste rock management, topsoil management, tailing dam management",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "Mine pit backfilling is carried out",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "pisciculture is made, rainwater harvesting is carried out",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "geotextile is used for ensuring the greens, controlling the erosion",
+        "location": "Lecture 60"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      },
+      {
+        "excerpt": "the same is used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "stating the reasons for such abandonment, closure or discontinuance",
+        "location": "Reg. 5(1)"
+      },
+      {
+        "excerpt": "the number of persons likely to be affected thereby",
+        "location": "Reg. 5(1)"
+      },
+      {
+        "excerpt": "the notice shall be given forthwith",
+        "location": "Reg. 5(1) proviso"
+      },
+      {
+        "excerpt": "Plans and sections to be submitted after abandonment, closure or discontinuance",
+        "location": "Reg. 66 heading"
+      },
+      {
+        "excerpt": "fenced by a structure of a permanent character",
+        "location": "Reg. 128(8)"
+      },
+      {
+        "excerpt": "The top of every opencast working shall be kept securely fenced",
+        "location": "Reg. 128(1)"
       }
     ]
   },

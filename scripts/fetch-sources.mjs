@@ -20,6 +20,19 @@ const PRIVATE = {
   "barczak-shield": "https://stacks.cdc.gov/view/cdc/220346/cdc_220346_DS1.pdf",
   "zipf-hwm-2005": "https://stacks.cdc.gov/view/cdc/220988/cdc_220988_DS1.pdf",
   "usbm-caving-1984": "https://stacks.cdc.gov/view/cdc/206749/cdc_206749_DS1.pdf",
+  // ---- p16 run 7: U3A ----
+  "hoek-pre-ch3": "https://static.rocscience.cloud/assets/resources/learning/hoek/3.-Intact-rock-strength_2023-06-30-120556_xiuv.pdf",
+  "hoek-pre-ch5": "https://static.rocscience.cloud/assets/resources/learning/hoek/5.-Rock-mass-properties_2023-06-30-120618_sdtd.pdf",
+  "hoek-pre-ch12": "https://static.rocscience.cloud/assets/resources/learning/hoek/12.-Rock-mass-classification_2023-06-30-120742_yute.pdf",
+  "hoek-pre-ch19": "https://static.rocscience.cloud/assets/resources/learning/hoek/19.-Tensile-failure-and-spalling-in-tunnels-and-boreholes_2023-06-30-120904_symu.pdf",
+  // ---- p16 run 7: U3B ----
+  "usbm-spoil-1983": "https://stacks.cdc.gov/view/cdc/206707/cdc_206707_DS1.pdf",
+  // ---- p16 run 7: U1 ----
+  "u1-nptel-fuels-l1": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l1.pdf",
+  "u1-nptel-fuels-l4": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l4.pdf",
+  "u1-lawson-2020": "https://stacks.cdc.gov/view/cdc/90986/cdc_90986_DS1.pdf",
+  "u1-cmrr-2003": "https://stacks.cdc.gov/view/cdc/161553/cdc_161553_DS1.pdf",
+  "u1-hoek-ch3": "https://www.rocscience.com/assets/resources/learning/hoek/Practical-Rock-Engineering-Chapter-3-Rock-Mass-Classification.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");
@@ -115,6 +128,100 @@ for (const [id, lecs] of Object.entries(SMT)) {
   try {
     const parts = lecs.map((n) => {
       const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_SMT}${String(n).padStart(2, "0")}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+
+// ---- p16 run 7: U4 + U5 ----
+// NPTEL Surface Mining Technology lectures (same transcript format and naming as nptel-smt), one text per id.
+// U4: lectures 11–20 (drilling and surface blasting). U5: extra lectures for haul roads, dumps, machines, environment, closure.
+const SMT_DB = {
+  "u4-nptel-smt-db": [11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "u5-nptel-smt2": [6, 7, 8, 21, 22, 23, 31, 32, 33, 34, 42, 43, 44, 45, 49, 59, 60],
+  "u5-nptel-smt3": [56, 57, 58],
+};
+for (const [id, lecs] of Object.entries(SMT_DB)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_SMT}${String(n).padStart(2, "0")}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+// NPTEL 108103009 module 2 lecture 3 (vehicle motion: rolling and grade resistance), HTML pages stripped and joined.
+const U5_HTML = {
+  "u5-nptel-vehicle": [1, 2, 3, 4, 5, 6, 7, 8].map((p) => `https://archive.nptel.ac.in/content/storage2/courses/108103009/module2/lec3/${p}.html`),
+};
+for (const [id, urls] of Object.entries(U5_HTML)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = urls.map((u) => strip(execFileSync("curl", ["-sSL", "-m", "60", u], { encoding: "utf8" })));
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+// ---- p16 run 7: U2 ----
+// Bureau of Mines contract report (treated as copyrighted) and two NPTEL transcript sets (copyrighted).
+const U2_PDF = { "u2-usbm-shaft-safety": "https://stacks.cdc.gov/view/cdc/206490/cdc_206490_DS1.pdf" };
+for (const [id, url] of Object.entries(U2_PDF)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const pdf = join(tmp, `${id}.pdf`);
+    execFileSync("curl", ["-sSL", "-m", "180", "-o", pdf, url]);
+    execFileSync("pdftotext", [pdf, txt]);
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+const U2_VTT_ROOT = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/";
+const U2_VTT = {
+  "u2-nptel-ugdev": ["noc25_mm69", [12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]],
+  "u2-nptel-dbt": ["noc25_mm14", [31, 32]],
+};
+for (const [id, [run, lecs]] of Object.entries(U2_VTT)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${U2_VTT_ROOT}${run}/Lec-${run === "noc25_mm14" ? String(n).padStart(2, "0") : n}.vtt`], { encoding: "utf8" });
       const body = raw
         .split(/\r?\n/)
         .map((l) => l.trim())

@@ -1,0 +1,150 @@
+                                               NOTIFICATION
+                                        Dhanbad, the 1st October, 2018
+        G.S.R. 985(E).—In exercise of the powers conferred on me under Regulation 194 of the Coal Mines
+Regulations 2017, I, Prasanta Kumar Sarkar, Chief Inspector of Mines, also designated as the Director
+General of Mines Safety, hereby, specify the conditions for deep-hole blasting in an opencast coal mine, as
+follows:—
+                        Conditions For Deep-Hole Blasting In Opencast Coal Mine
+                          (See Regulation 194 of the Coal Mines Regulations 2017)
+GENERAL
+1.0     The owner and agent of an opencast mine shall ensure that a prior scientific study is conducted in
+        designing deep hole drilling and blasting system for the mine taking into consideration all mining
+        parameters and machinery parameters which could have adverse impact on ground vibration in and
+        around the mine and long-term stability of slope of opencast workings and dump yards.
+2.0     The Owner and Agent of the mine where deep hole drilling and blasting is proposed shall indemnify
+        the occupants/owners of houses / dwellings / buildings or other structures and the public authority
+        concerned, if any, against danger to their property or injury to them or other persons, arising out of the
+        operations conducted in respect of deep hole drilling and blasting.
+3.0     The Owner, Agent or/and Manager of the mine where deep hole drilling and blasting is proposed shall
+        ensure the following:—
+        a) Only properly trained persons who are authorised in writing by the manager for the purpose are
+           deployed.
+        b) Adequate personal protective equipments as required to be used by persons deployed in this
+           connection are provided and also used.
+
+
+=== PAGE 88 ===
+84                           THE GAZETTE OF INDIA : EXTRAORDINARY                            [PART II—SEC. 3(i)]
+
+       c) Adequate scientific equipments for measurement of the health of machinery deployed, ground
+          movements and various blasting parameters like ground vibrations, noise, etc., are provided.
+4.0    The entire operations of conduct of safe deep-hole drilling and blasting operations in the mine
+       including transport of the explosive to the site of its use, shall be placed under the overall charge of a
+       competent person holding First class manager’s certificate, hereinafter referred to as “Blasting
+       Officer”, duly appointed in writing by the manager for the purpose. He shall be assisted in operations
+       connected therewith by adequate number of persons holding atleast an Overman certificate of
+       competency, who are duly authorized in writing by the Manager and are fully trained in deep hole
+       drilling and blasting techniques.
+                                          DRILLING OF DEEP-HOLES
+5.0    Before commencement, the position of every deep hole to be drilled shall be distinctly marked by an
+       Overman working under the direct control of the Blasting Officer so as to be readily seen by the
+       Driller.
+6.0    No drilling shall be commenced in an area where shots have been fired, until the Shotfirer has made a
+       thorough examination at all places, including remaining butts of old deep holes, for unexploded
+       charges that a drill may strike.
+7.0    No drill or bore rod or pick shall be inserted in butts of old deep holes even if an examination has
+       failed to reveal presence of explosives.
+8.0    Drilling operations shall not be carried on simultaneously on two benches, at places directly one
+       above the other.
+9.0    Wherever, drilling operations are being carried out, charging of already drilled deep holes shall not be
+       carried out in the same area at the same time.
+                                         CHARGING AND STEMMING
+10.0   During the approach and progress of an electric storm, no charging and blasting shall be done and
+       precaution laid down in DG Technical Circular 1/1995 shall be followed.
+11.0   No shot hole shall be charged in crushed, broken or fractured ground strata.
+12.0   All detonators and primed cartridges shall be kept in secure receptacles at a safe distance from the
+       detonating fuse and the explosive, until actually required for use.
+13.0   Charging of explosives shall be such as to ensure continuity of the explosive column. Where deck
+       charging is done, continuity shall be ensured for each deck of explosive charge.
+14.0   Primer explosive cartridge shall not be slit or deformed.
+15.0   Adequate amount of cap sensitive explosive shall be used with non cap-sensitive explosive charge to
+       ensure complete detonation of the explosive charge.
+16.0   In case, water is encountered in any shot-hole, either the shot hole shall be dewatered by blowing
+       compressed air into the hole or the explosive column shall be gently pushed down by wooden rod and
+       sufficient time given for the explosive column to sink to the desired depth before the round is fired.
+       Decking in watery holes shall be avoided.
+17.0   The charging of holes shall be carried out in day light hours only.
+                                            FIRING OF SHOTHOLES
+18.0   Shots shall not be fired except during the hours of day light.
+19.0   The manager shall fix the blasting time and shall circulate it to all concerned and display it
+       prominently on the notice Board and at conspicuous places in and around the mine.
+20.0   The danger zone shall be distinctly demarcated (by means of red flags properly arranged and
+       supported) at least 30 minutes before firing of holes is done.
+
+
+=== PAGE 89 ===
+¹Hkkx IIµ[k.M 3(i)º                          Hkkjr dk jkti=k % vlk/kj.k                                         85
+21.0    All holes charged on any one day shall be fired on the same day. However, in case of specific
+        problems which may lead to the charged holes to sleep over night, the following conditions shall be
+        strictly complied with.
+        (i)     Explosives charged shotholes in coal faces and the overburden bench immediately above coal
+                seam SHALL NOT be kept sleeping and shall be blasted off on the day of charging.
+        (ii)    The total duration of sleeping of holes with explosives shall not exceed the hours as designated
+                by the Manager in writing after consultations with the manufacturer of the explosive(s).
+        (iii)   Elaborate standing orders shall be formulated by the Manager on the various precautions to be
+                taken during the sleeping of shotholes. The standing orders shall clearly spell out the
+                responsibilities of various officials and supervisors including the Blasting Officer of the mine in
+                maintaining the sleeping shotholes in safe condition.
+        (iv)    Before deciding to allow shotholes on sleeping at any place in the mine other than the coal
+                benches and the immediate overburden bench over the coal seams, care shall be taken to ensure
+                that there is no heating of strata anywhere along the depth of the shotholes. Details of bottom
+                hole temperatures of all shotholes proposed to be charged with explosives and later kept
+                sleeping shall be recorded. For regularly monitoring the bottom hole temperature for any
+                increase, a few pilot holes shall be left uncharged. If the bottom hole temperature shows any
+                sign of abnormal increase, then immediate steps shall be taken to blast all the shotholes at the
+                earliest. The details of all such abnormal increase of temperature, shall be recorded in the
+                register separately kept for the purpose and also signed and dated by the blasting officer and the
+                Manager.
+        (v)     The area where the shot holes are kept sleeping with charged explosives shall be conspicuously
+                marked by such an arrangement which could be clearly visible during any time of the day or the
+                night.
+        (vi)    No person shall be allowed to be present anywhere within 100 m of the shot holes sleeping with
+                explosives. The entrance to such areas shall be effectively cordoned off to prevent any
+                inadvertent and unauthorized entry.
+        (vii) The fuse wire emanating out of the shot hole charged with explosives shall be covered with any
+              incombustible material so as to prevent any accidental ignition due to the influence of static
+              electricity form lighting etc.
+        (viii) Adequate arrangement of water under high pressure shall be made available near the area of
+               sleeping of shot holes for dealing with any exigencies, including flushing out of charged
+               explosives from the shot holes and for de-sensitizing the explosives in the charged shot holes.
+22.0    The area of explosives charged shot holes shall be conspicuously marked by visible bright red flags.
+23.0    Blasting shall be done preferably against a free face. Blasted material shall be cleared off before
+        commencement of drilling operations for succeeding round.
+24.0    All normal precautions for charging and firing, as laid down under Reg. 192 of the Coal Mines
+        Regulations 2017, shall be strictly observed.
+25.0    Guards shall be posted to ensure that no person inadvertently enters the danger zone and to ensure that
+        all persons within the danger zone, have taken proper shelter.
+26.0    Before shots are charged, stemmed and fired, sufficient warning by siren or other suitable means shall
+        be given to warn persons in the danger zone, including to the habitants of structures and dwellings,
+        not belonging to Owner.
+27.0    In case of misfires, precautions as laid down in the Regulation 204 of the CMR-2017, shall be taken.
+                                                  MISCELLANEOUS
+28.0    Mobile phones shall not be used by any person connected with deep hole drilling and blasting
+        operations. Only a two-way communication by wireless devices other than mobile phones shall be
+        provided to the Assistant Manager, In-charge of blasting, shot-firers and to the assistant of the shot-
+        firer.
+
+
+=== PAGE 90 ===
+86                            THE GAZETTE OF INDIA : EXTRAORDINARY                         [PART II—SEC. 3(i)]
+
+29.0     A proper record of blast parameters like spacing & burden of holes, hole depth, number of holes fired
+         in the round, charge/hole, charge/delay, charge/round, length of explosive column(s) & stemming
+         column length(s), initiation pattern (with proper sketches wherever called for), results of ground
+         vibration observed (ppv, frequency & air over pressure) and distance upto which flying fragments
+         resulting out of blasting projected, shall also be kept maintained in a bound paged book for each
+         round of deep-hole shots fired. The records shall be duly signed by the Blasting Officer and
+         countersigned by the Manager of the mine.
+30.0     The Manager of the mine, after thorough consultations with the OEM and explosives manufacturers,
+         shall formulate suitable Codes of Practice in respect of drilling, charging, stemming, warning of
+         persons, taking shelter, and firing of shots.
+                                                                         [F. No. Z-20045/01/2018/S&T(HQ)]
+                                                  PRASANTA KUMAR SARKAR, Chief Inspector of Mines
+                                                 अिधसूचना
+                                           धनबाद, 1 अतूबर, 2018
+        सा.का.िन. 986(
+                    86(अ).—कोयला खान िविनयम 2017 के िविनयम 202 के तहत दान क गई शिय का योग
+करते ए, म, शांत कु मार सरकार, मुय खान िनरी!क, खान सुर!ा महािनदेशक के "प म$ भी नािमत, एतद् 'ारा
+िवIन.द*ट करता ,ँ .क ओपनका0ट कोयले क खान म$ अि भािवत !ेP म$ िव0फोट करने के िलए शत9 िन:नानुसार हगी:
+                   िविनयम, 2017 के िविनयम 202 के तहत अि' (भािवत *े+ म िव$फोटन
+       कोयला खान िविनयम,                                                   फोटन के िलए मानक शत।

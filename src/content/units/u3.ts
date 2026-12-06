@@ -1,4 +1,14 @@
 import type { Unit } from "@/lib/types";
+import { U3L1_FLOW } from "../flows/u3-l1";
+import { U3L2_FLOW } from "../flows/u3-l2";
+import { U3L3_FLOW } from "../flows/u3-l3";
+import { U3L4_FLOW } from "../flows/u3-l4";
+import { U3L4_S6_FLOW } from "../flows/u3-l4-s6";
+import { U3L5_FLOW } from "../flows/u3-l5";
+import { U3L6_FLOW } from "../flows/u3-l6";
+import { U3L7_FLOW } from "../flows/u3-l7";
+import { U3L8_FLOW } from "../flows/u3-l8";
+import { U3L9_FLOW } from "../flows/u3-l9";
 
 const deg = Math.PI / 180;
 const smStrength = (h: number, w: number) => 7.176 * Math.pow(h, -0.66) * Math.pow(w, 0.46);
@@ -22,32 +32,38 @@ export const U3: Unit = {
           kind: "theory",
           title: "An opening diverts the stress flow",
           lines: [
-            "Cut a round hole in loaded rock and the walls carry up to three times the stress the rock carried before.",
-            "Rock carries vertical stress from overburden and horizontal stress from confinement and tectonics (ratio K = σh/σv).",
+            "Cut a round hole in loaded rock and the walls carry up to three times the far-field stress.",
+            "Rock carries vertical stress from the weight of the strata above and horizontal stress, largely tectonic (ratio K = σh/σv).",
             "Cutting a hole forces those stress 'flow lines' around it, concentrating them on the boundary — up to 3× in the sidewalls of a circular opening.",
           ],
           sim: "u3-kirsch",
           hotspots: [
-            { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Low K puts the roof in tension (fall of laminated roof); high K overloads it in compression (guttering, shear)." },
-            { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the ribs carry up to 3p — spalling and rib slabbing." },
-            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Indian coalfields often show horizontal stresses exceeding vertical at shallow depth." },
-            { x: 368, y: 62, title: "Failure map", body: "Compare boundary stress with UCS (compression) and tensile strength — the basis of support design." },
+            { x: 134, y: 85, title: "Roof (crown)", body: "σθ = p(3K − 1). Below K ≈ 0.33 the crown is in tension; high horizontal stress overloads it in compression — cutter roof or guttering in laminated shale." },
+            { x: 198, y: 122, title: "Sidewalls", body: "σθ = p(3 − K). Under mostly vertical load (K small) the sidewalls carry up to 3p, and spalls start at these points of peak compression." },
+            { x: 152, y: 42, title: "Far-field stresses", body: "p = γH vertical; Kp horizontal. Measured K is high near the surface and falls with depth; at depths under about 800 m the major horizontal stress in US coal measures is often two to three times the vertical." },
+            { x: 368, y: 62, title: "Failure map", body: "Tension cracks come first, at low stress. Spalling starts once boundary compression passes about 45 % of the intact UCS." },
           ],
           drawers: [
-            { q: "Elastic, plastic, viscoelastic — which applies?", a: "Hard rock near openings is elastic until yield; beyond yield a plastic (broken) zone forms. Coal, shale and evaporites also creep — time-dependent (viscoelastic) deformation, so roadway convergence continues for weeks after excavation." },
-            { q: "Where does horizontal stress come from?", a: "Partly Poisson's effect (lateral confinement, K₀ = ν/(1−ν) ≈ 0.25–0.33) but mostly tectonic: plate forces, erosion of overburden locking in stress, and thermal effects. That is why measured K is often > 1 near surface." },
-            { q: "Why only up to 3?", a: "Kirsch (1898) solved the elastic stress field around a circular hole in an infinite plate. Under uniaxial load p, tangential stress at the boundary is p(1 + 2cos2θ): 3p at the sides, −p at the crown." },
+            { q: "Which failure comes first?", a: "In massive rock, tension cracks form first, at much lower stress than spalling, and stop at a stable length. Spalling starts later, at the points of peak compression, once the boundary stress passes about 45 % of the intact UCS." },
+            { q: "Where does horizontal stress come from?", a: "The old estimate from the rock's own weight and Poisson's ratio, K = ν/(1−ν), proved inaccurate. Horizontal stress is linked to plate tectonics. Measured K tends to be high near the surface and falls with depth, and the two horizontal stresses are seldom equal." },
+            { q: "Why only up to 3?", a: "Kirsch (1898) solved the elastic stress field around a circular hole in a plate. The peak boundary stress is (3 − k) times the major stress, where k is minor/major. With no minor stress at all (k = 0) that is 3p at the sides, and the crown goes to −p, tension." },
           ],
           codex: {
             id: "u3-kirsch",
             title: "In-situ stress & Kirsch",
-            bullets: ["σv = γH ≈ 0.025H MPa; σh = K·σv", "Circular opening, sidewall: σθ = p(3 − K)", "Crown: σθ = p(3K − 1) → tension if K < ⅓", "K = 1 → uniform 2p around the boundary", "Orient roadways parallel to σH to reduce roof guttering"],
+            bullets: ["σv = γH ≈ 0.027 MPa per metre of depth; σh = K·σv", "Circular opening, sidewall: σθ = p(3 − K)", "Crown: σθ = p(3K − 1) → tension if K < ⅓", "K = 1 → uniform 2p around the boundary", "Drive roadways along σH: headings across it suffer more roof damage"],
             formulas: [
-              { expr: "σθ = p[(1+K) + 2(1−K)cos 2θ]", meaning: "Kirsch boundary stress, θ from horizontal axis" },
               { expr: "σθ(wall) = p(3 − K)", meaning: "Sidewall tangential stress" },
+              { expr: "σθ(crown) = p(3K − 1)", meaning: "Crown tangential stress" },
             ],
             tags: ["stress", "Kirsch", "elasticity"],
           },
+          flow: U3L1_FLOW,
+          flowSummary: [
+            "Rock at depth carries vertical stress (weight × depth) and horizontal stress, largely tectonic, whose ratio to vertical stress is highest near the surface.",
+            "An opening crowds stress onto its boundary: up to p(3 − K) at the sidewalls, p(3K − 1) at the crown, which turns tensile below K ≈ 0.33.",
+            "High horizontal stress loads roof and floor: drive headings along it, because those across it suffer cutter roof in laminated shale.",
+          ],
         },
         {
           kind: "sim",
@@ -56,7 +72,7 @@ export const U3: Unit = {
           sim: "u3-kirsch",
           start: { K: 0.2 },
           goal: { text: "Crown stress between 0 and 0.06·p (just compressive)", test: (_, o) => o.roof >= 0 && o.roof <= 0.06 * o.p },
-          insight: "At K = ⅓ the crown is stress-free. A little horizontal stress clamps laminated roofs — too much crushes them.",
+          insight: "At K = ⅓ the crown is stress-free. Below it the crown is in tension; far above it, horizontal stress overloads the roof in compression.",
           concept: "Crown stress vs K",
         },
         {
@@ -69,7 +85,7 @@ export const U3: Unit = {
           question: "Where does damage migrate?",
           options: ["Still the sidewalls", "To the roof and floor — compressive shear (guttering)", "Nowhere — stresses cancel", "Only the corners"],
           answer: 1,
-          optionWhy: ["Sidewall stress is p(3 − K); with high K it relaxes, so damage leaves the sidewalls.", "", "Stresses redistribute around the opening; they never cancel to zero.", "Corners concentrate stress in square openings; this circular opening's peaks sit at the crown and floor."],
+          optionWhy: ["Sidewall stress is p(3 − K); with high K it relaxes, so damage leaves the sidewalls.", "", "Stresses redistribute around the opening; they never cancel to zero.", "Corner peaks belong to shapes like the horseshoe; this circular opening's peaks sit at the crown and floor."],
           explain: "Crown stress jumps from 5 to 50 MPa (= UCS) while sidewalls relax to 10 MPa. High horizontal stress fails roof and floor.",
           concept: "High-K roof failure",
         },
@@ -93,7 +109,7 @@ export const U3: Unit = {
           ],
           steps: [
             { prompt: "Vertical stress p", answer: 12.5, unit: "MPa", hint: "0.025*H", explain: "12.5 MPa." },
-            { prompt: "Crown stress p(3K − 1)", answer: 12.5 * 3.5, unit: "MPa", hint: "s1*(3*K-1)", explain: "43.75 MPa > 40 MPa UCS → roof shear failure (guttering)." },
+            { prompt: "Crown stress p(3K − 1)", answer: 12.5 * 3.5, unit: "MPa", hint: "s1*(3*K-1)", explain: "43.75 MPa > 40 MPa UCS → roof overstressed in compression: guttering risk." },
             { prompt: "Sidewall stress p(3 − K)", answer: 12.5 * 1.5, unit: "MPa", hint: "s1*(3-K)", explain: "18.75 MPa — ribs are fine; the roof is the problem." },
           ],
           concept: "Kirsch numerical",
@@ -115,7 +131,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "Why only the E–W roadways?",
               options: [
-                { text: "E–W drives are perpendicular to σH, so the maximum horizontal stress concentrates in their roof and floor", correct: true, why: "Roadways parallel to σH 'see' only the minor horizontal stress." },
+                { text: "E–W drives run across σH, so the major horizontal stress concentrates in their roof and floor", correct: true, why: "Headings across the major horizontal stress suffer far more damage than those along it." },
                 { text: "E–W roadways are wider", why: "No evidence; geometry is the same." },
                 { text: "Water inflow along E–W joints", why: "Guttering is a stress-driven shear failure." },
               ],
@@ -124,9 +140,9 @@ export const U3: Unit = {
               label: "Statutory & engineering action",
               prompt: "What do you do?",
               options: [
-                { text: "Withdraw persons from affected roof, support it before re-entry, re-orient future headings toward σH and get the Systematic Support Rules reviewed for the new conditions", correct: true, why: "No working under unsupported/unsafe roof; support rules must reflect actual strata conditions." },
-                { text: "Continue drivage and add props later", why: "Working under a failing roof is a statutory violation." },
-                { text: "Blast the guttered roof down and carry on", why: "Uncontrolled and exposes persons." },
+                { text: "Withdraw persons, support the roof before re-entry, turn future headings toward σH and revise the support plan", correct: true, why: "A danger that cannot be removed at once means withdrawing persons, and the support plan must be revised when conditions change." },
+                { text: "Continue drivage and add props later", why: "Persons keep working under roof that is already failing, and the support plan no longer fits the conditions." },
+                { text: "Blast the guttered roof down and carry on", why: "Uncontrolled, it puts persons at risk and leaves the stress problem in place." },
               ],
             },
           ],
@@ -146,25 +162,25 @@ export const U3: Unit = {
           kind: "theory",
           title: "Confinement makes rock stronger",
           lines: [
-            "A rock that crumbles in your hand can carry enormous loads deep underground, because squeezing it from the sides makes it stronger.",
+            "Squeeze rock from the sides and it gets stronger: confinement can raise intact strength three- to five-fold.",
             "Mohr–Coulomb treats strength as cohesion plus friction on a shear plane — a straight line in σ1–σ3 space.",
-            "Hoek–Brown, fitted to real rock-mass behaviour, curves: strength gains fast at low confinement and flattens as cracks close; GSI scales it from intact rock to a jointed mass.",
+            "Hoek–Brown, fitted to real triaxial failures, curves: strength climbs fast at low confinement, then flattens; GSI scales it from intact rock to a jointed mass.",
           ],
           sim: "u3-failure",
           hotspots: [
-            { x: 267, y: 107, title: "Hoek–Brown envelope", body: "σ1 = σ3 + σci(mb·σ3/σci + s)^a. GSI and disturbance D set mb, s and a." },
-            { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). Linear — overestimates strength at high confinement unless fitted to the stress range." },
-            { x: 96, y: 186, title: "Working confinement", body: "Pillar cores and deep walls see σ3 > 0; skins and roof beams see σ3 ≈ 0, where the criteria differ most." },
+            { x: 267, y: 107, title: "Hoek–Brown envelope", body: "σ1 = σ3 + σci(mb·σ3/σci + s)^a. GSI sets mb, s and a; D (blast damage) modifies mb and s only." },
+            { x: 153, y: 140, title: "Mohr–Coulomb line", body: "σ1 = σc + σ3·tan²(45° + φ/2). A straight line, so it matches the curved Hoek–Brown envelope only over the σ3 range it was fitted to." },
+            { x: 96, y: 186, title: "Working confinement", body: "At an opening's boundary σ3 is zero, and failure starts there; deeper in, confinement rises. Fit to the σ3 range the problem actually sees." },
           ],
           drawers: [
-            { q: "What did Griffith add?", a: "Brittle failure starts at microscopic flaws where tensile stress concentrates at crack tips. Griffith's 2-D theory predicts uniaxial compressive strength ≈ 8 × tensile strength — explaining why rock is so weak in tension." },
-            { q: "Brittle vs ductile?", a: "At low confinement rock fails suddenly along a fracture (brittle). As σ3 rises, failure spreads into distributed crushing (ductile). Coal pillars with high w/h behave more ductile — they yield without bursting." },
-            { q: "Why is GSI so influential?", a: "s = exp((GSI − 100)/9): GSI 100 → s = 1 (intact); GSI 50 → s ≈ 0.004. A jointed mass can have < 10 % of intact strength." },
+            { q: "What did Griffith add?", a: "Griffith's theory of brittle fracture was the starting point: Hoek and Brown fitted their curve to real triaxial failures by trial and error. Hoek later found that reading tensile strength off the curve's intercept was wrong, and replaced it with a fitted relation." },
+            { q: "Brittle vs ductile?", a: "At low confinement rock fails in brittle shear, which Hoek–Brown describes. As σ3 rises, it turns ductile, generally once σ1/σ3 falls to between 3 and 5; the ductile part is described by a straight Mohr–Coulomb line." },
+            { q: "Why is GSI so influential?", a: "s = exp((GSI − 100)/9): GSI 100 → s = 1 (intact); GSI 50 → s ≈ 0.004. At GSI 50 the rock mass's uniaxial strength is only about 6 % of the intact rock's." },
           ],
           codex: {
             id: "u3-failure",
             title: "Failure criteria",
-            bullets: ["Griffith: flaws → σc ≈ 8 σt", "MC: τ = c + σn tanφ (linear)", "HB: curved; GSI, mi, D define rock-mass strength", "Low σ3 → brittle; high σ3 → ductile", "Fit MC to HB over the working σ3 range"],
+            bullets: ["Griffith's theory: the starting point for Hoek–Brown", "MC: τ = c + σn tanφ (linear)", "HB: curved; GSI, mi, D define rock-mass strength", "Low σ3 → brittle; high σ3 → ductile", "Fit MC to HB over the working σ3 range"],
             formulas: [
               { expr: "σ1 = σc + σ3·tan²(45° + φ/2)", meaning: "Mohr–Coulomb in principal stresses" },
               { expr: "σc = 2c·cosφ / (1 − sinφ)", meaning: "MC uniaxial strength" },
@@ -173,6 +189,12 @@ export const U3: Unit = {
             ],
             tags: ["failure criteria", "Hoek-Brown", "Mohr-Coulomb"],
           },
+          flow: U3L2_FLOW,
+          flowSummary: [
+            "Confinement makes rock stronger: Mohr–Coulomb draws that as a straight line, Hoek–Brown as a curve that flattens.",
+            "GSI scales intact strength down to the rock mass; D applies only to the blast-damaged skin, and GSI fails where joints are few and wide apart.",
+            "Equivalent c and φ hold only over the stress range they were fitted to; rock turns from brittle to ductile around σ1/σ3 of 3 to 5.",
+          ],
         },
         {
           kind: "sim",
@@ -193,7 +215,7 @@ export const U3: Unit = {
           question: "HB strength at σ3 = 5 MPa will…",
           options: ["Fall by about 40 %", "Fall slightly (< 5 %)", "Rise", "Stay identical — σci is unchanged"],
           answer: 0,
-          optionWhy: ["", "GSI enters the strength exponentially, so a drop from 75 to 45 is far more than a few percent.", "Lower GSI means more fractured rock; strength cannot rise.", "σci is intact-rock strength; the rock mass is weaker because of its joints, which GSI captures."],
+          optionWhy: ["", "GSI enters the strength exponentially, so a drop from 60 to 30 is far more than a few percent.", "Lower GSI means more fractured rock; strength cannot rise.", "σci is intact-rock strength; the rock mass is weaker because of its joints, which GSI captures."],
           explain: "σ1 drops from ~32 to ~20 MPa. s and mb collapse exponentially with GSI.",
           concept: "GSI sensitivity",
         },
@@ -228,7 +250,7 @@ export const U3: Unit = {
           title: "Failure criteria rapid-fire",
           seconds: 45,
           cards: [
-            { text: "Griffith theory predicts compressive strength ≈ 8 × tensile strength.", truth: true, why: "2-D Griffith result." },
+            { text: "Hoek–Brown grew out of Griffith's theory of brittle fracture.", truth: true, why: "Griffith's theory was its starting point; the curve was then fitted to test data." },
             { text: "Hoek–Brown is linear in σ1–σ3 space.", truth: false, why: "It is curved (power law)." },
             { text: "Lower GSI gives lower s and mb.", truth: true, why: "Both decay exponentially as GSI falls." },
             { text: "Increasing confinement makes rock more brittle.", truth: false, why: "Confinement promotes ductile behaviour." },
@@ -251,28 +273,33 @@ export const U3: Unit = {
           lines: [
             "Strong rock full of wet, slickensided joints can be weaker roof than mediocre rock with tight, dry ones.",
             "RMR adds ratings for intact strength, RQD, joint spacing, joint condition and groundwater, then adjusts for joint orientation.",
-            "Q multiplies block size, inter-block shear strength and active stress; GSI feeds Hoek–Brown. All three translate geology into support classes.",
+            "Q multiplies block size, inter-block shear strength and active stress; GSI feeds Hoek–Brown. For coal roof, the CMRR rates the bedded rock in the bolted interval.",
           ],
           sim: "u3-rmr",
           hotspots: [
             { x: 47, y: 47, title: "Rating stack", body: "UCS (15) + RQD (20) + spacing (20) + condition (30) + water (15) = 100 maximum. Joint condition is the single heaviest weight." },
             { x: 300, y: 145, title: "Classes I–V", body: "Five 20-point bands from very good to very poor. Each implies stand-up time and support intensity." },
-            { x: 384, y: 172, title: "Support guidance", body: "Bieniawski's tunnel guidance. For Indian coal roadways, the CMRI-ISM RMR and DGMS-approved Systematic Support Rules govern bolt density." },
+            { x: 384, y: 172, title: "Support guidance", body: "Bieniawski's guidance is for a 10 m drill-and-blast tunnel and needs judgement. A coal mine's support plan is framed with due regard to the engineering classification of its strata." },
           ],
           drawers: [
             { q: "What is Q?", a: "Q = (RQD/Jn)·(Jr/Ja)·(Jw/SRF). The first ratio is block size, the second inter-block friction, the third active stress (water and stress reduction factor). It spans 0.001 to 1000 on a log scale." },
-            { q: "RMR ↔ Q ↔ GSI?", a: "Common correlations: RMR ≈ 9 ln Q + 44 and GSI ≈ RMR89 − 5 (with groundwater set to dry and no orientation adjustment)." },
+            { q: "RMR ↔ Q ↔ GSI?", a: "RMR and Q share most inputs but weight them differently, and RMR has no stress term. GSI was once read from RMR (water set to dry, no orientation adjustment), but Hoek found that unreliable, especially in poor rock: estimate GSI directly." },
           ],
           codex: {
             id: "u3-rmr",
             title: "Rock mass classification",
-            bullets: ["RMR89 = UCS + RQD + spacing + condition + water + orientation adj.", "Classes: I >80 · II 61–80 · III 41–60 · IV 21–40 · V ≤20", "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", "GSI ≈ RMR89(dry) − 5", "Indian coal: CMRI-ISM RMR → Systematic Support Rules"],
+            bullets: ["RMR89 = UCS + RQD + spacing + condition + water + orientation adj.", "Classes: I >80 · II 61–80 · III 41–60 · IV 21–40 · V ≤20", "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", "Estimate GSI directly, not from RMR", "Coal: CMRR rates bedded roof in the bolted interval"],
             formulas: [
-              { expr: "RMR ≈ 9 ln Q + 44", meaning: "Bieniawski correlation" },
               { expr: "Q = (RQD/Jn)(Jr/Ja)(Jw/SRF)", meaning: "Barton's Q-system" },
             ],
             tags: ["RMR", "Q-system", "GSI"],
           },
+          flow: U3L3_FLOW,
+          flowSummary: [
+            "RMR sums six ratings; joint condition weighs most, so weak joints can sink strong rock, and water alone can cost 15 points.",
+            "Q adds a stress term RMR lacks; GSI feeds Hoek–Brown. Use more than one system and update it as the ground changes.",
+            "Coal roof needs the CMRR: bedding, slickensides and moisture sensitivity in the bolted interval matter more than lab strength.",
+          ],
         },
         {
           kind: "sim",
@@ -280,7 +307,7 @@ export const U3: Unit = {
           brief: "The rock rates Fair. Which engineering levers (drainage, layout orientation) or better ground could push it to Good?",
           sim: "u3-rmr",
           goal: { text: "Adjusted RMR ≥ 61 (Class II)", test: (_, o) => o.rmr >= 61 },
-          insight: "Drainage (water rating) and drive orientation are the two factors an engineer can change; the rest are geology.",
+          insight: "Water and joint orientation both feed the RMR sum, so drainage and heading direction can shift the class.",
           concept: "RMR parameters",
         },
         {
@@ -299,17 +326,17 @@ export const U3: Unit = {
         },
         {
           kind: "equation",
-          title: "Forge the RMR–Q bridge",
-          intuition: ["Q is logarithmic; RMR is linear", "So RMR ∝ ln Q", "Q = 1 corresponds to RMR ≈ 44"],
-          target: ["RMR", "=", "9", "·", "ln Q", "+", "44"],
-          distractors: ["log Q", "−", "Q²"],
-          accept: [["RMR", "=", "44", "+", "9", "·", "ln Q"]],
-          formula: { expr: "RMR ≈ 9·ln Q + 44", meaning: "Bieniawski's correlation between RMR and Q.", vars: "Q Barton rock-mass quality" },
-          concept: "RMR-Q correlation",
+          title: "Assemble Barton's Q",
+          intuition: ["Q rises with block size: RQD/Jn", "Q rises with inter-block shear strength: Jr/Ja", "Q falls with active stress: Jw/SRF"],
+          target: ["Q", "=", "(", "RQD/Jn", ")", "×", "(", "Jr/Ja", ")", "×", "(", "Jw/SRF", ")"],
+          distractors: ["+", "Ja/Jr", "SRF/Jw"],
+          accept: [["Q", "=", "(", "Jr/Ja", ")", "×", "(", "RQD/Jn", ")", "×", "(", "Jw/SRF", ")"]],
+          formula: { expr: "Q = (RQD/Jn) × (Jr/Ja) × (Jw/SRF)", meaning: "Q multiplies block size, inter-block shear strength and active stress.", vars: "Q Barton rock-mass quality" },
+          concept: "Barton's Q",
         },
         {
           kind: "numeric",
-          title: "Score Q and convert",
+          title: "Score Q",
           problem: "Logging gives RQD 70, Jn 9 (three joint sets), Jr 1.5, Ja 2, Jw 1, SRF 1.",
           givens: [
             { sym: "RQD", label: "RQD", value: 70, unit: "%" },
@@ -318,8 +345,7 @@ export const U3: Unit = {
             { sym: "Ja", label: "alteration", value: 2, unit: "" },
           ],
           steps: [
-            { prompt: "Q", answer: (70 / 9) * (1.5 / 2), unit: "", hint: "(RQD/Jn)*(Jr/Ja)*(1/1)", explain: "7.78 × 0.75 = 5.83 — 'Fair'." },
-            { prompt: "Equivalent RMR", answer: 9 * Math.log((70 / 9) * 0.75) + 44, unit: "", hint: "9*ln(s1)+44", explain: "≈ 59.9 — upper Class III." },
+            { prompt: "Q", answer: (70 / 9) * (1.5 / 2), unit: "", hint: "(RQD/Jn)*(Jr/Ja)*(1/1)", explain: "7.78 × 0.75 = 5.83." },
           ],
           concept: "Q numerical",
         },
@@ -349,7 +375,7 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Next step?",
               options: [
-                { text: "Fence off and withdraw, re-rate RMR, install denser/longer support (with mesh/straps) before any work, and get the support plan revised and approved", correct: true, why: "Support must match strata conditions; no one works under unsupported or inadequately supported roof." },
+                { text: "Withdraw and fence off, re-rate the roof, support it to the new class and revise the support plan", correct: true, why: "The support plan follows the engineering classification of the strata and must be revised when conditions change." },
                 { text: "Clear the fall and resume with the same pattern", why: "Repeats the failure." },
                 { text: "Allow work only near the face", why: "The roof hazard extends along the gallery." },
               ],
@@ -371,34 +397,39 @@ export const U3: Unit = {
           kind: "theory",
           title: "Thin layers sag; clamped layers span",
           lines: [
-            "Five thin shale layers sag like loose pages; bolt them into one beam and the same roof spans the gallery.",
-            "A laminated roof behaves like a stack of thin beams: each carries its own weight, and bending stress grows with span² and falls with thickness.",
+            "Five thin shale layers sag like loose pages; if bolts clamp them into one thick beam, it resists bending far better.",
+            "A laminated roof behaves like a stack of thin beams on weak bedding planes: each lamina bends on its own, and wider spans weaken it further.",
             "Bolts either suspend the weak layer from strong strata above, or clamp the laminae so they act as one thick beam — beam building.",
           ],
           sim: "u3-bolt",
           hotspots: [
-            { x: 200, y: 100, title: "Laminated immediate roof", body: "Bedding planes have little shear strength — each lamina bends independently and separates (bed separation)." },
-            { x: 300, y: 60, title: "Anchorage horizon", body: "Competent strata above the weak zone. Suspension needs bolts long enough to anchor ≥ 0.3 m into it." },
-            { x: 110, y: 150, title: "Span", body: "CMR 2017 Reg. 111 limits galleries to 4.8 m width and 3 m height unless the Regional Inspector permits in writing. Beam stress ∝ L²." },
-            { x: 40, y: 150, title: "Pillar rib", body: "Supports the beam ends — clamped-beam assumption." },
+            { x: 200, y: 100, title: "Laminated immediate roof", body: "Clay-rich laminated rock has very weak bedding planes — each lamina bends on its own and separates (bed separation)." },
+            { x: 300, y: 60, title: "Anchorage horizon", body: "Competent strata above the weak zone. In suspension each bolt should get at least 300 mm of anchorage into it." },
+            { x: 110, y: 150, title: "Span", body: "CMR 2017 Reg. 111 limits galleries to 4.8 m width and 3 m height unless the Regional Inspector permits in writing. Wider spans reduce the roof's ability to support itself." },
+            { x: 40, y: 150, title: "Pillar rib", body: "Carries the ends of the roof beam; the sim treats them as clamped." },
           ],
-          chain: ["Gallery opens a span L", "Laminae bend under self-weight", "Bed separation unclamps them", "Each thin lamina: σ = γL²/(2t_lam)", "Tensile failure → roof fall"],
+          chain: ["Gallery opens a span L", "Laminae bend under self-weight", "Bed separation unclamps them", "Each loose lamina bends on its own", "Layers fail one by one → roof fall"],
           drawers: [
-            { q: "Where does σ = γL²/(2t) come from?", a: "A clamped beam under uniform load q has maximum moment qL²/12 at the ends. Self-weight q = γt per unit width, section modulus Z = t²/6: σ = M/Z = (γtL²/12)·6/t² = γL²/(2t)." },
-            { q: "Pressure arch theory?", a: "Above an opening, stresses arch over it onto the abutments; only the rock inside the arch (de-stressed zone) loads the supports. Its height grows with span — wider galleries load more rock." },
-            { q: "Plate vs beam?", a: "Where an opening's length is comparable to its width (junctions), the roof acts as a plate spanning in two directions — which is why junctions are the most fall-prone spots and need extra support." },
+            { q: "Which mechanism applies?", a: "The ground decides, not the bolt type: skin control for strong, lightly stressed roof; suspension where a strong bed is in reach; beam building where none is; cables or standing support where the roof is very weak or stress very high. Higher stress can push a roof from one mode to the next." },
+            { q: "Why do intersections fall more?", a: "Intersections have the widest spans and wider spans need longer bolts, yet most mines use the same bolt length there. In US coal mines intersections were up to 10 times more likely to collapse, foot for foot, than entries." },
+            { q: "Tension or length?", a: "Disputed. Some argue tension clamps laminated beds into a stiffer beam; others note a 100 kN preload gives only about 70 kPa of confinement. In a NIOSH roof-fall study, at 13 mines that used two bolt lengths in similar roof, the longer bolts had the lower fall rate 84 % of the time." },
           ],
           codex: {
             id: "u3-bolting",
             title: "Roof bolting mechanics",
-            bullets: ["Suspension: hang weak layer from competent strata", "Beam building: clamp laminae into a thick composite beam", "Clamped beam self-weight: σmax = γL²/(2t)", "Bolt length ≥ weak-layer thickness + ~0.3 m anchorage", "Junctions behave as plates — extra support", "Tell-tales monitor bed separation"],
+            bullets: ["Suspension: hang weak layer from competent strata", "Beam building: tie laminae into a thick composite beam", "Mechanism set by geology and stress, not bolt type", "Bolt length ≥ weak-layer thickness + ~0.3 m anchorage", "Intersections fall far more often: longer bolts there", "Tell-tales monitor bed separation"],
             formulas: [
               { expr: "P = γ·t·s²", meaning: "Dead-weight load per bolt (square pattern)" },
               { expr: "FOS = bolt capacity / P", meaning: "Suspension factor of safety" },
-              { expr: "σ = γL² / (2t)", meaning: "Max tensile stress in clamped roof beam" },
             ],
             tags: ["roof bolting", "beam theory", "support"],
           },
+          flow: U3L4_FLOW,
+          flowSummary: [
+            "The ground picks the mechanism: suspension hangs weak roof from a strong bed (300 mm anchorage); beam building ties loose layers together.",
+            "Dead-weight design gives load per bolt, but real loads are often double; longer bolts cut falls, especially at wide intersections.",
+            "Telltales show movement within and above the bolts; movement above them is a danger that cannot be removed at once: withdraw persons, then anchor higher.",
+          ],
         },
         {
           kind: "sim",
@@ -406,7 +437,7 @@ export const U3: Unit = {
           brief: "Each extra row of bolts costs time. Find a bolted design with spacing ≥ 1.4 m that still keeps a suspension FOS of 2.",
           sim: "u3-bolt",
           goal: { text: "Bolted, spacing ≥ 1.4 m, FOS ≥ 2", test: (p, o) => p.mode === 1 && p.s >= 1.4 && o.fos >= 2 },
-          insight: "Load grows with s², so going from 1.2 to 1.4 m needs 36 % more anchorage capacity — resin-grouted full-column bolts deliver it.",
+          insight: "Load grows with s², so going from 1.2 to 1.4 m needs 36 % more capacity in every bolt.",
           concept: "Bolt spacing vs capacity",
         },
         {
@@ -419,8 +450,8 @@ export const U3: Unit = {
           question: "Maximum bending stress becomes…",
           options: ["Unchanged", "About ⅕ — the composite beam is 5× thicker", "5× higher", "Zero"],
           answer: 1,
-          optionWhy: ["Bolting changes the beam: one 5× thicker beam is far stiffer than five loose layers.", "", "That is the unbolted case; bolting reduces the bending stress.", "Self-weight still bends any beam; stress drops but never to zero."],
-          explain: "σ ∝ 1/t: from ~1.2 MPa (near shale tensile strength) to ~0.24 MPa. That is beam building.",
+          optionWhy: ["In the sim's idealised model, one 5× thicker beam is far stiffer than five loose layers.", "", "That is the unbolted case; bolting reduces the bending stress.", "Self-weight still bends any beam; stress drops but never to zero."],
+          explain: "In the sim's beam model the peak stress drops from ~1.2 MPa to ~0.24 MPa: one thick beam resists bending far better than five loose layers. That is beam building.",
           concept: "Beam building",
         },
         {
@@ -469,14 +500,14 @@ export const U3: Unit = {
               options: [
                 { text: "Bed separation is occurring above the bolted horizon — the whole bolted beam is detaching", correct: true, why: "Movement beyond bolt length means bolts are not anchored in stable strata." },
                 { text: "Bolts are overtightened", why: "Over-tensioning does not produce separation above anchors." },
-                { text: "Instrument fault — ignore", why: "Red-band readings must be treated as real until proven otherwise." },
+                { text: "Instrument fault — ignore", why: "Movement above the bolts is evidence of roof failing beyond their reach." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Withdraw persons, barricade the junction, install longer cable bolts/additional supports under supervision, and record and report the tell-tale exceedance", correct: true, why: "Monitoring triggers exist to act on; junctions need extra support." },
+                { text: "Withdraw persons, fence off the junction and anchor longer support above the separation", correct: true, why: "Movement of 28 mm above the bolts exceeds the typical 10–25 mm above-bolt action level; anchorage must reach above the failing height, e.g. cable bolts." },
                 { text: "Keep production and re-read the tell-tale next shift", why: "Persons remain exposed to a detaching roof." },
                 { text: "Add one more 1.8 m bolt", why: "Same length cannot reach above the separation." },
               ],
@@ -485,6 +516,42 @@ export const U3: Unit = {
           debrief: "Tell-tales are cheap early warnings. Movement above the bolt horizon calls for longer anchorage, not more of the same bolt.",
           concept: "Bed separation monitoring",
         },
+        /* Phase 16 gap g-mine-geomech-design: appended stage (index 6); no fitting sim. */
+        {
+          kind: "theory",
+          title: "Designing a roadway in rock",
+          lines: [
+            "Roadway design runs geology first, then stress, then layout: rate the roof, judge the stress from depth and mining, then choose direction, span and shape.",
+            "No formula designs the support reliably, so measurement closes the loop: extensometers show how high the roof fails, and bolts are lengthened to anchor above it.",
+            "In coal mines the result is written into a Strata Control and Monitoring Plan with a support plan, revised whenever conditions change.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "When does stress need measuring?", a: "In strong rock at shallow depth stress problems may not matter. Where analysis predicts significant failure and high support costs, a site stress-measurement project is probably justified." },
+            { q: "Why keep intersections tight?", a: "Shaving pillar corners widens the span. In very competent roof that matters little; in weaker roof it can be disastrous. At deep cover, intersection spans averaged about 0.6 m wider than at shallow cover, due to pillar sloughing." },
+            { q: "What is in a support plan?", a: "For each working place: the type, specification and interval of supports. It also covers monitoring of support performance, measurement of strata behaviour, temporary support and clearing of falls. The Regional Inspector can order changes." },
+          ],
+          codex: {
+            id: "u3-roadway-design",
+            title: "Roadway design in rock",
+            bullets: [
+              "Geology first: rate the roof, treat faults and transition zones separately",
+              "Stress next: depth, stream valleys, heading direction, retreat and multi-seam mining",
+              "Layout: drive along σH, keep intersection spans tight, avoid sharp floor corners in poor rock",
+              "Boundary rating with big stress changes coming → heavier support",
+              "Models as controlled experiments; measurement checks the design",
+              "SCAMP + support plan: type, specification, interval; revised as conditions change",
+            ],
+            tags: ["roadway design", "support plan", "strata control"],
+            sims: ["u3-bolt"],
+          },
+          flow: U3L4_S6_FLOW,
+          flowSummary: [
+            "Design runs geology, then stress (depth, valleys, direction, retreat mining), then layout: direction, tight intersections, shape.",
+            "No model or formula designs the support on its own: measure how high the roof fails and anchor above it.",
+            "Coal mines record the design in a Strata Control and Monitoring Plan with a support plan, revised when conditions change.",
+          ],
+        },
       ],
     },
     /* ------------------------------------------------------------ 3.5 */
@@ -492,7 +559,7 @@ export const U3: Unit = {
       id: "u3-l5",
       unitId: "u3",
       title: "Pillar Design: Tributary Area & Strength Formulae",
-      subtitle: "Salamon–Munro and CMRI workbench",
+      subtitle: "Tributary area and Salamon–Munro workbench",
       stages: [
         {
           kind: "theory",
@@ -506,24 +573,29 @@ export const U3: Unit = {
           hotspots: [
             { x: 115, y: 115, title: "Tributary area", body: "(w + B)² of roof load concentrated onto w² of coal: σp = γH(w + B)²/w²." },
             { x: 85, y: 60, title: "Gallery", body: "Widening galleries increases extraction but increases pillar stress quadratically." },
-            { x: 360, y: 85, title: "Strength formula", body: "Salamon–Munro (S. Africa): S = 7.176 h^-0.66 w^0.46. CMRI (Sheorey) for Indian coal includes depth-induced confinement." },
-            { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp. Indian practice commonly targets ~1.5 for development pillars, higher beneath important surface features." },
+            { x: 360, y: 85, title: "Strength formula", body: "Empirical: strength grows with width and falls with height. Salamon–Munro, from South African coal mines, uses width^0.46 and height^−0.66." },
+            { x: 365, y: 126, title: "Factor of safety", body: "FOS = S/σp, average strength over average stress. Published coal practice: about 2 for main development, 1.1–1.3 for panel pillars after retreat." },
           ],
           drawers: [
-            { q: "Why does height weaken pillars?", a: "Taller pillars have less confined core: the yielded skin is a larger proportion of the cross-section, and buckling/spalling is easier. Squat pillars (w/h > ~5) develop strong confined cores." },
-            { q: "Why does CMRI's formula include depth?", a: "In Indian coalfields, horizontal stress grows with depth and confines pillars. Sheorey's empirical term (H/250 + 1)(w/h − 1) captures that confinement benefit." },
+            { q: "Why does height weaken pillars?", a: "A pillar carries load through a confined, high-stress core and fails progressively, edges first: spalling starts at its corners and perimeter. Squat pillars (w/h above about 10) kept carrying load after yielding, so their trouble shows in the roadways and as bumps; slender pillars (below about 4) can collapse suddenly; in between, pillars tend to squeeze." },
             { q: "Statutory pillar sizes?", a: "CMR 2017 Reg. 111 caps galleries at 4.8 m width and 3 m height without written permission. Reg. 111(4) sets minimum pillar centres by depth and gallery width — e.g. with 4.8 m galleries: 19.5 m (≤ 60 m deep), 21.0 m (60–90), 25.5 m (90–150), 34.5 m (150–240), 45.0 m (240–360), 48.0 m (> 360). Engineered designs must satisfy both the statutory minimum and an adequate FoS." },
           ],
           codex: {
             id: "u3-pillar",
             title: "Pillar design",
-            bullets: ["σp = γH(w + B)²/w² (square pillars)", "Extraction e = 1 − w²/(w + B)²", "Salamon–Munro: S = 7.176 h^−0.66 w^0.46 (MPa, m)", "CMRI: S = 0.27σc h^−0.36 + (H/250 + 1)(w/h − 1)", "FOS ≈ 1.5 typical target for development; higher for surface protection", "Galleries ≤ 4.8 m wide and ≤ 3 m high unless permitted in writing (CMR 2017 Reg. 111); split galleries in depillaring likewise (Reg. 112)"],
+            bullets: ["σp = γH(w + B)²/w² (square pillars); an upper limit", "Extraction e = 1 − w²/(w + B)²", "Salamon–Munro (South African coal): S ∝ w^0.46 · h^−0.66", "FOS = strength ÷ stress; about 2 for main development, 1.1–1.3 for panel pillars after retreat (published coal practice)", "Slender pillars in wide panels without barriers can cascade, with an air blast", "Galleries ≤ 4.8 m wide and ≤ 3 m high unless permitted in writing (CMR 2017 Reg. 111); split galleries in depillaring likewise (Reg. 112)"],
             formulas: [
               { expr: "σp = γH(w + B)²/w²", meaning: "Tributary-area pillar stress" },
-              { expr: "S = 7.176·h^−0.66·w^0.46", meaning: "Salamon–Munro pillar strength" },
+              { expr: "S ∝ w^0.46 / h^0.66", meaning: "Salamon–Munro shape effect" },
             ],
             tags: ["pillar design", "bord and pillar"],
           },
+          flow: U3L5_FLOW,
+          flowSummary: [
+            "Tributary area gives each pillar the rock above its own area and half the galleries: a first-order, upper-limit average stress.",
+            "Strength rises with width-to-height ratio; the safety factor (strength ÷ stress) must cover scatter, and the weakest pillars fail first.",
+            "Slender pillars in wide panels without barriers can cascade in seconds with an air blast; corner spalling and waisting are the warnings.",
+          ],
         },
         {
           kind: "sim",
@@ -532,7 +604,7 @@ export const U3: Unit = {
           sim: "u3-pillar",
           start: { H: 400 },
           goal: { text: "Salamon–Munro, H = 400 m, 1.5 ≤ FOS < 1.6", test: (p, o) => p.f === 0 && p.H === 400 && o.fos >= 1.5 && o.fos < 1.6 },
-          insight: "At 400 m and 3 m height you need ~40 m pillars: development extraction drops to ~20 %. Depth is expensive.",
+          insight: "The sim shows ~40 m pillars at 400 m and 3 m height, with development extraction down to ~20 % (the strength constant is the sim's assumption, not a sourced value). Depth is expensive.",
           concept: "Pillar sizing",
         },
         {
@@ -546,7 +618,7 @@ export const U3: Unit = {
           options: ["Up — more coal in the pillar", "Down by ~30 % — strength ∝ h^−0.66", "Unchanged — stress is the same", "To infinity"],
           answer: 1,
           optionWhy: ["Extra height does not add load-bearing width; taller pillars are more slender and weaker.", "", "Stress is the same, but strength falls with height, so FOS must fall.", "No real pillar has infinite FOS; the strength formula falls with h^−0.66."],
-          explain: "S falls from 14.4 to 10.3 MPa; FOS from 1.29 to 0.92 — pillar failure.",
+          explain: "Strength scales with h^−0.66, so (3/5)^0.66 ≈ 0.71: about 30 % weaker. The sim shows FOS falling from 1.29 to 0.92 (strength constant is the sim's assumption, not a sourced value).",
           concept: "Pillar height effect",
         },
         {
@@ -561,7 +633,7 @@ export const U3: Unit = {
         {
           kind: "numeric",
           title: "Check a development panel",
-          problem: "Depth 300 m (γ = 0.025 MPa/m), square pillars 22 m solid, galleries 4.8 m, height 3 m.",
+          problem: "Depth 300 m (γ = 0.025 MPa/m), square pillars 22 m solid, galleries 4.8 m, height 3 m. (The strength constant is the sim's assumption, not a sourced value.)",
           givens: [
             { sym: "H", label: "depth", value: 300, unit: "m" },
             { sym: "w", label: "pillar width", value: 22, unit: "m" },
@@ -570,8 +642,8 @@ export const U3: Unit = {
           ],
           steps: [
             { prompt: "Pillar stress σp", answer: (0.025 * 300 * 26.8 * 26.8) / (22 * 22), unit: "MPa", hint: "0.025*H*(w+B)^2/w^2", explain: "7.5 × 1.484 = 11.1 MPa." },
-            { prompt: "Salamon–Munro strength", answer: smStrength(3, 22), unit: "MPa", hint: "7.176*h^-0.66*w^0.46", explain: "≈ 14.4 MPa." },
-            { prompt: "FOS", answer: smStrength(3, 22) / ((0.025 * 300 * 26.8 * 26.8) / (22 * 22)), unit: "", hint: "s2/s1", explain: "≈ 1.29 — under-designed for long-term stability." },
+            { prompt: "Salamon–Munro strength", answer: smStrength(3, 22), unit: "MPa", hint: "7.176*h^-0.66*w^0.46", explain: "≈ 14.4 MPa with the sim's constant." },
+            { prompt: "FOS", answer: smStrength(3, 22) / ((0.025 * 300 * 26.8 * 26.8) / (22 * 22)), unit: "", hint: "s2/s1", explain: "The sim gives ≈ 1.29, under-designed for long-term stability." },
           ],
           concept: "Pillar FOS numerical",
         },
@@ -592,7 +664,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "What is happening?",
               options: [
-                { text: "Pillars are overstressed (low FOS) and progressively yielding; load may transfer to neighbours (domino)", correct: true, why: "Classic signs of pillar failure under tributary loading." },
+                { text: "Pillars are overstressed (low FOS) and progressively yielding; load may transfer to neighbours (domino)", correct: true, why: "Spalling and closure are signs of overloaded pillars, and one failed pillar can overload its neighbours." },
                 { text: "A methane outburst is imminent", why: "Symptoms are mechanical." },
                 { text: "Blasting vibrations from the next district", why: "Persistent convergence indicates overstress." },
               ],
@@ -601,9 +673,9 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate response?",
               options: [
-                { text: "Withdraw all persons from the panel, fence it off, inform the Manager, monitor convergence and plan strengthening before any re-entry", correct: true, why: "Danger of collapse requires withdrawal first." },
-                { text: "Continue loading coal and install a few props", why: "Props cannot stop a pillar failure; exposure is unacceptable." },
-                { text: "Slice the spalled pillars to recover coal", why: "Further weakens the pillars." },
+                { text: "Withdraw all persons from the panel, fence it off and inform the Manager", correct: true, why: "A district found dangerous is evacuated and fenced, and the manager told; a pillar run can come in seconds." },
+                { text: "Continue loading coal and install a few props", why: "A cascading collapse can be too fast to escape; nobody stays exposed while pillars yield." },
+                { text: "Slice the spalled pillars to recover coal", why: "Taking width off weakens the pillars, and pillars may not be reduced below the statutory dimensions." },
               ],
             },
           ],
@@ -623,34 +695,39 @@ export const U3: Unit = {
           kind: "theory",
           title: "A slope fails along its weakest path",
           lines: [
-            "A slope can stand for years and then slide in one monsoon night: water lifts the block off its friction.",
-            "Plane failure needs a discontinuity that daylights in the face (dips flatter than the face) and steeper than its friction angle.",
+            "A slope can stand for years and then fail after heavy rain: water pressure eats away its friction and adds push.",
+            "Plane failure needs a discontinuity striking roughly parallel to the face, dipping into the pit more steeply than its friction angle, and cut by the face.",
             "The factor of safety compares resisting forces (cohesion + friction) with driving forces along that plane — and water attacks the friction term.",
           ],
           sim: "u3-slope",
           hotspots: [
             { x: 175, y: 165, title: "Sliding block", body: "Weight W resolved into W sinψp (driving) and W cosψp (normal, generating friction)." },
-            { x: 200, y: 150, title: "Failure plane", body: "Bedding, joint or fault dipping toward the pit. Must daylight (ψp < ψf) and be steeper than φ for sliding." },
-            { x: 163, y: 137, title: "Crest", body: "Tension cracks open here first. Monitor with prisms and slope stability radar." },
+            { x: 200, y: 150, title: "Failure plane", body: "Bedding, joint or fault striking roughly parallel to the face and dipping into the pit more steeply than φ. The face must cut it (ψp < ψf) for the block to slide out." },
+            { x: 163, y: 137, title: "Crest", body: "Tension cracks open here once the mass has moved toward the pit. Inspect crests often; monitor with survey prisms and wireline extensometers." },
             { x: 64, y: 205, title: "Pit floor", body: "HEMM and persons work at the toe — the consequence side of slope risk." },
           ],
           drawers: [
-            { q: "Wedge failure?", a: "Two intersecting discontinuities form a wedge that slides along their line of intersection. Analysed with stereonets: the intersection line must daylight and plunge steeper than φ." },
-            { q: "Circular failure?", a: "In soil, highly weathered rock and dumps with no dominant structure, failure follows a curved surface. Analysed by method of slices (Bishop, Janbu)." },
-            { q: "Toppling?", a: "Steep joints dipping into the face create columns. A block topples when its centre of gravity lies outside its base: b/h < tan ψ, even if friction prevents sliding." },
-            { q: "How does water reduce FOS?", a: "Pore pressure reduces effective normal stress on the plane (N' = N − U), cutting frictional resistance; water in tension cracks also pushes the block." },
+            { q: "Wedge failure?", a: "Two intersecting discontinuities form a wedge that slides out where their line of intersection daylights in the face. Plotting the joints and the cut face on a stereonet shows whether a wedge is possible." },
+            { q: "Circular failure?", a: "In spoil and weak ground with no dominant structure, failure follows a curved surface. The method of slices (Fellenius, Bishop, Janbu) sums resisting and driving forces slice by slice over many trial surfaces." },
+            { q: "Toppling?", a: "Near-vertical joints dipping toward the pit form columns that can topple. Where they exist, keep bench face height to about the bench width, so the bench catches falling rock before it reaches the floor." },
+            { q: "How does water reduce FOS?", a: "Pore pressure, often written ru = pore pressure ÷ overburden pressure, cuts the force pressing the plane shut and so its friction; water behind the slope also adds driving force. Drains and dewatering wells attack it directly." },
           ],
           codex: {
             id: "u3-slope",
             sims: ["u3-slope-modes"],
             title: "Slope stability",
-            bullets: ["Plane: ψf > ψp > φ and strike ≈ parallel to face (±20°)", "Wedge: line of intersection daylights and plunges > φ", "Circular: soils, dumps, highly weathered rock", "Toppling: b/h < tan ψ", "Water reduces effective normal stress — drain slopes", "Monitor: prisms, radar; inverse-velocity predicts failure time"],
+            bullets: ["Plane: strikes ≈ parallel to the face, dips into the pit steeper than φ, cut by the face", "Wedge: line of intersection daylights in the face", "Circular: spoil and weak ground; method of slices", "Toppling: near-vertical joints dipping toward the pit; bench height ≈ bench width", "Water cuts resisting force and adds driving force — drain slopes", "Monitor: prisms, extensometers, inclinometers, piezometers; a rising rate of movement warns", "Trigger levels (Warning, Withdrawal) in a response plan"],
             formulas: [
               { expr: "FOS = [cA + (W cosψp − U) tanφ] / (W sinψp)", meaning: "Plane failure (no tension crack)" },
-              { expr: "FOS = tanφ / tanβ", meaning: "Dry cohesionless infinite slope" },
             ],
             tags: ["slope stability", "opencast"],
           },
+          flow: U3L6_FLOW,
+          flowSummary: [
+            "A slope slides on its weakest path: plane, wedge, toppling or step-path in jointed rock, a curved slip in spoil and weak ground.",
+            "Water lowers the forces resisting movement and raises those driving it; draining is one of the strongest controls.",
+            "Monitoring watches the rate of movement; trigger levels in a response plan pull men and machines out in time.",
+          ],
         },
         {
           kind: "sim",
@@ -669,7 +746,7 @@ export const U3: Unit = {
           sim: "u3-slope-modes",
           start: { mode: 2 },
           goal: { text: "Circular mode, H ≥ 30 m, ru ≥ 0.2, FoS ≥ 1.3", test: (p, o) => p.mode === 2 && p.H >= 30 && p.ru >= 0.2 && o.fos >= 1.3 },
-          insight: "Without structural control, failure follows a curved surface through weak material; flattening the face and draining are the levers. In jointed rock, kinematics (daylighting, b/h vs tan ψ) decides which mode is even possible.",
+          insight: "Without structural control, failure follows a curved surface through weak material; flattening the face and draining are the levers. In jointed rock, the joint directions decide which mode is even possible.",
           concept: "Slope failure modes",
         },
         {
@@ -683,7 +760,7 @@ export const U3: Unit = {
           options: ["Still ~1.3", "Below 1.0 — failure likely", "Higher — water lubricates nothing", "Exactly 1.0"],
           answer: 1,
           optionWhy: ["Water pressure on the plane cuts the normal force and therefore the friction; FOS cannot stay the same.", "", "Water reduces effective normal stress; it does not help.", "Exactly 1.0 would be a coincidence; the calculation gives about 0.97."],
-          explain: "Frictional resistance drops 40 %: FOS ≈ 0.97. Most Indian opencast slope failures are monsoon-triggered.",
+          explain: "The friction term drops 40 % (cohesion is unchanged): FOS ≈ 0.97. DGMS links many Indian bench and dump failures to ignored bench parameters and geological disturbances, water included.",
           concept: "Pore pressure effect",
         },
         {
@@ -707,8 +784,8 @@ export const U3: Unit = {
             { sym: "phi", label: "friction", value: 28, unit: "°" },
           ],
           steps: [
-            { prompt: "W = ½γH²(cotψp − cotψf)", answer: 0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)), unit: "kN/m", hint: "0.5*25*H^2*(1/tan(pp)-1/tan(pf))", explain: "≈ 5160 kN per metre run." },
-            { prompt: "A = H / sinψp", answer: 40, unit: "m", hint: "H/sin(pp)", explain: "40 m." },
+            { prompt: "W = ½γH²(cotψp − cotψf) (derived geometry)", answer: 0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)), unit: "kN/m", hint: "0.5*25*H^2*(1/tan(pp)-1/tan(pf))", explain: "≈ 5160 kN per metre run." },
+            { prompt: "A = H / sinψp (derived geometry)", answer: 40, unit: "m", hint: "H/sin(pp)", explain: "40 m." },
             {
               prompt: "FOS",
               answer: (40 * 40 + 0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)) * Math.cos(30 * deg) * Math.tan(28 * deg)) / (0.5 * 25 * 400 * (1 / Math.tan(30 * deg) - 1 / Math.tan(55 * deg)) * Math.sin(30 * deg)),
@@ -722,12 +799,12 @@ export const U3: Unit = {
         {
           kind: "crisis",
           title: "Radar says it's accelerating",
-          alarm: "SSR ALARM — EAST WALL, INVERSE VELOCITY ↓",
-          scenario: "Slope stability radar shows displacement rate on the east wall rising from 2 to 18 mm/h over 12 hours after rain; a new tension crack appeared at the crest. Two shovels and 14 trucks work below.",
+          alarm: "PRISM ALARM — EAST WALL, MOVEMENT RATE RISING",
+          scenario: "Survey prisms show the east wall's movement rate rising from 2 to 18 mm/h over 12 hours after rain; a new tension crack appeared at the crest. Two shovels and 14 trucks work below.",
           seconds: 50,
           telemetry: [
             { label: "Velocity", value: "18 mm/h ↑", tone: "crit" },
-            { label: "1/v trend", value: "→ 0 in ~6 h", tone: "crit" },
+            { label: "Rate trend", value: "Accelerating", tone: "crit" },
             { label: "Crest crack", value: "New", tone: "crit" },
             { label: "HEMM below", value: "16", tone: "warn" },
           ],
@@ -736,7 +813,7 @@ export const U3: Unit = {
               label: "Diagnosis",
               prompt: "Interpretation?",
               options: [
-                { text: "Progressive (tertiary) creep toward failure — inverse velocity trending to zero predicts collapse within hours", correct: true, why: "Fukuzono's inverse-velocity method." },
+                { text: "Accelerating movement toward failure — a rising rate means collapse may be close", correct: true, why: "The rate of movement is the key variable; a rising rate plus a new crest crack means failure may be pending." },
                 { text: "Radar noise from rain", why: "A matching crest crack confirms real movement." },
                 { text: "Normal seasonal settlement", why: "Accelerating velocity is not steady settlement." },
               ],
@@ -745,13 +822,13 @@ export const U3: Unit = {
               label: "Statutory action",
               prompt: "Immediate action?",
               options: [
-                { text: "Evacuate persons and HEMM from the danger zone below and around the wall, cordon it, stop work there, inform the Manager and continue monitoring", correct: true, why: "Withdrawal from danger precedes any remediation." },
+                { text: "Evacuate persons and HEMM from the danger zone below and around the wall, cordon it, stop work there, inform the Manager and continue monitoring", correct: true, why: "When failure may be imminent, people come out first; the response plan's withdrawal level exists for this." },
                 { text: "Finish the shift's loading then evacuate", why: "Predicted failure could occur within the shift." },
-                { text: "Send a dozer to fill the tension crack", why: "Puts a person on a failing mass." },
+                { text: "Send a dozer to fill the tension crack", why: "Puts a person on the unstable part of the slide, where nobody should be." },
               ],
             },
           ],
-          debrief: "Monitoring only saves lives if alarm thresholds trigger withdrawal automatically.",
+          debrief: "Monitoring saves lives only when its trigger levels are tied to a plan that withdraws men and machines.",
           concept: "Slope monitoring response",
         },
       ],
@@ -767,31 +844,37 @@ export const U3: Unit = {
           kind: "theory",
           title: "Extraction reaches the surface as a trough",
           lines: [
-            "Houses a kilometre from the panel can crack, because extraction spreads upward and outward as it reaches the surface.",
+            "Subsidence reaches the surface as a trough that extends past the edge of the workings.",
             "Caving above an extracted panel propagates upward and appears at surface as a subsidence trough bounded by the angle of draw.",
-            "Narrow (sub-critical) panels are bridged and subside less; at critical width the full subsidence a·m develops at the centre.",
+            "Panels narrower than the critical width subside less; at the critical width the full possible subsidence develops at the centre.",
           ],
           sim: "u3-subsidence",
           hotspots: [
-            { x: 200, y: 209, title: "Extracted panel", body: "Width W, height m. Caving goaf bulks and is recompressed; stowing fills it, reducing subsidence factor a." },
-            { x: 298, y: 132, title: "Angle of draw", body: "Limit of surface influence measured from the vertical at the panel edge — typically ~25–35° in Indian coal measures." },
-            { x: 200, y: 85, title: "Trough", body: "Max subsidence at the centre; tilt and strain at the flanks damage structures most." },
-            { x: 140, y: 16, title: "Smax", body: "Super-critical: Smax ≈ a·m. Sub-critical: less, because strata bridge the opening." },
+            { x: 200, y: 209, title: "Extracted panel", body: "Width W, height m. With caving the roof collapses into the void and the overburden follows; stowing fills the void and limits subsidence." },
+            { x: 298, y: 132, title: "Angle of draw", body: "Limit of measurable subsidence, measured from the vertical at the panel edge: 30° on average over US longwalls at Deer Creek. Better surveys give larger angles." },
+            { x: 200, y: 85, title: "Trough", body: "Maximum subsidence at the centre; the ground stretches over the panel edges, where tension cracks open." },
+            { x: 140, y: 16, title: "Smax", body: "Full subsidence needs a panel at least the critical width; narrower panels subside less. Measured maxima: 68 % (US longwall) and 40 % (US room-and-pillar) of seam height." },
           ],
           drawers: [
-            { q: "Why do strains matter more than subsidence?", a: "Uniform lowering harms little; differential movement — tilt, horizontal tensile strain at the trough edges, compression in the middle — cracks buildings, pipelines and rails." },
-            { q: "Rockburst vs coal bump?", a: "Both are sudden, violent failures when stored strain energy exceeds what the rock can dissipate. Rockbursts occur in deep hard brittle rock (Kolar Gold Fields is a classic case); coal bumps in deep coal under strong, massive roofs. Controls: destress blasting, yielding pillars, energy-absorbing supports, seismic monitoring." },
+            { q: "Where does the ground crack?", a: "Over the panel edges, where the surface is stretched. Over a US room-and-pillar mine an open crack 1–2 ft wide and 9 ft deep formed right above a panel edge. Over US longwalls, few cracks formed, partly because the chain pillars yielded and kept the profile even." },
+            { q: "Bounce, bump or outburst?", a: "A bounce is a forceful shock felt in the mine; a bump throws roof, rib or floor material into the opening; an outburst is a bump with a sudden large release of gas. Bumps need high stress, coal storing strain energy, and strong roof and floor. Controls: layout planning, destressing (volley firing, hydraulic fracturing, auger drilling) and induced caving of strong roof." },
           ],
           codex: {
             id: "u3-subsidence",
             title: "Subsidence & dynamic failure",
-            bullets: ["Critical width Wc ≈ 2H·tanδ (δ angle of draw)", "Super-critical: Smax ≈ a·m (caving a ≈ 0.8–0.9)", "Hydraulic sand stowing: a ≈ 0.1–0.2", "Tilt and strain cause damage, not lowering alone", "Rockbursts: deep, brittle, high stored energy (KGF)", "Working under surface features needs statutory permission"],
+            bullets: ["Critical width grows with depth; rule of thumb Wc ≈ 2H·tanδ (≈ 1.4H in British coalfields; not confirmed everywhere)", "Measured maximum subsidence: 68 % of seam height (US longwall), 40 % (US room-and-pillar)", "Protective pillars and stowing limit subsidence", "Tension cracks open over panel edges", "Bumps: deep, strong roof and floor, high stress; about 80 % near retreat pillar lines", "Working near railways, roads and buildings needs the Chief Inspector's prior permission"],
             formulas: [
-              { expr: "Wc = 2H·tan δ", meaning: "Critical panel width" },
+              { expr: "Wc = 2H·tan δ", meaning: "Geometric rule of thumb; Deer Creek data did not confirm it." },
               { expr: "Smax = a·m (W ≥ Wc)", meaning: "Maximum subsidence" },
             ],
             tags: ["subsidence", "rockburst", "surface protection"],
           },
+          flow: U3L7_FLOW,
+          flowSummary: [
+            "Extraction reaches the surface as a trough; the angle of draw sets its edge, and only a panel at least the critical width gives full subsidence.",
+            "The ground stretches and cracks over panel edges; protective pillars, stowing and prior statutory permission guard surface features.",
+            "Bumps are violent failures of highly stressed coal under strong roof and floor; plan layouts, destress, and make strong roof cave.",
+          ],
         },
         {
           kind: "sim",
@@ -799,7 +882,7 @@ export const U3: Unit = {
           brief: "A village sits above a 120 m-wide, 3 m panel at 200 m. Its structures tolerate at most 0.5 m subsidence. Keep the panel width and depth.",
           sim: "u3-subsidence",
           goal: { text: "Smax ≤ 0.5 m with W ≥ 120 m, H = 200 m, m ≥ 3 m", test: (p, o) => o.S0 <= 0.5 && p.W >= 120 && p.H === 200 && p.m >= 3 },
-          insight: "Only hydraulic sand stowing achieves it at full height — the reason stowing is mandated under many villages, railways and rivers in Indian coalfields.",
+          insight: "In the sim (its factors a = 0.8 for caving and 0.15 for stowing are assumed values, not sourced) only stowing achieves it at full height: filling the void limits subsidence, which is why stowing or protective pillars are used under surface features.",
           concept: "Stowing vs caving",
         },
         {
@@ -823,7 +906,7 @@ export const U3: Unit = {
           target: ["Wc", "=", "2", "·", "H", "·", "tan δ"],
           distractors: ["sin δ", "H²", "/"],
           accept: [["Wc", "=", "2", "·", "tan δ", "·", "H"]],
-          formula: { expr: "Wc = 2H·tan δ", meaning: "Panel width at which full subsidence develops.", vars: "δ angle of draw" },
+          formula: { expr: "Wc = 2H·tan δ", meaning: "Geometric rule of thumb; Deer Creek data did not confirm it.", vars: "δ angle of draw" },
           concept: "Critical width",
         },
         {
@@ -834,10 +917,10 @@ export const U3: Unit = {
             { sym: "W", label: "panel width", value: 150, unit: "m" },
             { sym: "m", label: "height", value: 3, unit: "m" },
             { sym: "H", label: "depth", value: 250, unit: "m" },
-            { sym: "a", label: "subsidence factor", value: 0.8, unit: "" },
+            { sym: "a", label: "subsidence factor (sim/assumed value)", value: 0.8, unit: "" },
           ],
           steps: [
-            { prompt: "Critical width", answer: 2 * 250 * Math.tan(30 * deg), unit: "m", hint: "2*H*tan(30)", explain: "288.7 m — so 150 m is sub-critical." },
+            { prompt: "Critical width", answer: 2 * 250 * Math.tan(30 * deg), unit: "m", hint: "2*H*tan(30)", explain: "288.7 m by the rule of thumb, so 150 m is sub-critical." },
             { prompt: "Super-critical Smax a·m", answer: 2.4, unit: "m", hint: "a*m", explain: "2.4 m would occur for W ≥ Wc." },
           ],
           concept: "Subsidence numerical",
@@ -853,8 +936,8 @@ export const U3: Unit = {
               label: "Engineering",
               prompt: "Best technical option?",
               options: [
-                { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Reduces a from ~0.8 to ~0.15." },
-                { text: "Cave fast so subsidence finishes quickly", why: "Speed does not reduce damage." },
+                { text: "Extract with hydraulic sand stowing (or leave protective pillars) to limit subsidence within tolerable limits", correct: true, why: "Filling the void or leaving pillars limits subsidence, as protective pillars did under a US creek." },
+                { text: "Cave fast so subsidence finishes quickly", why: "Faster caving does not stop the surface subsiding; only stowing or leaving pillars limits it." },
                 { text: "Extract only at night", why: "Irrelevant to subsidence." },
               ],
             },
@@ -862,14 +945,104 @@ export const U3: Unit = {
               label: "Statutory",
               prompt: "Before extraction starts…",
               options: [
-                { text: "Obtain prior permission from DGMS for working beneath surface features, with a subsidence prediction and monitoring plan", correct: true, why: "Extraction under railways, villages and water bodies requires statutory permission and protective conditions." },
+                { text: "Obtain the Chief Inspector's prior written permission, with plans, for working beneath surface features", correct: true, why: "Working near railways, public roads and buildings needs the Chief Inspector's prior written permission, with plans, and their stability must not be endangered." },
                 { text: "Inform the villagers only", why: "Community notice does not replace statutory permission." },
-                { text: "No permission needed if the depth exceeds 100 m", why: "Not a valid exemption." },
+                { text: "No permission needed if the depth exceeds 100 m", why: "The rule has no depth exemption." },
               ],
             },
           ],
           debrief: "Surface protection is designed underground, permitted by the regulator, and verified by monitoring.",
           concept: "Surface protection law",
+        },
+      ],
+    },
+    {
+      id: "u3-l8",
+      unitId: "u3",
+      title: "Ground-Control Instrumentation & Monitoring",
+      subtitle: "Extensometers, stress cells, load cells and slope monitors",
+      stages: [
+        {
+          kind: "theory",
+          title: "Measure before it moves",
+          lines: [
+            "Instruments measure deformation, strain, stress and load. Their data warn of an impending fall, check the support design, and verify and tune numerical models.",
+            "Underground, extensometers show convergence and roof separation, stressmeters and pressure cells show stress change, and load cells show how hard bolts and supports work.",
+            "On pit slopes, survey prisms, crack marks, wireline extensometers and inclinometers track movement against Warning and Withdrawal Levels set by a scientific study.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why put two instruments in one place?", a: "Two instruments measuring different things at one spot, such as a stressmeter beside a borehole extensometer in a pillar, let each reading check the other and make useful data more likely. If one instrument or its cable is destroyed, the other still gives data." },
+            { q: "Datalogger or hand readout?", a: "Hand readings suit a few remote instruments, but they are usually too infrequent to judge data quality and carry human error. A logging system reads often, so trends can be tied to mining events; manual readings taken now and then verify the logger." },
+            { q: "What does Indian practice require?", a: "Coal mines run a Strata Control and Monitoring Plan based on scientific study, with a support plan covering monitoring of support performance and measurement of strata behaviour. For opencast slopes, a study fixes the monitoring method and trigger levels for a TARP; signed readings are analysed by the slope monitoring officer." },
+          ],
+          codex: {
+            id: "u3-monitoring",
+            title: "Ground-control monitoring",
+            bullets: [
+              "Measure: deformation, strain, stress, load",
+              "Uses: warn of failure, check support design, verify and tune models",
+              "Plan first: mechanism, objective, expected range, people, data handling",
+              "Displacement: roof-to-floor (convergence), multipoint roof extensometer (separation), MPBX (pillar/rib), geophones (seismicity)",
+              "Stress: VW biaxial stressmeter, HI cell (3-D), borehole pressure cell",
+              "Load: bolt load cells, standing-support load cells",
+              "Cluster instruments; log automatically, verify by hand",
+              "Slopes: survey prisms, crack marks, wireline extensometer, inclinometer to stable ground",
+            ],
+            tags: ["instrumentation", "monitoring", "extensometer", "stressmeter", "load cell", "SCAMP", "TARP"],
+            sims: ["u3-slope"],
+          },
+          flow: U3L8_FLOW,
+          flowSummary: [
+            "Instruments measure deformation, strain, stress and load; they warn of failure, check support design and tune models.",
+            "Plan first, cluster instruments that check each other, and log data automatically with manual cross-checks.",
+            "Slopes are watched with prisms, crack marks, wireline extensometers and inclinometers against study-set Warning and Withdrawal Levels.",
+          ],
+        },
+      ],
+    },
+    {
+      id: "u3-l9",
+      unitId: "u3",
+      title: "Numerical Modelling in Geomechanics",
+      subtitle: "Boundary, finite and distinct elements",
+      stages: [
+        {
+          kind: "theory",
+          title: "When the formula runs out",
+          lines: [
+            "Closed-form solutions handle only simple shapes in uniform rock. Real, grouped openings in faulted rock need numerical models, which give approximate answers.",
+            "Boundary methods mesh only the excavation surface; finite elements and finite differences mesh the rock as a continuum; distinct elements treat each block as a free body.",
+            "A model is only as good as its assumptions and inputs: verify and tune it with instruments placed on the modelled section.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Implicit or explicit solver?", a: "Implicit, matrix solvers, used by most finite element packages, run faster on linear and mildly non-linear problems. As non-linearity grows, loads must go on in smaller steps and the cost climbs, so strongly non-linear problems, and distinct element codes, use explicit solvers." },
+            { q: "2D or 3D?", a: "A tunnel or shaft much longer than its cross-section can be analysed as a 2D slice. A squat chamber needs 3D, because its end walls matter. A first elastic 3D boundary element run shows whether 2D sections will do; advanced 3D finite element work is best left to specialists." },
+            { q: "How are coal pillars modelled?", a: "Seam-scale boundary element codes treat the seam as a thin slit and remove its stiffness where coal is mined. They estimate panel and barrier pillar loads where tributary area is not valid, such as irregular pillars, limited mining or varying cover." },
+          ],
+          codex: {
+            id: "u3-numerical",
+            title: "Numerical modelling",
+            bullets: [
+              "Closed form: simple shapes, uniform rock; good for insight and for testing models",
+              "Boundary methods: mesh the surface only; infinite elastic continuum; far-field stresses",
+              "Domain methods: FEM/FDM continuum; distinct elements for blocky jointed rock",
+              "Hybrid: non-linear near field linked to boundary-element far field",
+              "Implicit solvers for linear problems; explicit for strongly non-linear",
+              "Displacement discontinuity (MULSIM/NL) and quasi-3D boundary elements (LaModel) for tabular seams",
+              "2D for long openings; 3D when end walls matter",
+              "Verify and tune with instruments on the modelled section",
+            ],
+            tags: ["numerical modelling", "FEM", "BEM", "distinct element", "LaModel", "MULSIM"],
+            sims: ["u3-kirsch"],
+          },
+          flow: U3L9_FLOW,
+          flowSummary: [
+            "Closed-form solutions give insight and test models, but real grouped openings in faulted rock need numerical methods.",
+            "Boundary elements mesh the surface, finite elements the rock continuum, and distinct elements each block; seam codes model coal panels.",
+            "Check inputs and assumptions, and verify and tune every model with instruments on the modelled section.",
+          ],
         },
       ],
     },
