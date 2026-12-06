@@ -57,11 +57,11 @@ export const U5L7_FLOW: FlowScreen[] = [
     scene: "This month's sample beside a drill operator shows respirable dust above the permissible limit. The drill's water system has been off for a week.",
     claimBy: "The drill supervisor",
     claim: "Give the operator a better mask and carry on drilling. That solves it.",
-    options: ["Better masks, and carry on drilling", "Fix the dust control and inform the Inspector", "Sample again next month and compare", "Move the operator downwind of the drill"],
-    answer: 1,
+    options: ["Fix dust control; tell the Inspector", "Better masks, and carry on drilling", "Sample again next month and compare", "Move the operator downwind of the drill"],
+    answer: 0,
     why: [
-      "A mask does not meet the duty to minimise and suppress the dust where it is made.",
       "An exceedance calls for immediate steps to cut the emission and notice to the Regional Inspector; here that means restoring wet drilling.",
+      "A mask does not meet the duty to minimise and suppress the dust where it is made.",
       "Waiting a month ignores the duty to act immediately once the limit is exceeded.",
       "Moving the operator changes where he stands, not the dust at its source; the duty is to suppress it there.",
     ],
@@ -80,7 +80,7 @@ export const U5L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Under DGMS limits, what peak particle velocity may blasting cause at a structure not belonging to the mine owner, e.g. a kuccha house, when the vibration's dominant frequency is below 8 Hz?",
+    q: "Under DGMS limits, what peak particle velocity may blasting cause at a kuccha house not owned by the mine, at a frequency below 8 Hz?",
     options: ["2 mm/s", "5 mm/s", "10 mm/s", "15 mm/s"],
     answer: 1,
     why: [

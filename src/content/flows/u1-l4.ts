@@ -81,7 +81,7 @@ export const U1L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A district must cross a mapped fault with a few metres of offset. Which plan follows the Bureau of Mines advice?",
-    options: ["Cross obliquely to spread the stone over more metres", "Cut whichever of roof or floor is harder", "Cross directly, ramping gradually beforehand", "Drive at full height and cut the step at the fault"],
+    options: ["Cross obliquely to spread the stone over more metres", "Cut whichever of roof or floor is harder", "Cross directly, ramping gradually beforehand", "Drive full height; cut the step at the fault"],
     answer: 2,
     why: [
       "An oblique crossing keeps more of the workings in broken ground; the advice is the most direct route.",

@@ -45,11 +45,11 @@ export const U2L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why is a heavy roadheader, around 80 tonnes, chosen for hard rock?",
-    options: ["It carries a larger, faster conveyor", "Its weight pushes the picks in", "It needs less cooling water", "It can turn in tighter bends"],
-    answer: 1,
+    options: ["Its weight pushes the picks in", "It carries a larger, faster conveyor", "It needs less cooling water", "It can turn in tighter bends"],
+    answer: 0,
     why: [
-      "Conveyor size is not the reason given; the weight is about the cutting force.",
       "The machine's weight resists being pushed back, which supplies the normal force that presses the picks into the rock.",
+      "Conveyor size is not the reason given; the weight is about the cutting force.",
       "Cooling is a separate matter; picks need water whatever the machine weighs.",
       "Manoeuvring is not why weight matters for hard rock; force on the picks is.",
     ],
@@ -98,13 +98,13 @@ export const U2L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Which measure most reduces frictional ignition when picks cut into sandstone?",
-    options: ["A water spray behind each pick", "Running the cutting drum faster", "Steel tips in place of carbide", "Dry cutting to keep picks clean"],
-    answer: 0,
+    options: ["Running the cutting drum faster", "Steel tips in place of carbide", "Dry cutting to keep picks clean", "A water spray behind each pick"],
+    answer: 3,
     why: [
-      "A spray aimed at the sandstone just behind each bit cools the hot spots and cuts the likelihood of ignition significantly.",
       "Ignition is less likely at lower bit speed, not higher.",
       "Steel tips ignite gas more easily than tungsten carbide.",
       "Without water the picks overheat; dry cutting removes the cooling that prevents ignition.",
+      "A spray aimed at the sandstone just behind each bit cools the hot spots and cuts the likelihood of ignition significantly.",
     ],
     concept: "Back sprays cool hot spots",
     src: ["usbm-ic9251", "u2-nptel-ugdev"],
@@ -112,12 +112,12 @@ export const U2L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "In raise boring, which way does the reamer cut, and where do the cuttings go?",
-    options: ["Downward; pumped up the pilot hole", "Upward; they fall to the lower level", "Downward; hoisted in buckets", "Upward; carried up by the drill rods"],
-    answer: 1,
+    options: ["Downward; pumped up the pilot hole", "Downward; hoisted in buckets", "Upward; falling to the lower level", "Upward; carried up by the drill rods"],
+    answer: 2,
     why: [
       "Cuttings carried up the hole is how blind drilling works, boring down from the surface.",
-      "A pilot hole is drilled down to the lower level, the reamer is fitted there and pulled upward, and the cuttings fall to the lower level for removal.",
       "Buckets belong to conventional sinking, not to boring.",
+      "A pilot hole is drilled down to the lower level, the reamer is fitted there and pulled upward, and the cuttings fall to the lower level for removal.",
       "The cut rock falls by gravity; the rods only turn and pull the reamer.",
     ],
     concept: "Pilot down, ream up",

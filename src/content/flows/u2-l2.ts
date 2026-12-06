@@ -5,7 +5,7 @@ export const U2L2_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "Drilling takes a fifth of each sinking cycle. A new jumbo drills twice as fast. How much shorter does the whole cycle get?",
-    options: ["Half as long", "About a tenth shorter", "About a fifth shorter", "No change at all"],
+    options: ["Half as long", "About 10 % shorter", "About a fifth shorter", "No change at all"],
     answer: 1,
     why: [
       "Only the drilling step halves; blasting, mucking and lining take as long as before.",
@@ -30,13 +30,13 @@ export const U2L2_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why must explosive used on a sinking shaft's bottom resist water?",
-    options: ["Wet holes need a slower detonation", "Water on the bottom can cause misfires", "Water makes the fumes more toxic", "Wet rock needs more explosive per hole"],
-    answer: 1,
+    options: ["Wet holes need a slower detonation", "Water makes the fumes more toxic", "Wet rock needs more explosive per hole", "Bottom water can cause misfires"],
+    answer: 3,
     why: [
       "Detonation speed is not the reason given; the concern is the charge failing to fire.",
-      "Drill water and groundwater collect on the bottom, and unless the explosive resists water, misfires can result.",
       "Fume toxicity is not the reason the sources give for water-resistant explosive.",
       "The sources do not tie water to a larger charge; they tie it to charges failing to fire.",
+      "Drill water and groundwater collect on the bottom, and unless the explosive resists water, misfires can result.",
     ],
     concept: "Water-resistant explosive",
     src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
@@ -80,12 +80,12 @@ export const U2L2_FLOW: FlowScreen[] = [
     scene: "You are in charge of the shaft bottom. The round has fired and the fumes are clearing. The crew is at the stage, ready to go down and start mucking.",
     claimBy: "The charge-hand",
     claim: "Send them down now. We'll bar down any loose as we muck.",
-    options: ["Send them down and scale while mucking", "Examine the sides and bar down first", "Muck from the stage until the shift ends", "Wait for the next shift to go down"],
-    answer: 1,
+    options: ["Send them down and scale while mucking", "Muck from the stage until the shift ends", "Examine the sides and bar down first", "Wait for the next shift to go down"],
+    answer: 2,
     why: [
       "Mucking under loose sides puts the crew beneath the very rock that needs removing.",
-      "After each round, the person in charge of a sinking shaft examines the sides and removes loose pieces before anyone goes down.",
       "The rule is not to avoid the bottom; it is to make the sides safe before people descend.",
+      "After each round, the person in charge of a sinking shaft examines the sides and removes loose pieces before anyone goes down.",
       "Waiting does not make loose rock safe; the sides must be examined and dressed first.",
     ],
     concept: "Examine the sides after every round",
@@ -94,13 +94,13 @@ export const U2L2_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Before the next round is drilled, the shaft bottom is blown clean with water and air. Why?",
-    options: ["To cool the rock for faster drilling", "To expose misfires from the last round", "To settle the dust before the fumes clear", "To mark the centre line on the bottom"],
-    answer: 1,
+    options: ["To cool the rock for faster drilling", "To settle the dust before the fumes clear", "To mark the centre line on the bottom", "To expose misfires from the last round"],
+    answer: 3,
     why: [
       "Cooling is not the purpose the source gives.",
-      "Cleaning the bottom exposes any misfired charges left from the previous blast before drilling begins.",
       "Dust and fumes are handled by ventilation after the blast, not by this cleaning.",
       "The centre line is kept by plumb line or laser from above, not marked by washing.",
+      "Cleaning the bottom exposes any misfired charges left from the previous blast before drilling begins.",
     ],
     concept: "Look for misfires before drilling",
     src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
@@ -108,11 +108,11 @@ export const U2L2_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A misfired hole is found at the bottom. Which action do the regulations forbid?",
-    options: ["Fencing the bottom except for relieving work", "Putting a second charge in the same hole", "Firing a relieving hole under the shotfirer", "Searching the muck for unfired cartridges"],
-    answer: 1,
+    options: ["Putting a second charge in the same hole", "Fencing the bottom except for relieving work", "Firing a relieving hole under the shotfirer", "Searching the muck for unfired cartridges"],
+    answer: 0,
     why: [
-      "Fencing off the place, with no work but locating and relieving the misfire, is what the rules require.",
       "A second charge must never be placed in a misfired hole; it is dealt with by a relieving shot instead.",
+      "Fencing off the place, with no work but locating and relieving the misfire, is what the rules require.",
       "A relieving hole drilled in the shotfirer's presence is the required method, not a forbidden one.",
       "After a relieving shot, the broken material must be searched for cartridges and detonators.",
     ],

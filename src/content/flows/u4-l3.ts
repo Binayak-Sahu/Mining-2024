@@ -41,7 +41,7 @@ export const U4L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "To stop flyrock, a blaster doubles the stemming in every hole. The flyrock stops. What new problem should he expect?",
-    options: ["More dust from the stemming", "Boulders from the top of the bench", "A hard toe at the bench floor", "Higher airblast at the houses"],
+    options: ["More dust from the stemming", "Boulders from the bench top", "A hard toe at the bench floor", "Higher airblast at the houses"],
     answer: 1,
     why: [
       "Stemming material stays in the hole as confinement; the issue is where the explosive is not.",
@@ -98,7 +98,7 @@ export const U4L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "In Kuznetsov's rock factor A, which rock is rated hardest to fragment?",
-    options: ["Hard, weakly fissured rock", "Hard, highly fissured rock", "Medium rock", "Soft rock with clay seams"],
+    options: ["Hard, weakly fissured rock", "Hard, heavily fissured rock", "Medium rock", "Soft rock with clay seams"],
     answer: 0,
     why: [
       "Hard, weakly fissured rock has the highest factor (13). IC 8925 notes massive rock needs a higher powder factor.",
@@ -112,8 +112,8 @@ export const U4L3_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "Drilling costs are over budget. The planning engineer proposes widening the pattern by a fifth at the same powder factor. The shovel and crusher are already struggling with oversize.",
-    claimBy: "The planning engineer",
+    scene: "Drilling costs are over budget. The pit foreman proposes widening the pattern by a fifth at the same powder factor. The shovel and crusher are already struggling with oversize.",
+    claimBy: "The pit foreman",
     claim: "Fewer holes, same powder per cubic metre: pure savings.",
     options: ["Approve: equal powder factor means equal muck", "Test it first, costing drill-to-crusher", "Approve, and add secondary blasting", "Reject all blast changes this year"],
     answer: 1,

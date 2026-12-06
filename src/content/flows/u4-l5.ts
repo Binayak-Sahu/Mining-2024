@@ -53,7 +53,7 @@ export const U4L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Two kuccha houses each record 8 mm/s from the same blast. At house A the dominant frequency is 5 Hz; at house B it is 30 Hz. Which reading breaks the DGMS limit?",
+    q: "Two kuccha houses record 8 mm/s from one blast, at dominant frequencies of 5 Hz (A) and 30 Hz (B). Which breaks the DGMS limit?",
     options: ["House B, the higher frequency", "House A, the 5 Hz reading", "Both: 8 mm/s is too high anywhere", "Neither: both are under 10 mm/s"],
     answer: 1,
     why: [

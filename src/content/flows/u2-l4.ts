@@ -5,7 +5,7 @@ export const U2L4_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A drift face has rock on every side and no open face. Why does a burn cut drill one large hole and leave it empty?",
-    options: ["To drain water out of the cut", "To give the first charged hole a free face", "To vent blast fumes from the face", "To guide where the other holes go"],
+    options: ["To drain water out of the cut", "To give the 1st hole a free face", "To vent blast fumes from the face", "To guide where the other holes go"],
     answer: 1,
     why: [
       "Drainage is not its job; the empty hole is there for the rock to break into.",
@@ -37,13 +37,13 @@ export const U2L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "In a narrow drift, why can a burn cut pull a longer round than a wedge cut?",
-    options: ["Parallel holes need less explosive", "Its length isn't tied to drift width", "Its holes are always larger in diameter", "It fires every hole in one single delay"],
-    answer: 1,
+    options: ["Parallel holes need less explosive", "Its holes are always larger in diameter", "It fires every hole in one single delay", "Its length isn't tied to drift width"],
+    answer: 3,
     why: [
       "The burn cut actually needs more explosive in the cut, because its first holes are so confined.",
-      "A wedge cut's angled holes can only be as long as the drift's width allows; a burn cut's parallel holes are limited by the empty hole's diameter instead.",
       "Only the empty hole is large; the charged holes are ordinary blastholes.",
       "A burn cut fires hole by hole, each into the opening the last one made.",
+      "A wedge cut's angled holes can only be as long as the drift's width allows; a burn cut's parallel holes are limited by the empty hole's diameter instead.",
     ],
     concept: "Wedge length is tied to width",
     src: ["u2-nptel-dbt", "u2-nptel-ugdev"],
@@ -94,7 +94,7 @@ export const U2L4_FLOW: FlowScreen[] = [
     scene: "The last round in a stone drift has fired. Three sockets show in the new face, one with cartridge visible. The driller is collaring the next round.",
     claimBy: "The driller",
     claim: "I'll start the new holes in the sockets. Half the drilling's done already.",
-    options: ["Let him: the sockets save drilling", "Stop and treat the sockets as misfires", "Let him, but only in the empty sockets", "Charge the sockets with the next round"],
+    options: ["Let him: the sockets save drilling", "Stop; treat the sockets as misfires", "Let him, but only in the empty sockets", "Charge the sockets with the next round"],
     answer: 1,
     why: [
       "Deepening a socket is forbidden, and one here may still hold explosive.",
@@ -108,12 +108,12 @@ export const U2L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Shots have fired in a stone drift. What must happen before the next round may be fired?",
-    options: ["The cut is moved to the other side", "Face cleaned, washed and examined", "The face is left for one full shift", "The empty hole is re-drilled larger"],
-    answer: 1,
+    options: ["The cut is moved to the other side", "The face is left for one full shift", "Face cleaned, washed and examined", "The empty hole is re-drilled larger"],
+    answer: 2,
     why: [
       "Moving the cut is good practice, but it is not the required step.",
-      "Loose rock is removed, the area near the face is washed down and examined for misfires and sockets; only then may the next round be fired.",
       "No waiting period replaces the cleaning and examination.",
+      "Loose rock is removed, the area near the face is washed down and examined for misfires and sockets; only then may the next round be fired.",
       "Re-drilling is a design choice, not the required safety step.",
     ],
     concept: "Clean and examine the face",

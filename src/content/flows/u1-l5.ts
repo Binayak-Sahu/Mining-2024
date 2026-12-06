@@ -106,7 +106,7 @@ export const U1L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Methane exploration drilling in a coal mine is finished. What does CMR 2017 require for those boreholes?",
-    options: ["Leave them open for later water checks", "Seal or plug them and record each hole", "Record them only if gas was found", "Plug only holes deeper than the seam"],
+    options: ["Leave them open for later water checks", "Seal or plug them; record each hole", "Record them only if gas was found", "Plug only holes deeper than the seam"],
     answer: 1,
     why: [
       "Open holes are what the rule exists to prevent: they must be sealed against gas and liquid.",

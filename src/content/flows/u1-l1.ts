@@ -32,7 +32,7 @@ export const U1L1_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Going up the rank series from lignite to anthracite, which pair of properties falls?",
-    options: ["Carbon and calorific heat", "Moisture and volatile matter", "Carbon and reflectance", "Fixed carbon and hardness"],
+    options: ["Carbon and calorific heat", "Moisture and volatiles", "Carbon and reflectance", "Fixed carbon and hardness"],
     answer: 1,
     why: [
       "Carbon climbs with rank, from about 70 % in lignite to about 95 % in anthracite.",

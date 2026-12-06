@@ -5,7 +5,7 @@ export const U3L3_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "Core A: strong sandstone, 150 MPa, but its joints are slickensided. Core B: 40 MPa shale with tight, slightly rough joints. All else equal, which rates higher on RMR?",
-    options: ["Core A: intact strength wins", "Core B: its joints outscore the strength gap", "Both rate exactly the same", "Neither: RMR needs a Q value first"],
+    options: ["Core A: intact strength wins", "Core B: joints outweigh strength", "Both rate exactly the same", "Neither: RMR needs a Q value first"],
     answer: 1,
     why: [
       "Strength is worth at most 15 points; joint condition is worth up to 30, and slickensides score near the bottom.",
@@ -55,12 +55,12 @@ export const U3L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "What does Q take into account that RMR leaves out?",
-    options: ["A joint spacing rating", "The in-situ stress", "Groundwater", "Intact rock strength"],
-    answer: 1,
+    options: ["A joint spacing rating", "Groundwater", "The in-situ stress", "Intact rock strength"],
+    answer: 2,
     why: [
       "Both systems deal with how blocky the rock is.",
-      "The greatest difference between them is that RMR has no stress parameter; Q has SRF.",
       "Both systems include groundwater.",
+      "The greatest difference between them is that RMR has no stress parameter; Q has SRF.",
       "RMR rates intact strength directly; Q brings it in only relative to stress.",
     ],
     concept: "RMR has no stress term",
@@ -92,13 +92,13 @@ export const U3L3_FLOW: FlowScreen[] = [
     scene: "A gallery bolted to a pattern designed for fair roof runs into a slickensided clay band. Water now drips along the bedding.",
     claimBy: "The bolting crew's leader",
     claim: "Same seam, same rock name. The pattern holds; keep bolting.",
-    options: ["Keep the pattern: the rock type is unchanged", "Stop and have this roof re-rated", "Add one extra bolt per row and carry on", "Wet the clay so it does not dry and crack"],
-    answer: 1,
+    options: ["Keep the pattern: same rock type", "Add one extra bolt per row and carry on", "Wet the clay so it cannot dry or crack", "Stop and have this roof re-rated"],
+    answer: 3,
     why: [
       "The rating follows the discontinuities, not the rock's name, and slickensides take the minimum rating.",
-      "The support plan is framed on the engineering classification of the strata and revised when conditions change; clay-rich slickensided roof with water rates far lower.",
       "One extra bolt is a guess; the support has to follow a new rating.",
       "Water makes moisture-sensitive clay roof worse, not better.",
+      "The support plan is framed on the engineering classification of the strata and revised when conditions change; clay-rich slickensided roof with water rates far lower.",
     ],
     concept: "Re-rate at every geological change",
     src: ["cmr-2017", "usbm-ic9387"],
@@ -106,12 +106,12 @@ export const U3L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A mudstone roof crumbles within hours of exposure to mine air. How does the CMRR treat it?",
-    options: ["It ignores it: only joints count", "It deducts up to 25 points", "It adds points for clay content", "It rates only the coal below it"],
-    answer: 1,
+    options: ["It ignores it: only joints count", "It adds points for clay content", "It deducts up to 25 points", "It rates only the coal below it"],
+    answer: 2,
     why: [
       "Joints matter most, but moisture sensitivity is also part of the unit rating.",
-      "A moisture-sensitivity deduction of up to 25 points applies when the reactive rock meets humid air or significant water.",
       "Clay-rich laminated rock is weaker, so it never earns extra points.",
+      "A moisture-sensitivity deduction of up to 25 points applies when the reactive rock meets humid air or significant water.",
       "The CMRR rates the roof units in the bolted interval.",
     ],
     concept: "Moisture sensitivity costs points",

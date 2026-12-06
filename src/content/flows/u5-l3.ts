@@ -5,7 +5,7 @@ export const U5L3_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A shovel loads a dumper in 7 minutes; the dumper's round trip takes about 22.5 minutes. With three dumpers, what happens?",
-    options: ["The dumpers queue at the shovel", "The shovel sometimes stands idle", "Everything runs with no waiting", "The dumpers wait at the dump"],
+    options: ["The dumpers queue at the shovel", "The shovel sometimes idles", "Everything runs with no waiting", "The dumpers wait at the dump"],
     answer: 1,
     why: [
       "Three dumpers take 21 minutes to load, and the first is not back until 22.5. Nobody is queuing at the shovel.",
@@ -46,13 +46,13 @@ export const U5L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why do planners let dumpers wait rather than the shovel?",
-    options: ["Dumpers are cheaper to run while idle", "Dumper drivers need regular breaks", "Planned output rests on the shovel", "Shovel engines suffer from idling"],
-    answer: 2,
+    options: ["Dumpers are cheaper to run while idle", "Dumper drivers need regular breaks", "Shovel engines suffer from idling", "Planned output rests on the shovel"],
+    answer: 3,
     why: [
       "Running cost is not the reason the lecture gives.",
       "Driver breaks are not the reason the lecture gives.",
-      "The target production is built on the shovel's output, and dumpers, being mobile, have less predictable cycles (traffic, waits at the dump).",
       "Engine wear is not the reason the lecture gives.",
+      "The target production is built on the shovel's output, and dumpers, being mobile, have less predictable cycles (traffic, waits at the dump).",
     ],
     concept: "The shovel must not wait",
     src: ["nptel-smt"],
@@ -60,12 +60,12 @@ export const U5L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "The dump moves further away and the fleet stays the same. What happens to the match factor?",
-    options: ["It rises above 1", "It falls below 1", "It stays the same", "It depends on bucket size only"],
-    answer: 1,
+    options: ["It rises above 1", "It stays the same", "It falls below 1", "It depends on bucket size only"],
+    answer: 2,
     why: [
       "A rise would need more dumpers or shorter trips. A longer haul does the opposite.",
-      "Travel time is lead distance over speed, so the round trip lengthens, fewer dumpers arrive per hour and the shovel starts to wait.",
       "A longer round trip changes the ratio directly.",
+      "Travel time is lead distance over speed, so the round trip lengthens, fewer dumpers arrive per hour and the shovel starts to wait.",
       "Bucket size sets loading time, but the haul length has changed the round trip too.",
     ],
     concept: "Longer haul, lower match factor",
@@ -87,11 +87,11 @@ export const U5L3_FLOW: FlowScreen[] = [
     scene: "You plan a new shovel's fleet. The round trip is 22.5 minutes and loading is 7. Three dumpers leave the shovel short.",
     claimBy: "The finance officer",
     claim: "Take three. A waiting dumper is money parked for nothing.",
-    options: ["Take three: idle dumpers waste capital", "Take four: the shovel must not wait", "Take three, and run them faster", "Take four, then cut back to three later"],
-    answer: 1,
+    options: ["Take four: the shovel must not wait", "Take three: idle dumpers waste capital", "Take three, and run them faster", "Take four, then cut back to three later"],
+    answer: 0,
     why: [
-      "Then the shovel idles every round, and the output the plan was built on is lost.",
       "Round trip over loading time, truncated, plus one: 22.5 ÷ 7 gives 3, plus 1 makes 4. The extra dumper absorbs the dumpers' less predictable cycles so the shovel keeps loading.",
+      "Then the shovel idles every round, and the output the plan was built on is lost.",
       "Speeding is not a fleet plan: dumper operators must not drive too fast.",
       "Cutting back later brings the shovel's waiting straight back.",
     ],

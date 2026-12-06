@@ -5,7 +5,7 @@ export const U4L2_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "The bulk truck's pump fault leaves ANFO short of fuel oil. After the blast, what do you expect to see?",
-    options: ["Clean grey smoke and a stronger blast", "Orange-brown fumes and a weaker blast", "Poisonous CO from excess carbon", "No change: fuel oil is only a binder"],
+    options: ["Clean grey smoke and a stronger blast", "Brown fumes and a weaker blast", "Poisonous CO from excess carbon", "No change: fuel oil is only a binder"],
     answer: 1,
     why: [
       "Short of fuel, the mix has oxygen to spare. That spare oxygen does not burn clean: it forms nitrogen oxides, which rob heat.",
@@ -42,7 +42,7 @@ export const U4L2_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A balanced ANFO mix detonates, but in a wet hole without a liner. Brown fumes hang over the bench. What do the fumes tell you?",
-    options: ["The mix was over-fuelled", "The detonation was too fast", "The stemming was too long", "Water spoiled the detonation"],
+    options: ["The mix was over-fuelled", "The detonation was too fast", "The stemming was too long", "Water spoiled the blast"],
     answer: 3,
     why: [
       "Too much fuel shows up as CO; brown fumes are nitrogen oxides.",
@@ -93,7 +93,7 @@ export const U4L2_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why do coal mines below ground need permitted explosives rather than ordinary ones?",
-    options: ["They break more coal per kilogram", "They make no fumes at all", "Flame depressants cut ignition risk", "They resist water far better"],
+    options: ["They break more coal per kilogram", "They make no fumes at all", "Depressants cut ignition risk", "They resist water far better"],
     answer: 2,
     why: [
       "The opposite: their flame depressants make them less energetic, with lower rock-breaking power.",

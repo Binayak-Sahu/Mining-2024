@@ -5,7 +5,7 @@ export const U4L4_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A 3-row NONEL blast uses 25 ms in-hole delays and 42 ms surface delays between rows. Afterwards the back row is still standing, its tubes broken on the surface. Why?",
-    options: ["Rock moved before their signal arrived", "The front row was over-charged", "The back row had too much stemming", "The tubes were too short to reach"],
+    options: ["Rock moved before the signal came", "The front row was over-charged", "The back row had too much stemming", "The tubes were too short to reach"],
     answer: 0,
     why: [
       "By the time the surface signal reached the back row, holes in front had already fired. Moving rock cut the surface connections, so those holes misfired: a cut-off.",
@@ -86,7 +86,7 @@ export const U4L4_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "A misfired hole is simple to fix: drill out the charge, or reload it and fire again.",
-    truth: "CMR 2017 forbids both: never bore out a charged hole or put a second charge in it. Drilling into misfires is a known cause of accidental detonation. Unless a faulty cable or connection was to blame, the shot-firer fires a relieving hole kept clear of it.",
+    truth: "CMR 2017 forbids both: never bore out a charged hole or recharge it. Drilling into misfires is a known cause of accidental detonation. Unless a faulty cable or connection was to blame, the shot-firer fires a relieving hole kept clear of it.",
     src: ["cmr-2017", "dgms-circulars"],
   },
   {
@@ -109,7 +109,7 @@ export const U4L4_FLOW: FlowScreen[] = [
     scene: "Night shift, coal bench. A red flag marks a misfired deep hole. The drill operator wants to start the next pattern through the old hole butts nearby.",
     claimBy: "The drill operator",
     claim: "That hole is dead. The bit will just chew through any leftover powder.",
-    options: ["Allow it, drilling at slow speed", "Allow it once the stemming is removed", "Stop drilling until the shot-firer deals with it", "Allow it if the drill keeps well clear of the hole"],
+    options: ["Allow it, drilling at slow speed", "Allow it once the stemming is removed", "Stop; the shot-firer deals with it", "Allow it if the drill stays well clear"],
     answer: 2,
     why: [
       "Slow drilling still strikes explosive. Drilling into misfires is a known cause of accidental detonation.",

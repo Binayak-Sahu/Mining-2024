@@ -5,7 +5,7 @@ export const U3L6_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A dry rock slope has a safety factor of 1.3. Monsoon rain fills the joints behind it. What happens to its safety factor?",
-    options: ["It drops: water cuts friction and adds push", "No change: water lubricates nothing", "It rises: wet rock grips harder", "It drops only if the toe is undercut"],
+    options: ["It drops: less grip, more push", "No change: water lubricates nothing", "It rises: wet rock grips harder", "It drops only if the toe is undercut"],
     answer: 0,
     why: [
       "Water behind a slope lowers the forces resisting movement and raises the forces driving it, so the ratio falls.",
@@ -36,11 +36,11 @@ export const U3L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Mapping shows near-vertical joints dipping toward the pit behind a bench face. Which failure mode should the bench design guard against?",
-    options: ["Toppling of the rock columns", "Plane sliding on the flat bedding", "A circular slip through the mass", "Raveling of small loose pieces"],
-    answer: 0,
+    options: ["Plane sliding on the flat bedding", "Toppling of the rock columns", "A circular slip through the mass", "Raveling of small loose pieces"],
+    answer: 1,
     why: [
-      "Near-vertical structure leaning toward the pit is the toppling setting. Keeping bench height near bench width lets benches catch what falls.",
       "Plane sliding needs a plane dipping into the pit more steeply than its friction angle, not near-vertical joints.",
+      "Near-vertical structure leaning toward the pit is the toppling setting. Keeping bench height near bench width lets benches catch what falls.",
       "Curved slips belong to spoil and weak ground with no dominant structure. Here a clear joint set controls the rock.",
       "Raveling gives small falls from weathering. Steep joints leaning out of the face set up something larger.",
     ],
@@ -83,7 +83,7 @@ export const U3L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Prisms on a wall read 3, then 5, then 9 mm a day over three days. What matters most?",
-    options: ["The rate is rising: failure may be near", "The total is still under 20 mm", "Nothing, until a crest crack appears", "Only the largest single reading"],
+    options: ["Rising rate: failure may be near", "The total is still under 20 mm", "Nothing, until a crest crack appears", "Only the largest single reading"],
     answer: 0,
     why: [
       "Rate of movement is the variable to track. A rising rate means failure may be pending, so readings get more frequent.",
@@ -103,14 +103,14 @@ export const U3L6_FLOW: FlowScreen[] = [
     kind: "situation",
     role: "Surveyor",
     scene: "After two days of rain you read the east-wall prisms. Movement has passed the Withdrawal Level in the mine's response plan. Two shovels and their dumpers are working below the wall.",
-    claimBy: "The shift in-charge",
+    claimBy: "The shovel foreman",
     claim: "Let them finish the shift. We'll pull out at shift change.",
-    options: ["Agree: finish the shift, then withdraw", "Call withdrawal from below the wall now", "Agree, but keep the shovels slow and wary", "Wait and re-read the prisms tomorrow"],
-    answer: 1,
+    options: ["Agree: finish the shift, then withdraw", "Agree, but keep the shovels slow and wary", "Call withdrawal from below the wall now", "Wait and re-read the prisms tomorrow"],
+    answer: 2,
     why: [
       "The withdrawal trigger exists so men and machines leave in time. Waiting out the shift is the delay it is meant to prevent.",
-      "Passing a withdrawal trigger means acting on the response plan: men and machinery out from under the wall, then monitoring continues.",
       "Slower loading leaves the same people under a moving wall.",
+      "Passing a withdrawal trigger means acting on the response plan: men and machinery out from under the wall, then monitoring continues.",
       "Accelerating movement calls for more frequent readings, with people out of the way, not a day's wait.",
     ],
     concept: "A withdrawal trigger means withdrawing now",
@@ -119,11 +119,11 @@ export const U3L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A wall is creeping slowly and failure is not imminent. Which remedy can backfire?",
-    options: ["Unloading the top of the slide", "Dewatering with horizontal drains", "A waste-rock buttress at the toe", "Flattening the slope angle"],
-    answer: 0,
+    options: ["Dewatering with horizontal drains", "Unloading the top of the slide", "A waste-rock buttress at the toe", "Flattening the slope angle"],
+    answer: 1,
     why: [
-      "Unloading the crest is often unsuccessful; where water pressure was high, it has even made the remaining slope less stable.",
       "Taking water pressure off is one of the most powerful slope controls.",
+      "Unloading the crest is often unsuccessful; where water pressure was high, it has even made the remaining slope less stable.",
       "A toe buttress adds resisting force against the driving forces.",
       "Flattening to an angle that suits the geology is a common fix.",
     ],

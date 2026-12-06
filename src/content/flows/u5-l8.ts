@@ -77,12 +77,12 @@ export const U5L8_FLOW: FlowScreen[] = [
     scene: "An opencast coal mine stopped work suddenly three months ago when its lease lapsed. No notice has reached your office. The pit stands open and unfenced beside a village footpath.",
     claimBy: "The mine manager",
     claim: "We hope to reopen next year, so this is only a pause. No notice or fencing is needed.",
-    options: ["Accept it: a pause needs no paperwork", "Notice now, and fence the openings", "Wait and see if it reopens", "Backfill the whole pit first"],
-    answer: 1,
+    options: ["Accept it: a pause needs no paperwork", "Wait and see if it reopens", "Notice now, and fence the openings", "Backfill the whole pit first"],
+    answer: 2,
     why: [
       "Hoping to reopen does not excuse a long stop from notice, and an open pit beside a path is a hazard today.",
-      "The top of every opencast working must be kept securely fenced, and when an unforeseen stop runs long, the notice is due forthwith.",
       "Waiting adds nothing: an unplanned stop calls for notice at once, and the open pit stays dangerous meanwhile.",
+      "The top of every opencast working must be kept securely fenced, and when an unforeseen stop runs long, the notice is due forthwith.",
       "Backfilling is part of reclaiming the land; it does not replace the notice, and people need protecting from the pit now.",
     ],
     concept: "A stop needs notice and fencing",
@@ -91,7 +91,7 @@ export const U5L8_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Which closure aim lets a closed mine be left with little need for long-term monitoring?",
-    options: ["Physical and chemical stability of the land", "All plant and machinery kept on site for reuse", "Accesses kept open for regular inspection", "A paid guard kept at the pit gate for good"],
+    options: ["Physical and chemical stability of the land", "All plant and machinery kept on site for reuse", "Accesses kept open for regular inspection", "A paid guard at the pit gate for good"],
     answer: 0,
     why: [
       "Closure aims for physical and chemical stability, which reduces the need for long-term monitoring and maintenance.",

@@ -5,7 +5,7 @@ export const U5L5_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "Every deck of a three-deck spoil dump stands neatly at the spoil's angle of repose. If this dump fails, where is the slip most likely to run?",
-    options: ["Nowhere: stable decks make a stable dump", "Along an arc through the dump or its foundation", "Only through the top deck, the newest spoil", "Only where the trucks are tipping that day"],
+    options: ["Nowhere: stable decks make a stable dump", "Along an arc through dump or foundation", "Only through the top deck, the newest spoil", "Only where the trucks are tipping that day"],
     answer: 1,
     why: [
       "Each deck can look fine while the whole mass, or the ground under it, slides.",
@@ -51,13 +51,13 @@ export const U5L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A dump has stood for two years. Why can it still fail in this year's monsoon?",
-    options: ["Spoil gains cohesion slowly over time", "Rain lowers the dump's total weight", "Spoil friction falls as it ages", "Water pressure cuts the effective stress"],
-    answer: 3,
+    options: ["Spoil gains cohesion slowly over time", "Rain lowers the dump's total weight", "Water pressure cuts effective stress", "Spoil friction falls as it ages"],
+    answer: 2,
     why: [
       "Long-term designs take spoil cohesion as zero; time does not add strength that can fail.",
       "Saturation adds weight; it does not lower it.",
-      "Ageing of the friction angle is not the mechanism the sources describe.",
       "Spoil failures often come months or years after placement, as drained failures: rising water pressure takes away friction, worst in the rainy season.",
+      "Ageing of the friction angle is not the mechanism the sources describe.",
     ],
     concept: "Water, not age, brings dumps down",
     src: ["usbm-ofr52-84", "u5-nptel-smt3"],
@@ -73,11 +73,11 @@ export const U5L5_FLOW: FlowScreen[] = [
     scene: "After two days of rain, your monitoring line shows fresh cracks opening along a dump crest. Dozers are spreading spoil on top and a crew is clearing a drain at the toe.",
     claimBy: "The dump supervisor",
     claim: "Cracks are just settlement. Fill them and keep tipping.",
-    options: ["Fill the cracks with spoil and keep tipping", "Withdraw people and machines from top and toe", "Push spoil against the toe to buttress it now", "Move tipping to the far end of the same dump"],
-    answer: 1,
+    options: ["Withdraw people and machines, top and toe", "Fill the cracks with spoil and keep tipping", "Push spoil against the toe to buttress it now", "Move tipping to the far end of the dump"],
+    answer: 0,
     why: [
-      "Filling the cracks hides the warning while the dozers stay on the moving mass.",
       "Crack monitoring exists so that men and machines can be withdrawn in time. Nobody may be near the toe of a spoil bank where sliding could endanger them.",
+      "Filling the cracks hides the warning while the dozers stay on the moving mass.",
       "Pushing spoil to the toe now puts machines and people right in the slide's path.",
       "The far end still loads the same wet mass and keeps people on it.",
     ],
@@ -87,7 +87,7 @@ export const U5L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "While overburden is being removed, what does Indian coal law say about the topsoil?",
-    options: ["Mix it into the dump to bind the spoil", "Leave it in place as a cushion", "Stack it separately to cover reclaimed land", "Send it to the tailings pond"],
+    options: ["Mix it into the dump to bind the spoil", "Leave it in place as a cushion", "Stack it apart for later reclamation", "Send it to the tailings pond"],
     answer: 2,
     why: [
       "Mixed in, it is lost for reclamation, and the law asks for it to be kept apart.",

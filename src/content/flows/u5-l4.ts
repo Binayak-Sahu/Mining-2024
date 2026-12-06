@@ -4,7 +4,7 @@ import type { FlowScreen } from "@/lib/types";
 export const U5L4_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A loaded dumper climbs the same ramp twice: once on a graded, firm surface, once after rain has left it soft and rutted. Same engine, same load. What happens the second time?",
+    q: "A dumper climbs the same ramp twice: firm and graded, then soft and rutted after rain. Same engine and load. What happens the second time?",
     options: ["Speed hardly changes: the grade is the same", "It climbs clearly slower", "It climbs faster: wet tyres grip better", "It stops: no truck can climb a wet ramp"],
     answer: 1,
     why: [
@@ -51,7 +51,7 @@ export const U5L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why are the steepness and the length of a loaded downgrade both limited?",
-    options: ["Long ramps make drivers lose concentration", "Climbing empty trucks would be too slow", "The dump would fill too quickly", "Retarders overheat from grade and length combined"],
+    options: ["Long ramps make drivers lose concentration", "Climbing empty trucks would be too slow", "The dump would fill too quickly", "Retarders overheat on steep, long grades"],
     answer: 3,
     why: [
       "Driver attention is not the reason the manual gives for the limit.",
@@ -79,7 +79,7 @@ export const U5L4_FLOW: FlowScreen[] = [
     scene: "A new 1.5 km loaded downgrade is too narrow for a runaway to be steered safely to a stop. You must add a runaway provision before trucks use it.",
     claimBy: "The contractor",
     claim: "Make a short, hard-packed ramp at the bottom. A firm surface stops a truck best.",
-    options: ["An escape lane uphill, in deep loose material", "A hard-packed level pad at the foot of the ramp", "Extra speed-limit boards along the whole ramp", "A row of large boulders along the road centre"],
+    options: ["Escape lane uphill, in deep loose material", "A hard-packed level pad at the ramp foot", "Extra speed-limit boards along the whole ramp", "A row of large boulders along the road centre"],
     answer: 0,
     why: [
       "Escape lanes slow a runaway mainly by their reverse grade, and they work best when rolling resistance is high: deep, poorly compacted, loose material.",
@@ -93,13 +93,13 @@ export const U5L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why is a haul road built with a cross slope?",
-    options: ["To help trucks turn at junctions", "To let the edge berm drain itself", "To run water off to the side drain", "To make the wearing surface thinner"],
-    answer: 2,
+    options: ["To help trucks turn at junctions", "To let the edge berm drain itself", "To make the wearing surface thinner", "To run water off to the side drain"],
+    answer: 3,
     why: [
       "Banking on curves is superelevation; cross slope serves the straight road.",
       "The berm is not what the slope serves; the slope serves the running surface.",
-      "Cross slope sends water to the drain. Good drainage alone can cut haul-road maintenance cost by 20 to 30 %.",
       "Cross slope is a shape of the surface, not a change in its layers.",
+      "Cross slope sends water to the drain. Good drainage alone can cut haul-road maintenance cost by 20 to 30 %.",
     ],
     concept: "Cross slope feeds the drain",
     src: ["nptel-smt", "usbm-ic8758"],
@@ -107,7 +107,7 @@ export const U5L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A haul road runs along a bench edge above a water-filled sump. What edge protection does DGMS ask for?",
-    options: ["Reflective posts at intervals", "A berm or parapet wall along it", "A lower speed limit only", "Nothing, if the road is lit"],
+    options: ["Reflective posts at intervals", "A berm or parapet wall", "A lower speed limit only", "Nothing, if the road is lit"],
     answer: 1,
     why: [
       "Posts mark an edge but do not stop a truck from leaving it.",
