@@ -250,7 +250,7 @@ export const U1: Unit = {
           hotspots: [
             { x: 67, y: 136, title: "Strike line", body: "Intersection of the bed with a horizontal plane. Level galleries in a dipping seam are driven along strike." },
             { x: 87, y: 168, title: "True dip direction", body: "At right angles to strike, down the steepest slope. Entries driven along it get the steepest grade; turning them off it eases haulage." },
-            { x: 61, y: 78, title: "Section line at angle β", body: "Any oblique line — a cross-measure drift, a borehole section, a haul road — sees only the apparent dip." },
+            { x: 61, y: 78, title: "Section line at angle β", body: "Any oblique line in the bed plane, such as a haul road, climbs at only the apparent dip." },
             { x: 330, y: 150, title: "Apparent dip in section", body: "tan α = tan δ · sin β. At β = 90° (dip direction) α = δ; at β = 0° (strike) α = 0." },
           ],
           drawers: [
@@ -275,7 +275,7 @@ export const U1: Unit = {
         {
           kind: "sim",
           title: "Halve the gradient",
-          brief: "A 40° seam is too steep for a conveyor. Swing the drivage direction so the road sees exactly half the true dip.",
+          brief: "A 40° seam gives steep haulage grades. Swing the drivage direction so the road sees exactly half the true dip.",
           sim: "u1-dip",
           start: { delta: 40, beta: 80 },
           goal: { text: "With δ = 40°, set β so apparent dip ≈ 20°", test: (p, o) => p.delta === 40 && Math.abs(o.alpha - 20) < 0.5 },
@@ -347,7 +347,7 @@ export const U1: Unit = {
               prompt: "What went wrong geologically?",
               options: [
                 { text: "True dip steepened across the roll, so the diagonal's apparent dip increased", correct: true, why: "Dip can change from place to place, and α depends on δ: a local steepening raises the road gradient for the same β." },
-                { text: "Strike rotated 90°, making the road level", why: "A level road cannot cause a runaway." },
+                { text: "Strike turned so the road lies along it, making the road level", why: "A level road cannot cause a runaway." },
                 { text: "Seam thinning reduced friction", why: "Seam thickness does not govern gradient." },
               ],
             },
@@ -357,7 +357,7 @@ export const U1: Unit = {
               options: [
                 { text: "Stop haulage and fit stop-blocks, runaway switches and back-stays for the real gradient before restart", correct: true, why: "CMR 2017 has the overman ensure stop-blocks, runaway switches and other safety devices are fixed and used, with drags or back-stays behind tubs going up inclines." },
                 { text: "Resume haulage with a warning sign", why: "Signs do not arrest a runaway; this exposes persons to danger." },
-                { text: "Reduce tub load by 10 % and continue", why: "Lighter tubs still run away on 1 in 3.5." },
+                { text: "Reduce tub load by 10 % and continue", why: "Only the devices the regulation names are shown to arrest a runaway; a lighter load is not one of them." },
               ],
             },
           ],
@@ -378,7 +378,7 @@ export const U1: Unit = {
           title: "Faults move the seam — geometry tells you where",
           lines: [
             "The coal face suddenly hits stone. Is the seam above you or below? The type of fault already tells you.",
-            "In a normal fault the hanging wall moves down (extension); in a reverse or thrust fault it moves up (compression).",
+            "In a normal fault the hanging wall moves down (extension); in a reverse fault it moves up; thrusts form under compression.",
             "Throw is the vertical offset; heave is the horizontal one. Normal faults leave a barren gap in plan; reverse faults create an overlap with the seam repeated.",
           ],
           sim: "u1-fault",
@@ -390,7 +390,7 @@ export const U1: Unit = {
           ],
           drawers: [
             { q: "Why do normal faults form?", a: "Under tension. Where normal faults occur together, the principal stress across the fault planes is tensional and the hanging wall moves down. Normal faults are usually high-angle and border the dropped and raised blocks called grabens and horsts." },
-            { q: "Why are faults hazardous underground?", a: "Roof is often unstable along the fracture zone beside a fault. Faults carry water from aquifers they cut, and can channel methane or dam it behind them. Drill holes near the fault to fix its position and offset, and plan extra support." },
+            { q: "Why are faults hazardous underground?", a: "Roof is often unstable along the fracture zone beside a fault. Faults carry water from aquifers they cut, and can channel methane or dam it behind them. Drill holes near the fault to fix its position and offset." },
             { q: "Strike-slip faults?", a: "Movement is horizontal along strike: no throw, but the seam is shifted sideways in plan. Recognised by horizontal slickensides." },
           ],
           codex: {
@@ -416,7 +416,7 @@ export const U1: Unit = {
           brief: "A reserve report claims a 10 m double-seam zone along a thrust. Reproduce it.",
           sim: "u1-fault",
           goal: { text: "Reverse fault with heave = 10 ± 0.5 m", test: (p, o) => p.type === 1 && Math.abs(o.heave - 10) <= 0.5 },
-          insight: "Low-angle thrusts produce large heave for small throw — a vertical borehole within the heave zone cuts the same seam twice, inflating apparent reserves if not recognised.",
+          insight: "Low-angle thrusts produce large heave for small throw — a vertical borehole within the heave zone cuts the same seam twice.",
           concept: "Reverse fault overlap",
         },
         {
@@ -428,7 +428,7 @@ export const U1: Unit = {
           question: "Where is the seam on the other side?",
           options: ["Higher — drive up", "Lower — drive down by about the throw", "Same level — it is a strike-slip", "Seam has ended"],
           answer: 1,
-          optionWhy: ["'Higher' is the reverse-fault answer; in a normal fault the hanging wall is dropped down.", "", "Dip-slip movement shows as throw; a pure strike-slip fault would leave the seam at the same level, which is not this case.", "Faults displace seams; they do not end them. Drivage across the fault finds it again."],
+          optionWhy: ["'Higher' is the reverse-fault answer; in a normal fault the hanging wall is dropped down.", "", "Dip-slip movement shows as throw; a pure strike-slip fault would leave the seam at the same level, which is not this case.", "In a normal fault the seam is displaced, not lost: it lies lower by about the throw. Drivage across the fault finds it again."],
           explain: "Normal faults drop the hanging wall. From the footwall you look down by the throw (~13 m here) and expect a barren gap of the heave width in plan.",
           concept: "Locating displaced seam",
         },
@@ -504,7 +504,7 @@ export const U1: Unit = {
           kind: "theory",
           title: "The core box is the rock's report card",
           lines: [
-            "Two boreholes, same rock type: one core comes up in metre-long sticks, the other as gravel. Only one will stand as an open roof.",
+            "Two boreholes, same rock type: one core comes up in metre-long sticks, the other as gravel. Which rock would you trust?",
             "Core drilling brings the rock up as cylinders; the logger records the natural breaks, as fracture spacing and as RQD.",
             "RQD, the percentage of a core run made of intact pieces longer than 10 cm, turns the core log into a number and feeds RMR and Q.",
           ],
@@ -522,9 +522,9 @@ export const U1: Unit = {
           codex: {
             id: "u1-rqd",
             title: "RQD & core logging",
-            bullets: ["RQD = Σ(pieces ≥ 10 cm) / run length × 100", "Natural joints only — mechanical breaks ignored", "RQD classes: <25 very poor · 25–50 poor · 50–75 fair · 75–90 good · >90 excellent", "Core recovery = recovered / drilled × 100", "Input to RMR (max 20 pts) and Q (RQD/Jn)"],
+            bullets: ["RQD = Σ(pieces > 10 cm) / run length × 100", "Natural joints only — mechanical breaks ignored", "RQD classes: <25 very poor · 25–50 poor · 50–75 fair · 75–90 good · >90 excellent", "Core recovery = recovered / drilled × 100 (the sim's definition)", "Input to RMR (max 20 pts) and Q (RQD/Jn)"],
             formulas: [
-              { expr: "RQD = 100·Σℓ(≥0.1 m) / L", meaning: "Deere's rock quality designation" },
+              { expr: "RQD = 100·Σℓ(>0.1 m) / L", meaning: "Deere's rock quality designation" },
               { expr: "RQD ≈ 100 e^(−0.1λ)(0.1λ + 1)", meaning: "Priest–Hudson, λ joints per metre" },
               { expr: "RQD ≈ 115 − 3.3·Jv", meaning: "Palmström, Jv joints per m³" },
             ],
@@ -534,7 +534,7 @@ export const U1: Unit = {
           flowSummary: [
             "RQD adds up intact core pieces longer than 10 cm and divides by the core run; only natural breaks count, and the result depends on the hole's direction.",
             "RQD measures fracturing, not full rock mass strength; it is barely sensitive at wide spacing and best in broken core, and it feeds RMR and Q.",
-            "Log RQD and photograph core before splitting; widely spaced holes miss roof defects, and exploration holes must be sealed and recorded.",
+            "Log RQD and photograph core before splitting; widely spaced holes miss roof defects, and methane exploration holes must be sealed and recorded.",
           ],
         },
         {
@@ -553,17 +553,17 @@ export const U1: Unit = {
           question: "What happens to the logged RQD?",
           options: ["It falls — more pieces under 10 cm", "Unchanged — mechanical breaks are fitted back and ignored", "It rises", "The run must be rejected"],
           answer: 1,
-          optionWhy: ["Breaks caused by drilling and handling are not natural joints; counting them would make RQD a test of the driller.", "", "Nothing about extra mechanical breaks can add sound core length.", "Handling breaks are normal; the logger fits the pieces back together. The run stays valid."],
-          explain: "Only natural discontinuities count. Fresh irregular breaks are reassembled during logging.",
+          optionWhy: ["Breaks caused by drilling and handling are not natural joints; counting them would make RQD a test of the driller.", "", "Nothing about extra mechanical breaks can add sound core length.", "Handling breaks are identified and ignored; the run stays valid."],
+          explain: "Only natural discontinuities count. Fresh breaks are identified and ignored.",
           concept: "RQD logging rules",
         },
         {
           kind: "equation",
           title: "Forge Deere's RQD",
           intuition: ["RQD rises with the total length of sound pieces", "It is normalised by the drilled run length", "Expressed as a percentage"],
-          target: ["RQD", "=", "100", "·", "Σℓ≥10cm", "/", "L_run"],
+          target: ["RQD", "=", "100", "·", "Σℓ>10cm", "/", "L_run"],
           distractors: ["Σℓ<10cm", "L_core", "·"],
-          formula: { expr: "RQD = 100·Σℓ(≥10 cm) / L_run", meaning: "Fraction of the run made of sound pieces at least 10 cm long.", vars: "L_run = drilled length (lost core counts as zero)" },
+          formula: { expr: "RQD = 100·Σℓ(>10 cm) / L_run", meaning: "Fraction of the run made of sound pieces longer than 10 cm.", vars: "L_run = drilled length (lost core counts as zero)" },
           concept: "RQD formula",
         },
         {
@@ -572,11 +572,11 @@ export const U1: Unit = {
           problem: "A 1.5 m NX run recovers natural pieces of 25, 8, 12, 5, 30, 9, 18, 4 and 21 cm.",
           givens: [
             { sym: "L", label: "run length", value: 150, unit: "cm" },
-            { sym: "sound", label: "Σ pieces ≥ 10 cm (25+12+30+18+21)", value: 106, unit: "cm" },
+            { sym: "sound", label: "Σ pieces > 10 cm (25+12+30+18+21)", value: 106, unit: "cm" },
             { sym: "rec", label: "Σ all pieces", value: 132, unit: "cm" },
           ],
           steps: [
-            { prompt: "Core recovery", answer: (132 / 150) * 100, unit: "%", hint: "rec/L*100", explain: "88 % — 18 cm lost." },
+            { prompt: "Core recovery (the sim's definition)", answer: (132 / 150) * 100, unit: "%", hint: "rec/L*100", explain: "88 % — 18 cm lost." },
             { prompt: "RQD", answer: (106 / 150) * 100, unit: "%", hint: "sound/L*100", explain: "70.7 % — Fair (50–75)." },
           ],
           concept: "RQD numerical",
@@ -598,7 +598,7 @@ export const U1: Unit = {
               label: "Diagnosis",
               prompt: "Why is this borehole dangerous?",
               options: [
-                { text: "An unsealed borehole is a conduit connecting the workings to aquifers, gas-bearing seams or old workings", correct: true, why: "That is why CMR 2017 requires exploration holes to be sealed or plugged against gas and liquid." },
+                { text: "An unsealed borehole is a conduit connecting the workings to a path for gas and liquid", correct: true, why: "That is why CMR 2017 requires methane exploration holes to be sealed or plugged against gas and liquid." },
                 { text: "Boreholes weaken the pillar", why: "The water and gas issuing at the face show the hazard here is the open connection." },
                 { text: "It is harmless once drilling is complete", why: "An unsealed hole stays a path for gas and water; that is why holes must be sealed." },
               ],
@@ -607,13 +607,13 @@ export const U1: Unit = {
               label: "Statutory action",
               prompt: "With 1.4 % CH₄ at the face, you…",
               options: [
-                { text: "Cut off power (gas > 1.25 %, Reg. 169), withdraw persons, inform the Manager, seal the hole and put it on the plans", correct: true, why: "Electricity must be cut off where district gas exceeds 1.25 % (Reg. 169) and persons withdrawn where gas is detected (Reg. 166); exploration holes must be sealed and shown on the plans." },
-                { text: "Continue cutting but post a gas-tester at the face", why: "1.4 % CH₄ exceeds the electrical cut-off limit; continuing is a violation." },
+                { text: "Cut off power (gas > 1.25 %, Reg. 169), withdraw persons, seal the hole and put it on the plans", correct: true, why: "Electricity must be cut off where district gas exceeds 1.25 % (Reg. 169) and persons withdrawn where gas is detected (Reg. 166); exploration holes must be sealed and shown on the plans." },
+                { text: "Continue cutting but post a gas-tester at the face", why: "1.4 % CH₄ exceeds the limit at which electricity must be cut off, so work cannot simply continue." },
                 { text: "Plug the hole with wooden pegs and carry on cutting", why: "Gas above the electrical cut-off limit stops the work first, and the hole needs an effective seal, not a peg." },
               ],
             },
           ],
-          debrief: "Every exploration borehole within the lease must be sealed and shown on the plans — exploration geology becomes a ventilation and inundation hazard if it is forgotten.",
+          debrief: "CMR 2017 requires boreholes drilled for methane exploration to be sealed or plugged and recorded on the plans — exploration geology becomes a ventilation and inundation hazard if it is forgotten.",
           concept: "Borehole sealing & plans",
         },
       ],

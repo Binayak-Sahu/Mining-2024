@@ -75,7 +75,7 @@ export const U1L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Faults carry water and gas. Where one cuts an aquifer, water can flow down into the workings. A large fault can also dam gas behind it, so ramping into the displaced seam may release a sudden burst; cross-measure boreholes can drain it first.",
+    text: "Faults carry water and gas. Where one cuts an aquifer, water can flow down into the workings. A large fault can also dam gas behind it, so ramping into the displaced seam may release a burst; cross-measure boreholes can penetrate the fault zone.",
     src: ["u1-usbm-ic9370", "u1-ic9486-ch7"],
   },
   {

@@ -37,7 +37,7 @@ export const U1L5_FLOW: FlowScreen[] = [
     goal: (_p, o) => o.rqdT < 90,
     // Full recovery throughout: only the joint frequency changes.
     couple: (p) => ({ ...p, rec: 100 }),
-    after: "About five times the joints, and RQD fell by only a few points. Where fractures are widely spaced RQD is not very sensitive, so fracture spacing is used instead.",
+    after: "About five times the joints, and RQD fell by only about ten points. Where fractures are widely spaced RQD is not very sensitive, so fracture spacing is used instead.",
     src: ["u1-cmrr-2003"],
   },
   {
@@ -48,7 +48,7 @@ export const U1L5_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "A high RQD means the rock mass is strong.",
-    truth: "RQD is essentially a measure of fracturing; it does not fully describe rock mass competence. That is why RMR and Q use it as one input alongside others such as rock strength.",
+    truth: "RQD is essentially a measure of fracturing; it does not fully describe rock mass competence. That is why RMR uses it as one input alongside others, such as rock strength.",
     visual: { sim: "u1-rqd", params: { lambda: 3, rec: 100 } },
     src: ["usbm-caving-1984", "u1-hoek-ch3"],
   },
@@ -105,14 +105,14 @@ export const U1L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Exploration drilling in a mine area is finished. What does CMR 2017 require for the boreholes?",
+    q: "Methane exploration drilling in a coal mine is finished. What does CMR 2017 require for those boreholes?",
     options: ["Leave them open for later water checks", "Seal or plug them and record each hole", "Record them only if gas was found", "Plug only holes deeper than the seam"],
     answer: 1,
     why: [
       "Open holes are what the rule exists to prevent: they must be sealed against gas and liquid.",
       "Holes must be effectively sealed or plugged, and plans must record each hole's diameter, depth, direction, water and gas.",
       "Every hole is recorded, whatever it met.",
-      "The duty covers all exploration holes, not a chosen depth.",
+      "The duty covers all methane exploration holes, not a chosen depth.",
     ],
     concept: "Exploration boreholes are sealed and recorded",
     src: ["cmr-2017"],
