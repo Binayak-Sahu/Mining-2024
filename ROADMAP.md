@@ -94,6 +94,33 @@ No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Met
 | G32 | — | Dragline, shovel and excavator operators (not trucks, tippers or dumpers): inspect and test the machine at the start of the shift and record it; do not move or operate it when persons are in endangering proximity; do not swing the bucket over passing haulage units or over the cab of units being loaded. | CMR 2017 Reg. 62(a), (g), (h), Gazette p. 192 | u5-l2 Overman situation, swipe card |
 | G33 | — | Truck, tipper and dumper operators: do not drive too fast; when approaching stripping or loading equipment, sound the audible warning signal and do not pass until a signal is returned; do not reverse without a clear view behind and a warning signal; the driver ensures the vehicle is not overloaded. | CMR 2017 Reg. 63(1)(d), (e), (h), 63(2), Gazette p. 192 | u5-l3 check + Manager situation, numeric stage |
 
+**Phase 16 run 7 (2026-12-06): proposed NEW entries for `src/content/statutes.ts`** (none exist today unless noted). Sources: `sources/CMR 2017.txt` (G.S.R. 1449(E)), G.S.R. 985(E) and the DGMS circular compilation in `sources/`. The flows teach these rules without the values or regulation numbers below. Same note as run 6: please confirm each is unchanged under the OSH (Central) Rules 2026 before approving.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G34 | `danger-zone` entry: "regulation number not re-confirmed" | Cite CMR 2017 Reg. 196(2)(b) for the 500 m danger zone (warning and shelter); add 196(2)(c): persons posted at both ends of a public road or railway inside the zone; 196(3): where another owner's permanent structure lies in the zone, charge per delay and per round fixed by the Chief Inspector on a scientific study. | CMR 2017 Reg. 196 | u4-l5 Safety Officer situation |
+| G35 | — | Misfires: wait 5 min after disconnecting the supply; fence (red flag in opencast); no second charge; relieving hole ≥ 30 cm away, bored with a shot-firer present; faulty cable/connection exception; bound record book; next shift's shot-firer told; opencast misfire plan. | CMR 2017 Reg. 204(1)–(7) | u4-l4 Overman situation, u2-l2 crisis |
+| G36 | — | Never remove stemming from, or bore out or deepen, a charged hole or socket. | CMR 2017 Reg. 192(18) | u4-l4, u2-l2, u2-l4 |
+| G37 | — | No re-entry after firing until fumes clear and the shot-firer has examined the place; in opencast no all-clear while a misfire remains. | CMR 2017 Reg. 203 | u4-l2 Shotfirer situation |
+| G38 | — | Only permitted explosives below ground (coal mines). | CMR 2017 Reg. 198 | u4-l2 check |
+| G39 | — | Respirable dust limit 2 mg/m³ (or 10/%SiO₂), monthly sampling, cessation rule; drilling dust control with water turned on before air. | CMR 2017 Reg. 143(2), (10), 143(13)(b) | u4-l1 Engineer situation, u5-l7 Safety Officer situation |
+| G40 | — | Opencast blasting conditions: check for unexploded charges; no drilling in old hole butts (paras 6–7); record charge per delay, PPV, frequency, air overpressure and flyrock distance (para 29); same-day and daylight firing. | G.S.R. 985(E) | u4-l4, u4-l5 |
+| G41 | — | Haul-road gradient not steeper than 1 in 16 (6.25 %). (The `u5-haul` sim readout already shows "1 in 16"; the u5-l4 exercise now uses a 6 % exercise limit and the U5 boss still says "1 in 16".) | DGMS (Tech) Circ. 06/2020 para 14.1.5(c), compilation p. 84 | u5-l4 |
+| G42 | — | Spoil banks: ≤ 37.5° unless a scientific study and the Regional Inspector's order allow steeper; over 30 m benched, no bench over 30 m, overall ≤ 1V:1.5H; toe ≥ 100 m from openings, railways, roads and buildings, and fenced; topsoil stacked separately. | CMR 2017 Reg. 108(1), (2), (4)–(7), Gazette p. 219 | u5-l5 Surveyor situation, u3-l6 |
+| G43 | — | Real-time monitoring of dumps higher than 60 m; opencast slopes: minimum FoS 1.50 permanent, 1.30 others. | DGMS Circ. (Tech) 02/2022 (vi); DGMS 2020 slope guidelines §3.2 | u5-l5, u3-l6, u3-l8 |
+| G44 | — | Notice at least 30 days before abandonment or closure (stops over 60 days); notice within 7 days after; unforeseen stop notified forthwith. OSH (Central) Rules 2026 r. 4 / Form VII cessation notice: not re-verified this run. | CMR 2017 Reg. 5(1), (3) | u5-l8 DGMS Inspector situation |
+| G45 | — | Systematic Support / Strata Control and Monitoring Plan: support plan by scientific study, type/specification/interval per working place, revised when conditions change, copy to the Regional Inspector (who may order changes), covers monitoring and temporary support. | CMR 2017 Reg. 123(1)(a), (2), (3), (6), Gazette p. 224 | u3-l1, u3-l3, u3-l4, u3-l4 stage 6, u3-l8 |
+| G46 | — | Sirdar withdraws persons and fences off a danger he cannot remove at once. | CMR 2017 Reg. 48(3), Gazette p. 186 | u3-l1 crisis, u3-l4 Sirdar situation, u3-l5 crisis |
+| G47 | — | Roof bolts securely fixed. | CMR 2017 Reg. 124(17), Gazette p. 226 | u3-l4 research only |
+| G48 | — | Subsided ground fenced; a bump is a dangerous occurrence to be reported; avoidance of danger. | CMR 2017 Regs 128(3), 8(1)(b)(viii), 130 | u3-l7 |
+| G49 | — | Shafts and outlets: kept secure; lining within 6 m of the bottom (20 m with rings); surface water channelled away; outlets examined every 7 days; bottom covering within 22.5 m; a competent person in a sinking shaft, sides examined after each round. (Outlet distances overlap G26.) | CMR 2017 Regs 72(2)–(4), 75(1), 84(7)(b), 129(9) | u2-l1, u2-l2 |
+| G50 | — | Stone drifts: clean to 1.2 m before drilling; sockets treated as misfires. | CMR 2017 Reg. 205 | u2-l4 Shotfirer situation |
+| G51 | — | The underground plan shows direction and rate of dip and every fault's throw and hade. | CMR 2017 Reg. 65(1)(b)(iv), (vi), PDF p. 36 | u1-l3, u1-l4 |
+| G52 | — | Work approaching a fault through a wet upper seam needs a scheme of working; on abnormal seepage stop and inform the Chief and Regional Inspectors; advance only behind centre and flank boreholes (60 m, 2.4 m, 5 m intervals, 3 m ahead). Overlaps G11–G14. | CMR 2017 Reg. 150(2)(iii), (6), (7), PDF pp. 85–86 | u1-l4 Manager situation, crisis |
+| G53 | — | Methane-exploration boreholes sealed or plugged and recorded (diameter, depth, direction, water, gas) unless needed further. | CMR 2017 Reg. 219(3)–(4) (Chapter XVI), PDF p. 111 | u1-l5 check, crisis |
+
+Not proposed, for the owner: the `ppv` entry cites DGMS TC 7/1997, which is not in `sources/`; adding it would let the PPV values be verified.
+
 ## Service-worker change (do-not-touch exception): APPROVED by the owner 2026-11-26, applied in the 14.5 hotfix
 - **Found (Phase 14.5 hotfix, real repro):** `public/sw.js` serves RSC payloads (`*.txt`) cache-first with `ignoreSearch`. After a deploy, the new app can be fed payloads from the old build.
   - The Sim Lab symptom is fixed without touching the SW: the picker no longer navigates.
@@ -252,44 +279,44 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] u5-l1 Pit Geometry & Stripping Ratio (run 6, 2026-12-03)
 - [x] u5-l2 Dragline Cut-and-Cast & Excavator Envelopes (run 6, 2026-12-03)
 - [x] u5-l3 Truck–Shovel Match Factor (run 6, 2026-12-03). Owner decision open: the `u5-match` sim rounds bucket passes up (`Math.ceil`), which can overload a truck; the source truncates. Sim code is frozen in Phase 16.
-- [ ] u5-l4 Haul Road Physics & Design
-- [ ] u5-l5 Waste Dump Stability & Reclamation
-- [ ] g-continuous-opencast (#6, new lesson in u5)
-- [ ] g-environment (#11, new lesson in u5)
-- [ ] g-tailings-closure (#17, new lesson in u5)
+- [x] u5-l4 Haul Road Physics & Design (run 7, 2026-12-06)
+- [x] u5-l5 Waste Dump Stability & Reclamation (run 7)
+- [x] g-continuous-opencast → **u5-l6** Rippers, Surface Miners & Continuous Systems (run 7). No sim. Would benefit from a sim: rippability / surface-miner cutting.
+- [x] g-environment → **u5-l7** Mine Environment: Dust, Water & Blasting (run 7). No sim. EIA/EMP, noise and discharge standards not covered (moef.gov.in, parivesh.nic.in, cpcb.nic.in, indiacode blocked or timed out). Would benefit from a sim: haul-road dust / PPV at houses.
+- [x] g-tailings-closure → **u5-l8** Tailings Dams & Mine Closure (run 7). No sim. Would benefit from a sim: tailings raising methods and phreatic line.
 
 **U4**
-- [ ] u4-l1 Rock Drilling Mechanics
-- [ ] u4-l2 Explosive Thermochemistry & Detonation Physics
-- [ ] u4-l3 Fragmentation: Kuz-Ram
-- [ ] u4-l4 Delay Timing, NONEL Sequencing & Misfires
-- [ ] u4-l5 Ground Vibration, Airblast & Flyrock
+- [x] u4-l1 Rock Drilling Mechanics (run 7)
+- [x] u4-l2 Explosive Thermochemistry & Detonation Physics (run 7). Owner finding: `u4-explosive` sim labels borehole pressure PD/2 and fails ANFO below 40 mm; IC 8925 contradicts both (sim frozen).
+- [x] u4-l3 Fragmentation: Kuz-Ram (run 7). Kuz-Ram exponents dropped (Cunningham 2005 at wits.ac.za blocked).
+- [x] u4-l4 Delay Timing, NONEL Sequencing & Misfires (run 7)
+- [x] u4-l5 Ground Vibration, Airblast & Flyrock (run 7). `u4-vibe` airblast formula unsourced (sim frozen).
 
 **U3**
-- [ ] u3-l1 In-situ Stress & the Kirsch Solution
-- [ ] u3-l2 Failure Criteria
-- [ ] u3-l3 Rock Mass Classification
-- [ ] u3-l4 Roof Bolting
-- [ ] u3-l5 Pillar Design
-- [ ] u3-l6 Opencast Slope Stability
-- [ ] u3-l7 Subsidence, Rockbursts & Coal Bumps
-- [ ] g-ground-instrumentation (#12, new lesson in u3)
-- [ ] g-mine-geomech-design (#19, screens in u3-l4)
-- [ ] g-numerical-geomech (#22, new lesson in u3)
+- [x] u3-l1 In-situ Stress & the Kirsch Solution (run 7)
+- [x] u3-l2 Failure Criteria (run 7)
+- [x] u3-l3 Rock Mass Classification (run 7). Equation stage now assembles Barton's Q (RMR–Q correlation unsourced). `u3-rmr` sim still shows unsourced Q/GSI conversions and a CMRI-ISM caption (sim frozen).
+- [x] u3-l4 Roof Bolting (run 7)
+- [x] u3-l5 Pillar Design (run 7). CMRI/Sheorey dropped (czasopisma.pan.pl blocked); Salamon–Munro 7.176 MPa constant labelled as the sim's assumption.
+- [x] u3-l6 Opencast Slope Stability (run 7)
+- [x] u3-l7 Subsidence, Rockbursts & Coal Bumps (run 7)
+- [x] g-ground-instrumentation → **u3-l8** Ground-Control Instrumentation & Monitoring (run 7). No sim. Would benefit from a sim: roof extensometer / wireline alarm.
+- [x] g-mine-geomech-design → **u3-l4 stage 6** Designing a roadway (run 7). No sim. Roadway half only; slope half lives in u3-l6. Would benefit from a sim: intersection span vs bolt length.
+- [x] g-numerical-geomech → **u3-l9** Numerical Modelling in Geomechanics (run 7). No sim. Would benefit from a sim: mesh vs boundary-element comparison.
 
 **U2**
-- [ ] u2-l1 Access Selection & Shaft Pillars
-- [ ] u2-l2 Shaft Sinking Cycle & the Galloway Stage
-- [ ] u2-l3 Special Sinking: Freezing & Cementation
-- [ ] u2-l4 Drift Drill-and-Blast: the Burn Cut
-- [ ] u2-l5 Mechanical Excavation
+- [x] u2-l1 Access Selection & Shaft Pillars (run 7)
+- [x] u2-l2 Shaft Sinking Cycle & the Galloway Stage (run 7)
+- [x] u2-l3 Special Sinking: Freezing & Cementation (run 7)
+- [x] u2-l4 Drift Drill-and-Blast: the Burn Cut (run 7)
+- [x] u2-l5 Mechanical Excavation (run 7)
 
 **U1**
-- [ ] u1-l1 Coal Genesis, Rank & Macerals
-- [ ] u1-l2 Ore Genesis & Supergene Enrichment
-- [ ] u1-l3 True vs Apparent Dip
-- [ ] u1-l4 Faults
-- [ ] u1-l5 Diamond Core Drilling & RQD
+- [x] u1-l1 Coal Genesis, Rank & Macerals (run 7)
+- [ ] [blocked: no reachable source for supergene mechanism or ore-genesis families (run 7). Needs pubs.usgs.gov allowed, or the owner to add NPTEL 105105170 lecture 14 transcript or an open Physical Geology ch. 20 PDF to `sources/`] u1-l2 Ore Genesis & Supergene Enrichment
+- [x] u1-l3 True vs Apparent Dip (run 7)
+- [x] u1-l4 Faults (run 7)
+- [x] u1-l5 Diamond Core Drilling & RQD (run 7)
 - [ ] u1-l6 UNFC Classification & Reserve Estimation
 - [ ] g-coalfields-maps (#16, screens in u1-l1)
 - [ ] g-coal-quality (#27, screens in u1-l1)
