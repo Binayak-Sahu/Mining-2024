@@ -508,3 +508,10 @@ Run `npm run audit:svg` after any diagram change.
 - Stops: what-management-is, organisation, planning-decisions, personnel, motivation, leadership-groups, wages-welfare, work-study, csr-economic. 17 of 31 visible.
 - `extract-law.mjs` reads optional `titles` in `mgmt-sourced.json` so narrowed stops carry honest titles.
 - 14 stops remain hidden (no source or link-only); see ROADMAP 17D.
+
+## Phase 16 run 7 — 29 sourced flows across U5, U4, U3, U2, U1 (2026-12-06)
+- Content only. No component, store, sim or service-worker code changed; no stage reordered; hotspot x/y untouched.
+- New flow files: `src/content/flows/u5-l4…l8`, `u4-l1…l5`, `u3-l1…l9`, `u3-l4-s6`, `u2-l1…l5`, `u1-l1`, `u1-l3`, `u1-l4`, `u1-l5`. New sim-less theory stages appended: u5-l6, u5-l7, u5-l8 (end of U5), u3-l8, u3-l9 (end of U3), u3-l4 stage 6 (end of u3-l4).
+- Research files `research/<id>.md` for each, with "Legacy text reconciled" and "Independent fact-check (fact-checker agent, run 7)" sections.
+- Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
+- Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
