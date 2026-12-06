@@ -4,7 +4,7 @@ import type { FlowScreen } from "@/lib/types";
 export const U1L1_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A dolerite dyke cuts through a coal seam. What does the coal right beside the dyke usually look like?",
+    q: "An igneous dyke cuts through a coal seam. What does the coal right beside the dyke usually look like?",
     options: ["Lower rank, softened by the heat", "Unchanged: rank depends only on depth", "Higher rank, and often gassier", "Higher rank, but drained of all gas"],
     answer: 2,
     why: [
@@ -95,7 +95,7 @@ export const U1L1_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Ventilation Officer",
-    scene: "A development heading in a gassy seam will reach a dolerite dyke next week. The district has given steady, low methane readings for months.",
+    scene: "A development heading in a gassy seam will reach an igneous dyke next week. The district has given steady, low methane readings for months.",
     claimBy: "The section in-charge",
     claim: "It is the same seam, so the gas near the dyke will match the rest of the district.",
     options: ["Agree: the seam's gas content is fixed", "Plan for higher gas near the dyke", "Agree, since the dyke rock holds no coal", "Stop all work until the dyke is mined out"],
@@ -104,7 +104,7 @@ export const U1L1_FLOW: FlowScreen[] = [
       "Gas content is not fixed along a seam. Heat from an intrusion raises the coal's rank and generates methane locally.",
       "Coal beside an intrusion can be expected to hold more gas, and a dyke can dam gas behind it. Plan horizontal boreholes from the face through the dyke before mining it.",
       "The dyke itself holds no coal, but the heated coal next to it does, and that coal is the concern.",
-      "The usual remedy is drilling boreholes from the face through the dyke to release gas, not halting the district.",
+      "The usual remedy is drilling horizontal boreholes from the face through the dyke, not halting the district.",
     ],
     concept: "Intrusions raise local gas content",
     src: ["u1-ic9486-ch7"],
@@ -116,7 +116,7 @@ export const U1L1_FLOW: FlowScreen[] = [
     answer: 2,
     why: [
       "The minerals do not vanish; they end up as oxides in the ash, only lighter than before.",
-      "The basis of reporting does not explain it; the weight is lost in the furnace itself.",
+      "Ash is lighter than the minerals because of what happens on burning, not because of how it is reported.",
       "Clays and other hydrated minerals lose their water and give off carbon dioxide when heated, so the ash weighs less than the minerals did.",
       "Unburnt carbon would make the ash heavier, not lighter.",
     ],

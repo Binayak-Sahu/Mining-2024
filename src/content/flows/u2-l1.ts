@@ -11,7 +11,7 @@ export const U2L1_FLOW: FlowScreen[] = [
       "An incline's length grows as depth ÷ sin(gradient), so at depth it becomes the longer, costlier route.",
       "For deep-seated deposits the course makes a vertical shaft the primary access: vertical transport over that depth costs the least.",
       "An adit needs hilly ground with the deposit above the adit level; a plain offers neither.",
-      "A ramp still has to cover the full depth on a gentle grade, so it is even longer than an incline.",
+      "For a deep-seated deposit the course makes the vertical shaft the primary access; a ramp is not among its options.",
     ],
     concept: "Deep deposits need a shaft",
     src: ["u2-nptel-ugdev"],
@@ -54,7 +54,7 @@ export const U2L1_FLOW: FlowScreen[] = [
     start: { hill: 0, D: 150 },
     ask: "Flat ground. Push the seam deeper until the vertical shaft becomes the preferred access.",
     goal: (p, o) => p.hill === 0 && o.best === 2,
-    after: "The incline grows by depth ÷ sin θ for every metre of depth, so past a point the shorter vertical route wins despite its winder.",
+    after: "The incline grows by depth ÷ sin θ for every metre of depth, so past a point the vertical shaft, where transport costs least, wins.",
     src: ["u2-nptel-ugdev"],
   },
   {

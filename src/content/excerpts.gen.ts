@@ -1705,6 +1705,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "it is wiser to move the cut area in the repeated round",
         "location": "Lecture 32, cut location"
+      },
+      {
+        "excerpt": "empty hole is basically act as the free face for this loaded holes",
+        "location": "Lecture 31, burn cut"
       }
     ],
     "u2-nptel-ugdev": [

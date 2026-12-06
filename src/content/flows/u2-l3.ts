@@ -86,7 +86,7 @@ export const U2L3_FLOW: FlowScreen[] = [
     options: ["Sink a caisson from the collar", "Drill ahead and grout the fissures", "Fire heavier rounds to blast through it", "Leave this section unlined"],
     answer: 1,
     why: [
-      "A caisson is a lining sunk from the collar as loose ground is dug from under it; it answers loose ground, not water in fissured rock deep down.",
+      "A caisson is a lining that sinks under its own weight as ground is dug from beneath it; the course describes it for loose ground, whereas grout is injected under pressure to fill joints and cut water flow.",
       "Grout injected under pressure fills the joints and binds the rock, sealing off the water and strengthening the walls.",
       "Blasting harder opens fresh fractures, the opposite of sealing them.",
       "Water from the fissures would keep coming in; the walls need sealing, not exposing.",

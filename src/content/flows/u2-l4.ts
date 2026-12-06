@@ -30,7 +30,7 @@ export const U2L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The rest of the face then follows: cut spreaders widen the cut, stoping holes break the bulk, and the contour holes along roof, walls and floor give the final shape. Those outer holes are designed the same way whichever cut opened the face.",
+    text: "The rest of the face then follows: the face has a cut, cut spreader holes, stoping holes and contour holes along the roof, walls and floor. Those outer holes are designed the same way whichever cut opened the face.",
     visual: { focus: [1, 2] },
     src: ["u2-nptel-dbt", "u2-nptel-ugdev"],
   },

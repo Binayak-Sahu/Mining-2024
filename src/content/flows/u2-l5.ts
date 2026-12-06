@@ -23,7 +23,7 @@ export const U2L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Cutting forces rise roughly in proportion to the rock's compressive strength. Compressive strength and hardness are good indicators of the forces, the specific energy and the bit wear. Stronger rock costs more energy per cubic metre.",
+    text: "Cutting forces rise roughly linearly with the rock's compressive strength. Compressive strength and hardness are good indicators of the forces, the specific energy and the bit wear. Stronger rock costs more energy per cubic metre.",
     visual: { focus: [0] },
     src: ["usbm-ri9193"],
   },
@@ -63,14 +63,14 @@ export const U2L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A tunnel boring machine cuts the full face, a circle only, safely and fast. But it costs ₹100–500 crore and takes five to six months to install, so it pays only on tunnels kilometres long. Roadheaders need no long installation.",
+    text: "A tunnel boring machine cuts the full face, a circle only, and very safely. But it costs ₹100–500 crore and takes five to six months to install, so it pays only on tunnels kilometres long. Roadheaders need no long installation.",
     visual: { focus: [1] },
     src: ["u2-nptel-ugdev"],
   },
   {
     kind: "misconception",
     claim: "A TBM is the obvious machine for a mine's drifts because it is the fastest.",
-    truth: "Mine drifts are rarely long enough to repay a TBM's cost and months of installation, and it cuts only circles. That is why the TBM is not a common excavator in mines, and the roadheader is.",
+    truth: "A TBM cuts only circles and its cost and months of installation suit openings kilometres long; the course calls it not a common excavation system in mines.",
     src: ["u2-nptel-ugdev"],
   },
   {

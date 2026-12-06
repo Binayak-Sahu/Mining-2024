@@ -28,7 +28,7 @@ export const U2: Unit = {
           lines: [
             "A deposit above valley level in a hillside can be reached by a level adit with no hoist at all; the same deposit deep under a plain needs a shaft.",
             "An adit needs hilly ground with the deposit above its level, and drains by gravity with no pumping. Otherwise the choice is a cost sum, and deep deposits need a vertical shaft as the main access.",
-            "Incline length grows as depth ÷ sin(gradient), so at depth the shorter vertical shaft wins despite its winder.",
+            "Incline length grows as depth ÷ sin(gradient), so at depth the vertical shaft, with the cheapest transport, wins.",
           ],
           sim: "u2-access",
           flow: U2L1_FLOW,
@@ -118,7 +118,7 @@ export const U2: Unit = {
           telemetry: [
             { label: "Headgear tilt", value: "Rising", tone: "crit" },
             { label: "Surface crack", value: "12 mm", tone: "warn" },
-            { label: "Permission", value: "None", tone: "crit" },
+            { label: "Pillar status", value: "Breached", tone: "crit" },
           ],
           phases: [
             {
@@ -135,7 +135,7 @@ export const U2: Unit = {
               prompt: "You must…",
               options: [
                 { text: "Stop extraction in the shaft pillar, withdraw persons from the danger, inform the manager and record it", correct: true, why: "A place found dangerous is cleared of persons and fenced, and the manager is told; the pillar is there to support the shaft." },
-                { text: "Finish the current pillar quickly, then stop", why: "Continuing a prohibited activity compounds the violation and the hazard." },
+                { text: "Finish the current pillar quickly, then stop", why: "Every further pillar extracted inside the shaft pillar pushes subsidence closer to the shaft." },
                 { text: "Re-plot the shaft pillar boundary smaller", why: "A smaller line on the plan does not change how far subsidence reaches." },
               ],
             },
@@ -170,7 +170,7 @@ export const U2: Unit = {
           hotspots: [
             { x: 79, y: 127, title: "Galloway stage", body: "Multi-deck platform hung on ropes from surface hoists. The top deck shields the workers; middle decks place forms, concrete and services; the bottom deck can carry a cactus grab." },
             { x: 75, y: 192, title: "Kibble", body: "Bucket hoisted by the sinking winder for muck, supplies and men. The grab fills it; it is lifted off the bottom, steadied and cleaned before hoisting, and tipped at surface." },
-            { x: 264, y: 53, title: "Mucking bottleneck", body: "Rock to be mucked grows with the shaft's area, D² × advance. Two buckets, one filling while the other is hoisted, speed the mucking." },
+            { x: 264, y: 53, title: "Mucking volume", body: "Rock to be mucked grows with the shaft's area, D² × advance. Two buckets, one filling while the other is hoisted, speed the mucking." },
             { x: 300, y: 204, title: "Advance rate", body: "Conventional sinking is slow: US coal shafts averaged about 45 ft (14 m) a month. Sinking and lining at the same time is faster but costly." },
           ],
           drawers: [
@@ -230,7 +230,7 @@ export const U2: Unit = {
           ],
           steps: [
             { prompt: "Loose volume per round", answer: (Math.PI / 4) * 6.9 * 6.9 * 2.4 * 0.85 * 1.6, unit: "m³", hint: "pi/4*D^2*L*eta*s", explain: "37.4 m² × 2.04 m × 1.6 ≈ 122 m³." },
-            { prompt: "Mucking time", answer: ((Math.PI / 4) * 6.9 * 6.9 * 2.4 * 0.85 * 1.6) / 20, unit: "h", hint: "s1/Q", explain: "≈ 6.1 h — half the cycle." },
+            { prompt: "Mucking time", answer: ((Math.PI / 4) * 6.9 * 6.9 * 2.4 * 0.85 * 1.6) / 20, unit: "h", hint: "s1/Q", explain: "≈ 6.1 h of grab time per round." },
           ],
           concept: "Mucking time",
         },
@@ -250,7 +250,7 @@ export const U2: Unit = {
               label: "Diagnosis",
               prompt: "Most probable causes of the misfires?",
               options: [
-                { text: "Water-affected explosive, or a faulty cable or connection", correct: true, why: "Water on a shaft bottom causes misfires unless the explosive resists it; faulty cables and connections are the other cause the rules name." },
+                { text: "Water-affected explosive, or a faulty cable or connection", correct: true, why: "Water on a shaft bottom causes misfires unless the explosive resists it; a faulty cable or connection is the other case the misfire rule treats separately." },
                 { text: "The holes were too short", why: "Short holes cause poor pull, not non-detonation." },
                 { text: "Excessive ventilation", why: "Airflow does not prevent initiation." },
               ],
@@ -259,9 +259,9 @@ export const U2: Unit = {
               label: "Statutory action",
               prompt: "Correct handling?",
               options: [
-                { text: "Fence the place, do no other work there, fire a relieving hole under the shotfirer, then search the muck", correct: true, why: "Only locating and relieving the misfire is allowed; after the relieving shot, the muck is searched for cartridges and detonators." },
-                { text: "Pull the explosive out of the holes with a scraper", why: "Removing explosive from a hole after a misfire is forbidden." },
-                { text: "Drill the misfired hole deeper and re-charge it", why: "A charged hole is never bored out, and a second charge is never placed in a misfired hole." },
+                { text: "Fence the place, do no other work there, fire a relieving hole under the shotfirer, then search the muck (if the cause was a faulty cable or connection, remedy it and fire again instead)", correct: true, why: "Only locating and relieving the misfire is allowed; after the relieving shot, the muck is searched for cartridges and detonators." },
+                { text: "Pull the explosive out of the misfired holes with a scraper, then search the muck for cartridges and detonators", why: "Removing explosive from a hole after a misfire is forbidden." },
+                { text: "Drill the misfired hole deeper and re-charge it, then fire it again with the next round", why: "A charged hole is never bored out, and a second charge is never placed in a misfired hole." },
               ],
             },
           ],
@@ -302,12 +302,12 @@ export const U2: Unit = {
           drawers: [
             { q: "Why Lamé? (Bonus model)", a: "The sim and the bonus stages treat the frozen wall as a thick-walled cylinder under external pressure, using Lamé's formula. It is a teaching model of why deeper water needs a thicker or stronger wall; this lesson's sources give no design formula." },
             { q: "Cementation vs freezing?", a: "Cementation injects grout under pressure into fissures and pores, before sinking and again after lining; it is now the common method. Freezing suits saturated, flowing ground with slow groundwater and an impervious layer below; the course calls it very rare and not practised in India." },
-            { q: "Piling and caissons?", a: "Piling drives interlocking steel piles in a ring and digs out inside them, stage by stage, down to strong rock. In an open caisson the lining sinks under its own weight as ground is dug from beneath; in alternately hard and soft ground it is forced down by hydraulic jacks." },
+            { q: "Piling and caissons?", a: "Piling drives interlocking steel piles in a ring and digs out inside them, stage by stage, down to strong rock. In an open caisson the lining sinks under its own weight as ground is dug from beneath; in alternately hard and soft ground it is forced down by hydraulic arms." },
           ],
           codex: {
             id: "u2-special-sinking",
             title: "Special sinking methods",
-            bullets: ["Freezing: calcium chloride brine in concentric pipes; ice wall anchored in an impervious layer", "Cementation: cement or chemical grout injected under pressure", "Caisson: lining sinks by its own weight (or jacks) in loose ground", "Piling: interlocking steel piles, dig out inside", "Bonus model: frozen wall as a thick cylinder (Lamé)"],
+            bullets: ["Freezing: calcium chloride brine in concentric pipes; ice wall anchored in an impervious layer", "Cementation: cement or chemical grout injected under pressure", "Caisson: lining sinks by its own weight (or hydraulic arms) in loose ground", "Piling: interlocking steel piles, dig out inside", "Bonus model: frozen wall as a thick cylinder (Lamé)"],
             formulas: [
               { expr: "e = r[√(σ/(σ − 2p)) − 1]", meaning: "Lamé frozen-wall thickness" },
               { expr: "e = r[0.29(p/σ) + 2.3(p/σ)²]", meaning: "Domke frozen-wall thickness" },
@@ -351,7 +351,7 @@ export const U2: Unit = {
         {
           kind: "numeric",
           title: "Freeze design at 150 m",
-          problem: "Aquifer base 150 m; lateral pressure gradient 0.013 MPa/m; excavated radius 3.5 m; frozen strength 5 MPa.",
+          problem: "Aquifer base 150 m; lateral pressure gradient 0.013 MPa/m; excavated radius 3.5 m; frozen strength 5 MPa. Take the ring radius as r + 0.55e and a 1.2 m hole spacing as exercise assumptions (not sourced).",
           givens: [
             { sym: "h", label: "depth", value: 150, unit: "m" },
             { sym: "r", label: "radius", value: 3.5, unit: "m" },
@@ -373,7 +373,7 @@ export const U2: Unit = {
             { text: "Freezing cannot be used in saturated, flowing sand.", truth: false, why: "Saturated, flowing ground is exactly where freezing is used, if water flow is slow." },
             { text: "Brine for ground freezing is usually calcium chloride solution.", truth: true, why: "Calcium chloride brine is the usual refrigerant, pumped through concentric pipes." },
             { text: "In the Lamé model, if σ ≤ 2p a thicker frozen wall solves the problem.", truth: false, why: "In that model no thickness is enough; the frozen strength must rise." },
-            { text: "In an open caisson the lining sinks under its own weight as ground is dug from beneath it.", truth: true, why: "That is the sinking-drum (open caisson) process; jacks force it down where friction is high." },
+            { text: "In an open caisson the lining sinks under its own weight as ground is dug from beneath it.", truth: true, why: "That is the sinking-drum (open caisson) process; hydraulic arms force it down where friction is high." },
           ],
           concept: "Special sinking",
         },
@@ -391,8 +391,8 @@ export const U2: Unit = {
           title: "No free face? Make one",
           lines: [
             "Rock breaks easily toward open space, and a drift face has none. The first holes must make their own.",
-            "A drift face is confined on all sides, so the first holes must blast into an empty, large-diameter relief hole.",
-            "Each delay then breaks toward the opening the earlier ones made: cut, cut spreaders, stoping holes, and last the contour holes.",
+            "A drift face is confined on all sides; in a burn cut an empty large-diameter hole acts as the free face for the first charged holes.",
+            "Each hole then breaks toward the opening the earlier ones made: cut, cut spreaders, stoping holes, and last the contour holes.",
           ],
           sim: "u2-burncut",
           flow: U2L4_FLOW,
@@ -520,7 +520,7 @@ export const U2: Unit = {
           title: "Cutting is an energy budget",
           lines: [
             "A roadheader that glides through shale slows sharply on sandstone twice as strong: stronger rock costs more cutting energy.",
-            "Picks and disc cutters break rock out in chips; the energy spent per cubic metre is the specific energy (SE).",
+            "Picks break rock out in chips; the energy spent per cubic metre is the specific energy (SE).",
             "SE rises with rock strength, so the cutting rate falls in hard rock; a roadheader suits soft to medium-hard rock.",
           ],
           sim: "u2-cutting",
@@ -532,12 +532,12 @@ export const U2: Unit = {
           ],
           hotspots: [
             { x: 124, y: 160, title: "Rock strength", body: "Compressive strength indicates the cutting forces, specific energy and bit wear. Abrasivity, linked to quartz content, wears picks out." },
-            { x: 300, y: 106, title: "TBM envelope", body: "Full-face boring with disc cutters, circular openings only. Safe and fast, but costly and months to install, so rare in mines." },
+            { x: 300, y: 106, title: "TBM envelope", body: "Full-face boring, circular openings only. Very safe, but costly and months to install, so not common in mines." },
             { x: 95, y: 195, title: "Machine", body: "Roadheader: boom-mounted head of point-attack picks, cutting part of the face at a time. Continuous miner: a similar machine, the common cutter in coal. TBM: full face, circular." },
             { x: 365, y: 165, title: "Instantaneous cutting rate", body: "The instantaneous cutting rate leaves out lost hours; real advance depends on the hours actually spent cutting. The sim uses ICR = k·P/SE (Bonus model)." },
           ],
           drawers: [
-            { q: "Why is drag-pick cutting limited in hard rock?", a: "Cutting forces rise roughly in proportion to compressive strength, and the quartz in sedimentary rock makes it far more abrasive than coal, so pick wear climbs. Roadheaders suit soft to medium-hard rock; heavy machines are used in hard rock." },
+            { q: "Why is drag-pick cutting limited in hard rock?", a: "Cutting forces rise roughly linearly with compressive strength, and the quartz in sedimentary rock makes it far more abrasive than coal, so pick wear climbs. Roadheaders suit soft to medium-hard rock; heavy machines are used in hard rock." },
             { q: "Raise boring vs blind shaft boring?", a: "Raise boring drills a pilot hole down to the lower level, then a reamer fitted there is pulled upward; cuttings fall to the lower level. It is fast but needs long preparation. Blind drilling bores downward from the surface, with the cuttings removed up the shaft." },
           ],
           codex: {
@@ -617,14 +617,14 @@ export const U2: Unit = {
               options: [
                 { text: "Worn picks rubbing quartz-bearing sandstone make hot spots that ignite methane", correct: true, why: "Frictional ignition comes from worn bits with wear flats making hot spots on sandstone." },
                 { text: "Static electricity from the cable", why: "The ignitions studied come from bits on sandstone, not from cables." },
-                { text: "Spontaneous heating of coal fines", why: "Spontaneous heating is slow; this happened at the picks as they cut." },
+                { text: "Spontaneous heating of coal fines", why: "The ignitions studied come from worn bits on sandstone, and this one occurred at the picks." },
               ],
             },
             {
               label: "Statutory action",
               prompt: "Before re-energising?",
               options: [
-                { text: "Keep power off and report, replace the worn picks and restore spray pressure before cutting again", correct: true, why: "Above 1.25 % gas the district's supply is cut off and reported (CMR 2017 Reg. 169(1)(e)); worn picks and weak sprays are the ignition source to remove." },
+                { text: "Keep power off and report, replace the worn picks and restore spray pressure before cutting again", correct: true, why: "If the inflammable gas in the district exceeds 1.25 %, the supply is cut off and reported (CMR 2017 Reg. 169(1)(e))." },
                 { text: "Bypass the methanometer and finish the cut", why: "That leaves both the gas and the ignition source in place." },
                 { text: "Reduce cutting speed and continue", why: "The gas is above limits and the ignition source persists." },
               ],

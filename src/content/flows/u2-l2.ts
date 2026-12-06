@@ -24,7 +24,7 @@ export const U2L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Two ways to blast the bottom. A full-face round fires the whole bottom at once and suits mechanical mucking. A bench round fires half at a time, so water collects in the lower half as a sump, useful in very wet ground.",
+    text: "A full-face round fires all of it at once and suits mechanical mucking. A bench round fires half the face at a time, confining the muck to one area and leaving a sump for pumping, useful in very wet ground.",
     src: ["u2-usbm-shaft-safety", "u2-nptel-ugdev"],
   },
   {
@@ -98,7 +98,7 @@ export const U2L2_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Cooling is not the purpose the source gives.",
-      "Cleaning the bottom exposes any misfired charges left from the previous blast before drill steel goes near them.",
+      "Cleaning the bottom exposes any misfired charges left from the previous blast before drilling begins.",
       "Dust and fumes are handled by ventilation after the blast, not by this cleaning.",
       "The centre line is kept by plumb line or laser from above, not marked by washing.",
     ],
