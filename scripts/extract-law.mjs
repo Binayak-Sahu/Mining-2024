@@ -42,7 +42,10 @@ const rewrites = fs.existsSync(REWRITES) ? JSON.parse(fs.readFileSync(REWRITES, 
 const SOURCED = { osh: true, cmr: true, rules: true, mgmt: false };
 // Management book (17D): a stop is shown only once it has a re-sourced flow (src/content/mgmtFlows.ts) and is listed here.
 const MGMT_SOURCED_FILE = path.join(path.dirname(REWRITES), "mgmt-sourced.json");
-const MGMT_SOURCED = new Set(fs.existsSync(MGMT_SOURCED_FILE) ? JSON.parse(fs.readFileSync(MGMT_SOURCED_FILE, "utf8")).stops : []);
+const MGMT_JSON = fs.existsSync(MGMT_SOURCED_FILE) ? JSON.parse(fs.readFileSync(MGMT_SOURCED_FILE, "utf8")) : { stops: [] };
+const MGMT_SOURCED = new Set(MGMT_JSON.stops);
+// A re-sourced stop whose lesson teaches a narrower scope than the old title promises gets an honest title here.
+const MGMT_TITLES = MGMT_JSON.titles ?? {};
 const words = (t) => t.trim().split(/\s+/).filter(Boolean).length;
 
 /* ---------- sentence split (never rewords) ---------- */
@@ -144,7 +147,7 @@ function stop(bookId, st) {
   const out = {
     id: st.id,
     ch: st.ch,
-    t: st.t,
+    t: mg && MGMT_TITLES[st.id] ? MGMT_TITLES[st.id] : st.t,
     secs: st.secs,
     tags: mg ? [] : st.tags, // the old map labels are unsourced claims: a re-sourced stop shows none
     cam: st.cam,

@@ -790,6 +790,45 @@ export const LAW_BOOK_META: Record<(typeof LAW_BOOK_ORDER)[number], LawBookMeta>
     "short": "Management",
     "chapters": [
       {
+        "ch": "I",
+        "name": "Management principles",
+        "stops": [
+          "mg-what-management-is",
+          "mg-organisation",
+          "mg-planning-decisions"
+        ]
+      },
+      {
+        "ch": "II",
+        "name": "People: personnel and organisational behaviour",
+        "stops": [
+          "mg-personnel",
+          "mg-motivation",
+          "mg-leadership-groups"
+        ]
+      },
+      {
+        "ch": "III",
+        "name": "Industrial relations, wages and welfare",
+        "stops": [
+          "mg-wages-welfare"
+        ]
+      },
+      {
+        "ch": "IV",
+        "name": "Production and operations",
+        "stops": [
+          "mg-work-study"
+        ]
+      },
+      {
+        "ch": "VIII",
+        "name": "Environment, closure, R&R and CSR",
+        "stops": [
+          "mg-csr-economic"
+        ]
+      },
+      {
         "ch": "IX",
         "name": "Accidents and safety management",
         "stops": [

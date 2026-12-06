@@ -1,0 +1,145 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop, "What management is, and the schools behind it" (re-sourced in 17D). Taught from OpenStax Principles of Management ch. 1 and 3 only; no statutory claim. Every claim traces to research/mg-what-management-is.md. */
+export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
+  topic: "What managers do and the main schools of management thought",
+  summary: [
+    "Managers plan, organize, direct and control; much of their work is talking and listening, grouped by Mintzberg into interpersonal, informational and decisional roles.",
+    "Taylor, Fayol and Weber each sought logical systems at a different level of management; human relations later added attitudes and social factors.",
+    "Systems thinkers saw firms as open to their environment; the contingency school held that no universal rules exist, and evidence-based management favours tested practice.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "Henri Fayol, a French mining executive, set out five functions of management. Which list is it?",
+      options: [
+        "Planning, organizing, staffing, controlling, directing",
+        "Planning, budgeting, recruiting, reporting, auditing",
+        "Forecasting, drilling, blasting, loading, transporting",
+        "Selecting, training, timing, rewarding, promoting workers",
+      ],
+      answer: 0,
+      why: [
+        "The source gives Fayol's five functions as planning, organizing, staffing, controlling and directing.",
+        "Fayol's functions describe what managers do day to day; they are not these accounting steps.",
+        "These are mining operations, not management functions.",
+        "These are tools for managing workers, not Fayol's list of functions.",
+      ],
+      concept: "Fayol's five functions of management",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Managers carry out four kinds of work: planning, organizing, directing and controlling. Fayol, a French mining executive, listed five functions: planning, organizing, staffing, controlling and directing. He wanted to help top managers decide where their company is headed.",
+      src: ["openstax-pom-ch1", "openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Studies found managers switch often between short tasks; most of Mintzberg's CEO activities lasted under nine minutes. About two-thirds of their time is spent with other people. Mintzberg grouped managers' roles into three clusters: interpersonal, informational and decisional.",
+      src: ["openstax-pom-ch1"],
+    },
+    {
+      kind: "misconception",
+      claim: "A manager's real work is planning alone at a desk, and talking to people only gets in the way.",
+      truth: "Studies found managers spend about two-thirds of their time with other people. As Mintzberg put it, \"these contacts are his work.\"",
+      src: ["openstax-pom-ch1"],
+    },
+    {
+      kind: "explain",
+      text: "Taylor, Fayol and Weber wrote in the same period, each at a different level. Taylor focused on frontline managers who handle workers, Fayol on top managers who set strategy, and Weber on middle managers who implement it. Each stressed logical, rational systems.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "check",
+      q: "Which thinker is paired correctly with the level of manager he focused on?",
+      options: [
+        "Weber: middle managers, who implement strategy",
+        "Taylor: top managers, who set strategy",
+        "Fayol: frontline managers, who handle workers",
+        "Fayol: middle managers, who implement strategy",
+      ],
+      answer: 0,
+      why: [
+        "The source says Weber focused on middle managers, who implement strategy.",
+        "Taylor was concerned with worker behavior and performance, which is the frontline manager's domain.",
+        "Fayol's focus was the direction and coordination of the whole organization.",
+        "Fayol's focus was the direction and coordination of the whole organization, not one level.",
+      ],
+      hint: "Taylor handled workers; Fayol set direction.",
+      concept: "Taylor, Fayol and Weber focused on different levels",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Scientific management gave little weight to social pressures. The human relations movement, drawing on the Hawthorne studies, added that attitudes and social factors matter. Work motivation was found to depend on pay, social relationships, meaning, interests and attitudes.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "check",
+      q: "How does Mintzberg's study group the roles managers play?",
+      options: [
+        "Interpersonal, informational and decisional roles",
+        "Technical, financial, operational and clerical roles",
+        "Strategic, tactical, supervisory and technical roles",
+        "Ceremonial, clerical, legal and technical roles",
+      ],
+      answer: 0,
+      why: [
+        "The source says Mintzberg found managers' roles clustered into interpersonal, informational and decisional roles.",
+        "The source does not group managerial roles under these labels.",
+        "The source does not group managerial roles under these labels.",
+        "The source does not group managerial roles under these labels.",
+      ],
+      hint: "Think people, information, choices.",
+      concept: "Three clusters of managerial roles",
+      src: ["openstax-pom-ch1"],
+    },
+    {
+      kind: "explain",
+      text: "Systems thinkers saw a firm as an open system that interacts with its environment. The contingency school held that there are no universal rules: each situation needs its own response, and the key statement is \"it depends.\" Evidence-based management favours practices that have been tested.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "situation",
+      role: "Engineer",
+      scene: "You are a mine engineer asked to help draft a management manual. A colleague wants one fixed method of managing for every section, from development headings to the surface.",
+      claimBy: "A colleague",
+      claim: "Management has one best way, so write it once and apply it everywhere.",
+      options: [
+        "No single best way exists; the right response depends on the situation",
+        "Agree: scholars have long agreed on one best method for all cases",
+        "Fixed rules should always win, since situations rarely differ in practice",
+        "Only the technology in use, never the situation, sets the best method",
+      ],
+      answer: 0,
+      why: [
+        "The contingency school proposed that there are no universal rules in management; external and internal factors create unique situations.",
+        "Before the contingency school, scholars sought one best way of managing; that school changed this view.",
+        "The source ties the right response to the situation, not to a fixed rule set.",
+        "The source mentions technology as one contingency among others, not the only one.",
+      ],
+      concept: "Contingency: no universal rules in management",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "check",
+      q: "On what basis did Weber say hiring and promotion in a bureaucracy should rest?",
+      options: [
+        "Knowledge and merit, not birth circumstances or favour",
+        "Birth circumstances and the family standing of each candidate",
+        "The personal judgement of each individual manager",
+        "Length of service and seniority in the mine alone",
+      ],
+      answer: 0,
+      why: [
+        "Weber stressed that knowledge, not birth circumstances, should be the basis of hiring and promotion, with decisions made on rules rather than whims.",
+        "The source describes this as the older practice of the time, not Weber's basis.",
+        "The source does not give personal judgement as Weber's basis; he stressed rules over whims.",
+        "The source does not give seniority as Weber's basis for hiring and promotion.",
+      ],
+      hint: "Bureaucracy meant fixed rules, impartially applied.",
+      concept: "Weber: merit-based, rule-bound bureaucracy",
+      src: ["openstax-pom-ch3"],
+    },
+  ],
+};

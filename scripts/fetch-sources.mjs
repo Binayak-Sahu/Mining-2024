@@ -235,3 +235,40 @@ for (const [id, [run, lecs]] of Object.entries(U2_VTT)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// OpenStax "Principles of Management" (CC BY-NC-SA 4.0): one cache file per chapter, built from its section pages
+// (server-rendered HTML, tags stripped). Private cache only: paraphrase, one short quote per lesson.
+const OPENSTAX_BOOK = "principles-management";
+const OPENSTAX = {
+  "openstax-pom-ch1": ["1-1-what-do-managers-do", "1-2-the-roles-managers-play", "1-3-major-characteristics-of-the-managers-job"],
+  "openstax-pom-ch2": ["2-1-overview-of-managerial-decision-making", "2-3-programmed-and-nonprogrammed-decisions", "2-4-barriers-to-effective-decision-making", "2-5-improving-the-quality-of-decision-making", "2-6-group-decision-making"],
+  "openstax-pom-ch3": ["3-1-the-early-origins-of-management", "3-3-the-industrial-revolution", "3-4-taylor-made-management", "3-5-administrative-and-bureaucratic-management", "3-6-human-relations-movement", "3-7-contingency-and-system-management"],
+  "openstax-pom-ch4": ["4-3-organizational-designs-and-structures", "4-5-corporate-cultures"],
+  "openstax-pom-ch5": ["5-6-corporate-social-responsibility-csr"],
+  "openstax-pom-ch10": ["10-1-organizational-structures-and-design", "10-2-organizational-change", "10-3-managing-change"],
+  "openstax-pom-ch11": ["11-1-an-introduction-to-human-resource-management", "11-2-human-resource-management-and-compliance", "11-3-performance-management", "11-4-influencing-employee-performance-and-motivation", "11-6-talent-development-and-succession-planning"],
+  "openstax-pom-ch13": ["13-1-the-nature-of-leadership", "13-4-the-trait-approach-to-leadership", "13-5-behavioral-approaches-to-leadership", "13-6-situational-contingency-approaches-to-leadership"],
+  "openstax-pom-ch14": ["14-1-motivation-direction-and-intensity", "14-2-content-theories-of-motivation", "14-3-process-theories-of-motivation"],
+  "openstax-pom-ch15": ["15-1-teamwork-in-the-workplace", "15-2-team-development-over-time", "15-3-things-to-consider-when-managing-teams"],
+  "openstax-pom-ch16": ["16-1-the-process-of-managerial-communication", "16-2-types-of-communications-in-organizations", "16-3-factors-affecting-communications-and-the-roles-of-managers"],
+  "openstax-pom-ch17": ["17-1-is-planning-important", "17-2-the-planning-process", "17-3-types-of-plans", "17-4-goals-or-outcome-statements", "17-7-management-by-objectives-a-planning-and-control-technique"],
+};
+const decode = (t) => t.replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&lt;/g, "<").replace(/&gt;/g, ">").replace(/&quot;/g, '"').replace(/&#x27;|&#39;|&rsquo;/g, "'").replace(/&ldquo;|&rdquo;/g, '"').replace(/&mdash;|&ndash;/g, "-");
+for (const [id, slugs] of Object.entries(OPENSTAX)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = slugs.map((slug) => {
+      const html = execFileSync("curl", ["-sSL", "-m", "60", `https://openstax.org/books/${OPENSTAX_BOOK}/pages/${slug}`], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8");
+      const main = html.slice(html.indexOf('data-type="page"') >= 0 ? html.indexOf('data-type="page"') : 0);
+      return `=== ${slug} ===\n` + decode(main.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ")).replace(/[ \t]+/g, " ");
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

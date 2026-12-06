@@ -1,0 +1,150 @@
+import type { MgmtFlow } from "../mgmtFlows";
+
+/** Management book stop, "Work study" (re-sourced in 17D). Scope narrowed to Taylor's scientific management and time and motion study: quality control and ergonomics have no source here and are dropped. Taught from OpenStax Principles of Management ch. 3 only. Every claim traces to research/mg-work-study.md. */
+export const MG_WORK_STUDY: MgmtFlow = {
+  topic: "Scientific management: Taylor's time study and the Gilbreths' motion study",
+  summary: [
+    "Taylor broke jobs into parts, timed the best workers with a stopwatch, rebuilt the job from the quickest ways and trained workers in it, replacing rules of thumb.",
+    "Frank Gilbreth studied motion by filming workers; Lillian Gilbreth added that understanding the worker is key to working better.",
+    "Taylor's system suited frontline managers but treated workers as machine tools; human relations later added the social side.",
+  ],
+  flow: [
+    {
+      kind: "predict",
+      q: "How did Frederick Taylor set about finding the most efficient way to do a task?",
+      options: [
+        "Timed the best workers with a stopwatch, step by step",
+        "Asked each worker to pick a personal method and stay with it",
+        "Copied the method of the longest-serving foreman in the shop",
+        "Held an annual vote among worker groups on the best method",
+      ],
+      answer: 0,
+      why: [
+        "The source says Taylor broke jobs into parts, watched the best workers and used a stopwatch to time their actions.",
+        "Taylor aimed at one method found by study, not a personal choice for each worker.",
+        "Taylor set knowledge and science against tradition, not against study.",
+        "Taylor's method was based on measurement, not on a vote.",
+      ],
+      concept: "Taylor's time study",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Workers often banded together to limit output, a deliberate reduction of productivity that Taylor named soldiering. Methods were not standard either: Frank Gilbreth, apprenticed as a bricklayer, was taught three ways to lay bricks though one method was enough.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Taylor broke each job into its smallest parts, watched the best workers and timed each action with a stopwatch. He rebuilt the job from the quickest ways, then trained workers. Rest periods let workers keep up a quicker, better pace and stay fresh.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "misconception",
+      claim: "Rest breaks only slow output, so a time study should cut them out.",
+      truth: "Many people did believe breaks limit work, but Taylor's research showed the benefits of breaks. With rest periods he got workers to keep a quicker, better pace and stay fresh.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Taylor's four principles: develop a science for each job; select and train workers scientifically; managers and workers cooperate; divide work and responsibility between them. He \"prized knowledge and science over tradition and rules of thumb.\"",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "check",
+      q: "What did Taylor's first principle ask a manager to develop for each aspect of a job?",
+      options: [
+        "A rule of science based on objective data",
+        "A rule of thumb passed down by foremen",
+        "A written pledge of loyalty from each worker",
+        "A fixed daily quota drawn from custom",
+      ],
+      answer: 0,
+      why: [
+        "The first principle: develop a rule of science for each aspect of a job, built on research data, not custom.",
+        "That is not one of Taylor's four principles as the source gives them.",
+        "That is not one of Taylor's four principles as the source gives them.",
+        "That is not one of Taylor's four principles as the source gives them.",
+      ],
+      hint: "Think research and data, not custom.",
+      concept: "Taylor's first principle: a science for each job",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Frank Gilbreth studied motion. He filmed workers on the job and broke every hand movement down into mixes of 17 basic motions, then calculated the most efficient way to do the job. Lillian Gilbreth added a human element: to work better, understand the worker.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "situation",
+      role: "Overman",
+      scene: "You are the overman at a loading point. The crew's cycle is slow, and a colleague says the method the senior hand has always used must be the standard.",
+      claimBy: "A colleague",
+      claim: "Just copy what the senior hand has always done and make everyone follow it.",
+      options: [
+        "Study the best performers, time each step, then adopt the quickest method",
+        "Adopt the senior hand's habits as the method for the whole crew",
+        "Raise the output target and let each worker find a method that fits",
+        "Pick the fastest crew member and have that person train the others",
+      ],
+      answer: 0,
+      why: [
+        "Taylor replaced rules of thumb with study: he watched the best workers, timed each part of the job, then rebuilt it from the quickest ways.",
+        "Established habit is not an objective measure of the quickest way.",
+        "Setting a target without examining the work does not establish the quickest method.",
+        "Taylor studied and timed the job itself, then rebuilt it; naming a trainer does not do that.",
+      ],
+      concept: "Study and time the job rather than rely on habit",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "check",
+      q: "How did Frank Gilbreth's motion study differ from Taylor's time study?",
+      options: [
+        "He filmed workers and reduced their motions to basic ones",
+        "He timed each worker's whole shift with a stopwatch alone",
+        "He ranked workers by pay and by length of service alone",
+        "He measured how changes in lighting affected total output",
+      ],
+      answer: 0,
+      why: [
+        "Gilbreth filmed motions on the job and broke every hand movement down into mixes of 17 basic motions.",
+        "A stopwatch timing is the method the source credits to Taylor.",
+        "The source does not describe Gilbreth's motion study this way.",
+        "The source does not describe Gilbreth's motion study this way.",
+      ],
+      hint: "Motion, not time.",
+      concept: "Motion study versus time study",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Taylor's associates added tools. Barth studied worker fatigue, and his slide rule cut errors and costs in cutting steel. Gantt's chart compared planned work with finished work. Taylor also stressed piecework, so that pay rose with output.",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "check",
+      q: "What did Taylor's piecework idea mean for pay?",
+      options: [
+        "Pay followed how much each worker produced",
+        "Pay was set by years of service alone",
+        "Pay stayed the same for every shift whatever the output",
+        "Pay depended on the goodwill of the supervisor",
+      ],
+      answer: 0,
+      why: [
+        "Taylor stressed piecework: workers were paid for how much they produced, and differential piecework paid more above a set amount.",
+        "The source does not describe piecework this way.",
+        "The source does not describe piecework this way.",
+        "The source does not describe piecework this way.",
+      ],
+      hint: "Piece means unit of output.",
+      concept: "Piecework links pay to output",
+      src: ["openstax-pom-ch3"],
+    },
+    {
+      kind: "explain",
+      text: "Taylor's system was designed for frontline managers, not as an overall theory of management. He saw workers as machine tools to be manipulated and believed money could overcome group pressures. The human relations movement later added the social side of work.",
+      src: ["openstax-pom-ch3"],
+    },
+  ],
+};
