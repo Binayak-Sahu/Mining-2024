@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { cutoff, dcf } from "../sims/u9";
 import { U9L1_FLOW } from "../flows/u9-l1";
 import { U9L2_FLOW } from "../flows/u9-l2";
+import { U9L4_FLOW } from "../flows/u9-l4";
 
 export const U9: Unit = {
   id: "u9",
@@ -329,28 +330,33 @@ export const U9: Unit = {
           kind: "theory",
           title: "Sensors only help if alarms drive action",
           lines: [
-            "A wall usually warns days before it fails; the radar only saves lives if someone acts on the trend.",
-            "Slope stability radar measures wall movement to sub-millimetre precision; accelerating creep shows as inverse velocity falling toward zero at failure.",
-            "Fleet management (FMS) dispatch, proximity detection and real-time gas monitoring do the same for haulage and underground air — triage by consequence and time-to-harm.",
+            "Radar can see a pit wall moving before it fails, but it only saves lives if the alarm gets people out in time.",
+            "Slope stability radar measures how far each patch of the wall moved since the last scan, to sub-millimetre precision; a rate that keeps rising raises the alarm.",
+            "Fleet management dispatches trucks in real time, proximity warning watches the zones round a dumper, and telemonitoring watches gas underground.",
           ],
           sim: "u9-radar",
           hotspots: [
-            { x: 100, y: 120, title: "1/v readings", body: "Inverse of measured velocity. Noise from atmosphere and dust scatters the points." },
-            { x: 222, y: 44, title: "Actual failure", body: "Unknown in advance. The forecast tries to locate it from the trend." },
-            { x: 78, y: 60, title: "Now", body: "Later forecasts are more accurate but leave less lead time — so alarm thresholds must trigger withdrawal early." },
+            { x: 100, y: 120, title: "1/v readings", body: "This sim plots 1 ÷ wall velocity for each reading; its noise control scatters the points." },
+            { x: 222, y: 44, title: "Actual failure", body: "Unknown in advance. In the sim, the forecast tries to place it from the trend of readings." },
+            { x: 78, y: 60, title: "Now", body: "Readings so far. Radar is there to get people and machines out before the slope fails: a red alarm means evacuate." },
           ],
           drawers: [
-            { q: "Why does 1/v go linear?", a: "Fukuzono observed that for tertiary creep, acceleration ∝ velocity^α with α ≈ 2, which makes 1/v decrease linearly with time to zero at failure." },
-            { q: "FMS dispatch?", a: "GPS-tracked trucks are assigned in real time to shovels and dumps to keep each loading unit near match factor 1, monitor speeds, and log cycles and payloads." },
-            { q: "Real-time gas telemetry?", a: "Fixed CH₄, CO and air-velocity sensors report to a surface control room with alarm and trip levels; trends (not just thresholds) reveal heatings and layering early." },
+            { q: "What do the radar alarm colours mean?", a: "In the scheme taught at IIT (ISM): green is a small system failure (the radar has shut down and must be restarted); yellow is a radar failure, and the pit superintendent is told the radar is unavailable; orange is a geotechnical alarm that ground movement is developing; red is serious, and the pit superintendent evacuates the area of concern or the whole pit." },
+            { q: "FMS dispatch?", a: "GPS on each machine sets virtual zones, so trucks are logged as waiting, spotting or loading automatically. The main decision is sending trucks to shovels so production is met with least deviation and loaders and trucks stay productive. Machines also report location and payload." },
+            { q: "Gas telemonitoring?", a: "DGMS guidance for 2nd- and 3rd-degree gassy seams: sensors continuously monitor methane and CO at the face, goaf edges and panel return, with an alarm and automatic power cut-off. In SCADA terms, sensors feed PLCs and RTUs; the PLC commands the actuator, and a supervisory computer oversees the lot." },
           ],
           codex: {
             id: "u9-digital",
             title: "Digital mine systems",
-            bullets: ["Slope radar: sub-mm displacement, alarm thresholds", "Inverse velocity → linear to zero at failure (Fukuzono)", "FMS dispatch: real-time truck assignment, MF ≈ 1", "Proximity detection prevents HEMM–LMV collisions", "Gas telemetry: thresholds + trends + auto-trip", "Triage alerts by consequence and time-to-harm"],
-            formulas: [{ expr: "t_f = −a / b  (1/v = a + b·t)", meaning: "Forecast failure time from inverse-velocity fit" }],
+            bullets: ["Slope radar: displacement since last scan, sub-mm", "Alarms: green/yellow system, orange geotech, red evacuate", "FMS: real-time dispatch of trucks to shovels", "Flexible allocation: ~8 % more productive at one mine", "Proximity warning: front/rear zones; dust and range limit it", "Telemonitoring: CH₄ + CO at face, goaf edge, return; auto trip", "SCADA: sensors → PLC/RTU → supervisory computer"],
             tags: ["digital mining", "radar", "FMS"],
           },
+          flow: U9L4_FLOW,
+          flowSummary: [
+            "Slope radar compares each scan with the last: a rate of movement that keeps rising steps the alarms up to red, evacuate.",
+            "A fleet management system dispatches trucks to shovels in real time; flexible allocation beat fixed pairs at one mine.",
+            "Proximity warning and gas telemonitoring only help if they are kept working and their alarms lead to action.",
+          ],
         },
         {
           kind: "sim",
@@ -358,12 +364,12 @@ export const U9: Unit = {
           brief: "With at least 20 % measurement noise, get a forecast within 2 % of the actual failure time while keeping at least 12 hours of lead time.",
           sim: "u9-radar",
           goal: { text: "Noise ≥ 20 %, error ≤ 2 %, lead ≥ 12 h", test: (p, o) => p.noise >= 20 && o.errPct <= 2 && o.lead >= 12 },
-          insight: "More data sharpens the fit, but waiting erodes lead time. Practice: evacuate on velocity/acceleration thresholds, use the forecast to plan, not to delay.",
+          insight: "In this sim, more readings tighten the fit but use up lead time. In practice, radar alarms depend on whether the rate of movement stays within its limit; red means evacuate.",
           concept: "Forecast vs lead time",
         },
         {
           kind: "predict",
-          title: "Dustier air",
+          title: "Noisier readings",
           scenario: "Radar noise rises from 5 % to 35 % with the same monitoring time.",
           sim: "u9-radar",
           before: { noise: 5, tnow: 30 },
@@ -372,22 +378,22 @@ export const U9: Unit = {
           options: ["Improves", "Worsens — wider scatter, larger forecast error", "Unchanged", "Forecast becomes exact"],
           answer: 1,
           optionWhy: ["Noisier readings cannot sharpen a forecast.", "", "Measurement scatter feeds straight into the fitted trend.", "No radar forecast is exact; noise only widens the uncertainty."],
-          explain: "Noise degrades the regression; the forecast error grows.",
+          explain: "In the sim, noisier readings scatter more about the fitted line, so the forecast error grows.",
           concept: "Noise effect",
         },
         {
           kind: "equation",
           title: "Forge the failure-time forecast",
-          intuition: ["Fit 1/v = a + b·t (b negative)", "Failure is where 1/v reaches zero", "Solve a + b·t_f = 0"],
+          intuition: ["The sim's model: fit 1/v = a + b·t (b negative)", "Its forecast is where 1/v reaches zero", "Solve a + b·t_f = 0"],
           target: ["t_f", "=", "−a", "/", "b"],
           distractors: ["a", "·", "+b"],
-          formula: { expr: "t_f = −a/b", meaning: "Zero-crossing of the inverse-velocity line." },
+          formula: { expr: "t_f = −a/b", meaning: "Zero-crossing of the sim's inverse-velocity line (the sim's forecasting model)." },
           concept: "Inverse velocity",
         },
         {
           kind: "numeric",
           title: "Two radar readings",
-          problem: "Wall velocity is 4 mm/h at t = 10 h and 8 mm/h at t = 30 h.",
+          problem: "Using the sim's inverse-velocity model: wall velocity is 4 mm/h at t = 10 h and 8 mm/h at t = 30 h.",
           givens: [
             { sym: "t1", label: "time 1", value: 10, unit: "h" },
             { sym: "v1", label: "velocity 1", value: 4, unit: "mm/h" },
@@ -416,7 +422,7 @@ export const U9: Unit = {
               label: "Triage",
               prompt: "What first?",
               options: [
-                { text: "Radio the dumper to stop immediately — imminent fatal collision within seconds", correct: true, why: "Shortest time-to-harm with lethal consequence." },
+                { text: "Radio the dumper to stop immediately — imminent fatal collision within seconds", correct: true, why: "A vehicle 6 m behind a reversing dumper is the run-over case, the largest single share of dumper deaths in DGMS's 2023 opencast coal analysis." },
                 { text: "Investigate the overload", why: "Important but not seconds-critical." },
                 { text: "Log all three and review at shift end", why: "Life-threatening alert ignored." },
               ],
@@ -425,12 +431,12 @@ export const U9: Unit = {
               label: "Next",
               prompt: "Then?",
               options: [
-                { text: "Act on the rising methane per trigger levels (prepare de-energisation/withdrawal, check ventilation), then deal with the overload", correct: true, why: "Gas trend can escalate; overload is a slower risk." },
+                { text: "Act on the rising methane: check the automatic power trip and the alarm worked, then deal with the overload", correct: true, why: "DGMS guidance pairs gas telemonitoring with an alarm and automatic power cut-off." },
                 { text: "Reset the CH₄ alarm", why: "Silencing a rising trend is dangerous." },
               ],
             },
           ],
-          debrief: "Triage by time-to-harm × consequence. Digital systems flood operators — rehearse priorities.",
+          debrief: "Run-overs were the largest single share of dumper deaths in DGMS's 2023 opencast coal analysis; gas telemonitoring is there to warn and trip power. Each alarm only helps if someone acts on it.",
           concept: "Alert triage",
         },
       ],
@@ -472,7 +478,7 @@ export const U9: Unit = {
         cards: [
           { text: "At break-even cut-off, a tonne exactly pays its own costs.", truth: true, why: "Definition." },
           { text: "IRR is the discount rate at which NPV = 0.", truth: true, why: "Definition." },
-          { text: "Inverse velocity rises toward failure.", truth: false, why: "It falls toward zero." },
+          { text: "Slope stability radar measures the distance to the wall.", truth: false, why: "It compares each scan with the last to measure displacement." },
           { text: "NMET is calculated as 2 % of royalty.", truth: true, why: "MMDR 2015." },
           { text: "LG pit shells shrink when prices rise.", truth: false, why: "They grow." },
         ],
