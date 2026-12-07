@@ -1,5 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { U1L1_FLOW } from "../flows/u1-l1";
+import { U1L1_S6_FLOW } from "../flows/u1-l1-s6";
+import { U1L1_S7_FLOW } from "../flows/u1-l1-s7";
 import { U1L3_FLOW } from "../flows/u1-l3";
 import { U1L4_FLOW } from "../flows/u1-l4";
 import { U1L5_FLOW } from "../flows/u1-l5";
@@ -125,6 +127,77 @@ export const U1: Unit = {
             { text: "Coalification itself produces methane.", truth: true, why: "Methane and CO₂ are by-products, and more is made as rank rises." },
           ],
           concept: "Coal petrology",
+        },
+        /* Phase 16 gap g-coalfields-maps: appended stage (index 6); no fitting sim. */
+        {
+          kind: "theory",
+          title: "Reading the ground: coalfields and geological maps",
+          lines: [
+            "Almost all of India's coal lies in the Gondwana formations; the rest is Tertiary.",
+            "Ground failures can often be linked to local geology, so mines turn borehole and in-mine data into hazard maps before the face arrives.",
+            "Folds steer water and gas, and thickness maps project old channels and floor rolls into unmined ground.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Why plot observations at every junction?", a: "Core holes give the best data but can be 915 m or more apart. In-mine observations, made with a mine map, tape and compass at every intersection, fill the gaps between them." },
+            { q: "What does a syncline mean for the mine?", a: "Its hingeline is the low spot: water flows down dip along the limbs and pools there, so it must be pumped. Driving up-dip lets water drain away from the face." },
+          ],
+          codex: {
+            id: "u1-coalfields-maps",
+            title: "Coalfields & geological maps",
+            bullets: [
+              "India: Gondwana (almost all the resource) and Tertiary formations",
+              "About three-quarters of India's coal goes to power",
+              "Geologic data → database → hazard maps → support decisions",
+              "Core holes far apart: fill with in-mine observations at every intersection",
+              "Syncline hingeline collects water; drive up-dip to drain the face",
+              "Isopachs and fence diagrams project channels; seam maps show floor rolls",
+            ],
+            tags: ["coalfields", "geological maps", "hazard mapping"],
+            sims: ["u1-dip"],
+          },
+          flow: U1L1_S6_FLOW,
+          flowSummary: [
+            "Indian coal lies almost wholly in Gondwana formations, the rest Tertiary; most of it is used in the power sector.",
+            "Mines turn core and in-mine observations, logged at every intersection by trained people, into hazard maps that guide support.",
+            "Read folds and thickness maps: synclines collect water, drive up-dip to drain the face, and isopachs project channels and floor rolls.",
+          ],
+        },
+        /* Phase 16 gap g-coal-quality: appended stage (index 7); no fitting sim. */
+        {
+          kind: "theory",
+          title: "Coal quality: what the lab and the grade tell you",
+          lines: [
+            "Proximate analysis splits coal into moisture, volatile matter, ash and fixed carbon; ultimate analysis measures its elements.",
+            "Calorific value, from a bomb calorimeter, is the heat a coal gives; ash and sulphur cut what a buyer will pay.",
+            "India grades non-coking coal on gross calorific value, coking coal on ash, and semi-coking coal on ash plus moisture.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Gross or net calorific value?", a: "Gross (higher heating value) counts the heat given up when the water formed by burning condenses to liquid. Net leaves that water as vapour, so its heat of condensation is not counted and the figure is lower." },
+            { q: "Why is ash less than mineral matter?", a: "Ash comes from the mineral matter, but on burning, shales and hydrated minerals lose their water of hydration and give off gases such as CO₂ and SO₂. The weight lost makes ash always less than the mineral matter." },
+          ],
+          codex: {
+            id: "u1-coal-quality",
+            title: "Coal quality & grading",
+            bullets: [
+              "Proximate: moisture, volatile matter, ash, fixed carbon (by difference)",
+              "Ultimate: C, H, O, N, S",
+              "Fixed carbon ≠ total carbon; ash < mineral matter",
+              "GCV > NCV: the water's heat of condensation",
+              "Only some bituminous coals cake; coke = heat source + reducing agent",
+              "India: non-coking by GCV (G1 highest), coking by ash, semi-coking by ash + moisture",
+            ],
+            formulas: [{ expr: "FC = 100 − (M + VM + A)", meaning: "Fixed carbon by difference in proximate analysis" }],
+            tags: ["coal quality", "proximate analysis", "coal grades"],
+            sims: ["u1-coalrank"],
+          },
+          flow: U1L1_S7_FLOW,
+          flowSummary: [
+            "Proximate analysis gives moisture, volatile matter, ash and fixed carbon (by difference); fixed carbon is not total carbon, and ash is always less than mineral matter.",
+            "Calorific value comes from a bomb calorimeter; gross exceeds net by the water's heat of condensation, and ash and sulphur lower a coal's price.",
+            "Indian grades: non-coking coal by GCV band (G1 highest), coking coal by ash, semi-coking coal by ash plus moisture; only some coals cake into coke.",
+          ],
         },
       ],
     },

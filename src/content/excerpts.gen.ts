@@ -9875,5 +9875,101 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Reg. 236(1), (4)"
       }
     ]
+  },
+  "u9-l1": {
+    "nptel-meb": [
+      {
+        "excerpt": "have a value which is a function of time",
+        "location": "L22"
+      },
+      {
+        "excerpt": "first is the risk",
+        "location": "L22"
+      },
+      {
+        "excerpt": "the money repaid in future will be in units of lower value",
+        "location": "L22"
+      },
+      {
+        "excerpt": "fourth one is the opportunity cost",
+        "location": "L22"
+      },
+      {
+        "excerpt": "present value of all anticipated future net annual proceeds",
+        "location": "L21"
+      },
+      {
+        "excerpt": "discounting this earning stream to the present time",
+        "location": "L21"
+      },
+      {
+        "excerpt": "in non discounting we are ignoring the time value of money",
+        "location": "L36"
+      },
+      {
+        "excerpt": "it does not consider truly the time value of money",
+        "location": "L25"
+      },
+      {
+        "excerpt": "ignores the so-called cash flows beyond the payback period",
+        "location": "L25"
+      },
+      {
+        "excerpt": "if the npv or the net present value is positive",
+        "location": "L36"
+      },
+      {
+        "excerpt": "if npv is zero that means there is no clear preference",
+        "location": "L36"
+      },
+      {
+        "excerpt": "reinvested at a rate that is equal to the cost of capital",
+        "location": "L36"
+      },
+      {
+        "excerpt": "measured in absolute terms ignoring the scale of investment",
+        "location": "L36"
+      },
+      {
+        "excerpt": "discount rate which will make the net present value zero",
+        "location": "L37"
+      },
+      {
+        "excerpt": "accept the project if the IR is greater than the cost of capital",
+        "location": "L37"
+      },
+      {
+        "excerpt": "the slope of the npv profile shows how sensitive the project is",
+        "location": "L37"
+      },
+      {
+        "excerpt": "unsuitable for ranking projects of different scales",
+        "location": "L37"
+      },
+      {
+        "excerpt": "it can lead to multiple irrs making decision making confusing",
+        "location": "L37"
+      },
+      {
+        "excerpt": "regardless of the investor profit or loss",
+        "location": "L53"
+      },
+      {
+        "excerpt": "calculated on the basis of the you know average sale price",
+        "location": "L53"
+      },
+      {
+        "excerpt": "DMF is calculated as 30% of royalty for lease granted before 2015",
+        "location": "L53"
+      },
+      {
+        "excerpt": "improving the condition of the mining affected communities",
+        "location": "L53"
+      },
+      {
+        "excerpt": "basic calculation is 2% of the royalty",
+        "location": "L53"
+      }
+    ]
   }
 };
