@@ -3,6 +3,7 @@ import { cutoff, dcf } from "../sims/u9";
 import { U9L1_FLOW } from "../flows/u9-l1";
 import { U9L2_FLOW } from "../flows/u9-l2";
 import { U9L4_FLOW } from "../flows/u9-l4";
+import { U9L5_FLOW } from "../flows/u9-l5";
 
 export const U9: Unit = {
   id: "u9",
@@ -438,6 +439,52 @@ export const U9: Unit = {
           ],
           debrief: "Run-overs were the largest single share of dumper deaths in DGMS's 2023 opencast coal analysis; gas telemonitoring is there to warn and trip power. Each alarm only helps if someone acts on it.",
           concept: "Alert triage",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 9.5 (Phase 16 gap lesson g-mgmt-org; no fitting sim) */
+    {
+      id: "u9-l5",
+      unitId: "u9",
+      title: "Conflict at the Mine",
+      subtitle: "Types, causes, modes and cures",
+      stages: [
+        {
+          kind: "theory",
+          title: "Manage conflict, don't try to abolish it",
+          lines: [
+            "Conflict starts when one person or group finds its goals or work blocked by another; at a mine, sections that depend on each other or share scarce machines are prime candidates.",
+            "Some conflict helps, by prompting new ideas and change; too much or too little both do harm, so the manager handles it rather than trying to abolish it.",
+            "Thomas's five modes (competing, collaborating, compromising, avoiding, accommodating) each fit different situations; ignoring a dispute or calling it \"under study\" seldom works.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Where does conflict come from?", a: "Tasks that depend on each other, unequal privileges, unclear responsibility, misunderstood or withheld information, competition for a scarce shared resource, different performance targets for different groups, and differences between individuals (dominance, aggressiveness, tolerance for ambiguity)." },
+            { q: "Which mode when?", a: "Competing: a crisis needing fast action, or a rule people dislike that must hold. Collaborating: when neither side's concerns can be traded away. Compromising: evenly matched sides, or a deadline. Avoiding: a minor issue, or a pause so tempers settle. Accommodating: when you realise your own position is mistaken." },
+            { q: "Prevent or reduce?", a: "Prevent by stressing organisation-wide goals, clear well-structured tasks, intergroup communication and avoiding win–lose deals. Reduce by separation or rules (mainly behaviour) or by integrators, face-to-face negotiation, rotation and shared goals (aimed more at attitudes, slower)." },
+          ],
+          codex: {
+            id: "u9-conflict",
+            title: "Conflict management",
+            bullets: [
+              "Conflict: goals, plans or work blocked by another party",
+              "Types: goal, cognitive, affective, behavioural",
+              "Levels: intrapersonal, interpersonal, intergroup (most complex), interorganisational",
+              "Too much and too little conflict both harm: handle it, don't abolish it",
+              "Thomas: frustration → conceptualisation → behaviour → outcome",
+              "Five modes on assertiveness × cooperativeness",
+              "Seldom work: nonaction, administrative orbiting, secrecy",
+              "Superordinate goals bring long-standing opponents together",
+            ],
+            tags: ["management", "conflict", "organisational behaviour"],
+            sims: ["u9-npv"],
+          },
+          flow: U9L5_FLOW,
+          flowSummary: [
+            "Conflict has types (goals, ideas, feelings, behaviour) and levels; conflict between groups over shared resources is the most complicated.",
+            "Causes include interdependent tasks, unclear responsibility, poor communication and scarce shared resources; clear duties make conflict less likely.",
+            "Pick the mode to fit: compete to enforce a rule or in an emergency; ignoring or \"orbiting\" a dispute seldom works.",
+          ],
         },
       ],
     },

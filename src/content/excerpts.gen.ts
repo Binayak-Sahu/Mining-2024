@@ -10425,5 +10425,155 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "14.3"
       }
     ]
+  },
+  "u9-l6": {
+    "openstax-ib-ch10": [
+      {
+        "excerpt": "Long-term planning has a time frame of three to five years",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "Medium-term planning decisions cover about two years",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "converts these broader goals into specific production plans and materials management strategies",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "Good production planning has to balance goals that may conflict",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "Routing is the first step in production control",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "specifying and controlling the time required for each step in the production process",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "show the relationship between scheduled and actual production",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "They also fail to show how tasks are related",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "The longest path through these linked activities is called the critical path",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "the entire project will fall behind schedule",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "The noncritical path jobs, those connected with black arrows, can be delayed a bit",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "Deciding how much inventory to keep on hand is one of the biggest challenges",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "large inventories can tie up the firm's money",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "holding inventory, frequent reordering, and not keeping enough inventory on hand",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "keep down the costs of ordering and holding inventories while maintaining enough on hand",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "a continuously updated list of inventory levels, orders, sales, and receipts",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "MRP uses a master schedule",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "ERP unites all of a firm's major departments into a single software program",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "materials should arrive exactly when they are needed for production",
+        "location": "10.6"
+      },
+      {
+        "excerpt": "any delays in deliveries of supplies could bring JIT production to a halt",
+        "location": "10.6"
+      },
+      {
+        "excerpt": "a JIT system can greatly reduce inventory-holding costs",
+        "location": "10.6"
+      },
+      {
+        "excerpt": "TQM focuses on continuous improvement",
+        "location": "10.6"
+      }
+    ],
+    "nptel-meb-cost": [
+      {
+        "excerpt": "the output per man shift or like that say OMS is much definitely much much low",
+        "location": "L41"
+      }
+    ],
+    "nptel-mada": [
+      {
+        "excerpt": "maximizes the productivity of the active equipment, including both loaders and transporters",
+        "location": "L9"
+      }
+    ],
+    "niosh-ic9509": [
+      {
+        "excerpt": "optimize their well-being and overall system performance",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "meet the needs, capabilities, and limitations of people",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "ergonomics addresses risk factors that may result in MSDs",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "not only reduced MSD rates, but also improved productivity",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "forceful exertions, awkward postures, static posture, repetition, and vibration",
+        "location": "Section I, Element 2"
+      },
+      {
+        "excerpt": "Combining these risk factors greatly increases the risk for developing an MSD",
+        "location": "Section I, Element 2"
+      },
+      {
+        "excerpt": "46% of illnesses in 2004 were associated with repetitive trauma",
+        "location": "Executive summary"
+      },
+      {
+        "excerpt": "emphasis is first on eliminating or reducing risk through design controls",
+        "location": "Section I, Element 3"
+      },
+      {
+        "excerpt": "it is the most effective way of reducing MSDs",
+        "location": "Section I, Element 3"
+      },
+      {
+        "excerpt": "reducing double handling",
+        "location": "Section I, Element 3"
+      },
+      {
+        "excerpt": "the risk for a cumulative injury increases",
+        "location": "Section I, Element 2"
+      }
+    ]
   }
 };
