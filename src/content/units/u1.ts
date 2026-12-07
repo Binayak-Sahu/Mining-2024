@@ -3,6 +3,7 @@ import { U1L1_FLOW } from "../flows/u1-l1";
 import { U1L3_FLOW } from "../flows/u1-l3";
 import { U1L4_FLOW } from "../flows/u1-l4";
 import { U1L5_FLOW } from "../flows/u1-l5";
+import { U1L6_FLOW } from "../flows/u1-l6";
 
 const deg = Math.PI / 180;
 
@@ -630,30 +631,36 @@ export const U1: Unit = {
           title: "Three questions decide whether it's a reserve",
           lines: [
             "A rich, well-drilled deposit can still be 'only a resource' if nobody has shown it pays to mine.",
-            "India's UNFC system (MEMC Rules 2015) codes every deposit on three axes: Economic viability (E), Feasibility study level (F) and Geological assurance (G).",
-            "Only E1 material with a feasibility (F1) or prefeasibility (F2) study and good geology (G1/G2) is a Mineral Reserve; everything else is a Resource.",
+            "The UN Framework Classification (UNFC) codes every deposit on three axes: Economic viability (E), Feasibility study level (F) and Geological assurance (G).",
+            "Only codes 111, 121 and 122 are Mineral Reserves: economic (E1), with a feasibility or prefeasibility study and detailed or general exploration. Everything else is a Resource.",
           ],
           sim: "u1-unfc",
           hotspots: [
-            { x: 14, y: 38, title: "E axis", body: "E1 economic now; E2 potentially economic; E3 intrinsically economic (not yet assessed or currently uneconomic)." },
-            { x: 14, y: 90, title: "F axis", body: "F1 feasibility study/actual mining; F2 prefeasibility; F3 geological study only." },
+            { x: 14, y: 38, title: "E axis", body: "First digit: economic viability, 1 to 3 in decreasing order. Every reserve code starts with 1." },
+            { x: 14, y: 90, title: "F axis", body: "Second digit: the study behind the verdict. F1 feasibility study; F2 prefeasibility study; F3 geological study only." },
             { x: 14, y: 142, title: "G axis", body: "G1 detailed exploration (measured); G2 general (indicated); G3 prospecting (inferred); G4 reconnaissance." },
             { x: 324, y: 58, title: "Code", body: "Read E-F-G as a three-digit code: 111 Proved Reserve, 121/122 Probable Reserve, 331/332/333 Measured/Indicated/Inferred Resource." },
           ],
           drawers: [
-            { q: "Why separate reserve from resource?", a: "A reserve is the mineable, economically justified part after applying modifying factors (mining, processing, economic, legal, environmental). Banks, regulators and auctions rely on that distinction." },
-            { q: "Cross-section method?", a: "Draw sections across the deposit, measure ore area on each, and multiply the mean area of adjacent sections by their spacing (end-area rule). Tonnage = volume × bulk density, less geological losses." },
+            { q: "Why separate reserve from resource?", a: "A reserve is only the economically mineable part of a measured or indicated resource; inferred tonnes never count. Accurate classification avoids inflated valuations, and codes such as JORC name the people who prepared a report." },
+            { q: "Cross-section method?", a: "It assumes grade and thickness change gradually between boreholes. Draw sections across the deposit, measure the ore area on each, and multiply the mean area of two neighbouring sections by their spacing. Tonnage = volume × tonnage factor (t/m³)." },
           ],
           codex: {
             id: "u1-unfc",
             title: "UNFC & reserve estimation",
-            bullets: ["Code = E F G digits (e.g. 111)", "111 Proved Reserve · 121, 122 Probable Reserve", "211 Feasibility · 221, 222 Prefeasibility Resource", "331 Measured · 332 Indicated · 333 Inferred · 334 Reconnaissance", "Cross-section: V = (A₁ + A₂)/2 × L; T = V × ρ"],
+            bullets: ["Code = E F G digits (e.g. 111)", "111 Proved Reserve · 121, 122 Probable Reserve", "211 Feasibility · 221, 222 Prefeasibility Resource", "331 Measured · 332 Indicated · 333 Inferred · 334 Reconnaissance", "Reserve = economically mineable part of measured or indicated resource; never inferred", "Cross-section: V = (A₁ + A₂)/2 × L; T = V × tonnage factor"],
             formulas: [
               { expr: "V = (A₁ + A₂)/2 · L", meaning: "End-area volume between two sections" },
-              { expr: "T = V · ρ · (1 − loss)", meaning: "Tonnage after geological loss" },
+              { expr: "T = V · f", meaning: "Tonnage from volume and tonnage factor f (t/m³)" },
             ],
-            tags: ["UNFC", "reserves", "MEMC 2015"],
+            tags: ["UNFC", "reserves", "reserve estimation"],
           },
+          flow: U1L6_FLOW,
+          flowSummary: [
+            "UNFC codes a deposit in three digits: economic viability, the feasibility study behind it, and geological assurance (reconnaissance up to detailed exploration).",
+            "A reserve (111 proved; 121, 122 probable) is the economically mineable part of a measured or indicated resource; inferred tonnes never count, and a price fall turns 111 into 211.",
+            "Tonnage is volume × tonnage factor. Cross-sections use gradual change between holes; polygons give each hole's grade to its whole block; kriging weights samples using a variogram.",
+          ],
         },
         {
           kind: "sim",
@@ -662,7 +669,7 @@ export const U1: Unit = {
           sim: "u1-unfc",
           start: { E: 3, F: 3, G: 4 },
           goal: { text: "Set the UNFC code for this block (Probable Reserve)", test: (_, o) => o.code === 122 },
-          insight: "122 — Probable Mineral Reserve. General exploration (G2) caps confidence at 'probable' even with good economics.",
+          insight: "122 is a Probable Mineral Reserve: economic, but resting on a prefeasibility study (F2) and general exploration (G2), not the feasibility study and detailed exploration of 111.",
           concept: "UNFC coding",
         },
         {
@@ -675,37 +682,36 @@ export const U1: Unit = {
           question: "What does it become?",
           options: ["Still 111 — geology is unchanged", "211 Feasibility Mineral Resource", "331 Measured Resource", "It is written off completely"],
           answer: 1,
-          optionWhy: ["The code is not only geology: once mining stops paying, E changes even though G does not.", "", "331 needs the study level to fall to F3 (geological only); the feasibility study still exists, so F stays 1.", "Tonnes do not vanish when prices fall; they move to the remaining-resource category and can come back."],
-          explain: "E drops to 2 while F and G stay: code 211. The tonnes still exist — they move from reserve to remaining resource.",
+          optionWhy: ["The code is not only geology: once mining stops paying, E changes even though G does not.", "", "331 needs the study level to fall to F3 (geological only); the feasibility study still exists, so F stays 1.", "Tonnes do not vanish when prices fall; they stay as a 211 Feasibility Mineral Resource and can come back if conditions change."],
+          explain: "E drops to 2 while F and G stay: code 211, a Feasibility Mineral Resource. It can return to reserve if prices, technology or the environment change.",
           concept: "UNFC economic axis",
         },
         {
           kind: "equation",
           title: "Forge the tonnage equation",
-          intuition: ["Tonnage ∝ area of ore in plan or section", "∝ thickness (or section spacing)", "∝ bulk density"],
+          intuition: ["Tonnage ∝ area of ore in plan or section", "∝ thickness (or section spacing)", "∝ tonnage factor (t/m³)"],
           target: ["T", "=", "A", "·", "t", "·", "ρ"],
           distractors: ["/", "ρ²", "+"],
           accept: [
             ["T", "=", "A", "·", "ρ", "·", "t"],
             ["T", "=", "ρ", "·", "A", "·", "t"],
           ],
-          formula: { expr: "T = A · t · ρ", meaning: "In-situ tonnage of a tabular body.", vars: "A area m² · t thickness m · ρ bulk density t/m³" },
+          formula: { expr: "T = A · t · ρ", meaning: "Tonnage = area × thickness × tonnage factor.", vars: "A area m² · t thickness m · ρ tonnage factor t/m³" },
           concept: "Tonnage equation",
         },
         {
           kind: "numeric",
           title: "Cross-section reserve block",
-          problem: "Two parallel cross-sections 100 m apart show coal areas of 12 000 m² and 15 000 m². Bulk density 1.5 t/m³; geological loss 10 %.",
+          problem: "Two parallel cross-sections 100 m apart show coal areas of 12 000 m² and 15 000 m². Tonnage factor 1.5 t/m³.",
           givens: [
             { sym: "A1", label: "section 1 area", value: 12000, unit: "m²" },
             { sym: "A2", label: "section 2 area", value: 15000, unit: "m²" },
             { sym: "L", label: "spacing", value: 100, unit: "m" },
-            { sym: "rho", label: "density", value: 1.5, unit: "t/m³" },
+            { sym: "rho", label: "tonnage factor", value: 1.5, unit: "t/m³" },
           ],
           steps: [
             { prompt: "Volume (end-area)", answer: ((12000 + 15000) / 2) * 100, unit: "m³", hint: "(A1+A2)/2*L", explain: "13 500 × 100 = 1.35 × 10⁶ m³." },
-            { prompt: "In-situ tonnage", answer: 1.35e6 * 1.5, unit: "t", hint: "s1*rho", explain: "2.025 Mt." },
-            { prompt: "Net of 10 % geological loss", answer: 1.35e6 * 1.5 * 0.9, unit: "t", hint: "s2*0.9", explain: "1.82 Mt — before mining losses." },
+            { prompt: "In-situ tonnage", answer: 1.35e6 * 1.5, unit: "t", hint: "s1*rho", explain: "2.025 Mt in place: a resource figure until a study shows it pays." },
           ],
           concept: "Reserve estimation",
         },
@@ -715,11 +721,11 @@ export const U1: Unit = {
           seconds: 50,
           cards: [
             { text: "Code 111 is a Proved Mineral Reserve.", truth: true, why: "E1 F1 G1." },
-            { text: "Code 333 is an Indicated Mineral Resource.", truth: false, why: "333 is Inferred; 332 is Indicated." },
+            { text: "Code 331 is an Indicated Mineral Resource.", truth: false, why: "331 is Measured; 332 is Indicated." },
             { text: "A Probable Reserve can carry code 122.", truth: true, why: "E1, prefeasibility (F2), general exploration (G2)." },
             { text: "G4 represents detailed exploration.", truth: false, why: "G4 is reconnaissance; G1 is detailed exploration." },
             { text: "A reserve must be economically viable (E1).", truth: true, why: "Only E1 material can be a reserve." },
-            { text: "Geological losses are applied after the reserve is mined.", truth: false, why: "Geological loss is deducted from in-situ estimates to account for unknown disturbances, before mining losses." },
+            { text: "An inferred resource can be booked as a reserve if prices are high.", truth: false, why: "Reserves come only from measured or indicated resources; inferred tonnes never count." },
           ],
           concept: "UNFC codes",
         },
