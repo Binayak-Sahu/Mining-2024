@@ -9970,6 +9970,132 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "excerpt": "basic calculation is 2% of the royalty",
         "location": "L53"
       }
+    ],
+    "nptel-meb-cost": [
+      {
+        "excerpt": "the fixed cost will remain constant regardless of the production level",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the variable cost will change linearly depending on the production",
+        "location": "L42"
+      },
+      {
+        "excerpt": "labor wages of Miners and operators materials explosives lubricants",
+        "location": "L41"
+      },
+      {
+        "excerpt": "this is not directly linked to any production but they are essential",
+        "location": "L41"
+      },
+      {
+        "excerpt": "this depreciation is considered as an indirect cost",
+        "location": "L44"
+      },
+      {
+        "excerpt": "transportation and ventilation cost will rise with depth",
+        "location": "L41"
+      },
+      {
+        "excerpt": "the all cost are classified as either fixed or variable",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the portion of the revenue left after covering the variable cost",
+        "location": "L42"
+      },
+      {
+        "excerpt": "fixed cost divided by unit selling price minus unit variable cost",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the 840,000 which is the fixed cost divided by 28",
+        "location": "L42"
+      },
+      {
+        "excerpt": "how much sales can drop before the company starts making losses",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the excess production or sales Beyond The Break Even point",
+        "location": "L42"
+      },
+      {
+        "excerpt": "can withstand a drop in sales without falling into losses",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the break even chart does not always follow straight line relationships",
+        "location": "L43"
+      },
+      {
+        "excerpt": "fixed cost are not always fixed",
+        "location": "L43"
+      },
+      {
+        "excerpt": "between two break even points we have the point of Maximum",
+        "location": "L43"
+      },
+      {
+        "excerpt": "depreciation spreads the cost of fixed assets over their useful life",
+        "location": "L44"
+      },
+      {
+        "excerpt": "the huge amount showing as an expenditure in one year",
+        "location": "L44"
+      },
+      {
+        "excerpt": "is the expected amount expected amount remember that is not the real amount",
+        "location": "L44"
+      },
+      {
+        "excerpt": "straight line method then declining balance method some of the years disas method",
+        "location": "L45"
+      },
+      {
+        "excerpt": "it is the simplest method for calculating the depreciation",
+        "location": "L44"
+      },
+      {
+        "excerpt": "widely used for assets that lose value quickly in their early years",
+        "location": "L44"
+      },
+      {
+        "excerpt": "the depreciation charge will be highest in the beginning",
+        "location": "L44"
+      },
+      {
+        "excerpt": "this determines depreciation cost based on how much the asset is used",
+        "location": "L45"
+      },
+      {
+        "excerpt": "loses value slowly during the initial years and more rapidly during the later years",
+        "location": "L45"
+      },
+      {
+        "excerpt": "any fixed cost like the depreciation of mining equipment",
+        "location": "L41"
+      },
+      {
+        "excerpt": "utilities like say electricity water fuel",
+        "location": "L41"
+      },
+      {
+        "excerpt": "will depreciate by $4,500 annually for 10 years",
+        "location": "L44"
+      },
+      {
+        "excerpt": "annual depreciation charge is constant if earned interest is not included",
+        "location": "L45"
+      },
+      {
+        "excerpt": "facility expansion equipment upgradation",
+        "location": "L43"
+      },
+      {
+        "excerpt": "a very shortterm Financial need or less than one year",
+        "location": "L26"
+      }
     ]
   },
   "u9-l2": {

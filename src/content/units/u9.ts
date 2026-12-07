@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { cutoff, dcf } from "../sims/u9";
 import { U9L1_FLOW } from "../flows/u9-l1";
+import { U9L1S6_FLOW } from "../flows/u9-l1-s6";
 import { U9L2_FLOW } from "../flows/u9-l2";
 import { U9L4_FLOW } from "../flows/u9-l4";
 import { U9L5_FLOW } from "../flows/u9-l5";
@@ -119,6 +120,46 @@ export const U9: Unit = {
             { text: "A project with IRR above the hurdle rate has positive NPV at that rate.", truth: true, why: "For conventional cash flows." },
           ],
           concept: "Economics",
+        },
+        /* Phase 16 gap g-mine-finance (appended; no fitting sim) */
+        {
+          kind: "theory",
+          title: "What a tonne costs, and when it pays",
+          lines: [
+            "Every mining cost is either fixed, the same whatever the output, or variable, rising in step with output.",
+            "Break-even is where each unit's contribution, price less variable cost, has paid off the fixed costs; sales above it are the margin of safety.",
+            "Depreciation spreads a machine's cost over its useful life, so each year's output carries part of the cost.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Direct or indirect cost?", a: "Direct costs go straight into production: wages of miners and operators, explosives, lubricants, spare parts and utilities. Indirect costs such as overheads, equipment maintenance and depreciation are needed for operations but not tied to any one unit. Transport and ventilation costs rise with depth." },
+            { q: "Why can there be two break-even points?", a: "The textbook chart assumes straight lines. In practice costs turn nonlinear and fixed costs can step up when facilities expand or equipment is upgraded, so profit can rise to a peak and fall again, crossing zero twice. Producing beyond the peak lowers profit." },
+            { q: "What is working capital?", a: "A short-term financial need, usually for less than a year: cash to keep the mine running and pay interest when profits or liquidity fall short." },
+          ],
+          codex: {
+            id: "u9-cost",
+            title: "Mine costing & break-even",
+            bullets: [
+              "Fixed cost: same at any output; variable cost: rises with output",
+              "Contribution = unit price − unit variable cost",
+              "Break-even units = fixed cost ÷ contribution per unit",
+              "Margin of safety = sales beyond break-even",
+              "Real charts can have two break-even points",
+              "Straight line: (cost − salvage) spread evenly over useful life",
+              "Methods: straight line, declining balance, sum-of-years digits, units of production, sinking fund",
+            ],
+            formulas: [
+              { expr: "Q_BE = F / (p − v)", meaning: "Break-even units: fixed cost over contribution per unit" },
+            ],
+            tags: ["cost", "break-even", "depreciation"],
+            sims: ["u9-npv"],
+          },
+          flow: U9L1S6_FLOW,
+          flowSummary: [
+            "Costs are fixed or variable, and direct or indirect; break-even is fixed cost divided by contribution per unit.",
+            "Sales above break-even are the margin of safety; real cost curves can give two break-even points, with profit peaking between them.",
+            "Depreciation spreads a machine's cost over its life, with salvage an expected figure; units of production ties it to use.",
+          ],
         },
       ],
     },
@@ -507,7 +548,7 @@ export const U9: Unit = {
           hotspots: [],
           drawers: [
             { q: "Gantt, CPM or PERT?", a: "A Gantt chart plots planned against actual progress on a time line; it suits a few long tasks but is static and hides dependencies. CPM lists activities, their links and order; the longest chain is the critical path. PERT is a related project tool from the same period." },
-            { q: "MRP, ERP and JIT?", a: "MRP uses a master schedule to have materials, labour and equipment in place when needed. ERP puts a firm's major departments into one program. JIT has materials arrive exactly when needed, cutting holding cost, but any late delivery can halt production." },
+            { q: "MRP, ERP and JIT?", a: "MRP uses a master schedule to have materials, labour and equipment in place when needed. ERP puts a firm's major departments into one program. JIT times supplies to land as production needs them, cutting holding cost, but any late delivery can halt production." },
             { q: "Order of ergonomic controls?", a: "Eliminate the manual task first (for example cut double handling or move to bulk handling), which NIOSH calls the most effective way to reduce MSDs. Then design controls, then administrative controls such as job rotation, and last PPE, with training throughout." },
           ],
           codex: {

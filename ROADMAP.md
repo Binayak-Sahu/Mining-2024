@@ -332,11 +332,11 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 **U9**
 - [x] u9-l1 Discounted Cash Flow & Indian Mineral Levies (run 8). Levies rest on the `statutes.ts` `levies` entry.
 - [x] u9-l2 Grade–Tonnage & Cut-off Grade (run 8; was "…& Sampling Theory"). Gy sampling theory dropped (no reachable source). Would benefit from a sim: Lane's three-stage profit curves.
-- [ ] u9-l3 Ultimate Pit Limits: Lerchs–Grossmann
-- [ ] u9-l4 Digital Mining
-- [ ] g-mgmt-org (#1, new lesson in u9)
-- [ ] g-production-mgmt (#10, new lesson in u9)
-- [ ] g-mine-finance (#13, screens in u9-l1)
+- [ ] u9-l3 Ultimate Pit Limits: Lerchs–Grossmann [blocked: no reachable source for the Lerchs–Grossmann algorithm and pit optimisation (run 9). Owner please download: https://www.mdpi.com/2075-163X/12/4/495 , https://apps.dtic.mil/sti/pdfs/AD0672094.pdf , https://etheses.whiterose.ac.uk/id/eprint/3096/1/uk_bl_ethos_366459.pdf into `sources/private/` or the library repo; the NPTEL mine-planning transcripts fetched have no LG content]
+- [x] u9-l4 Digital Mining (run 9): slope radar, FMS dispatch, proximity warning (DGMS circular), telemonitoring and SCADA. Fukuzono inverse-velocity dropped (no source); the frozen `u9-radar` sim still says "Fukuzono" (owner finding).
+- [x] g-mgmt-org (#1, new lesson in u9) → **u9-l5** Conflict at the Mine (run 9). Rest of the gap already taught by the Management book stops (`mg-*`). Codex thumbnail reuses `u9-npv`. Would benefit from a sim: Thomas assertiveness × cooperativeness grid.
+- [x] g-production-mgmt (#10, new lesson in u9) → **u9-l6** Production & Materials Management (run 9). ABC analysis, EOQ and formal productivity measures dropped (no source). Codex thumbnail reuses `u5-match`. Would benefit from a sim: CPM network; inventory cost curves.
+- [x] g-mine-finance (#13, screens in u9-l1) → **u9-l1 stage 6** What a tonne costs, and when it pays (run 9): cost types, CVP/break-even, margin of safety, depreciation, working capital. Depletion allowance dropped (tax law not fetched). Would benefit from a sim: break-even chart with margin of safety.
 - [ ] g-mine-planning (#15, new lesson in u9)
 - [ ] g-sustainability (#20, new lesson in u9)
 - [ ] g-data-analytics (#26, new lesson in u9)
