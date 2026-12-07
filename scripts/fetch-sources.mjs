@@ -33,6 +33,10 @@ const PRIVATE = {
   "u1-lawson-2020": "https://stacks.cdc.gov/view/cdc/90986/cdc_90986_DS1.pdf",
   "u1-cmrr-2003": "https://stacks.cdc.gov/view/cdc/161553/cdc_161553_DS1.pdf",
   "u1-hoek-ch3": "https://www.rocscience.com/assets/resources/learning/hoek/Practical-Rock-Engineering-Chapter-3-Rock-Mass-Classification.pdf",
+  // ---- p16 run 8: U1 ----
+  "u1-vandyke-2020": "https://stacks.cdc.gov/view/cdc/93299/cdc_93299_DS1.pdf",
+  "u1-nptel-fuels-l3": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l3.pdf",
+  "u1-nptel-fuels-l6": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l6.pdf",
 };
 
 const out = join(process.cwd(), "research/cache/private");
@@ -265,6 +269,36 @@ for (const [id, slugs] of Object.entries(OPENSTAX)) {
       const html = execFileSync("curl", ["-sSL", "-m", "60", `https://openstax.org/books/${OPENSTAX_BOOK}/pages/${slug}`], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8");
       const main = html.slice(html.indexOf('data-type="page"') >= 0 ? html.indexOf('data-type="page"') : 0);
       return `=== ${slug} ===\n` + decode(main.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ")).replace(/[ \t]+/g, " ");
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+
+// ---- p16 run 8: U1 + U9 ----
+// NPTEL Mineral Economics and Business (course 123105637, run noc26_mm31, IIT Kharagpur): transcripts are named "lec N.vtt".
+// One text per id, lectures in order, "=== Lecture N ===" headers; cue timings dropped.
+const VTT_MEB = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/noc26_mm31/lec%20";
+const MEB = {
+  "nptel-meb": [6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 21, 22, 23, 25, 36, 37, 51, 52, 53, 54],
+};
+for (const [id, lecs] of Object.entries(MEB)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", `${VTT_MEB}${n}.vtt`], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
     });
     writeFileSync(txt, parts.join("\n"));
     console.log(`fetched ${id}`);

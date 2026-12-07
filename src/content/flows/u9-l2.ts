@@ -1,0 +1,102 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u9-l2 stage 0. Every claim traces to research/u9-l2.md. */
+export const U9L2_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "The mine raises its cut-off grade. What happens to the ore it reports?",
+    options: ["More tonnes, at a lower average grade", "Fewer tonnes, at a higher average grade", "The same tonnes, at a higher grade", "Fewer tonnes, at a lower average grade"],
+    answer: 1,
+    why: [
+      "That is what lowering the cut-off does: it lets poorer rock count as ore.",
+      "A higher cut-off leaves out the poorest rock. Fewer tonnes qualify, and the ones left are richer on average.",
+      "Tonnes cannot stay the same: rock just below the new cut-off stops counting as ore.",
+      "The rock dropped is the poorest, so what remains is richer, not poorer.",
+    ],
+    concept: "Cut-off trades tonnage for grade",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "Ore is mineral that can be mined at a profit, so the cut-off grade draws the line. Rock below it is left or wasted. Raise the cut-off and the ore tonnage falls, its average grade rises, and even the pit's shape changes.",
+    visual: { focus: [0, 1] },
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "The simplest line is break-even: a tonne at the cut-off grade earns exactly what it costs to mine and treat. Its revenue is grade × price × recovery, and recovery may fall short of 100 %, so price, recovery and cost all move the line.",
+    visual: { focus: [2] },
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "nudge",
+    sim: "u9-cutoff",
+    start: { c: 0.45, price: 6000 },
+    ask: "Break-even is about 0.46 g/t at ₹6000/g. Raise the metal price to ₹9000/g, then drag the cut-off down to the new break-even.",
+    goal: (p) => p.price === 9000 && p.c <= 0.35,
+    after: "At ₹9000/g break-even fell to about 0.31 g/t. With the cut-off lowered to it, more rock counts as ore: prices change the reserve, not just the profit.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "check",
+    q: "Costs stay the same, but a new circuit lifts recovery from 0.80 to 0.90. What happens to the break-even cut-off?",
+    options: ["It rises: better recovery needs richer feed", "It is unchanged: recovery is not a cost", "It doubles with the extra metal", "It falls: each tonne now earns more"],
+    answer: 3,
+    why: [
+      "Better recovery means more metal sold from the same tonne, so poorer rock pays, not richer.",
+      "Recovery sits in the revenue of every tonne, so changing it moves the line even with costs fixed.",
+      "Recovery rose by an eighth, so the cut-off cannot move by a factor of two.",
+      "Revenue per tonne is grade × price × recovery. More recovery means a lower grade now covers the same cost.",
+    ],
+    concept: "Recovery moves the break-even cut-off",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "Lane's method adds capacity. Ore passes the mine, the concentrator and the refinery, each with a unit cost and a limit, plus a fixed cost per year. In his example all rock is mined, and what falls below the cut-off goes to the waste pile.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "Lane found each stage's limiting cut-off alone: 0.1 for the mine, 0.16 for the refinery, 0.4 for the concentrator. When a plant's time grows with tonnes treated, the yearly fixed cost loads each tonne and raises its cut-off.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "check",
+    q: "Lane's method finds limiting cut-offs, then balancing cut-offs between pairs of stages. How is the final cut-off chosen?",
+    options: ["The lowest of the three balanced values", "The average of the six cut-off values", "The median of the three balanced values", "The highest of the three balanced values"],
+    answer: 2,
+    why: [
+      "Taking the lowest is not Lane's rule; the lowest here is 0.16.",
+      "Lane does not average; he picks one of the balanced values.",
+      "The third step takes the median of the three balanced cut-offs as the optimum.",
+      "The highest is not chosen automatically; step three has its own rule.",
+    ],
+    concept: "Lane's optimum is the middle balanced cut-off",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "misconception",
+    claim: "A deposit's cut-off grade is fixed by its geology.",
+    truth: "Cut-off is an economic choice. Price, recovery, unit costs and the capacity of each stage all move it, and with it the ore tonnes, their grade and the shape of the pit.",
+    visual: { sim: "u9-cutoff", params: { price: 9000, c: 0.3 } },
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "situation",
+    role: "Engineer",
+    scene: "All rock is mined anyway; below cut-off it goes to the waste pile. The concentrator is full every shift; the mine and refinery have spare capacity. A planning meeting looks at the cut-off.",
+    claimBy: "The production chief",
+    claim: "Drop the cut-off so every tonne we mine gets treated.",
+    options: ["Drop it to the mine-limited value", "Drop it to zero and treat everything", "Hold the concentrator-limited value", "Set it at the refinery-limited value"],
+    answer: 2,
+    why: [
+      "In Lane's example, at the mine-limited 0.1 the concentrator would need 18 years against the mine's 10, so the mine is not the limit.",
+      "The concentrator is already full: treating poorer rock only stretches the mine's life, and the yearly fixed cost runs for longer.",
+      "With the concentrator as the limit, life is tonnes treated over its capacity, so each tonne treated carries a share of the fixed cost. Lane's example gives 0.4 against 0.1.",
+      "The refinery has spare capacity, so its cut-off (0.16 in Lane's example) is not binding; the concentrator is.",
+    ],
+    concept: "A bottleneck plant raises the cut-off",
+    src: ["nptel-meb"],
+  },
+];

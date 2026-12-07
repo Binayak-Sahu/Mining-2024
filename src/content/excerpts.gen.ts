@@ -2207,6 +2207,62 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "results in the oxides of silicons and metals",
         "location": "p. 3, Ash content"
+      },
+      {
+        "excerpt": "reports moisture, volatile matter, ash and fixed carbon content of a fuel",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Ultimate analysis is the elemental analysis",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Proximate analysis is the most often used analysis for characterization of coals.",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Fixed carbon should not be confused with the total carbon of coal.",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "as the maturity of coal increases, volatile matter decreases",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Ash is derived from the mineral matter content of coal.",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "decompose and lose their water of hydration and also emit carbon dioxide",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "amount of ash of coal is always less than its mineral matter content",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "which cannot be removed by only air drying",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Extraneous moisture can be removed by air drying of coal.",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Gross calorific value is also called higher heating value",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "the heat of condensation is not taken in consideration",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "Some types of bituminous coals are caking in nature.",
+        "location": "§1.3.1"
+      },
+      {
+        "excerpt": "as a source of heat as well as a reducing agent",
+        "location": "§1.3.1"
       }
     ],
     "niosh-ic9486-ch6": [
@@ -2271,6 +2327,154 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "liptinite decreases with increasing vitrinite reflectance",
         "location": "§3.2, Fig. 6"
+      }
+    ],
+    "u1-nptel-fuels-l3": [
+      {
+        "excerpt": "Two major coal fields in India are Gondwana formation and Tertiary formation",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "the first one is the largest reserve with a total of 2,92,000 million tones",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "made a survey up to the maximum depth of 1200 metre",
+        "location": "p. 2"
+      },
+      {
+        "excerpt": "About 75% of the coal in India is consumed in the power sector.",
+        "location": "p. 3"
+      }
+    ],
+    "nptel-meb": [
+      {
+        "excerpt": "only some such subsidiaries are having you know the cooking Cod",
+        "location": "L51"
+      },
+      {
+        "excerpt": "for non-cooking coal it is based on GCB",
+        "location": "L51"
+      },
+      {
+        "excerpt": "the gradation of this cooking coal is based on as content",
+        "location": "L51"
+      },
+      {
+        "excerpt": "it is based on the Ash plus moisture content",
+        "location": "L51"
+      },
+      {
+        "excerpt": "this cannot form Coke when heated and primarily used for power generation",
+        "location": "L51"
+      },
+      {
+        "excerpt": "is considered as G1 highest",
+        "location": "L51"
+      },
+      {
+        "excerpt": "are classified only on the basis of fixed carbon",
+        "location": "L51"
+      },
+      {
+        "excerpt": "reduces efficiency and increases waste disposal cost",
+        "location": "L51"
+      },
+      {
+        "excerpt": "high sulfur levels that that will face strict environmental regulation",
+        "location": "L51"
+      }
+    ],
+    "u1-vandyke-2020": [
+      {
+        "excerpt": "in many cases can be linked to local geologic conditions",
+        "location": "§1"
+      },
+      {
+        "excerpt": "processed into hazard maps and finally used to make ground support decisions",
+        "location": "§1"
+      },
+      {
+        "excerpt": "allows mining personnel to be proactive in mine planning",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "core-holes that can be as far as 915 m or more apart",
+        "location": "§2"
+      },
+      {
+        "excerpt": "drilled core provides the best quality data when mapping for geological trends",
+        "location": "§2"
+      },
+      {
+        "excerpt": "the only tools needed for in-mine observations are a mine map",
+        "location": "§2.2"
+      },
+      {
+        "excerpt": "Observations should be performed at every intersection.",
+        "location": "§2.2"
+      },
+      {
+        "excerpt": "not qualified to properly describe lithology",
+        "location": "§2"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "Large-scale folds are fairly easy to recognize through surface geologic mapping.",
+        "location": "Folds, predictive techniques"
+      },
+      {
+        "excerpt": "Surface outcrops provide strike and dip information",
+        "location": "Folds, predictive techniques"
+      },
+      {
+        "excerpt": "The hingeline of a syncline, being the low spot, collects pools of water.",
+        "location": "Folds"
+      },
+      {
+        "excerpt": "flows down dip along the limbs, collects there, and must be pumped out",
+        "location": "Folds"
+      },
+      {
+        "excerpt": "Mining in the up-dip direction allows water to flow away from the face.",
+        "location": "Folds"
+      },
+      {
+        "excerpt": "degas the hingeline of an anticline",
+        "location": "Folds, control"
+      },
+      {
+        "excerpt": "isopach maps and fence diagrams from drill logs and underground mapping",
+        "location": "Paleochannels"
+      },
+      {
+        "excerpt": "Isopach or structural maps of the coal seam may reveal the locations of floor rolls",
+        "location": "Clastic dikes"
+      }
+    ],
+    "u1-niosh-ic9466": [
+      {
+        "excerpt": "the roof fall rate increases over 5.5 times",
+        "location": "Limestone roof, fig. 24–25"
+      },
+      {
+        "excerpt": "trends that can only be seen on a large map scale",
+        "location": "Roof fall analysis"
+      }
+    ],
+    "u1-nptel-fuels-l6": [
+      {
+        "excerpt": "The fixed carbon is obtained by subtracting the weights of moisture",
+        "location": "§1.3.3"
+      },
+      {
+        "excerpt": "Calorific value of coal is determined by Bomb calorimeter.",
+        "location": "§1.3.3"
+      },
+      {
+        "excerpt": "The higher the number better is the caking and swelling characteristics.",
+        "location": "§1.3.3"
       }
     ]
   },
@@ -2631,6 +2835,146 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "every bore-hole and shaft with depth",
         "location": "Reg. 65(1)(b)(ii), PDF page 36"
+      }
+    ]
+  },
+  "u1-l6": {
+    "nptel-meb": [
+      {
+        "excerpt": "the first digit represents economic viability 1 two or three",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the second digit represents feasibility 1 2 3 again",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the third digit represent the geological assessment",
+        "location": "L6"
+      },
+      {
+        "excerpt": "then we go for General exploration and then later on detailed exploration",
+        "location": "L6"
+      },
+      {
+        "excerpt": "it clearly defines the degree of geological Assurance",
+        "location": "L6"
+      },
+      {
+        "excerpt": "geological study as initial stage followed by pre feasibility study",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the degree of economic viability economic or sub economic is assessed",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the pre feasibility study provides a preliminary assessment",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the highest resource category is 111",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the lowest will be 334",
+        "location": "L6"
+      },
+      {
+        "excerpt": "economically minable part of the measured and or indicated mineral resource",
+        "location": "L6"
+      },
+      {
+        "excerpt": "not from the infer category at all",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the probable mineral reserve the next one is one 121 and one 122",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the B holes of pits may be widely spaced",
+        "location": "L6"
+      },
+      {
+        "excerpt": "pre feasibility mineral resources like 221 and 222",
+        "location": "L6"
+      },
+      {
+        "excerpt": "after feasibility study has been found to be economically not minable",
+        "location": "L6"
+      },
+      {
+        "excerpt": "possibly economically viable subject to changes in technical economic or environmental",
+        "location": "L6"
+      },
+      {
+        "excerpt": "according to the minerals evidence of mineral contents rules 2015",
+        "location": "L11"
+      },
+      {
+        "excerpt": "accurate classification avoids inflated valuations",
+        "location": "L6"
+      },
+      {
+        "excerpt": "the stock prices will Serge you know beyond realistic values",
+        "location": "L6"
+      },
+      {
+        "excerpt": "they will identify the people who have prepared the report",
+        "location": "L6"
+      },
+      {
+        "excerpt": "must be having at least 5 years of relevant experience",
+        "location": "L7"
+      },
+      {
+        "excerpt": "can be estimated with a high level of confidence",
+        "location": "L6"
+      },
+      {
+        "excerpt": "you have a low level of confidence we call it in mineral resource",
+        "location": "L6"
+      },
+      {
+        "excerpt": "ore is defined as a mineral that can be extracted at a profit",
+        "location": "L8"
+      },
+      {
+        "excerpt": "also based on the principle of gradual change",
+        "location": "L8"
+      },
+      {
+        "excerpt": "change gradually and cons continuously as a linear function",
+        "location": "L8"
+      },
+      {
+        "excerpt": "average uh area cross-sectional area into length gives you the volume",
+        "location": "L8"
+      },
+      {
+        "excerpt": "which is in tons per M Cube",
+        "location": "L8"
+      },
+      {
+        "excerpt": "also known as area of influence method",
+        "location": "L8"
+      },
+      {
+        "excerpt": "polygonal blocks uh with the B hole in the center of each polygon",
+        "location": "L8"
+      },
+      {
+        "excerpt": "a variogram is a graphical representation of the directional interdependency",
+        "location": "L9"
+      },
+      {
+        "excerpt": "a mathematical procedure for for assigning uh linear weights to sample",
+        "location": "L9"
+      },
+      {
+        "excerpt": "the weight that we are getting for P1 is the highest",
+        "location": "L9"
       }
     ]
   },
@@ -9529,6 +9873,178 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "abandoned mine methane or coal mine methane",
         "location": "Reg. 236(1), (4)"
+      }
+    ]
+  },
+  "u9-l1": {
+    "nptel-meb": [
+      {
+        "excerpt": "have a value which is a function of time",
+        "location": "L22"
+      },
+      {
+        "excerpt": "first is the risk",
+        "location": "L22"
+      },
+      {
+        "excerpt": "the money repaid in future will be in units of lower value",
+        "location": "L22"
+      },
+      {
+        "excerpt": "fourth one is the opportunity cost",
+        "location": "L22"
+      },
+      {
+        "excerpt": "present value of all anticipated future net annual proceeds",
+        "location": "L21"
+      },
+      {
+        "excerpt": "discounting this earning stream to the present time",
+        "location": "L21"
+      },
+      {
+        "excerpt": "in non discounting we are ignoring the time value of money",
+        "location": "L36"
+      },
+      {
+        "excerpt": "it does not consider truly the time value of money",
+        "location": "L25"
+      },
+      {
+        "excerpt": "ignores the so-called cash flows beyond the payback period",
+        "location": "L25"
+      },
+      {
+        "excerpt": "if the npv or the net present value is positive",
+        "location": "L36"
+      },
+      {
+        "excerpt": "if npv is zero that means there is no clear preference",
+        "location": "L36"
+      },
+      {
+        "excerpt": "reinvested at a rate that is equal to the cost of capital",
+        "location": "L36"
+      },
+      {
+        "excerpt": "measured in absolute terms ignoring the scale of investment",
+        "location": "L36"
+      },
+      {
+        "excerpt": "discount rate which will make the net present value zero",
+        "location": "L37"
+      },
+      {
+        "excerpt": "accept the project if the IR is greater than the cost of capital",
+        "location": "L37"
+      },
+      {
+        "excerpt": "the slope of the npv profile shows how sensitive the project is",
+        "location": "L37"
+      },
+      {
+        "excerpt": "unsuitable for ranking projects of different scales",
+        "location": "L37"
+      },
+      {
+        "excerpt": "it can lead to multiple irrs making decision making confusing",
+        "location": "L37"
+      },
+      {
+        "excerpt": "regardless of the investor profit or loss",
+        "location": "L53"
+      },
+      {
+        "excerpt": "calculated on the basis of the you know average sale price",
+        "location": "L53"
+      },
+      {
+        "excerpt": "DMF is calculated as 30% of royalty for lease granted before 2015",
+        "location": "L53"
+      },
+      {
+        "excerpt": "improving the condition of the mining affected communities",
+        "location": "L53"
+      },
+      {
+        "excerpt": "basic calculation is 2% of the royalty",
+        "location": "L53"
+      }
+    ]
+  },
+  "u9-l2": {
+    "nptel-meb": [
+      {
+        "excerpt": "ore is defined as a mineral that can be extracted at a profit",
+        "location": "L8"
+      },
+      {
+        "excerpt": "we will leave everything below 0.4",
+        "location": "L12"
+      },
+      {
+        "excerpt": "increase the cut of grid the amount of or the Tage",
+        "location": "L12"
+      },
+      {
+        "excerpt": "the shape of this uh mind changes",
+        "location": "L12"
+      },
+      {
+        "excerpt": "the minimum grade plus maximum grd divided by 2",
+        "location": "L12"
+      },
+      {
+        "excerpt": "considering three main constant mining Milling or treatment and refining",
+        "location": "L12"
+      },
+      {
+        "excerpt": "we have fixed cost uh you know which which we call it small F",
+        "location": "L12"
+      },
+      {
+        "excerpt": "100% recovery may not happen or will not happen",
+        "location": "L12"
+      },
+      {
+        "excerpt": "qm minus QC is going to the waste Pile",
+        "location": "L12"
+      },
+      {
+        "excerpt": "instead of T we put it t QR by R",
+        "location": "L13 (refinery case; mine and concentrator cases same lecture)"
+      },
+      {
+        "excerpt": "by 50 which is the capacity of the concentrator so this is 18 years",
+        "location": "L13"
+      },
+      {
+        "excerpt": "it has a maximum value at 0.1",
+        "location": "L13"
+      },
+      {
+        "excerpt": "the peak is happening at uh the 0.4 uh cut of grid",
+        "location": "L13"
+      },
+      {
+        "excerpt": "the maximum value is happening at 0 16",
+        "location": "L13"
+      },
+      {
+        "excerpt": "the lens algorithm is a three-step process",
+        "location": "L14"
+      },
+      {
+        "excerpt": "determine the economic cut up grade by balancing the operations",
+        "location": "L14"
+      },
+      {
+        "excerpt": "numerically middle value of capital GMC capital g c and capital G mrr",
+        "location": "L14"
+      },
+      {
+        "excerpt": "the concentrator will take the maximum time",
+        "location": "L14"
       }
     ]
   }
