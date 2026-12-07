@@ -516,6 +516,13 @@ Run `npm run audit:svg` after any diagram change.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
 
+## Phase 16 run 9 — u9-l4, new u9-l5, new u9-l6, u9-l1 stage 6 (2026-12-07)
+- Content only. No component, store, sim or service-worker code changed; no stage reordered; hotspot x/y untouched.
+- New flow files: `src/content/flows/u9-l4.ts`, `u9-l5.ts`, `u9-l6.ts`, `u9-l1-s6.ts`. New lessons u9-l5 "Conflict at the Mine" and u9-l6 "Production & Materials Management" appended to U9; sim-less theory stage 6 "What a tonne costs, and when it pays" appended to u9-l1.
+- Research: new `research/u9-l4.md`, `u9-l5.md`, `u9-l6.md`; `research/u9-l1.md` gains a Stage 6 section (claims 24–54). Each has "Legacy text reconciled" and an independent fact-check section.
+- New sources: NPTEL 123105442 *Mine Automation and Data Analytics* (`nptel-mada`), NPTEL 123105637 cost/finance lectures (`nptel-meb-cost`), OpenStax *Organizational Behavior* ch. 14 and *Introduction to Business* ch. 10 (private caches), NIOSH IC 9509 ergonomics (public domain, `research/cache/niosh-ic9509.txt`). `scripts/fetch-sources.mjs` has a "p16 run 9" block.
+- u9-l3 blocked (Lerchs–Grossmann sources unreachable). Details and gate results in the ROADMAP run log.
+
 ## Phase 16 run 8 — u1-l6, u1-l1 stages 6–7, u9-l1, u9-l2 (2026-12-07)
 - Content only, plus one sim caption string (`u9-cutoff` in `src/content/sims/u9.tsx`; no geometry). No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
 - New flow files: `src/content/flows/u1-l6.ts`, `u1-l1-s6.ts`, `u1-l1-s7.ts`, `u9-l1.ts`, `u9-l2.ts`. Two sim-less theory stages appended to u1-l1 (stage 6 coalfields & geological maps, stage 7 coal quality).

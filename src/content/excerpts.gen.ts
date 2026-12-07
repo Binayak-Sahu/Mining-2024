@@ -9970,6 +9970,132 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "excerpt": "basic calculation is 2% of the royalty",
         "location": "L53"
       }
+    ],
+    "nptel-meb-cost": [
+      {
+        "excerpt": "the fixed cost will remain constant regardless of the production level",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the variable cost will change linearly depending on the production",
+        "location": "L42"
+      },
+      {
+        "excerpt": "labor wages of Miners and operators materials explosives lubricants",
+        "location": "L41"
+      },
+      {
+        "excerpt": "this is not directly linked to any production but they are essential",
+        "location": "L41"
+      },
+      {
+        "excerpt": "this depreciation is considered as an indirect cost",
+        "location": "L44"
+      },
+      {
+        "excerpt": "transportation and ventilation cost will rise with depth",
+        "location": "L41"
+      },
+      {
+        "excerpt": "the all cost are classified as either fixed or variable",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the portion of the revenue left after covering the variable cost",
+        "location": "L42"
+      },
+      {
+        "excerpt": "fixed cost divided by unit selling price minus unit variable cost",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the 840,000 which is the fixed cost divided by 28",
+        "location": "L42"
+      },
+      {
+        "excerpt": "how much sales can drop before the company starts making losses",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the excess production or sales Beyond The Break Even point",
+        "location": "L42"
+      },
+      {
+        "excerpt": "can withstand a drop in sales without falling into losses",
+        "location": "L42"
+      },
+      {
+        "excerpt": "the break even chart does not always follow straight line relationships",
+        "location": "L43"
+      },
+      {
+        "excerpt": "fixed cost are not always fixed",
+        "location": "L43"
+      },
+      {
+        "excerpt": "between two break even points we have the point of Maximum",
+        "location": "L43"
+      },
+      {
+        "excerpt": "depreciation spreads the cost of fixed assets over their useful life",
+        "location": "L44"
+      },
+      {
+        "excerpt": "the huge amount showing as an expenditure in one year",
+        "location": "L44"
+      },
+      {
+        "excerpt": "is the expected amount expected amount remember that is not the real amount",
+        "location": "L44"
+      },
+      {
+        "excerpt": "straight line method then declining balance method some of the years disas method",
+        "location": "L45"
+      },
+      {
+        "excerpt": "it is the simplest method for calculating the depreciation",
+        "location": "L44"
+      },
+      {
+        "excerpt": "widely used for assets that lose value quickly in their early years",
+        "location": "L44"
+      },
+      {
+        "excerpt": "the depreciation charge will be highest in the beginning",
+        "location": "L44"
+      },
+      {
+        "excerpt": "this determines depreciation cost based on how much the asset is used",
+        "location": "L45"
+      },
+      {
+        "excerpt": "loses value slowly during the initial years and more rapidly during the later years",
+        "location": "L45"
+      },
+      {
+        "excerpt": "any fixed cost like the depreciation of mining equipment",
+        "location": "L41"
+      },
+      {
+        "excerpt": "utilities like say electricity water fuel",
+        "location": "L41"
+      },
+      {
+        "excerpt": "will depreciate by $4,500 annually for 10 years",
+        "location": "L44"
+      },
+      {
+        "excerpt": "annual depreciation charge is constant if earned interest is not included",
+        "location": "L45"
+      },
+      {
+        "excerpt": "facility expansion equipment upgradation",
+        "location": "L43"
+      },
+      {
+        "excerpt": "a very shortterm Financial need or less than one year",
+        "location": "L26"
+      }
     ]
   },
   "u9-l2": {
@@ -10045,6 +10171,538 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the concentrator will take the maximum time",
         "location": "L14"
+      }
+    ]
+  },
+  "u9-l4": {
+    "nptel-mada": [
+      {
+        "excerpt": "remotely measures the surface deformation of a slope from a stationary platform",
+        "location": "L17"
+      },
+      {
+        "excerpt": "without a need for reflectors or prism",
+        "location": "L17"
+      },
+      {
+        "excerpt": "deformation alerts of a submillimeter precision",
+        "location": "L17"
+      },
+      {
+        "excerpt": "available for interpretation usually within minutes",
+        "location": "L17"
+      },
+      {
+        "excerpt": "we are not measuring the distance we are measuring the displacement",
+        "location": "L17"
+      },
+      {
+        "excerpt": "measures the displacement and compare with the previous scan",
+        "location": "L17"
+      },
+      {
+        "excerpt": "in high wall, bend slope as well as in mine dumps",
+        "location": "L17"
+      },
+      {
+        "excerpt": "rate of displacement is well within the limit or it is proportionally increasing",
+        "location": "L17"
+      },
+      {
+        "excerpt": "a geotechnical alarm is an announcement of a ground movement development",
+        "location": "L17"
+      },
+      {
+        "excerpt": "a pit superintendent must evacuate an area of concern or a whole pit",
+        "location": "L17"
+      },
+      {
+        "excerpt": "a small system failure during which SSR is closed down",
+        "location": "L17"
+      },
+      {
+        "excerpt": "evacuate people and equipment before slope fail",
+        "location": "L17"
+      },
+      {
+        "excerpt": "decision-making system that makes real-time decisions for handling material in a surface mine",
+        "location": "L9"
+      },
+      {
+        "excerpt": "main decision to be made by the FMS is to dispatch trucks to the shovels",
+        "location": "L9"
+      },
+      {
+        "excerpt": "meets the production requirement with the minimum deviation",
+        "location": "L9"
+      },
+      {
+        "excerpt": "maximizes the productivity of the active equipment, including both loaders and transporters",
+        "location": "L9"
+      },
+      {
+        "excerpt": "receive new assignments from the dispatching system after loading at shovels",
+        "location": "L9"
+      },
+      {
+        "excerpt": "8% increase in mine productivity with the implementation of a flexible allocation strategy",
+        "location": "L9"
+      },
+      {
+        "excerpt": "The equipment sends back data, including location, payloads",
+        "location": "L9"
+      },
+      {
+        "excerpt": "its status automatically changes to waiting",
+        "location": "L10"
+      },
+      {
+        "excerpt": "shortest travel time route from loading to the tipping point",
+        "location": "L10"
+      },
+      {
+        "excerpt": "first used in the early 1960s with the implementation of radio communication tools",
+        "location": "L10"
+      },
+      {
+        "excerpt": "major disadvantage is the large initial investment required for this system",
+        "location": "L9"
+      },
+      {
+        "excerpt": "there is a front zone, there is a back zone, as well as side zone",
+        "location": "L15"
+      },
+      {
+        "excerpt": "one danger zone and a caution zone",
+        "location": "L15"
+      },
+      {
+        "excerpt": "the main challenge of this proximity sensing is the limited range",
+        "location": "L15"
+      },
+      {
+        "excerpt": "sensor may be affected due to the humidity, presence of dust particles",
+        "location": "L15"
+      },
+      {
+        "excerpt": "the rock mass lead to the radio signal attenuation",
+        "location": "L16"
+      },
+      {
+        "excerpt": "provide visual LED warning to the miners and operators simultaneously",
+        "location": "L16"
+      },
+      {
+        "excerpt": "SCADA is basically a supervisory control and data acquisition system",
+        "location": "L27"
+      },
+      {
+        "excerpt": "these sensors are connected to the PLC as well as the RTU",
+        "location": "L27"
+      },
+      {
+        "excerpt": "through the PLC, it basically sends the command, the desired action, to the actuator",
+        "location": "L27"
+      },
+      {
+        "excerpt": "RTU are primarily used for monitoring purpose with limited control capabilities",
+        "location": "L28"
+      },
+      {
+        "excerpt": "due to the cyber security issues, vulnerability issues",
+        "location": "L27"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "A system designed for early detection of static and moving objects, vehicles",
+        "location": "HEMM standard, item 14.0 (p. 83)"
+      },
+      {
+        "excerpt": "upon speed of the Dumper / Tipper and predetermined target area during rearward movement",
+        "location": "item 14.0 (p. 83)"
+      },
+      {
+        "excerpt": "both in the front and at rear of the Dumper / Truck",
+        "location": "item 14.1.2 (p. 83)"
+      },
+      {
+        "excerpt": "36% of them were caused by dumpers, tippers, trucks",
+        "location": "Circular No. 22 of 2024, p. 1"
+      },
+      {
+        "excerpt": "46% were due to run-overs",
+        "location": "Circular No. 22 of 2024, p. 1"
+      },
+      {
+        "excerpt": "a proper Proximity warning system to warn the Operator or an anti-collision device",
+        "location": "Circular No. 22 of 2024, p. 2, item 8"
+      },
+      {
+        "excerpt": "suitable blind spot mirrors or cameras to cover all blind areas",
+        "location": "Circular No. 22 of 2024, p. 2, item 8"
+      },
+      {
+        "excerpt": "carbon monoxide (CO) at the face, goaf edges and in the return",
+        "location": "gassy-seam guidance, item 3.4"
+      },
+      {
+        "excerpt": "feature to automatically cut off power",
+        "location": "item 3.4"
+      },
+      {
+        "excerpt": "real time information about the loads and strains on benches and dumps",
+        "location": "recommendations (vi), p. 29"
+      }
+    ]
+  },
+  "u9-l5": {
+    "openstax-ob-ch14": [
+      {
+        "excerpt": "individuals or groups react to other entities that have frustrated",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "desires a different outcome than others do",
+        "location": "14.1 Types"
+      },
+      {
+        "excerpt": "holds ideas or opinions that are inconsistent with those of others",
+        "location": "14.1 Types"
+      },
+      {
+        "excerpt": "feelings or emotions (attitudes) are incompatible with those of others",
+        "location": "14.1 Types"
+      },
+      {
+        "excerpt": "that is unacceptable to others",
+        "location": "14.1 Types"
+      },
+      {
+        "excerpt": "Four such levels can be identified",
+        "location": "14.1 Levels"
+      },
+      {
+        "excerpt": "disagreements between two opposing forces over goals or the sharing of resources",
+        "location": "14.1 Levels"
+      },
+      {
+        "excerpt": "Intergroup conflict is typically the most complicated form of conflict",
+        "location": "14.1 Levels"
+      },
+      {
+        "excerpt": "Such conflicts often tend to get highly personal",
+        "location": "14.1 Levels"
+      },
+      {
+        "excerpt": "a moderate amount of conflict can be helpful",
+        "location": "14.1 Positive and negative sides"
+      },
+      {
+        "excerpt": "Conflict can stimulate innovation and change",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "divert energies away from performance and goal attainment",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "inhibit group cohesiveness",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "both too much and too little conflict can lead to a variety of negative outcomes",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "not how to eliminate conflict but rather how to manage and resolve it",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "approximately 20 percent of top and middle managers' time",
+        "location": "14.1"
+      },
+      {
+        "excerpt": "the greater the likelihood of conflict if different expectations or goals exist",
+        "location": "14.2 Task interdependencies"
+      },
+      {
+        "excerpt": "A second factor is status inconsistencies among the parties involved",
+        "location": "14.2"
+      },
+      {
+        "excerpt": "unclear exactly where responsibility for something lies",
+        "location": "14.2"
+      },
+      {
+        "excerpt": "When one person misunderstands a message or when information is withheld",
+        "location": "14.2"
+      },
+      {
+        "excerpt": "conflict is almost inevitable",
+        "location": "14.2 Common resource pool"
+      },
+      {
+        "excerpt": "Differences in performance criteria and reward systems",
+        "location": "14.2"
+      },
+      {
+        "excerpt": "Individual dominance, aggressiveness, authoritarianism, and tolerance for ambiguity",
+        "location": "14.2"
+      },
+      {
+        "excerpt": "(1) frustration, (2) conceptualization, (3) behavior, and (4) outcome",
+        "location": "14.2 Model"
+      },
+      {
+        "excerpt": "(1) competing, (2) collaborating, (3) compromising, (4) avoiding, and (5) accommodating",
+        "location": "14.2 Model"
+      },
+      {
+        "excerpt": "called assertiveness … called cooperativeness",
+        "location": "14.2 Model"
+      },
+      {
+        "excerpt": "When quick, decisive action is vital",
+        "location": "Table 14.1"
+      },
+      {
+        "excerpt": "enforcing unpopular rules, discipline",
+        "location": "Table 14.1"
+      },
+      {
+        "excerpt": "both sets of concerns are too important to be compromised",
+        "location": "Table 14.1"
+      },
+      {
+        "excerpt": "When opponents with equal power are committed to mutually exclusive goals",
+        "location": "Table 14.1"
+      },
+      {
+        "excerpt": "When letting people cool down and regain perspective",
+        "location": "Table 14.1"
+      },
+      {
+        "excerpt": "When you find you are wrong",
+        "location": "Table 14.1"
+      },
+      {
+        "excerpt": "People often grow and learn from conflict, as long as the conflict is not dysfunctional",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "managers select repressive or ineffective conflict resolution strategies",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "doing nothing and ignoring the problem",
+        "location": "14.3 Strategies that seldom work"
+      },
+      {
+        "excerpt": "they continually report that a problem is",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "it leads to distrust of management",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "Emphasizing organization-wide goals and effectiveness",
+        "location": "14.3 Preventing conflict"
+      },
+      {
+        "excerpt": "Conflict is most likely to occur when task uncertainty is high",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "Facilitating intergroup communication",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "Avoiding win-lose situations",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "If they change behavior, open conflict is often reduced",
+        "location": "14.3 Reducing conflict"
+      },
+      {
+        "excerpt": "The quickest and easiest solution to conflict is physical separation",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "also known as the bureaucratic method",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "assigned a boundary-spanning role between two groups or departments",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "competing parties are brought together face-to-face",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "This is clearly a long-term technique",
+        "location": "14.3"
+      },
+      {
+        "excerpt": "The threat of a shutdown often causes long-standing opponents to come together",
+        "location": "14.3"
+      }
+    ]
+  },
+  "u9-l6": {
+    "openstax-ib-ch10": [
+      {
+        "excerpt": "Long-term planning has a time frame of three to five years",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "Medium-term planning decisions cover about two years",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "converts these broader goals into specific production plans and materials management strategies",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "Good production planning has to balance goals that may conflict",
+        "location": "10.1"
+      },
+      {
+        "excerpt": "Routing is the first step in production control",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "specifying and controlling the time required for each step in the production process",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "show the relationship between scheduled and actual production",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "They also fail to show how tasks are related",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "The longest path through these linked activities is called the critical path",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "the entire project will fall behind schedule",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "The noncritical path jobs, those connected with black arrows, can be delayed a bit",
+        "location": "10.5"
+      },
+      {
+        "excerpt": "Deciding how much inventory to keep on hand is one of the biggest challenges",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "large inventories can tie up the firm's money",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "holding inventory, frequent reordering, and not keeping enough inventory on hand",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "keep down the costs of ordering and holding inventories while maintaining enough on hand",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "a continuously updated list of inventory levels, orders, sales, and receipts",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "MRP uses a master schedule",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "ERP unites all of a firm's major departments into a single software program",
+        "location": "10.4"
+      },
+      {
+        "excerpt": "materials should arrive exactly when they are needed for production",
+        "location": "10.6"
+      },
+      {
+        "excerpt": "any delays in deliveries of supplies could bring JIT production to a halt",
+        "location": "10.6"
+      },
+      {
+        "excerpt": "a JIT system can greatly reduce inventory-holding costs",
+        "location": "10.6"
+      },
+      {
+        "excerpt": "TQM focuses on continuous improvement",
+        "location": "10.6"
+      }
+    ],
+    "nptel-meb-cost": [
+      {
+        "excerpt": "the output per man shift or like that say OMS is much definitely much much low",
+        "location": "L41"
+      }
+    ],
+    "nptel-mada": [
+      {
+        "excerpt": "maximizes the productivity of the active equipment, including both loaders and transporters",
+        "location": "L9"
+      }
+    ],
+    "niosh-ic9509": [
+      {
+        "excerpt": "optimize their well-being and overall system performance",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "meet the needs, capabilities, and limitations of people",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "ergonomics addresses risk factors that may result in MSDs",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "not only reduced MSD rates, but also improved productivity",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "forceful exertions, awkward postures, static posture, repetition, and vibration",
+        "location": "Section I, Element 2"
+      },
+      {
+        "excerpt": "Combining these risk factors greatly increases the risk for developing an MSD",
+        "location": "Section I, Element 2"
+      },
+      {
+        "excerpt": "46% of illnesses in 2004 were associated with repetitive trauma",
+        "location": "Executive summary"
+      },
+      {
+        "excerpt": "emphasis is first on eliminating or reducing risk through design controls",
+        "location": "Section I, Element 3"
+      },
+      {
+        "excerpt": "it is the most effective way of reducing MSDs",
+        "location": "Section I, Element 3"
+      },
+      {
+        "excerpt": "reducing double handling",
+        "location": "Section I, Element 3"
+      },
+      {
+        "excerpt": "work within their abilities and are more efficient",
+        "location": "Introduction"
+      },
+      {
+        "excerpt": "the risk for a cumulative injury increases",
+        "location": "Section I, Element 2"
       }
     ]
   }

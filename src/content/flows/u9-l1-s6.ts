@@ -1,0 +1,112 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u9-l1 stage 6 (gap g-mine-finance: cost, break-even, depreciation). Every claim traces to research/u9-l1.md (stage 6). */
+export const U9L1S6_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A mine's sales are well above break-even, but demand is softening. Which figure measures the room between current sales and the point where losses begin?",
+    options: ["The break-even point itself", "The contribution per tonne", "The margin of safety", "The yearly depreciation charge"],
+    answer: 2,
+    why: [
+      "Break-even is the sales level where losses begin; the question asks for the distance above it.",
+      "Contribution per unit sets where break-even lies, not how much room is left above it.",
+      "Margin of safety is the sales beyond break-even: the buffer before losses begin.",
+      "Depreciation is one cost inside the fixed costs; it says nothing about the gap to losses.",
+    ],
+    concept: "Margin of safety",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "explain",
+    text: "Fixed costs, like the yearly charge on equipment already bought, stay the same at any output. Variable costs rise with output. Direct costs go into production: miners' wages, explosives, lubricants, spares. Indirect costs, like overheads and maintenance, support it without being tied to one unit.",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "explain",
+    text: "Cost-volume-profit analysis puts every cost in one of two boxes, fixed or variable. What each unit earns above its variable cost is its contribution. Break-even comes when the contributions just pay the fixed costs: fixed cost divided by (unit price minus unit variable cost).",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "check",
+    q: "Fixed costs are ₹8,40,000 a year. Each unit sells for ₹35 and costs ₹7 in variable cost. How many units must be sold to break even?",
+    options: ["30,000 units", "24,000 units", "1,20,000 units", "45,000 units"],
+    answer: 0,
+    why: [
+      "Each unit contributes ₹35 − ₹7 = ₹28; ₹8,40,000 ÷ ₹28 = 30,000 units.",
+      "That divides by the price alone and forgets the variable cost each unit carries.",
+      "That divides by the variable cost, which is not what pays off fixed costs.",
+      "That is the planned sales in the lecture's example; break-even comes earlier.",
+    ],
+    concept: "Break-even point",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "explain",
+    text: "Sales beyond break-even form the margin of safety. With 45,000 units planned and break-even at 30,000, the buffer is 15,000 units. A wide margin lets the mine ride out a fall in demand; once it erodes past break-even, losses start.",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "situation",
+    role: "Exam candidate",
+    scene: "Revision group, the night before paper (a). A friend is working a break-even question in which sales volume has gone up, but the price, unit variable cost and fixed cost have not changed.",
+    claimBy: "Your friend",
+    claim: "More sales means a lower break-even point. Recalculate it.",
+    options: ["Agree: break-even falls as sales rise", "Agree: break-even rises as sales rise", "Disagree: break-even stays the same", "Disagree: break-even no longer applies"],
+    answer: 2,
+    why: [
+      "Higher sales move the mine further above break-even; they do not shift the point itself.",
+      "More sales cannot push break-even up either; a higher break-even would need higher costs or a lower price.",
+      "Break-even is fixed cost divided by unit contribution; none of those changed. Higher sales widen the margin of safety instead.",
+      "Break-even still applies; the extra sales simply sit further above it.",
+    ],
+    concept: "What moves break-even",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "explain",
+    text: "The straight-line chart is a simplification. In real operations costs turn nonlinear and fixed costs are not always fixed. A chart can then cross break-even twice, with profit rising to a peak between the two points and falling after it.",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "misconception",
+    claim: "Once a mine is past break-even, every extra tonne adds profit.",
+    truth: "That holds only on the simple straight-line chart. When costs turn nonlinear there can be a second break-even point: profit peaks between the two and then falls, so producing beyond the peak lowers profit.",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "explain",
+    text: "Depreciation spreads a fixed asset's cost over its useful life, less its salvage value, an expected, not actual, resale figure. Methods include straight line (the simplest), declining balance (for assets that lose value fast early), sum-of-years digits, units of production and sinking fund.",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "situation",
+    role: "Manager",
+    scene: "The mine has just bought a ₹7 crore machine that will work for years. Preparing this year's cost sheet, the accounts clerk has entered the whole ₹7 crore as this year's expense.",
+    claimBy: "The accounts clerk",
+    claim: "We paid it this year, so it is this year's cost.",
+    options: ["Accept it: cash paid is cost", "Spread it as depreciation over its life", "Leave it out of the cost sheet entirely", "Charge it all in the machine's last year"],
+    answer: 1,
+    why: [
+      "Loading the whole ₹7 crore on one year would make that year's cost look far too high and distort pricing.",
+      "Depreciation spreads the machine's cost over its useful life, so each year's output carries part of the cost.",
+      "The machine is used to produce every year; leaving it out understates the cost of output.",
+      "That distorts the last year just as charging it now distorts this one.",
+    ],
+    concept: "Why depreciate",
+    src: ["nptel-meb-cost"],
+  },
+  {
+    kind: "check",
+    q: "A dumper fleet works very different hours from year to year. Which method ties each year's depreciation charge to the work the fleet actually did?",
+    options: ["Straight-line method", "Sinking fund method", "Sum-of-years digits", "Units of production"],
+    answer: 3,
+    why: [
+      "Straight line charges the same amount each year, however much the fleet works.",
+      "A sinking fund suits an asset that loses value slowly at first and faster later; its yearly charge is constant if interest earned is left out.",
+      "Sum-of-years digits charges most in the first year and less each year after, by the year of life, not by use.",
+      "Units of production bases depreciation on how much the asset is used, so busy years carry more.",
+    ],
+    concept: "Depreciation methods",
+    src: ["nptel-meb-cost"],
+  },
+];

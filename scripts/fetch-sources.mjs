@@ -306,3 +306,62 @@ for (const [id, lecs] of Object.entries(MEB)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// ---- p16 run 9: U9 (digital mining, management, production, finance) ----
+// NPTEL Mine Automation and Data Analytics (course 123105442, run noc25_mm22, IIT ISM Dhanbad): "Lec-NN.vtt".
+// NPTEL Mineral Economics and Business (123105637, noc26_mm31): cost, CVP and depreciation lectures, "lec N.vtt".
+const SWAYAM_VTT = "https://storage.googleapis.com/swayam-node1-production.appspot.com/assets/vtt/";
+const RUN9_VTT = {
+  "nptel-mada": (n) => `${SWAYAM_VTT}noc25_mm22/Lec-${String(n).padStart(2, "0")}.vtt`,
+  "nptel-meb-cost": (n) => `${SWAYAM_VTT}noc26_mm31/lec%20${n}.vtt`,
+};
+const RUN9_LECS = {
+  "nptel-mada": [9, 10, 12, 15, 16, 17, 27, 28],
+  "nptel-meb-cost": [17, 18, 26, 41, 42, 43, 44, 45],
+};
+for (const [id, lecs] of Object.entries(RUN9_LECS)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", RUN9_VTT[id](n)], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+// OpenStax "Organizational Behavior" ch. 14 (conflict) and "Introduction to Business" ch. 10 (operations), CC BY 4.0;
+// kept in the private cache like the Principles of Management chapters.
+const RUN9_OPENSTAX = {
+  "openstax-ob-ch14": ["organizational-behavior", ["14-1-conflict-in-organizations-basic-considerations", "14-2-causes-of-conflict-in-organizations", "14-3-resolving-conflict-in-organizations"]],
+  "openstax-ib-ch10": ["introduction-business", ["10-1-production-and-operations-management-an-overview", "10-4-pulling-it-together-resource-planning", "10-5-production-and-operations-control", "10-6-looking-for-a-better-way-improving-production-and-operations"]],
+};
+for (const [id, [book, slugs]] of Object.entries(RUN9_OPENSTAX)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = slugs.map((slug) => {
+      const html = execFileSync("curl", ["-sSL", "-m", "60", `https://openstax.org/books/${book}/pages/${slug}`], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8");
+      const main = html.slice(html.indexOf('data-type="page"') >= 0 ? html.indexOf('data-type="page"') : 0);
+      return `=== ${slug} ===\n` + decode(main.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/g, " ").replace(/<[^>]+>/g, " ")).replace(/[ \t]+/g, " ");
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
