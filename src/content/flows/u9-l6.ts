@@ -1,0 +1,112 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u9-l6 stage 0 (gap lesson g-production-mgmt). Every claim traces to research/u9-l6.md. */
+export const U9L6_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A project network has many tasks. One chain of linked tasks is the longest. A task on that chain slips by two days. What happens to the finish date?",
+    options: ["Nothing, other tasks absorb the delay", "It slips, because that chain sets the finish", "It slips only if the task is the first one", "It slips by half, as tasks overlap"],
+    answer: 1,
+    why: [
+      "Only tasks off the longest chain have room to slip; this one is on it.",
+      "The longest chain is the critical path; if any task on it is late, the whole project is late.",
+      "Position on the chain does not matter; every task on the critical path counts.",
+      "Tasks on the critical path follow one another, so a late task makes the whole project late.",
+    ],
+    concept: "The critical path sets the finish",
+    src: ["openstax-ib-ch10"],
+  },
+  {
+    kind: "explain",
+    text: "Production planning works on three horizons. Long-term, three to five years: what to produce, how much and where. Medium-term, about two years: layout, resources and labour. Short-term, within a year: specific production plans and materials strategy. Good planning must balance goals that can conflict.",
+    src: ["openstax-ib-ch10"],
+  },
+  {
+    kind: "explain",
+    text: "Production control starts with routing, the sequence of machines and operations, then scheduling, the time for each step. A Gantt chart shows planned against actual progress but is static and hides how tasks depend on each other; the critical path method shows those links.",
+    src: ["openstax-ib-ch10"],
+  },
+  {
+    kind: "check",
+    q: "A shaft-sinking project is tracked on a Gantt chart. The manager wants to know which delays will push back completion. What is the chart's weakness here?",
+    options: ["It cannot show planned against actual time", "It does not show how the tasks depend on each other", "It only works for projects lasting a few hours", "It needs a computer to be drawn at all"],
+    answer: 1,
+    why: [
+      "A Gantt chart can show planned against actual production, so that is not its weakness.",
+      "A Gantt chart shows progress but not which tasks depend on which, so it cannot say which delay matters; a critical path network can.",
+      "Gantt charts suit long task times, days or weeks rather than hours.",
+      "Gantt charts are simple bar charts on a time line.",
+    ],
+    concept: "Gantt vs critical path",
+    src: ["openstax-ib-ch10"],
+  },
+  {
+    kind: "explain",
+    text: "Inventory balances three costs: holding stock, reordering often, and running short. Big stocks tie up money, cost to store and can go obsolete. A perpetual inventory tracks levels continuously. MRP times materials from a master schedule; ERP links a firm's departments in one program.",
+    src: ["openstax-ib-ch10"],
+  },
+  {
+    kind: "situation",
+    role: "Engineer",
+    scene: "The main conveyor carries the whole mine's output; if its gearbox fails, production stops until a new one arrives. The nearest supplier is a day away. Spare gearboxes tie up a lot of money in the store.",
+    claimBy: "A finance officer",
+    claim: "Go just-in-time: order a gearbox only when one fails.",
+    options: ["Agree: JIT always cuts total cost", "Keep a critical spare in stock", "Agree, and order faster when it fails", "Hold no stock and repair failed units"],
+    answer: 1,
+    why: [
+      "Holding cost is only part of the picture; JIT does not lower the cost of a stopped mine.",
+      "Under JIT, supplies are timed to land as production needs them, so any delay in delivery halts production. Running short is one of the three inventory costs, and here it means a stopped mine.",
+      "However fast the order goes out, the supplier is still a day away while the conveyor stands.",
+      "With nothing in stock, the conveyor and the mine wait for every repair.",
+    ],
+    concept: "Weigh all three inventory costs",
+    src: ["openstax-ib-ch10"],
+  },
+  {
+    kind: "explain",
+    text: "A common mine yardstick is output per man-shift (OMS). Underground mining needs more labour, so its OMS is much lower than opencast. Dispatch systems aim to maximise the productivity of loaders and trucks; total quality management seeks continuous improvement by all employees.",
+    src: ["nptel-meb-cost", "nptel-mada", "openstax-ib-ch10"],
+  },
+  {
+    kind: "explain",
+    text: "Ergonomics fits the task to people's capabilities and limits, for well-being and performance. It targets musculoskeletal disorders. The main risk factors are force, awkward posture, static posture, repetition and vibration, and combining them sharply raises the risk.",
+    src: ["niosh-ic9509"],
+  },
+  {
+    kind: "misconception",
+    claim: "Ergonomics costs output: it only slows the job down to protect the worker.",
+    truth: "The NIOSH guide says the benefits include better productivity as well as fewer musculoskeletal disorders: people working within their abilities do the job more efficiently.",
+    src: ["niosh-ic9509"],
+  },
+  {
+    kind: "situation",
+    role: "Sirdar",
+    scene: "Your crew carries cement bags by hand from the surface truck to a mixing point underground, unloading and reloading them twice on the way. Several men report back pain.",
+    claimBy: "The section in-charge",
+    claim: "Give them back belts and a lifting talk; that will fix it.",
+    options: ["Back belts and a lifting talk", "Cut the double handling of the bags", "Rotate the men between jobs each shift", "Hire stronger men for the carrying"],
+    answer: 1,
+    why: [
+      "Belts and a talk leave the double handling exactly as it was, so the lifting load is unchanged.",
+      "Removing the manual task outright beats any other control, and cutting double handling does that; PPE comes last in the order of controls.",
+      "Rotation spreads the same lifting across more men; the task itself stays.",
+      "Ergonomics fits the task to people's limits, not people to the task.",
+    ],
+    concept: "Eliminate before you protect",
+    src: ["niosh-ic9509"],
+  },
+  {
+    kind: "check",
+    q: "Which set lists the primary risk factors for musculoskeletal disorders named by NIOSH?",
+    options: ["Noise, dust, heat and poor lighting", "Force, posture, repetition and vibration", "Long hours, night shifts and overtime", "Age, weight and height of the worker"],
+    answer: 1,
+    why: [
+      "These are hazards of the work environment, not the MSD risk factors in the guide.",
+      "Forceful exertions, awkward and static postures, repetition and vibration are the primary risk factors.",
+      "Long continuous work without breaks raises risk, but these are not the listed primary factors.",
+      "The guide's risk factors describe the task, not the person.",
+    ],
+    concept: "MSD risk factors",
+    src: ["niosh-ic9509"],
+  },
+];

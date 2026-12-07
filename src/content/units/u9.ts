@@ -4,6 +4,7 @@ import { U9L1_FLOW } from "../flows/u9-l1";
 import { U9L2_FLOW } from "../flows/u9-l2";
 import { U9L4_FLOW } from "../flows/u9-l4";
 import { U9L5_FLOW } from "../flows/u9-l5";
+import { U9L6_FLOW } from "../flows/u9-l6";
 
 export const U9: Unit = {
   id: "u9",
@@ -484,6 +485,52 @@ export const U9: Unit = {
             "Conflict has types (goals, ideas, feelings, behaviour) and levels; conflict between groups over shared resources is the most complicated.",
             "Causes include interdependent tasks, unclear responsibility, poor communication and scarce shared resources; clear duties make conflict less likely.",
             "Pick the mode to fit: compete to enforce a rule or in an emergency; ignoring or \"orbiting\" a dispute seldom works.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 9.6 (Phase 16 gap lesson g-production-mgmt; no fitting sim) */
+    {
+      id: "u9-l6",
+      unitId: "u9",
+      title: "Production & Materials Management",
+      subtitle: "Planning, scheduling, inventory, productivity, ergonomics",
+      stages: [
+        {
+          kind: "theory",
+          title: "Plan the work, then control it",
+          lines: [
+            "Production planning runs on three horizons, from three-to-five-year decisions on what and where to produce down to the coming year's plans.",
+            "Control means routing and scheduling each step; a critical path network shows which delays push back the finish, which a Gantt chart cannot.",
+            "Stock is a balance of holding, reordering and shortage costs, and ergonomics can raise output by fitting the task to the worker.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Gantt, CPM or PERT?", a: "A Gantt chart plots planned against actual progress on a time line; it suits a few long tasks but is static and hides dependencies. CPM lists activities, their links and order; the longest chain is the critical path. PERT is a related project tool from the same period." },
+            { q: "MRP, ERP and JIT?", a: "MRP uses a master schedule to have materials, labour and equipment in place when needed. ERP puts a firm's major departments into one program. JIT has materials arrive exactly when needed, cutting holding cost, but any late delivery can halt production." },
+            { q: "Order of ergonomic controls?", a: "Eliminate the manual task first (for example cut double handling or move to bulk handling), which NIOSH calls the most effective way to reduce MSDs. Then design controls, then administrative controls such as job rotation, and last PPE, with training throughout." },
+          ],
+          codex: {
+            id: "u9-production",
+            title: "Production & materials management",
+            bullets: [
+              "Planning: long term 3–5 yr, medium ≈ 2 yr, short ≤ 1 yr",
+              "Control: routing → scheduling; Gantt is static",
+              "Critical path = longest chain; a late critical task delays the project",
+              "Inventory costs: holding, reordering, running short",
+              "JIT cuts holding cost; any supply delay halts it",
+              "Underground OMS much lower than opencast",
+              "MSD risk factors: force, posture, static posture, repetition, vibration",
+              "Controls: eliminate → design → rotation → PPE",
+            ],
+            tags: ["management", "production", "inventory", "ergonomics"],
+            sims: ["u5-match"],
+          },
+          flow: U9L6_FLOW,
+          flowSummary: [
+            "Plans run long, medium and short term; control is routing and scheduling, and the critical path shows which delays move the finish.",
+            "Inventory balances holding, reordering and shortage costs; JIT saves holding cost but stops when supply is late.",
+            "Ergonomics fits tasks to people: remove the manual task first, then design, rotation, then PPE; it can raise productivity too.",
           ],
         },
       ],

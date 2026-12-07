@@ -10571,6 +10571,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Section I, Element 3"
       },
       {
+        "excerpt": "work within their abilities and are more efficient",
+        "location": "Introduction"
+      },
+      {
         "excerpt": "the risk for a cumulative injury increases",
         "location": "Section I, Element 2"
       }
