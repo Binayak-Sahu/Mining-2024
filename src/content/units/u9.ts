@@ -1,5 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { cutoff, dcf } from "../sims/u9";
+import { U9L1_FLOW } from "../flows/u9-l1";
+import { U9L2_FLOW } from "../flows/u9-l2";
 
 export const U9: Unit = {
   id: "u9",
@@ -26,34 +28,40 @@ export const U9: Unit = {
           ],
           sim: "u9-npv",
           hotspots: [
-            { x: 35, y: 150, title: "Year-0 capital", body: "Shafts, HEMM, washery, rail siding — spent before revenue begins." },
-            { x: 200, y: 100, title: "Nominal vs discounted", body: "Light bars: cash each year; dark bars: present value. Distant years shrink — long-life projects are sensitive to the discount rate." },
-            { x: 300, y: 140, title: "Cumulative discounted cash", body: "Crosses zero at the discounted payback; its final value is the NPV." },
-            { x: 330, y: 222, title: "NPV & IRR", body: "Accept if NPV ≥ 0 at the required rate, i.e. IRR ≥ hurdle rate." },
+            { x: 35, y: 150, title: "Year-0 capital", body: "Invested before any revenue arrives. It sits at today's value, so it is subtracted in full, not discounted." },
+            { x: 200, y: 100, title: "Nominal vs discounted", body: "Light bars: cash each year; dark bars: present value. Distant years shrink; the steeper NPV falls as the rate rises, the more sensitive the project." },
+            { x: 300, y: 140, title: "Cumulative discounted cash", body: "Running total of present values after the capital; its final value is the NPV." },
+            { x: 330, y: 222, title: "NPV & IRR", body: "Accept if NPV is positive at the cost of capital; for conventional, independent projects, an IRR above the cost of capital gives the same answer." },
           ],
           drawers: [
-            { q: "Why do DMF and NMET depend on royalty?", a: "Under the MMDR Amendment 2015, leaseholders pay DMF (30 % of royalty for leases granted before 12 January 2015, 10 % for auctioned leases) and NMET (2 % of royalty) in addition to royalty itself. Coal royalty is 14 % ad valorem." },
-            { q: "NPV vs IRR conflicts?", a: "For mutually exclusive projects of different scale or timing, IRR can rank them differently from NPV. NPV (at the correct discount rate) is the value-maximising criterion." },
-            { q: "Why discount at all?", a: "Capital has an opportunity cost and projects carry risk. The discount rate (WACC plus risk premium) makes future cash comparable with today's investment." },
+            { q: "How are DMF and NMET calculated?", a: "Under the MMDR Amendment 2015, leaseholders pay DMF (30 % of royalty for leases granted before 12 January 2015, 10 % for auctioned leases) and NMET (2 % of royalty) in addition to royalty itself. Coal royalty is 14 % ad valorem." },
+            { q: "NPV vs IRR conflicts?", a: "IRR is a rate, so it ignores scale: a small project can show the higher IRR while a larger one adds more value (higher NPV). Cash flows that change sign more than once can give several IRRs. Rank mutually exclusive projects by NPV." },
+            { q: "Why discount at all?", a: "Money has a value that depends on time. Lenders charge interest for risk, for inflation and for the opportunity cost of not using the money elsewhere; discounting puts future cash on the same footing as today's investment." },
           ],
           codex: {
             id: "u9-dcf",
             title: "DCF & Indian levies",
-            bullets: ["NPV = Σ CF_t/(1+r)^t − I₀", "IRR: rate where NPV = 0", "Payback = I₀ / annual CF (ignores time value)", "Coal royalty 14 % ad valorem", "DMF: 30 % of royalty (pre-12 Jan 2015 leases) / 10 % (auctioned)", "NMET: 2 % of royalty"],
+            bullets: ["NPV = Σ CF_t/(1+r)^t − I₀", "IRR: rate where NPV = 0", "Payback = I₀ / annual CF (level cash flow; ignores time value)", "Coal royalty 14 % ad valorem", "DMF: 30 % of royalty (pre-12 Jan 2015 leases) / 10 % (auctioned)", "NMET: 2 % of royalty"],
             formulas: [
               { expr: "NPV = Σ CF_t/(1 + r)^t − I₀", meaning: "Net present value" },
               { expr: "PV(annuity) = CF·[1 − (1+r)^−n]/r", meaning: "Present value of a level annual cash flow" },
             ],
             tags: ["NPV", "IRR", "royalty", "DMF", "NMET"],
           },
+          flow: U9L1_FLOW,
+          flowSummary: [
+            "Money's value depends on time (risk, inflation, opportunity cost), so a mine is worth the present value of its expected net cash less the capital: its NPV.",
+            "Accept a positive NPV, or an IRR above the cost of capital; rank rival projects by NPV, since IRR ignores scale and payback ignores time and later cash.",
+            "Royalty is charged on sale value and quantity, not profit; DMF (30 % of royalty for pre-2015 leases) and NMET (2 % of royalty) sit on top.",
+          ],
         },
         {
           kind: "sim",
           title: "Find the break-even sales value",
           brief: "Keeping capital ₹1500 cr, opex 55 %, 12 % discount and 14 % royalty, find the lowest annual sales value that makes the project acceptable.",
           sim: "u9-npv",
-          goal: { text: "0 ≤ NPV ≤ ₹50 cr with other inputs at defaults", test: (p, o) => p.capex === 1500 && p.opex === 55 && p.r === 12 && p.roy === 14 && p.life === 20 && o.npv >= 0 && o.npv <= 50 },
-          insight: "About ₹760 cr/yr. Each rupee of sales loses ~19 % to royalty, DMF and NMET before opex — levies weigh heavily on marginal projects.",
+          goal: { text: "0 ≤ NPV ≤ ₹50 cr with other inputs at defaults", test: (p, o) => p.capex === 1500 && p.opex === 55 && p.r === 12 && p.roy === 14 && p.life === 20 && p.lease === 0 && o.npv >= 0 && o.npv <= 50 },
+          insight: "About ₹760 cr/yr. Royalty, DMF and NMET take about 18.5 % of every rupee of sales before opex, which weighs heavily on marginal projects.",
           concept: "Break-even revenue",
         },
         {
@@ -66,8 +74,8 @@ export const U9: Unit = {
           question: "NPV changes by about…",
           options: ["+₹125 cr", "−₹125 cr", "No change", "+₹1000 cr"],
           answer: 0,
-          optionWhy: ["", "A lower royalty-linked DMF payment means more cash kept, so NPV rises.", "Annual cash flow changes, so NPV must change.", "₹1000 cr is the gross change over 30 years; discounting shrinks it to about ₹125 cr."],
-          explain: "DMF falls from ₹25.2 to ₹8.4 cr/yr: +₹16.8 cr/yr × 7.47 annuity factor ≈ +₹125 cr. (Auction premiums, not modelled here, usually offset this.)",
+          optionWhy: ["", "Check the sign: DMF falls, so annual cash goes up, not down.", "Annual cash flow changes, so NPV must change.", "Undiscounted, 20 years × ₹16.8 cr is about ₹336 cr; discounting at 12 % shrinks it to about ₹125 cr."],
+          explain: "DMF falls from ₹25.2 to ₹8.4 cr/yr: +₹16.8 cr/yr × 7.47 annuity factor ≈ +₹125 cr of present value.",
           concept: "DMF effect",
         },
         {
@@ -104,7 +112,7 @@ export const U9: Unit = {
             { text: "Coal royalty in India is 14 % ad valorem.", truth: true, why: "Applicable rate for coal." },
             { text: "NMET contribution is 2 % of royalty.", truth: true, why: "MMDR Amendment 2015." },
             { text: "DMF is 10 % of royalty for leases granted before 12 January 2015.", truth: false, why: "30 % for pre-2015 leases; 10 % for auctioned." },
-            { text: "Simple payback accounts for the time value of money.", truth: false, why: "Only discounted payback does." },
+            { text: "Simple payback accounts for the time value of money.", truth: false, why: "Payback does not truly consider the time value of money." },
             { text: "A project with IRR above the hurdle rate has positive NPV at that rate.", truth: true, why: "For conventional cash flows." },
           ],
           concept: "Economics",
@@ -115,8 +123,8 @@ export const U9: Unit = {
     {
       id: "u9-l2",
       unitId: "u9",
-      title: "Grade–Tonnage, Cut-off & Sampling Theory",
-      subtitle: "Lane's cut-off and Gy's sampling error",
+      title: "Grade–Tonnage & Cut-off Grade",
+      subtitle: "Grade–tonnage curves and Lane's cut-off",
       stages: [
         {
           kind: "theory",
@@ -124,37 +132,42 @@ export const U9: Unit = {
           lines: [
             "The same rock is ore at one gold price and waste at another; the cut-off grade draws that line.",
             "The cut-off grade decides which material is ore: raising it shrinks tonnage but raises average grade — the grade–tonnage curve shows the trade.",
-            "The break-even cut-off just pays for its own mining and processing; Lane showed that when a capacity is the bottleneck, the optimum cut-off is higher.",
+            "The break-even cut-off just pays for its own mining and processing; Lane's method adds the capacities of mine, concentrator and refinery, and a concentrator bottleneck can push the cut-off higher.",
           ],
           sim: "u9-cutoff",
           hotspots: [
-            { x: 76, y: 34, title: "Tonnage curve", body: "Tonnes above cut-off fall as cut-off rises; shape set by grade variability." },
+            { x: 76, y: 34, title: "Tonnage curve", body: "Tonnes above cut-off fall as cut-off rises; how steeply depends on the deposit's grade spread (the sim's variability control)." },
             { x: 168, y: 149, title: "Grade curve", body: "Mean grade of material above cut-off rises with cut-off." },
             { x: 70, y: 120, title: "Break-even cut-off", body: "g_be = cost / (price × recovery). Below it, each tonne loses money." },
             { x: 136, y: 180, title: "Chosen cut-off", body: "Too high: ore is wasted; too low: losses on marginal tonnes." },
           ],
           drawers: [
-            { q: "Lane's three limiting cut-offs?", a: "Mine-limited, mill-limited and market-limited cut-offs, plus balancing cut-offs between pairs. When the mill is the bottleneck, every tonne processed displaces a better tonne later, so the cut-off includes the opportunity (time) cost and is higher than break-even." },
-            { q: "Gy's sampling theory?", a: "A sample's fundamental error variance σ² = (1/Ms − 1/ML)·c·f·g·l·d³: it grows with the cube of top particle size d and falls with sample mass Ms. Crush before splitting to keep errors small." },
+            { q: "How does Lane's method work?", a: "Three steps: find the cut-off that maximises profit when the mine, the concentrator or the refinery is the constraint; find balancing cut-offs between each pair of stages; then take the numerically middle of the three balanced values as the optimum." },
+            { q: "Why was the concentrator-limited cut-off higher?", a: "In Lane's example all rock is mined anyway, so the mine's time does not depend on the cut-off: its limiting cut-off was 0.1. With the concentrator limiting, life is tonnes treated over its capacity, so each tonne treated adds fixed cost: 0.4." },
           ],
           codex: {
             id: "u9-cutoff",
-            title: "Cut-off & sampling",
-            bullets: ["Grade–tonnage: tonnes ↓ and grade ↑ as cut-off ↑", "Break-even cut-off g = C/(P·R)", "Lane: bottleneck capacity → higher optimum cut-off", "Gy: σ² = (1/Ms − 1/ML)·c·f·g·l·d³", "Reduce d (crush) before reducing mass (split)"],
+            title: "Cut-off grade",
+            bullets: ["Grade–tonnage: tonnes ↓ and grade ↑ as cut-off ↑", "Break-even cut-off g = C/(P·R): falls as price or recovery rises", "Lane: mine, concentrator, refinery limits; balance pairs; take the middle value", "Where treating a tonne lengthens a plant's time, fixed cost adds to its cost → higher cut-off (0.4 vs 0.1)"],
             formulas: [
               { expr: "g_be = C / (P·R)", meaning: "Break-even cut-off grade" },
-              { expr: "σ² = (1/Ms − 1/ML)·c·f·g·l·d³", meaning: "Gy's fundamental sampling error" },
             ],
-            tags: ["cut-off grade", "Lane", "Gy"],
+            tags: ["cut-off grade", "Lane", "grade–tonnage"],
           },
+          flow: U9L2_FLOW,
+          flowSummary: [
+            "Ore is rock mined at a profit: raising the cut-off cuts ore tonnes, raises their average grade and reshapes the pit.",
+            "Break-even is where grade × price × recovery pays the cost per tonne, so higher price or recovery lowers it.",
+            "Lane's method weighs mine, concentrator and refinery capacities: where a plant's time grows with tonnes treated, fixed cost raises its cut-off, and the optimum is the middle of the balanced cut-offs.",
+          ],
         },
         {
           kind: "sim",
           title: "Set the economic cut-off",
-          brief: "With no bottleneck (Lane's mine-limited case), the cut-off that maximises undiscounted profit is the break-even grade. Set it.",
+          brief: "In this sim every tonne above cut-off is mined and treated at one cost, with no capacity limit, so the cut-off that maximises undiscounted profit is the break-even grade. Set it.",
           sim: "u9-cutoff",
           goal: { text: "Cut-off within ±0.06 g/t of break-even", test: (p, o) => Math.abs(p.c - o.gbe) <= 0.06 },
-          insight: "Every tonne above break-even adds profit. Profit at 0.45 g/t far exceeds that at 1.5 g/t — high-grading leaves value in the ground.",
+          insight: "Every tonne above break-even adds profit. Profit at 0.45 g/t is about a third higher than at 1.5 g/t — high-grading leaves value in the ground.",
           concept: "Break-even cut-off",
         },
         {
@@ -167,7 +180,7 @@ export const U9: Unit = {
           question: "Break-even cut-off…",
           options: ["Rises", "Falls by one-third — more tonnes become ore", "Unchanged", "Doubles"],
           answer: 1,
-          optionWhy: ["Higher price makes lower-grade rock pay, so the break-even cut-off falls.", "", "Price is in the break-even formula; it must move.", "Doubling is the direction for a halved price."],
+          optionWhy: ["A higher price means each tonne earns more, so the cut-off must move, but check which way: revenue is grade × price × recovery.", "", "Price is in the break-even formula; it must move.", "Doubling is the direction for a halved price."],
           explain: "g_be ∝ 1/P: 0.46 → 0.31 g/t. Reserves grow when prices rise.",
           concept: "Price vs cut-off",
         },
@@ -182,20 +195,18 @@ export const U9: Unit = {
         },
         {
           kind: "numeric",
-          title: "Break-even and sample mass",
-          problem: "Cost ₹2500/t, price ₹6000/g, recovery 0.9. For sampling: c·f·g·l = 1000 × 0.5 × 0.25 × 0.2 g/cm³, top size d = 1 cm, lot mass very large.",
+          title: "Break-even cut-off",
+          problem: "Cost ₹2500/t, price ₹6000/g, recovery 0.9. Then the price rises to ₹9000/g with cost and recovery unchanged.",
           givens: [
             { sym: "C", label: "cost", value: 2500, unit: "₹/t" },
             { sym: "P", label: "price", value: 6000, unit: "₹/g" },
             { sym: "R", label: "recovery", value: 0.9, unit: "" },
-            { sym: "K", label: "c·f·g·l", value: 25, unit: "g/cm³" },
           ],
           steps: [
             { prompt: "Break-even cut-off", answer: cutoff({ mean: 1.5, cv: 0.8, c: 1, price: 6000, rec: 0.9, cost: 2500 }).gbe, unit: "g/t", hint: "C/(P*R)", explain: "0.463 g/t." },
-            { prompt: "Relative sampling error σ for a 10 kg sample (d = 1 cm)", answer: Math.sqrt(25 / 10000) * 100, unit: "%", hint: "sqrt(K*1^3/10000)*100", explain: "σ² = 25/10 000 → σ = 5 %." },
-            { prompt: "Sample mass for σ = 2.5 %", answer: 40, unit: "kg", hint: "mass ∝ 1/σ²", explain: "Halving σ needs 4× the mass: 40 kg (or crush finer first)." },
+            { prompt: "Break-even cut-off at ₹9000/g", answer: 2500 / (9000 * 0.9), unit: "g/t", hint: "C/(9000*R)", explain: "0.309 g/t: a one-half price rise cuts the break-even grade by a third." },
           ],
-          concept: "Cut-off & Gy numerical",
+          concept: "Break-even cut-off numerical",
         },
         {
           kind: "swipe",
@@ -203,10 +214,8 @@ export const U9: Unit = {
           seconds: 45,
           cards: [
             { text: "Raising cut-off increases the average grade of ore.", truth: true, why: "Low-grade tonnes are excluded." },
-            { text: "When the mill is the bottleneck, Lane's optimum cut-off is below break-even.", truth: false, why: "Above break-even (opportunity cost)." },
-            { text: "Sampling error grows with the cube of particle size.", truth: true, why: "d³ in Gy's formula." },
+            { text: "In Lane's example, the concentrator-limited cut-off was lower than the mine-limited one.", truth: false, why: "Higher: 0.4 against 0.1. With the concentrator limiting, time and so fixed cost grow with tonnes treated; with the mine limiting they do not." },
             { text: "Higher recovery lowers the break-even cut-off.", truth: true, why: "R is in the denominator." },
-            { text: "Splitting a coarse sample without crushing keeps errors small.", truth: false, why: "Crush first (reduce d)." },
           ],
           concept: "Cut-off theory",
         },

@@ -185,7 +185,7 @@ export const cutoffSim: SimDef = {
     { key: "gbe", label: "Break-even cut-off", unit: "g/t", digits: 2 },
     { key: "profit", label: "Undiscounted profit", unit: "₹ cr", digits: 0, tone: (v) => (v >= 0 ? "ok" : "crit") },
   ],
-  caption: "Lognormal grade distribution; each tonne above cut-off is mined and processed. Lane's theory raises the cut-off above break-even when the mill (or mine/market) is the bottleneck and time value matters.",
+  caption: "Lognormal grade distribution; each tonne above cut-off is mined and processed. In Lane's method a concentrator bottleneck can raise the cut-off above break-even.",
   handles: [{ key: "c", axis: "x", at: (p) => [40 + (p.c / 5) * 320, 204], toValue: (x) => ((x - 40) / 320) * 5, color: "#0F172A" }],
   v3: { viewH: 310 },
   render: (p, o) => {

@@ -9971,5 +9971,81 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "L53"
       }
     ]
+  },
+  "u9-l2": {
+    "nptel-meb": [
+      {
+        "excerpt": "ore is defined as a mineral that can be extracted at a profit",
+        "location": "L8"
+      },
+      {
+        "excerpt": "we will leave everything below 0.4",
+        "location": "L12"
+      },
+      {
+        "excerpt": "increase the cut of grid the amount of or the Tage",
+        "location": "L12"
+      },
+      {
+        "excerpt": "the shape of this uh mind changes",
+        "location": "L12"
+      },
+      {
+        "excerpt": "the minimum grade plus maximum grd divided by 2",
+        "location": "L12"
+      },
+      {
+        "excerpt": "considering three main constant mining Milling or treatment and refining",
+        "location": "L12"
+      },
+      {
+        "excerpt": "we have fixed cost uh you know which which we call it small F",
+        "location": "L12"
+      },
+      {
+        "excerpt": "100% recovery may not happen or will not happen",
+        "location": "L12"
+      },
+      {
+        "excerpt": "qm minus QC is going to the waste Pile",
+        "location": "L12"
+      },
+      {
+        "excerpt": "instead of T we put it t QR by R",
+        "location": "L13 (refinery case; mine and concentrator cases same lecture)"
+      },
+      {
+        "excerpt": "by 50 which is the capacity of the concentrator so this is 18 years",
+        "location": "L13"
+      },
+      {
+        "excerpt": "it has a maximum value at 0.1",
+        "location": "L13"
+      },
+      {
+        "excerpt": "the peak is happening at uh the 0.4 uh cut of grid",
+        "location": "L13"
+      },
+      {
+        "excerpt": "the maximum value is happening at 0 16",
+        "location": "L13"
+      },
+      {
+        "excerpt": "the lens algorithm is a three-step process",
+        "location": "L14"
+      },
+      {
+        "excerpt": "determine the economic cut up grade by balancing the operations",
+        "location": "L14"
+      },
+      {
+        "excerpt": "numerically middle value of capital GMC capital g c and capital G mrr",
+        "location": "L14"
+      },
+      {
+        "excerpt": "the concentrator will take the maximum time",
+        "location": "L14"
+      }
+    ]
   }
 };
