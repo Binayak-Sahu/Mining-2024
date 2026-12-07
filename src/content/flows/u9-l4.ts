@@ -5,7 +5,7 @@ export const U9L4_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A slope stability radar scans a pit wall. What does it actually measure?",
-    options: ["The distance from radar to wall", "How far each patch moved since the last scan", "The stress inside the rock behind the face", "The water pressure in the wall's joints"],
+    options: ["The straight distance from radar to wall", "How far each patch moved since last scan", "The stress inside the rock behind the face", "The water pressure in the wall's joints"],
     answer: 1,
     why: [
       "The lecture is explicit: the radar does not measure distance, it measures displacement.",
@@ -45,10 +45,10 @@ export const U9L4_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Overman",
-    scene: "Night shift, a shovel under the east wall. One patch above it moves faster every scan, only millimetres in total, but its rate has passed the site's safe limit and the radar shows red.",
+    scene: "Night shift, a shovel under the east wall. One patch above it moves faster every scan; its rate has passed the site's safe limit and the radar shows red.",
     claimBy: "The shovel operator",
     claim: "It's a few millimetres. Radar is for the geotech office. Let me finish the bench.",
-    options: ["Finish the bench, then report it", "Pull men and machines out from under it", "Ask for a manual survey at day shift", "Slow the shovel and keep watching it"],
+    options: ["Finish the bench, then report it", "Pull men and machines out", "Ask for a manual survey at day shift", "Slow the shovel and keep watching it"],
     answer: 1,
     why: [
       "The radar is there to get people and equipment out before the slope fails, not after the bench is done.",

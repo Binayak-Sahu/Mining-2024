@@ -98,7 +98,7 @@ export const U9L1S6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A dumper fleet works very different hours from year to year. Which method ties each year's depreciation charge to the work the fleet actually did?",
-    options: ["Straight line", "Sinking fund", "Sum-of-years digits", "Units of production"],
+    options: ["Straight-line method", "Sinking fund method", "Sum-of-years digits", "Units of production"],
     answer: 3,
     why: [
       "Straight line charges the same amount each year, however much the fleet works.",

@@ -5,7 +5,7 @@ export const U9L5_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A new manager says: \"My goal is a mine with no conflict at all.\" What does organisational research say about that goal?",
-    options: ["It is right: all conflict harms output", "It is wrong: too little conflict also does harm", "It is right, but only for production crews", "It is wrong: conflict never harms output"],
+    options: ["It is right: all conflict harms output", "Wrong: too little conflict also does harm", "It is right, but only for the production crews", "It is wrong: conflict never harms output"],
     answer: 1,
     why: [
       "Conflict can also stimulate new ideas and change; removing every disagreement removes those too.",
@@ -29,7 +29,7 @@ export const U9L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "The excavation and coal-handling sections each want the only spare dozer every shift. Which kind of conflict is this?",
-    options: ["Intrapersonal, a choice inside one person", "Intergroup, two sections sharing one resource", "Affective, two people who dislike each other", "Interorganisational, between two companies"],
+    options: ["Intrapersonal, a choice inside one person", "Intergroup, two sections, one resource", "Affective, two people who dislike each other", "Interorganisational, between two companies"],
     answer: 1,
     why: [
       "Two whole sections are involved, not one person torn between choices.",
@@ -51,7 +51,7 @@ export const U9L5_FLOW: FlowScreen[] = [
     scene: "For the third month running a working went past its marked limit. Production says survey should have re-marked it; survey says production should have asked. No job description says who calls whom.",
     claimBy: "The production overman",
     claim: "It's just two hot-headed departments. Leave them to cool off.",
-    options: ["Leave it; tempers will settle down", "Write down who owns the re-marking task", "Split the two crews onto other shifts", "Keep it quiet so nobody feels blamed"],
+    options: ["Leave it; tempers will settle down", "Write down who owns re-marking", "Split the two crews onto other shifts", "Keep it quiet so nobody feels blamed"],
     answer: 1,
     why: [
       "Cooling off only pauses the dispute; the unclear responsibility behind it stays, and ignoring a problem often adds frustration and anger.",
@@ -87,7 +87,7 @@ export const U9L5_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "Calling a dispute \"under study\" is a safe way for a manager to handle it.",
-    truth: "That is administrative orbiting, one of the strategies that seldom work. Like doing nothing, keeping things secret or labelling someone a troublemaker, it seldom works and can make the problem worse; secrecy in particular breeds distrust of management.",
+    truth: "That is administrative orbiting, one of the strategies that seldom work. Like doing nothing or keeping things secret, it can make the problem worse; secrecy breeds distrust of management.",
     src: ["openstax-ob-ch14"],
   },
   {
@@ -112,7 +112,7 @@ export const U9L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Which statement about conflict and growth fits the research?",
-    options: ["Any conflict at all weakens a crew", "People can grow from non-dysfunctional conflict", "Conflict only helps if managers stay out", "Growth needs conflict to be kept secret"],
+    options: ["Any conflict at all weakens a crew", "People can grow from healthy conflict", "Conflict only helps if managers stay right out", "Growth needs conflict to be kept secret"],
     answer: 1,
     why: [
       "A moderate amount of conflict can be helpful, for example by prompting new ideas.",

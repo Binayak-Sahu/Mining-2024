@@ -5,7 +5,7 @@ export const U9L6_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A project network has many tasks. One chain of linked tasks is the longest. A task on that chain slips by two days. What happens to the finish date?",
-    options: ["Nothing, other tasks absorb the delay", "It slips, because that chain sets the finish", "It slips only if the task is the first one", "It slips by half, as tasks overlap"],
+    options: ["Nothing, other tasks absorb the delay", "It slips: that chain sets the finish", "It slips only if the task is the first one", "It slips by half, as tasks overlap"],
     answer: 1,
     why: [
       "Only tasks off the longest chain have room to slip; this one is on it.",
@@ -29,7 +29,7 @@ export const U9L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A shaft-sinking project is tracked on a Gantt chart. The manager wants to know which delays will push back completion. What is the chart's weakness here?",
-    options: ["It cannot show planned against actual time", "It does not show how the tasks depend on each other", "It only works for projects lasting a few hours", "It needs a computer to be drawn at all"],
+    options: ["It cannot show planned against actual time", "It hides which tasks depend on which", "It only works for projects lasting a few hours", "It needs a computer to be drawn at all"],
     answer: 1,
     why: [
       "A Gantt chart can show planned against actual production, so that is not its weakness.",
@@ -55,7 +55,7 @@ export const U9L6_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Holding cost is only part of the picture; JIT does not lower the cost of a stopped mine.",
-      "Under JIT, supplies are timed to land as production needs them, so any delay in delivery halts production. Running short is one of the three inventory costs, and here it means a stopped mine.",
+      "Under JIT, supplies land just as production needs them, so any delivery delay halts production; here running short means a stopped mine.",
       "However fast the order goes out, the supplier is still a day away while the conveyor stands.",
       "With nothing in stock, the conveyor and the mine wait for every repair.",
     ],
@@ -82,7 +82,7 @@ export const U9L6_FLOW: FlowScreen[] = [
     kind: "situation",
     role: "Sirdar",
     scene: "Your crew carries cement bags by hand from the surface truck to a mixing point underground, unloading and reloading them twice on the way. Several men report back pain.",
-    claimBy: "The section in-charge",
+    claimBy: "The store keeper",
     claim: "Give them back belts and a lifting talk; that will fix it.",
     options: ["Back belts and a lifting talk", "Cut the double handling of the bags", "Rotate the men between jobs each shift", "Hire stronger men for the carrying"],
     answer: 1,
@@ -98,7 +98,7 @@ export const U9L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Which set lists the primary risk factors for musculoskeletal disorders named by NIOSH?",
-    options: ["Noise, dust, heat and poor lighting", "Force, posture, repetition and vibration", "Long hours, night shifts and overtime", "Age, weight and height of the worker"],
+    options: ["Noise, dust, heat and poor lighting", "Force, posture, repetition, vibration", "Long hours, night shifts and the overtime", "Age, weight and height of the worker"],
     answer: 1,
     why: [
       "These are hazards of the work environment, not the MSD risk factors in the guide.",
