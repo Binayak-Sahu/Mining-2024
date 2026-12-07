@@ -76,7 +76,7 @@ export const U1L1_S6_FLOW: FlowScreen[] = [
     scene: "Your district is short of hands. To save time, the shift's roof and rib notes are being written by a new driller who cannot yet tell sandstone from shale. The notes feed the mine's hazard map.",
     claimBy: "The shift in-charge",
     claim: "Any notes are better than none; the geologist can sort them out later.",
-    options: ["Let the driller carry on as before", "Have a trained person log at each junction", "Log only after a roof fall has happened", "Stop logging and rely on the boreholes"],
+    options: ["Let the driller carry on as before", "Have a trained person log junctions", "Log only after a roof fall has happened", "Stop logging and rely on the boreholes"],
     answer: 1,
     why: [
       "Wrongly described rock goes straight onto the hazard map, and a false 'favourable' entry can hide a danger.",

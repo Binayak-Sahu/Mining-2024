@@ -8,7 +8,7 @@ export const U1L1_S7_FLOW: FlowScreen[] = [
     options: ["Ash is the same as the mineral matter", "Ash is always less than the mineral matter", "Ash is always more than the mineral matter", "Ash bears no relation to the mineral matter"],
     answer: 1,
     why: [
-      "Burning does not leave the minerals unchanged.",
+      "Burning changes the minerals: they lose water and gases, so ash cannot equal them.",
       "Ash comes from the mineral matter, but on burning, shales and hydrated minerals lose their water and give off gases such as CO₂. Weight is lost, so ash is always less.",
       "Nothing is gained in the ash; the minerals lose water and gases as they burn.",
       "Ash is the burnt remains of the mineral matter, so the two are closely linked.",
@@ -60,7 +60,7 @@ export const U1L1_S7_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Two coals give the same heat, but one carries far more ash. Why does it fetch a lower price?",
-    options: ["Ash raises the volatile matter", "Ash lowers the moisture content", "Ash makes the coal cake in the boiler", "Ash cuts efficiency and adds disposal cost"],
+    options: ["Ash raises the volatile matter reading", "Ash lowers the moisture content", "Ash makes the coal cake in the boiler", "Ash cuts efficiency, adds waste cost"],
     answer: 3,
     why: [
       "Volatile matter is a separate part of the analysis; more ash does not create more volatiles.",

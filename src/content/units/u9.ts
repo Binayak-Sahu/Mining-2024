@@ -20,7 +20,7 @@ export const U9: Unit = {
       stages: [
         {
           kind: "theory",
-          title: "A rupee tomorrow is worth less than a rupee today",
+          title: "Why timing changes a mine's worth",
           lines: [
             "A mine that returns ₹1000 crore over 30 years can still be a bad investment if most of the money arrives late.",
             "Mining spends heavily up front and earns over decades, so cash flows are discounted: NPV adds them at today's value; IRR is the rate at which NPV is zero.",

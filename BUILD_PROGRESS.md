@@ -515,3 +515,10 @@ Run `npm run audit:svg` after any diagram change.
 - Research files `research/<id>.md` for each, with "Legacy text reconciled" and "Independent fact-check (fact-checker agent, run 7)" sections.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
+
+## Phase 16 run 8 — u1-l6, u1-l1 stages 6–7, u9-l1, u9-l2 (2026-12-07)
+- Content only, plus one sim caption string (`u9-cutoff` in `src/content/sims/u9.tsx`; no geometry). No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
+- New flow files: `src/content/flows/u1-l6.ts`, `u1-l1-s6.ts`, `u1-l1-s7.ts`, `u9-l1.ts`, `u9-l2.ts`. Two sim-less theory stages appended to u1-l1 (stage 6 coalfields & geological maps, stage 7 coal quality).
+- Research: new `research/u1-l6.md`, `u9-l1.md`, `u9-l2.md`; `research/u1-l1.md` gains Stage 6 and Stage 7 sections (claims 41–88). Each has "Legacy text reconciled" and "Independent fact-check (fact-checker agent, run 8)".
+- New sources: NPTEL 123105637 *Mineral Economics and Business* (Swayam VTT transcripts, 20 lectures, private cache `nptel-meb`), NPTEL 103105110 fuels m1l3/m1l6, NIOSH Van Dyke et al. 2020 (CDC Stacks 93299). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-07.
+- u9-l2 renamed "Grade–Tonnage & Cut-off Grade" (Gy sampling theory dropped: no source). Details and gate results in the ROADMAP run log.

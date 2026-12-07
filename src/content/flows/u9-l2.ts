@@ -58,19 +58,19 @@ export const U9L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Lane found the profit-maximising cut-off with each stage alone as the limit: 0.1 for the mine, 0.16 for the refinery, 0.4 for the concentrator. When a plant's time grows with the tonnes it treats, the yearly fixed cost adds to each tonne, raising its cut-off.",
+    text: "Lane found each stage's limiting cut-off alone: 0.1 for the mine, 0.16 for the refinery, 0.4 for the concentrator. When a plant's time grows with tonnes treated, the yearly fixed cost loads each tonne and raises its cut-off.",
     src: ["nptel-meb"],
   },
   {
     kind: "check",
     q: "Lane's method finds limiting cut-offs, then balancing cut-offs between pairs of stages. How is the final cut-off chosen?",
-    options: ["The lowest of the three balanced values", "The average of all six cut-offs", "The middle value of the three balanced cut-offs", "The highest of the three balanced values"],
+    options: ["The lowest of the three balanced values", "The average of the six cut-off values", "The median of the three balanced values", "The highest of the three balanced values"],
     answer: 2,
     why: [
-      "Lane takes the middle of the three balanced cut-offs, not the lowest.",
-      "The method takes the middle of three balanced cut-offs, not an average.",
+      "Taking the lowest is not Lane's rule; the lowest here is 0.16.",
+      "Lane does not average; he picks one of the balanced values.",
       "The third step takes the median of the three balanced cut-offs as the optimum.",
-      "The method takes the middle of the three balanced cut-offs, not the highest.",
+      "The highest is not chosen automatically; step three has its own rule.",
     ],
     concept: "Lane's optimum is the middle balanced cut-off",
     src: ["nptel-meb"],
@@ -88,7 +88,7 @@ export const U9L2_FLOW: FlowScreen[] = [
     scene: "All rock is mined anyway; below cut-off it goes to the waste pile. The concentrator is full every shift; the mine and refinery have spare capacity. A planning meeting looks at the cut-off.",
     claimBy: "The production chief",
     claim: "Drop the cut-off so every tonne we mine gets treated.",
-    options: ["Drop it to the mine-limited value", "Drop it to zero and treat everything", "Hold the higher, concentrator-limited value", "Set it at the refinery-limited value"],
+    options: ["Drop it to the mine-limited value", "Drop it to zero and treat everything", "Hold the concentrator-limited value", "Set it at the refinery-limited value"],
     answer: 2,
     why: [
       "In Lane's example, at the mine-limited 0.1 the concentrator would need 18 years against the mine's 10, so the mine is not the limit.",

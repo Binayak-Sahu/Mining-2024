@@ -5,13 +5,13 @@ export const U1L6_FLOW: FlowScreen[] = [
   {
     kind: "predict",
     q: "A deposit is drilled in great detail, but no study has yet shown it pays to mine. What is it under UNFC?",
-    options: ["A Proved Mineral Reserve", "A Probable Mineral Reserve", "A mineral resource, not a reserve", "Nothing yet: drilling proves no tonnes"],
+    options: ["A Proved Mineral Reserve", "A Probable Mineral Reserve", "A mineral resource, not a reserve", "A reserve, once drilling is complete"],
     answer: 2,
     why: [
       "Proved is the top reserve code, 111, and its first digit says the deposit is economic. Detailed drilling alone fills only the geology digit.",
       "Probable is still a reserve, so it too needs the economic first digit. Good drilling does not supply it.",
       "A reserve is only the economically mineable part of a resource. Until a study shows it pays, well-drilled tonnes stay a resource.",
-      "Detailed exploration gives the highest geological assurance, but the code still has an economic digit to fill.",
+      "Detailed drilling fills only the geology digit; a reserve still needs a study showing it pays.",
     ],
     concept: "Reserve needs proven economics, not just drilling",
     src: ["nptel-meb"],
@@ -97,7 +97,7 @@ export const U1L6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why can an indicated resource carry less confidence than a measured one?",
-    options: ["Its boreholes or pits may be widely spaced", "It has been mined already", "Its ore is always lower grade", "It is never studied for economics"],
+    options: ["Its holes may be widely spaced", "It has been partly mined already", "Its ore is always lower grade", "It is never studied for economics"],
     answer: 0,
     why: [
       "Indicated tonnes rest on exploration whose holes or pits may be widely spaced, so more is interpolated between them.",
