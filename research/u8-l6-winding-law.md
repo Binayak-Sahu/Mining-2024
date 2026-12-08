@@ -51,7 +51,7 @@ Accessed 2026-12-08. Every claim used in `src/content/flows/u8-l6-s6.ts` and in 
 | 39 | Covering against falling objects | cmr-2017 | "protected by a suitable covering from objects falling from above" | Reg. 90(3)(d), PDF p. 52 |
 | 40 | Only the appointed winding engineman operates; another competent person in emergency | cmr-2017 | "any other competent person may be permitted to operate" | Reg. 76(3), PDF p. 42 |
 | 41 | No unauthorised person in the engine room | cmr-2017 | "No unauthorised person shall enter or be allowed, in a winding engine" | Reg. 91(1), PDF p. 52 |
-| 42 | Man-riding cage: covered top, closed sides, hand-bar, inward-opening secure gates, communication | cmr-2017 | "provided with a rigid hand-bar" | Reg. 81(14)(a), PDF p. 46 |
+| 42 | Man-riding cage: covered top, closed sides, hand-bar, gates that cannot open outwards, communication | cmr-2017 | "provided with a rigid hand-bar" | Reg. 81(14)(a), PDF p. 46 |
 | 43 | (same) | cmr-2017 | "Gates or fences shall not open outwards" | Reg. 81(14)(a)(iv), PDF p. 47 |
 | 44 | Manager fixes the number who may ride; notice posted | cmr-2017 | "Not more than such number of persons as may be authorised by the manager" | Reg. 81(15), PDF p. 47 |
 | 45 | Sinking shafts: own rules (detaching hooks by depth, cover, guides, signals examined, covers, secured scaffolds) | cmr-2017 | "Winding in sinking shafts" | Reg. 84, PDF p. 47 |
@@ -77,3 +77,13 @@ Statutory numbers in this chapter are not in statutes.ts, so the stage is taught
 
 ## Legacy text reconciled (rule 4.A)
 Appended stage: no legacy text of its own. u8-l6's other stages were reconciled in research/u8-l6.md; the crisis "Statutory" phase (recap after overwind) is consistent with claim 22.
+
+## Fact-check (run 12, fact-checker agent)
+- All 46 excerpts verbatim in CMR 2017; no statutory figure stated; G70–G74 present. No WRONG verdicts.
+- PARTLY → fixed: scope now says coal mine regulations (codex title "Winding: coal mine regulations"); power-failure brake made conditional on power-operated brakes, "fail safe" gloss removed; rope screen adds "where persons ride" (non-spinning) and "where persons are wound" (spare); codex "slow-banking" replaced by "marked slow-down point before the end of a man wind"; line 2 now says drum-winder ropes are recapped (friction-winder exception, 85(6)); sinking-shaft drawer: bottom cover only in deeper shafts; signal screen: banksman/onsetter unless official or authorised in writing, "two-way communication"; cage drawer: sides "closed in", number posted at top, bottom and every inset; claim 42 wording "inward-opening" removed.
+- Scene physics: situation no longer says the other compartment keeps winding.
+- Unsourced "why" text removed (grease weight, dressing, lookout).
+- Implied intervals removed: "examined today" → "examined"; "last week" → "recently"; "several times" → "well above"; "twice more" → "again".
+- Copy-close drawer-1 sentences reworded.
+- Option tells fixed: situation 1 distractors varied; situation 2 options made parallel; check-2 hint no longer names the contrivance.
+- Owner check: CMR 2017 is treated as current (CLAUDE.md lists only the Mines Rules 1955, Rescue Rules 1985 and MVTR 1966 as superseded by the OSH (Central) Rules 2026).

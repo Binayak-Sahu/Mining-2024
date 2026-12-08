@@ -4,7 +4,7 @@ import type { FlowScreen } from "@/lib/types";
 export const U8L6_S6_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A man-riding cage nears the pit bottom and the winding engineman misjudges the slowdown. What does Indian law rely on to stop it landing too fast?",
+    q: "A man-riding cage nears the pit bottom and the winding engineman misjudges the slowdown. What do the coal mine regulations rely on to stop it landing too fast?",
     options: ["The onsetter signalling a stop", "An automatic contrivance", "The cage's own spring buffers", "Keps that catch it at the landing"],
     answer: 1,
     why: [
@@ -24,7 +24,7 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Persons are waiting at the pit top. Why must the banksman see a separate indicator before letting them into the cage?",
-    options: ["It shows the cage gates are shut", "It shows the contrivance is engaged", "It shows the rope was examined today", "It shows the onsetter is at the bottom"],
+    options: ["It shows the cage gates are shut", "It shows the contrivance is engaged", "It shows the rope was examined", "It shows the onsetter is at the bottom"],
     answer: 1,
     why: [
       "Gate position is a different check. This indicator is about the speed and overwind protection.",
@@ -32,18 +32,18 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
       "Examinations are recorded in a book, not shown on this indicator.",
       "Signalling covers the onsetter. This indicator is about the contrivance.",
     ],
-    hint: "Which device protects the riders from overspeed and overwind?",
+    hint: "Think about what the riders depend on if the engineman misjudges the speed.",
     concept: "No riders until the contrivance is engaged",
     src: ["cmr-2017"],
   },
   {
     kind: "explain",
-    text: "The end of the wind is guarded twice more. A bell rings in the engine room as the rising cage nears the top. A point is also marked on the indicator before the wind ends; past it, a cage carrying persons is raised only slowly.",
+    text: "The end of the wind is guarded again. A bell rings in the engine room as the rising cage nears the top. A point is also marked on the indicator before the wind ends; past it, a cage carrying persons is raised only slowly.",
     src: ["cmr-2017"],
   },
   {
     kind: "explain",
-    text: "Brakes must hold the conveyances against the engine's full torque. At least one stays on unless held off, and one applies itself if power fails. The drum brake holds the drum still; it lowers nothing, except at very low speed during examinations.",
+    text: "Brakes must hold the conveyances against full engine torque. At least one stays on unless held off; where brakes are power-operated, one also applies itself if power fails. The drum brake holds the drum; it lowers nothing, except very slowly during examinations.",
     src: ["cmr-2017"],
   },
   {
@@ -52,18 +52,18 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
     options: ["So it sets itself if released", "So it can be used to lower the cage", "So it wears more evenly in service", "So the engine starts more smoothly"],
     answer: 0,
     why: [
-      "A brake that is on unless held off sets itself the moment the operator or the power lets go, which is the safe default.",
+      "A brake that is on unless held off sets itself whenever nobody holds it off, so losing control leaves the drum held.",
       "The drum brake is for holding the drum still, not for lowering the cage.",
       "Wear is not the reason. The point is what happens when control is lost.",
       "Starting has nothing to do with it; the rule is about holding the load.",
     ],
     hint: "What should a brake do when nobody is holding it?",
-    concept: "Winder brakes fail safe",
+    concept: "A brake that stays on unless held off",
     src: ["cmr-2017"],
   },
   {
     kind: "explain",
-    text: "The rope itself is regulated: cold-drawn steel wire, never spliced, non-spinning where there are no guides, and a breaking load several times its heaviest static load. Each rope has a certificate and a history book, and a spare is kept in store.",
+    text: "The rope itself is regulated: cold-drawn steel wire, never spliced, non-spinning where persons ride without guides, and breaking load set well above its heaviest static load. Each rope has a certificate and a history book; where persons are wound, a spare is kept.",
     src: ["cmr-2017"],
   },
   {
@@ -83,10 +83,10 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
     options: ["So the new dressing sticks better", "To see wear, corrosion and breaks", "So the rope runs cooler afterwards", "To reduce its weight on the drum"],
     answer: 1,
     why: [
-      "Dressing is a separate job. Cleaning here is for the examination.",
+      "Cleaning here is for the examination, not for any later treatment of the rope.",
       "At each cleaned place the examiner notes any loss of circumference and the wires' wear, corrosion, brittleness and fractures.",
       "Temperature is not the point; seeing the wires is.",
-      "The grease weighs little. The purpose is to see the wires.",
+      "Weight is not the point. The purpose is to see the wires.",
     ],
     hint: "What can grease hide?",
     concept: "Clean the rope to see the wires",
@@ -94,22 +94,22 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Signals are doubled: two independent systems, one electrical, link the shaft top with the bottom and every working inset, plus two-way speech. The code, fixed by regulation, is posted at landings and in the engine room. Only the banksman, onsetter or an authorised official signals.",
+    text: "Two independent signal systems, one electrical, link the shaft top with the bottom and every working inset, plus two-way communication. The code is posted at landings and the engine room. Riders' signals come from the banksman, onsetter, an official or someone authorised in writing.",
     src: ["cmr-2017"],
   },
   {
     kind: "situation",
     role: "Safety Officer",
-    scene: "Two fitters plan to inspect the shaft guides from the top of one cage. Coal winding is to carry on in the other compartment meanwhile.",
+    scene: "Two fitters plan to inspect the shaft guides from the top of one cage. Coal winding is meant to continue while they work.",
     claimBy: "The shaft fitter",
-    claim: "We're only looking. The other cage can keep winding coal while we're in the shaft.",
-    options: ["Agree: they are only inspecting", "Agree, if they wear safety belts", "Halt winding the job doesn't need", "Agree, if the onsetter keeps watch"],
+    claim: "We're only looking. Coal winding can carry on while we're in the shaft.",
+    options: ["Fine: inspection isn't shaft work", "Allow it if they wear safety belts", "Stop winding the job doesn't need", "Allow it if the manager permits"],
     answer: 2,
     why: [
-      "Examination counts as shaft work. No winding may go on while it is under way, except winding the work itself needs.",
+      "The regulation covers examination as well as repair: no winding while it is under way, except winding the work itself needs.",
       "Approved safety belts, a second person and overhead cover are all required, but they do not permit coal winding to continue.",
       "Winding stops except as the work needs, the banksman and engineman are warned first, and the fitters work in pairs with belts and overhead cover.",
-      "A lookout does not replace stopping the winding; the banksman and engineman must be warned.",
+      "The rule gives no manager's exception: winding stops except as the work itself needs.",
     ],
     concept: "No winding while people work in the shaft",
     src: ["cmr-2017"],
@@ -117,16 +117,16 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Exam candidate",
-    scene: "The examiner describes a winding rope that has reached its permitted service life. It was examined last week and showed no defects.",
+    scene: "The examiner describes a winding rope that has reached its permitted service life. It was recently examined and showed no defects.",
     claimBy: "The examiner",
     claim: "It looks perfect, so the engineer may keep it in use. True or false?",
-    options: ["True: its condition decides it", "True, if the manager signs it off first", "False: it needs an Inspector's order", "True, for material winding only"],
+    options: ["True, if its condition is still good", "True, if the manager approves in writing", "False, unless the Inspector extends it", "False, it must be replaced at once"],
     answer: 2,
     why: [
       "Condition alone does not decide. The service limit applies unless it is formally extended.",
       "The manager cannot extend it; the regulations give that to the Regional Inspector.",
       "Only the Regional Inspector, satisfied by the rope book and a strength certificate on a recently cut piece, may allow longer use, in writing.",
-      "The limit applies to winding ropes generally, not only to man-riding.",
+      "The Regional Inspector may extend it by written order, so replacement is not automatic.",
     ],
     concept: "Rope life is extended only by order",
     src: ["cmr-2017"],
