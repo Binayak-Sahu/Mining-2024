@@ -4,8 +4,8 @@ import type { FlowScreen } from "@/lib/types";
 export const U8L4_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A crushed coal sample is split in a series of liquids of rising density. How does ash content change from the lightest fraction to the heaviest?",
-    options: ["Ash stays the same in every fraction", "Ash falls as density rises", "Ash rises as density rises", "Ash depends only on particle size"],
+    q: "A crushed coal sample is split in liquids of rising density. How does ash change from lightest to heaviest fraction?",
+    options: ["Ash is the same in every fraction", "Ash falls as density rises", "Ash rises as density rises", "Ash depends only on size"],
     answer: 2,
     why: [
       "If ash were the same everywhere, splitting by density would achieve nothing, and washing would be pointless.",
@@ -30,7 +30,7 @@ export const U8L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A new washery is being designed for a seam. What is the float-and-sink test mainly used to find out?",
-    options: ["The coal's calorific value at the mine", "How easily the coal separates from refuse by density", "The flotation reagent dose for the fines", "The size of the crusher needed"],
+    options: ["The coal's calorific value at the mine", "How easily coal separates by density", "The flotation reagent dose for the fines", "The size of the crusher needed"],
     answer: 1,
     why: [
       "The test sorts the sample by specific gravity and measures each fraction's ash.",
@@ -52,7 +52,7 @@ export const U8L4_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u8-wash",
     start: { rho: 1.7, Ep: 0.08 },
-    ask: "The clean coal reads about 20 % ash and the buyer wants 17 % or less. The separator is worn and stays as it is. Move the cut density.",
+    ask: "Clean coal reads about 20 % ash; the buyer wants 17 % or less. The worn separator stays as it is. Move the cut density.",
     goal: (p, o) => p.Ep === 0.08 && o.cleanAsh <= 17,
     // The separator's sharpness is fixed by the plant: only the cut density can move.
     couple: (p) => ({ ...p, Ep: 0.08 }),
@@ -79,7 +79,7 @@ export const U8L4_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A very fine particle settles slowly through water. Which statement about the drag on it is right?",
-    options: ["Drag grows with the square of its speed", "Drag does not depend on its speed", "Drag grows in direct proportion to its speed", "Drag acts only on irregular particles"],
+    options: ["Drag grows with the square of its speed", "Drag does not depend on its speed", "Drag is proportional to its speed", "Drag acts only on irregular particles"],
     answer: 2,
     why: [
       "That square law belongs to larger, faster particles where inertia matters, not to slow fines.",

@@ -4,8 +4,8 @@ import type { FlowScreen } from "@/lib/types";
 export const U8L5_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "On a feeder whose transformer neutral is solidly earthed, a phase shorts to a machine frame. What is the main danger in a gassy mine?",
-    options: ["A fault current so small that nothing ever trips", "No danger: solid earthing makes every fault safe", "The frame floats and the fault goes unnoticed", "A fault current of thousands of amperes"],
+    q: "A phase shorts to the frame on a solidly earthed feeder. What is the main danger in a gassy mine?",
+    options: ["Too little current to trip", "None: solid earthing is safe", "A floating, unnoticed fault", "Thousands of amperes of current"],
     answer: 3,
     why: [
       "That is closer to an unearthed system, where a first fault draws almost no current. A solid earth lets the full fault current flow.",
@@ -52,7 +52,7 @@ export const U8L5_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u8-earth",
     start: { V: 550, Rn: 0, Rf: 2, Re: 1, trip: 300 },
-    ask: "This 550 V feeder is solidly earthed and a fault draws about 106 A. Bring the earth-fault current to 750 mA or less, and keep the relay tripping.",
+    ask: "A solidly earthed 550 V feeder draws about 106 A on a fault. Bring it to 750 mA or less and keep the relay tripping.",
     goal: (p, o) => p.V === 550 && o.If <= 0.75 && o.tripped === 1,
     // The supply voltage is fixed by the installation.
     couple: (p) => ({ ...p, V: 550 }),
@@ -74,7 +74,7 @@ export const U8L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A flameproof motor has its covers properly bolted. How can firedamp still reach the inside?",
-    options: ["It stays out while all the cover bolts are tight", "Through a cracked casing", "By breathing as the enclosure heats and cools", "Through the cable gland"],
+    options: ["It stays out while the bolts are tight", "Through a cracked casing", "By breathing as the enclosure heats and cools", "Through the cable gland"],
     answer: 2,
     why: [
       "Flameproof enclosures are not necessarily vapour-tight, even when properly secured.",
@@ -94,7 +94,7 @@ export const U8L5_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "An intrinsically safe gas-monitor circuit needs a new barrier unit. Stores offers a cheaper part with the same ratings. What is the concern?",
-    options: ["None: matching ratings guarantee safety", "Intrinsic safety belongs to the whole circuit as designed", "Cheaper parts always run hotter", "Intrinsic safety is only required on the heavy power circuits"],
+    options: ["None: matching ratings guarantee safety", "The safety belongs to the whole circuit", "Cheaper parts always run hotter", "It is only needed on heavy power circuits"],
     answer: 1,
     why: [
       "Intrinsic safety belongs to the complete circuit, not to a part, so matching a rating does not prove the circuit is still safe.",
@@ -112,7 +112,7 @@ export const U8L5_FLOW: FlowScreen[] = [
     scene: "On your round you find a flameproof gate-end box on a gassy face with a cover bolt missing. The box is live and the face is producing.",
     claimBy: "The shift electrician",
     claim: "It's running, so gas can't get in. I'll fit a bolt at the end of the shift.",
-    options: ["Agree: a running box keeps gas out", "Agree, as long as a methane reading near the box is clear", "Have it isolated and restored before re-energising", "Tape over the bolt hole and carry on"],
+    options: ["Agree: a running box keeps gas out", "Agree, if methane near the box reads clear", "Have it isolated and restored before re-energising", "Tape over the bolt hole and carry on"],
     answer: 2,
     why: [
       "Flameproof enclosures are not gas-tight: gas enters by diffusion and by breathing, so any internal spark can meet firedamp.",

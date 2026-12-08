@@ -106,7 +106,7 @@ export const U8L3_FLOW: FlowScreen[] = [
     scene: "The concentrator cannot reach its tonnage. Your review links the pit's coarse, blocky muck to long mill hours and asks for a blast-design trial.",
     claimBy: "The blasting in-charge",
     claim: "Blasting only has to make loadable rock. Mill throughput is the plant's problem.",
-    options: ["Agree: the mill's power, not the blast, sets tonnage", "Run the trial: blast design changes mill energy", "Agree, but ask the plant to buy a bigger mill", "Run the trial, judged only on shovel loading rates"],
+    options: ["Agree: mill power sets tonnage, not the blast", "Run the trial: blast design changes mill energy", "Agree, and ask for a bigger mill", "Run the trial, judged on shovel loading only"],
     answer: 1,
     why: [
       "Agreeing treats the blast and the mill as two separate problems.",

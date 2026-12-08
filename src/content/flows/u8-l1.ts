@@ -4,8 +4,8 @@ import type { FlowScreen } from "@/lib/types";
 export const U8L1_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A closed-loop traverse comes back to its start with almost no gap. Which error could still be hiding in it?",
-    options: ["A steady error in every taped length", "A misread angle at one station", "No error: a tiny gap proves it right", "A wrong length booked for one leg"],
+    q: "A closed traverse closes with almost no gap. Which error could still be hiding?",
+    options: ["A steady error in all taped lengths", "A misread angle at one station", "No error: a tiny gap proves it right", "A wrong length booked for one leg"],
     answer: 0,
     why: [
       "A closed loop cannot reveal a systematic error in its lengths, or an error in its orientation: the whole figure scales or turns and still closes.",
@@ -95,7 +95,7 @@ export const U8L1_FLOW: FlowScreen[] = [
     scene: "Your new district traverse closes far worse than the mine's previous surveys. The plan is due at the manager's meeting tomorrow.",
     claimBy: "The assistant surveyor",
     claim: "Run Bowditch on it. Once it closes, the plan is right.",
-    options: ["Adjust and plot it: the closed figure is the true one", "Record the doubt and re-observe the survey", "Plot it unadjusted and mention it if anyone asks", "Plot the last survey's stations and skip this one for now"],
+    options: ["Adjust and plot it: the closed figure is true", "Record the doubt and re-observe it", "Plot it unadjusted; mention it if asked", "Skip this survey and plot the last one"],
     answer: 1,
     why: [
       "Adjustment only shares out the gap. A gap far larger than usual may hide a large error, which Bowditch would spread across every station.",
@@ -117,7 +117,7 @@ export const U8L1_FLOW: FlowScreen[] = [
     why: [
       "Closure cannot reveal systematic length or orientation errors, and instrument errors are systematic, so a neat closure does not show the instrument is sound.",
       "CMR 2017 requires survey instruments to be checked, maintained and calibrated at the intervals the manufacturer specifies.",
-      "Meaning both faces handles instrumental angle errors, but CMR 2017 separately requires calibration at the maker's intervals.",
+      "Reading both faces handles instrumental angle errors, but CMR 2017 separately requires calibration at the maker's intervals.",
       "A loop can close neatly while carrying a systematic error, so waiting for a failed closure may never trigger the check.",
     ],
     concept: "Instruments are calibrated on schedule, not on symptoms",
