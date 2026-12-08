@@ -7,6 +7,7 @@ import { U8L5_FLOW } from "../flows/u8-l5";
 import { U8L6_FLOW } from "../flows/u8-l6";
 import { U8L7_FLOW } from "../flows/u8-l7";
 import { U8L8_FLOW } from "../flows/u8-l8";
+import { U8L9_FLOW } from "../flows/u8-l9";
 
 export const U8: Unit = {
   id: "u8",
@@ -817,6 +818,53 @@ export const U8: Unit = {
             "A level gives a horizontal line of sight: a smaller staff reading means a higher point, and long lines are carried through firm turning points.",
             "The arithmetic check proves the level book's sums; closing on a bench mark is what tests the field work, where a tilted staff and an off-centre bubble are typical personal errors.",
             "Balanced or reciprocal sights minimise curvature, refraction and collimation errors; a tacheometer reads distance from the stadia intercept.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 8.9 (Phase 16 gap lesson g-mine-plans; no fitting sim) */
+    {
+      id: "u8-l9",
+      unitId: "u8",
+      title: "Mine Plans & Sections",
+      subtitle: "What the law makes a mine draw, and why",
+      stages: [
+        {
+          kind: "theory",
+          title: "A mine plan is a safety record",
+          lines: [
+            "Distances to old workings, water and a neighbour's boundary are measured on the plans, and an old map outline may not match the real workings, so the law makes plans accurate, current and certified.",
+            "Every mine keeps surface, underground, ventilation, joint survey, geological and water-danger plans, with vertical sections for opencast mines and, where required, steep seams.",
+            "The surveyor prepares and certifies each plan and the manager countersigns; the owner, agent and manager stay responsible, and the plans stay at the mine.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What must every plan show?", a: "The mine's name, the owner and the plan's purpose; true north, or the magnetic meridian with its date; a drawn, subdivided scale; the standard conventions from the regulations' Schedule; and an abstract of statutory restrictions. Survey stations sit on the Survey of India national grid." },
+            { q: "What goes on the underground plan?", a: "The workings; boreholes and shafts with depths; drifts, goaf, fire-stoppings, water-dams, pumping stations and haulage roads; nearby surface features; dip; seam sections; rolls, washouts, dykes and faults with their throw and hade; and an abstract of statutory restrictions. Spot levels run along haulage roads." },
+            { q: "What happens when a mine closes?", a: "The plans are brought up to date first (or, if closure was beyond the owner's control, marked as not up to date), and the owner sends two true copies of the main plans and sections to the Chief Inspector, showing a shaft's bearing and distance from a revenue pillar or other permanent mark, the water-dams and the spot levels at the ends of the workings." },
+          ],
+          codex: {
+            id: "u8-mine-plans",
+            title: "Mine plans & sections",
+            bullets: [
+              "Plans: surface, underground, ventilation, joint survey, geological, water-danger (+ vertical sections: opencast; steep seams as required)",
+              "Every plan: name, owner, purpose; true north or dated magnetic meridian; scale bar; Schedule conventions; statutory restrictions",
+              "Stations tied to the Survey of India national grid",
+              "All levels to one permanent surface bench mark (height above MSL shown)",
+              "Update: dotted line through face ends, dated; surveyor certifies, manager countersigns",
+              "Owner, agent, manager remain responsible for accuracy",
+              "Doubt before depillaring or on reopening/change of ownership → plans prepared afresh first",
+              "Plans stay at the mine office unless the Regional Inspector approves or a true copy stays",
+              "Abandonment: two true copies to the Chief Inspector, tied to a permanent surface mark",
+            ],
+            tags: ["survey", "plans", "CMR"],
+            sims: ["u8-bowditch"],
+          },
+          flow: U8L9_FLOW,
+          flowSummary: [
+            "An old map outline may not match the real workings, so the law makes a mine's plans accurate, current, certified and kept at the mine.",
+            "Each mine keeps surface, underground, ventilation, joint survey, geological and water-danger plans, all tied to the national grid and one surface bench mark.",
+            "The surveyor certifies and the manager countersigns, but the owner, agent and manager stay responsible; any doubt before depillaring means fresh plans first.",
           ],
         },
       ],

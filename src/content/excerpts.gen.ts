@@ -10927,6 +10927,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
     ],
     "cmr-2017": [
       {
+        "excerpt": "specify the name of the mine and of the owner",
+        "location": "Reg. 64(1)(a), PDF p. 35"
+      },
+      {
         "excerpt": "show the true north, or the magnetic meridian",
         "location": "Reg. 64(1)(b), PDF p. 35"
       },
