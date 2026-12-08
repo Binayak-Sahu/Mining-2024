@@ -49,7 +49,7 @@ export const U8L1_FLOW: FlowScreen[] = [
   },
   {
     kind: "reveal",
-    prompt: "Bowditch has spread the closing error around the loop. Tap the station that now closes.",
+    prompt: "Bowditch has spread the closing error around the loop. Tap the adjusted traverse in the legend.",
     hotspot: { x: 388, y: 46, title: "Adjusted traverse", body: "Each station shifts in proportion to its distance along the traverse from the start, so the figure closes. The surveyor signs the plotted result and answers for its accuracy." },
     src: ["nptel-survey", "cmr-2017"],
   },
