@@ -516,6 +516,13 @@ Run `npm run audit:svg` after any diagram change.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
 
+## Phase 16 run 10 — new u9-l7, u9-l8, u9-l9, u9-l10 (2026-12-08)
+- Content only. No component, store, sim or service-worker code changed; no stage reordered; hotspot x/y untouched. `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-08.
+- New lessons appended to U9 (sim-less theory stage + ConceptFlow each): u9-l7 "Mine Planning: From Prospect to Closure Plan" (g-mine-planning), u9-l8 "Sustainable Mining & CSR" (g-sustainability), u9-l9 "Mine Data Analytics" (g-data-analytics), u9-l10 "Geostatistics & Orebody Modelling" (g-geostatistics). Flow files `src/content/flows/u9-l7.ts` … `u9-l10.ts`.
+- Research: new `research/u9-l7.md` … `u9-l10.md`, each with an independent fact-check section.
+- New sources: NPTEL 123105442 statistics/ML/big-data lectures (`nptel-mada-stats`) and orebody-modelling lectures (`nptel-mada-geo`), private caches via a "p16 run 10" block in `scripts/fetch-sources.mjs`. Reused: NPTEL 123105637 L9–10, NPTEL 123105007 L6–8, OpenStax POM 5.6.
+- Statute gate G55–G59 proposed (MCDR 2017 values, secondary source only). Details and gate results in the ROADMAP run log.
+
 ## Phase 16 run 9 — u9-l4, new u9-l5, new u9-l6, u9-l1 stage 6 (2026-12-07)
 - Content only. No component, store, sim or service-worker code changed; no stage reordered; hotspot x/y untouched.
 - New flow files: `src/content/flows/u9-l4.ts`, `u9-l5.ts`, `u9-l6.ts`, `u9-l1-s6.ts`. New lessons u9-l5 "Conflict at the Mine" and u9-l6 "Production & Materials Management" appended to U9; sim-less theory stage 6 "What a tonne costs, and when it pays" appended to u9-l1.
