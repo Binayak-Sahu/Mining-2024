@@ -1,0 +1,680 @@
+Extracts from: L.A. Morley, Mine Power Systems, US Bureau of Mines Information Circular 9258 (1990). Public domain (US Government work). Source PDF: https://stacks.cdc.gov/view/cdc/9790/cdc_9790_DS1.pdf (pdftotext, reading order). Only the sections cited by research/u8-l5.md are kept here; PDF page numbers are marked.
+
+=== Chapter 7, Grounding systems (PDF pp. 184-185) ===
+groundirq canductor
+current
+
+whch operator
+
+Grwnd~ng-conductor
+resistance
+Safety ground-bed
+resistance
+.
+
+-
+
+- -
+
+-
+
+-
+
+-.
+
+Circuit for line-to-ground fault
+Figure 7.1.-Illustration
+
+of electrlcal shock hazard.
+
+system for transient overvoltage control. As an introduction, this chapter looks mainly at the first three purposes
+and presents the common methods of system grounding,
+the effect of electric shock on human beings, mine ground
+system characteristics, and ground-bed construction. Extensive information about grounding is contained in practically all subsequent chapters.
+
+GROUNDING SYSTEMS
+Over the past few decades, several different grounding
+philosophies have held sway in the electrical industry,
+each with its own advantages and disadvantages (20).
+These methods of grounding are discussed below. Note
+that reactance-grounded systems are not presented in the
+following paragraphs, as they are not normally used in
+industrial power systems.
+
+Ungrounded Neutral
+The ungrounded system was probably the first to be
+used because of its simplicity. Here there are no intentional ground connections in the system whatsoever. However, a perfed ungrounded system cannot exist, since any
+current-carrying conductor may be coupled to ground
+through numerous paths, including the distributed capacitance of its wiring, or through motor windings (49). This
+phenomenon is shown in figure 7.2 (20). The first lineto-ground fault on such a system will have very little effect
+(27)because there is no way for the fault current to find a
+complete circuit back to the source, and its magnitude will
+be very small or nil. Very low fault current means no flash
+hazard and no equipment damage. Circuit operation continues normally with no interruption of power, an important consideration in industries where downtime is critical (60). The first fault is often hard to locate because its
+effects are negligible. Often no repair effort is made until
+a second fault occurs, with its concomitant hazards of
+arcing, heavy current flow, and equipment damage. Since
+the entire system is "floating," there is no control of
+transient overvoltages. Except for the problem of accidental contact with a higher voltage system, all the other
+overvoltage sources mentioned previously are enhanced
+because of distributed capacitance to ground (20).
+
+figure 7.3, now has its neutral solidly referenced to ground
+(20). The hazards of this system are due to the magnitude
+of the fault current. Detection equipment must be sensitive enough to detect low-level fault currents and fast
+enough to disconnect bad circuits before heavy faults can
+disrupt system integrity. Large fault currents, typically
+several thousand amperes, can explode protective enclosures, destroy equipment, and start fires, which is an
+excellent reason for not using this technique in explosive
+atmospheres.
+
+Low-Resistance Grounded Neutral
+The low-resistance grounded-neutral system is established by inserting a resistor between the system neutral
+and ground. The resistance is such that ground-fault
+currents are limited from 50 to 600 A, but are commonly
+about 400 A (20). Transients are controlled by the ground
+connection, and ample fault current is available for actuating protective relays. The flash hazard is not as serious
+as in the solidly grounded neutral system, but a current
+flow of 400 A can still do considerable damage. To limit
+damage, the least sensitive ground relay should respond to
+10% of maximum ground-fault current. A schematic diagram of this method is shown in figure 7.4 (20).
+
+High-Resistance Grounded Neutral
+Perhaps the best technique, and that required by law
+in coal-mining applications on portable or mobile equipment, is the high-resistance grounded system, often referred to as the safety ground system. The neutral grounding resistor is sized according to the system voltage level,
+
+supply
+transformer
+secondarv
+
+I
+
+Solidly Grounded Neutral
+An alternative is the solidly grounded neutral (20).
+The first ground fault produces a substantial neutral
+current flow, which may be quickly sensed by protective
+circuitry, thereby shutting down the bad section. Ovewoltages are controlled since the system, as illustrated in
+
+I
+
+I
+
+~ N / ~ N / w / . / ~
+Ground
+
+Figure 7.3.-Solidly
+
+grounded system.
+
+Suoolv transformer
+
+Ground
+
+Figure 7.2.-Capacitance coupling in ungrounded system.
+
+Figure 7.4.-Resistance-grounded system.
+
+in general to limit ground-fault current at 50 A or less.
+Where the line-to-neutral potential is 1,000 V or less, the
+grounding resistor must limit fault current to 25 A or less;
+above 1,000 V, the voltage drop in the grounding circuit
+external to the resistor must be 100 V or less under fault
+conditions, With this system, sensitive relaying must
+detect faults on the order of a few amperes to provide fault
+isolation and facilitate quick location of the trouble spot
+(60). The level of fault current is also low enough to
+practically eliminate arcing and flashover dangers. The
+ground connection also serves to limit the amplitude of
+overvoltages. However, loads cannot be connected line to
+neutral, as the grounding conductor must not carry any
+load current.
+
+ELECTRIC SHOCK
+For a safe grounding system to be efficiently and
+economically designed, voltage and current levels that are
+harmful to human beings must be determined. With the
+trend toward larger and more powerful mining machinery,
+distribution voltage and current levels have risen proportionately. Constant vigilance is required when using electricity if the hazard of electrocution is to be avoided. Even
+if a shock is nonlethal, involuntary movement caused by
+the shock may lead to serious injury or death. As an
+example, a man standing upon a ladder may come into
+contact with a live wire and fall from his perch (12).
+Physiologically speaking, the muscles of the body are
+controlled by electrical impulses transmitted from the
+brain via the nervous system. These pulses occur a t a rate
+
+=== Chapter 9, Ground overcurrent relaying and ground-check monitoring (PDF pp. 274-276) ===
+-
+
+Ground Overcurrent
+To this point, the chapter has basically considered
+power-conductor protective relaying, and the extremely
+important subject of ground-fault protection has received
+only terse reference. Various relay configurations may be
+utilized to provide ground-overcurrent protection, some of
+which are quite elaborate. However, nearly all these
+techniques fall into one of five broad classifications (7):
+direct relaying, potential relaying, residual connection,
+zero sequence, and broken delta. Direct relaying, potential
+relaying and zero sequence are frequently used in
+resistance-grounded mine power systems, with zerosequence relaying being the most popular. Unless otherwise noted, the following discussion will assume that the
+system is resistance grounded.
+The point of application for direct and potential
+ground-fault relaying is usually restricted to the system
+neutral point or grounding resistor, whereas the other
+three techniques can provide protection anywhere in the
+system. Usually a combination is needed for complete
+assurance of clearing all ground faults.
+
+Llne
+
+I r i
+
+i
+
+A
+
+conductor
+
+Figure 9.49.-Neutral-resistor current-relaying scheme.
+
+exceeds a predetermined value, the relay acts to trip the
+circuit breaker.
+In many situations, some ground-current flow is normal, due to system unbalance, capacitive-charging currents, or inductive-coupling effects, and so the circuitry
+must be adjusted to pick up only when the normal level is
+exceeded. As will be seen, the pickup point should always
+be less than the system current level.
+The major disadvantage with this direct relaying
+method is that, should the grounding resistor or the
+grounding conductors become open, it will never detect
+any ground-current flow. The system will continue to
+operate with no abnormal indication, and then the system
+can become essentially ungrounded, posing a personnel
+hazard especially where resistance grounding is mandatory (12, 14, 18).Accordingly, although the technique does
+find application on some portions of the ground system,
+some States do not allow its use on substation grounding
+resistors, even for a second line of defense.
+h t e n t i a l Relaying
+
+Potential relaying, as shown in figure 9.50, is often
+used as a sole means of ground-fault protection at the
+surface substation and can also be used as a backup to
+other protection schemes at a unit substation or power
+center. With this method, the primary winding of a PT is
+connected across the neutral grounding resistor, while the
+
+secondary winding is connected to a voltage-sensing
+ground-trip relay (59G). If current flows through the
+grounding conductor, a voltage is developed across the
+grounding resistor. When the voltage rises above a preset
+level, the ground-trip relay causes the circuit breaker to
+trip.
+Unlike direct relaying, potential relaying has the
+advantage of being able to detect a ground fault with the
+neutral grounding resistor in an open mode of failure.
+However, if the grounding resistor fails in a shorted mode,
+potential relaying is rendered inoperable.
+
+Residual Relaying
+
+Residual relaying (fig. 9.52) is used in conjunction
+with CT's placed about the phase conductors. This relaying technique is used primarily on high-voltage distribution circuits that require CT's and inverse-time relays for
+overcurrent protection. The CT's and the phaseovercurrent relays are both conneded in a wye configuration. The ground-fault or residual relay is conneded between the neutral points of the CT's and the relays.
+
+Zero-Sequence Relay
+
+Zero-sequence relaying, also termed balance-flu relaying, is the most reliable first defense against ground
+faults in mine power systems. As shown in figure 9.51, the
+circuitry consists of a single window-type CT; the three
+line conductors are passed through the transformer core,
+forming the CT primary (6). On four-wire systems that
+have line-to-neutral loading, the neutral conductor must
+pass through the window but the grounding conductor
+must not. However, such loading is not allowed in mining,
+so only the line conductom can be used.
+In a symmetrical phase set, the vector sum of the
+three currents in the primary circuit will be zero, and no
+current will flow in the secondary. During a line-to-neutral
+fault, the phase unbalance will induce a current flow in
+the CT secondary, proportional to zero-sequence current. If
+the secondary current exceeds the relay pickup setting,
+circuit breaker tripping will be initiated.
+This phenomenon can be easily demonstrated. In
+terms of symmetrical components, the three phase currents can be written as
+
+Phase relays
+
+u
+
+0
+
+ground~ng
+Neutral
+resistor
+
+PT and voltage relay (590)
+
+Grounding conductor
+
+Figure 9.50.-Neutral.resistor potential-relaying scheme.
+
+k~,,
+
+The primary current.
+for the CT can be eonsidered as
+the vector sum of the t ee line currents, which is also the
+current flowing through the grounding conductor (or that
+external to the CT window). Therefore,
+
+Figure 9.51.-Zero-sequence ground relay connections.
+Because a2 + a + 1 = 0,
+
+Thus, for an unfaulted or balanced condition,
+
+and no current is induced in the CT secondary. However,
+for a line-to-neutral fault involving phase a, the primary
+current equals the ground-fault current, I
+,
+,
+or
+
+and a current is induced in the CT secondary to initiate
+tripping.
+Zero-sequencerelaying is not affected by CT error, and
+therefore gives very sensitive tripping. The scheme is
+widely applied in mining at all voltages.
+
+(
+
+Phase relays
+
+Residual relay (51G)
+
+Figure 9.52.-Ground
+
+relay in resldual connection.
+
+As the current flowing through the residual relay is in
+proportion to the sum of the line current, the principle of
+operation of the residual method is similar to that of
+zero-sequence relaying. However, because of errors due to
+CT saturation and unmatched characteristics, residually
+connected relays are often subjected to nuisance tripping.
+Hence, they cannot have sensitive or low pickup settings.
+This arrangement will not always provide consistent repetitive tripping at the required tripping levels for mine
+power systems.
+
+Grounding
+conductor
+
+Broken-Delta Relaying
+Broken-delta ground-fault protection is somewhat
+similar to the residual method, except that the three CT's
+are wired in series, as shown in figure 9.53. The resulting
+output voltages from the transformers form a closed delta
+if the load is balanced (fig. 9.534). An unbalanced condition, such as a line-to-neutral fault, will cause the formation of an open delta (fig. 9.53B), and the resulting voltage
+causes current through the relay operating coil. The
+broken delta is sensitive to any unbalance, but the zerosequence relay operates only on faults causing groundcurrent flow (6).
+
+A Normal operatiw
+
+Ground-Check Monitoring
+The effectiveness of all the ground-relaying methods
+depends upon the integrity of the grounding system. A
+ground-check monitor is the device used to continuously
+monitor the grounding connections to verify continuity
+(2-3, 9). If conductivity is inadequate, it is the function of
+the monitor to trip the circuit breaker that feeds power to
+the system experiencing defective grounding.
+As shown in chapter 7, the grounding conductor is not
+essential for mining machine operation, but it is imperative for personnel safety. The ground-check monitor enhances safety by making sure, via the ground connections,
+that the equipment frames are at near-neutral potential.
+Again, the maximum allowable frame potential to earth is
+40 V on low and medium voltage and 100 V for highvoltage systems.
+Ground-check monitoring is an extensive subject,
+which can only be outlined here; the references listed a t
+the end of the chapter can be consulted for more detail,
+particularly references 2-3, 9, and 11.
+Although there are potentially numerous ways of
+monitoring ground continuity, only a few are considered
+practical to construct or have the required high reliability
+(9). These techniques can be divided into two general
+classifications:pilot monitors and pilotless monitors. Monitors in the mining industry use these techniques but are
+also referred to by different names, which will be discussed
+later.
+
+B Ground fault
+Figure 9.53.-Broken-delta
+
+=== Chapter 16, Permissibility, hazard reduction, intrinsic safety, explosion-proof enclosures (PDF pp. 407-409) ===
+these areas to protect both personnel and equipment.
+
+TERMINOLOGY
+Important measures used to reduce incendive hazards
+in underground mines include provision of adequate ventilation, control of flammable coal dust through mandatory rock dusting and watering, and the regulation of
+equipment. The last item is the one of greatest interest
+here. The regulation of electrical face equipment in underground mines is specified in 30 CFR 18 (371.'
+The responsibility for ascertaining compliance with
+this document is assumed by the U.S. Department of
+Labor, Mine Safety and Health Administration (MSHA),
+Approval and Certification Center. It is important that the
+terminology for Part 18, "Electric Face Equipment," is
+clearly understood.
+Approval: This term applies to completely assembled
+electrical machines and accessories. Accessories mean
+associated electrical equipment such as a distribution or
+splice box that is not a n integral part of the machine.
+Approval means that a formal document has been issued
+by MSHA, which states that the machine or accessory has
+met the applicable requirements of the regulation. An
+approvalplate is then attached to the approved machine or
+accessory identifying it as suitable for use in hazardous
+locations. Such equipment is subsequently referred to a s
+permissible equipment. This process is mandatory for all
+electrical equipment used inby the last open crosscut and
+in return air of a n underground coal mine.
+Certification: This term applies to a n electrical component, that is, a n integral part of a n electrical machine or
+accessory that is essential to the functioning of the machine. Certification means that a formal written notification has been issued by MSHA, which states that the
+component complies with Federal requirements and is
+suitable for incorporation in a permissible machine.
+Acceptance: This term applies to flame-resistance requirements and to auxiliary equipment such as a cable,
+hose, or belt. Acceptance means that written notification has
+been received from MSHA designating the equipment as
+meeting requirements for flame resistance. Acceptance
+marking is the identification that appears on the equipment.
+Intrinsically safe: This identifies equipment that is
+incapable of releasing enough electrical or thermal energy
+under normal or abnormal circumstances to cause ignition
+of a flammable mixture.
+
+' Italicized numbers in parentheses refer to items in the list of references
+at the end of this chapter.
+
+AND HAZARD REDUCTION
+Hazardous locations in surface mines and surface
+portions of underground mines are often classified by
+guidelines specified in the National Electrical Code
+(NEC), article 500 (23). In this classification system, the
+nature of the hazard and the degree of hazard are the main
+considerations, and a location is specified by a class, group,
+and division designation. The class refers to the generic
+nature of the hazardous material, and the following are of
+specific importance in mining:
+Class I: Locations containing flammable gases or
+vapors that may be present in the air in sufficient quantity
+to produce a n explosive or ignitable mixture.
+Class II: Locations having combustible dust in
+quantities that can cause a hazard.
+The group designation is a subclassification and refers to
+the nature of the hazard. Each group contains a listing of
+materials that present the same general hazard. The
+groups of interest in coal mining could include
+Group B: Atmospheres containing hydrogen or
+gases or vapors of equivalent hazard such as manufactured
+gas.
+Group D: Atmospheres containing gasoline, hexane, naptha, benzine, butane, propane, alcohol, acetone,
+benzol, lacquer-solvent vapors or natural gas (methane).
+Group F: Atmospheres containing carbon black,
+coal, or coke dust.
+When more than one hazard is involved, the class and group
+describing the most serious situation usually applies.
+The division defines the probability of a hazardous
+material being present in an ignitable concentration:
+Division 1 : Locations where the hazards exist continuously, intermittently, periodically, or where they may
+exist during maintenance or equipment failures.
+Division 2: Locations where hazards are presumed
+to exist only under abnormal conditions.
+An example of a division 2 location is an area rendered
+nonhazardous by forced-air ventilation that could become
+hazardous if the ventilation failed. Another instance
+would be a location where dust layers could accumulate
+and might interfere with proper and safe heat dissipation
+from electrical equipment, thereby causing a dust-layer
+ignition.
+The NEC, article 501, contains the general rules
+applicable to electrical wiring and equipment in class I
+locations, and article 502 applies to class I1 locations.
+Electrical equipment used in preparation plants commonly follows design criteria for hazardous locations established by organizations other than MSHA, but MSHA
+has jurisdiction. The National Electrical Manufacturers
+Association (NEMA) defines criteria for explosion-proof
+and dust-ignition-proof enclosures, motor classifications,
+and insulation classifications (22). Underwriters' Laboratories, Inc., lists motor and control standards for hazardous locations (35).
+
+HAZARD-REDUCTION METHODS
+Hazard reduction is a practice in low probabilities,
+specifically low incremental probabilities, and relies on
+the fact that a safe electrical installation in a hazardous
+location does not significantly raise the probability of fire
+or explosion above that existing without the equipment
+(14). The methods adopted to reduce hazards are based on
+the principle that the occurrence of a hazard depends upon
+the presence of an ignitable substance, a n ignition source,
+and contact between them. The methods focus on one or
+another of these interrelated factors.
+Among hazard-reduction methods used in or around
+mines, explosion-proofand dust-ignition-proofcontainers are
+the most important. Here, internal ignition is possible but
+the resulting combustion is so well controlled and contained
+that hazard is prevented. Since explosion-proof containers
+are so widely used in the mine environment, they will be
+discussed in the greatest detail in this chapter, but first,
+other, less common methods will be outlined and the topic of
+intrinsic safety will be covered. Two systems used in other
+industries, lamina and labyrinth, are variations of explosionproof enclosures and will not be discussed.
+Increased safety or protection type "e," as defined by
+the International Electrotechnical Commission, is an approach in hazard reduction where special design considerations are given to ensure an extremely low probability of
+electrical or mechanical breakdown that could produce a
+spark or temperature rise (8).As in intrinsic safety, the
+principle is to remove the ignition source. The technique is
+widely used in the Federal Republic of Germany and is
+frequently applied in mine lighting fixtures. Increased
+safety designs include such features as large spacings and
+creepage distances between live parts, protection against
+hot spots, large rotor-stator clearances for motors, superior
+amounts and quality of insulation, and special enclosures
+and fastenings to prevent unauthorized entry (8).
+Immersion systems rely on controlled environments
+to reduce or remove hazardous atmospheres from ignition
+sources. In sealing or potting methods, granular material
+such as sand is used to encapsulate the potential hazard.
+This does not actually isolate the source but quenches any
+incipient flame, thus preventing any effective contact
+between the source and the hazardous atmosphere. Purging or pressurized systems use liquid (oil) or inert gas to
+provide protection (14). The pressurized approach is rarely
+used in mining applications (30).
+The basic problem with most of these hazardreduction methods is their complexity. The overriding
+considerations for electrical hazard reduction in mining
+are robustness, interchangeability, and mobility; hence,
+there is no indication that bolted explosion-proof enclosures will lose their popularity in the near future.
+As previously defined, intrinsically safe equipment is
+incapable, under normal or abnormal conditions, of releasing suffirient energy to cause a n ignition of the most
+ignit,able methane-air atmosphere (39). The principle applies to complete electrical circuits and not to individual
+components. The advantage is that safety is inherent in
+the design and is difficult to defeat. But safety can be
+compromised easily by maintenance.
+Normal conditions are taken to include the effects of
+extreme power-supply and environmental variations
+(within the equipment specifications) a s well a s the opening, faulting, or grounding of all conductors leading to the
+
+apparatus (14). Abnormal conditions involve all failures of
+internal components and wiring.
+The design of intrinsically safe circuits is a subject too
+vast in scope to cover adequately in this chapter, but some
+of the most important considerations are
+Maintenance of suitable spacing between uninsulated conductors (only if firmly tied down);
+Provision of additional insulation, barriers, or partitions (isolation by construction);
+The use of isolated transformer windings (for example, axial displacement or grounded shields between primary and secondary windings);
+Isolation by potting or encapsulation;
+Limiting circuit capacitance and inductance (thus,
+the available stored energy);
+Use of extensive circuit analysis and fault calculations to ascertain available energy under normal and
+abnormal conditions.
+A prime concern with the last item is that with the
+failure of a single component (or subsequent failures
+resulting from the failed component) the device should
+remain intrinsically safe or fail without creating a safety
+hazard (37). The fundamental design concept usually
+applied is that two unrelated failures, each independently
+detectable but occurring simultaneously, must not compromise safety. Hence, the unsafe condition could occur
+only with a third failure. Two safeguards always exist
+between the safe and unsafe conditions (14).
+References 14, 31, and 40 can be consulted if additional information is required. Also, 30 CFR 18 contains
+extensive requirements and tests for approval of intrinsically safe equipment (37).
+
+EXPLOSION-PROOF ENCLOSURES
+The explosion-proof enclosure used in U.S. mines
+complies with the applicable design requirements of 30
+CFR 18, subpart B.It is able to contain internal explosions
+of methane-air mixtures without undergoing damage or
+excessive distortion of its walls or covers, without causing
+a n ignition of a surrounding methane-air mixture, and
+without discharging flame from the inside to the outside of
+the enclosure (37). Outside the United States, the same
+definition often refers to flameproof enclosures, but the
+words discharge of flame are omitted (7). Although the
+terms flameproof and explosion-proof commonly have the
+same connotation, flameproof enclosures are not presently
+allowed in U.S. underground coal mines unless they also
+meet the 30 CFR 18 requirements.
+Explosion-proof enclosures are found on all electrically powered face mining machines in U.S. coal mines
+and all motor applications in class I, division 1locations in
+all U.S. industries. These enclosures have heavy-walled
+cast or welded construction and bolted or threaded closefitting flanges. However, they are not necessarily vapor
+tight. Ignitable gas may enter a properly secured
+explosion-proof enclosure in several ways (11). Enclosures
+on machines allowed to stand for several hours in a
+gas-filled place can become completely filled with that gas
+from diffusion through openings, even though those openings are very small. Another process, breathing, results
+from the expansion of the enclosure atmosphere during
+
+operation and contraction as it cools a t rest. Air is forced
+out during expansion, and tine atmosphere outside, including any gas present around the machine, is drawn in when
+cooling. Gas may also enter the enclosure when covers are
+removed for inspection and repair.
+A methane-air mixture in the proper proportions will
+explode if an adequate ignition source is present. The
+approximate explosibility range of methane in air is 5 6 to
+15%, with about 9.8% being the critical point for the most
+violent explosion in terms of maximum pressure, highest
+rate of pressure rise, and highest temperature. Methaneair mixtures above or below this range will burn but not
+explode. The lowest autoignition temperature (ignition
+without additional energy) is about 550°C (41), but a
+methane ignition requires that a sufficient gas volume is
+maintained a t or above the autoignition temperature for a
+period of time. In other words, there is a critical ignition
+energy that must be injected to sustain combustion (14).
+Empirically, this minimum has been found to be 0.25 m J
+for flammable methane-air mixtures (13).
+Ignition of the explosive gas by electrical means can
+be triggered in several ways. Arcs of sufficient energy,
+termed incendiuc, can result from normal or abnormal
+operation of electrical devices. Normal incendive-arcing
+modes can be attained during contact closure or even
+between fixed electrodes in a capacitive circuit, by opening
+contacts in inductive circuits, and by opening or closing
+contacts in resistive circuits (14). In the first two cases,
+energy stored in the capacitance or inductance is released
+to the arc as the contacts close or interrupt current,
+respectively (see chapter 9 on arcing and chapter 11 on
+energy storage for details). Examples of abnormal incendive arcing could involve faulted components or intermachine arcing, as discussed in chapter 17. Another source of
+ignition is contact of the gas with hot surfaces, but this
+depends on the surface's heating sufficiently above the
+autoignition temperature (14). One instance of a hot
+surface would be excessive current through fine conductors, such as in a damaged cable.
+
+Explosion Transmission
+Since an internal explosion is s. possible occurrence,
+escaping gases generated in the explosion must not have
+sufficient energy to propagate the explosion to any hazardous atmosphere surrounding the enclosure (14). Conventionally, these hot gases are allowed to escape only
+through specially designed openings in the explosion-proof
+enclosure that provide long, narrow quenching distances.
+It is important that the gases be allowed to escape,
+otherwise internal pressures capable of rupturing the
+enclosure might develop.
+Although explosion-proof enclosures have been researched since around 1906, little concrete information
+has been gained about the phenomena that make them
+effective, but it is accepted that cooling and inhibition are
+two of the more probable mechanisms (14,271. The hypotheses can be explained with reference to figure 16.1, which
+shows a cross-sectional sketch of a typical explosion-proof
+enclosure. An explosive methane-air mixture exists both
+inside and outside the chamber. After a n explosion is
+initiated inside the enclosure, a flame front propagates
+toward the chamber walls, burning the available combustible material. This raises the temperature and pressure
+inside the chamber, and unburned gas, then heated
+burned gas, is forced through the flange gap. The jet of
+heated gas is cooled first by heat transfer within the flange
+gap. As it exits from the enclosure, it may be further cooled
+by adiabatic expansion into the surrounding atmosphere;
+during this process, combustible gas from the outside
+methane-air mixture is also entrained in the jet. Although
+the additional gas provides fuel for combustion, it further
+cools the escaping gases. If the sum of this cooling does not
+lower the jet temperature below the gas ignition temperature, the explosion will propagate to the surrounding
+atmosphere. However, if the jet entrains an excessive
+amount of combustible gas in this last phase, the heat
+supplied by the jet will be less than that lost through
+cooling, and no ignition of the outside gas will occur.
+
+Explosion does not propagate to
+surrounding atmosphere
+\ ,
+
+Gas jet cooled by adiabatic expansion and
+trained with surrounding atmosphere
+
+Gas jet first cooled by heat
+transfer in flange gap
+
+Enclosure cover with
+bolted plane flange
+
+Internal pressure
+temperature raise
+
+Figure 16.1.-Cross.sectionaI
+
+sketch of typical explosion-proof enclosure.
+
+The action within the flange gap is believed to go
+beyond cooling. Combustion of a gas-air mixture does not
+proceed with a single chemical reaction but rather a chain
+of reactions. If the chain carriers or active molecules from
+a preceding step are inhibited, for instance by contact with
+the flange wall, then combustion stops. This theory is also
+used to explain the protection properties of flame safety
+lamps.
+The properties of the explosion-proof enclosure that
+reduce hazards have been discussed using the flange gap as
+an illustration, but other enclosure openings such as pressure and relief vents provide the same protection phenomena
+(6).From this discussion of the theory it is obvious that the
+design criteria for joints and vents are also crucial in the
+construction of explosion-proof enclosures.
+
+also essential that limited access be provided for inspection and replacement of parts. The joints formed where
+covers are placed over the required openings are either
+threaded or machine surfaced. Flanges formed by machining may be flat, cylindrical, or a combination of both. The
+most common types of machine joints are the plane flange
+and the step flange; tongue-and-groove is uncommon. Step
+flange joints are often a combination of flat and cylindrical
+flange surfaces, a s in the joint between end bells and the
+frame of explosion-proof motors. Typical cross sections of
+these joints as well as other popular types of entrances into
+enclosures are illustrated in figures 16.2 through 16.5.
+The maximum and minimum dimensional requirements
+are given in these figures and in table 16.1. Allowable
+clearances are 0.004 in for a plane flange joint and 0.006
+in for a step-flange joint in enclosures with volumes
+exceeding 124 in3. A simple check of the adequacy of such
+joints would be to run a 0.005- or 0.007-in feeler gauge
+(respectively) along the joint; it should not fit in the gap.
+
+Enclosure Joints
+Explosion-proof enclosures must have as few openings
+as possible to minimize the number of flame paths. It is
+Table 16.1.-Structural
+
+gap dirnensiona tor explosion-proof enclosures as specified by 30 CFR 18
+Empty enclosure volume
+
+Type of joint
+

@@ -9876,6 +9876,270 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l1": {
+    "nptel-survey": [
+      {
+        "excerpt": "A traverse consists of a series of straight lines connected successively",
+        "location": "L28, page 28-3"
+      },
+      {
+        "excerpt": "measured either by direct measurement using a Tape or Electronic Distance Measuring",
+        "location": "L28, page 28-3"
+      },
+      {
+        "excerpt": "computational check is not possible to detect error or blunder",
+        "location": "L28, page 28-5"
+      },
+      {
+        "excerpt": "An open traverse is generally used for exploratory purpose such as mine surveying.",
+        "location": "L28, page 28-5"
+      },
+      {
+        "excerpt": "When a traverse originates from a known position and also terminates to known position",
+        "location": "L28, page 28-6"
+      },
+      {
+        "excerpt": "detection of systematic errors in linear measurement or errors in the orientation",
+        "location": "L28, page 28-6"
+      },
+      {
+        "excerpt": "angular error of closure is required to be performed in the field itself",
+        "location": "L28, page 28-14"
+      },
+      {
+        "excerpt": "to detect any blunder or excessively large error in angular measurement",
+        "location": "L28, page 28-14"
+      },
+      {
+        "excerpt": "the algebraic sum of the deflection angles should be equal to 360°",
+        "location": "L28, page 28-17"
+      },
+      {
+        "excerpt": "the algebraic sum of the departure should be equal to the difference",
+        "location": "L29, page 29-7"
+      },
+      {
+        "excerpt": "provide a mathematically closed figure",
+        "location": "L29, page 29-11"
+      },
+      {
+        "excerpt": "based on the conditions prevailing in the combinations of linear and angular precision",
+        "location": "L29, page 29-11"
+      },
+      {
+        "excerpt": "The method of least square provides the most rigorous method of traverse adjustment",
+        "location": "L29, page 29-11"
+      },
+      {
+        "excerpt": "angles are measured with a higher degree of precision than the lengths",
+        "location": "L29, page 29-13"
+      },
+      {
+        "excerpt": "error in departure (or latitude) of a traverse side is proportional to its departure",
+        "location": "L29, page 29-13"
+      },
+      {
+        "excerpt": "used when both the linear and angular measurements are compatible to each other",
+        "location": "L29, page 29-14"
+      },
+      {
+        "excerpt": "This method of balancing of traverse is widely prevalent and most commonly used.",
+        "location": "L29, page 29-14"
+      },
+      {
+        "excerpt": "distance from the initial station to the station i, measured along the sides",
+        "location": "L29, page 29-15"
+      },
+      {
+        "excerpt": "correction at any station is proportional to its distance from the initial station",
+        "location": "L29, page 29-18"
+      },
+      {
+        "excerpt": "Errors due to imperfections and/or non-adjustment of instrument are all systematic",
+        "location": "L22, page 80"
+      },
+      {
+        "excerpt": "it is the mean of face length and face right condition",
+        "location": "L22, page 85"
+      },
+      {
+        "excerpt": "mean of two values one observed before and the other after a reversal",
+        "location": "L22, page 95"
+      },
+      {
+        "excerpt": "The personal errors are random and hence cannot be eliminated.",
+        "location": "L22, page 95"
+      },
+      {
+        "excerpt": "varies with the direction of pointing and inversely with the length of sight",
+        "location": "L22, page 87"
+      },
+      {
+        "excerpt": "may be large for steeply inclined sights",
+        "location": "L22, page 88"
+      },
+      {
+        "excerpt": "as long as possible to reduce the effect of centering error",
+        "location": "L28, page 28-9"
+      },
+      {
+        "excerpt": "the error should be located and corrected before leaving the field",
+        "location": "L28, page 28-18"
+      },
+      {
+        "excerpt": "depends on the least count of the vernier and on the legibility",
+        "location": "L22, page 89"
+      },
+      {
+        "excerpt": "with reasonable care it can be reduced to a negligible quantity",
+        "location": "L22, page 91"
+      },
+      {
+        "excerpt": "Error due to line of Collimation not being perpendicular to horizontal axis",
+        "location": "L22, page 80"
+      },
+      {
+        "excerpt": "backsight to the preceding station is taken",
+        "location": "L28, page 28-18"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "be responsible for the accuracy of any plan and section",
+        "location": "Reg. 53(1)(b), Gazette p. 188"
+      },
+      {
+        "excerpt": "any doubts which may arise or exist concerning the accuracy of the plans",
+        "location": "Reg. 53(2)(b)"
+      },
+      {
+        "excerpt": "signed and dated by the surveyor and countersigned and dated by the manager",
+        "location": "Reg. 53(2)"
+      },
+      {
+        "excerpt": "from disused or waterlogged workings",
+        "location": "Reg. 53(2)(a)"
+      },
+      {
+        "excerpt": "accurate within such limits of error as the Chief Inspector may specify",
+        "location": "Reg. 64(3), Gazette p. 194"
+      },
+      {
+        "excerpt": "in their correct position relative to the survey of India national grid",
+        "location": "Reg. 64(5)"
+      },
+      {
+        "excerpt": "checked, maintained and calibrated at regular intervals as specified by the manufacturer",
+        "location": "Reg. 67(2)"
+      },
+      {
+        "excerpt": "allows the plans or sections to be inaccurate, he shall be guilty",
+        "location": "Reg. 69(4), Gazette p. 196"
+      }
+    ]
+  },
+  "u8-l3": {
+    "mdpi-bond-2021": [
+      {
+        "excerpt": "liberation of valuable minerals from the gangue is a fundamental requirement",
+        "location": "§1 Introduction, para 1"
+      },
+      {
+        "excerpt": "achieved through several stages of rock fragmentation",
+        "location": "§1, para 1"
+      },
+      {
+        "excerpt": "comminution operations amount to 40–50% of the energy consumption",
+        "location": "§1, para 1"
+      },
+      {
+        "excerpt": "responsible for 3–5% of energy consumption at a global scale",
+        "location": "§1, para 1"
+      },
+      {
+        "excerpt": "the amount of created surface is proportional to the specific energy consumption",
+        "location": "§1, Eq. (1)"
+      },
+      {
+        "excerpt": "the specific energy consumption would be proportional to the volume reduction",
+        "location": "§1, Eq. (2)"
+      },
+      {
+        "excerpt": "where K B = 10· w i , and w i is expressed in kWh/t",
+        "location": "§1, Eq. (3)"
+      },
+      {
+        "excerpt": "each one best applied to a different size range",
+        "location": "§1, para 3"
+      },
+      {
+        "excerpt": "the three laws derive from a generalized comminution differential equation",
+        "location": "§1, para 3"
+      },
+      {
+        "excerpt": "the Bond work index ( w i ) for a given ore varies along with the grinding size",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "characterize the ore grinding behavior in a closed circuit",
+        "location": "§1, para 4"
+      },
+      {
+        "excerpt": "The Bond work index most commonly referred to is the BBM work index.",
+        "location": "§2.2"
+      },
+      {
+        "excerpt": "calculate the 80% passing size ( F 80 )",
+        "location": "§2.2"
+      }
+    ],
+    "mdpi-comminution-2025": [
+      {
+        "excerpt": "valuable minerals cannot be extracted if they are not liberated",
+        "location": "Editorial, para 1"
+      },
+      {
+        "excerpt": "impact of surface blast design parameters",
+        "location": "Editorial, Contribution 1"
+      },
+      {
+        "excerpt": "a 29% decrease in specific energy consumption",
+        "location": "Editorial, Contribution 1"
+      },
+      {
+        "excerpt": "selective liberation was possible at relatively coarser particle sizes",
+        "location": "Editorial, contribution on liberation"
+      }
+    ],
+    "mdpi-fineflot-2022": [
+      {
+        "excerpt": "particles below 10 μm are considered very difficult to recover selectively",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "recovered by the water flow, but not due to their attachment",
+        "location": "§2 Flotation"
+      },
+      {
+        "excerpt": "both hydrophobic and hydrophilic particles can enter the froth zone",
+        "location": "§2 Flotation"
+      },
+      {
+        "excerpt": "slimes can cover the surfaces of their associated valuable minerals",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "rendered more hydrophobic by the addition and adsorption of surfactant(s), called the collector",
+        "location": "§2 Flotation"
+      }
+    ],
+    "mdpi-cuact-2018": [
+      {
+        "excerpt": "butyl xanthate as collector",
+        "location": "Abstract"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {

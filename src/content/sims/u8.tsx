@@ -264,7 +264,7 @@ export const bondSim: SimDef = {
     { key: "power", label: "Mill power", unit: "kW", digits: 0, tone: (v) => (v > 8000 ? "warn" : "ok") },
     { key: "rr", label: "Reduction ratio F80/P80", digits: 0 },
   ],
-  caption: "Rittinger (E ∝ new surface, 1/x) suits fine grinding; Kick (E ∝ log ratio) suits coarse crushing; Bond (E ∝ 1/√x) sits between and is the industry design standard.",
+  caption: "Rittinger (E ∝ new surface, 1/x) suits fine grinding; Bond (E ∝ 1/√x) suits coarse grinding and secondary or tertiary crushing; Kick (E ∝ log ratio) suits primary crushing.",
   animated: true,
   v3: { viewH: 250, formula: () => "W = 10\\,W_i\\left(\\frac{1}{\\sqrt{P_{80}}}-\\frac{1}{\\sqrt{F_{80}}}\\right)" },
   handles: [
