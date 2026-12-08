@@ -10650,6 +10650,154 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l7": {
+    "usbm-ic8506": [
+      {
+        "excerpt": "the frictional heat may set spilled coal or lubricants on fire",
+        "location": "Conveyor operation, PDF p. 52"
+      },
+      {
+        "excerpt": "rubber lagged to improve friction",
+        "location": "Belt conveyors, PDF p. 53"
+      },
+      {
+        "excerpt": "The higher the coefficient of friction and the larger the angle of wrap",
+        "location": "PDF p. 53"
+      },
+      {
+        "excerpt": "Schedule 28 for fire resistance can be ignited",
+        "location": "Protective belt controls, PDF p. 54"
+      },
+      {
+        "excerpt": "a centrifugal switch",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "If one flight of a system fails to operate",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "a roof fall will actuate the switch and stop the belt",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "Emergency stop controls permit a quick stop from any point",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "Most victims were pulled into belt terminals or head or tail pieces",
+        "location": "PDF p. 52"
+      },
+      {
+        "excerpt": "Belt training is the procedure of making a belt run true",
+        "location": "PDF p. 53"
+      },
+      {
+        "excerpt": "Breakage and accidental uncoupling cause runaways",
+        "location": "Rolling stock, PDF p. 27"
+      },
+      {
+        "excerpt": "the no-voltage relay after power failure or cutoff may cause a runaway",
+        "location": "Trolley locomotives, PDF p. 22"
+      },
+      {
+        "excerpt": "All protective devices should be replaced after failure and not jumpered out",
+        "location": "PDF p. 22"
+      },
+      {
+        "excerpt": "the motors act as generators",
+        "location": "PDF p. 22"
+      },
+      {
+        "excerpt": "Dynamic braking saves brakeshoes and tires",
+        "location": "PDF p. 22"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be suited to the diameter of the rope",
+        "location": "Reg. 78(5), PDF p. 43"
+      },
+      {
+        "excerpt": "sequential control and sequential interlock shall be provided",
+        "location": "Reg. 97(1)(d), PDF p. 56"
+      },
+      {
+        "excerpt": "stopped from any place along the entire length of the conveyor",
+        "location": "Reg. 97(1)(e), PDF p. 56"
+      },
+      {
+        "excerpt": "Audio-visual pre-start warning alarm shall also be provided",
+        "location": "Reg. 97(5), PDF p. 56"
+      },
+      {
+        "excerpt": "the manager shall formulate a code of practice for safe installation",
+        "location": "Reg. 97(6), PDF p. 56"
+      },
+      {
+        "excerpt": "in case of excessive friction between the belt and the drum",
+        "location": "Reg. 97(10)(a), PDF p. 57"
+      },
+      {
+        "excerpt": "in case of breakage of the belt",
+        "location": "Reg. 97(10)(b), PDF p. 57"
+      },
+      {
+        "excerpt": "in case of fire or heating in the belt conveyor",
+        "location": "Reg. 97(10)(c), PDF p. 57"
+      },
+      {
+        "excerpt": "obviate any risk of fire, bursting, explosion or collapse",
+        "location": "Reg. 210(1), PDF p. 106"
+      },
+      {
+        "excerpt": "shall be fitted with a safety valve and an air gauge",
+        "location": "Reg. 210(2), PDF p. 107"
+      },
+      {
+        "excerpt": "subject it to a hydraulic test",
+        "location": "Reg. 210(3), PDF p. 107"
+      },
+      {
+        "excerpt": "drawn from a source free from dust and fumes",
+        "location": "Reg. 210(5), PDF p. 107"
+      },
+      {
+        "excerpt": "shall be adequately fenced by suitable guards of substantial construction",
+        "location": "Reg. 211(2), PDF p. 107"
+      },
+      {
+        "excerpt": "adjust, clean or lubricate machinery in motion",
+        "location": "Reg. 211(4), PDF p. 107"
+      },
+      {
+        "excerpt": "The manager and engineer shall both be responsible",
+        "location": "Reg. 97(9), PDF p. 57"
+      }
+    ],
+    "usbm-ofr71-9": [
+      {
+        "excerpt": "the larger the D the longer the rope life",
+        "location": "Drum and sheave diameter, PDF p. 48"
+      },
+      {
+        "excerpt": "the bending stresses in the wires",
+        "location": "PDF p. 48"
+      },
+      {
+        "excerpt": "the head sheave is responsible for 2/3 of them",
+        "location": "PDF p. 49"
+      },
+      {
+        "excerpt": "Grooves that are too small have a pinching effect on the rope",
+        "location": "Drum groove types, PDF p. 50"
+      },
+      {
+        "excerpt": "Grooves that are too large do not properly support the rope",
+        "location": "PDF p. 50"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {

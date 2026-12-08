@@ -5,6 +5,7 @@ import { U8L3_FLOW } from "../flows/u8-l3";
 import { U8L4_FLOW } from "../flows/u8-l4";
 import { U8L5_FLOW } from "../flows/u8-l5";
 import { U8L6_FLOW } from "../flows/u8-l6";
+import { U8L7_FLOW } from "../flows/u8-l7";
 
 export const U8: Unit = {
   id: "u8",
@@ -719,6 +720,53 @@ export const U8: Unit = {
           ],
           debrief: "The detaching hook freed the cage from the rope and the dogs held it; the overwind protection that should have stopped it must be found and fixed.",
           concept: "Overwind response",
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 8.7 (Phase 16 gap lesson g-machinery; no fitting sim) */
+    {
+      id: "u8-l7",
+      unitId: "u8",
+      title: "Mine Machinery: Belts, Locomotives, Ropes & Air",
+      subtitle: "How each machine fails, and what guards it",
+      stages: [
+        {
+          kind: "theory",
+          title: "Every machine has a way to hurt you",
+          lines: [
+            "A belt is driven by friction over its drive pulley; when it slips, the heat can ignite spilled coal, so slip, sequence and pull-cord controls stop it.",
+            "Locomotive runaways start with brakes, couplings and protection that has been jumpered out; dynamic braking turns the motors into generators on long grades.",
+            "Wire rope life depends strongly on bending over sheaves and on how well the grooves fit; air receivers need a safety valve, a gauge and a hydraulic test.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What must stop a belt automatically?", a: "Indian rules list three conditions: excessive friction between the belt and a drum, roller or other obstruction (often from spillage), a broken belt, and fire or heating on or near the belt." },
+            { q: "Why guard the pulleys?", a: "In the US record most conveyor victims were pulled into head, tail or terminal pulleys while cleaning spillage. Indian rules require dangerous moving parts to be fenced and forbid cleaning or lubricating machinery in motion where there is risk of injury." },
+            { q: "Why is a big head sheave kind to a rope?", a: "Bending stress in the wires falls as the sheave diameter grows relative to the rope, and the head sheave causes about two-thirds of the bends in a hoisting cycle, so a larger head sheave alone can add significant rope life." },
+          ],
+          codex: {
+            id: "u8-machinery",
+            title: "Mine machinery safety",
+            bullets: [
+              "Belt drive = friction: lagging and wrap reduce the tension needed",
+              "Belt slip → heat → fire: slip switch stops the drive",
+              "Belts in series: sequence control and interlock",
+              "Pull cord along the whole length; pre-start warning alarm",
+              "Auto-stop on excessive friction, belt breakage, fire or heating",
+              "Belt code of practice to the Regional Inspector before installation",
+              "Locomotives: dynamic braking; never jumper out a no-voltage relay; couplings cause runaways",
+              "Ropes: larger D/d → longer life (unless wear or corrosion limit it); grooves neither too small nor too large",
+              "Air receiver: safety valve + gauge + hydraulic test; clean intake air",
+            ],
+            tags: ["machinery", "conveyor", "locomotive", "rope", "compressor"],
+            sims: ["u8-koepe"],
+          },
+          flow: U8L7_FLOW,
+          flowSummary: [
+            "A belt is driven by friction, so slip makes heat that can start a fire; slip switches, sequence interlocks, pull cords and a pre-start alarm protect it.",
+            "Runaways start with brakes, couplings and defeated protection; dynamic braking uses the motors as generators on long grades.",
+            "Ropes wear out by bending over small sheaves and in badly sized grooves; an air receiver must keep its safety valve, gauge and hydraulic test.",
+          ],
         },
       ],
     },
