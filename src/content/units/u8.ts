@@ -6,6 +6,7 @@ import { U8L4_FLOW } from "../flows/u8-l4";
 import { U8L5_FLOW } from "../flows/u8-l5";
 import { U8L6_FLOW } from "../flows/u8-l6";
 import { U8L7_FLOW } from "../flows/u8-l7";
+import { U8L8_FLOW } from "../flows/u8-l8";
 
 export const U8: Unit = {
   id: "u8",
@@ -766,6 +767,56 @@ export const U8: Unit = {
             "A belt is driven by friction, so slip makes heat that can start a fire; slip switches, sequence interlocks, pull cords and a pre-start alarm protect it.",
             "Runaways start with brakes, couplings and defeated protection; dynamic braking uses the motors as generators on long grades.",
             "Ropes wear out by bending over small sheaves and in badly sized grooves; an air receiver must keep its safety valve, gauge and hydraulic test.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 8.8 (Phase 16 gap lesson g-survey-instruments; no fitting sim) */
+    {
+      id: "u8-l8",
+      unitId: "u8",
+      title: "Levelling & Tacheometry",
+      subtitle: "Heights from a horizontal line of sight",
+      stages: [
+        {
+          kind: "theory",
+          title: "A level gives height differences from a horizontal sight",
+          lines: [
+            "A level gives a horizontal line of sight; the difference between two staff readings is the difference in height, and the smaller reading marks the higher point.",
+            "Long lines are carried forward through turning points; the level book's arithmetic check proves the sums, and closing on a bench mark tests the field work.",
+            "A tacheometer reads distance and height from the staff intercept between two stadia hairs plus the vertical angle, which suits rough ground and quick topographic work.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Rise and fall, or height of instrument?", a: "Both reduce the same readings. Rise and fall compares each reading with the one before; height of instrument adds the backsight to a known level to get the line of sight's level, then subtracts each later reading from it. The rise-and-fall book is checked by three totals that must agree." },
+            { q: "Which errors are the personal ones?", a: "A staff out of plumb (always reads high), an off-centre bubble, parallax from poor focusing, reading against the wrong hair, and booking slips such as an inverted reading entered without its minus sign." },
+            { q: "When do curvature and refraction matter?", a: "Only on long sights. Curvature makes readings too large, refraction cuts that by about a seventh, and both are minimised by equal backsight and foresight lengths or by simultaneous reciprocal observations." },
+          ],
+          codex: {
+            id: "u8-levelling",
+            title: "Levelling & tacheometry",
+            bullets: [
+              "Lower point → larger staff reading (one set-up)",
+              "Height difference = difference of staff readings (one set-up)",
+              "Turning point: foresight from one set-up, backsight from the next; must be firm",
+              "Check: ΣBS − ΣFS = ΣRise − ΣFall = last RL − first RL (arithmetic only)",
+              "Field check: close on a known BM or return to the starting one",
+              "Tilted staff reads high: rock it, take the lowest reading",
+              "Balance sights; reciprocal levelling across rivers largely cancels curvature, refraction, collimation",
+              "Stadia: D = Ks + C; anallactic lens makes C = 0",
+            ],
+            formulas: [
+              { expr: "ΣBS − ΣFS = ΣRise − ΣFall = Last RL − First RL", meaning: "Arithmetic check of a level book" },
+              { expr: "D = Ks + C", meaning: "Stadia equation, horizontal sight (K = f/i)" },
+            ],
+            tags: ["survey", "levelling", "tacheometry"],
+            sims: ["u8-bowditch"],
+          },
+          flow: U8L8_FLOW,
+          flowSummary: [
+            "A level gives a horizontal line of sight: a smaller staff reading means a higher point, and long lines are carried through firm turning points.",
+            "The arithmetic check proves the level book's sums; closing on a bench mark is what tests the field work, where a tilted staff and an off-centre bubble are typical personal errors.",
+            "Balanced or reciprocal sights minimise curvature, refraction and collimation errors; a tacheometer reads distance from the stadia intercept.",
           ],
         },
       ],

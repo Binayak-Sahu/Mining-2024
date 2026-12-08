@@ -437,6 +437,30 @@ for (const [id, urls] of Object.entries(RUN11_HTML)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+// ---- p16 run 12: U8 survey instruments (levelling, tacheometry) ----
+const RUN12_HTML = {
+  "nptel-levelling": [
+    ...[...range(1, 18), ...range(36, 50), ...range(60, 80)].map((n) => `${NPTEL_SV}module4/html/${n}.htm`),
+    ...range(99, 119).map((n) => `${NPTEL_SV}module7/html/${n}.htm`),
+  ],
+};
+for (const [id, urls] of Object.entries(RUN12_HTML)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = urls.map((u) => {
+      const html = execFileSync("curl", ["-sSL", "-m", "60", "-A", "Mozilla/5.0", u], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8");
+      return `=== ${u.split("/").slice(-2).join("/")} ===\n` + strip(html);
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
 // NPTEL Fuels module 2 lecture 9 (coal preparation and washing), PDF.
 for (const [id, url] of Object.entries({ "nptel-fuels-m2l9": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m2l9.pdf" })) {
   const txt = join(out, `${id}.txt`);

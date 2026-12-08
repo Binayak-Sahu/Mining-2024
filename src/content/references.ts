@@ -1234,6 +1234,16 @@ export const REFS: Record<string, Reference> = {
     licence: "copyright",
     where: "Module 9 lessons 28–30 (traverse types, closure, transit and Bowditch adjustment); module 6 lesson 22 (errors in angle measurement)",
   },
+  "nptel-levelling": {
+    title: "Surveying (NPTEL course 105107122): levelling and tacheometry",
+    author: "IIT Roorkee",
+    publisher: "NPTEL web course, archive.nptel.ac.in",
+    url: "https://archive.nptel.ac.in/content/storage2/courses/105107122/modules/module4/html/1.htm",
+    accessed: "2026-12-08",
+    tier: 2,
+    licence: "copyright",
+    where: "Module 4 lessons 11, 13, 15, 16 (levels, differential levelling, reciprocal levelling, errors); module 7 lesson 23 (stadia tacheometry)",
+  },
   "usbm-ofr7-76": {
     title: "Mine Hoisting Inspection, Maintenance and Safety (OFR 7-76)",
     author: "Battelle Columbus Laboratories, for the US Bureau of Mines",

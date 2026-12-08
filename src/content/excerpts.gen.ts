@@ -10798,6 +10798,304 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l8": {
+    "nptel-levelling": [
+      {
+        "excerpt": "finding out the separation of level lines passing through a point of known elevation",
+        "location": "Lesson 13, basic principle (module4/37)"
+      },
+      {
+        "excerpt": "Staff reading is more at a lower point and less for a higher point",
+        "location": "Lesson 13, rise and fall (module4/42)"
+      },
+      {
+        "excerpt": "make the axis of the telescope horizontal and thus the line of sight",
+        "location": "Lesson 11, salient parts (module4/5)"
+      },
+      {
+        "excerpt": "Thus, point S 1 is used as a turning point",
+        "location": "Lesson 13, procedure (module4/40)"
+      },
+      {
+        "excerpt": "firm and stable",
+        "location": "module4/40"
+      },
+      {
+        "excerpt": "The elevation of the line of sight",
+        "location": "Lesson 13, HI method (module4/44)"
+      },
+      {
+        "excerpt": "following arithmetic checks are applied to verify calculations",
+        "location": "Lesson 13 (module4/46)"
+      },
+      {
+        "excerpt": "returning to the initial bench mark",
+        "location": "Lesson 13, level net (module4/48)"
+      },
+      {
+        "excerpt": "within the prescribed limit of error",
+        "location": "module4/48"
+      },
+      {
+        "excerpt": "assuming that the error is constant per set up",
+        "location": "Example 13-3 (module4/49)"
+      },
+      {
+        "excerpt": "the staff reading obtained is greater than the correct reading",
+        "location": "Lesson 16, personal errors (module4/68)"
+      },
+      {
+        "excerpt": "the lowest reading should be taken",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "the bubble should be brought to the centre before each reading",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "entering the inverted staff reading without a minus sign",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "read against the top or bottom hair instead of the central hair",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "parallax",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "curvature of the earth always provides increase in staff reading",
+        "location": "Lesson 16, natural errors (module4/69)"
+      },
+      {
+        "excerpt": "It is usually considered to be one seventh",
+        "location": "module4/69"
+      },
+      {
+        "excerpt": "the error can be minimized through balancing of sight or reciprocal observation",
+        "location": "module4/69"
+      },
+      {
+        "excerpt": "most lines of sights in leveling are relatively short",
+        "location": "module4/70"
+      },
+      {
+        "excerpt": "Balancing of sight is to be maintained as far as possible",
+        "location": "Lesson 16, precautions (module4/77)"
+      },
+      {
+        "excerpt": "Along a river or pond",
+        "location": "Lesson 13 methods (module4/38)"
+      },
+      {
+        "excerpt": "taking the mean of the two differences in observation",
+        "location": "Lesson 15 (module4/61)"
+      },
+      {
+        "excerpt": "instrumental errors get cancelled",
+        "location": "Example 15-1 (module4/62)"
+      },
+      {
+        "excerpt": "survey work in difficult terrain where direct methods of measurements are inconvenient",
+        "location": "Lesson 23 (module7/101)"
+      },
+      {
+        "excerpt": "This is also known as tacheometer",
+        "location": "module7/110"
+      },
+      {
+        "excerpt": "two additional cross hairs",
+        "location": "module7/110"
+      },
+      {
+        "excerpt": "D = Ks + C",
+        "location": "module7/111"
+      },
+      {
+        "excerpt": "The function of the anallactic lens is to reduce the stadia constant to zero",
+        "location": "module7/114"
+      }
+    ]
+  },
+  "u8-l9": {
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "the outline of the mine does not accurately reflect the extent",
+        "location": "Site 1B, PDF p. 6"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "show the true north, or the magnetic meridian",
+        "location": "Reg. 64(1)(b), PDF p. 35"
+      },
+      {
+        "excerpt": "specify a scale of the plan at least 25 centimeters long",
+        "location": "Reg. 64(1)(c), PDF p. 35"
+      },
+      {
+        "excerpt": "have an abstract of all statutory restrictions",
+        "location": "Reg. 64(1)(f), PDF p. 36"
+      },
+      {
+        "excerpt": "The conventions shown in the Schedule shall be used",
+        "location": "Reg. 64(2), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be maintained corrected up-to-date",
+        "location": "Reg. 64(4), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be brought up-to-date before such abandonment",
+        "location": "Reg. 64(4) proviso, PDF p. 36"
+      },
+      {
+        "excerpt": "relative to the survey of India national grid",
+        "location": "Reg. 64(5), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be kept available for inspection in the office at the mine",
+        "location": "Reg. 64(6), PDF p. 36"
+      },
+      {
+        "excerpt": "unless a true copy thereof has been kept therein",
+        "location": "Reg. 64(6), PDF p. 36"
+      },
+      {
+        "excerpt": "a surface plan showing every surface feature within the boundaries",
+        "location": "Reg. 65(1)(a), PDF p. 36"
+      },
+      {
+        "excerpt": "every borehole and shaft with depth",
+        "location": "Reg. 65(1)(b)(ii), PDF p. 36"
+      },
+      {
+        "excerpt": "fire- stopping or seal, water-dam",
+        "location": "Reg. 65(1)(b)(ii), PDF p. 36"
+      },
+      {
+        "excerpt": "the general direction and rate of dip of the strata",
+        "location": "Reg. 65(1)(b)(iv), PDF p. 36"
+      },
+      {
+        "excerpt": "every roll, washout, dyke and every fault with the amount and direction",
+        "location": "Reg. 65(1)(b)(vi), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be shown by dotted line drawn through the ends of the working",
+        "location": "Reg. 65(1)(b), PDF p. 36"
+      },
+      {
+        "excerpt": "one or more vertical mine section or sections",
+        "location": "Reg. 65(1)(c), PDF p. 37"
+      },
+      {
+        "excerpt": "vertical mine sections showing vertical projections of mine workings at suitable intervals",
+        "location": "Reg. 65(1)(c) proviso, PDF p. 37"
+      },
+      {
+        "excerpt": "a ventilation plan, and section where necessary",
+        "location": "Reg. 65(1)(d), PDF p. 37"
+      },
+      {
+        "excerpt": "a joint survey plan",
+        "location": "Reg. 65(1)(e), PDF p. 37"
+      },
+      {
+        "excerpt": "a geological plan of the area of leasehold",
+        "location": "Reg. 65(1)(f), PDF p. 37"
+      },
+      {
+        "excerpt": "a water-danger plan and section showing",
+        "location": "Reg. 65(1)(g), PDF p. 37"
+      },
+      {
+        "excerpt": "the outline of all water-logged workings belowground",
+        "location": "Reg. 65(1)(g)(v), PDF p. 37"
+      },
+      {
+        "excerpt": "the highest flood level of the area",
+        "location": "Reg. 65(1)(g)(vii), PDF p. 37"
+      },
+      {
+        "excerpt": "Separate plans and sections for the working of every seam",
+        "location": "Reg. 65(2), PDF p. 37"
+      },
+      {
+        "excerpt": "workings in different seams or sections shall be shown in different colours",
+        "location": "Reg. 65(2) proviso, PDF p. 38"
+      },
+      {
+        "excerpt": "surface contour lines drawn at vertical intervals",
+        "location": "Reg. 65(3), PDF p. 38"
+      },
+      {
+        "excerpt": "shall also show spot levels on the floor of",
+        "location": "Reg. 65(4), PDF p. 38"
+      },
+      {
+        "excerpt": "A permanent bench-mark shall be established on the surface",
+        "location": "Reg. 65(5), PDF p. 38"
+      },
+      {
+        "excerpt": "together with its height above Mean Sea Level",
+        "location": "Reg. 65(5), PDF p. 38"
+      },
+      {
+        "excerpt": "inform the owner, agent or manager of such mine of the fact of such extension",
+        "location": "Reg. 65(8), PDF p. 38"
+      },
+      {
+        "excerpt": "give all reasonable facilities to the surveyors of its adjacent mines",
+        "location": "Reg. 65(8), PDF p. 38"
+      },
+      {
+        "excerpt": "submit to the Chief Inspector two true copies of the up-to-date plan",
+        "location": "Reg. 66(1), PDF p. 38"
+      },
+      {
+        "excerpt": "from a tri-junction or revenue pillar or from any other prominent",
+        "location": "Reg. 66(1), PDF p. 39"
+      },
+      {
+        "excerpt": "also the spot levels at the ends of the workings",
+        "location": "Reg. 66(1), PDF p. 39"
+      },
+      {
+        "excerpt": "checked, maintained and calibrated at regular intervals",
+        "location": "Reg. 67(2), PDF p. 39"
+      },
+      {
+        "excerpt": "shall be serially numbered",
+        "location": "Reg. 68(1), PDF p. 39"
+      },
+      {
+        "excerpt": "shall be prepared by or under the personal supervision of the surveyor",
+        "location": "Reg. 69(1), PDF p. 39"
+      },
+      {
+        "excerpt": "countersigned and dated by the manager on every occasion",
+        "location": "Reg. 69(2), PDF p. 39"
+      },
+      {
+        "excerpt": "he shall be guilty of a breach of these regulations",
+        "location": "Reg. 69(4), PDF p. 39"
+      },
+      {
+        "excerpt": "exempt the owner, agent or manager of their responsibility",
+        "location": "Reg. 69(4) proviso, PDF p. 40"
+      },
+      {
+        "excerpt": "intended to start any extraction or reduction of pillars",
+        "location": "Reg. 70(1), PDF p. 40"
+      },
+      {
+        "excerpt": "have accurate plans and sections prepared afresh",
+        "location": "Reg. 70(1) proviso, PDF p. 40"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {
