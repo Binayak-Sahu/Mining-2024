@@ -10140,6 +10140,298 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l4": {
+    "nptel-fuels-m2l9": [
+      {
+        "excerpt": "with increasing order of specific gravity and hence, of ash value",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "The liquid medium may be an aqueous solution or organic liquid",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "a heavy, finely ground mineral, such as magnetite is added in the liquid medium",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "froth flotation to recover fine coal particles",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "Ash content also increases wear in coal grinding equipment and boilers",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "To find the relative ease for separation of coal from the refuse",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "To gather the information for designing a separation plant",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "a very small difference in specific gravity such as 0.01",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Each of the individual size fractions are subjected to sequential float and sink tests",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "The ash content of each fraction is determined.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "i) Total float-ash curve ii) Total sink-ash curve",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "the ash content of the clean product (float) and waste material (sink) are obtained",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "a continuous periodic flow of water is applied in both upward and downward direction",
+        "location": "p. 7"
+      },
+      {
+        "excerpt": "clean coal is accumulated in the upper layer of the bed",
+        "location": "p. 7"
+      }
+    ],
+    "mdpi-dms-2022": [
+      {
+        "excerpt": "tolerance curve, also known as Near Gravity Material",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "Under industrial conditions, however, the performance is never ideal.",
+        "location": "§4 Discussion"
+      },
+      {
+        "excerpt": "misplaced and undesired materials could be dislocated to the wrong fractions",
+        "location": "§4 Discussion"
+      }
+    ],
+    "mdpi-fineflot-2022": [
+      {
+        "excerpt": "using the density difference between the coal and the gangue",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "froth flotation is used for the fine and ultrafine particles",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "The hydrophobic particles attach onto the air bubbles rising to the surface",
+        "location": "§2 Flotation"
+      },
+      {
+        "excerpt": "which has caused some fire hazards in the past",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "rendered more hydrophobic by the addition and adsorption of surfactant(s), called the collector",
+        "location": "§2 Flotation"
+      }
+    ],
+    "mdpi-cuact-2018": [
+      {
+        "excerpt": "is often used as activator to improve flotation performance",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "pyrite is usually depressed by using lime",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "pyrite surface is more hydrophilic than in acidic or neutral pH ranges",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "the undesired activation of pyrite will reduce the difference in flotation performance",
+        "location": "§1 Introduction"
+      }
+    ],
+    "nptel-settling": [
+      {
+        "excerpt": "There are 3 forcess acting on the sphere",
+        "location": "L26, p. 26_5"
+      },
+      {
+        "excerpt": "the viscous effects dominate the inertial effects",
+        "location": "L26, p. 26_4"
+      },
+      {
+        "excerpt": "high flow when inertial effects are important",
+        "location": "L29, p. 29_5"
+      },
+      {
+        "excerpt": "is also dependent on the shape and orientation of the particle",
+        "location": "L29, p. 29_5"
+      },
+      {
+        "excerpt": "Stoke's Law for Rep 1",
+        "location": "L29, p. 29_4"
+      }
+    ],
+    "openstax-up1-drag": [
+      {
+        "excerpt": "the drag force is proportional just to the velocity",
+        "location": "§6.4, Stokes' Law, Eq. 6.6"
+      },
+      {
+        "excerpt": "is proportional to the square of the speed of the object",
+        "location": "§6.4, Eq. 6.5"
+      }
+    ]
+  },
+  "u8-l5": {
+    "usbm-ic9258": [
+      {
+        "excerpt": "Large fault currents, typically several thousand amperes, can explode protective enclosures",
+        "location": "ch. 7, PDF p. 184"
+      },
+      {
+        "excerpt": "an excellent reason for not using this technique in explosive atmospheres",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "The first fault is often hard to locate because its effects are negligible.",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "Often no repair effort is made until a second fault occurs",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "inserting a resistor between the system neutral and ground",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "often referred to as the safety ground system",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "low enough to practically eliminate arcing and flashover dangers",
+        "location": "ch. 7, p. 185"
+      },
+      {
+        "excerpt": "sensitive relaying must detect faults on the order of a few amperes",
+        "location": "ch. 7, p. 185"
+      },
+      {
+        "excerpt": "the pickup point should always be less than the system current level",
+        "location": "ch. 9, p. 274"
+      },
+      {
+        "excerpt": "should the grounding resistor or the grounding conductors become open, it will never detect",
+        "location": "ch. 9, p. 274"
+      },
+      {
+        "excerpt": "the system can become essentially ungrounded",
+        "location": "ch. 9, p. 274"
+      },
+      {
+        "excerpt": "the most reliable first defense against ground faults in mine power systems",
+        "location": "ch. 9, p. 275"
+      },
+      {
+        "excerpt": "continuously monitor the grounding connections to verify continuity",
+        "location": "ch. 9, p. 276"
+      },
+      {
+        "excerpt": "it is the function of the monitor to trip the circuit breaker",
+        "location": "ch. 9, p. 276"
+      },
+      {
+        "excerpt": "incapable of releasing enough electrical or thermal energy under normal or abnormal circumstances",
+        "location": "ch. 16, p. 407"
+      },
+      {
+        "excerpt": "the most ignit,able methane-air atmosphere",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "The principle applies to complete electrical circuits and not to individual components.",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "But safety can be compromised easily by maintenance.",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "Limiting circuit capacitance and inductance (thus, the available stored energy)",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "two unrelated failures, each independently detectable but occurring simultaneously, must not compromise safety",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "As in intrinsic safety, the principle is to remove the ignition source.",
+        "location": "ch. 16, p. 407"
+      },
+      {
+        "excerpt": "this minimum has been found to be 0.25 m J",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "able to contain internal explosions of methane-air mixtures",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "often refers to flameproof enclosures",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "they are not necessarily vapor tight",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "from diffusion through openings, even though those openings are very small",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "Another process, breathing, results from the expansion of the enclosure atmosphere",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "Gas may also enter the enclosure when covers are removed",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "long, narrow quenching distances",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "The jet of heated gas is cooled first by heat transfer within the flange gap.",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "the design criteria for joints and vents are also crucial",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "A simple check of the adequacy of such joints",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "the resulting combustion is so well controlled and contained that hazard is prevented",
+        "location": "ch. 16, p. 407"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "in every gassy seam of the second or third degree, all signaling or telephonic",
+        "location": "Reg. 92(9)(d), PDF p. 53"
+      },
+      {
+        "excerpt": "the supply of electric energy shall be cut off immediately from all cables and",
+        "location": "Reg. 169(1)(e); already in statutes.ts (`elec-cutoff`)"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {

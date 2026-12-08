@@ -134,6 +134,9 @@ No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Met
 | G57 | — | Financial assurance for closure: ₹3 lakh per hectare of lease (Category A) or ₹2 lakh (Category B), as a bank guarantee. Category A = fully mechanised, or average employment > 150 in all or > 75 below ground. Annual closure-work report by 1 July. | NPTEL 123105637 L10 (MCDR 2017) | u9-l7 financial-assurance check |
 | G58 | — | Mining plan prepared by a mining-engineering graduate or geology post-graduate with five years' supervisory experience. | NPTEL 123105637 L10 (MCDR 2017) | u9-l7 (not taught) |
 | G59 | — | Star rating of mines: 90–100 % five stars, 80–90 % four, 60–80 % three, 50–60 % two, 25–50 % one, below 25 % none; IBM may suspend a mine without at least four stars within two years of the rules or of starting operations. Topsoil (Rule 36) and flora (Rule 44) duties. | NPTEL 123105637 L10 (MCDR 2017) | u9-l8 explain 2 |
+| G60 | — | The surveyor records in a bound paged book the full facts when workings approach to about 120 m from the mine boundary, or from disused or waterlogged workings. | CMR 2017 Reg. 53(2)(a), `sources/CMR 2017.txt` | u8-l1 (taught without the number) |
+| G61 | — | Plans and sections maintained corrected up to a date not earlier than three months; brought up to date before abandonment, closure or discontinuance. | CMR 2017 Reg. 64(4), `sources/CMR 2017.txt` | u8-l1 (taught without the number) |
+| G62 | — | In every gassy seam of the second or third degree, all signalling and telephone circuits are constructed, installed, protected, operated and maintained so as to be intrinsically safe. | CMR 2017 Reg. 92(9)(d), PDF p. 53 | u8-l5 sim insight (taught without the number) |
 
 Also for the owner: u1-l6 no longer names the "MEMC Rules 2015" as the legal home of UNFC in India (claim only in a lecture aside; no statutory text reachable). Adding the MEMC Rules 2015 to `sources/` would let it return.
 
@@ -353,11 +356,11 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] g-geostatistics (#29, new lesson in u9) → **u9-l10** Geostatistics & Orebody Modelling (run 10). Variogram construction, directional variograms (Kendadih case), kriging weights and variance, block tonnage, orebody model parts, model updating and blending. Nugget/sill/range only named (no source defines them). Codex thumbnail reuses `u9-cutoff`. Would benefit from a sim: drag holes around a block to see kriging weights; variogram built pair by pair.
 
 **U8**
-- [ ] u8-l1 Traverse Closure & Bowditch Adjustment
-- [ ] u8-l2 Shaft Plumbing, Weisbach & Gyro-theodolites
-- [ ] u8-l3 Comminution
-- [ ] u8-l4 Settling, Flotation & Coal Washability
-- [ ] u8-l5 Mine Electricals: Earthing, FLP & IS
+- [x] u8-l1 Traverse Closure & Bowditch Adjustment (run 11). Traverse types, angular and positional closure, transit vs Bowditch, what closure cannot reveal, face left/right, short sights, CMR 2017 surveyor duties and calibration. Statute gate G60–G61.
+- [ ] u8-l2 Shaft Plumbing, Weisbach & Gyro-theodolites [blocked: no reachable source for shaft plumbing, the Weisbach triangle or gyro-theodolites. Owner to fetch any of: openjournals.library.sydney.edu.au/SUES/article/view/2188/2528 ; minesurveyors.com.au/files/ISM2016/Proceedings/Section3/8_H_Grobler.pdf ; core.ac.uk/download/294831548.pdf ; preprints.org/manuscript/201807.0569 — or an NPTEL lecture on mine surveying correlation]
+- [x] u8-l3 Comminution (run 11). Liberation first, 40–50 % plant energy, Rittinger/Kick/Bond and their size ranges, work index varying with grind, fine-particle entrainment, mine-to-mill blasting (one reported study).
+- [x] u8-l4 Settling, Flotation & Coal Washability (run 11). Float-and-sink curves, lab vs plant misplacement, size decides the method (jig vs flotation), Stokes vs Newton drag, lime/CuSO₄ in zinc flotation, MIBC fire hazard. Hindered settling dropped (source disagreement). Bird classes dropped.
+- [x] u8-l5 Mine Electricals: Earthing, FLP & IS (run 11). Ungrounded vs solid vs resistance earthing, restricted neutral (750 mA), relay pick-up, ground-check monitoring, flameproof not gas-tight (diffusion, breathing), intrinsic safety as a circuit property, 1.25 % cut-off. Statute gate G62.
 - [ ] u8-l6 Koepe Winding & Haulage Safety Devices
 - [ ] g-machinery (#9, new lesson in u8)
 - [ ] g-survey-instruments (#25, new lesson in u8)

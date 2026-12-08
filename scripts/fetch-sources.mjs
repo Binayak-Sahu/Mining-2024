@@ -395,3 +395,61 @@ for (const [id, [url, lecs]] of Object.entries(RUN10_VTT)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// ---- p16 run 11: U8 (survey, comminution, washability, settling) ----
+// HTML pages: tags stripped, pages joined in order ("=== page ===" headers), one text per id.
+// MDPI open-access articles (CC BY 4.0, kept private like other copyrighted text): the /htm full-text view.
+const NPTEL_SV = "https://archive.nptel.ac.in/content/storage2/courses/105107122/modules/";
+const range = (a, b) => Array.from({ length: b - a + 1 }, (_, i) => a + i);
+const RUN11_HTML = {
+  "nptel-survey": [
+    ...range(1, 23).map((n) => `${NPTEL_SV}module9/html/28-${n}.htm`),
+    ...range(1, 22).map((n) => `${NPTEL_SV}module9/html/29-${n}.htm`),
+    ...range(1, 5).map((n) => `${NPTEL_SV}module9/html/30-${n}.htm`),
+    ...range(76, 98).map((n) => `${NPTEL_SV}module6/html/${n}.htm`),
+  ],
+  "nptel-settling": [
+    ...["26_4", "26_5"].map((p) => `https://archive.nptel.ac.in/content/storage2/courses/103104043/lecture26/${p}.htm`),
+    ...["29_4", "29_5", "29_6", "29_7"].map((p) => `https://archive.nptel.ac.in/content/storage2/courses/103104043/lecture29/${p}.htm`),
+  ],
+  "nptel-stokes": range(10, 12).map((n) => `https://archive.nptel.ac.in/content/storage2/courses/122103011/md02_dynamics_of_fluid/ver-2-viscosity/lecture-3/slides/slide${n}.htm`),
+  "mdpi-bond-2021": ["https://www.mdpi.com/2075-4701/11/6/970/htm"],
+  "mdpi-comminution-2025": ["https://www.mdpi.com/2075-163X/15/5/496/htm"],
+  "mdpi-fineflot-2022": ["https://www.mdpi.com/2075-4701/12/2/270/htm"],
+  "mdpi-cuact-2018": ["https://www.mdpi.com/2075-163X/8/1/16/htm"],
+  "mdpi-dms-2022": ["https://www.mdpi.com/2075-163X/12/12/1519/htm"],
+  "openstax-up1-drag": ["https://openstax.org/books/university-physics-volume-1/pages/6-4-drag-force-and-terminal-speed"],
+};
+for (const [id, urls] of Object.entries(RUN11_HTML)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = urls.map((u) => {
+      const html = execFileSync("curl", ["-sSL", "-m", "60", "-A", "Mozilla/5.0", u], { maxBuffer: 64 * 1024 * 1024 }).toString("utf8");
+      return `=== ${u.split("/").slice(-2).join("/")} ===\n` + strip(html);
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
+// NPTEL Fuels module 2 lecture 9 (coal preparation and washing), PDF.
+for (const [id, url] of Object.entries({ "nptel-fuels-m2l9": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m2l9.pdf" })) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const pdf = join(tmp, `${id}.pdf`);
+    execFileSync("curl", ["-sSL", "-m", "120", "-o", pdf, url]);
+    execFileSync("pdftotext", [pdf, txt]);
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

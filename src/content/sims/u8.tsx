@@ -383,7 +383,7 @@ const DIFF = ["Simple", "Moderately difficult", "Difficult", "Very difficult", "
 
 export const washSim: SimDef = {
   id: "u8-wash",
-  title: "Coal washability — cut-point, yield, ash and near-gravity material",
+  title: "Coal washability — cut-point, yield, ash and misplacement",
   params: [
     { key: "rho", label: "Separation density (cut-point)", min: 1.4, max: 1.9, step: 0.01, unit: "g/cc", default: 1.7 },
     { key: "Ep", label: "Separator probable error Ep", min: 0, max: 0.15, step: 0.01, default: 0 },
@@ -393,10 +393,10 @@ export const washSim: SimDef = {
     { key: "y", label: "Clean coal yield", unit: "%", digits: 1 },
     { key: "cleanAsh", label: "Clean coal ash", unit: "%", digits: 1, tone: (v) => (v <= 17 ? "ok" : "warn") },
     { key: "rejAsh", label: "Rejects ash", unit: "%", digits: 1 },
-    { key: "ngm", label: "Near-gravity material ±0.1", unit: "%", digits: 1 },
-    { key: "cls", label: "Ease of washing (Bird)", format: (v) => DIFF[v], tone: (v) => (v <= 1 ? "ok" : v <= 3 ? "warn" : "crit") },
+    { key: "ngm", label: "Material within ±0.1 of the cut", unit: "%", digits: 1 },
+    { key: "cls", label: "Ease of washing (illustrative)", format: (v) => DIFF[v], tone: (v) => (v <= 1 ? "ok" : v <= 3 ? "warn" : "crit") },
   ],
-  caption: "Float–sink data of a high-ash Indian coking coal (head ash ≈ 30 %). Ep = 0 is an ideal separator; real dense-medium cyclones achieve Ep ≈ 0.02–0.05.",
+  caption: "Illustrative float–sink data for a high-ash coal (head ash ≈ 30 %). Ep = 0 is an ideal separator; a larger Ep blurs the cut and misplaces material.",
   v3: { viewH: 300 },
   render: (p, o) => {
     const cum: [number, number][] = [];
@@ -475,7 +475,7 @@ export const earthSim: SimDef = {
     { key: "tripped", label: "Relay", format: (v) => (v ? "TRIPS — supply isolated" : "Does not trip!"), tone: (v) => (v ? "ok" : "crit") },
     { key: "Rreq", label: "Resistor for 750 mA limit", unit: "Ω", digits: 0 },
   ],
-  caption: "Underground coal mine systems commonly restrict earth-fault current to 750 mA via a neutral earthing resistor, with earth-leakage protection tripping well below that.",
+  caption: "CEA Regulation 102 limits earth-fault current to 750 mA on 250–1100 V underground systems; as a rule of relay setting, the pick-up should sit below the fault current the resistor allows.",
   v3: { viewH: 250 },
   render: (_p, o) => {
     const tripped = o.tripped > 0;
