@@ -98,7 +98,7 @@ export const U8L9_FLOW: FlowScreen[] = [
     scene: "Depillaring of an old panel is due to start next week. Checking the plan, you find two headings that don't match what the overman reports on the ground.",
     claimBy: "The planning engineer",
     claim: "The plan carries the surveyor's certificate. Start on schedule and survey the panel afterwards.",
-    options: ["Start: the certificate covers it", "Redraw the plans before extracting", "Start, and note the doubt on the plan", "Start, but work the far side first"],
+    options: ["Start: it's certified", "Fresh plans first", "Start; note the doubt", "Start on the far side"],
     answer: 1,
     why: [
       "Before extraction or reduction of pillars, the manager must make sure the plans are accurate; a certificate does not settle a known doubt.",
@@ -115,7 +115,7 @@ export const U8L9_FLOW: FlowScreen[] = [
     scene: "At the mine office you ask for the underground plan. The clerk says the area office took it last month for a planning meeting, and nothing was left behind.",
     claimBy: "The agent",
     claim: "It's the company's plan. Head office can keep it.",
-    options: ["Accept: the company owns the plan", "Accept, if it is back within the year", "Not without approval or a true copy", "Accept, if the surveyor has a sketch"],
+    options: ["Accept: the company owns it", "Accept; back in a year", "Only with approval or a copy", "Accept with a sketch"],
     answer: 2,
     why: [
       "Ownership is not the test. The plans must stay available for inspection at the mine.",

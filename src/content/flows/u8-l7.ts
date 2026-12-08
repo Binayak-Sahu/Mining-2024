@@ -120,7 +120,7 @@ export const U8L7_FLOW: FlowScreen[] = [
     scene: "A new belowground belt conveyor is due to be installed in a district next month. The contractor is in a hurry.",
     claimBy: "The contractor",
     claim: "We'll write the code of practice once it is running. That's when we'll know how it behaves.",
-    options: ["Agree: write it from the commissioning", "Agree, if the engineer signs it later", "Write it after the first breakdown", "Submit it to the Regional Inspector first"],
+    options: ["Agree: write it from the commissioning", "Agree, if the engineer signs it later", "Write it after the first breakdown", "Send it to the Regional Inspector"],
     answer: 3,
     why: [
       "The code must exist before installation, not be written from experience after it.",

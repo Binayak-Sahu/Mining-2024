@@ -100,13 +100,13 @@ export const U8L8_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "A tacheometer has an anallactic lens. The staff intercept between the stadia hairs doubles. What happens to the distance?",
-    options: ["It stays about the same", "It doubles", "It doubles, plus a small fixed offset", "It falls by half"],
-    answer: 1,
+    options: ["It stays about the same", "It falls by half", "It doubles, nothing more", "It doubles, plus an offset"],
+    answer: 2,
     why: [
       "A bigger intercept means the staff is farther away.",
+      "Distance grows with the intercept, not the other way.",
       "With no constant term left in the stadia equation, distance simply scales with the intercept.",
       "That offset is the stadia constant, and the anallactic lens is there to remove it.",
-      "Distance grows with the intercept, not the other way.",
     ],
     hint: "What does the anallactic lens remove from the stadia equation?",
     concept: "Anallactic lens: distance ∝ intercept",
@@ -115,10 +115,10 @@ export const U8L8_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Exam candidate",
-    scene: "In the viva, the examiner shows you a level book. Backsights minus foresights, rises minus falls and last minus first all agree exactly. But the line, run out and back, misses the starting bench mark by more than allowed.",
+    scene: "In the viva you see a level book whose three arithmetic checks agree exactly. But the line, run out and back, misses the starting bench mark by more than allowed.",
     claimBy: "Another candidate",
     claim: "The three checks agree, so the field work is fine. The bench mark must be wrong.",
-    options: ["Agree: three matching checks prove the field work", "The sums are right; the field work is not", "Agree, and re-survey the bench mark", "Spread the misclosure over the first set-up"],
+    options: ["Agree: three checks agree", "The sums are right; the field work is not", "Agree, and re-survey the bench mark", "Spread the misclosure over the first set-up"],
     answer: 1,
     why: [
       "The arithmetic check only verifies the calculation; it cannot see a field error.",
