@@ -1,0 +1,112 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u9-l10 stage 0 (gap lesson g-geostatistics). Every claim traces to research/u9-l10.md. */
+export const U9L10_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "Hole A is near a block; holes B and C are far off. In kriging the block's grade, which hole weighs most?",
+    options: ["Hole A, the nearest hole", "Hole B, one of the far holes", "Hole C, one of the far holes", "None: all three weigh the same"],
+    answer: 0,
+    why: [
+      "The hole closest to the point being estimated gets the highest weight.",
+      "Distance cuts a sample's influence under kriging; B is one of the far holes.",
+      "C is as far off as B, so it cannot lead the weighting.",
+      "Near-equal weights come from a symmetric layout, and here one hole is much closer.",
+    ],
+    concept: "Kriging weights",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "Drill holes sample a tiny fraction of an orebody, yet grade is wanted everywhere. Geostatistics, the statistics of spatial data, was designed in the 1970s to forecast ore grades between holes. It works in two steps: build a variogram, then krige.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "For every pair of holes, take half the squared difference in grade and plot it against the distance between them. Many pairs give a scatter, and a curve is fitted to it. The variogram shows how grades depend on each other with distance and direction.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "Variograms are directional. At the Kendadih copper deposit in Singhbhum, they were computed along four directions and showed no major anisotropy; a spherical model was fitted, with its nugget, sill and a range of influence near 130 m.",
+    src: ["nptel-mada-geo"],
+  },
+  {
+    kind: "check",
+    q: "Why compute the variogram along several directions, not just one?",
+    options: ["To use up all the drill-hole pairs", "One direction always gives a straight line", "Grade links can differ with direction", "To remove the need for kriging afterwards"],
+    answer: 2,
+    why: [
+      "The point is not to use every pair but to compare how continuity behaves by direction.",
+      "The lecture fits a curve to the scatter, whatever the direction.",
+      "A variogram describes the directional interdependence of grades; Kendadih checked four directions for anisotropy.",
+      "The fitted variogram is the input that kriging needs; it does not replace it.",
+    ],
+    concept: "Anisotropy",
+    src: ["nptel-meb", "nptel-mada-geo"],
+  },
+  {
+    kind: "explain",
+    text: "Kriging, named after D.G. Krige, estimates a point as a weighted sum of nearby samples, weights coming from the variogram. The nearest hole weighs most; evenly spaced holes share weight; in the lecture's example a hole hidden behind a nearer one got almost none.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "misconception",
+    claim: "Kriging only gives a grade, like any other averaging method.",
+    truth: "Each block gets its own kriged estimate along with a kriging variance. At Kendadih these fed geostatistical confidence limits around the mean copper grade, so the result came with its uncertainty stated.",
+    src: ["nptel-mada-geo"],
+  },
+  {
+    kind: "explain",
+    text: "An orebody model has three parts: physical geometry, attributes such as assays and rock properties, and a value model. Block tonnage is volume times specific gravity. The model guides the mineral inventory and grade–tonnage curves, and is the foundation of mine planning.",
+    src: ["nptel-mada-geo"],
+  },
+  {
+    kind: "situation",
+    role: "Surveyor",
+    scene: "Six months into production, a new round of infill holes has been drilled in the high-grade zone. The orebody model was built before mining began and has not been touched since.",
+    claimBy: "The section in-charge",
+    claim: "The model was signed off at the start. Leave it alone.",
+    options: ["Leave it; the original was signed off", "Use the new holes only in the next lease", "Average the old and new grades by eye", "Update the model with the new holes"],
+    answer: 3,
+    why: [
+      "Sign-off does not freeze the ground: holes only gave point data, and the parts between them were assumed.",
+      "The new holes describe this orebody now; holding them back leaves the current model out of date.",
+      "Guesswork by eye discards the spatial method the model rests on.",
+      "Models need regular updates as mining adds data; new holes can change local thickness and grade, especially in high-grade zones.",
+    ],
+    concept: "Updating the model",
+    src: ["nptel-mada-geo"],
+  },
+  {
+    kind: "check",
+    q: "The updated model shows a high-grade pocket beside a low-grade zone. The customer needs steady quality. What can the mine do?",
+    options: ["Mine only the high-grade pocket first", "Blend high- and low-grade ore", "Drop the low-grade zone as waste", "Stop drilling, since the model is now final"],
+    answer: 1,
+    why: [
+      "The lecture's answer to a steady quality is blending, not taking only the richest ore.",
+      "Knowing where the grades lie lets the mine blend richer and poorer ore to hold the agreed quality.",
+      "A richer pocket nearby does not turn a zone into waste; the remedy the model offers is blending.",
+      "Models keep being updated with new data through the life of the mine.",
+    ],
+    concept: "Blending from the model",
+    src: ["nptel-mada-geo"],
+  },
+  {
+    kind: "situation",
+    role: "Exam candidate",
+    scene: "A viva question: \"Your boreholes are 100 m apart. What is the main limit on any orebody model built from them?\"",
+    claimBy: "A fellow candidate",
+    claim: "The software. With good enough software, the model is exact.",
+    options: ["Agree: modern software makes it exact", "The limit is the colour scale of the plots", "There is no limit if kriging is used", "Grade between the holes is only estimated"],
+    answer: 3,
+    why: [
+      "Software does not remove the gap between holes; the aim is to replicate reality as closely as the data allow.",
+      "Plot styling has nothing to do with what the data can support.",
+      "Kriging still estimates between holes, and reports a variance with each estimate.",
+      "Boreholes are point data; what lies between them is assumed, so grade and limits stay uncertain and expert geology is needed.",
+    ],
+    concept: "Limits of modelling",
+    src: ["nptel-mada-geo"],
+  },
+];

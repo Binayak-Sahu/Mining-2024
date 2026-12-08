@@ -10098,6 +10098,146 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u9-l10": {
+    "nptel-meb": [
+      {
+        "excerpt": "a branch of Statistics focusing on spatial data set",
+        "location": "L9"
+      },
+      {
+        "excerpt": "developed originally to predict the probability distribution of or grades",
+        "location": "L9"
+      },
+      {
+        "excerpt": "one is called variogram development and second one is called cing",
+        "location": "L9"
+      },
+      {
+        "excerpt": "a very tiny fraction compared to the size of the or body",
+        "location": "L9"
+      },
+      {
+        "excerpt": "a variogram is a graphical representation of the directional interdependency",
+        "location": "L9"
+      },
+      {
+        "excerpt": "the variance between the point P1 and P2",
+        "location": "L9"
+      },
+      {
+        "excerpt": "try to fit with a curve",
+        "location": "L9"
+      },
+      {
+        "excerpt": "a mathematical procedure for for assigning uh linear weights to sample",
+        "location": "L9"
+      },
+      {
+        "excerpt": "we need something called a variogram to know our B Matrix",
+        "location": "L9"
+      },
+      {
+        "excerpt": "because P1 is very close to P the corresponding weight",
+        "location": "L9"
+      },
+      {
+        "excerpt": "you can see the weights are almost the same",
+        "location": "L9"
+      },
+      {
+        "excerpt": "we are not almost getting zero weight for P2",
+        "location": "L9"
+      },
+      {
+        "excerpt": "with uh some kind of computer programming",
+        "location": "L9"
+      }
+    ],
+    "nptel-mada-geo": [
+      {
+        "excerpt": "computed along four principal directions",
+        "location": "L60"
+      },
+      {
+        "excerpt": "did not reveal any major anisotropy in either case",
+        "location": "L60"
+      },
+      {
+        "excerpt": "the spherical model was fitted",
+        "location": "L60"
+      },
+      {
+        "excerpt": "the range of influence we have in the width of 128 meters",
+        "location": "L60"
+      },
+      {
+        "excerpt": "to produce a krigged estimate and krigging variance for each block",
+        "location": "L60"
+      },
+      {
+        "excerpt": "geostatistical confidence limit around the mean",
+        "location": "L60"
+      },
+      {
+        "excerpt": "multiplying the block volume with an average specific gravity",
+        "location": "L60"
+      },
+      {
+        "excerpt": "mineral inventory models and grade tonnage curves",
+        "location": "L60"
+      },
+      {
+        "excerpt": "width confirming the two-parameter log normal distribution",
+        "location": "L60"
+      },
+      {
+        "excerpt": "the value model in terms of the economic mining of the deposit",
+        "location": "L59"
+      },
+      {
+        "excerpt": "replicate the reality of the ore body as closely as possible",
+        "location": "L59"
+      },
+      {
+        "excerpt": "What about the middle?",
+        "location": "L59"
+      },
+      {
+        "excerpt": "the geological modeling data needs regular updates",
+        "location": "L59"
+      },
+      {
+        "excerpt": "adding new data increases the local ore body thickness and changes its ore grade",
+        "location": "L59"
+      },
+      {
+        "excerpt": "mix the higher-grade ore and the low-grade ore",
+        "location": "L59"
+      },
+      {
+        "excerpt": "The need for the expert geologist",
+        "location": "L59"
+      },
+      {
+        "excerpt": "a solid foundation for the mine planning",
+        "location": "L59"
+      },
+      {
+        "excerpt": "plays a very important role in the choice of the mining methods",
+        "location": "L60"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "these are called inverse distance technique, polygon technique, triangle technique",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "each block is assigned with the average grade",
+        "location": "Lecture 7"
+      }
+    ]
+  },
   "u9-l2": {
     "nptel-meb": [
       {
@@ -10703,6 +10843,496 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the risk for a cumulative injury increases",
         "location": "Section I, Element 2"
+      }
+    ]
+  },
+  "u9-l7": {
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "exploration phases, mining phases, and post mining phases",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "the mines are opened it is a business",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "you will go for the next stage of work only if this result is interesting",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "geophysical tools are not costly",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "This can be identified without penetrating the earth crust",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "the core is represented in a scale that is called litholog",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "to save the money we cannot carry out drilling in each and every position",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "they go for additional drilling",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "this concept of modelling is called block modelling",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "the single mine even mine unit is considered as the dimension of the block",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "depending on the market situation and time to time it may change",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "this is basically the economic report. This is the technical report",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "When the economic or financial appraisal is telling that mining of this deposit is profitable",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "we have to find out a list of possible mining techniques",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "the net present value of the mine will be maximized",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "you have to submit that report to the bank or the to the financer",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "market fluctuations market future market demand these are very very important",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "details of the equipment requirement, land and infrastructure requirement",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "in first year you will mine up to this in second year",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "the mining is carried out with the box cut operation",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "not directly the productive operations, but very very important operations",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "your mine will be inundated you cannot operate",
+        "location": "Lecture 7"
+      }
+    ],
+    "nptel-meb": [
+      {
+        "excerpt": "a vital document for scientific development of mineral deposits",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "carry out the mining operations according to the approved mining plan",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "the details of the mode of mining operation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "Environmental Management plan it is known as as EMP",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "this part will be in details that means every detail",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "tentative estimate of the Min that you generate and the way you are disposing",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "the closer action follows the mining operation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "by the time you reach the end of the you know uh life of the mind you are almost done",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "approved Again by the same approving Authority",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "facilitating increase in production capacity or in the interest of the safety",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "a plan for the purpose of decommissioning",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "you can abandon the mine otherwise the mine cannot be abandoned at all",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "fting a progressive mine closure plan and then a fine mine final mine closure plan",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "you are giving in the form of a bank guarantee",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "then we have the progressive mind closure plan",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "even if somebody leaves that area the government can take you know hold",
+        "location": "Lecture 10"
+      }
+    ]
+  },
+  "u9-l8": {
+    "nptel-meb": [
+      {
+        "excerpt": "without adversely affecting the social economic or environmental well-being",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "at present and also for the future generation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "it cannot be so easily avoided at all",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "evolve a system of star rating of Minds",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "fill up certain self apprisal templates",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "Community engagement and Welfare programs",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "this confirmation of the star rating may be done by authorized officer",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "the IBM May suspend the mining operation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "remove it separately that means not to be mixed",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "utilized for restoration or Rehabilitation of the land",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "it should be stored separately for future use",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "shall be stored in separate dumps",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "that was used for the preparation of the road",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "selected as far as possible on imperious ground",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "should be backfilled into the mine excavation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "stabilized further with the vegetation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "it will completely damage and it cannot produce anything from that field",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "we have to conduct the scientific study blast vibration study",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "stoping in underground mines shall be so carried out",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "you have to restrict to a minimum or nil",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "should caused the least damage to the Flora of that area",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "stabilized further with the vegetation",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "keep air pollution due to fines or dust",
+        "location": "Lecture 10"
+      },
+      {
+        "excerpt": "take uh measures to control and Aid the noise",
+        "location": "Lecture 10"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "they are having their livelihood related to this mine",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "then we have to think of the rehabilitation of them",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "sometimes there is the agriculture fie",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "self-sustained post closure land use has to be met",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "handed over to the local administration for the further future use",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "we have to give some source of sustainability",
+        "location": "Lecture 8"
+      }
+    ],
+    "openstax-pom-ch5": [
+      {
+        "excerpt": "a social responsibility beyond pure profit",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "The 3 P's (profit, the people, and the planet)",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "CSR is not a cure-all",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "they cannot “talk the talk” without “walking the walk.”",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "have more stable revenues, and face fewer crisis risks",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "can affect or is affected by an organization's strategies",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "Stakeholders include employees, suppliers, customers, shareholders, the government, media",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "What are their stakes in either supporting or resisting the change?",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "Studies have shown a positive relationship between ethical and socially responsible behavior",
+        "location": "5.6"
+      },
+      {
+        "excerpt": "will not only attract better employees",
+        "location": "5.6"
+      }
+    ]
+  },
+  "u9-l9": {
+    "nptel-mada-stats": [
+      {
+        "excerpt": "give rises to a huge volume of data",
+        "location": "L33"
+      },
+      {
+        "excerpt": "statistics is basically the art of learning from the data",
+        "location": "L33"
+      },
+      {
+        "excerpt": "between the numerical and the categorical",
+        "location": "L33"
+      },
+      {
+        "excerpt": "range is sensitive to outlier",
+        "location": "L33"
+      },
+      {
+        "excerpt": "the sample mean is sensitive to outlier whereas the sample median is not",
+        "location": "L33"
+      },
+      {
+        "excerpt": "median filter is a outlier resistant",
+        "location": "L33"
+      },
+      {
+        "excerpt": "variance we consider from X1 to Xn values all these value",
+        "location": "L34"
+      },
+      {
+        "excerpt": "it indicates a positive correlation",
+        "location": "L34"
+      },
+      {
+        "excerpt": "it indicates a negative correlation",
+        "location": "L34"
+      },
+      {
+        "excerpt": "varies from minus 1 to plus 1",
+        "location": "L34"
+      },
+      {
+        "excerpt": "company is claiming that this particular machine is going to serve you",
+        "location": "L41"
+      },
+      {
+        "excerpt": "we are rejecting the null hypothesis when actually the null hypothesis is true",
+        "location": "L41"
+      },
+      {
+        "excerpt": "we are accepting null hypothesis when the alternative hypothesis is true",
+        "location": "L41"
+      },
+      {
+        "excerpt": "to determine if its validity is consistent with the resultant data",
+        "location": "L41"
+      },
+      {
+        "excerpt": "the probability of type 1 error occurring can never be greater than alpha",
+        "location": "L41"
+      },
+      {
+        "excerpt": "data is labeled data and there are paired output",
+        "location": "L45"
+      },
+      {
+        "excerpt": "data is not labeled and we are trying to find out the hidden",
+        "location": "L45"
+      },
+      {
+        "excerpt": "supervised learning we will try to cover the regression and classification",
+        "location": "L45"
+      },
+      {
+        "excerpt": "in regression task levels are continuous values to be predicted",
+        "location": "L45"
+      },
+      {
+        "excerpt": "its generalization capability in unseen data",
+        "location": "L45"
+      },
+      {
+        "excerpt": "overfitting occurs when the model learns to capture noise",
+        "location": "L45"
+      },
+      {
+        "excerpt": "the model is too simplistic to capture the underlying pattern",
+        "location": "L45"
+      },
+      {
+        "excerpt": "It involves splitting the data into multiple subsets",
+        "location": "L45"
+      },
+      {
+        "excerpt": "these data is noisy, heterogeneous and it is a very large amount",
+        "location": "L45"
+      },
+      {
+        "excerpt": "this is basically the predictive maintenance we are looking at",
+        "location": "L45"
+      },
+      {
+        "excerpt": "you assume the k number of clusters is there",
+        "location": "L52"
+      },
+      {
+        "excerpt": "very prone to converging to local optima",
+        "location": "L52"
+      },
+      {
+        "excerpt": "Ore body segmentation, we can use it based on the exploratory data",
+        "location": "L52"
+      },
+      {
+        "excerpt": "three dimensions: volume, velocity, and variety",
+        "location": "L55"
+      },
+      {
+        "excerpt": "starting with the question, why did it happen?",
+        "location": "L55"
+      },
+      {
+        "excerpt": "to monitor current situations and operational performance",
+        "location": "L55"
+      },
+      {
+        "excerpt": "focuses on prediction and future outcomes",
+        "location": "L55"
+      },
+      {
+        "excerpt": "built on descriptive and predictive",
+        "location": "L55"
+      },
+      {
+        "excerpt": "Otherwise, we will land on very wrong conclusions",
+        "location": "L55"
+      },
+      {
+        "excerpt": "very difficult to gather consistently high-quality data to train models",
+        "location": "L56"
+      },
+      {
+        "excerpt": "Industry culture resists adopting AI",
+        "location": "L56"
+      },
+      {
+        "excerpt": "reducing the machine downtime significantly",
+        "location": "L57"
+      },
+      {
+        "excerpt": "range is only considered the max and minimum value",
+        "location": "L34"
+      },
+      {
+        "excerpt": "we have to consider it, rectify it, and take corrective actions",
+        "location": "L55"
+      },
+      {
+        "excerpt": "evaluated and based on the separate dataset",
+        "location": "L45"
       }
     ]
   }

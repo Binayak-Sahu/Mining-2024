@@ -6,6 +6,10 @@ import { U9L2_FLOW } from "../flows/u9-l2";
 import { U9L4_FLOW } from "../flows/u9-l4";
 import { U9L5_FLOW } from "../flows/u9-l5";
 import { U9L6_FLOW } from "../flows/u9-l6";
+import { U9L7_FLOW } from "../flows/u9-l7";
+import { U9L8_FLOW } from "../flows/u9-l8";
+import { U9L9_FLOW } from "../flows/u9-l9";
+import { U9L10_FLOW } from "../flows/u9-l10";
 
 export const U9: Unit = {
   id: "u9",
@@ -572,6 +576,183 @@ export const U9: Unit = {
             "Plans run long, medium and short term; control is routing and scheduling, and the critical path shows which delays move the finish.",
             "Inventory balances holding, reordering and shortage costs; JIT saves holding cost but stops when supply is late.",
             "Ergonomics fits tasks to people: remove the manual task first, then design, rotation, then PPE; it can raise productivity too.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 9.7 (Phase 16 gap lesson g-mine-planning; no fitting sim) */
+    {
+      id: "u9-l7",
+      unitId: "u9",
+      title: "Mine Planning: From Prospect to Closure Plan",
+      subtitle: "Exploration, feasibility, DPR, mining plan, closure",
+      stages: [
+        {
+          kind: "theory",
+          title: "Spend a little, learn, then decide",
+          lines: [
+            "A mine's life runs exploration, mining, post-mining; each costlier stage is entered only when the last one's results encourage it.",
+            "The feasibility report tests the economics and goes to the bank; only if it pays is the technical detailed project report drawn up.",
+            "In India the lease is worked to an approved mining plan, and closure actions follow mining as it advances, backed by a financial assurance.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What comes before mining?", a: "Cheap geophysical prospecting from the surface, then geologists searching for traces, then cored drill holes logged as lithologs. Drilling is costly, so more holes go in only where early results encourage. The ground is then divided into a block model, each block with an estimated grade." },
+            { q: "Feasibility report or DPR?", a: "The feasibility report is economic: list candidate methods and machine combinations, cost each, choose the one giving the most profit or NPV, with future demand in mind; it goes to the bank. The detailed project report is technical: equipment, land and infrastructure, manpower, and a year-by-year calendar plan." },
+            { q: "What is in a mining plan?", a: "The lease plan, geology and reserves, the exploration programme, the mode of mining, an Environmental Management Plan, waste and tailings disposal, a detailed scheme for the near-term years, and a progressive mine closure plan. Changes need a modified plan approved by the same authority." },
+          ],
+          codex: {
+            id: "u9-planning",
+            title: "Mine planning stages",
+            bullets: [
+              "Phases: exploration → mining → post-mining",
+              "Spend in stages; go on only if results encourage",
+              "Block model: block ≈ unit mined at once",
+              "Feasibility (economic) → DPR (technical)",
+              "Work to the approved mining plan",
+              "Progressive + final closure; bank guarantee",
+            ],
+            tags: ["planning", "feasibility", "mining plan", "closure"],
+            sims: ["u9-npv"],
+          },
+          flow: U9L7_FLOW,
+          flowSummary: [
+            "Spend in stages: cheap geophysics first, drilling next, each step only if the last encouraged it; a block model turns holes into block grades.",
+            "Feasibility is the economic test and goes to the bank; the technical DPR with its calendar plan follows only if the mine pays.",
+            "Work to the approved mining plan; closure runs alongside mining, and a bank guarantee secures it if the lessee leaves.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 9.8 (Phase 16 gap lesson g-sustainability; no fitting sim) */
+    {
+      id: "u9-l8",
+      unitId: "u9",
+      title: "Sustainable Mining & CSR",
+      subtitle: "Now and for the generations after",
+      stages: [
+        {
+          kind: "theory",
+          title: "Mine today without robbing tomorrow",
+          lines: [
+            "Sustainable mining works a deposit without harming social, economic or environmental well-being, now or for future generations.",
+            "India builds it into regulation and star-rates mines on their impacts, progressive closure, community welfare and reporting.",
+            "CSR holds that a company owes society more than profit; its stakeholders are all who affect it or are affected by it.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What happens to topsoil and waste?", a: "Topsoil is stripped and kept apart to restore land later. Overburden, rejects and tailings go to separate dumps, on impervious ground where possible, for later use. Waste is backfilled where possible; other dumps are stabilised with vegetation." },
+            { q: "And dust, noise and vibration?", a: "Blast vibration is studied so buildings are not harmed; subsidence, dust, toxic effluent and noise are kept under control, and as little vegetation as possible is damaged." },
+            { q: "What about the community?", a: "Workers and the shops around a mine depend on it for their living. Socio-economic closure plans their rehabilitation; sound buildings can be handed to the local administration and dangerous ones demolished; it aims at a post-closure land use that sustains itself." },
+            { q: "What is CSR?", a: "The view that a company owes society more than profit. The triple bottom line counts profit, people and planet. It is not a cure-all, but studies find a positive link between responsible behaviour and financial results." },
+          ],
+          codex: {
+            id: "u9-sustain",
+            title: "Sustainable mining & CSR",
+            bullets: [
+              "No harm to people, economy or environment, now or later",
+              "Mines star-rated; IBM can verify",
+              "Topsoil and each waste kept in separate stores",
+              "Backfill waste, or stabilise dumps with plants",
+              "Closure leaves livelihoods and land use that last",
+              "CSR: more than profit; answer to stakeholders",
+            ],
+            tags: ["sustainability", "CSR", "environment", "community"],
+            sims: ["u9-npv"],
+          },
+          flow: U9L8_FLOW,
+          flowSummary: [
+            "Sustainable mining protects social, economic and environmental well-being now and for future generations; India star-rates mines on it.",
+            "Keep topsoil for restoration and keep each waste in its own dump; closure must also leave the community a lasting livelihood.",
+            "CSR must show in how the mine operates and treats its stakeholders; it is no cure-all, though studies link it with better results.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 9.9 (Phase 16 gap lesson g-data-analytics; no fitting sim) */
+    {
+      id: "u9-l9",
+      unitId: "u9",
+      title: "Mine Data Analytics",
+      subtitle: "From statistics to machine learning",
+      stages: [
+        {
+          kind: "theory",
+          title: "Data only helps if it is read well",
+          lines: [
+            "Sensors flood a modern mine with data; statistics summarises it, and the median resists the outliers that drag the mean and the range.",
+            "A hypothesis test checks whether data fit a claim; it can wrongly reject a true claim or keep a false one.",
+            "Machine learning finds patterns, but a model that learns noise performs poorly, and poor data gives wrong answers.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Type 1 or type 2 error?", a: "Type 1: rejecting the null hypothesis when it is true; the significance level α, fixed in advance, caps its probability. Type 2: accepting the null hypothesis when it is false. A test does not prove the null hypothesis; it asks whether the data are consistent with it." },
+            { q: "Supervised or unsupervised?", a: "Supervised learning trains on labelled examples: regression predicts a number, classification a category. Unsupervised learning has no labels and seeks structure; k-means clustering groups points around k centroids, with uses such as ore body segmentation, rock classification and fault detection." },
+            { q: "Four types of analytics?", a: "Descriptive: what is happening now. Diagnostic: why it happened. Predictive: what will happen. Prescriptive: draws on descriptive and predictive work to support better decisions. Big data is described by volume, velocity and variety." },
+          ],
+          codex: {
+            id: "u9-analytics",
+            title: "Mine data analytics",
+            bullets: [
+              "Median resists outliers; mean and range do not",
+              "Correlation runs from −1 to +1",
+              "Type 1: reject a true H₀ (≤ α); type 2: keep a false H₀",
+              "Supervised: regression, classes; unsupervised: clusters",
+              "Overfitting learns noise: test on unseen data",
+              "Big data: volume, velocity, variety; data quality first",
+            ],
+            tags: ["data analytics", "statistics", "machine learning"],
+            sims: ["u9-radar"],
+          },
+          flow: U9L9_FLOW,
+          flowSummary: [
+            "Summarise data with outliers in mind: the median resists them, the mean and range do not; correlation runs from −1 to +1.",
+            "A hypothesis test asks if data fit a claim; α caps the chance of rejecting a true claim, and not rejecting is not proof.",
+            "Learn from labelled data or find clusters without labels; judge models on unseen data, and get the data quality right.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 9.10 (Phase 16 gap lesson g-geostatistics; no fitting sim) */
+    {
+      id: "u9-l10",
+      unitId: "u9",
+      title: "Geostatistics & Orebody Modelling",
+      subtitle: "Variograms, kriging and living models",
+      stages: [
+        {
+          kind: "theory",
+          title: "Grades between the holes are estimates",
+          lines: [
+            "Holes sample a tiny fraction of an orebody; a variogram measures how grade similarity changes with distance and direction.",
+            "Kriging weights nearby samples using the variogram, and gives each block a kriging variance as well as a grade.",
+            "Orebody models guide the grade–tonnage curves and the mine plan, and must be updated as mining adds new holes.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "How is a variogram built?", a: "For each pair of holes, half the squared difference in grade is plotted against the distance between them. Many pairs give a scatter, and a curve is fitted. At Kendadih it was computed along four directions and checked for anisotropy; a fitted model such as the spherical model is described by its nugget, sill and range of influence." },
+            { q: "How does kriging weight samples?", a: "Weights come from the variogram. The nearest hole weighs most; holes spaced evenly around the point share weight; in the lecture's example a hole hidden behind a nearer one got almost none. Block by block, kriging gives an estimate and a kriging variance, which fed confidence limits in the Kendadih study." },
+            { q: "Why update the model?", a: "Boreholes are point data, so the ground between them is assumed. New holes during mining can change local thickness and grade, especially in high-grade zones; an updated model lets the mine blend ore to the customer's quality." },
+          ],
+          codex: {
+            id: "u9-geostat",
+            title: "Geostatistics & orebody modelling",
+            bullets: [
+              "Geostatistics: statistics of spatial data",
+              "Variogram: ½ (grade difference)² vs distance",
+              "Variograms are directional (check anisotropy)",
+              "Kriging: weights from variogram; nearest weighs most",
+              "Each block: kriged estimate + kriging variance",
+              "Update the orebody model as new holes come in",
+            ],
+            tags: ["geostatistics", "kriging", "variogram", "orebody modelling"],
+            sims: ["u9-cutoff"],
+          },
+          flow: U9L10_FLOW,
+          flowSummary: [
+            "Geostatistics builds a variogram from pairs of holes, half the squared grade difference against distance, checked in several directions.",
+            "Kriging weights nearby samples from the variogram: the nearest hole counts most, and each block gets a kriging variance as well as a grade.",
+            "Orebody models of geometry, assays and value drive planning, and must be updated as new holes come in.",
           ],
         },
       ],

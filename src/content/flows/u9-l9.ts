@@ -1,0 +1,107 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u9-l9 stage 0 (gap lesson g-data-analytics). Every claim traces to research/u9-l9.md. */
+export const U9L9_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A conveyor-motor temperature log has ten normal readings and one wild spike from a loose sensor wire. Which summary barely moves?",
+    options: ["The mean of the readings", "The range, highest minus lowest", "The median of the readings", "All three shift by the same amount"],
+    answer: 2,
+    why: [
+      "The mean uses every value, so one wild reading drags it.",
+      "The range uses only the two extremes, so a spike moves it fully.",
+      "The median is the middle value, so one outlier hardly shifts it; that is why a median filter resists outliers.",
+      "They respond very differently to one wild reading; the range is hit hardest.",
+    ],
+    concept: "Outliers",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "explain",
+    text: "Sensors on modern mine equipment produce a very large volume of data. Statistics is how we draw lessons from it. First sort the data: numerical (temperature, tonnes) or categorical (good, moderate, dusty). Then summarise centre and spread, and plot two variables against each other.",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "explain",
+    text: "A scatter that climbs left to right shows positive correlation: when one variable climbs, the other usually climbs with it. A falling scatter shows negative correlation. The correlation coefficient sums up the strength of a straight-line link, from −1 through 0 to +1.",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "situation",
+    role: "Engineer",
+    scene: "A supplier claims its new pump wears out no faster than the old type. Your trial of a few units shows slightly faster wear. The company has fixed its significance level before the trial.",
+    claimBy: "The purchase officer",
+    claim: "If the test does not reject the supplier's claim, it proves the claim true.",
+    options: ["Agree: not rejected means proven", "Agree, provided the trial ran a full year", "No: tests can only ever prove claims false", "No: it only shows the data fit the claim"],
+    answer: 3,
+    why: [
+      "A false claim can survive a weak trial, so passing it is not proof.",
+      "Trial length changes the evidence, not what a non-rejection means.",
+      "Rejection is not certain either: a test can wrongly reject a true claim, the type 1 error, capped by α.",
+      "A hypothesis test checks whether the data are consistent with the claim; wrongly keeping a false claim is the type 2 error.",
+    ],
+    concept: "What a hypothesis test shows",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "check",
+    q: "What does fixing the significance level α in advance control?",
+    options: ["The chance of rejecting a true claim", "The chance of missing a real difference", "The size of the sample to be taken", "The chance that the claim is true"],
+    answer: 0,
+    why: [
+      "α is set so the probability of a type 1 error, rejecting a true null hypothesis, is never above it.",
+      "Missing a real difference is the type 2 error, which α does not cap.",
+      "α is a probability limit chosen before the test, not a sample size.",
+      "The test asks whether data are consistent with the claim, not how likely the claim is.",
+    ],
+    concept: "Significance level",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "explain",
+    text: "Machine learning finds patterns in data. Supervised learning trains on labelled examples with known answers: regression predicts a number, classification predicts a category. Unsupervised learning has no labels and looks for hidden structure, such as clusters of similar drill-hole assays.",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "misconception",
+    claim: "The model that fits its training data best is the best model.",
+    truth: "A model can pick up the noise as well as the pattern: overfitting, and its performance is poor. Judge models on separate data they have not seen, for example by cross-validation, which trains and tests on different subsets. A model too simple for the pattern underfits.",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "check",
+    q: "Geologists want to split thousands of unlabelled assay results into zones of similar chemistry. Which approach fits?",
+    options: ["Linear regression on the grades", "Clustering, such as k-means", "A hypothesis test of each assay", "A supervised classifier"],
+    answer: 1,
+    why: [
+      "Regression predicts a number from inputs; it does not group unlabelled points.",
+      "Clustering groups unlabelled data by similarity; ore body segmentation from drill, geochemical and grade data is a named use.",
+      "A test checks one claim against data; it does not find groups.",
+      "A supervised classifier needs labelled examples, and these assays have none.",
+    ],
+    concept: "Unsupervised clustering",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "explain",
+    text: "Big data is described by three Vs: volume, velocity and variety. Analytics comes in four types: descriptive (what is happening now), diagnostic (why it happened), predictive (what will happen), and prescriptive, which draws on descriptive and predictive work to support better decisions.",
+    src: ["nptel-mada-stats"],
+  },
+  {
+    kind: "situation",
+    role: "Overman",
+    scene: "A new AI dashboard ranks dumper breakdowns by risk. You notice many engine-hour readings are blank or stuck at zero, because sensors on several older dumpers were never wired up.",
+    claimBy: "The dashboard vendor",
+    claim: "The algorithm is clever enough to work round bad data.",
+    options: ["Trust the ranking; the model is advanced", "Ignore the older dumpers in the ranking", "Get the sensor data fixed first", "Switch the dashboard off for good"],
+    answer: 2,
+    why: [
+      "However advanced the model, it cannot learn from readings that were never recorded.",
+      "Dropping the older dumpers hides the very machines whose condition is unknown.",
+      "Data quality comes first: poor data leads to wrong conclusions, and good training data is hard to gather.",
+      "Switching off loses the benefit; AI-based maintenance can cut downtime once fed good data.",
+    ],
+    concept: "Data quality",
+    src: ["nptel-mada-stats"],
+  },
+];

@@ -175,7 +175,7 @@ export interface Reference {
   author: string;
   publisher: string;
   url: string;
-  accessed: "2026-11-25" | "2026-11-28" | "2026-11-29" | "2026-12-02" | "2026-12-03" | "2026-12-04" | "2026-12-07";
+  accessed: "2026-11-25" | "2026-11-28" | "2026-11-29" | "2026-12-02" | "2026-12-03" | "2026-12-04" | "2026-12-07" | "2026-12-08";
   tier: 1 | 2 | 3;
   licence: "public-domain" | "govt-India" | "free-personal-use" | "copyright";
   /** Where in the source the cited material sits. */

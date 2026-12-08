@@ -365,3 +365,33 @@ for (const [id, [book, slugs]] of Object.entries(RUN9_OPENSTAX)) {
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+
+// ---- p16 run 10: U9 gap lessons (mine planning, sustainability, data analytics, geostatistics) ----
+// NPTEL Mine Automation and Data Analytics (123105442, noc25_mm22): statistics, ML and big-data lectures; orebody modelling.
+// NPTEL Surface Mining Technology (123105007, noc23_mm46): lectures 6–7, phases of surface mining. "Lec-NN.vtt" / "LecNN.vtt".
+const RUN10_VTT = {
+  "nptel-mada-stats": [(n) => `${SWAYAM_VTT}noc25_mm22/Lec-${String(n).padStart(2, "0")}.vtt`, [33, 34, 41, 45, 46, 52, 55, 56, 57]],
+  "nptel-mada-geo": [(n) => `${SWAYAM_VTT}noc25_mm22/Lec-${String(n).padStart(2, "0")}.vtt`, [59, 60]],
+};
+for (const [id, [url, lecs]] of Object.entries(RUN10_VTT)) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const parts = lecs.map((n) => {
+      const raw = execFileSync("curl", ["-sSL", "-m", "60", url(n)], { encoding: "utf8" });
+      const body = raw
+        .split(/\r?\n/)
+        .map((l) => l.trim())
+        .filter((l) => l && !l.includes("-->") && !/^\d+$/.test(l) && l !== "WEBVTT")
+        .join(" ");
+      return `=== Lecture ${n} ===\n${body}`;
+    });
+    writeFileSync(txt, parts.join("\n"));
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}
