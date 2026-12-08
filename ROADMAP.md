@@ -125,6 +125,16 @@ No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Met
 |---|---|---|---|---|
 | G54 | — | Indian coal grade bands: non-coking coal graded G1–G17 by GCV bands; coking coal (steel and washery grades) by ash limits; semi- and weakly coking coal by ash + moisture limits. Band values to be taken from the Ministry of Coal notification. | Secondary only: NPTEL 123105637 L51 (`nptel-meb`). The primary Ministry of Coal notification is not in `sources/` (coal.gov.in blocked); please add it. | u1-l1 stage 7 (taught today without any band values) |
 
+**Phase 16 run 10 (2026-12-08): proposed NEW entries.** Source is secondary only: NPTEL 123105637 L10 (B.B. Mandal, IIT Kharagpur) quoting the Mineral Conservation and Development Rules (MCDR) 2017; the rule text itself was not fetched (ibm.gov.in / indiacode.nic.in unreachable in earlier runs). Adding MCDR 2017 to `sources/` would let these be verified. The flows teach each idea without the number.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G55 | — | Final mine closure plan submitted for approval two years before the proposed closure. **Disagreement:** NPTEL 123105007 L60 (coal context, u5-l8) says one year. Owner to decide which regime applies, or add MCDR 2017 + the coal closure guidelines to `sources/`. | NPTEL 123105637 L10 (MCDR 2017) vs NPTEL 123105007 L60 | u9-l7 misconception, u5-l8 |
+| G56 | — | Mining plan reviewed every five years; the plan for the next five years submitted 180 days before the period ends; modifications approved by the same authority. | NPTEL 123105637 L10 (MCDR 2017) | u9-l7 explain + Manager situation |
+| G57 | — | Financial assurance for closure: ₹3 lakh per hectare of lease (Category A) or ₹2 lakh (Category B), as a bank guarantee. Category A = fully mechanised, or average employment > 150 in all or > 75 below ground. Annual closure-work report by 1 July. | NPTEL 123105637 L10 (MCDR 2017) | u9-l7 financial-assurance check |
+| G58 | — | Mining plan prepared by a mining-engineering graduate or geology post-graduate with five years' supervisory experience. | NPTEL 123105637 L10 (MCDR 2017) | u9-l7 (not taught) |
+| G59 | — | Star rating of mines: 90–100 % five stars, 80–90 % four, 60–80 % three, 50–60 % two, 25–50 % one, below 25 % none; IBM may suspend a mine without at least four stars within two years of the rules or of starting operations. Topsoil (Rule 36) and flora (Rule 44) duties. | NPTEL 123105637 L10 (MCDR 2017) | u9-l8 explain 2 |
+
 Also for the owner: u1-l6 no longer names the "MEMC Rules 2015" as the legal home of UNFC in India (claim only in a lecture aside; no statutory text reachable). Adding the MEMC Rules 2015 to `sources/` would let it return.
 
 Not proposed, for the owner: the `ppv` entry cites DGMS TC 7/1997, which is not in `sources/`; adding it would let the PPV values be verified.
@@ -251,7 +261,7 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): in progress (21/75 queue items done; U7 and U6 complete; U5 3/8)
+### 16 — Deep theory (52 remaining theory stages): in progress (63/75 queue items done; U7–U2 complete, U1 and U9 done except one blocked item each; U8 next)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
@@ -337,10 +347,10 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] g-mgmt-org (#1, new lesson in u9) → **u9-l5** Conflict at the Mine (run 9). Rest of the gap already taught by the Management book stops (`mg-*`). Codex thumbnail reuses `u9-npv`. Would benefit from a sim: Thomas assertiveness × cooperativeness grid.
 - [x] g-production-mgmt (#10, new lesson in u9) → **u9-l6** Production & Materials Management (run 9). ABC analysis, EOQ and formal productivity measures dropped (no source). Codex thumbnail reuses `u5-match`. Would benefit from a sim: CPM network; inventory cost curves.
 - [x] g-mine-finance (#13, screens in u9-l1) → **u9-l1 stage 6** What a tonne costs, and when it pays (run 9): cost types, CVP/break-even, margin of safety, depreciation, working capital. Depletion allowance dropped (tax law not fetched). Would benefit from a sim: break-even chart with margin of safety.
-- [ ] g-mine-planning (#15, new lesson in u9)
-- [ ] g-sustainability (#20, new lesson in u9)
-- [ ] g-data-analytics (#26, new lesson in u9)
-- [ ] g-geostatistics (#29, new lesson in u9)
+- [x] g-mine-planning (#15, new lesson in u9) → **u9-l7** Mine Planning: From Prospect to Closure Plan (run 10, 2026-12-08). Stage-gated exploration, block model, feasibility vs DPR, approved mining plan, progressive/final closure, financial assurance. MCDR numbers held at G55–G58. Scheduling algorithms and capacity choice dropped (no source). Codex thumbnail reuses `u9-npv`. Would benefit from a sim: stage-gate spending ladder; calendar plan of a pit advancing year by year.
+- [x] g-sustainability (#20, new lesson in u9) → **u9-l8** Sustainable Mining & CSR (run 10). Sustainable development framework, star rating (bands at G59), topsoil and waste-dump duties, socio-economic closure, CSR, triple bottom line, stakeholders. Indian CSR law (Companies Act s. 135) not taught (indiacode not fetched). Codex thumbnail reuses `u9-npv`. Would benefit from a sim: lease before/during/after mining.
+- [x] g-data-analytics (#26, new lesson in u9) → **u9-l9** Mine Data Analytics (run 10). Outliers (mean/median/range), correlation, hypothesis tests and type 1/2 errors, supervised vs unsupervised learning, overfitting, big data, four analytics types, data quality. Codex thumbnail reuses `u9-radar`. Would benefit from a sim: noisy sensor series with an outlier; k-means on assays.
+- [x] g-geostatistics (#29, new lesson in u9) → **u9-l10** Geostatistics & Orebody Modelling (run 10). Variogram construction, directional variograms (Kendadih case), kriging weights and variance, block tonnage, orebody model parts, model updating and blending. Nugget/sill/range only named (no source defines them). Codex thumbnail reuses `u9-cutoff`. Would benefit from a sim: drag holes around a block to see kriging weights; variogram built pair by pair.
 
 **U8**
 - [ ] u8-l1 Traverse Closure & Bowditch Adjustment
