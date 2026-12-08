@@ -1,0 +1,107 @@
+import type { FlowScreen } from "@/lib/types";
+
+/** Concept flow for u9-l8 stage 0 (gap lesson g-sustainability). Every claim traces to research/u9-l8.md. */
+export const U9L8_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: "A mine's whole township lives off its wages and shops. When the ore runs out, what does sustainable closure aim to leave behind?",
+    options: ["Nothing at all: every building flattened", "A post-closure land use and livelihoods that last", "The pits and plant, left as they stand", "A fenced lease that nobody may enter again"],
+    answer: 1,
+    why: [
+      "Sound buildings can be handed to the local administration; only dangerous structures must be demolished.",
+      "Closure plans for the people who depended on the mine, and aims at a land use that sustains itself afterwards.",
+      "Leaving structures and pits as they stand is not closure; everything related to mining must be withdrawn safely.",
+      "Fencing off the land gives the community nothing; the target is a self-sustaining use of it.",
+    ],
+    concept: "Socio-economic closure",
+    src: ["u5-nptel-smt2"],
+  },
+  {
+    kind: "explain",
+    text: "Sustainable mining means working a deposit without harming the social, economic or environmental well-being of people now, or of the generations after them. India has written a sustainable development framework into regulation, so a mine cannot simply opt out of it.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "The Ministry of Mines also star-rates mines. Management fills in self-appraisal templates: impacts at the mine, progressive closure, social impacts with rehabilitation and community welfare, and reporting. An IBM officer can verify the score, and a mine that misses the required rating can be suspended.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "explain",
+    text: "On the ground: strip topsoil separately and keep it to restore land; store overburden, rejects and tailings in separate dumps for later use; site dumps on impervious ground where possible; backfill waste where you can, otherwise stabilise dumps with vegetation.",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "situation",
+    role: "Sirdar",
+    scene: "The box cut is being widened. To save a trip, the dozer operator has started pushing the topsoil onto the overburden dump with the rest of the spoil. The haul road is busy and the shift is short.",
+    claimBy: "The dozer operator",
+    claim: "Soil is soil. It all ends up on the same dump anyway.",
+    options: ["Let it go; the dump will be planted later", "Stop: topsoil goes to its own store", "Mix it in, but write it in the shift log", "Spread the topsoil thinly over the haul road"],
+    answer: 1,
+    why: [
+      "Topsoil is meant to stay unmixed for restoring land later; mixing it into spoil defeats that.",
+      "Topsoil is removed and kept apart, then used to restore land that mining no longer needs.",
+      "Recording the mixing does not undo it; the soil is still lost in the spoil.",
+      "Topsoil is to be stored separately for future use, not spread over a working road.",
+    ],
+    concept: "Topsoil management",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "check",
+    q: "Why does the framework want rejects, tailings and waste rock kept in separate dumps rather than one heap?",
+    options: ["Separate dumps need less land in total", "Each stays usable when a use turns up later", "Mixed heaps are always too steep to stand", "It removes the need to secure the dumps"],
+    answer: 1,
+    why: [
+      "Nothing in the framework says separate dumps save land.",
+      "Kept apart, each material can be used when a buyer or use appears, such as waste rock crushed for road making.",
+      "The framework asks for secured dumps; it does not link separate dumps to steepness.",
+      "Every dump must still be secured, so material cannot escape and cause harm.",
+    ],
+    concept: "Waste as a resource",
+    src: ["nptel-meb"],
+  },
+  {
+    kind: "misconception",
+    claim: "Sustainability is only about the environment.",
+    truth: "It has three sides. A mine's workers and the shops around it depend on it for their living, so closure must plan their rehabilitation and leave the community a source of sustainability, not just green dumps.",
+    src: ["nptel-meb", "u5-nptel-smt2"],
+  },
+  {
+    kind: "explain",
+    text: "Corporate social responsibility is the view that a company owes society more than profit. The triple bottom line counts profit, people and planet. A stakeholder is anyone the company affects or who affects it: staff, shareholders, customers, suppliers, government, media and others.",
+    src: ["openstax-pom-ch5"],
+  },
+  {
+    kind: "situation",
+    role: "Manager",
+    scene: "The company has funded a glossy school-building campaign near the lease. Meanwhile, tailings seepage is killing crops in the next village and nobody has met the farmers. The board calls the CSR record excellent.",
+    claimBy: "A board member",
+    claim: "Our CSR spending speaks for itself. The seepage is a separate matter.",
+    options: ["Agree; CSR and operations are separate", "Meet the farmers and stop the seepage", "Fund a second school in that village", "Wait for the farmers to file a complaint"],
+    answer: 1,
+    why: [
+      "CSR has to show in how the company operates, not only in words and donations.",
+      "The farmers are stakeholders, affected by the mine, and tailings reaching fields can leave them unable to grow anything.",
+      "A donation elsewhere leaves the damage to the fields going on.",
+      "Waiting ignores a group the mine is clearly affecting, and the harm continues meanwhile.",
+    ],
+    concept: "CSR is how you operate",
+    src: ["openstax-pom-ch5", "nptel-meb"],
+  },
+  {
+    kind: "check",
+    q: "What does the management research say CSR can and cannot do?",
+    options: ["It cures poverty around any project", "No cure-all, but linked to better results", "It always lowers a firm's profits", "It matters only to outside critics"],
+    answer: 1,
+    why: [
+      "Poverty relief is not something the research credits CSR with achieving.",
+      "CSR is no cure-all, but studies find a positive link between responsible behaviour and financial results.",
+      "Studies have found a positive relationship with financial results, not a fall.",
+      "Well-regarded firms also attract better staff and loyalty, and face fewer crises.",
+    ],
+    concept: "What CSR achieves",
+    src: ["openstax-pom-ch5"],
+  },
+];
