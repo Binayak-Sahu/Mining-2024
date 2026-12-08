@@ -516,6 +516,13 @@ Run `npm run audit:svg` after any diagram change.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
 
+## Phase 16 run 12 — u8-l6, new u8-l7, u8-l8, u8-l9, u8-l6 stage 6 (2026-12-08)
+- Content only, plus caption and option-label strings in `src/content/sims/u8.tsx` (koepe; no geometry, no compute). No component, store or service-worker code changed; existing stages untouched in order and count; hotspot x/y untouched.
+- u8-l6 stage 0 gets `src/content/flows/u8-l6.ts`; legacy lines, hotspot bodies, drawers, codex, numeric stage, crisis, boss and swipe text reconciled (rule 4.A). New appended theory stage "The winding rulebook" (u8-l6 stage 6, `flows/u8-l6-s6.ts`, codex `u8-winding-law`).
+- New lessons appended to U8: u8-l7 Mine Machinery (codex `u8-machinery`), u8-l8 Levelling & Tacheometry (`u8-levelling`), u8-l9 Mine Plans & Sections (`u8-mine-plans`); no sims (codex thumbnails reuse `u8-koepe` / `u8-bowditch`).
+- Research: `research/u8-l6.md`, `u8-l6-winding-law.md`, `u8-l7.md`, `u8-l8.md`, `u8-l9.md`, each with a fact-check section.
+- New sources: USBM OFR 7-76 and OFR 71-9 (public domain, committed caches), NPTEL 105107122 levelling and tacheometry (private cache via a "p16 run 12" block in `scripts/fetch-sources.mjs`); USBM IC 8506 and CMR 2017 extended. Statute gate G63–G74 proposed. Details and gate results in the ROADMAP run log.
+
 ## Phase 16 run 11 — u8-l1, u8-l3, u8-l4, u8-l5 (2026-12-08)
 - Content only, plus caption and output-label strings in `src/content/sims/u8.tsx` (bond, wash, earth; no geometry, no compute). No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
 - New flow files `src/content/flows/u8-l1.ts`, `u8-l3.ts`, `u8-l4.ts`, `u8-l5.ts`, attached to stage 0 of each lesson with a `flowSummary`; legacy lines, hotspot bodies, drawers, codex, sim insights, predict/swipe/crisis text reconciled (rule 4.A).

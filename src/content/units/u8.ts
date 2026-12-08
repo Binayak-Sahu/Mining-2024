@@ -4,6 +4,11 @@ import { U8L1_FLOW } from "../flows/u8-l1";
 import { U8L3_FLOW } from "../flows/u8-l3";
 import { U8L4_FLOW } from "../flows/u8-l4";
 import { U8L5_FLOW } from "../flows/u8-l5";
+import { U8L6_FLOW } from "../flows/u8-l6";
+import { U8L6_S6_FLOW } from "../flows/u8-l6-s6";
+import { U8L7_FLOW } from "../flows/u8-l7";
+import { U8L8_FLOW } from "../flows/u8-l8";
+import { U8L9_FLOW } from "../flows/u8-l9";
 
 export const U8: Unit = {
   id: "u8",
@@ -605,32 +610,38 @@ export const U8: Unit = {
           kind: "theory",
           title: "A Koepe wheel lifts by friction alone",
           lines: [
-            "A Koepe winder has no drum to wind rope on; the skips are lifted by friction alone, and friction has a limit.",
-            "The rope passes over the friction wheel; motion depends on the tension ratio staying within Euler's capstan limit, T₁/T₂ ≤ e^(μθ).",
-            "Acceleration, braking, payload and an unbalanced rope push the ratio up; slip is prevented by mass, friction lining and wrap — and every winder needs overwind, overspeed and arresting protection.",
+            "A Koepe winder has no drum to coil rope on: the rope is draped over a lined, grooved wheel with a conveyance or counterweight at each end, and friction alone carries the drive.",
+            "Friction holds only a tension ratio: the rope slips once T₁/T₂, including the effect of acceleration or braking, reaches e^(μθ).",
+            "Tail ropes balance the rope weight so mainly the payload unbalances the sides; uncontrolled slip damages ropes and wheel, so slip detectors raise an alarm or stop the winder. Inclines have their own runaway guards.",
           ],
           sim: "u8-koepe",
           hotspots: [
-            { x: 245, y: 50, title: "Friction wheel", body: "Tower- or ground-mounted. Rope does not coil; it relies on tread friction (μ ≈ 0.2–0.25 for modern linings)." },
-            { x: 153, y: 135, title: "Tight side T₁", body: "Loaded conveyance plus rope, accelerating upward: T₁ = M₁(g + a)." },
-            { x: 178, y: 204, title: "Loaded skip", body: "Payload is limited by slip and rope factor of safety." },
-            { x: 198, y: 218, title: "Tail rope", body: "Balances head-rope weight so the tension ratio does not change with skip position." },
+            { x: 245, y: 50, title: "Friction wheel", body: "The mounting sets the wrap; a tower mounting gives the largest arc. The rope does not coil; lined treads grip better than steel, and design checks assume a cautious μ of 0.2." },
+            { x: 153, y: 135, title: "Tight side T₁", body: "Loaded conveyance plus rope, accelerating upward: T₁ = M₁(g + a). Acceleration raises this side and lowers the other." },
+            { x: 178, y: 204, title: "Loaded skip", body: "With rope weight balanced, the payload is the main imbalance, so slip limits how much it can carry." },
+            { x: 198, y: 218, title: "Tail rope", body: "Together the tail ropes weigh the same per metre as the hoist ropes together, so rope weight is equal on both sides wherever the skips are." },
           ],
           drawers: [
-            { q: "Detaching hooks?", a: "On drum winders, a detaching hook passes through a bell plate in an overwind, releasing the rope and hanging the cage safely. Koepe winders can't detach (continuous rope), so they rely on overwind arrestors/retarding guides, crash beams and controller protection." },
-            { q: "Winder protection?", a: "Overwind and overspeed protection, slow-banking, brake testing, rope inspection and testing, and conveyance safety catches are standard safety requirements for winding installations." },
-            { q: "Rope haulage devices?", a: "On inclined haulages: back-stays/drags behind ascending tubs, stop blocks and runaway switches at the top, and safety (jazz) rails or catch-props to arrest runaways." },
+            { q: "Detaching hooks?", a: "Where persons are wound, Indian rules call for a detaching hook between rope and cage, with a detaching bell or plate above it; friction winders are excepted. In US practice, tapered guides on a Koepe wedge an overrunning conveyance until the ropes slip on the wheel. Above the top landing, every winding shaft has dogs, or sprung guides, to catch a conveyance that overwinds." },
+            { q: "Winder protection?", a: "Every engine needs a depth indicator and brakes that hold the load. Where persons are wound, an automatic contrivance must prevent overspeeding and overwinding, tested regularly with the brakes, and a recording speed indicator is fitted. US practice adds slip detectors on friction hoists, and a synchronizer corrects the indicator for rope creep." },
+            { q: "Rope haulage devices?", a: "On rope-hauled inclines: a stop-block at the top, a runaway switch below it, a back-stay or drag behind ascending tubs (automatic catches on endless-rope haulage), and safety hooks or jazz-rails against forward runaways." },
           ],
           codex: {
             id: "u8-winding",
             title: "Winding & haulage safety",
-            bullets: ["Koepe: no slip while T₁/T₂ ≤ e^(μθ)", "Tail rope balances head-rope weight", "Drum winders: detaching hook + bell plate", "Koepe: overwind arrestors, crash beams", "Overwind/overspeed protection, brake tests, rope examination", "Haulage: drags, stop blocks, runaway switches, catch props"],
+            bullets: ["Koepe: friction drive; slip once T₁/T₂ (with acceleration) reaches e^(μθ)", "Design checks use a cautious μ ≈ 0.2", "Tail rope balances rope weight; payload is the main imbalance", "Grip: clean dry treads, special dressings one rope at a time, equal grooves", "Slip detectors; synchronizer corrects for creep", "Drum winders: detaching hook; friction winders exempt", "Haulage: stop-block, runaway switch, drag or back-stay, jazz-rails"],
             formulas: [
-              { expr: "T₁/T₂ ≤ e^(μθ)", meaning: "Euler–Eytelwein capstan condition" },
+              { expr: "T₁/T₂ ≤ e^(μθ)", meaning: "No-slip condition on a friction drive" },
               { expr: "a_max = g(L·M₂ − M₁)/(M₁ + L·M₂)", meaning: "Max acceleration before slip, L = e^(μθ)" },
             ],
             tags: ["winding", "Koepe", "haulage"],
           },
+          flow: U8L6_FLOW,
+          flowSummary: [
+            "A Koepe wheel lifts by friction: the rope slips once the tight-to-slack tension ratio, including acceleration, reaches e^(μθ), so designers assume a cautious μ.",
+            "Tail ropes balance the rope weight; clean dry treads, careful dressing and equal grooves keep the grip, and slip detectors stop the winder when the rope and wheel part company.",
+            "Man-winding drum winders carry detaching hooks and friction winders are excepted; on a Koepe, tapered guides and slip (US practice) limit an overtravel. Inclines need stop-blocks, runaway switches and a drag behind ascending sets.",
+          ],
         },
         {
           kind: "sim",
@@ -639,7 +650,7 @@ export const U8: Unit = {
           sim: "u8-koepe",
           start: { Q: 30 },
           goal: { text: "Payload 30 t with slip margin ≥ 1.1", test: (p, o) => p.Q === 30 && o.margin >= 1.1 },
-          insight: "Heavier conveyances (counter-mass), a better lining or a deflection sheave for more wrap — not just gentler acceleration — make heavier payloads possible.",
+          insight: "Heavier conveyances (counter-mass), a better lining or a hoist arrangement with more wrap — not just gentler acceleration — make heavier payloads possible.",
           concept: "Koepe slip",
         },
         {
@@ -663,20 +674,20 @@ export const U8: Unit = {
           target: ["T₁/T₂", "≤", "e^(μθ)"],
           distractors: ["μθ", "≥", "e^(−μθ)"],
           formula: { expr: "T₁/T₂ ≤ e^(μθ)", meaning: "No-slip condition on a friction drive.", vars: "μ tread friction · θ wrap (rad)" },
-          concept: "Euler capstan",
+          concept: "Friction-drive limit",
         },
         {
           kind: "numeric",
           title: "Slip check",
-          problem: "Payload 20 t, skips 20 t each, balanced rope 10 t per side, acceleration 0.8 m/s², μ = 0.25, wrap 180°.",
+          problem: "Payload 20 t, skips 30 t each, balanced rope 10 t per side, acceleration 0.8 m/s², design μ = 0.2, wrap 180°.",
           givens: [
-            { sym: "M1", label: "tight-side mass", value: 50, unit: "t" },
-            { sym: "M2", label: "slack-side mass", value: 30, unit: "t" },
+            { sym: "M1", label: "tight-side mass", value: 60, unit: "t" },
+            { sym: "M2", label: "slack-side mass", value: 40, unit: "t" },
             { sym: "a", label: "acceleration", value: 0.8, unit: "m/s²" },
           ],
           steps: [
-            { prompt: "T₁/T₂", answer: koepe({ Q: 20, skip: 20, rope: 10, a: 0.8, mu: 0.25, wrap: 180 }).ratio, unit: "", hint: "M1*(9.81+a)/(M2*(9.81-a))", explain: "≈ 1.96." },
-            { prompt: "Limit e^(μπ)", answer: Math.exp(0.25 * Math.PI), unit: "", hint: "exp(0.25*pi)", explain: "≈ 2.19 → margin 1.12, no slip." },
+            { prompt: "T₁/T₂", answer: koepe({ Q: 20, skip: 30, rope: 10, a: 0.8, mu: 0.2, wrap: 180 }).ratio, unit: "", hint: "M1*(9.81+a)/(M2*(9.81-a))", explain: "≈ 1.77." },
+            { prompt: "Limit e^(μπ)", answer: Math.exp(0.2 * Math.PI), unit: "", hint: "exp(0.2*pi)", explain: "≈ 1.87 → margin about 1.06, no slip. With 20 t skips it would slip." },
           ],
           concept: "Koepe numerical",
         },
@@ -684,10 +695,10 @@ export const U8: Unit = {
           kind: "crisis",
           title: "Overwind on the drum winder",
           alarm: "OVERWIND — MAN-RIDING CAGE, No. 1 SHAFT",
-          scenario: "A drum winder's cage overran the top landing; the detaching hook engaged in the bell plate and the cage is held on the catch. Four persons are inside.",
+          scenario: "A drum winder's cage overran the top landing; the detaching hook released the rope at the bell plate and the cage is held above the landing. Four persons are inside.",
           seconds: 45,
           telemetry: [
-            { label: "Cage", value: "Held on hook", tone: "warn" },
+            { label: "Cage", value: "Held by the dogs", tone: "warn" },
             { label: "Rope", value: "Detached", tone: "warn" },
             { label: "Persons", value: "4", tone: "crit" },
           ],
@@ -696,22 +707,205 @@ export const U8: Unit = {
               label: "Immediate",
               prompt: "First action?",
               options: [
-                { text: "Keep winding stopped, secure the cage, and safely release the persons from the cage via a planned rescue", correct: true, why: "The cage is held; prevent any further movement." },
-                { text: "Lower the cage on the brake immediately", why: "The rope is detached; nothing holds the cage except the hook." },
-                { text: "Re-attach the rope and continue winding", why: "Equipment must be examined first." },
+                { text: "Keep the winder stopped and get the persons out while the dogs hold the cage", correct: true, why: "With the rope detached, the dogs or sprung guides above the landing are what hold the cage." },
+                { text: "Lower the cage on the winder brake to the landing straight away", why: "The rope is detached from the cage, so the brake no longer controls it." },
+                { text: "Re-attach the rope to the cage and carry on winding the shift", why: "The rope must first be recapped: that is required after every overwind." },
               ],
             },
             {
               label: "Statutory",
               prompt: "Before winding resumes?",
               options: [
-                { text: "Report the overwind as required, examine the winder, controller, brakes and detaching hook, investigate the cause, and resume only after the installation is certified safe", correct: true, why: "Overwinds are reportable; examination precedes restart." },
-                { text: "Resume after a quick visual check", why: "The cause is unknown." },
+                { text: "Recap the rope before winding resumes", correct: true, why: "A drum-winder rope must be recapped after every overwind." },
+                { text: "Resume after a careful look over the rope and hook", why: "A look is not enough: the rope must be recapped after every overwind." },
               ],
             },
           ],
-          debrief: "Detaching hooks saved the cage; the overwind protection that should have prevented it must be found and fixed.",
+          debrief: "The detaching hook freed the cage from the rope and the dogs held it; the overwind protection that should have stopped it must be found and fixed.",
           concept: "Overwind response",
+        },
+        {
+          kind: "theory",
+          title: "The winding rulebook",
+          lines: [
+            "Where persons are wound, an automatic contrivance prevents overspeed and overwind; the banksman loads riders only once its indicator shows it engaged.",
+            "Brakes hold against full engine torque, and one stays on unless held off; the rope is regulated from its steel to its service life and certificate, and drum-winder ropes are recapped.",
+            "Examinations run from frequent brake and suspension-gear checks to slow, cleaned-rope passes; nobody works in the shaft while winding goes on, except as the work needs.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Who may drive the winder?", a: "Only the appointed winding engineman, whose name and shift are posted in the engine room. A different competent person may be allowed to drive it in an emergency. Nobody without authority may go into the winding engine room." },
+            { q: "What must a man-riding cage have?", a: "A complete roof, sides closed in so nobody can project from them, a rigid hand-bar, gates or fences that cannot open outwards or open by accident, and a means of communication. The manager fixes how many may ride, and the number is posted at the shaft top, bottom and every inset." },
+            { q: "What changes in a sinking shaft?", a: "Sinking shafts have their own rules: detaching hooks once the shaft is deep enough, overhead cover and guides in deeper shafts, two signalling means that are examined regularly, a cover at the top and, in deeper shafts, protective cover over those at the bottom, and secured scaffolds." },
+          ],
+          codex: {
+            id: "u8-winding-law",
+            title: "Winding: coal mine regulations",
+            bullets: [
+              "Automatic contrivance vs overspeed and overwind; tested regularly in two ways",
+              "Banksman loads riders only when the contrivance indicator shows engaged",
+              "Bell near the top; a marked slow-down point before the end of a man wind",
+              "Brakes hold full torque; one on unless held off; power-operated brakes apply on power failure",
+              "Rope: cold-drawn steel, no splices, non-spinning where persons ride without guides, certificate, spare where persons are wound",
+              "Fixed rope life, extended only by the Regional Inspector's written order",
+              "Drum winders: recap at intervals and after every overwind",
+              "Layered examinations; a dangerous defect stops the winder",
+              "Two independent signal systems, one electrical; posted code; riders' signals by banksman or onsetter",
+              "No shaft work while winding, except as the work needs; pairs, belts, cover",
+            ],
+            tags: ["winding", "CMR", "statutory"],
+            sims: ["u8-koepe"],
+          },
+          flow: U8L6_S6_FLOW,
+          flowSummary: [
+            "Where persons ride, an automatic contrivance stops overspeed and overwind, and the banksman waits for its indicator before loading the cage.",
+            "Winder brakes hold full torque and one stays on unless held off; ropes are regulated from material to service life, and drum-winder ropes are recapped after every overwind.",
+            "Layered examinations catch defects, signals are doubled, and nobody works in the shaft while winding goes on except as the work needs.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 8.7 (Phase 16 gap lesson g-machinery; no fitting sim) */
+    {
+      id: "u8-l7",
+      unitId: "u8",
+      title: "Mine Machinery: Belts, Locomotives, Ropes & Air",
+      subtitle: "How each machine fails, and what guards it",
+      stages: [
+        {
+          kind: "theory",
+          title: "Every machine has a way to hurt you",
+          lines: [
+            "A belt is driven by friction over its drive pulley; when it slips, the heat can ignite spilled coal, so slip, sequence and pull-cord controls stop it.",
+            "Locomotive runaways start with brakes, couplings and protection that has been jumpered out; dynamic braking turns the motors into generators on long grades.",
+            "Wire rope life depends strongly on bending over sheaves and on how well the grooves fit; air receivers need a safety valve, a gauge and a hydraulic test.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What must stop a belt automatically?", a: "Indian rules list three conditions: excessive friction between the belt and a drum, roller or other obstruction (often from spillage), a broken belt, and fire or heating on or near the belt." },
+            { q: "Why guard the pulleys?", a: "In the US record most conveyor victims were pulled into head, tail or terminal pulleys while cleaning spillage. Indian rules require dangerous moving parts to be fenced and forbid cleaning or lubricating machinery in motion where there is risk of injury." },
+            { q: "Why is a big head sheave kind to a rope?", a: "Bending stress in the wires falls as the sheave diameter grows relative to the rope, and the head sheave causes about two-thirds of the bends in a hoisting cycle, so a larger head sheave alone can add significant rope life." },
+          ],
+          codex: {
+            id: "u8-machinery",
+            title: "Mine machinery safety",
+            bullets: [
+              "Belt drive = friction: lagging and wrap reduce the tension needed",
+              "Belt slip → heat → fire: slip switch stops the drive",
+              "Belts in series: sequence control and interlock",
+              "Pull cord along the whole length; pre-start warning alarm",
+              "Auto-stop on excessive friction, belt breakage, fire or heating",
+              "Belt code of practice to the Regional Inspector before installation",
+              "Locomotives: dynamic braking; never jumper out a no-voltage relay; couplings cause runaways",
+              "Ropes: larger D/d → longer life (unless wear or corrosion limit it); grooves neither too small nor too large",
+              "Air receiver: safety valve + gauge + hydraulic test; clean intake air",
+            ],
+            tags: ["machinery", "conveyor", "locomotive", "rope", "compressor"],
+            sims: ["u8-koepe"],
+          },
+          flow: U8L7_FLOW,
+          flowSummary: [
+            "A belt is driven by friction, so slip makes heat that can start a fire; slip switches, sequence interlocks, pull cords and a pre-start alarm protect it.",
+            "Runaways start with brakes, couplings and defeated protection; dynamic braking uses the motors as generators on long grades.",
+            "Ropes wear out by bending over small sheaves and in badly sized grooves; an air receiver must keep its safety valve, gauge and hydraulic test.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 8.8 (Phase 16 gap lesson g-survey-instruments; no fitting sim) */
+    {
+      id: "u8-l8",
+      unitId: "u8",
+      title: "Levelling & Tacheometry",
+      subtitle: "Heights from a horizontal line of sight",
+      stages: [
+        {
+          kind: "theory",
+          title: "A level gives height differences from a horizontal sight",
+          lines: [
+            "A level gives a horizontal line of sight; the difference between two staff readings is the difference in height, and the smaller reading marks the higher point.",
+            "Long lines are carried forward through turning points; the level book's arithmetic check proves the sums, and closing on a bench mark tests the field work.",
+            "A tacheometer reads distance and height from the staff intercept between two stadia hairs plus the vertical angle, which suits rough ground and quick topographic work.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Rise and fall, or height of instrument?", a: "Both reduce the same readings. Rise and fall compares each reading with the one before; height of instrument adds the backsight to a known level to get the line of sight's level, then subtracts each later reading from it. The rise-and-fall book is checked by three totals that must agree." },
+            { q: "Which errors are the personal ones?", a: "A staff out of plumb (always reads high), an off-centre bubble, parallax from poor focusing, reading against the wrong hair, and booking slips such as an inverted reading entered without its minus sign." },
+            { q: "When do curvature and refraction matter?", a: "Only on long sights. Curvature makes readings too large, refraction cuts that by about a seventh, and both are minimised by equal backsight and foresight lengths or by simultaneous reciprocal observations." },
+          ],
+          codex: {
+            id: "u8-levelling",
+            title: "Levelling & tacheometry",
+            bullets: [
+              "Lower point → larger staff reading (one set-up)",
+              "Height difference = difference of staff readings (one set-up)",
+              "Turning point: foresight from one set-up, backsight from the next; must be firm",
+              "Check: ΣBS − ΣFS = ΣRise − ΣFall = last RL − first RL (arithmetic only)",
+              "Field check: close on a known BM or return to the starting one",
+              "Tilted staff reads high: rock it, take the lowest reading",
+              "Balance sights; reciprocal levelling across rivers largely cancels curvature, refraction, collimation",
+              "Stadia: D = Ks + C; anallactic lens makes C = 0",
+            ],
+            formulas: [
+              { expr: "ΣBS − ΣFS = ΣRise − ΣFall = Last RL − First RL", meaning: "Arithmetic check of a level book" },
+              { expr: "D = Ks + C", meaning: "Stadia equation, horizontal sight (K = f/i)" },
+            ],
+            tags: ["survey", "levelling", "tacheometry"],
+            sims: ["u8-bowditch"],
+          },
+          flow: U8L8_FLOW,
+          flowSummary: [
+            "A level gives a horizontal line of sight: a smaller staff reading means a higher point, and long lines are carried through firm turning points.",
+            "The arithmetic check proves the level book's sums; closing on a bench mark is what tests the field work, where a tilted staff and an off-centre bubble are typical personal errors.",
+            "Balanced or reciprocal sights minimise curvature, refraction and collimation errors; a tacheometer reads distance from the stadia intercept.",
+          ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 8.9 (Phase 16 gap lesson g-mine-plans; no fitting sim) */
+    {
+      id: "u8-l9",
+      unitId: "u8",
+      title: "Mine Plans & Sections",
+      subtitle: "What the law makes a mine draw, and why",
+      stages: [
+        {
+          kind: "theory",
+          title: "A mine plan is a safety record",
+          lines: [
+            "Distances to old workings, water and a neighbour's boundary are measured on the plans, and an old map outline may not match the real workings, so the law makes plans accurate, current and certified.",
+            "Every mine keeps surface, underground, ventilation, joint survey, geological and water-danger plans, with vertical sections for opencast mines and, where required, steep seams.",
+            "The surveyor prepares and certifies each plan and the manager countersigns; the owner, agent and manager stay responsible, and the plans stay at the mine.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "What must every plan show?", a: "The mine's name, the owner and the plan's purpose; true north, or the magnetic meridian with its date; a drawn, subdivided scale; the standard conventions from the regulations' Schedule; and an abstract of statutory restrictions. Survey stations sit on the Survey of India national grid." },
+            { q: "What goes on the underground plan?", a: "The workings; boreholes and shafts with depths; drifts, goaf, fire-stoppings, water-dams, pumping stations and haulage roads; nearby surface features; dip; seam sections; rolls, washouts, dykes and faults with their throw and hade; and an abstract of statutory restrictions. Spot levels run along haulage roads." },
+            { q: "What happens when a mine closes?", a: "The plans are brought up to date first (or, if closure was beyond the owner's control, marked as not up to date), and the owner sends two true copies of the main plans and sections to the Chief Inspector, showing a shaft's bearing and distance from a revenue pillar or other permanent mark, the water-dams and the spot levels at the ends of the workings." },
+          ],
+          codex: {
+            id: "u8-mine-plans",
+            title: "Mine plans & sections",
+            bullets: [
+              "Plans: surface, underground, ventilation, joint survey, geological, water-danger (+ vertical sections: opencast; steep seams as required)",
+              "Every plan: name, owner, purpose; true north or dated magnetic meridian; scale bar; Schedule conventions; statutory restrictions",
+              "Stations tied to the Survey of India national grid",
+              "All levels to one permanent surface bench mark (height above MSL shown)",
+              "Update: dotted line through face ends, dated; surveyor certifies, manager countersigns",
+              "Owner, agent, manager remain responsible for accuracy",
+              "Doubt before depillaring or on reopening/change of ownership → plans prepared afresh first",
+              "Plans stay at the mine office unless the Regional Inspector approves or a true copy stays",
+              "Abandonment: two true copies to the Chief Inspector, tied to a permanent surface mark",
+            ],
+            tags: ["survey", "plans", "CMR"],
+            sims: ["u8-bowditch"],
+          },
+          flow: U8L9_FLOW,
+          flowSummary: [
+            "An old map outline may not match the real workings, so the law makes a mine's plans accurate, current, certified and kept at the mine.",
+            "Each mine keeps surface, underground, ventilation, joint survey, geological and water-danger plans, all tied to the national grid and one surface bench mark.",
+            "The surveyor certifies and the manager countersigns, but the owner, agent and manager stay responsible; any doubt before depillaring means fresh plans first.",
+          ],
         },
       ],
     },
@@ -738,7 +932,7 @@ export const U8: Unit = {
       {
         kind: "predict",
         title: "Wrap angle",
-        scenario: "A deflection sheave raises the Koepe wrap from 180° to 200°.",
+        scenario: "A different hoist arrangement raises the Koepe wrap from 180° to 200°.",
         sim: "u8-koepe",
         before: { wrap: 180, Q: 25 },
         after: { wrap: 200, Q: 25 },
@@ -776,7 +970,7 @@ export const U8: Unit = {
         cards: [
           { text: "Error in a Weisbach triangle is multiplied by b/c.", truth: true, why: "β = (b/c)α." },
           { text: "IS apparatus works by containing an internal explosion.", truth: false, why: "That is FLP; IS limits energy." },
-          { text: "Koepe winders use detaching hooks.", truth: false, why: "Drum winders do; Koepe ropes are continuous." },
+          { text: "Koepe winders use detaching hooks.", truth: false, why: "Friction winders are excepted from the detaching-hook rule." },
           { text: "Restricted neutral earthing limits earth-fault current.", truth: true, why: "Via a neutral resistor." },
           { text: "Stokes' law: settling velocity ∝ d².", truth: true, why: "Laminar regime." },
           { text: "Bowditch adjustment removes systematic angular errors.", truth: false, why: "It only distributes misclosure." },

@@ -10432,6 +10432,862 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l6-winding-law": {
+    "cmr-2017": [
+      {
+        "excerpt": "prevent the descending cage from being landedat the pit bottom",
+        "location": "Reg. 81(10)(a), PDF p. 46"
+      },
+      {
+        "excerpt": "control the movement of the ascending cage",
+        "location": "Reg. 81(10)(a), PDF p. 46"
+      },
+      {
+        "excerpt": "by raising each cage or other means of conveyance, in",
+        "location": "Reg. 81(10)(c)(i), PDF p. 46"
+      },
+      {
+        "excerpt": "by attempting to land the descending cage at excessive",
+        "location": "Reg. 81(10)(c)(ii), PDF p. 46"
+      },
+      {
+        "excerpt": "shall be fully engaged, either automatically or by the winding engineman",
+        "location": "Reg. 81(10)(d), PDF p. 46"
+      },
+      {
+        "excerpt": "The banksman shall not allow any person to enter a cage",
+        "location": "Reg. 81(10)(e), PDF p. 46"
+      },
+      {
+        "excerpt": "an automatic device that will ring a bell in the engine room",
+        "location": "Reg. 79(7), PDF p. 44"
+      },
+      {
+        "excerpt": "a point shall be fixed and marked on the indicator of the engine",
+        "location": "Reg. 81(11), PDF p. 46"
+      },
+      {
+        "excerpt": "shall hold such cages or other means of conveyance when the maximum torque",
+        "location": "Reg. 79(5)(a), PDF p. 43"
+      },
+      {
+        "excerpt": "the brake remains at the 'on' position except when operated",
+        "location": "Reg. 79(5)(b), PDF p. 44"
+      },
+      {
+        "excerpt": "applied automatically at all times if the power supply fails",
+        "location": "Reg. 79(5)(c), PDF p. 44"
+      },
+      {
+        "excerpt": "not for lowering the cage or other means of conveyance",
+        "location": "Reg. 79(5)(d), PDF p. 44"
+      },
+      {
+        "excerpt": "every winding rope shall be made of cold drawn steel wire",
+        "location": "Reg. 85(2)(a), PDF p. 49"
+      },
+      {
+        "excerpt": "No rope which has been spliced shall be used for winding purposes",
+        "location": "Reg. 85(2)(c), PDF p. 49"
+      },
+      {
+        "excerpt": "no rope other than a rope of non-spinning type shall be used",
+        "location": "Reg. 85(2)(b), PDF p. 49"
+      },
+      {
+        "excerpt": "less than ten times the maximum static load",
+        "location": "Reg. 85(2)(d), PDF p. 49"
+      },
+      {
+        "excerpt": "at least one spare winding rope",
+        "location": "Reg. 85(2)(e), PDF p. 49"
+      },
+      {
+        "excerpt": "a certificate showing its breaking load, quality, construction and diameter",
+        "location": "Reg. 85(3)(a), PDF p. 49"
+      },
+      {
+        "excerpt": "No winding rope which has been in use for more than three and half years",
+        "location": "Reg. 85(4)(a), PDF p. 49"
+      },
+      {
+        "excerpt": "he may, by an order in writing and subject to such conditions",
+        "location": "Reg. 85(4)(a) proviso, PDF p. 49"
+      },
+      {
+        "excerpt": "accompanied by a copy of the entries",
+        "location": "Reg. 85(4)(b)–(c), PDF p. 49"
+      },
+      {
+        "excerpt": "every rope shall be recapped once at least",
+        "location": "Reg. 85(6)(a), PDF p. 50"
+      },
+      {
+        "excerpt": "shall be opened and its internal condition examined",
+        "location": "Reg. 85(6)(b), PDF p. 50"
+      },
+      {
+        "excerpt": "the attachment of the winding rope to the drum, the depth indicator",
+        "location": "Reg. 88(1)(a), PDF p. 51"
+      },
+      {
+        "excerpt": "the rope shall be cleaned of any encrusted dirt and grease",
+        "location": "Reg. 88(1)(c), PDF p. 51"
+      },
+      {
+        "excerpt": "any reduction in the circumference of the rope",
+        "location": "Reg. 88(1)(c), PDF p. 51"
+      },
+      {
+        "excerpt": "wear, corrosion, brittleness and fracture",
+        "location": "Reg. 88(1)(c), PDF p. 51"
+      },
+      {
+        "excerpt": "the winding engine as to the condition of its internal parts",
+        "location": "Reg. 88(1)(d), PDF p. 51"
+      },
+      {
+        "excerpt": "the winding installation shall not be used until such weakness or defect is remedied",
+        "location": "Reg. 88(3), PDF p. 51"
+      },
+      {
+        "excerpt": "Two independent and efficient means shall be provided",
+        "location": "Reg. 80(2)(a), PDF p. 44"
+      },
+      {
+        "excerpt": "one of such system shall be by electrical means",
+        "location": "Reg. 80(2)(a), PDF p. 44"
+      },
+      {
+        "excerpt": "another effective means of two way communication",
+        "location": "Reg. 80(7), PDF p. 44"
+      },
+      {
+        "excerpt": "A printed copy of the code of signals",
+        "location": "Reg. 80(4), PDF p. 44"
+      },
+      {
+        "excerpt": "No person other than the banksman or onsetter shall give any signals",
+        "location": "Reg. 80(5), PDF p. 44"
+      },
+      {
+        "excerpt": "except where winding is necessary for the same",
+        "location": "Reg. 90(3)(a), PDF p. 52"
+      },
+      {
+        "excerpt": "shall warn the banksman and the winding engineman",
+        "location": "Reg. 90(3)(b), PDF p. 52"
+      },
+      {
+        "excerpt": "accompanied by at least one other person",
+        "location": "Reg. 90(3)(c), PDF p. 52"
+      },
+      {
+        "excerpt": "safety belts of a type approved by the Chief Inspector",
+        "location": "Reg. 90(3)(c), PDF p. 52"
+      },
+      {
+        "excerpt": "protected by a suitable covering from objects falling from above",
+        "location": "Reg. 90(3)(d), PDF p. 52"
+      },
+      {
+        "excerpt": "any other competent person may be permitted to operate",
+        "location": "Reg. 76(3), PDF p. 42"
+      },
+      {
+        "excerpt": "No unauthorised person shall enter or be allowed, in a winding engine",
+        "location": "Reg. 91(1), PDF p. 52"
+      },
+      {
+        "excerpt": "provided with a rigid hand-bar",
+        "location": "Reg. 81(14)(a), PDF p. 46"
+      },
+      {
+        "excerpt": "Gates or fences shall not open outwards",
+        "location": "Reg. 81(14)(a)(iv), PDF p. 47"
+      },
+      {
+        "excerpt": "Not more than such number of persons as may be authorised by the manager",
+        "location": "Reg. 81(15), PDF p. 47"
+      },
+      {
+        "excerpt": "Winding in sinking shafts",
+        "location": "Reg. 84, PDF p. 47"
+      },
+      {
+        "excerpt": "the scaffold or platform shall be secured to the sides of the shaft",
+        "location": "Reg. 84(11)(i), PDF p. 49"
+      }
+    ]
+  },
+  "u8-l6": {
+    "usbm-ofr71-9": [
+      {
+        "excerpt": "the rope passes over a driving wheel, and the friction between",
+        "location": "Introduction, PDF p. 34"
+      },
+      {
+        "excerpt": "passed about 180 degrees or more around the drive wheel",
+        "location": "PDF p. 34"
+      },
+      {
+        "excerpt": "depth limit beyond which a single-rope hoist cannot be applied",
+        "location": "PDF p. 34"
+      },
+      {
+        "excerpt": "the ropes share the conveyance and cargo weight",
+        "location": "PDF p. 34"
+      },
+      {
+        "excerpt": "only the product weight unbalances the system",
+        "location": "PDF p. 40"
+      },
+      {
+        "excerpt": "it is important that the tension in the hoist rope be controlled",
+        "location": "PDF p. 40"
+      },
+      {
+        "excerpt": "provide a higher coefficient of friction than is possible with steel-on-steel",
+        "location": "PDF p. 40"
+      },
+      {
+        "excerpt": "grooves be checked periodically and remachined",
+        "location": "Koepe wheels, PDF p. 73"
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "The drive is transmitted to the hoist by friction between the rope and groove.",
+        "location": "Koepe hoist, PDF p. 69"
+      },
+      {
+        "excerpt": "the conveyance and counterweight are suspended from each end of the hoist rope",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "with less inertia",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "the main function of tail ropes is to maintain the proper",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "Rope slip occurs when the dynamic ratios",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "The dynamic ratios should be used for investigation of rope slip.",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "which is a conservative figure to minimize any risk of rope slip",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "arc of contact of the rope with the Koepe wheel depends",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "Critical slip ratios",
+        "location": "Table 10, PDF p. 71 (list of tables p. 5)"
+      },
+      {
+        "excerpt": "protection by rope slip from the hazards of conveyance jamming",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "Rope creep, as distinct from rope slip, is always present",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "resets the pointer of the indicator",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "Ropes of Koepe hoists cannot be cut off",
+        "location": "PDF p. 78"
+      },
+      {
+        "excerpt": "Drags are used on ascending grades to derail the last car",
+        "location": "Haulage on grades, PDF p. 30"
+      }
+    ],
+    "usbm-ofr7-76": [
+      {
+        "excerpt": "combined weight per foot must equal the combined weight per foot",
+        "location": "6.2 tail ropes, PDF p. 158"
+      },
+      {
+        "excerpt": "Tapered guides are used mainly with friction hoists.",
+        "location": "3.2 safety controls, PDF p. 70"
+      },
+      {
+        "excerpt": "tension increases until the ropes slip on the drive wheel",
+        "location": "PDF p. 70"
+      },
+      {
+        "excerpt": "Problems causing slack ropes on friction hoists tend to be self-limiting",
+        "location": "3.2.4, PDF p. 74"
+      },
+      {
+        "excerpt": "serious heat and wear damage to the hoist ropes and the drive wheel",
+        "location": "3.2.5, PDF p. 76"
+      },
+      {
+        "excerpt": "if the rope speed is not equal to the drive-wheel speed",
+        "location": "3.2.5, PDF p. 76"
+      },
+      {
+        "excerpt": "Disconnect the tachometer drive",
+        "location": "3.2.5, PDF p. 76"
+      },
+      {
+        "excerpt": "In normal practice slip rarely occurs, except maybe during an emergency stop",
+        "location": "4.1, PDF p. 84"
+      },
+      {
+        "excerpt": "otherwise the coefficient of friction may be reduced and the rope may slip",
+        "location": "4.3, PDF p. 101"
+      },
+      {
+        "excerpt": "If regular oil or grease lubricants are used on these areas",
+        "location": "5.5, PDF p. 148"
+      },
+      {
+        "excerpt": "apply the lubricant to one rope at a time",
+        "location": "PDF p. 148"
+      },
+      {
+        "excerpt": "after a few hours' operation the lubricant dries enough",
+        "location": "PDF p. 148"
+      },
+      {
+        "excerpt": "Failures of tail ropes can lead to loss of conveyance control.",
+        "location": "6.2, PDF p. 158"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Except in friction winders, there shall be provided between the rope",
+        "location": "Reg. 81(7), PDF p. 46"
+      },
+      {
+        "excerpt": "detaching-bell or plate",
+        "location": "Reg. 81(8), PDF p. 46"
+      },
+      {
+        "excerpt": "Except in friction winder, the end of the rope shall be securely fixed",
+        "location": "Reg. 79(3), PDF p. 43"
+      },
+      {
+        "excerpt": "Except in friction winders, at the top of every shaft where cages are used",
+        "location": "Reg. 80(10)(a), PDF p. 45"
+      },
+      {
+        "excerpt": "in the event of an overwind shall be provided, or the guides",
+        "location": "Reg. 80(9), PDF p. 45"
+      },
+      {
+        "excerpt": "effective automatic contrivance to prevent overspeeding and overwinding",
+        "location": "Reg. 81(10)(a), (c), PDF p. 46"
+      },
+      {
+        "excerpt": "the engine shall be fitted with an automatically recording speed indicator",
+        "location": "Reg. 81(9), PDF p. 46"
+      },
+      {
+        "excerpt": "Every engine shall be equipped with a reliable depth-indicator",
+        "location": "Reg. 79(7), PDF p. 44"
+      },
+      {
+        "excerpt": "when the maximum torque is applied in either direction",
+        "location": "Reg. 79(5)(a), PDF p. 43"
+      },
+      {
+        "excerpt": "also after every overwind",
+        "location": "Reg. 85(6)(a), PDF p. 50"
+      },
+      {
+        "excerpt": "at least one stop-block or other effective contrivance to arrest tubs",
+        "location": "Reg. 92(4)(a), PDF p. 52"
+      },
+      {
+        "excerpt": "run away switch or other effective contrivance below the first stop-block",
+        "location": "Reg. 92(4)(b), PDF p. 52"
+      },
+      {
+        "excerpt": "a back-stay, drag or other suitable contrivance for preventing the tub",
+        "location": "Reg. 92(4)(c), PDF p. 53"
+      },
+      {
+        "excerpt": "suitable automatic catches or other effective contrivances are provided",
+        "location": "Reg. 92(4)(c) proviso, PDF p. 53"
+      },
+      {
+        "excerpt": "safety hooks, jazz-rails or other suitable contrivances to prevent runaway",
+        "location": "Reg. 92(4)(d), PDF p. 53"
+      },
+      {
+        "excerpt": "where a winding engine is used for the purpose of lowering or raising persons",
+        "location": "Reg. 81(1), PDF p. 45"
+      },
+      {
+        "excerpt": "shall securely fix the drag or back-stay or cause it to be so fixed",
+        "location": "Reg. 57(10), PDF p. 33"
+      }
+    ]
+  },
+  "u8-l7": {
+    "usbm-ic8506": [
+      {
+        "excerpt": "the frictional heat may set spilled coal or lubricants on fire",
+        "location": "Conveyor operation, PDF p. 52"
+      },
+      {
+        "excerpt": "rubber lagged to improve friction",
+        "location": "Belt conveyors, PDF p. 53"
+      },
+      {
+        "excerpt": "The higher the coefficient of friction and the larger the angle of wrap",
+        "location": "PDF p. 53"
+      },
+      {
+        "excerpt": "Schedule 28 for fire resistance can be ignited",
+        "location": "Protective belt controls, PDF p. 54"
+      },
+      {
+        "excerpt": "a centrifugal switch",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "If one flight of a system fails to operate",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "a roof fall will actuate the switch and stop the belt",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "Emergency stop controls permit a quick stop from any point",
+        "location": "PDF p. 54"
+      },
+      {
+        "excerpt": "Most victims were pulled into belt terminals or head or tail pieces",
+        "location": "PDF p. 52"
+      },
+      {
+        "excerpt": "Belt training is the procedure of making a belt run true",
+        "location": "PDF p. 53"
+      },
+      {
+        "excerpt": "Breakage and accidental uncoupling cause runaways",
+        "location": "Rolling stock, PDF p. 27"
+      },
+      {
+        "excerpt": "the no-voltage relay after power failure or cutoff may cause a runaway",
+        "location": "Trolley locomotives, PDF p. 22"
+      },
+      {
+        "excerpt": "All protective devices should be replaced after failure and not jumpered out",
+        "location": "PDF p. 22"
+      },
+      {
+        "excerpt": "the motors act as generators",
+        "location": "PDF p. 22"
+      },
+      {
+        "excerpt": "Dynamic braking saves brakeshoes and tires",
+        "location": "PDF p. 22"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "shall be suited to the diameter of the rope",
+        "location": "Reg. 78(5), PDF p. 43"
+      },
+      {
+        "excerpt": "sequential control and sequential interlock shall be provided",
+        "location": "Reg. 97(1)(d), PDF p. 56"
+      },
+      {
+        "excerpt": "stopped from any place along the entire length of the conveyor",
+        "location": "Reg. 97(1)(e), PDF p. 56"
+      },
+      {
+        "excerpt": "Audio-visual pre-start warning alarm shall also be provided",
+        "location": "Reg. 97(5), PDF p. 56"
+      },
+      {
+        "excerpt": "the manager shall formulate a code of practice for safe installation",
+        "location": "Reg. 97(6), PDF p. 56"
+      },
+      {
+        "excerpt": "in case of excessive friction between the belt and the drum",
+        "location": "Reg. 97(10)(a), PDF p. 57"
+      },
+      {
+        "excerpt": "in case of breakage of the belt",
+        "location": "Reg. 97(10)(b), PDF p. 57"
+      },
+      {
+        "excerpt": "in case of fire or heating in the belt conveyor",
+        "location": "Reg. 97(10)(c), PDF p. 57"
+      },
+      {
+        "excerpt": "obviate any risk of fire, bursting, explosion or collapse",
+        "location": "Reg. 210(1), PDF p. 106"
+      },
+      {
+        "excerpt": "shall be fitted with a safety valve and an air gauge",
+        "location": "Reg. 210(2), PDF p. 107"
+      },
+      {
+        "excerpt": "subject it to a hydraulic test",
+        "location": "Reg. 210(3), PDF p. 107"
+      },
+      {
+        "excerpt": "drawn from a source free from dust and fumes",
+        "location": "Reg. 210(5), PDF p. 107"
+      },
+      {
+        "excerpt": "shall be adequately fenced by suitable guards of substantial construction",
+        "location": "Reg. 211(2), PDF p. 107"
+      },
+      {
+        "excerpt": "adjust, clean or lubricate machinery in motion",
+        "location": "Reg. 211(4), PDF p. 107"
+      },
+      {
+        "excerpt": "The manager and engineer shall both be responsible",
+        "location": "Reg. 97(9), PDF p. 57"
+      }
+    ],
+    "usbm-ofr71-9": [
+      {
+        "excerpt": "the larger the D the longer the rope life",
+        "location": "Drum and sheave diameter, PDF p. 48"
+      },
+      {
+        "excerpt": "the bending stresses in the wires",
+        "location": "PDF p. 48"
+      },
+      {
+        "excerpt": "the head sheave is responsible for 2/3 of them",
+        "location": "PDF p. 49"
+      },
+      {
+        "excerpt": "Grooves that are too small have a pinching effect on the rope",
+        "location": "Drum groove types, PDF p. 50"
+      },
+      {
+        "excerpt": "Grooves that are too large do not properly support the rope",
+        "location": "PDF p. 50"
+      }
+    ]
+  },
+  "u8-l8": {
+    "nptel-levelling": [
+      {
+        "excerpt": "finding out the separation of level lines passing through a point of known elevation",
+        "location": "Lesson 13, basic principle (module4/37)"
+      },
+      {
+        "excerpt": "Staff reading is more at a lower point and less for a higher point",
+        "location": "Lesson 13, rise and fall (module4/42)"
+      },
+      {
+        "excerpt": "make the axis of the telescope horizontal and thus the line of sight",
+        "location": "Lesson 11, salient parts (module4/5)"
+      },
+      {
+        "excerpt": "Thus, point S 1 is used as a turning point",
+        "location": "Lesson 13, procedure (module4/40)"
+      },
+      {
+        "excerpt": "firm and stable",
+        "location": "module4/40"
+      },
+      {
+        "excerpt": "The elevation of the line of sight",
+        "location": "Lesson 13, HI method (module4/44)"
+      },
+      {
+        "excerpt": "following arithmetic checks are applied to verify calculations",
+        "location": "Lesson 13 (module4/46)"
+      },
+      {
+        "excerpt": "returning to the initial bench mark",
+        "location": "Lesson 13, level net (module4/48)"
+      },
+      {
+        "excerpt": "within the prescribed limit of error",
+        "location": "module4/48"
+      },
+      {
+        "excerpt": "assuming that the error is constant per set up",
+        "location": "Example 13-3 (module4/49)"
+      },
+      {
+        "excerpt": "the staff reading obtained is greater than the correct reading",
+        "location": "Lesson 16, personal errors (module4/68)"
+      },
+      {
+        "excerpt": "the lowest reading should be taken",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "the bubble should be brought to the centre before each reading",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "entering the inverted staff reading without a minus sign",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "read against the top or bottom hair instead of the central hair",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "parallax",
+        "location": "module4/68"
+      },
+      {
+        "excerpt": "curvature of the earth always provides increase in staff reading",
+        "location": "Lesson 16, natural errors (module4/69)"
+      },
+      {
+        "excerpt": "It is usually considered to be one seventh",
+        "location": "module4/69"
+      },
+      {
+        "excerpt": "the error can be minimized through balancing of sight or reciprocal observation",
+        "location": "module4/69"
+      },
+      {
+        "excerpt": "most lines of sights in leveling are relatively short",
+        "location": "module4/70"
+      },
+      {
+        "excerpt": "Balancing of sight is to be maintained as far as possible",
+        "location": "Lesson 16, precautions (module4/77)"
+      },
+      {
+        "excerpt": "Along a river or pond",
+        "location": "Lesson 13 methods (module4/38)"
+      },
+      {
+        "excerpt": "taking the mean of the two differences in observation",
+        "location": "Lesson 15 (module4/61)"
+      },
+      {
+        "excerpt": "instrumental errors get cancelled",
+        "location": "Example 15-1 (module4/62)"
+      },
+      {
+        "excerpt": "survey work in difficult terrain where direct methods of measurements are inconvenient",
+        "location": "Lesson 23 (module7/101)"
+      },
+      {
+        "excerpt": "This is also known as tacheometer",
+        "location": "module7/110"
+      },
+      {
+        "excerpt": "two additional cross hairs",
+        "location": "module7/110"
+      },
+      {
+        "excerpt": "D = Ks + C",
+        "location": "module7/111"
+      },
+      {
+        "excerpt": "The function of the anallactic lens is to reduce the stadia constant to zero",
+        "location": "module7/114"
+      }
+    ]
+  },
+  "u8-l9": {
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "the outline of the mine does not accurately reflect the extent",
+        "location": "Site 1B, PDF p. 6"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "specify the name of the mine and of the owner",
+        "location": "Reg. 64(1)(a), PDF p. 35"
+      },
+      {
+        "excerpt": "show the true north, or the magnetic meridian",
+        "location": "Reg. 64(1)(b), PDF p. 35"
+      },
+      {
+        "excerpt": "specify a scale of the plan at least 25 centimeters long",
+        "location": "Reg. 64(1)(c), PDF p. 35"
+      },
+      {
+        "excerpt": "have an abstract of all statutory restrictions",
+        "location": "Reg. 64(1)(f), PDF p. 36"
+      },
+      {
+        "excerpt": "The conventions shown in the Schedule shall be used",
+        "location": "Reg. 64(2), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be maintained corrected up-to-date",
+        "location": "Reg. 64(4), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be brought up-to-date before such abandonment",
+        "location": "Reg. 64(4) proviso, PDF p. 36"
+      },
+      {
+        "excerpt": "relative to the survey of India national grid",
+        "location": "Reg. 64(5), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be kept available for inspection in the office at the mine",
+        "location": "Reg. 64(6), PDF p. 36"
+      },
+      {
+        "excerpt": "unless a true copy thereof has been kept therein",
+        "location": "Reg. 64(6), PDF p. 36"
+      },
+      {
+        "excerpt": "a surface plan showing every surface feature within the boundaries",
+        "location": "Reg. 65(1)(a), PDF p. 36"
+      },
+      {
+        "excerpt": "every borehole and shaft with depth",
+        "location": "Reg. 65(1)(b)(ii), PDF p. 36"
+      },
+      {
+        "excerpt": "fire- stopping or seal, water-dam",
+        "location": "Reg. 65(1)(b)(ii), PDF p. 36"
+      },
+      {
+        "excerpt": "the general direction and rate of dip of the strata",
+        "location": "Reg. 65(1)(b)(iv), PDF p. 36"
+      },
+      {
+        "excerpt": "every roll, washout, dyke and every fault with the amount and direction",
+        "location": "Reg. 65(1)(b)(vi), PDF p. 36"
+      },
+      {
+        "excerpt": "shall be shown by dotted line drawn through the ends of the working",
+        "location": "Reg. 65(1)(b), PDF p. 36"
+      },
+      {
+        "excerpt": "one or more vertical mine section or sections",
+        "location": "Reg. 65(1)(c), PDF p. 37"
+      },
+      {
+        "excerpt": "vertical mine sections showing vertical projections of mine workings at suitable intervals",
+        "location": "Reg. 65(1)(c) proviso, PDF p. 37"
+      },
+      {
+        "excerpt": "a ventilation plan, and section where necessary",
+        "location": "Reg. 65(1)(d), PDF p. 37"
+      },
+      {
+        "excerpt": "a joint survey plan",
+        "location": "Reg. 65(1)(e), PDF p. 37"
+      },
+      {
+        "excerpt": "a geological plan of the area of leasehold",
+        "location": "Reg. 65(1)(f), PDF p. 37"
+      },
+      {
+        "excerpt": "a water-danger plan and section showing",
+        "location": "Reg. 65(1)(g), PDF p. 37"
+      },
+      {
+        "excerpt": "the outline of all water-logged workings belowground",
+        "location": "Reg. 65(1)(g)(v), PDF p. 37"
+      },
+      {
+        "excerpt": "the highest flood level of the area",
+        "location": "Reg. 65(1)(g)(vii), PDF p. 37"
+      },
+      {
+        "excerpt": "Separate plans and sections for the working of every seam",
+        "location": "Reg. 65(2), PDF p. 37"
+      },
+      {
+        "excerpt": "workings in different seams or sections shall be shown in different colours",
+        "location": "Reg. 65(2) proviso, PDF p. 38"
+      },
+      {
+        "excerpt": "surface contour lines drawn at vertical intervals",
+        "location": "Reg. 65(3), PDF p. 38"
+      },
+      {
+        "excerpt": "shall also show spot levels on the floor of",
+        "location": "Reg. 65(4), PDF p. 38"
+      },
+      {
+        "excerpt": "A permanent bench-mark shall be established on the surface",
+        "location": "Reg. 65(5), PDF p. 38"
+      },
+      {
+        "excerpt": "together with its height above Mean Sea Level",
+        "location": "Reg. 65(5), PDF p. 38"
+      },
+      {
+        "excerpt": "inform the owner, agent or manager of such mine of the fact of such extension",
+        "location": "Reg. 65(8), PDF p. 38"
+      },
+      {
+        "excerpt": "give all reasonable facilities to the surveyors of its adjacent mines",
+        "location": "Reg. 65(8), PDF p. 38"
+      },
+      {
+        "excerpt": "submit to the Chief Inspector two true copies of the up-to-date plan",
+        "location": "Reg. 66(1), PDF p. 38"
+      },
+      {
+        "excerpt": "from a tri-junction or revenue pillar or from any other prominent",
+        "location": "Reg. 66(1), PDF p. 39"
+      },
+      {
+        "excerpt": "also the spot levels at the ends of the workings",
+        "location": "Reg. 66(1), PDF p. 39"
+      },
+      {
+        "excerpt": "checked, maintained and calibrated at regular intervals",
+        "location": "Reg. 67(2), PDF p. 39"
+      },
+      {
+        "excerpt": "shall be serially numbered",
+        "location": "Reg. 68(1), PDF p. 39"
+      },
+      {
+        "excerpt": "shall be prepared by or under the personal supervision of the surveyor",
+        "location": "Reg. 69(1), PDF p. 39"
+      },
+      {
+        "excerpt": "countersigned and dated by the manager on every occasion",
+        "location": "Reg. 69(2), PDF p. 39"
+      },
+      {
+        "excerpt": "he shall be guilty of a breach of these regulations",
+        "location": "Reg. 69(4), PDF p. 39"
+      },
+      {
+        "excerpt": "exempt the owner, agent or manager of their responsibility",
+        "location": "Reg. 69(4) proviso, PDF p. 40"
+      },
+      {
+        "excerpt": "intended to start any extraction or reduction of pillars",
+        "location": "Reg. 70(1), PDF p. 40"
+      },
+      {
+        "excerpt": "have accurate plans and sections prepared afresh",
+        "location": "Reg. 70(1) proviso, PDF p. 40"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {
