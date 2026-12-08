@@ -516,6 +516,13 @@ Run `npm run audit:svg` after any diagram change.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
 
+## Phase 16 run 11 — u8-l1, u8-l3, u8-l4, u8-l5 (2026-12-08)
+- Content only, plus caption and output-label strings in `src/content/sims/u8.tsx` (bond, wash, earth; no geometry, no compute). No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
+- New flow files `src/content/flows/u8-l1.ts`, `u8-l3.ts`, `u8-l4.ts`, `u8-l5.ts`, attached to stage 0 of each lesson with a `flowSummary`; legacy lines, hotspot bodies, drawers, codex, sim insights, predict/swipe/crisis text reconciled (rule 4.A).
+- Research: new `research/u8-l1.md`, `u8-l3.md`, `u8-l4.md`, `u8-l5.md`, each with "Legacy text reconciled" and a fact-check section.
+- New sources: NPTEL 105107122 surveying (traverse), NPTEL 103104043 fluid mechanics (settling), NPTEL 103105110 fuels m2l9 (coal washing), five MDPI open-access papers (Bond index, comminution editorial, fine-particle flotation, Cu activation of sphalerite, dense-medium separation of coal discards), OpenStax University Physics §6.4 (private caches via a "p16 run 11" block in `scripts/fetch-sources.mjs`); USBM IC 9258 *Mine Power Systems* (public domain, committed extract `research/cache/usbm-ic9258.txt`). New refs include `cea-2023` (value as held in statutes.ts).
+- u8-l2 blocked (no reachable shaft-plumbing / Weisbach / gyro source). Statute gate G60–G62 proposed. Details and gate results in the ROADMAP run log.
+
 ## Phase 16 run 10 — new u9-l7, u9-l8, u9-l9, u9-l10 (2026-12-08)
 - Content only. No component, store, sim or service-worker code changed; no stage reordered; hotspot x/y untouched. `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-08.
 - New lessons appended to U9 (sim-less theory stage + ConceptFlow each): u9-l7 "Mine Planning: From Prospect to Closure Plan" (g-mine-planning), u9-l8 "Sustainable Mining & CSR" (g-sustainability), u9-l9 "Mine Data Analytics" (g-data-analytics), u9-l10 "Geostatistics & Orebody Modelling" (g-geostatistics). Flow files `src/content/flows/u9-l7.ts` … `u9-l10.ts`.

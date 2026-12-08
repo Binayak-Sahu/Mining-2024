@@ -9876,6 +9876,562 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l1": {
+    "nptel-survey": [
+      {
+        "excerpt": "A traverse consists of a series of straight lines connected successively",
+        "location": "L28, page 28-3"
+      },
+      {
+        "excerpt": "measured either by direct measurement using a Tape or Electronic Distance Measuring",
+        "location": "L28, page 28-3"
+      },
+      {
+        "excerpt": "computational check is not possible to detect error or blunder",
+        "location": "L28, page 28-5"
+      },
+      {
+        "excerpt": "An open traverse is generally used for exploratory purpose such as mine surveying.",
+        "location": "L28, page 28-5"
+      },
+      {
+        "excerpt": "When a traverse originates from a known position and also terminates to known position",
+        "location": "L28, page 28-6"
+      },
+      {
+        "excerpt": "detection of systematic errors in linear measurement or errors in the orientation",
+        "location": "L28, page 28-6"
+      },
+      {
+        "excerpt": "angular error of closure is required to be performed in the field itself",
+        "location": "L28, page 28-14"
+      },
+      {
+        "excerpt": "to detect any blunder or excessively large error in angular measurement",
+        "location": "L28, page 28-14"
+      },
+      {
+        "excerpt": "the algebraic sum of the deflection angles should be equal to 360°",
+        "location": "L28, page 28-17"
+      },
+      {
+        "excerpt": "the algebraic sum of the departure should be equal to the difference",
+        "location": "L29, page 29-7"
+      },
+      {
+        "excerpt": "provide a mathematically closed figure",
+        "location": "L29, page 29-11"
+      },
+      {
+        "excerpt": "based on the conditions prevailing in the combinations of linear and angular precision",
+        "location": "L29, page 29-11"
+      },
+      {
+        "excerpt": "The method of least square provides the most rigorous method of traverse adjustment",
+        "location": "L29, page 29-11"
+      },
+      {
+        "excerpt": "angles are measured with a higher degree of precision than the lengths",
+        "location": "L29, page 29-13"
+      },
+      {
+        "excerpt": "error in departure (or latitude) of a traverse side is proportional to its departure",
+        "location": "L29, page 29-13"
+      },
+      {
+        "excerpt": "used when both the linear and angular measurements are compatible to each other",
+        "location": "L29, page 29-14"
+      },
+      {
+        "excerpt": "This method of balancing of traverse is widely prevalent and most commonly used.",
+        "location": "L29, page 29-14"
+      },
+      {
+        "excerpt": "distance from the initial station to the station i, measured along the sides",
+        "location": "L29, page 29-15"
+      },
+      {
+        "excerpt": "correction at any station is proportional to its distance from the initial station",
+        "location": "L29, page 29-18"
+      },
+      {
+        "excerpt": "Errors due to imperfections and/or non-adjustment of instrument are all systematic",
+        "location": "L22, page 80"
+      },
+      {
+        "excerpt": "it is the mean of face length and face right condition",
+        "location": "L22, page 85"
+      },
+      {
+        "excerpt": "mean of two values one observed before and the other after a reversal",
+        "location": "L22, page 95"
+      },
+      {
+        "excerpt": "The personal errors are random and hence cannot be eliminated.",
+        "location": "L22, page 95"
+      },
+      {
+        "excerpt": "varies with the direction of pointing and inversely with the length of sight",
+        "location": "L22, page 87"
+      },
+      {
+        "excerpt": "may be large for steeply inclined sights",
+        "location": "L22, page 88"
+      },
+      {
+        "excerpt": "as long as possible to reduce the effect of centering error",
+        "location": "L28, page 28-9"
+      },
+      {
+        "excerpt": "the error should be located and corrected before leaving the field",
+        "location": "L28, page 28-18"
+      },
+      {
+        "excerpt": "depends on the least count of the vernier and on the legibility",
+        "location": "L22, page 89"
+      },
+      {
+        "excerpt": "with reasonable care it can be reduced to a negligible quantity",
+        "location": "L22, page 91"
+      },
+      {
+        "excerpt": "Error due to line of Collimation not being perpendicular to horizontal axis",
+        "location": "L22, page 80"
+      },
+      {
+        "excerpt": "backsight to the preceding station is taken",
+        "location": "L28, page 28-18"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "be responsible for the accuracy of any plan and section",
+        "location": "Reg. 53(1)(b), Gazette p. 188"
+      },
+      {
+        "excerpt": "any doubts which may arise or exist concerning the accuracy of the plans",
+        "location": "Reg. 53(2)(b)"
+      },
+      {
+        "excerpt": "signed and dated by the surveyor and countersigned and dated by the manager",
+        "location": "Reg. 53(2)"
+      },
+      {
+        "excerpt": "from disused or waterlogged workings",
+        "location": "Reg. 53(2)(a)"
+      },
+      {
+        "excerpt": "accurate within such limits of error as the Chief Inspector may specify",
+        "location": "Reg. 64(3), Gazette p. 194"
+      },
+      {
+        "excerpt": "in their correct position relative to the survey of India national grid",
+        "location": "Reg. 64(5)"
+      },
+      {
+        "excerpt": "checked, maintained and calibrated at regular intervals as specified by the manufacturer",
+        "location": "Reg. 67(2)"
+      },
+      {
+        "excerpt": "allows the plans or sections to be inaccurate, he shall be guilty",
+        "location": "Reg. 69(4), Gazette p. 196"
+      }
+    ]
+  },
+  "u8-l3": {
+    "mdpi-bond-2021": [
+      {
+        "excerpt": "liberation of valuable minerals from the gangue is a fundamental requirement",
+        "location": "§1 Introduction, para 1"
+      },
+      {
+        "excerpt": "achieved through several stages of rock fragmentation",
+        "location": "§1, para 1"
+      },
+      {
+        "excerpt": "comminution operations amount to 40–50% of the energy consumption",
+        "location": "§1, para 1"
+      },
+      {
+        "excerpt": "responsible for 3–5% of energy consumption at a global scale",
+        "location": "§1, para 1"
+      },
+      {
+        "excerpt": "the amount of created surface is proportional to the specific energy consumption",
+        "location": "§1, Eq. (1)"
+      },
+      {
+        "excerpt": "the specific energy consumption would be proportional to the volume reduction",
+        "location": "§1, Eq. (2)"
+      },
+      {
+        "excerpt": "where K B = 10· w i , and w i is expressed in kWh/t",
+        "location": "§1, Eq. (3)"
+      },
+      {
+        "excerpt": "each one best applied to a different size range",
+        "location": "§1, para 3"
+      },
+      {
+        "excerpt": "the three laws derive from a generalized comminution differential equation",
+        "location": "§1, para 3"
+      },
+      {
+        "excerpt": "the Bond work index ( w i ) for a given ore varies along with the grinding size",
+        "location": "Abstract"
+      },
+      {
+        "excerpt": "characterize the ore grinding behavior in a closed circuit",
+        "location": "§1, para 4"
+      },
+      {
+        "excerpt": "The Bond work index most commonly referred to is the BBM work index.",
+        "location": "§2.2"
+      },
+      {
+        "excerpt": "calculate the 80% passing size ( F 80 )",
+        "location": "§2.2"
+      }
+    ],
+    "mdpi-comminution-2025": [
+      {
+        "excerpt": "valuable minerals cannot be extracted if they are not liberated",
+        "location": "Editorial, para 1"
+      },
+      {
+        "excerpt": "impact of surface blast design parameters",
+        "location": "Editorial, Contribution 1"
+      },
+      {
+        "excerpt": "a 29% decrease in specific energy consumption",
+        "location": "Editorial, Contribution 1"
+      },
+      {
+        "excerpt": "selective liberation was possible at relatively coarser particle sizes",
+        "location": "Editorial, contribution on liberation"
+      }
+    ],
+    "mdpi-fineflot-2022": [
+      {
+        "excerpt": "particles below 10 μm are considered very difficult to recover selectively",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "recovered by the water flow, but not due to their attachment",
+        "location": "§2 Flotation"
+      },
+      {
+        "excerpt": "both hydrophobic and hydrophilic particles can enter the froth zone",
+        "location": "§2 Flotation"
+      },
+      {
+        "excerpt": "slimes can cover the surfaces of their associated valuable minerals",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "rendered more hydrophobic by the addition and adsorption of surfactant(s), called the collector",
+        "location": "§2 Flotation"
+      }
+    ],
+    "mdpi-cuact-2018": [
+      {
+        "excerpt": "butyl xanthate as collector",
+        "location": "Abstract"
+      }
+    ]
+  },
+  "u8-l4": {
+    "nptel-fuels-m2l9": [
+      {
+        "excerpt": "with increasing order of specific gravity and hence, of ash value",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "The liquid medium may be an aqueous solution or organic liquid",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "a heavy, finely ground mineral, such as magnetite is added in the liquid medium",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "froth flotation to recover fine coal particles",
+        "location": "p. 4"
+      },
+      {
+        "excerpt": "Ash content also increases wear in coal grinding equipment and boilers",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "To find the relative ease for separation of coal from the refuse",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "To gather the information for designing a separation plant",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "a very small difference in specific gravity such as 0.01",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "Each of the individual size fractions are subjected to sequential float and sink tests",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "The ash content of each fraction is determined.",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "i) Total float-ash curve ii) Total sink-ash curve",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "the ash content of the clean product (float) and waste material (sink) are obtained",
+        "location": "p. 6"
+      },
+      {
+        "excerpt": "a continuous periodic flow of water is applied in both upward and downward direction",
+        "location": "p. 7"
+      },
+      {
+        "excerpt": "clean coal is accumulated in the upper layer of the bed",
+        "location": "p. 7"
+      }
+    ],
+    "mdpi-dms-2022": [
+      {
+        "excerpt": "tolerance curve, also known as Near Gravity Material",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "Under industrial conditions, however, the performance is never ideal.",
+        "location": "§4 Discussion"
+      },
+      {
+        "excerpt": "misplaced and undesired materials could be dislocated to the wrong fractions",
+        "location": "§4 Discussion"
+      }
+    ],
+    "mdpi-fineflot-2022": [
+      {
+        "excerpt": "using the density difference between the coal and the gangue",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "froth flotation is used for the fine and ultrafine particles",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "The hydrophobic particles attach onto the air bubbles rising to the surface",
+        "location": "§2 Flotation"
+      },
+      {
+        "excerpt": "which has caused some fire hazards in the past",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "rendered more hydrophobic by the addition and adsorption of surfactant(s), called the collector",
+        "location": "§2 Flotation"
+      }
+    ],
+    "mdpi-cuact-2018": [
+      {
+        "excerpt": "is often used as activator to improve flotation performance",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "pyrite is usually depressed by using lime",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "pyrite surface is more hydrophilic than in acidic or neutral pH ranges",
+        "location": "§1 Introduction"
+      },
+      {
+        "excerpt": "the undesired activation of pyrite will reduce the difference in flotation performance",
+        "location": "§1 Introduction"
+      }
+    ],
+    "nptel-settling": [
+      {
+        "excerpt": "There are 3 forcess acting on the sphere",
+        "location": "L26, p. 26_5"
+      },
+      {
+        "excerpt": "the viscous effects dominate the inertial effects",
+        "location": "L26, p. 26_4"
+      },
+      {
+        "excerpt": "high flow when inertial effects are important",
+        "location": "L29, p. 29_5"
+      },
+      {
+        "excerpt": "is also dependent on the shape and orientation of the particle",
+        "location": "L29, p. 29_5"
+      },
+      {
+        "excerpt": "Stoke's Law for Rep 1",
+        "location": "L29, p. 29_4"
+      }
+    ],
+    "openstax-up1-drag": [
+      {
+        "excerpt": "the drag force is proportional just to the velocity",
+        "location": "§6.4, Stokes' Law, Eq. 6.6"
+      },
+      {
+        "excerpt": "is proportional to the square of the speed of the object",
+        "location": "§6.4, Eq. 6.5"
+      }
+    ]
+  },
+  "u8-l5": {
+    "usbm-ic9258": [
+      {
+        "excerpt": "Large fault currents, typically several thousand amperes, can explode protective enclosures",
+        "location": "ch. 7, PDF p. 184"
+      },
+      {
+        "excerpt": "an excellent reason for not using this technique in explosive atmospheres",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "The first fault is often hard to locate because its effects are negligible.",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "Often no repair effort is made until a second fault occurs",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "inserting a resistor between the system neutral and ground",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "often referred to as the safety ground system",
+        "location": "ch. 7, p. 184"
+      },
+      {
+        "excerpt": "low enough to practically eliminate arcing and flashover dangers",
+        "location": "ch. 7, p. 185"
+      },
+      {
+        "excerpt": "sensitive relaying must detect faults on the order of a few amperes",
+        "location": "ch. 7, p. 185"
+      },
+      {
+        "excerpt": "the pickup point should always be less than the system current level",
+        "location": "ch. 9, p. 274"
+      },
+      {
+        "excerpt": "should the grounding resistor or the grounding conductors become open, it will never detect",
+        "location": "ch. 9, p. 274"
+      },
+      {
+        "excerpt": "the system can become essentially ungrounded",
+        "location": "ch. 9, p. 274"
+      },
+      {
+        "excerpt": "the most reliable first defense against ground faults in mine power systems",
+        "location": "ch. 9, p. 275"
+      },
+      {
+        "excerpt": "continuously monitor the grounding connections to verify continuity",
+        "location": "ch. 9, p. 276"
+      },
+      {
+        "excerpt": "it is the function of the monitor to trip the circuit breaker",
+        "location": "ch. 9, p. 276"
+      },
+      {
+        "excerpt": "incapable of releasing enough electrical or thermal energy under normal or abnormal circumstances",
+        "location": "ch. 16, p. 407"
+      },
+      {
+        "excerpt": "the most ignit,able methane-air atmosphere",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "The principle applies to complete electrical circuits and not to individual components.",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "But safety can be compromised easily by maintenance.",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "Limiting circuit capacitance and inductance (thus, the available stored energy)",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "two unrelated failures, each independently detectable but occurring simultaneously, must not compromise safety",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "As in intrinsic safety, the principle is to remove the ignition source.",
+        "location": "ch. 16, p. 407"
+      },
+      {
+        "excerpt": "this minimum has been found to be 0.25 m J",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "able to contain internal explosions of methane-air mixtures",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "often refers to flameproof enclosures",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "they are not necessarily vapor tight",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "from diffusion through openings, even though those openings are very small",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "Another process, breathing, results from the expansion of the enclosure atmosphere",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "Gas may also enter the enclosure when covers are removed",
+        "location": "ch. 16, p. 408"
+      },
+      {
+        "excerpt": "long, narrow quenching distances",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "The jet of heated gas is cooled first by heat transfer within the flange gap.",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "the design criteria for joints and vents are also crucial",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "A simple check of the adequacy of such joints",
+        "location": "ch. 16, p. 409"
+      },
+      {
+        "excerpt": "the resulting combustion is so well controlled and contained that hazard is prevented",
+        "location": "ch. 16, p. 407"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "in every gassy seam of the second or third degree, all signaling or telephonic",
+        "location": "Reg. 92(9)(d), PDF p. 53"
+      },
+      {
+        "excerpt": "the supply of electric energy shall be cut off immediately from all cables and",
+        "location": "Reg. 169(1)(e); already in statutes.ts (`elec-cutoff`)"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {
