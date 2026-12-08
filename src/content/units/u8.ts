@@ -4,6 +4,7 @@ import { U8L1_FLOW } from "../flows/u8-l1";
 import { U8L3_FLOW } from "../flows/u8-l3";
 import { U8L4_FLOW } from "../flows/u8-l4";
 import { U8L5_FLOW } from "../flows/u8-l5";
+import { U8L6_FLOW } from "../flows/u8-l6";
 
 export const U8: Unit = {
   id: "u8",
@@ -605,32 +606,38 @@ export const U8: Unit = {
           kind: "theory",
           title: "A Koepe wheel lifts by friction alone",
           lines: [
-            "A Koepe winder has no drum to wind rope on; the skips are lifted by friction alone, and friction has a limit.",
-            "The rope passes over the friction wheel; motion depends on the tension ratio staying within Euler's capstan limit, T₁/T₂ ≤ e^(μθ).",
-            "Acceleration, braking, payload and an unbalanced rope push the ratio up; slip is prevented by mass, friction lining and wrap — and every winder needs overwind, overspeed and arresting protection.",
+            "A Koepe winder has no drum to coil rope on: the rope is draped over a lined, grooved wheel with a conveyance or counterweight at each end, and friction alone carries the drive.",
+            "Friction holds only a tension ratio: the rope slips once T₁/T₂, including the effect of acceleration or braking, reaches e^(μθ).",
+            "Tail ropes balance the rope weight so mainly the payload unbalances the sides; uncontrolled slip damages ropes and wheel, so slip detectors raise an alarm or stop the winder. Inclines have their own runaway guards.",
           ],
           sim: "u8-koepe",
           hotspots: [
-            { x: 245, y: 50, title: "Friction wheel", body: "Tower- or ground-mounted. Rope does not coil; it relies on tread friction (μ ≈ 0.2–0.25 for modern linings)." },
-            { x: 153, y: 135, title: "Tight side T₁", body: "Loaded conveyance plus rope, accelerating upward: T₁ = M₁(g + a)." },
-            { x: 178, y: 204, title: "Loaded skip", body: "Payload is limited by slip and rope factor of safety." },
-            { x: 198, y: 218, title: "Tail rope", body: "Balances head-rope weight so the tension ratio does not change with skip position." },
+            { x: 245, y: 50, title: "Friction wheel", body: "The mounting sets the wrap; a tower mounting gives the largest arc. The rope does not coil; lined treads grip better than steel, and design checks assume a cautious μ of 0.2." },
+            { x: 153, y: 135, title: "Tight side T₁", body: "Loaded conveyance plus rope, accelerating upward: T₁ = M₁(g + a). Acceleration raises this side and lowers the other." },
+            { x: 178, y: 204, title: "Loaded skip", body: "With rope weight balanced, the payload is the main imbalance, so slip limits how much it can carry." },
+            { x: 198, y: 218, title: "Tail rope", body: "Together the tail ropes weigh the same per metre as the hoist ropes together, so rope weight is equal on both sides wherever the skips are." },
           ],
           drawers: [
-            { q: "Detaching hooks?", a: "On drum winders, a detaching hook passes through a bell plate in an overwind, releasing the rope and hanging the cage safely. Koepe winders can't detach (continuous rope), so they rely on overwind arrestors/retarding guides, crash beams and controller protection." },
-            { q: "Winder protection?", a: "Overwind and overspeed protection, slow-banking, brake testing, rope inspection and testing, and conveyance safety catches are standard safety requirements for winding installations." },
-            { q: "Rope haulage devices?", a: "On inclined haulages: back-stays/drags behind ascending tubs, stop blocks and runaway switches at the top, and safety (jazz) rails or catch-props to arrest runaways." },
+            { q: "Detaching hooks?", a: "Where persons are wound, Indian rules call for a detaching hook between rope and cage, with a detaching bell or plate above it; friction winders are excepted. In US practice, tapered guides on a Koepe wedge an overrunning conveyance until the ropes slip on the wheel. Above the top landing, every winding shaft has dogs, or sprung guides, to catch a conveyance that overwinds." },
+            { q: "Winder protection?", a: "Every engine needs a depth indicator and brakes that hold the load. Where persons are wound, an automatic contrivance must prevent overspeeding and overwinding, tested regularly with the brakes, and a recording speed indicator is fitted. US practice adds slip detectors on friction hoists, and a synchronizer corrects the indicator for rope creep." },
+            { q: "Rope haulage devices?", a: "On rope-hauled inclines: a stop-block at the top, a runaway switch below it, a back-stay or drag behind ascending tubs (automatic catches on endless-rope haulage), and safety hooks or jazz-rails against forward runaways." },
           ],
           codex: {
             id: "u8-winding",
             title: "Winding & haulage safety",
-            bullets: ["Koepe: no slip while T₁/T₂ ≤ e^(μθ)", "Tail rope balances head-rope weight", "Drum winders: detaching hook + bell plate", "Koepe: overwind arrestors, crash beams", "Overwind/overspeed protection, brake tests, rope examination", "Haulage: drags, stop blocks, runaway switches, catch props"],
+            bullets: ["Koepe: friction drive; slip once T₁/T₂ (with acceleration) reaches e^(μθ)", "Design checks use a cautious μ ≈ 0.2", "Tail rope balances rope weight; payload is the main imbalance", "Grip: clean dry treads, special dressings one rope at a time, equal grooves", "Slip detectors; synchronizer corrects for creep", "Drum winders: detaching hook; friction winders exempt", "Haulage: stop-block, runaway switch, drag or back-stay, jazz-rails"],
             formulas: [
-              { expr: "T₁/T₂ ≤ e^(μθ)", meaning: "Euler–Eytelwein capstan condition" },
+              { expr: "T₁/T₂ ≤ e^(μθ)", meaning: "No-slip condition on a friction drive" },
               { expr: "a_max = g(L·M₂ − M₁)/(M₁ + L·M₂)", meaning: "Max acceleration before slip, L = e^(μθ)" },
             ],
             tags: ["winding", "Koepe", "haulage"],
           },
+          flow: U8L6_FLOW,
+          flowSummary: [
+            "A Koepe wheel lifts by friction: the rope slips once the tight-to-slack tension ratio, including acceleration, reaches e^(μθ), so designers assume a cautious μ.",
+            "Tail ropes balance the rope weight; clean dry treads, careful dressing and equal grooves keep the grip, and slip detectors stop the winder when the rope and wheel part company.",
+            "Man-winding drum winders carry detaching hooks and friction winders are excepted; on a Koepe, tapered guides and slip (US practice) limit an overtravel. Inclines need stop-blocks, runaway switches and a drag behind ascending sets.",
+          ],
         },
         {
           kind: "sim",
@@ -639,7 +646,7 @@ export const U8: Unit = {
           sim: "u8-koepe",
           start: { Q: 30 },
           goal: { text: "Payload 30 t with slip margin ≥ 1.1", test: (p, o) => p.Q === 30 && o.margin >= 1.1 },
-          insight: "Heavier conveyances (counter-mass), a better lining or a deflection sheave for more wrap — not just gentler acceleration — make heavier payloads possible.",
+          insight: "Heavier conveyances (counter-mass), a better lining or a hoist arrangement with more wrap — not just gentler acceleration — make heavier payloads possible.",
           concept: "Koepe slip",
         },
         {
@@ -663,20 +670,20 @@ export const U8: Unit = {
           target: ["T₁/T₂", "≤", "e^(μθ)"],
           distractors: ["μθ", "≥", "e^(−μθ)"],
           formula: { expr: "T₁/T₂ ≤ e^(μθ)", meaning: "No-slip condition on a friction drive.", vars: "μ tread friction · θ wrap (rad)" },
-          concept: "Euler capstan",
+          concept: "Friction-drive limit",
         },
         {
           kind: "numeric",
           title: "Slip check",
-          problem: "Payload 20 t, skips 20 t each, balanced rope 10 t per side, acceleration 0.8 m/s², μ = 0.25, wrap 180°.",
+          problem: "Payload 20 t, skips 30 t each, balanced rope 10 t per side, acceleration 0.8 m/s², design μ = 0.2, wrap 180°.",
           givens: [
-            { sym: "M1", label: "tight-side mass", value: 50, unit: "t" },
-            { sym: "M2", label: "slack-side mass", value: 30, unit: "t" },
+            { sym: "M1", label: "tight-side mass", value: 60, unit: "t" },
+            { sym: "M2", label: "slack-side mass", value: 40, unit: "t" },
             { sym: "a", label: "acceleration", value: 0.8, unit: "m/s²" },
           ],
           steps: [
-            { prompt: "T₁/T₂", answer: koepe({ Q: 20, skip: 20, rope: 10, a: 0.8, mu: 0.25, wrap: 180 }).ratio, unit: "", hint: "M1*(9.81+a)/(M2*(9.81-a))", explain: "≈ 1.96." },
-            { prompt: "Limit e^(μπ)", answer: Math.exp(0.25 * Math.PI), unit: "", hint: "exp(0.25*pi)", explain: "≈ 2.19 → margin 1.12, no slip." },
+            { prompt: "T₁/T₂", answer: koepe({ Q: 20, skip: 30, rope: 10, a: 0.8, mu: 0.2, wrap: 180 }).ratio, unit: "", hint: "M1*(9.81+a)/(M2*(9.81-a))", explain: "≈ 1.77." },
+            { prompt: "Limit e^(μπ)", answer: Math.exp(0.2 * Math.PI), unit: "", hint: "exp(0.2*pi)", explain: "≈ 1.87 → margin about 1.06, no slip. With 20 t skips it would slip." },
           ],
           concept: "Koepe numerical",
         },
@@ -684,10 +691,10 @@ export const U8: Unit = {
           kind: "crisis",
           title: "Overwind on the drum winder",
           alarm: "OVERWIND — MAN-RIDING CAGE, No. 1 SHAFT",
-          scenario: "A drum winder's cage overran the top landing; the detaching hook engaged in the bell plate and the cage is held on the catch. Four persons are inside.",
+          scenario: "A drum winder's cage overran the top landing; the detaching hook released the rope at the bell plate and the cage is held above the landing. Four persons are inside.",
           seconds: 45,
           telemetry: [
-            { label: "Cage", value: "Held on hook", tone: "warn" },
+            { label: "Cage", value: "Held by the dogs", tone: "warn" },
             { label: "Rope", value: "Detached", tone: "warn" },
             { label: "Persons", value: "4", tone: "crit" },
           ],
@@ -696,21 +703,21 @@ export const U8: Unit = {
               label: "Immediate",
               prompt: "First action?",
               options: [
-                { text: "Keep winding stopped, secure the cage, and safely release the persons from the cage via a planned rescue", correct: true, why: "The cage is held; prevent any further movement." },
-                { text: "Lower the cage on the brake immediately", why: "The rope is detached; nothing holds the cage except the hook." },
-                { text: "Re-attach the rope and continue winding", why: "Equipment must be examined first." },
+                { text: "Keep the winder stopped and get the persons out while the dogs hold the cage", correct: true, why: "With the rope detached, the dogs or sprung guides above the landing are what hold the cage." },
+                { text: "Lower the cage on the winder brake to the landing straight away", why: "The rope is detached from the cage, so the brake no longer controls it." },
+                { text: "Re-attach the rope to the cage and carry on winding the shift", why: "The rope must first be recapped: that is required after every overwind." },
               ],
             },
             {
               label: "Statutory",
               prompt: "Before winding resumes?",
               options: [
-                { text: "Report the overwind as required, examine the winder, controller, brakes and detaching hook, investigate the cause, and resume only after the installation is certified safe", correct: true, why: "Overwinds are reportable; examination precedes restart." },
-                { text: "Resume after a quick visual check", why: "The cause is unknown." },
+                { text: "Recap the rope before winding resumes", correct: true, why: "A drum-winder rope must be recapped after every overwind." },
+                { text: "Resume after a careful look over the rope and hook", why: "A look is not enough: the rope must be recapped after every overwind." },
               ],
             },
           ],
-          debrief: "Detaching hooks saved the cage; the overwind protection that should have prevented it must be found and fixed.",
+          debrief: "The detaching hook freed the cage from the rope and the dogs held it; the overwind protection that should have stopped it must be found and fixed.",
           concept: "Overwind response",
         },
       ],
@@ -738,7 +745,7 @@ export const U8: Unit = {
       {
         kind: "predict",
         title: "Wrap angle",
-        scenario: "A deflection sheave raises the Koepe wrap from 180° to 200°.",
+        scenario: "A different hoist arrangement raises the Koepe wrap from 180° to 200°.",
         sim: "u8-koepe",
         before: { wrap: 180, Q: 25 },
         after: { wrap: 200, Q: 25 },
@@ -776,7 +783,7 @@ export const U8: Unit = {
         cards: [
           { text: "Error in a Weisbach triangle is multiplied by b/c.", truth: true, why: "β = (b/c)α." },
           { text: "IS apparatus works by containing an internal explosion.", truth: false, why: "That is FLP; IS limits energy." },
-          { text: "Koepe winders use detaching hooks.", truth: false, why: "Drum winders do; Koepe ropes are continuous." },
+          { text: "Koepe winders use detaching hooks.", truth: false, why: "Friction winders are excepted from the detaching-hook rule." },
           { text: "Restricted neutral earthing limits earth-fault current.", truth: true, why: "Via a neutral resistor." },
           { text: "Stokes' law: settling velocity ∝ d².", truth: true, why: "Laminar regime." },
           { text: "Bowditch adjustment removes systematic angular errors.", truth: false, why: "It only distributes misclosure." },

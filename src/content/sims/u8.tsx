@@ -557,7 +557,7 @@ export const koepeSim: SimDef = {
     { key: "rope", label: "Rope mass per side (balanced)", min: 5, max: 20, step: 1, unit: "t", default: 10 },
     { key: "a", label: "Acceleration / braking", min: 0, max: 1.5, step: 0.05, unit: "m/s²", default: 0.8 },
     { key: "mu", label: "Tread friction μ", min: 0.15, max: 0.35, step: 0.01, default: 0.25 },
-    { key: "wrap", label: "Angle of wrap", min: 180, max: 200, step: 20, default: 180, options: [{ value: 180, label: "180°" }, { value: 200, label: "200° (deflection sheave)" }] },
+    { key: "wrap", label: "Angle of wrap", min: 180, max: 200, step: 20, default: 180, options: [{ value: 180, label: "180°" }, { value: 200, label: "200° (more wrap)" }] },
   ],
   compute: (p) => koepe(p),
   outputs: [
@@ -566,7 +566,7 @@ export const koepeSim: SimDef = {
     { key: "margin", label: "Slip margin e^(μθ) / (T₁/T₂)", digits: 2, tone: (v) => (v >= 1.1 ? "ok" : v >= 1 ? "warn" : "crit") },
     { key: "amax", label: "Max a before slip", unit: "m/s²", digits: 2 },
   ],
-  caption: "Euler–Eytelwein: no slip while T₁/T₂ ≤ e^(μθ). Worst cases: accelerating a loaded skip up, or emergency braking a loaded skip descending.",
+  caption: "No slip while T₁/T₂ ≤ e^(μθ). Check the ratio while accelerating and braking, not just at rest.",
   animated: true,
   // v3.2 redraw: wheel, tight-side rope, loaded skip and tail rope keep their lesson-pin places.
   v3: { viewH: 262 },

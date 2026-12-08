@@ -10432,6 +10432,224 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l6": {
+    "usbm-ofr71-9": [
+      {
+        "excerpt": "the rope passes over a driving wheel, and the friction between",
+        "location": "Introduction, PDF p. 34"
+      },
+      {
+        "excerpt": "passed about 180 degrees or more around the drive wheel",
+        "location": "PDF p. 34"
+      },
+      {
+        "excerpt": "depth limit beyond which a single-rope hoist cannot be applied",
+        "location": "PDF p. 34"
+      },
+      {
+        "excerpt": "the ropes share the conveyance and cargo weight",
+        "location": "PDF p. 34"
+      },
+      {
+        "excerpt": "only the product weight unbalances the system",
+        "location": "PDF p. 40"
+      },
+      {
+        "excerpt": "it is important that the tension in the hoist rope be controlled",
+        "location": "PDF p. 40"
+      },
+      {
+        "excerpt": "provide a higher coefficient of friction than is possible with steel-on-steel",
+        "location": "PDF p. 40"
+      },
+      {
+        "excerpt": "grooves be checked periodically and remachined",
+        "location": "Koepe wheels, PDF p. 73"
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "The drive is transmitted to the hoist by friction between the rope and groove.",
+        "location": "Koepe hoist, PDF p. 69"
+      },
+      {
+        "excerpt": "the conveyance and counterweight are suspended from each end of the hoist rope",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "with less inertia",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "the main function of tail ropes is to maintain the proper",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "Rope slip occurs when the dynamic ratios",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "The dynamic ratios should be used for investigation of rope slip.",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "which is a conservative figure to minimize any risk of rope slip",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "arc of contact of the rope with the Koepe wheel depends",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "Critical slip ratios",
+        "location": "Table 10, PDF p. 71 (list of tables p. 5)"
+      },
+      {
+        "excerpt": "protection by rope slip from the hazards of conveyance jamming",
+        "location": "PDF p. 69"
+      },
+      {
+        "excerpt": "Rope creep, as distinct from rope slip, is always present",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "resets the pointer of the indicator",
+        "location": "PDF p. 71"
+      },
+      {
+        "excerpt": "Ropes of Koepe hoists cannot be cut off",
+        "location": "PDF p. 78"
+      },
+      {
+        "excerpt": "Drags are used on ascending grades to derail the last car",
+        "location": "Haulage on grades, PDF p. 30"
+      }
+    ],
+    "usbm-ofr7-76": [
+      {
+        "excerpt": "combined weight per foot must equal the combined weight per foot",
+        "location": "6.2 tail ropes, PDF p. 158"
+      },
+      {
+        "excerpt": "Tapered guides are used mainly with friction hoists.",
+        "location": "3.2 safety controls, PDF p. 70"
+      },
+      {
+        "excerpt": "tension increases until the ropes slip on the drive wheel",
+        "location": "PDF p. 70"
+      },
+      {
+        "excerpt": "Problems causing slack ropes on friction hoists tend to be self-limiting",
+        "location": "3.2.4, PDF p. 74"
+      },
+      {
+        "excerpt": "serious heat and wear damage to the hoist ropes and the drive wheel",
+        "location": "3.2.5, PDF p. 76"
+      },
+      {
+        "excerpt": "if the rope speed is not equal to the drive-wheel speed",
+        "location": "3.2.5, PDF p. 76"
+      },
+      {
+        "excerpt": "Disconnect the tachometer drive",
+        "location": "3.2.5, PDF p. 76"
+      },
+      {
+        "excerpt": "In normal practice slip rarely occurs, except maybe during an emergency stop",
+        "location": "4.1, PDF p. 84"
+      },
+      {
+        "excerpt": "otherwise the coefficient of friction may be reduced and the rope may slip",
+        "location": "4.3, PDF p. 101"
+      },
+      {
+        "excerpt": "If regular oil or grease lubricants are used on these areas",
+        "location": "5.5, PDF p. 148"
+      },
+      {
+        "excerpt": "apply the lubricant to one rope at a time",
+        "location": "PDF p. 148"
+      },
+      {
+        "excerpt": "after a few hours' operation the lubricant dries enough",
+        "location": "PDF p. 148"
+      },
+      {
+        "excerpt": "Failures of tail ropes can lead to loss of conveyance control.",
+        "location": "6.2, PDF p. 158"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "Except in friction winders, there shall be provided between the rope",
+        "location": "Reg. 81(7), PDF p. 46"
+      },
+      {
+        "excerpt": "detaching-bell or plate",
+        "location": "Reg. 81(8), PDF p. 46"
+      },
+      {
+        "excerpt": "Except in friction winder, the end of the rope shall be securely fixed",
+        "location": "Reg. 79(3), PDF p. 43"
+      },
+      {
+        "excerpt": "Except in friction winders, at the top of every shaft where cages are used",
+        "location": "Reg. 80(10)(a), PDF p. 45"
+      },
+      {
+        "excerpt": "in the event of an overwind shall be provided, or the guides",
+        "location": "Reg. 80(9), PDF p. 45"
+      },
+      {
+        "excerpt": "effective automatic contrivance to prevent overspeeding and overwinding",
+        "location": "Reg. 81(10)(a), (c), PDF p. 46"
+      },
+      {
+        "excerpt": "the engine shall be fitted with an automatically recording speed indicator",
+        "location": "Reg. 81(9), PDF p. 46"
+      },
+      {
+        "excerpt": "Every engine shall be equipped with a reliable depth-indicator",
+        "location": "Reg. 79(7), PDF p. 44"
+      },
+      {
+        "excerpt": "when the maximum torque is applied in either direction",
+        "location": "Reg. 79(5)(a), PDF p. 43"
+      },
+      {
+        "excerpt": "also after every overwind",
+        "location": "Reg. 85(6)(a), PDF p. 50"
+      },
+      {
+        "excerpt": "at least one stop-block or other effective contrivance to arrest tubs",
+        "location": "Reg. 92(4)(a), PDF p. 52"
+      },
+      {
+        "excerpt": "run away switch or other effective contrivance below the first stop-block",
+        "location": "Reg. 92(4)(b), PDF p. 52"
+      },
+      {
+        "excerpt": "a back-stay, drag or other suitable contrivance for preventing the tub",
+        "location": "Reg. 92(4)(c), PDF p. 53"
+      },
+      {
+        "excerpt": "suitable automatic catches or other effective contrivances are provided",
+        "location": "Reg. 92(4)(c) proviso, PDF p. 53"
+      },
+      {
+        "excerpt": "safety hooks, jazz-rails or other suitable contrivances to prevent runaway",
+        "location": "Reg. 92(4)(d), PDF p. 53"
+      },
+      {
+        "excerpt": "where a winding engine is used for the purpose of lowering or raising persons",
+        "location": "Reg. 81(1), PDF p. 45"
+      },
+      {
+        "excerpt": "shall securely fix the drag or back-stay or cause it to be so fixed",
+        "location": "Reg. 57(10), PDF p. 33"
+      }
+    ]
+  },
   "u9-l1": {
     "nptel-meb": [
       {
