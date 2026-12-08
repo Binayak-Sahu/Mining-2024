@@ -138,6 +138,23 @@ No statute covers u6-l3 (metalliferous stoping) or u6-l4 (block caving): the Met
 | G61 | — | Plans and sections maintained corrected up to a date not earlier than three months; brought up to date before abandonment, closure or discontinuance. | CMR 2017 Reg. 64(4), `sources/CMR 2017.txt` | u8-l1 (taught without the number) |
 | G62 | — | In every gassy seam of the second or third degree, all signalling and telephone circuits are constructed, installed, protected, operated and maintained so as to be intrinsically safe. | CMR 2017 Reg. 92(9)(d), PDF p. 53 | u8-l5 sim insight (taught without the number) |
 
+**Phase 16 run 12 (2026-12-08): proposed NEW entries**, all from `sources/CMR 2017.txt` (Tier 1). The flows teach each idea without the number.
+
+| # | old | new (proposed rule) | source / location | used in |
+|---|---|---|---|---|
+| G63 | — | Roadway conveyor: travelling space beside it free of obstruction, not less than 1 m wide. | CMR 2017 Reg. 97(1)(a), PDF p. 56 | u8-l7 (not taught) |
+| G64 | — | Conveyor signalling over lengths exceeding 30 m; belt code of practice to the Regional Inspector at least 30 days before belowground installation; man-riding belt code to the Chief Inspector at least 90 days before. | CMR 2017 Reg. 97(3), (6), (7), PDF pp. 56–57 | u8-l7 Manager situation (taught without the number) |
+| G65 | — | Air receiver hydraulic test at ≥ 1.5 × maximum permissible working pressure, before commissioning, after renewal or repair, and at intervals not exceeding three years. | CMR 2017 Reg. 210(3), PDF p. 107 | u8-l7 explain + Engineer situation (taught without the number) |
+| G66 | — | Every plan: scale bar at least 25 cm long; scale 1000:1 or 2000:1 unless the Chief Inspector permits otherwise. | CMR 2017 Reg. 64(1)(c)–(d), PDF p. 35 | u8-l9 (taught without the number) |
+| G67 | — | Surface features and contours shown within 200 m of the workings; joint survey plans and adjacent workings within 60 m of the boundary; water-logged workings within 60 m on the water-danger plan; water bodies up to 200 m of the boundary. | CMR 2017 Reg. 65(1)(b)(iii), (e), (g)(i), (g)(v), (3), (7), (8), PDF pp. 36–38 | u8-l9 (taught without the number) |
+| G68 | — | Vertical sections where seams average more than 30°; opencast sections at intervals not exceeding 100 m; combined plans of seams within 9 m; contour interval 5 m (10 m where permitted); spot levels not more than 150 m apart on manually trammed roads. | CMR 2017 Reg. 65(1)(c), (2), (3), (4), PDF pp. 37–38 | u8-l9 (taught without the number) |
+| G69 | — | Abandonment plans submitted within 30 days of abandonment or closure, or within 90 days after a discontinuance exceeding 60 days. | CMR 2017 Reg. 66(1), PDF p. 38 | u8-l9 drawer (taught without the number) |
+| G70 | — | Automatic contrivance: descending cage landing ≤ 1.5 m/s; slow-banking point at least twice the drum circumference from the end of the wind, then ≤ 1.2 m/s with persons; engine-room bell at not less than two drum revolutions from the top. | CMR 2017 Regs. 81(10)(a), 81(11), 79(7), PDF pp. 44–46 | u8-l6 stage 6 (taught without the number) |
+| G71 | — | Contrivance and brake tests: at least every seven days (overwind past the last control point) and every three months (overspeed landing). | CMR 2017 Reg. 81(10)(c), PDF p. 46 | u8-l6 stage 6 |
+| G72 | — | Winding rope breaking load ≥ 10 × maximum static load; rope life 3½ years (extension needs a strength certificate on a piece cut within three months); recapping at least every six months, cutting off ≥ 2 m; capping withstands 10 × static load; suspension gear renewed within six years, factor of safety 10 (15 with threaded joints). | CMR 2017 Regs. 85(2)(d), 85(4), 85(5)(a), 85(6), 86(2)–(3), PDF pp. 49–50 | u8-l6 stage 6 |
+| G73 | — | Winding examinations: every 24 h (attachments, suspension gear, brakes), every 7 days (rope at ≤ 1 m/s), every 30 days (rope at ≤ 0.5 m/s, cleaned at places ≤ 30 m apart), every 12 months (engine internals). | CMR 2017 Reg. 88(1), PDF p. 51 | u8-l6 stage 6 |
+| G74 | — | Fleet angle ≤ 1.5°; drum/sheave diameter ≥ 100 × rope diameter (80 × before 25-10-1955); two turns on the drum at the lowest point; detaching-hook clearance ≥ 1.8 m (geared) / 3.6 m (direct-acting); cage gate gaps ≤ 15 cm / 25 cm; about 0.20 m² per rider; sinking shafts: detaching hook beyond 45 m, cover and guides beyond 150 m, 3.6 m over-run, guides/cover within 22.5 m of the bottom; signal code (one rap stop/raise, two lower, three men). | CMR 2017 Regs. 78(3)–(4), 79(4), 80(3), 81(8), 81(14)–(15), 84, PDF pp. 43–48 | u8-l6 stage 6 (not taught as numbers) |
+
 Also for the owner: u1-l6 no longer names the "MEMC Rules 2015" as the legal home of UNFC in India (claim only in a lecture aside; no statutory text reachable). Adding the MEMC Rules 2015 to `sources/` would let it return.
 
 Not proposed, for the owner: the `ppv` entry cites DGMS TC 7/1997, which is not in `sources/`; adding it would let the PPV values be verified.
@@ -361,11 +378,11 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 - [x] u8-l3 Comminution (run 11). Liberation first, 40–50 % plant energy, Rittinger/Kick/Bond and their size ranges, work index varying with grind, fine-particle entrainment, mine-to-mill blasting (one reported study).
 - [x] u8-l4 Settling, Flotation & Coal Washability (run 11). Float-and-sink curves, lab vs plant misplacement, size decides the method (jig vs flotation), Stokes vs Newton drag, lime/CuSO₄ in zinc flotation, MIBC fire hazard. Hindered settling dropped (source disagreement). Bird classes dropped.
 - [x] u8-l5 Mine Electricals: Earthing, FLP & IS (run 11). Ungrounded vs solid vs resistance earthing, restricted neutral (750 mA), relay pick-up, ground-check monitoring, flameproof not gas-tight (diffusion, breathing), intrinsic safety as a circuit property, 1.25 % cut-off. Statute gate G62.
-- [ ] u8-l6 Koepe Winding & Haulage Safety Devices
-- [ ] g-machinery (#9, new lesson in u8)
-- [ ] g-survey-instruments (#25, new lesson in u8)
-- [ ] g-mine-plans (#28, new lesson in u8)
-- [ ] g-winding-statutory (#30, screens in u8-l6)
+- [x] u8-l6 Koepe Winding & Haulage Safety Devices (run 12). Friction drive, tail ropes, e^(μθ) slip with acceleration, cautious μ 0.2, slip damage and detectors (US practice), tread care and dressing, creep, CMR exceptions for friction winders, incline runaway guards. Legacy reconciled (Euler naming, crash beams, catch-props, 'reportable' removed; numeric stage now at μ 0.2).
+- [x] g-machinery (#9) → **u8-l7** Mine Machinery: Belts, Locomotives, Ropes & Air (run 12). No sim (codex thumbnail reuses `u8-koepe`). Statute gate G63–G65. Would benefit from a sim: belt drive pulley with wrap and lagging, showing slip against tension. Compressors limited to CMR duties (no mechanism source).
+- [x] g-survey-instruments (#25) → **u8-l8** Levelling & Tacheometry (run 12). No sim (thumbnail reuses `u8-bowditch`). GPS/GNSS and setting-out dropped: no fetched source; needs a follow-up item. Would benefit from a sim: level and staff with turning points and a tilting staff.
+- [x] g-mine-plans (#28) → **u8-l9** Mine Plans & Sections (run 12). No sim. Statute gate G66–G69 (G61 already covers the three-month rule).
+- [x] g-winding-statutory (#30) → **u8-l6 stage 6** The winding rulebook (run 12). No sim. Statute gate G70–G74.
 
 Total: 75 items.
 

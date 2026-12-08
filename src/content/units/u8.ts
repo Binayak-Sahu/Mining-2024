@@ -5,6 +5,7 @@ import { U8L3_FLOW } from "../flows/u8-l3";
 import { U8L4_FLOW } from "../flows/u8-l4";
 import { U8L5_FLOW } from "../flows/u8-l5";
 import { U8L6_FLOW } from "../flows/u8-l6";
+import { U8L6_S6_FLOW } from "../flows/u8-l6-s6";
 import { U8L7_FLOW } from "../flows/u8-l7";
 import { U8L8_FLOW } from "../flows/u8-l8";
 import { U8L9_FLOW } from "../flows/u8-l9";
@@ -722,6 +723,45 @@ export const U8: Unit = {
           ],
           debrief: "The detaching hook freed the cage from the rope and the dogs held it; the overwind protection that should have stopped it must be found and fixed.",
           concept: "Overwind response",
+        },
+        {
+          kind: "theory",
+          title: "The winding rulebook",
+          lines: [
+            "Where persons are wound, an automatic contrivance prevents overspeed and overwind; the banksman loads riders only once its indicator shows it engaged.",
+            "Brakes hold against full engine torque and fail safe; the rope is regulated from its steel to its service life, recapping and certificate.",
+            "Examinations run from frequent brake and suspension-gear checks to slow, cleaned-rope passes; nobody works in the shaft while winding goes on, except as the work needs.",
+          ],
+          hotspots: [],
+          drawers: [
+            { q: "Who may drive the winder?", a: "Only the appointed winding engineman, whose name and shift are posted in the engine room; in an emergency another competent person may be allowed. No unauthorised person may enter the winding engine room." },
+            { q: "What must a man-riding cage have?", a: "A complete roof, closed sides, a rigid hand-bar, gates or fences that cannot open outwards or open by accident, and a means of communication. The manager fixes how many may ride, and the number is posted at every landing." },
+            { q: "What changes in a sinking shaft?", a: "Sinking shafts have their own rules: detaching hooks once the shaft is deep enough, overhead cover and guides in deeper shafts, two signalling means that are examined regularly, covers at the top and bottom, and secured scaffolds." },
+          ],
+          codex: {
+            id: "u8-winding-law",
+            title: "Winding: statutory rules",
+            bullets: [
+              "Automatic contrivance vs overspeed and overwind; tested regularly in two ways",
+              "Banksman loads riders only when the contrivance indicator shows engaged",
+              "Bell near the top; slow-banking point marked on the indicator",
+              "Brakes hold full torque; one on unless held off, one applies on power failure",
+              "Rope: cold-drawn steel, no splices, non-spinning without guides, certificate, spare in store",
+              "Fixed rope life, extended only by the Regional Inspector's written order",
+              "Drum winders: recap at intervals and after every overwind",
+              "Layered examinations; a dangerous defect stops the winder",
+              "Two independent signal systems, one electrical; posted code",
+              "No shaft work while winding, except as the work needs; pairs, belts, cover",
+            ],
+            tags: ["winding", "CMR", "statutory"],
+            sims: ["u8-koepe"],
+          },
+          flow: U8L6_S6_FLOW,
+          flowSummary: [
+            "Where persons ride, an automatic contrivance stops overspeed and overwind, and the banksman waits for its indicator before loading the cage.",
+            "Winder brakes hold full torque and fail safe; ropes are regulated from material to service life, and drum-winder ropes are recapped after every overwind.",
+            "Layered examinations catch defects, signals are doubled, and nobody works in the shaft while winding goes on except as the work needs.",
+          ],
         },
       ],
     },

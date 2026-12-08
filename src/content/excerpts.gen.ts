@@ -10432,6 +10432,194 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l6-winding-law": {
+    "cmr-2017": [
+      {
+        "excerpt": "prevent the descending cage from being landedat the pit bottom",
+        "location": "Reg. 81(10)(a), PDF p. 46"
+      },
+      {
+        "excerpt": "control the movement of the ascending cage",
+        "location": "Reg. 81(10)(a), PDF p. 46"
+      },
+      {
+        "excerpt": "by raising each cage or other means of conveyance, in",
+        "location": "Reg. 81(10)(c)(i), PDF p. 46"
+      },
+      {
+        "excerpt": "by attempting to land the descending cage at excessive",
+        "location": "Reg. 81(10)(c)(ii), PDF p. 46"
+      },
+      {
+        "excerpt": "shall be fully engaged, either automatically or by the winding engineman",
+        "location": "Reg. 81(10)(d), PDF p. 46"
+      },
+      {
+        "excerpt": "The banksman shall not allow any person to enter a cage",
+        "location": "Reg. 81(10)(e), PDF p. 46"
+      },
+      {
+        "excerpt": "an automatic device that will ring a bell in the engine room",
+        "location": "Reg. 79(7), PDF p. 44"
+      },
+      {
+        "excerpt": "a point shall be fixed and marked on the indicator of the engine",
+        "location": "Reg. 81(11), PDF p. 46"
+      },
+      {
+        "excerpt": "shall hold such cages or other means of conveyance when the maximum torque",
+        "location": "Reg. 79(5)(a), PDF p. 43"
+      },
+      {
+        "excerpt": "the brake remains at the 'on' position except when operated",
+        "location": "Reg. 79(5)(b), PDF p. 44"
+      },
+      {
+        "excerpt": "applied automatically at all times if the power supply fails",
+        "location": "Reg. 79(5)(c), PDF p. 44"
+      },
+      {
+        "excerpt": "not for lowering the cage or other means of conveyance",
+        "location": "Reg. 79(5)(d), PDF p. 44"
+      },
+      {
+        "excerpt": "every winding rope shall be made of cold drawn steel wire",
+        "location": "Reg. 85(2)(a), PDF p. 49"
+      },
+      {
+        "excerpt": "No rope which has been spliced shall be used for winding purposes",
+        "location": "Reg. 85(2)(c), PDF p. 49"
+      },
+      {
+        "excerpt": "no rope other than a rope of non-spinning type shall be used",
+        "location": "Reg. 85(2)(b), PDF p. 49"
+      },
+      {
+        "excerpt": "less than ten times the maximum static load",
+        "location": "Reg. 85(2)(d), PDF p. 49"
+      },
+      {
+        "excerpt": "at least one spare winding rope",
+        "location": "Reg. 85(2)(e), PDF p. 49"
+      },
+      {
+        "excerpt": "a certificate showing its breaking load, quality, construction and diameter",
+        "location": "Reg. 85(3)(a), PDF p. 49"
+      },
+      {
+        "excerpt": "No winding rope which has been in use for more than three and half years",
+        "location": "Reg. 85(4)(a), PDF p. 49"
+      },
+      {
+        "excerpt": "he may, by an order in writing and subject to such conditions",
+        "location": "Reg. 85(4)(a) proviso, PDF p. 49"
+      },
+      {
+        "excerpt": "accompanied by a copy of the entries",
+        "location": "Reg. 85(4)(b)–(c), PDF p. 49"
+      },
+      {
+        "excerpt": "every rope shall be recapped once at least",
+        "location": "Reg. 85(6)(a), PDF p. 50"
+      },
+      {
+        "excerpt": "shall be opened and its internal condition examined",
+        "location": "Reg. 85(6)(b), PDF p. 50"
+      },
+      {
+        "excerpt": "the attachment of the winding rope to the drum, the depth indicator",
+        "location": "Reg. 88(1)(a), PDF p. 51"
+      },
+      {
+        "excerpt": "the rope shall be cleaned of any encrusted dirt and grease",
+        "location": "Reg. 88(1)(c), PDF p. 51"
+      },
+      {
+        "excerpt": "any reduction in the circumference of the rope",
+        "location": "Reg. 88(1)(c), PDF p. 51"
+      },
+      {
+        "excerpt": "wear, corrosion, brittleness and fracture",
+        "location": "Reg. 88(1)(c), PDF p. 51"
+      },
+      {
+        "excerpt": "the winding engine as to the condition of its internal parts",
+        "location": "Reg. 88(1)(d), PDF p. 51"
+      },
+      {
+        "excerpt": "the winding installation shall not be used until such weakness or defect is remedied",
+        "location": "Reg. 88(3), PDF p. 51"
+      },
+      {
+        "excerpt": "Two independent and efficient means shall be provided",
+        "location": "Reg. 80(2)(a), PDF p. 44"
+      },
+      {
+        "excerpt": "one of such system shall be by electrical means",
+        "location": "Reg. 80(2)(a), PDF p. 44"
+      },
+      {
+        "excerpt": "another effective means of two way communication",
+        "location": "Reg. 80(7), PDF p. 44"
+      },
+      {
+        "excerpt": "A printed copy of the code of signals",
+        "location": "Reg. 80(4), PDF p. 44"
+      },
+      {
+        "excerpt": "No person other than the banksman or onsetter shall give any signals",
+        "location": "Reg. 80(5), PDF p. 44"
+      },
+      {
+        "excerpt": "except where winding is necessary for the same",
+        "location": "Reg. 90(3)(a), PDF p. 52"
+      },
+      {
+        "excerpt": "shall warn the banksman and the winding engineman",
+        "location": "Reg. 90(3)(b), PDF p. 52"
+      },
+      {
+        "excerpt": "accompanied by at least one other person",
+        "location": "Reg. 90(3)(c), PDF p. 52"
+      },
+      {
+        "excerpt": "safety belts of a type approved by the Chief Inspector",
+        "location": "Reg. 90(3)(c), PDF p. 52"
+      },
+      {
+        "excerpt": "protected by a suitable covering from objects falling from above",
+        "location": "Reg. 90(3)(d), PDF p. 52"
+      },
+      {
+        "excerpt": "any other competent person may be permitted to operate",
+        "location": "Reg. 76(3), PDF p. 42"
+      },
+      {
+        "excerpt": "No unauthorised person shall enter or be allowed, in a winding engine",
+        "location": "Reg. 91(1), PDF p. 52"
+      },
+      {
+        "excerpt": "provided with a rigid hand-bar",
+        "location": "Reg. 81(14)(a), PDF p. 46"
+      },
+      {
+        "excerpt": "Gates or fences shall not open outwards",
+        "location": "Reg. 81(14)(a)(iv), PDF p. 47"
+      },
+      {
+        "excerpt": "Not more than such number of persons as may be authorised by the manager",
+        "location": "Reg. 81(15), PDF p. 47"
+      },
+      {
+        "excerpt": "Winding in sinking shafts",
+        "location": "Reg. 84, PDF p. 47"
+      },
+      {
+        "excerpt": "the scaffold or platform shall be secured to the sides of the shaft",
+        "location": "Reg. 84(11)(i), PDF p. 49"
+      }
+    ]
+  },
   "u8-l6": {
     "usbm-ofr71-9": [
       {
