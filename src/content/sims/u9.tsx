@@ -317,7 +317,7 @@ export const pitOptSim: SimDef = {
     { key: "sr", label: "Strip ratio (blocks)", digits: 2 },
     { key: "maxDepth", label: "Pit depth (benches)", digits: 0 },
   ],
-  caption: "Exact 2-D dynamic-programming solution: maximises total block value subject to 45° slope precedence. Re-run at each price to get nested pits for pushback design.",
+  caption: "2-D dynamic-programming solution for one section: maximises total block value under 45° slope precedence. Re-run at other prices to test how sensitive the pit is.",
   // §5.6d redraw (v3.2): same block grid and origin as the legacy section (x0 20, y0 30, 18-unit blocks), so hotspots stay put.
   v3: { viewH: 270 },
   render: (p) => {

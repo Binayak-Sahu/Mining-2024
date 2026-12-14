@@ -11726,6 +11726,194 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u9-l3": {
+    "leeds-pit-thesis": [
+      {
+        "excerpt": "R is the recoverable metal value",
+        "location": "p. 16 (PDF 35), eq. NV = R − C"
+      },
+      {
+        "excerpt": "C is the cost of mining and processing",
+        "location": "p. 16 (PDF 35)"
+      },
+      {
+        "excerpt": "waste blocks have a negative value representing the stripping cost",
+        "location": "p. 16 (PDF 35)"
+      },
+      {
+        "excerpt": "air blocks, have a zero value",
+        "location": "p. 16 (PDF 35)"
+      },
+      {
+        "excerpt": "selecting a set of blocks which should be mined to maximise",
+        "location": "p. 16 (PDF 35)"
+      },
+      {
+        "excerpt": "optimal pit limits must be determined on the basis of maximising net present value",
+        "location": "p. 16 (PDF 35)"
+      },
+      {
+        "excerpt": "the block values are not known until a mining sequence is specified",
+        "location": "p. 16 (PDF 35), quoting Whittle 1989"
+      },
+      {
+        "excerpt": "design the pit limits' on the basis of maximising net profit",
+        "location": "pp. 16–17 (PDF 35–36)"
+      },
+      {
+        "excerpt": "the first paper describing a true optimal pit design algorithm in 1965",
+        "location": "p. 17 (PDF 36)"
+      },
+      {
+        "excerpt": "can be proved rigorously, always to yield the optimal solution",
+        "location": "p. 17 (PDF 36)"
+      },
+      {
+        "excerpt": "complexity of the method, computing time and difficulty in incorporating variable pit-slopes",
+        "location": "p. 17 (PDF 36)"
+      },
+      {
+        "excerpt": "A vertex represents each block",
+        "location": "p. 18 (PDF 37)"
+      },
+      {
+        "excerpt": "Each vertex is assigned a mass that is equal to the net value",
+        "location": "p. 18 (PDF 37)"
+      },
+      {
+        "excerpt": "indicate which blocks should be removed before a particular block can be mined",
+        "location": "p. 18 (PDF 37)"
+      },
+      {
+        "excerpt": "to mine block 10 it is first necessary to remove blocks 2,3 and 4",
+        "location": "p. 18 (PDF 37), Fig. 2.2"
+      },
+      {
+        "excerpt": "defined as closure if they represented as a feasible pit",
+        "location": "p. 18 (PDF 37)"
+      },
+      {
+        "excerpt": "A maximum closure of the graph is the solution",
+        "location": "p. 18 (PDF 37)"
+      },
+      {
+        "excerpt": "the price to be paid for a guaranteed optimum pit design",
+        "location": "p. 19 (PDF 38)"
+      },
+      {
+        "excerpt": "Many of the disadvantages are perceived, rather than real",
+        "location": "p. 19 (PDF 38)"
+      },
+      {
+        "excerpt": "implicitly assumes that the dimensions of the blocks determine the pit slope",
+        "location": "p. 20 (PDF 39)"
+      },
+      {
+        "excerpt": "remain heuristic due to the lack of any mathematical proof",
+        "location": "p. 29 (PDF 48)"
+      },
+      {
+        "excerpt": "the removal cone for the combined blocks is positive",
+        "location": "p. 29 (PDF 48), Fig. 2.7"
+      },
+      {
+        "excerpt": "the floating cone method is incapable of yielding the true optimum condition",
+        "location": "p. 29 (PDF 48)"
+      },
+      {
+        "excerpt": "Using this method, therefore, no blocks would be mined",
+        "location": "p. 29 (PDF 48)"
+      },
+      {
+        "excerpt": "different ultimate pit limit for the same deposit depending on the selected starting point",
+        "location": "p. 29 (PDF 48), Fig. 2.8"
+      },
+      {
+        "excerpt": "In spite of these problems,the method is the most widely used",
+        "location": "p. 29 (PDF 48)"
+      },
+      {
+        "excerpt": "It is easy to use different pit slopes in different parts of the orebody",
+        "location": "p. 29 (PDF 48)"
+      },
+      {
+        "excerpt": "significantly less computing time than any other method",
+        "location": "p. 29 (PDF 48)"
+      },
+      {
+        "excerpt": "this technique designs the pit on vertical sections",
+        "location": "p. 37 (PDF 56)"
+      },
+      {
+        "excerpt": "This smoothing process almost always results in a sub-optimal solution",
+        "location": "p. 40 (PDF 59)"
+      },
+      {
+        "excerpt": "If the calculated stripping ratio is less than the break-even stripping ratio",
+        "location": "p. 13 (PDF 32)"
+      },
+      {
+        "excerpt": "point where both stripping ratios become equal",
+        "location": "p. 13 (PDF 32)"
+      },
+      {
+        "excerpt": "the result may not yield the best overall pit",
+        "location": "p. 13 (PDF 32)"
+      },
+      {
+        "excerpt": "is the striping cost per tonne of waste",
+        "location": "p. 5 (PDF 24)"
+      },
+      {
+        "excerpt": "steeper the final slope can be designed, the smaller the amount of waste",
+        "location": "p. 5 (PDF 24)"
+      },
+      {
+        "excerpt": "the use of a steeper slope increases the probability of failure",
+        "location": "p. 44 (PDF 63)"
+      },
+      {
+        "excerpt": "stable throughout the life of the mine",
+        "location": "p. 44 (PDF 63)"
+      },
+      {
+        "excerpt": "A total of 23 million extra tonnes of waste would have to be",
+        "location": "pp. 44–45 (PDF 63–64)"
+      },
+      {
+        "excerpt": "Some consequences are loss of ore, extra cost due to cleaning up",
+        "location": "p. 45 (PDF 64)"
+      },
+      {
+        "excerpt": "the mine planner needs the slope angles in order to design pit limits",
+        "location": "p. 45 (PDF 64)"
+      },
+      {
+        "excerpt": "price have significant effects on the optimum pit",
+        "location": "pp. 40–41 (PDF 59–60)"
+      },
+      {
+        "excerpt": "changing the value of one variable (say, metal price) by a fixed amount",
+        "location": "p. 41 (PDF 60)"
+      },
+      {
+        "excerpt": "an increase in the price leads to higher net profit",
+        "location": "p. 252 (PDF 271)"
+      },
+      {
+        "excerpt": "a lower mean grade and a higher stripping ratio",
+        "location": "p. 252 (PDF 271)"
+      },
+      {
+        "excerpt": "The vertical height of the blocks is usually set to the bench height",
+        "location": "p. 15 (PDF 34)"
+      },
+      {
+        "excerpt": "a series of maximum_metal pits nested within one, another",
+        "location": "p. 42 (PDF 61)"
+      }
+    ]
+  },
   "u9-l4": {
     "nptel-mada": [
       {

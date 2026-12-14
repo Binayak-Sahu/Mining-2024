@@ -3,6 +3,7 @@ import { cutoff, dcf } from "../sims/u9";
 import { U9L1_FLOW } from "../flows/u9-l1";
 import { U9L1S6_FLOW } from "../flows/u9-l1-s6";
 import { U9L2_FLOW } from "../flows/u9-l2";
+import { U9L3_FLOW } from "../flows/u9-l3";
 import { U9L4_FLOW } from "../flows/u9-l4";
 import { U9L5_FLOW } from "../flows/u9-l5";
 import { U9L6_FLOW } from "../flows/u9-l6";
@@ -281,27 +282,33 @@ export const U9: Unit = {
           title: "The best pit is a closure, not a guess",
           lines: [
             "Digging one more rich block can be worth it, or not, depending on how much waste you must strip above it.",
-            "Every block gets an economic value: ore blocks earn revenue minus processing and mining; waste blocks only cost mining.",
-            "Lerchs–Grossmann finds the set of blocks with maximum total value that respects slope precedence — mining a block requires removing the blocks above it.",
+            "Every block gets a net value: recoverable metal value minus mining and processing cost. Waste blocks are negative, air blocks zero.",
+            "Lerchs–Grossmann finds the maximum closure: the feasible pit with the highest total value, where every block is mined only after the blocks above it.",
           ],
           sim: "u9-pit",
           hotspots: [
-            { x: 120, y: 80, title: "Shallow lens", body: "Ore near surface pays for its own small waste cone." },
-            { x: 270, y: 175, title: "Deep rich pod", body: "Valuable — but it carries a large cone of waste at 45°. Included only if its value exceeds that waste cost." },
-            { x: 200, y: 60, title: "Pit outline", body: "Optimal 2-D shell from dynamic programming; in 3-D, LG uses graph closure (or the faster pseudoflow algorithm)." },
+            { x: 120, y: 80, title: "Shallow lens", body: "Ore near the surface has little waste above it to strip first." },
+            { x: 270, y: 175, title: "Deep rich pod", body: "Valuable, but a large cone of waste at 45° must go first. It joins the pit only if the pit is worth more with it." },
+            { x: 200, y: 60, title: "Pit outline", body: "On one section the optimal outline comes from 2-D dynamic programming; in 3-D, Lerchs–Grossmann finds the maximum closure." },
           ],
           drawers: [
-            { q: "Floating cone vs LG?", a: "Floating cone adds positive cones one by one and can miss combinations where two marginal cones share waste. LG (and pseudoflow) guarantee the true maximum-value closure." },
-            { q: "Nested pits and pushbacks?", a: "Running LG at increasing price factors gives nested shells. Planners use them to design pushbacks — mining the most valuable inner shell first to maximise NPV." },
-            { q: "Link to BESR?", a: "At the pit limit, the marginal slice just pays for its stripping: the incremental stripping ratio equals the break-even stripping ratio." },
+            { q: "Floating cone vs LG?", a: "Floating cone accepts positive cones one at a time. It misses blocks that pay only together, and its pit can change with search direction. Lerchs–Grossmann is proved always to find the true optimum." },
+            { q: "Why test other prices?", a: "Small changes in grade or price can change the optimum pit a lot. Sensitivity analysis changes one variable, rebuilds the block values and re-optimises; in one case study a higher price gave a deeper pit at lower mean grade." },
+            { q: "Link to BESR?", a: "Manual design moves each section's limit out while its stripping ratio is below the break-even ratio, and in when above, until the two are equal. Smoothing the sections may not give the best overall pit." },
           ],
           codex: {
             id: "u9-lg",
             title: "Ultimate pit (Lerchs–Grossmann)",
-            bullets: ["Block value = revenue − processing − mining (ore); −mining (waste)", "Slope precedence: block requires overlying cone", "LG / pseudoflow: maximum-value closure", "Nested pits by price factor → pushbacks", "Pit limit: incremental SR = BESR"],
+            bullets: ["Net value = recoverable metal value − mining and processing; waste negative, air zero", "Slope precedence: a block needs the blocks above it removed", "LG (1965): maximum closure, proved optimal", "Floating cone: heuristic; misses joint cones, direction-dependent", "Small price or grade changes move the optimum pit", "Steeper stable slopes cut waste"],
             formulas: [{ expr: "v = T·(g·P·R − c_p − c_m)", meaning: "Economic value of an ore block" }],
             tags: ["pit optimisation", "Lerchs-Grossmann"],
           },
+          flow: U9L3_FLOW,
+          flowSummary: [
+            "Each block's net value is metal value minus mining and processing cost; the ultimate pit is the feasible set of blocks with the highest total value.",
+            "Lerchs–Grossmann finds that maximum closure and is proved optimal; floating cone is a fast heuristic that can miss blocks paying only together.",
+            "Price and grade changes can move the optimum pit a long way, and the steepest slope that stays stable cuts the waste.",
+          ],
         },
         {
           kind: "sim",
@@ -310,20 +317,20 @@ export const U9: Unit = {
           sim: "u9-pit",
           start: { price: 0.5 },
           goal: { text: "Pit depth ≥ 9 benches at mining cost 1.0, lowest price ≤ 0.8", test: (p, o) => o.maxDepth >= 9 && p.mc === 1 && p.price <= 0.8 },
-          insight: "Between ~0.6 and 0.8 the pit jumps from a small shell to a deep one — a sudden change typical of optimisation, and why price assumptions must be stress-tested.",
+          insight: "Between about 0.6 and 0.7 the pit jumps from a small shell to a deep one. Small price changes can move the optimum pit a long way, so designs are tested for sensitivity.",
           concept: "Pit sensitivity",
         },
         {
           kind: "predict",
           title: "Mining cost doubles",
-          scenario: "At price factor 1.0, diesel and wages push mining cost per block from 1.0 to 2.0.",
+          scenario: "At price factor 0.8, diesel and wages push mining cost per block from 1.0 to 2.0.",
           sim: "u9-pit",
-          before: { price: 1, mc: 1 },
-          after: { price: 1, mc: 2 },
+          before: { price: 0.8, mc: 1 },
+          after: { price: 0.8, mc: 2 },
           question: "The optimal pit…",
           options: ["Deepens", "Shrinks — waste cones become too expensive", "Is unchanged", "Disappears entirely in all cases"],
           answer: 1,
-          optionWhy: ["Costlier stripping makes deep ore less worth reaching; the pit cannot deepen.", "", "Block values changed, so the optimal closure changes.", "Rich near-surface blocks still pay; the pit shrinks but rarely vanishes."],
+          optionWhy: ["Costlier stripping makes deep ore less worth reaching; the pit cannot deepen.", "", "Block values changed, so the optimal closure changes.", "Rich near-surface blocks still pay at this cost, so the pit shrinks but survives."],
           explain: "Higher stripping cost lowers the incremental value of deep ore; shells contract.",
           concept: "Cost sensitivity",
         },
@@ -358,9 +365,9 @@ export const U9: Unit = {
           seconds: 45,
           cards: [
             { text: "Lerchs–Grossmann guarantees the maximum-value pit for given block values and slopes.", truth: true, why: "Optimal closure." },
-            { text: "Floating cone always finds the optimum.", truth: false, why: "It can miss shared-waste combinations." },
-            { text: "Nested pits are generated by varying the price factor.", truth: true, why: "Basis for pushbacks." },
-            { text: "Steeper allowable slopes generally enlarge the economic pit.", truth: true, why: "Less waste per ore block." },
+            { text: "Floating cone always finds the optimum.", truth: false, why: "It can miss blocks that pay only together." },
+            { text: "A small change in price can significantly change the optimum pit.", truth: true, why: "So pits are re-run to test sensitivity." },
+            { text: "Steeper stable final slopes reduce the waste to be stripped.", truth: true, why: "But steeper slopes are likelier to fail." },
           ],
           concept: "Pit optimisation",
         },
