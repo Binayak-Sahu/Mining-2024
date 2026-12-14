@@ -2478,6 +2478,160 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l2": {
+    "usgs-b1693": [
+      {
+        "excerpt": "of sufficient size and grade that it might, under the most favorable",
+        "location": "Introduction, definitions"
+      },
+      {
+        "excerpt": "to be producible to yield a profit",
+        "location": "Introduction, definitions"
+      },
+      {
+        "excerpt": "The classification of deposits by the environment of formation of their host rocks",
+        "location": "Introduction, classification"
+      },
+      {
+        "excerpt": "Surficial and unconformity-related",
+        "location": "Table 1"
+      },
+      {
+        "excerpt": "Magmatic cumulates in elongate magma pockets along spreading plate boundaries",
+        "location": "Model 8a"
+      },
+      {
+        "excerpt": "Fault and joint systems produced by regional compression",
+        "location": "Model 36a"
+      },
+      {
+        "excerpt": "The faults are synsedimentary and serve as feeders for the stratiform deposits",
+        "location": "Model 31a"
+      },
+      {
+        "excerpt": "End product of weathering is high-grade supergene ore",
+        "location": "Model 34a"
+      },
+      {
+        "excerpt": "Surficial weathering on well-drained plateaus in region with warm to hot and wet climates",
+        "location": "Model 38b"
+      },
+      {
+        "excerpt": "where gradients flatten and river velocities lessen",
+        "location": "Model 39a"
+      }
+    ],
+    "usgs-sir2010-5070b": [
+      {
+        "excerpt": "redeposit them in more reducing, higher pH areas, that is, below the water table",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "an upper oxidized leached zone (gossan), a supergene zone beneath the gossan",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "The principal reactions that are necessary to initiate supergene processes are",
+        "location": "§L, p. 67, reactions L1–L3"
+      },
+      {
+        "excerpt": "the pyrite is again important because copper replaces iron",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "redeposited in higher concentrations in a smaller volume of rock",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "chalcocite (Cu2S, 79.8 percent copper)",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "Enriched copper sulfide ores are invariably higher grade than underlying hypogene ore",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "with up to 8 times the grades of the original hypogene mineralization",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "considered to have formed at the top of the water table",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "sufficiently high to generate enough sulfuric acid to keep copper in solution",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "exceed the rate of erosion",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "about 5 times as much pyrite as copper sulfide minerals",
+        "location": "§J, p. 66"
+      },
+      {
+        "excerpt": "a layer of porous and partly decomposed iron oxide-rich rock",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "allow the grade of the subjacent chalcocite blanket to be estimated",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "The thickness of the blanket cannot be determined directly from leached capping",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "many PCDs were discovered by drilling through leached capping",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "drilling often missed higher grade chalcocite blankets under adjacent, but thoroughly leached, outcrops",
+        "location": "§R, p. 121"
+      },
+      {
+        "excerpt": "Supergene ores are usually the first mined because of their proximity",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "controlled by a large number of factors including the presence",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "The critical factor is sufficient permeability to allow water circulation",
+        "location": "§L, p. 68"
+      },
+      {
+        "excerpt": "Alternate wetting and drying cycles",
+        "location": "§L, p. 68"
+      },
+      {
+        "excerpt": "hypogene ore or protore is uplifted and exposed to oxidative weathering",
+        "location": "§L, p. 68"
+      },
+      {
+        "excerpt": "a new chalcocite blanket below the base of the earlier-formed blanket",
+        "location": "§R, p. 121"
+      },
+      {
+        "excerpt": "Carbonate minerals, such as calcite, consume acid",
+        "location": "§S, p. 123"
+      },
+      {
+        "excerpt": "acid neutralization capacity of host rocks",
+        "location": "§J, p. 66"
+      },
+      {
+        "excerpt": "The highest grade volume of hypogene mineralization is not the site",
+        "location": "§R, p. 121"
+      },
+      {
+        "excerpt": "the essentially unreacted material composing preoxidation mineral assemblages",
+        "location": "§L, p. 67"
+      }
+    ]
+  },
   "u1-l3": {
     "u1-usbm-ic9370": [
       {
@@ -10035,6 +10189,162 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "allows the plans or sections to be inaccurate, he shall be guilty",
         "location": "Reg. 69(4), Gazette p. 196"
+      }
+    ]
+  },
+  "u8-l2": {
+    "ism-grobler-2016": [
+      {
+        "excerpt": "the essential problem in underground surveying is that of orientating",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "responsible for accurately determining the position of all mining excavations",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "transferred to a network of shaft wires that can be used to plumb",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "The accuracy of these plumb-lines are ensured by tape surveying methods",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "through the use of weisbach triangles or freestation positioning",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "this cannot be correlated until a breakthrough is effected",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "each of these levels will be an independent survey network",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "but not the accurate direction thereof",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "The gyroscope remains the only means to independently verify this",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "cannot verify the true azimuth of the baseline",
+        "location": "Abstract, p. 105"
+      },
+      {
+        "excerpt": "not missing the holing or endangering life and safety",
+        "location": "§II, p. 106"
+      },
+      {
+        "excerpt": "a gyro suspended on a thin alloy tape called nivaflex",
+        "location": "§III, p. 106"
+      },
+      {
+        "excerpt": "around 25% of the cost of the gyro-theodolite",
+        "location": "§III, p. 106"
+      },
+      {
+        "excerpt": "booking the turning points of the oscillations of the gyroscope",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "noticeably slower at the turning points",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "the earth's rotation torque is the only element controlling the swing time",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "the tape is free of torsion and hence the torsion effect is eliminated",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "Irregular and incorrect following-up procedures can lead to a damping",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "the oscillation rhythm is not damped in any way",
+        "location": "§III.A.2, p. 108"
+      },
+      {
+        "excerpt": "no difference between the different methods of azimuth determination",
+        "location": "§III.A.3, p. 109"
+      },
+      {
+        "excerpt": "the GIN can be calculated within 20 seconds of arc",
+        "location": "§III.B, p. 109"
+      },
+      {
+        "excerpt": "The gyroscope indicates the True North",
+        "location": "§III.B.1, p. 110"
+      },
+      {
+        "excerpt": "grid convergence has been included in all calculations",
+        "location": "§III.B.1, p. 110"
+      },
+      {
+        "excerpt": "A common mistake is to swing the telescope to vertical",
+        "location": "§III.B.2, p. 110"
+      },
+      {
+        "excerpt": "check the instrument calibration value (E) before and after each set",
+        "location": "§III.B.2, p. 110"
+      },
+      {
+        "excerpt": "This test should be performed before and after every spinning gyro observation",
+        "location": "§III.B.3, p. 110"
+      },
+      {
+        "excerpt": "commonly misinterpreted to represent the",
+        "location": "§III.B.4, p. 110"
+      },
+      {
+        "excerpt": "calculated calibration constant",
+        "location": "§III.B.4, p. 111"
+      },
+      {
+        "excerpt": "value will change when the tape is replaced",
+        "location": "§III.B.4, p. 111"
+      },
+      {
+        "excerpt": "factor calculated does not remain constant",
+        "location": "§III.A.2, p. 109"
+      },
+      {
+        "excerpt": "should be verified by gyroscope observations at regular intervals",
+        "location": "§IV, p. 111"
+      },
+      {
+        "excerpt": "not placed near an area of high electromagnetic influence",
+        "location": "§IV, p. 111"
+      },
+      {
+        "excerpt": "check survey of the underground section is brought up to the gyro baseline",
+        "location": "§IV, p. 111"
+      },
+      {
+        "excerpt": "The gyroscope provides an absolute azimuth",
+        "location": "§V, p. 111"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "physically examined and found to be free from accumulation of water",
+        "location": "Reg. 150(3)"
+      },
+      {
+        "excerpt": "at least one bore-hole near the centre of the working face",
+        "location": "Reg. 150(7); 150(8) for \"ahead of the face\""
+      }
+    ],
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "the outline of the mine does not accurately reflect the extent",
+        "location": "Site 1B"
       }
     ]
   },

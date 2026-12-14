@@ -516,6 +516,12 @@ Run `npm run audit:svg` after any diagram change.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
 
+## Phase 16 run 14 — u8-l2, u1-l2 (2026-12-14): Phase 16 queue complete
+- Content only, plus one sim output-label string in `src/content/sims/u8.tsx` (u8-weisbach: "Error in far-wire angle β"; no geometry, no compute). No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
+- **u8-l2** (unblocked after minesurveyors.com.au was allowed): new `src/content/flows/u8-l2.ts` on stage 0, plus `research/u8-l2.md` and ref `ism-grobler-2016` (Grobler, ISM 2016; copyright, private cache via a "p16 run 14" block in `scripts/fetch-sources.mjs`). The crisis is rescaled to 30′ at 4 km ≈ 35 m.
+- **u1-l2** (unblocked after pubs.usgs.gov was allowed): new `src/content/flows/u1-l2.ts`, plus `research/u1-l2.md` and refs `usgs-sir2010-5070b` and `usgs-b1693`. Both are public domain, with committed cache extracts. The legacy "four genetic families with Indian examples" is replaced by the USGS host-rock-setting classification.
+- Details and gate results are in the ROADMAP run log.
+
 ## Phase 16 run 13 — u9-l3 (2026-12-14)
 - Content only, plus the `u9-pit` sim title and caption strings in `src/content/sims/u9.tsx` (no geometry, no compute) and today's date added to the `Reference.accessed` union in `src/lib/types.ts`. No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
 - u9-l3 was unblocked: the Leeds PhD thesis (Khalokakaie 1999, White Rose eTheses) now downloads. New `src/content/flows/u9-l3.ts` attached to stage 0 with a `flowSummary`; `research/u9-l3.md` with legacy reconciliation and a fact-check section; ref `leeds-pit-thesis` (copyright, private cache via a "p16 run 13" block in `scripts/fetch-sources.mjs`).
