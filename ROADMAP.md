@@ -176,15 +176,14 @@ Not proposed, for the owner: the `ppv` entry cites DGMS TC 7/1997, which is not 
 
 | # | Phase | Status |
 |---|---|---|
-| 2026-11-27 | Phase 15.5f: DESIGN.md v2.1, sandbox preview, Restore → profile menu, dark-plate pilot | Shipped (see Phase 15.5f). Pilot built after Bink chose the three extra plate rules; re-ran validate, base-path build, audit:svg (0/0/0/0), touch suite 50/50, sandbox + Path shots. Inspector acceptance before merge: u7-l2 in Inspector Mode, 5 stage-jumper jumps with taps, Check and slider moves, progress byte-identical at 390×844 and 1366×900, 0 page errors. Merged to `main` at Bink's request. Gates: validate 0 errors (404 stages; quotes 25 found, 0 not found; `excerpts.gen.ts` restored), tsc, lint, build, base-path build, audit:svg 843 renders 0/0/0/0 (no sim changed), touch suite 50/50 (new check: profile menu rows; hero has no restore link). Restore end to end: export from a seeded device via the menu, restore on a fresh device via the menu → 40 XP and u0-l1 back, keys unchanged. /design-system and Path at 390×844 light+dark: 0 console errors, 0 overflow; shots in `.audit/15.5f/`. Design review not run this time. |
 | 1–13 | Platform, content, design system, ConceptFlow, first 3 sourced flows | done (see BUILD_PROGRESS.md) |
 | 14 | Trust, pacing & situations | done (14.5 partial, see below) |
 | 15 | Sources & coverage map | done 2026-11-26; DGMS side rebuilt on the G.S.R. 910(E) syllabus 2026-11-27 |
 | 15.5 | Design overhaul (DESIGN.md v2) | **done 2026-11-28** (15.5-setup, 15.5a–f, v3a–v3f, v3e sim redraw, final polish) |
-| 15.5-v3 | Design system v3 (the Brilliant system) | 15.5-v3a sandbox done 2026-11-28; font pick, illustration refine and rollout next |
-| 16 | Deep theory for the 52 remaining theory stages | **next** |
-| 17 | Code Underground merge | planned |
-| 18 | Exam realism | planned |
+| 15.5-v3 | Design system v3 (the Brilliant system) | done 2026-11-28 (v3a–v3f; see the 15.5-v3 section) |
+| 16 | Deep theory for the 52 remaining theory stages | done 2026-12-14 (queue 75/75) |
+| 17 | Code Underground merge | done 2026-12-14 (17.0–17D; 14 Management stops hidden by decision) |
+| 18 | Exam realism | **in progress** (checklist under Phase 18) |
 | 19 | Real-phone polish | planned (+ carried-over items from 14) |
 | 20 | Maintenance | planned |
 
@@ -281,7 +280,7 @@ Delivered:
 - [x] `coverage/_cmr_regs.json` deleted; Phase 16 order fixed to all three papers.
 - **Owner decision open:** move u8-bowditch pins A (57,218) and C (244,153) so the traverse can be drawn at ≥ 60 % width?
 
-### 16 — Deep theory (52 remaining theory stages): in progress (63/75 queue items done; U7–U2 complete, U1 and U9 done except one blocked item each; U8 next)
+### 16 — Deep theory (52 remaining theory stages): done 2026-12-14 (75/75 queue items)
 - **Order (rebuilt 2026-11-27 on the G.S.R. 910(E) syllabus; syllabus lines with a covered lesson first, NITR lines as tie-break):** U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8. Lines per unit (syllabus / NITR): U7 85/16, U6 30/17, U5 28/27, U10 21/11, U4 17/17, U3 15/38, U2 13/12, U1 7/11, U9 6/16, U8 1/10. Per-paper split in `coverage/MAP.md`.
 - Old order (CMR-regulation proxy, 2026-11-26): U7 → U4 → U8 → U2 → U6 → U10 → U5 → U3 → U1 → U9.
 - **Decided (Bink, 2026-11-28): all three papers.** Phase 16 follows the order above (U7 → U6 → U5 → U10 → U4 → U3 → U2 → U1 → U9 → U8), which counts papers (a), (b) and (c): the diploma route and the whole syllabus. For reference only, paper (a) alone (the degree route) would give U10 → U7 → U9 → U5 → U8 → U6 → U4 → U3 → U2 → U1.
@@ -455,6 +454,15 @@ Restructure the exam simulator to the DGMS First Class paper layout from `source
   - Other unchanged clauses: no candidate may leave the CBT hall within one hour of the start (§9.6); at most seven attempts for a certificate from the notification of CMR 2017 (§3.2; 555(E) does not amend §3). The fee of ₹1200 (§11.5) matches the 2025 CBT notice.
 - **Still not in any source here:** question counts per paper, marks per topic, negative marking. A search snippet mentioned subject codes such as FCR-W and FCU-L from a DGMS 2021 notice, but that page was never fetched, so it is only a lead and must not be built on.
 
+**Phase 18 checklist** (one run = the next unchecked row; split a row as 18.1a, 18.1b… if it will not fit one run):
+- [ ] **18.0 Statute review pack** (Opus): `docs/STATUTE_REVIEW.md`, every pending entry script-checked against `sources/*.txt` and grouped into batches A/B/C/Blocked; no `src/` edits; stop for owner approval.
+- [ ] **18.1 Apply approved statutes + put the numbers back into lessons** (Sonnet)
+- [ ] **18.2 Question pool audit + paper tagging** (Opus): no UI; stop if a paper has < 100 usable items.
+- [ ] **18.3 DGMS paper simulator** (Opus)
+- [ ] **18.4 Syllabus analytics + weak-spot practice** (Sonnet)
+
+Facts the papers build on: G.S.R. 910(E) §11.1 papers (a)/(b)/(c), degree holders sit (a) only; G.S.R. 555(E) one 3-hour CBT per subject, 150 marks, pass ≥ 75; §9.6 no leaving the hall in the first hour. **Not in any source:** questions per paper, marks per question, negative marking. These become owner-editable settings labelled "Assumption — not stated in the DGMS notifications".
+
 ### 19 — Real-phone polish
 - Fixes from the owner's Report exports.
 - Sim label font floor (11 viewBox units) via per-sim layout work, carried over from 14.5; audit:svg must stay at 0.
@@ -588,3 +596,4 @@ Restructure the exam simulator to the DGMS First Class paper layout from `source
 | 2026-11-26 | Phase 15.5a: design tokens v2 + /design-system sandbox | `.ds2`-scoped tokens/styles, motion presets, 11-section sandbox, QA-only Profile link, `scripts/shots.mjs`. Pixel-diff vs `.audit/15.5a-before/`: all production shots identical except known path-node animation noise (same boxes, ≤ 4/255 per channel; the before build alone shows ≤ 3/255 there between two runs) and Profile full-page +63 px for the QA link (rows above it identical). Sandbox: 0 console errors, no overflow at 390/1440 light+dark, lowest text contrast 4.57:1. Gates: validate 0 errors, tsc, lint, base-path build, touch suite 49/49. audit:svg and Inspector acceptance not needed (no sim, store or LessonPlayer change). |
 | 2026-11-26 | Phase 15: sources & coverage map | OCR + text for all `sources/` PDFs; NITR curriculum (64 syllabi, 29 "not found" on site); `coverage/MAP.md` + `map.json`; gap list; Phase 16 order and Phase 18 paper facts recorded. DGMS First Class syllabus source missing (G.S.R. 910(E) not obtainable). Task 1 (reviewer agents: sonnet, medium, design review once per run) was already committed in `5b1d3e2`. Gates: validate 0 errors, tsc, lint, base-path build, touch suite 49/49, 390×844 light+dark smoke (5 routes: 0 console errors, no overflow) all passed. audit:svg and Inspector acceptance not re-run: no `src/` code changed. Caution: `npm run validate` regenerates `src/content/excerpts.gen.ts` and drops the private-source excerpts when `research/cache/private/` is empty. Run `npm run fetch:sources` first, or `git checkout` that file before committing. |
 | 2026-11-25 | Phase 14: trust, pacing, situations | shipped. All gates passed (validate, tsc, lint, base-path build, audit:svg 0 findings, 390×844 light/dark walk, Inspector byte-identical). Skipped: 11-unit label floor (→ 19), stricter situation word caps, compact wrong-answer strip, switch-track toggles, 44 px jumper pills (→ 19). Note: `sources/` was absent then; the owner added it for Phase 15. |
+| 2026-11-27 | Phase 15.5f: DESIGN.md v2.1, sandbox preview, Restore → profile menu, dark-plate pilot | Shipped (see Phase 15.5f). Pilot built after Bink chose the three extra plate rules; re-ran validate, base-path build, audit:svg (0/0/0/0), touch suite 50/50, sandbox + Path shots. Inspector acceptance before merge: u7-l2 in Inspector Mode, 5 stage-jumper jumps with taps, Check and slider moves, progress byte-identical at 390×844 and 1366×900, 0 page errors. Merged to `main` at Bink's request. Gates: validate 0 errors (404 stages; quotes 25 found, 0 not found; `excerpts.gen.ts` restored), tsc, lint, build, base-path build, audit:svg 843 renders 0/0/0/0 (no sim changed), touch suite 50/50 (new check: profile menu rows; hero has no restore link). Restore end to end: export from a seeded device via the menu, restore on a fresh device via the menu → 40 XP and u0-l1 back, keys unchanged. /design-system and Path at 390×844 light+dark: 0 console errors, 0 overflow; shots in `.audit/15.5f/`. Design review not run this time. |
