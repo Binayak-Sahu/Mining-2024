@@ -23,23 +23,23 @@ export const U8L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "In a Weisbach triangle the instrument sits nearly in line with the two wires (small angles). By the sine rule, the angle at the far wire is about b/c times the measured angle, so its error is multiplied by b/c: instrument-to-near-wire distance over wire spacing.",
+    text: "In a Weisbach triangle the instrument sits nearly in line with the two wires. By the sine rule, the angle at the far wire is about b/c times the measured angle, so its error is multiplied by b/c: instrument-to-near-wire distance over wire spacing.",
     src: ["ism-grobler-2016"],
   },
   {
     kind: "nudge",
     sim: "u8-weisbach",
     start: { b: 3, c: 2, d: 2 },
-    ask: "The instrument must stay 3 m from the near wire. Widen the wire spacing until the carried error is 1.5″ or less.",
+    ask: "Keep the instrument 3 m from the near wire. Widen the wires until the error in β is 1.5″ or less.",
     goal: (p, o) => p.b === 3 && o.err <= 1.5 + 1e-9,
     couple: (p) => ({ ...p, b: 3, d: 2 }),
-    after: "Wider wires shrank b/c, so the same 2″ angle error carried less error underground.",
+    after: "Wider wires shrank b/c, so the same 2″ measuring error left less error in β.",
     src: ["ism-grobler-2016"],
   },
   {
     kind: "check",
     q: "Why does a bearing error of a few minutes at the shaft matter to a heading kilometres away?",
-    options: ["Its sideways offset grows with distance", "It cancels on the next traverse leg", "It affects levels, not plan positions", "It shrinks as the heading advances"],
+    options: ["Sideways offset grows with distance", "It cancels on the next traverse leg", "It affects levels, not plan positions", "It shrinks as the heading advances"],
     answer: 0,
     why: [
       "A wrong bearing swings every line carried from it, about 0.29 m sideways per minute of arc per kilometre, which over kilometres can threaten a holing.",
@@ -108,7 +108,7 @@ export const U8L2_FLOW: FlowScreen[] = [
     scene: "The gyro's suspension tape was replaced last week. Today you are fixing a new underground baseline.",
     claimBy: "Your assistant",
     claim: "E is on the label on the gyro case. Just use that.",
-    options: ["Use the label: E is fixed", "Re-find E on a known baseline", "Use E from the last mine", "Skip E and use the c factor"],
+    options: ["Use the label: E is fixed", "Find E again on a baseline", "Use E from the last mine", "Skip E and use the c factor"],
     answer: 1,
     why: [
       "E changes when the tape is replaced, so an old label no longer applies.",

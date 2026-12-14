@@ -23,13 +23,13 @@ export const U1L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Examples: podiform chromite crystallises as cumulates in magma pockets along spreading ridges; gold-quartz veins occupy fault and joint systems from regional compression; sedimentary exhalative zinc-lead forms in marine basins fed by faults; bauxite is the residue of weathering aluminous rock in warm, wet climates.",
+    text: "Settings differ by ore. Podiform chromite crystallises as cumulates along spreading ridges; gold-quartz veins occupy fault systems from regional compression; bauxite is the residue of weathering aluminous rock in warm, wet climates.",
     src: ["usgs-b1693"],
   },
   {
     kind: "check",
     q: "Along a river, where does placer gold tend to collect?",
-    options: ["Where the current speeds up", "Where the gradient flattens", "Where the water is deepest", "Where clay lifts it upward"],
+    options: ["Where the water runs faster", "Where the gradient flattens", "Where the water is deepest", "Where clay lifts it upward"],
     answer: 1,
     why: [
       "Faster water keeps heavy grains moving; gold drops out where the flow slows.",
@@ -50,7 +50,7 @@ export const U1L2_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u1-supergene",
     start: { g0: 0.5, Hl: 40, Hb: 40, eta: 0.8 },
-    ask: "Primary ore is 0.5 % Cu and the blanket is 40 m thick. Thicken the leached cap until the blanket reaches 2 % Cu.",
+    ask: "Thicken the leached cap until the blanket reaches 2 % Cu.",
     goal: (p, o) => Math.abs(p.g0 - 0.5) < 0.01 && p.Hb === 40 && o.blanket >= 2,
     couple: (p) => ({ ...p, g0: 0.5, Hb: 40, eta: 0.8 }),
     after: "Copper leached from a tall column of rock was packed into the same thin blanket, so its grade climbed.",
@@ -59,7 +59,7 @@ export const U1L2_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why does a strong chalcocite blanket need plenty of pyrite in the primary ore?",
-    options: ["It holds extra copper of its own", "It shields the cap from erosion", "It makes acid to carry copper down", "It seals the ore off from the air"],
+    options: ["It holds extra copper of its own", "It shields the cap from erosion", "It makes acid to carry copper down", "It seals the ore off from outside air"],
     answer: 2,
     why: [
       "Pyrite is an iron sulfide; its role is to make acid and to be replaced by copper.",
@@ -125,7 +125,7 @@ export const U1L2_FLOW: FlowScreen[] = [
     scene: "In the viva, the examiner describes a porphyry copper deposit in a humid tropical region.",
     claimBy: "Another candidate",
     claim: "No supergene blanket there, then. Enrichment needs a desert.",
-    options: ["Right: mostly in arid climates", "Right: heavy rain dilutes copper", "Wrong: mostly in the wet tropics", "Wrong: it spans wet to dry climates"],
+    options: ["Right: mostly in arid climates", "Right: heavy rain dilutes copper", "Wrong: mostly in the wet tropics", "Wrong: it spans many climates"],
     answer: 3,
     why: [
       "Enrichment was once thought to be mainly arid, but it is now known across climates.",
