@@ -301,7 +301,7 @@ export const pitOptSim: SimDef = {
   id: "u9-pit",
   // §5.9: the objective's variables come first in the readout rows.
   primary: ["maxDepth", "value"],
-  title: "Lerchs–Grossmann 2-D ultimate pit (45° slopes)",
+  title: "2-D dynamic-programming ultimate pit (45° slopes)",
   params: [
     { key: "price", label: "Metal price factor", min: 0.3, max: 2.5, step: 0.05, default: 1 },
     { key: "mc", label: "Mining cost per block", min: 0.5, max: 3, step: 0.1, default: 1 },

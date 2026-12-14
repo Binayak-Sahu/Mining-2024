@@ -10,15 +10,15 @@ export const U9L3_FLOW: FlowScreen[] = [
     why: [
       "Grade alone ignores the waste that must be stripped first, and waste only costs money.",
       "The pit is the set of blocks with the most total value, and a block can be mined only after the blocks above it are removed.",
-      "Pit limits are set on block values and slope precedence, not on haul distance.",
-      "Pit optimisation chooses blocks by value under slope constraints, not by equipment reach.",
+      "Pit limits are set on block net values and slope precedence.",
+      "Pit optimisation chooses blocks by their net value under slope constraints.",
     ],
     concept: "A block's worth includes the waste above it",
     src: ["leeds-pit-thesis"],
   },
   {
     kind: "explain",
-    text: "Optimisers work on a revenue block model. Each block's net value is its recoverable metal value minus mining and processing cost. Air blocks are zero, waste blocks are negative (their stripping cost), and ore blocks of enough grade are positive.",
+    text: "Optimisers use a revenue block model. A block's net value is its recoverable metal value minus mining and processing cost. Air carries no value. A waste block costs money to strip, so its value is negative; an ore block with enough grade is a gain.",
     src: ["leeds-pit-thesis"],
   },
   {
@@ -43,7 +43,7 @@ export const U9L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Of the methods surveyed, only Lerchs–Grossmann can be proved always to give the true optimum. Its drawbacks were complexity, computing time and awkward variable slopes; the thesis argues many are perceived rather than real, and longer computing is the price of a guaranteed optimum.",
+    text: "The thesis states that only Lerchs–Grossmann can be proved always to give the true optimum. Its drawbacks were complexity, computing time and awkward variable slopes; the thesis argues many are perceived rather than real, and the extra computing buys a provable optimum.",
     src: ["leeds-pit-thesis"],
   },
   {
@@ -74,7 +74,7 @@ export const U9L3_FLOW: FlowScreen[] = [
     ask: "Mining cost is fixed at 2.0 per block. Raise the metal price factor until the optimal pit reaches the deep rich pod (9 benches).",
     goal: (p, o) => p.mc === 2 && o.maxDepth >= 9,
     couple: (p) => ({ ...p, mc: 2 }),
-    after: "The pit stayed shallow, then jumped down to the pod once the price paid for its waste. Small changes in price can move the optimum pit a long way.",
+    after: "The pit deepened bench by bench, then reached the pod once the price paid for its waste. Small changes in price can move the optimum pit significantly.",
     src: ["leeds-pit-thesis"],
   },
   {
@@ -90,12 +90,12 @@ export const U9L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why do most pit optimisers maximise net profit rather than net present value?",
-    options: ["Profit and NPV always give one pit", "NPV needs a schedule, which needs a pit", "Discount rates are too hard to pick", "NPV is never used in mine planning"],
+    options: ["Profit and NPV give the same pit", "NPV needs a schedule, which needs a pit", "Discount rates are too hard to pick", "NPV has no place in mine planning"],
     answer: 1,
     why: [
       "They can differ; NPV is the ideal target, which is why scheduling follows the limit design.",
       "Discounted block values need a mining sequence, and the sequence needs a pit outline. So limits are set on net profit, then the schedule is planned for NPV.",
-      "The difficulty is not choosing a rate but knowing when each block is mined.",
+      "The stated difficulty is knowing when each block is mined, which needs a pit outline.",
       "NPV is used, in the scheduling step that follows the pit limit.",
     ],
     hint: "When is each block mined, before the pit exists?",
@@ -110,7 +110,7 @@ export const U9L3_FLOW: FlowScreen[] = [
     why: [
       "A higher price makes more blocks pay, so the pit grows rather than shrinks.",
       "Block values change with price, so the optimum pit changes too.",
-      "The extra ore is lower-grade material that now pays, so the mean grade falls.",
+      "The case study reports more ore but at a lower mean grade.",
       "Profit and pit depth rose, with more ore at a lower mean grade and a higher stripping ratio.",
     ],
     hint: "Which blocks start to pay when the price rises?",
@@ -119,7 +119,7 @@ export const U9L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The steeper the final walls, the less waste to strip, but steeper slopes are more likely to fail. In one cited case, flattening the average slope by 5° added 23 million tonnes of waste. The aim: the steepest slope that stays stable.",
+    text: "Steeper final walls mean less waste to strip, but are more likely to fail. In one cited 150 m deep pit, flattening the average slope by 5° meant 23 million extra tonnes of waste. The aim: the steepest slope that stays stable.",
     src: ["leeds-pit-thesis"],
   },
   {
@@ -128,13 +128,13 @@ export const U9L3_FLOW: FlowScreen[] = [
     scene: "The pit is being re-optimised. To bring the deep pod in cheaply, the planner proposes steepening the final walls beyond the angles the slope design allows.",
     claimBy: "The planner",
     claim: "Steeper walls mean less waste and more profit. The optimiser proves it.",
-    options: ["Agree: less waste is always better", "Only as steep as stays stable", "Agree, if the price stays high", "Agree, and watch the walls closely"],
+    options: ["Agree: less waste is always better", "Disagree: steepest stable slope only", "Agree, if the price stays high", "Agree, and watch the walls closely"],
     answer: 1,
     why: [
       "Less waste is only half the trade: steeper slopes are more likely to fail.",
-      "The optimum plan uses the steepest slope that stays stable for the life of the mine. A failure can cost ore, clean-up, delays, equipment and injuries.",
-      "Price changes the block values, not how stable a wall is.",
-      "Watching a wall does not make an over-steep design stable; the slope must be designed to stand.",
+      "The optimum plan uses the steepest slope that stays stable for the life of the mine. A failure can mean lost ore and production, repair work, and harm to people and machines.",
+      "A higher price does not lower the chance that a steeper wall fails.",
+      "The trade-off is set in the design: the optimum is the steepest slope that will remain stable.",
     ],
     concept: "Steepest stable slope, not steepest slope",
     src: ["leeds-pit-thesis"],
@@ -145,12 +145,12 @@ export const U9L3_FLOW: FlowScreen[] = [
     scene: "A consultant's final pit shell came from a floating cone run. At the design review you are asked whether it is the true optimum.",
     claimBy: "The consultant",
     claim: "Floating cone is the most widely used method, so the shell is optimal.",
-    options: ["Accept: wide use proves it", "Accept if run from both ends", "Check it against an LG run", "Accept if the slopes are right"],
+    options: ["Accept: wide use proves it", "Accept if run from both ends", "Reject: it needs an LG check", "Accept if the slopes are right"],
     answer: 2,
     why: [
       "Wide use reflects simplicity and speed, not proof; floating cone is a heuristic.",
       "Search direction can change its pit, and missed block combinations remain whichever way it runs.",
-      "Only Lerchs–Grossmann is proved always to give the optimum, so it is the benchmark for a heuristic shell.",
+      "Only Lerchs–Grossmann is proved always to give the optimum, so a floating-cone shell cannot be called optimal without that check.",
       "Correct slopes do not stop it missing blocks that pay only together.",
     ],
     concept: "Floating cone is a heuristic",
