@@ -10038,6 +10038,162 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u8-l2": {
+    "ism-grobler-2016": [
+      {
+        "excerpt": "the essential problem in underground surveying is that of orientating",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "responsible for accurately determining the position of all mining excavations",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "transferred to a network of shaft wires that can be used to plumb",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "The accuracy of these plumb-lines are ensured by tape surveying methods",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "through the use of weisbach triangles or freestation positioning",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "this cannot be correlated until a breakthrough is effected",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "each of these levels will be an independent survey network",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "but not the accurate direction thereof",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "The gyroscope remains the only means to independently verify this",
+        "location": "§I, p. 105"
+      },
+      {
+        "excerpt": "cannot verify the true azimuth of the baseline",
+        "location": "Abstract, p. 105"
+      },
+      {
+        "excerpt": "not missing the holing or endangering life and safety",
+        "location": "§II, p. 106"
+      },
+      {
+        "excerpt": "a gyro suspended on a thin alloy tape called nivaflex",
+        "location": "§III, p. 106"
+      },
+      {
+        "excerpt": "around 25% of the cost of the gyro-theodolite",
+        "location": "§III, p. 106"
+      },
+      {
+        "excerpt": "booking the turning points of the oscillations of the gyroscope",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "noticeably slower at the turning points",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "the earth's rotation torque is the only element controlling the swing time",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "the tape is free of torsion and hence the torsion effect is eliminated",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "Irregular and incorrect following-up procedures can lead to a damping",
+        "location": "§III.A.1, p. 108"
+      },
+      {
+        "excerpt": "the oscillation rhythm is not damped in any way",
+        "location": "§III.A.2, p. 108"
+      },
+      {
+        "excerpt": "no difference between the different methods of azimuth determination",
+        "location": "§III.A.3, p. 109"
+      },
+      {
+        "excerpt": "the GIN can be calculated within 20 seconds of arc",
+        "location": "§III.B, p. 109"
+      },
+      {
+        "excerpt": "The gyroscope indicates the True North",
+        "location": "§III.B.1, p. 110"
+      },
+      {
+        "excerpt": "grid convergence has been included in all calculations",
+        "location": "§III.B.1, p. 110"
+      },
+      {
+        "excerpt": "A common mistake is to swing the telescope to vertical",
+        "location": "§III.B.2, p. 110"
+      },
+      {
+        "excerpt": "check the instrument calibration value (E) before and after each set",
+        "location": "§III.B.2, p. 110"
+      },
+      {
+        "excerpt": "This test should be performed before and after every spinning gyro observation",
+        "location": "§III.B.3, p. 110"
+      },
+      {
+        "excerpt": "commonly misinterpreted to represent the",
+        "location": "§III.B.4, p. 110"
+      },
+      {
+        "excerpt": "calculated calibration constant",
+        "location": "§III.B.4, p. 111"
+      },
+      {
+        "excerpt": "value will change when the tape is replaced",
+        "location": "§III.B.4, p. 111"
+      },
+      {
+        "excerpt": "factor calculated does not remain constant",
+        "location": "§III.A.2, p. 109"
+      },
+      {
+        "excerpt": "should be verified by gyroscope observations at regular intervals",
+        "location": "§IV, p. 111"
+      },
+      {
+        "excerpt": "not placed near an area of high electromagnetic influence",
+        "location": "§IV, p. 111"
+      },
+      {
+        "excerpt": "check survey of the underground section is brought up to the gyro baseline",
+        "location": "§IV, p. 111"
+      },
+      {
+        "excerpt": "The gyroscope provides an absolute azimuth",
+        "location": "§V, p. 111"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "physically examined and found to be free from accumulation of water",
+        "location": "Reg. 150(3)"
+      },
+      {
+        "excerpt": "at least one bore-hole near the centre of the working face",
+        "location": "Reg. 150(7)"
+      }
+    ],
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "the outline of the mine does not accurately reflect the extent",
+        "location": "Site 1B"
+      }
+    ]
+  },
   "u8-l3": {
     "mdpi-bond-2021": [
       {

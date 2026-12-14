@@ -1,6 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { bond, earth, koepe, stokes } from "../sims/u8";
 import { U8L1_FLOW } from "../flows/u8-l1";
+import { U8L2_FLOW } from "../flows/u8-l2";
 import { U8L3_FLOW } from "../flows/u8-l3";
 import { U8L4_FLOW } from "../flows/u8-l4";
 import { U8L5_FLOW } from "../flows/u8-l5";
@@ -136,32 +137,38 @@ export const U8: Unit = {
           kind: "theory",
           title: "Two wires carry the surface bearing down the shaft",
           lines: [
-            "Two thin wires hanging in a shaft are all that carry the surface bearing down to the workings below.",
-            "Two plumb wires hung down a shaft define a plane whose bearing is known at surface; underground, a theodolite set almost in line with them transfers that bearing.",
-            "The tiny angle at the instrument is magnified by b/c into the orientation, so geometry controls the error — or a gyro-theodolite finds north directly.",
+            "In a deep vertical shaft, wires hung down the shaft carry the surface survey network to the level below.",
+            "At the level, the bearing passes from the wires to a station by a Weisbach triangle, with the instrument almost in line with the two wires.",
+            "Any error in the small angle at the instrument is multiplied by b/c, so geometry controls the error; a gyro gives an independent check on direction.",
           ],
           sim: "u8-weisbach",
           hotspots: [
-            { x: 206, y: 105, title: "Instrument C", body: "Set up nearly on the line of the wires (α under about 1°), as close to the near wire as focusing allows." },
-            { x: 294, y: 104, title: "Near wire W₁", body: "Plumb wires with heavy bobs damped in oil; wire oscillation and air currents are the main error sources." },
+            { x: 206, y: 105, title: "Instrument C", body: "Set up almost on the line of the wires. The closer it is to the near wire (small b), the less an angle error is magnified." },
+            { x: 294, y: 104, title: "Near wire W₁", body: "The shaft wires plumb the surface network down; their accuracy is checked by tape surveys or free-station methods." },
             { x: 252, y: 167, title: "Distance ratio b/c", body: "The error multiplier: keep b small and c (wire separation) as large as the shaft allows." },
-            { x: 326, y: 58, title: "Shaft", body: "Bearing of W₁W₂ is fixed at surface by connection to the surface survey." },
+            { x: 326, y: 58, title: "Shaft", body: "The wires' positions, and so the bearing of W₁W₂, are fixed at surface from the surface survey network." },
           ],
           drawers: [
-            { q: "How does a gyro-theodolite find north?", a: "A fast-spinning gyroscope suspended on a tape is acted on by Earth's rotation; its spin axis oscillates about the meridian. Observing turning points of the oscillation gives true north without any line of sight to surface." },
-            { q: "Schuler mean?", a: "From three successive turning points u₁, u₂, u₃: N = (u₁ + 2u₂ + u₃)/4 — the centre of the damped oscillation." },
-            { q: "Why so much care?", a: "A 1′ orientation error swings a 1 km heading 0.29 m sideways — enough to miss a holing or approach old workings unawares." },
+            { q: "How does a gyro-theodolite find north?", a: "The gyro hangs on a thin tape and, driven by Earth's rotation, swings about true north. Booking the turning points of the swing gives gyro-indicated north with no line of sight to surface. Apply the grid convergence and the calibration value E." },
+            { q: "Schuler mean?", a: "From three successive turning points u₁, u₂, u₃: N = (u₁ + 2u₂ + u₃)/4, the mean of the two half-swing means: the centre of the oscillation." },
+            { q: "Why so much care?", a: "A 1′ orientation error swings a line 0.29 m sideways per kilometre. Over kilometres that can mean missing a holing or nearing old workings unawares." },
           ],
           codex: {
             id: "u8-plumbing",
             title: "Shaft plumbing & gyro",
-            bullets: ["Weisbach: β ≈ (b/c)·α; error multiplied by b/c", "Keep α < ~1°, b small, c large", "Gyro-theodolite: north from Earth's rotation", "Schuler mean N = (u₁ + 2u₂ + u₃)/4", "1′ error ≈ 0.29 m per km"],
+            bullets: ["Shaft wires plumb the surface network down; Weisbach triangle or free-station at the level", "Weisbach: β ≈ (b/c)·α; error multiplied by b/c: b small, c large", "Check surveys can't verify direction; the gyro can", "Gyro swings about true north; apply grid convergence and E", "Schuler mean N = (u₁ + 2u₂ + u₃)/4", "1′ error ≈ 0.29 m per km"],
             formulas: [
               { expr: "β = (b/c)·α", meaning: "Weisbach angle at the far wire (small angles)" },
               { expr: "N = (u₁ + 2u₂ + u₃)/4", meaning: "Schuler mean of gyro turning points" },
             ],
             tags: ["shaft plumbing", "Weisbach", "gyro"],
           },
+          flow: U8L2_FLOW,
+          flowSummary: [
+            "Deep shafts carry the surface network down on plumb wires; at the level a Weisbach triangle passes the bearing on, and its geometry multiplies angle errors by b/c.",
+            "Check surveys confirm positions but not direction; the gyroscope, swinging about true north, is the only independent check.",
+            "Gyro work needs smooth tracking or timed passes, grid convergence applied, and the calibration value E re-found, for example after a tape change.",
+          ],
         },
         {
           kind: "sim",
@@ -169,7 +176,7 @@ export const U8: Unit = {
           brief: "Your angle error is 2″. Set up the Weisbach triangle so the orientation error carried underground is at most 1″.",
           sim: "u8-weisbach",
           goal: { text: "Angle error 2″, carried error ≤ 1″", test: (p, o) => p.d === 2 && o.err <= 1 },
-          insight: "b/c ≤ 0.5: get close to the near wire and spread the wires. Geometry beats a better instrument.",
+          insight: "b/c ≤ 0.5 halves the angle error: get close to the near wire and spread the wires. The geometry matters as much as the instrument.",
           concept: "Weisbach geometry",
         },
         {
@@ -214,19 +221,19 @@ export const U8: Unit = {
           kind: "crisis",
           title: "Approaching old waterlogged workings",
           alarm: "PLAN DISCREPANCY — DEV. 12 DIP",
-          scenario: "A heading is advancing toward abandoned, waterlogged workings of an adjoining mine. A re-survey shows the plan was carried down with a 6′ orientation error: the old workings may be 40 m closer than shown.",
+          scenario: "A heading 4 km from the shaft is advancing toward abandoned, waterlogged workings of an adjoining mine. A re-survey shows the plan was carried down with a 30′ orientation error: the old workings may be about 35 m closer than shown.",
           seconds: 50,
           telemetry: [
-            { label: "Orientation error", value: "6′", tone: "crit" },
+            { label: "Orientation error", value: "30′", tone: "crit" },
             { label: "Plan distance", value: "75 m", tone: "warn" },
-            { label: "Possible actual", value: "~35 m", tone: "crit" },
+            { label: "Possible actual", value: "~40 m", tone: "crit" },
           ],
           phases: [
             {
               label: "Diagnosis",
               prompt: "Why does a few minutes of arc matter?",
               options: [
-                { text: "Lateral error grows with distance from the shaft (~0.29 m per minute per km); over kilometres it shifts workings tens of metres", correct: true, why: "Orientation error propagates linearly with distance." },
+                { text: "Lateral error grows with distance from the shaft (about 0.29 m per minute per km), so 30′ at 4 km shifts the workings about 35 m", correct: true, why: "A wrong bearing swings every line carried from it." },
                 { text: "It doesn't — only levels matter", why: "Plan position matters as much as level." },
                 { text: "The error cancels underground", why: "Systematic errors do not cancel." },
               ],
@@ -235,13 +242,13 @@ export const U8: Unit = {
               label: "Response",
               prompt: "Before advancing further?",
               options: [
-                { text: "Stop the heading, treat the workings as within the danger zone, drill advance and flank boreholes as required precautions against inundation, correct the plans, and report", correct: true, why: "Approaching waterlogged workings requires statutory precautions and accurate plans." },
+                { text: "Stop the heading: it may not be extended toward workings not proved free of water without the Chief Inspector's written permission; then work with a centre borehole and flank holes, and correct the plans", correct: true, why: "The regulations bar extending such a working without that permission, and require boreholes ahead of it." },
                 { text: "Continue — the plan shows 75 m", why: "Relying on a known-faulty plan risks inundation." },
                 { text: "Advance faster to finish before the monsoon", why: "Irrelevant and dangerous." },
               ],
             },
           ],
-          debrief: "Inundation disasters have followed inaccurate plans of old workings. Survey accuracy is a life-safety function.",
+          debrief: "Old maps may not show the true extent of abandoned workings; after the Quecreek inundation NIOSH tested radar to locate them. An accurate bearing underground is a safety matter.",
           concept: "Plans & inundation",
         },
       ],

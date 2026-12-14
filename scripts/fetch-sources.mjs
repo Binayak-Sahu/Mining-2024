@@ -494,3 +494,20 @@ for (const [id, url] of Object.entries({ "leeds-pit-thesis": "https://etheses.wh
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+// ---- p16 run 14: u8-l2 ----
+// Grobler, ISM 2016 congress paper (copyright, private cache).
+for (const [id, url] of Object.entries({ "ism-grobler-2016": "https://www.minesurveyors.com.au/files/ISM2016/Proceedings/Section3/8_H_Grobler.pdf" })) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const pdf = join(tmp, `${id}.pdf`);
+    execFileSync("curl", ["-sSL", "-m", "120", "-o", pdf, url]);
+    execFileSync("pdftotext", [pdf, txt]);
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

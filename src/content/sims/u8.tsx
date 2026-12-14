@@ -179,7 +179,7 @@ export const weisbachSim: SimDef = {
     { key: "ratio", label: "b / c", digits: 2, tone: (v) => (v <= 0.5 ? "ok" : "warn") },
     { key: "err", label: "Orientation error carried underground", unit: "″", digits: 2, tone: (v) => (v <= 1 ? "ok" : v <= 3 ? "warn" : "crit") },
   ],
-  caption: "Sine rule with small angles: β ≈ (b/c)·α, so any error in α is multiplied by b/c. Keep the instrument close to the near wire, wires far apart, and α under ~1°.",
+  caption: "Sine rule with small angles: β ≈ (b/c)·α, so any error in α is multiplied by b/c. Keep the instrument close to the near wire and the wires far apart.",
   // v3.2 redraw: instrument, near wire, b/c dimension row and shaft keep their lesson-pin places.
   v3: { viewH: 250, formula: () => "\\beta \\approx \\dfrac{b}{c}\\,\\alpha" },
   handles: [{ key: "b", axis: "x", at: (p) => [360 - p.c * 22 - p.b * 22, 167], toValue: (x, p) => (360 - p.c * 22 - x) / 22, color: "#F59E0B" }],

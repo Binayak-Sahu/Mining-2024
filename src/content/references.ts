@@ -1234,6 +1234,16 @@ export const REFS: Record<string, Reference> = {
     licence: "copyright",
     where: "Module 9 lessons 28–30 (traverse types, closure, transit and Bowditch adjustment); module 6 lesson 22 (errors in angle measurement)",
   },
+  "ism-grobler-2016": {
+    title: "Azimuth determination by gyroscope, 50 years later, has anything changed?",
+    author: "H. C. I. Grobler (University of Johannesburg)",
+    publisher: "16th International Congress for Mine Surveying (ISM), Brisbane, 2016, pp. 105–111",
+    url: "https://www.minesurveyors.com.au/files/ISM2016/Proceedings/Section3/8_H_Grobler.pdf",
+    accessed: "2026-12-14",
+    tier: 2,
+    licence: "copyright",
+    where: "§I (shaft wires, Weisbach triangles, why a gyro is needed), §III (gyro-theodolite vs attachment; reversal point and pass-through methods), §III.B (convergence, alignment, non-spin check, calibration value E), §IV recommendations",
+  },
   "leeds-pit-thesis": {
     title: "Computer-Aided Optimal Open Pit Design with Variable Slope Angles (PhD thesis)",
     author: "R. Khalokakaie",
