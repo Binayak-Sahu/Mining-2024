@@ -177,7 +177,7 @@ export const weisbachSim: SimDef = {
   outputs: [
     { key: "beta", label: "Angle at far wire β = (b/c)·α", unit: "″", digits: 0 },
     { key: "ratio", label: "b / c", digits: 2, tone: (v) => (v <= 0.5 ? "ok" : "warn") },
-    { key: "err", label: "Orientation error carried underground", unit: "″", digits: 2, tone: (v) => (v <= 1 ? "ok" : v <= 3 ? "warn" : "crit") },
+    { key: "err", label: "Error in far-wire angle β", unit: "″", digits: 2, tone: (v) => (v <= 1 ? "ok" : v <= 3 ? "warn" : "crit") },
   ],
   caption: "Sine rule with small angles: β ≈ (b/c)·α, so any error in α is multiplied by b/c. Keep the instrument close to the near wire and the wires far apart.",
   // v3.2 redraw: instrument, near wire, b/c dimension row and shaft keep their lesson-pin places.

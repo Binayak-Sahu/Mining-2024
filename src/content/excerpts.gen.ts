@@ -10338,7 +10338,7 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "at least one bore-hole near the centre of the working face",
-        "location": "Reg. 150(7)"
+        "location": "Reg. 150(7); 150(8) for \"ahead of the face\""
       }
     ],
     "niosh-gpr-2005": [
