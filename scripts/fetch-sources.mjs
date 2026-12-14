@@ -477,3 +477,20 @@ for (const [id, url] of Object.entries({ "nptel-fuels-m2l9": "https://archive.np
     console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
   }
 }
+// ---- p16 run 13: u9-l3 ----
+// Khalokakaie, PhD thesis, University of Leeds 1999 (White Rose eTheses; copyright, private cache). 51 MB PDF.
+for (const [id, url] of Object.entries({ "leeds-pit-thesis": "https://etheses.whiterose.ac.uk/id/eprint/3096/1/uk_bl_ethos_366459.pdf" })) {
+  const txt = join(out, `${id}.txt`);
+  if (existsSync(txt)) {
+    console.log(`have    ${id}`);
+    continue;
+  }
+  try {
+    const pdf = join(tmp, `${id}.pdf`);
+    execFileSync("curl", ["-sSL", "-m", "400", "-o", pdf, url]);
+    execFileSync("pdftotext", [pdf, txt]);
+    console.log(`fetched ${id}`);
+  } catch (e) {
+    console.log(`FAILED  ${id}: ${e.message.split("\n")[0]}`);
+  }
+}

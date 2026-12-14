@@ -1234,6 +1234,16 @@ export const REFS: Record<string, Reference> = {
     licence: "copyright",
     where: "Module 9 lessons 28–30 (traverse types, closure, transit and Bowditch adjustment); module 6 lesson 22 (errors in angle measurement)",
   },
+  "leeds-pit-thesis": {
+    title: "Computer-Aided Optimal Open Pit Design with Variable Slope Angles (PhD thesis)",
+    author: "R. Khalokakaie",
+    publisher: "University of Leeds, Department of Mining and Mineral Engineering, 1999 (White Rose eTheses)",
+    url: "https://etheses.whiterose.ac.uk/id/eprint/3096/1/uk_bl_ethos_366459.pdf",
+    accessed: "2026-12-14",
+    tier: 2,
+    licence: "copyright",
+    where: "Ch. 1 pp. 5–6 (BESR, pit slopes); Ch. 2 pp. 12–20 (manual design, block models, revenue model, Lerchs–Grossmann graph method), pp. 24–29 (floating cone), pp. 37–42 (dynamic programming, sensitivity, parameterisation), pp. 44–45 (slope design); Ch. 6 p. 252 (price case study)",
+  },
   "nptel-levelling": {
     title: "Surveying (NPTEL course 105107122): levelling and tacheometry",
     author: "IIT Roorkee",
