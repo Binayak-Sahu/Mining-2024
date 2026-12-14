@@ -4,13 +4,13 @@ import type { FlowScreen } from "@/lib/types";
 export const U1L2_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A porphyry's primary ore is too low-grade to mine, yet drilling finds a much richer layer near the water table. Where did that extra copper come from?",
+    q: "In a porphyry, primary ore at about 0.5 % Cu lies beneath a much richer layer near the water table. Where did the extra copper come from?",
     options: ["Leached from the rock above it", "A later, separate magma pulse", "Washed in by surface rivers", "Released by carbonate host rock"],
     answer: 0,
     why: [
       "Acid water dissolved copper from a large volume of rock above and redeposited it in a smaller volume below the water table.",
-      "The rich layer sits at the water table, where weathering, not a new intrusion, concentrates copper.",
-      "The copper moves down through the rock itself, carried by acid groundwater, not by rivers.",
+      "The rich layer sits at the water table, where copper leached from above is redeposited.",
+      "The copper is carried down through the rock by percolating acid water.",
       "Carbonate consumes acid; it works against carrying copper down.",
     ],
     concept: "Weathering can enrich ore",
@@ -23,7 +23,7 @@ export const U1L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Some examples: podiform chromite crystallises as cumulates in magma pockets along spreading ridges; gold-quartz veins fill faults opened by regional compression; sedimentary exhalative zinc-lead is laid down in marine basins, fed up faults; bauxite is what intense weathering leaves behind.",
+    text: "Examples: podiform chromite crystallises as cumulates in magma pockets along spreading ridges; gold-quartz veins occupy fault and joint systems from regional compression; sedimentary exhalative zinc-lead forms in marine basins fed by faults; bauxite is the residue of weathering aluminous rock in warm, wet climates.",
     src: ["usgs-b1693"],
   },
   {
@@ -32,8 +32,8 @@ export const U1L2_FLOW: FlowScreen[] = [
     options: ["Where the current speeds up", "Where the gradient flattens", "Where the water is deepest", "Where clay lifts it upward"],
     answer: 1,
     why: [
-      "Fast water keeps heavy grains moving; gold drops out where the flow slows, such as below rapids.",
-      "Gold settles where gradients flatten and the river slows: inside meanders, below rapids and falls.",
+      "Faster water keeps heavy grains moving; gold drops out where the flow slows.",
+      "Gold settles where the gradient flattens and the flow slows, for example on the inside of bends and below falls.",
       "Depth alone is not the control; the slowing of the flow is.",
       "Gold collects at the base of gravels and in natural traps, not lifted up by clay.",
     ],
@@ -74,12 +74,12 @@ export const U1L2_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "A leached cap is barren waste: nothing useful can be learned from it.",
-    truth: "The cap's iron oxides record which sulfides were there. Mapping them lets geologists estimate the grade of the blanket beneath, though not its thickness, and many porphyry deposits were found by drilling through leached capping.",
+    truth: "The cap's iron oxides record which sulfides were there. Mapping them lets geologists estimate the grade of the blanket beneath, though not its thickness, and reading leached caps has led drillers to many porphyry orebodies.",
     src: ["usgs-sir2010-5070b"],
   },
   {
     kind: "explain",
-    text: "Chalcocite blankets form at the top of the water table and can reach up to eight times the primary grade. They are usually mined first, being near surface, richer and easy to recover; long-running mines have largely mined them out.",
+    text: "Chalcocite blankets are thought to form at the top of the water table. In porphyries they reach about 3× the primary grade in the Andes, nearly 8× in parts of North America. Being near surface and richer, they are usually mined first.",
     src: ["usgs-sir2010-5070b"],
   },
   {
@@ -89,13 +89,13 @@ export const U1L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "The same copper sulfides sit in limestone instead of a pyritic porphyry. Why is a strong blanket less likely?",
-    options: ["Limestone is too permeable", "Limestone has no water table", "Carbonate adds iron to the ore", "Carbonate consumes the acid"],
+    q: "Copper sulfides sit in carbonate host rock instead of a pyritic porphyry. What most limits leaching there?",
+    options: ["The rock is too permeable", "There is no water table", "The rock adds iron to the ore", "The rock consumes the acid"],
     answer: 3,
     why: [
       "Permeability helps enrichment; it is the critical factor for water circulation.",
-      "Groundwater and a water table exist in limestone too.",
-      "Iron is not the issue; acid supply is.",
+      "A water table is not the issue; the source stresses acid supply and permeability.",
+      "Added iron is not the limit; the acid supply is.",
       "Carbonate minerals consume acid, and leaching needs enough acid to keep copper in solution down to the water table.",
     ],
     hint: "What must the water keep doing all the way down?",
@@ -108,7 +108,7 @@ export const U1L2_FLOW: FlowScreen[] = [
     scene: "Exploring a porphyry: one outcrop is stained green with copper oxides; the next is a rusty, thoroughly leached cap with almost no copper at surface.",
     claimBy: "The drilling contractor",
     claim: "Drill the green outcrop. The leached one has no copper, so skip it.",
-    options: ["Agree: copper shows at surface", "Drill under the leached cap too", "Agree, but drill deeper there", "Skip both: weathering removed it"],
+    options: ["Agree: copper shows at surface", "Drill under the leached cap too", "Agree, but drill the green one deeper", "Skip both: weathering removed it"],
     answer: 1,
     why: [
       "Surface copper can mislead: early drilling that chased oxide outcrops often missed richer blankets nearby.",
@@ -125,13 +125,13 @@ export const U1L2_FLOW: FlowScreen[] = [
     scene: "In the viva, the examiner describes a porphyry copper deposit in a humid tropical region.",
     claimBy: "Another candidate",
     claim: "No supergene blanket there, then. Enrichment needs a desert.",
-    options: ["Right: only deserts enrich ore", "Right: rain dilutes the copper", "Wrong: only the tropics do", "Wrong: tropical to arid both work"],
+    options: ["Right: mostly in arid climates", "Right: heavy rain dilutes copper", "Wrong: mostly in the wet tropics", "Wrong: it spans wet to dry climates"],
     answer: 3,
     why: [
       "Enrichment was once thought to be mainly arid, but it is now known across climates.",
       "Water circulation is what moves copper down; rain is part of the process.",
-      "Arid regions enrich ore too, even the hyperarid Atacama.",
-      "Supergene enrichment occurs from tropical to arid climates; enough permeability for water to circulate is the critical factor.",
+      "Dry regions enrich ore too; it has been shown even in the hyperarid Atacama.",
+      "The USGS reports enrichment across a wide range of climates; enough permeability for water to circulate is the critical factor.",
     ],
     concept: "Enrichment is not desert-only",
     src: ["usgs-sir2010-5070b"],
