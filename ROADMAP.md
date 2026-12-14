@@ -351,7 +351,7 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 
 **U1**
 - [x] u1-l1 Coal Genesis, Rank & Macerals (run 7)
-- [ ] [blocked: no reachable source for supergene mechanism or ore-genesis families (run 7; retried run 13: pubs.usgs.gov and open.umn.edu refused by the network policy, opentextbc.ca returns 403). Needs pubs.usgs.gov allowed, or the owner to add NPTEL 105105170 lecture 14 transcript or an open Physical Geology ch. 20 PDF to `sources/`] u1-l2 Ore Genesis & Supergene Enrichment
+- [x] u1-l2 Ore Genesis & Supergene Enrichment (run 14; unblocked once pubs.usgs.gov was allowed). USGS deposit classification by host-rock setting with six example models, supergene mechanism (pyrite acid, leaching above / redeposition below the water table, chalcocite up to 8×), pyrite and carbonate controls, leached cap as a drilling guide, climate and uplift (Toquepala). Indian examples (Sukinda, Hutti, Rampura-Agucha, Bailadila) dropped: no fetched source; needs a GSI/IBM source.
 - [x] u1-l3 True vs Apparent Dip (run 7)
 - [x] u1-l4 Faults (run 7)
 - [x] u1-l5 Diamond Core Drilling & RQD (run 7)
@@ -374,7 +374,7 @@ Built 2026-11-28 (run 1). Unit order (all three papers, owner default): U7 → U
 
 **U8**
 - [x] u8-l1 Traverse Closure & Bowditch Adjustment (run 11). Traverse types, angular and positional closure, transit vs Bowditch, what closure cannot reveal, face left/right, short sights, CMR 2017 surveyor duties and calibration. Statute gate G60–G61.
-- [ ] u8-l2 Shaft Plumbing, Weisbach & Gyro-theodolites [blocked: no reachable source for shaft plumbing, the Weisbach triangle or gyro-theodolites. Retried run 13: openjournals.library.sydney.edu.au, minesurveyors.com.au, core.ac.uk and preprints.org are refused by the network policy. Owner to fetch any of: openjournals.library.sydney.edu.au/SUES/article/view/2188/2528 ; minesurveyors.com.au/files/ISM2016/Proceedings/Section3/8_H_Grobler.pdf ; core.ac.uk/download/294831548.pdf ; preprints.org/manuscript/201807.0569 — or an NPTEL lecture on mine surveying correlation]
+- [x] u8-l2 Shaft Plumbing, Weisbach & Gyro-theodolites (run 14; unblocked: the ISM 2016 Grobler paper downloads once minesurveyors.com.au was allowed). Shaft wires and Weisbach transfer, b/c error geometry (derived), why check surveys can't verify direction, gyro reversal-point vs pass-through methods, grid convergence, calibration value E (re-find after a tape change), gyro checks at intervals for sidewall networks. Crisis rescaled (30′ at 4 km). Other three listed papers still 403 at the site.
 - [x] u8-l3 Comminution (run 11). Liberation first, 40–50 % plant energy, Rittinger/Kick/Bond and their size ranges, work index varying with grind, fine-particle entrainment, mine-to-mill blasting (one reported study).
 - [x] u8-l4 Settling, Flotation & Coal Washability (run 11). Float-and-sink curves, lab vs plant misplacement, size decides the method (jig vs flotation), Stokes vs Newton drag, lime/CuSO₄ in zinc flotation, MIBC fire hazard. Hindered settling dropped (source disagreement). Bird classes dropped.
 - [x] u8-l5 Mine Electricals: Earthing, FLP & IS (run 11). Ungrounded vs solid vs resistance earthing, restricted neutral (750 mA), relay pick-up, ground-check monitoring, flameproof not gas-tight (diffusion, breathing), intrinsic safety as a circuit property, 1.25 % cut-off. Statute gate G62.

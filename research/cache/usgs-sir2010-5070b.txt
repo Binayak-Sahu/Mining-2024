@@ -1,0 +1,881 @@
+USGS Scientific Investigations Report 2010-5070-B, Porphyry Copper Deposit Model (John, D.A., ed., 2010). US public domain.
+https://pubs.usgs.gov/sir/2010/5070/b/pdf/SIR10-5070B.pdf
+Extract: PDF pages 24, 79-82, 134-135, 137, 139 (pdftotext).
+
+=== PDF page 24
+10   Porphyry Copper Deposit Model
+H2S concentrations and low pH will destabilize hydroxides,
+causing molybdenite (MoS2) to precipitate.
+
+Relation between Alteration, Gangue, and Veins
+Quartz, anhydrite, and calcite are the chief gangue minerals in hydrothermal veins, and their precipitation is driven
+both by solubility relationships and by wall-rock reactions.
+Silica solubility, except in the retrograde region, decreases as
+temperature and pressure decrease to produce A and AB type
+veins. Additional silica is liberated by way of feldspar hydrolysis reactions producing sericitic alteration and likely is the
+source of most quartz in D veins in sericitic and advanced
+argillic zones. Anhydrite and calcite are common vein minerals in potassic and some other alteration types. Magmatichydrothermal fluids supply acids, carbonate, and sulfate, and
+calcium is supplied largely by hydrolytic reactions that destroy
+calcium-bearing ferromagnesian silicates and the anorthite
+component of plagioclase. Anhydrite solubilities reach a
+minimum near about 400°C and are reflected in local precipitation in D veins with sericite; the bulk of anhydrite commonly
+forms in potassic alteration at slightly higher temperatures.
+Calcite has a wider temperature range and is common in
+high-temperature veins associated with potassic alteration, in
+distal parts of D veins with sericite envelopes, and in some
+propylitic zones.
+
+Geoenvironmental Features
+Geoenvironmental characteristics of porphyry copper
+deposits are important factors when evaluating the potential
+economic viability of undiscovered deposits and likely will be
+a factor in determining which deposits become future mines.
+The most important geoenvironmental features of PCDs
+include their enormous size, their potential for generating low
+to moderate amounts of acid due to the presence of pyrite, and
+their trace-element associations, which include copper, zinc,
+lead, and locally arsenic. Acid-neutralizing potential in these
+ores and their associated wastes is provided by the presence
+of feldspars and trace amounts of carbonate minerals. The
+presence of elevated acidity and concentrations of a variety of
+elements, especially Cu, Pb, Zn, Mo, and As, in soil, sediment,
+groundwater, and surface water prior to mining underscores
+the need for accurate baseline characterization to serve as
+a basis for establishing closure goals for proposed mines.
+Drainage on mine sites shows a strong link with the underlying geology of porphyry copper deposits. The pH of drainage
+can reach as low as 2 with total dissolved solids getting as
+high as 6 g/L. Sulfate is the dominant anionic species and Fe
+and aluminum can be important cations. Copper and zinc are
+the most significant trace metals. The toxicity to aquatic life
+of elements released to surface water depends on a variety
+of factors including pH, alkalinity, major and minor element
+composition, and dissolved organic carbon concentration
+of the water. Secondary phases may have solubilities that
+
+are greater than or less than their precursor sulfide minerals,
+which determines their potential effects on aquatic ecosystems. The most prominent pathway for human-health threats
+is contamination of groundwater. However, both ecosystem
+and human-health threats can be prevented through sound
+environmental practices.
+
+Porphyry Copper Deposit Exploration and
+Resource Assessment Objectives and Guides
+Mineral resource assessments and exploration have a
+common initial focus—identification of mineral resources or
+the probable existence of mineral resources—but they have
+different objectives and approaches toward achieving those
+objectives. The objectives of mineral resource assessments by
+governments are to assist mineral resource development, to
+determine mineral resource endowment for strategic purposes
+such as dependency on external mineral supplies, and to
+support land-use planning that ultimately determines mineral
+resource availability. The objective of mineral resource exploration is to discover an economic mineral deposit.
+Geologic data evaluated in PCD assessment and exploration are numerous and diverse (see fig. R1). They include
+regional-scale data, such as rock types, structure, intrusion
+types and ages, postmineralization cover, geophysical properties, spectral imagery, distribution of known PCDs and other
+deposit types, and prospective depths of unidentified PCDs.
+Exploration also requires local-scale data including, in addition to lithologies and structure, distribution of hydrothermal minerals; vein abundance, mineralogy and paragenesis;
+minor-element and whole-rock geochemistry; fluid inclusion zoning and thermal gradients; chemical and isotopic
+compositions of minerals; detailed geophysical and spectral
+properties; and distribution of sulfide minerals. Within known
+systems, leached capping and iron- and copper-oxide mineralogy provide characteristics of subjacent enriched sulfide and
+hypogene mineralization. Much exploration data are obtained
+by geologic mapping and petrography. Collection of geophysical, geochemical, and spectral data, mineral compositions, and
+quantitative fluid inclusion data requires advanced instrumentation. Ultimately, the only way to determine the mineral
+endowment of a terrane is to explore it.
+
+Broader Implications, Societal Relevance, and
+Knowledge Gaps of Porphyry Copper Deposits
+Porphyry copper systems have broad implications for
+society. Beyond their importance as the principal source of
+copper and significant source of molybdenum, gold, and silver,
+the production of PCDs constitutes a major disturbance of the
+Earth’s surface and elicits diverse reactions from communities
+affected by their occurrence and production. Understanding
+deposit characteristics and distribution can have a broader
+effect on many other aspects of human activity.
+
+
+=== PDF page 79
+J. Supergene Ore Characteristics    65
+deposits. The overlying porous rock from which hypogene
+copper minerals and other rock components are removed is
+called leached capping (see sections H–K, “Hypogene and
+Supergene Gangue”). Spatial relationships of leached capping,
+oxide ore, sulfide ore, and exotic oxide ore to lithologies and
+hypogene alteration zones in a typical Andean PCD are shown
+in figure J1. Enrichment of molybdenum, gold, and silver
+in PCDs by weathering and enrichment processes has not
+been documented.
+Mineral associations and textures in leached capping
+have been used to identify underlying enrichment, and many
+PCDs were discovered by drilling through leached capping.
+Supergene ores are usually the first mined because of their
+proximity to the present surface, elevated copper grades, and
+high copper recoveries. In PCDs that have been in production
+for decades, supergene ores have been largely mined out.
+
+hundred meters in most PCDs. Oxide ore zones are as much
+as 300 m thick, but more commonly tens to less than 200 m
+thick, and consist of tens to several hundred megatons at
+0.34 to 1+ percent copper. Exotic oxide ore zones are tens
+to several hundred megatons at 0.27 to 1+ percent copper.
+Enriched copper sulfide ores are as much as 750 m thick but
+most are tens to several hundred meters thick and consist
+of tens of megatons to more than 1.5 gigatons at 0.4 to
+1.7 percent copper. Enriched copper sulfide ores are invariably higher grade than underlying hypogene ore or coppermineralized rock, whereas grades of copper oxide ore zones
+are both lower and higher than grades of hypogene sources.
+Relatively low cost recovery of copper from oxide minerals by
+acid dissolution and precipitation of copper from solution has
+enabled processing of low-grade oxide deposits.
+
+Formation and Distribution
+
+Dimensions, Tonnages, and Grades
+
+Weathering and significant enrichment of PCDs is
+controlled by a large number of factors including the presence
+of thick hypogene ore zones; permeability provided by faults,
+fractures, and stockwork veins; configuration and mineralogy
+of hypogene alteration zones, especially pyrite/copper sulfide
+and acid-buffering capacity; erosion and oxidation rates
+(climate), tectonism, topography, and time (Sillitoe, 2005).
+
+Thicknesses, tonnages, and grades of supergene oxide
+and sulfide ore zones, of exotic oxide deposits, and of overlying leached capping in southwestern North American and
+Andean PCDs are provided in Titley and Marozas (1995),
+Long (1995), and Sillitoe (2005). The thickness of leached
+capping is highly variable and ranges from zero to several
+
+Lithocap remnant
+
+10-Ma ignimbrite
+
+Exotic
+chalcocite
+enrichment
+
+Porphyry stock
+
+14-Ma pale
+
+Andesit
+
+osurface
+
+e volca
+
+nic roc
+
+ks
+
+Gravel-bedrock
+contact
+
+Outer limit of pyrite halo
+
+Supergene profile
+
+Advanced argillic
+
+Ignimbrite/airfall tuff
+
+Sericitic
+
+Hematitic Leached
+Jarositic capping
+
+Potassic
+
+Oxidized zone
+
+Propylitic
+
+Enriched zone
+
+Exotic copper mineralization
+in gravel and bedrock
+
+}
+
+Post mineralization units
+
+500 METERS
+
+Hypogene alteration
+
+Piedmont gravel
+0
+
+500 METERS
+
+Anhydrite front
+
+Figure J1. Mature supergene profile based on porphyry copper deposits in northern Chile (reproduced from Sillitoe, 2005, his Fig. 4).
+Position and configuration of leached capping (patterned) and the enriched sulfide ore zone (dark blue) are controlled by relatively
+unreactive advanced argillic and sericitic alteration. Copper oxide ore (dark green) is stabilized by higher pH fluid in outer potassic and
+inner propylitic alteration zones. Position and configuration of exotic chalcocite enrichment and exotic copper oxide mineralization (light
+green) are controlled by the pyrite halo and paleowater table.
+
+
+=== PDF page 80
+66   Porphyry Copper Deposit Model
+Changing chemical conditions produce disequilibrium mineral
+associations and metastable phases in complex paragenetic
+relationships. Processes involved in weathering and copper
+enrichment of PCDs are described by Sillitoe (2005), Titley
+and Marozas (1995), and Anderson (1982).
+Leached capping may enclose zones of copper oxide
+minerals, but most nonexotic copper oxide ore zones are
+immediately above zones of sulfide enrichment. Copper oxide
+ore developed over hypogene ore or copper-mineralized rocks
+with low pyrite concentrations tend to be relatively uniform
+vertically and grade laterally into leached capping over pyrite
+haloes (fig. J1; Sillitoe, 2005). Copper oxide ore in or above
+enriched copper sulfide zones developed over hypogene ore
+or copper-mineralized rocks with pyrite/copper sulfides on the
+order of 5/1 are usually small and discontinuous both vertically and laterally and confined to lenses at the base of leached
+capping (Sillitoe, 2005).
+Enriched copper sulfide ore is best developed above
+hypogene ore or copper-mineralized rocks that contain about
+5 times as much pyrite as copper sulfide minerals. Copper
+grades of enriched copper sulfide zones are up to 3 times those
+of underlying hypogene ore or copper-mineralized rock in
+Andean PCDs (Sillitoe, 2005). Enrichment factors in some
+southwestern North American PCDs approach 8, based on
+hypogene ore grades of 0.07 to 0.6 percent copper and enrichment ore grades 0.34 to 1.12 percent copper, and pyrite/chalcopyrite in hypogene ore that varies from about 3 to more than
+10 (Titley and Marozas, 1995).
+
+Mineralogy
+Common copper minerals in oxide ores include brochantite, copper pitch, cuprite, native copper, tenorite, chrysocolla,
+neotocite, malachite, and atacamite; numerous other copper
+carbonate, oxide, silicate, and sulfate minerals have been
+identified (table G1). Copper in exotic oxide deposits is mostly
+in chrysocolla, wad, and atacamite (Sillitoe, 2005). Oxide ore
+mineralogy is largely controlled by fluid pH, which is in turn
+controlled by pyrite/copper sulfide minerals in hypogene ore
+or copper-mineralized rock, or supergene ore, and by acid
+neutralization capacity of host rocks (Sillitoe, 2005).
+Copper in enriched sulfide ore is mostly in chalcocite;
+lesser copper is derived from covellite and CuxSy minerals.
+Mixed oxide-sulfide ores containing combinations of copper
+oxide and sulfide minerals occur in some in PCDs. As a group,
+supergene copper minerals are reported in recent compilations
+from fewer deposits than hypogene copper minerals (Singer
+and others, 2002; table G1), reflecting maturity of operating
+mines and infrequent discovery of enriched deposits. Ferri­
+molybdite is the common molybdenum mineral in copper
+oxide ores and leached capping; forms of gold and silver in
+PCDs have not been determined.
+
+Mineral Associations and Assemblages
+Supergene ore mostly consists of hypogene and supergene gangue minerals (greater than 98 percent); supergene
+ore and gangue mineral associations and assemblages are
+described in sections H–K, “Hypogene and Supergene Gangue
+Characteristics.”
+
+Textures and Grain Size
+Copper oxide ore minerals occur mostly in crystalline
+aggregates that fill fractures and line vugs and pockets in
+leached capping, or are finely distributed in alteration and
+primary minerals in supergene copper sulfide ore, and less
+often in hypogene ore or copper-mineralized rock. Copper
+oxide minerals locally display colloform texture (chrysocolla, malachite) and form collectible euhedrons in vugs and
+leached pockets. Grain sizes vary highly from micrometers
+to centimeters.
+Textures and grains sizes in enriched sulfide ore closely
+resemble those of the hypogene ore on which enrichment has
+been superimposed in that distribution, and sites of supergene
+copper sulfide minerals largely mimic those of hypogene
+pyrite and copper sulfide minerals. Supergene chalcocite, and
+lesser covellite and CuxSy minerals, occur in several textural
+forms including:
+(1) partial replacement of disseminated and vein pyrite,
+chalcopyrite, and other copper sulfide minerals by chalcocite rims and internal fractures filled with chalcocite;
+partial replacement is characteristic of the lower parts of
+enrichment zones where they grade into hypogene ore or
+copper-mineralized rock; and
+(2) complete replacement of disseminated and vein pyrite by
+chalcocite in mature and upper parts of enrichment zones.
+Chalcocite grain size and appearance vary from sooty
+black microcrystalline aggregates to fine-grained (submillimeter to millimeter) steel-gray crystalline aggregates.
+Chalcocite form may reflect depth and aging (Sillitoe, 2005).
+
+L. Weathering/Supergene Processes
+(Floyd Gray)
+
+Introduction
+Weathering, resulting in oxidation and(or) supergene
+enrichment, is an important process in the economic viability of many porphyry copper deposits (for example, Sillitoe
+and McKee, 1996; Sillitoe, 2005). Supergene (secondary)
+
+
+=== PDF page 81
+L. Weathering/Supergene Processes    67
+mineralization is formed when metals contained in the host
+rocks are transported in oxidized meteoric water. Fluid
+movement is mainly downward through porous and permeable material, although lateral movement can be substantial
+in areas with large topographic relief. Supergene enrichment
+occurs when oxidizing acidic fluids dissolve metal ions from
+hypogene ore and redeposit them in more reducing, higher pH
+areas, that is, below the water table. This results in a sequence
+of an upper oxidized leached zone (gossan), a supergene zone
+beneath the gossan, and hypogene (primary) ore below that
+(fig. L1).
+The principal reactions that are necessary to initiate
+supergene processes are:
+2 FeS2 + 7O2+ 2H2O → 2FeSO4(aq) + 2H2SO4
+
+Land surface
+
+Leach cap
+
+Leached iron and
+manganese oxides
+clays
+
+Gossan zone
+
+Iron and manganese
+oxides; secondary
+mineral
+
+Supergene zone
+
+Supergene minerals
+(oxides and sulfides)
+
+(L1)
+
+2 FeSO4(aq) + H2SO4 + 0.5 O2 → Fe2(SO4)3(aq) + H2O (L2)
+2 FeS2 + 7.5 O2 + 4H2O → Fe2O3 +4H2SO4
+
+(L3)
+
+2 Fe+2(aq) + ½ O2 + 2H2O → Fe2O3 +4H+
+
+(L4)
+
+2 CuFeS2 + 8.5 O2 + 2H2O → Fe2O3 + 2Cu+2 + 4SO4-2 + 4H+ (L5)
+
+or
+2 CuFeS2 + 4 Fe2(SO4)3 + 4H2O → 2CuSO4 + 10FeSO4 + 4H2SO4 (L6)
+
+During the precipitation phase, the pyrite is again important
+because copper replaces iron. In general:
+
+Hypogene
+(primary ore)
+
+Primary sulfides
+
+5 FeS2 + 14Cu+2 + 14SO4-2 +12 H2O → 7Cu2S + 5Fe+2 + 24H+ + 17SO4-2
+(L7)
+CuFeS2 + Cu2+ + SO42- → 2CuS + Fe+2 + SO42-
+
+(L8)
+
+5CuS + 3Cu2+ + 3SO42- + 4H2O → 4Cu2S + 4SO42- + 8H+ (L9)
+Chalcocite (Cu2S ) precipitates on top where Cu+2/HS– is
+high; covellite (CuS) precipitates below chalcocite where
+Cu+2/HS– is lower. Kaolinite and chlorite generally replace
+feldspar and biotite, respectively, in both oxidized and
+supergene-enriched zones.
+Supergene enrichment results in substantial reconcentration of metals by the selective replacement of primary copperiron sulfide minerals by secondary copper-sulfide minerals,
+and to a lesser extent, the filling of interstices by copper-oxide
+minerals, in the zone below the water table where oxygenated and acid leach solutions are reduced and neutralized.
+This process generally involves leaching of a large volume
+of rock and, providing the conditions at depth are favorable, copper can be redeposited in higher concentrations in a
+smaller volume of rock. Common supergene copper-sulfide
+minerals, chalcocite (Cu2S, 79.8 percent copper) and covellite (CuS, 66.4 percent copper), have higher copper contents
+than typical hypogene copper-iron sulfide minerals, chalcopyrite (CuFeS2, 34.6 percent copper) and bornite (Cu5FeS4,
+63.3 percent copper).
+
+Figure L1. Mature gossan profile (from Downing, 2009).
+
+The weathering environment can be considered to have
+three principal geochemical domains, each characterized by
+distinct oxidation state and pH. These three domains are (1) a
+source region, comprising the volume of rock undergoing
+oxidation and mass loss; (2) a sink region(s), where mass from
+the source region accumulates and which includes residual
+(unreacted) hypogene minerals—the oxide zone discussed
+in this paper constitutes part of this geochemical sink; and
+(3) the protolith, the essentially unreacted material composing preoxidation mineral assemblages (table L1). There are
+varying degrees of metal leaching with respect to concentrations of metals vertically and laterally, which implies multistage enrichment. Supergene-enriched zones can range from a
+few meters to more than 200 meters in thickness and generally
+have a hematitic leached cap as much as tens of meters in
+thickness.
+Oxidation and acid leaching of primary mineralization may produce zones of enrichment near the base of the
+weathering zone (Hartley and Rice, 2005). Primary rock
+
+
+=== PDF page 82
+68   Porphyry Copper Deposit Model
+composition and postmineralization hydrogeology, together
+with one or more cycles of uplift and(or) climate change, are
+important to the formation of an economically viable deposit.
+Prominent examples of oxidation and supergene enrichment
+include the deposits at Morenci, Arizona, and Chuquicamata
+and La Escondida, Chile. Like hypogene profiles, the development of supergene profiles is progressive and involves
+multiple stages. Supergene histories typically involve long
+time periods and multiple weathering environments.
+
+Mineralogy
+The mineralogy of weathered deposits has been discussed
+in detail by Anderson (1982), Alpers and Brimhall (1989),
+Chavez (2000), and Sillitoe (2005). Common minerals in
+strongly leached rocks, referred to as “leached caps,” include
+goethite, jarosite, hematite, gypsum, alunite, and kaolinite.
+Supergene and oxide minerals include malachite, azurite,
+chrysocolla, neotocite, cuprite, chalco­cite, covellite, djurleite,
+digenite, anilite, and idaite. Chavez (2000) provides a more
+complete listing of minerals in the oxide zones as shown in
+table L2.
+Cook (1988) described copper-bearing mineral assemblages at the Lake­shore mine in Arizona, as follows: chalco­
+cite zone, brochantite zone, chrysocolla zone, copper wad
+zone, and goethite zone. These zones do not form distinct
+horizons but occur throughout the supergene orebodies.
+The geochemistry is reflective of the oxide mineral
+assemblage; thus, its complexity depends on the complexity
+of the assemblage mix. For example, in a profile across the
+goethite, chrysocolla, and chalcocite zones at Lakeshore, Cook
+(1988) found SiO2, Al2O3, MgO, and Na2O to be depleted in
+all three zones, but the amount of SiO2 depletion is a function of the copper content. The silica depletion reflected the
+amount of chrysocolla present; that is, the greatest depletion
+was in the goethite zone. The ratio of Fe+3 to Fe+2 increased,
+but the total iron concentration did not. Calcium was depleted
+in the goethite zone, but gypsum was present in the chalcocite
+zone. Copper oxide was enriched across the whole profile.
+For additional discussion, the reader is referred to Anderson
+(1982), Alpers and Brimhall (1989), Chávez (2000), and
+Sillitoe (2005).
+
+Rates
+A detailed understanding of the importance of multiple
+weathering cycles and weathering rates requires careful petro­
+graphic study and detailed age information. Although analytical methods such as 40Ar/39Ar dating have been applied to
+the problem, great care in sampling, sample preparation and
+analysis, and data interpretation is required to obtain meaningful results. Growth bands indicative of multiple depositional
+events often can only be documented as a period during which
+oxidation took place but may not yield rates of weathering (for
+example, Mote and others, 2001). At El Salvador, Chile, Mote
+
+and others (2001) found weathering to have begun within
+6 m.y. (about 36–35 Ma) from the end of hypogene mineralization at about 41 Ma. They identified mul­tiple supergene
+events at 35 Ma, 25 Ma, 14 Ma, and 11 Ma. Mote and others
+(2001) concluded that the supergene events were driven by
+regional to global climatological events, including global
+climate change near the Eocene-Oligocene boundary. Sillitoe
+(2005) provides additional discussion of weathering rates.
+
+Effects of Micro and Macro Climates
+Supergene sulfide enrichment processes, once thought to
+take place primarily in arid climates, are now known to take
+place in a range of climates spanning tropical to arid conditions (Titley, 1978). In fact, supergene processes have been
+shown to occur in the hyperarid climate typical of the presentday Atacama Desert in Chile (Reich and others, 2009). The
+critical factor is sufficient permeability to allow water circulation. Research suggests that the effects of climatic cycles may
+be a principal factor in supergene processes. Alternate wetting
+and drying cycles, either seasonally or over longer time
+periods, may be the primary cause for water-table fluctuations
+that result in downward movement of copper into redepositional zones.
+
+Effects of Hydrologic Setting
+Supergene processes are facilitated when hypogene ore
+or protore is uplifted and exposed to oxidative weathering in a
+relatively stable semiarid climate, and typically, under somewhat stable and subhorizontal landform conditions (Mortimer,
+1973; Alpers and Brimhall, 1989). Therefore, the complexly
+intertwined climatic conditions, tectonically induced uplift and
+resultant erosional events, and geomorphologic relationships
+are all basic to the metallogeny of supergene mineralization
+in an environment such as the Andes and the Southwestern
+United States. As an example, supergene enrichment processes
+in the central Andes reached a maximum development state
+in the late Oligocene and early to middle Miocene due to a
+combination of episodic uplift of the Cordillera Occidental and a prevailing semiarid climate. Precipitation for this
+period, inferred to be 10 cm/year or more, permitted significant circulation of meteoric water through the higher regions
+of the exposed ore deposits but also favored the formation
+of subhorizontal pediments and open valleys (Clark and
+others, 1990).
+Precipitation, infiltrating through the soil and the unsaturated zone, reaches the water table to recharge the groundwater
+reservoir. Within the unsaturated zone and the saturated zone
+below, the groundwater flow pattern is governed by undulations in topography (geometry), by spatial variations of permeability (heterogeneity), and by climate (boundary condition).
+The result is that flow is vertically organized into local (or
+shallow), intermediate, and deep.
+
+
+=== PDF page 134
+120   Porphyry Copper Deposit Model
+mineralization within PCD systems (section M, “Geochemical
+Characteristics”). Vectoring in the simplest terms may involve
+nothing more than collecting many samples, contouring their
+values on a map, and drilling the central portion of the contour
+pattern, but it is a very powerful exploration tool. Statistical
+techniques may be applied to the recognition of significant
+patterns where values are erratic or geochemical contrast
+is low.
+High values of pathfinder elements in single samples may
+be important indicators of proximity even if vectoring is not
+possible. Proximal dispersion is desirable in that it enlarges
+permissive PCD tracts. Improvements in element detection
+(progressively lower detection limits) combined with analytic
+efficiencies (relatively low cost multielement analytic packages) have further enlarged permission tracts. However, with
+increasing distance from source, dilution reduces hydrothermal element concentrations to background levels, and element
+geochemistry becomes ineffective for detecting PCDs.
+
+Spectral Imagery
+Although geophysical gradients are measured remotely,
+the phrase “remote sensing” usually refers to distal recordation
+of reflected (and inversely, absorbed) visible and near-visible
+electromagnetic radiation by geologic materials. Reflectance
+data collected by hand-held field spectrometers and sensors
+mounted on airplanes and satellites were initially limited to a
+small number of wavelengths. Modern remote sensing records
+hundreds of bandwidths (hyperspectral surveys) that are
+processed to identify many hydrothermal minerals common
+to PCDs including quartz, iron oxides (after iron sulfides),
+illite, kaolinite, dickite, alunite, and pyrophyllite. Precision
+of mineral distributions is determined by pixel shape and
+size, usually squares with meters to tens of meters on a side.
+Remotely sensed mineralogy can be used to assist mapping
+of hydrothermal mineral zoning in PCD systems, although it
+does not directly distinguish between hypogene and supergene
+mineral assemblages. Highly sensitive hand-held spectrometers are increasingly being used to discriminate between
+minerals within alteration assemblages in weathered outcrops.
+
+Supergene-Enriched and Oxidized PCDs
+Porphyry copper deposits were originally bulk-mined
+for the high-grade, supergene-enriched chalcocite blankets
+that resulted from leaching of lower grade hypogene mineralization. Successive leaching of hypogene mineralization
+by downward percolating meteoric water developed blanketlike zones of chalcocite with up to 8 times the grades of the
+original hypogene mineralization. These blankets are considered to have formed at the top of the water table because
+their upper boundaries are generally planar and parallel to the
+present surface or to a paleosurface. The lower boundaries of
+enrichment blankets are more diffuse and marked by a gradual
+
+decrease in chalcocite abundance and copper grade and
+increase in unenriched chalcopyrite with depth.
+
+Supergene Enrichment and Leached Capping
+Characteristics
+The process of supergene enrichment of PCDs leaves
+leached capping, a layer of porous and partly decomposed
+iron oxide-rich rock above the chalcocite blanket, from which
+copper and other acid-soluble rock components have been
+dissolved. Leaching is only possible when the rate of leaching
+and drawdown of the water table exceed the rate of erosion
+and where the pyrite content of the sulfide mineralization
+is sufficiently high to generate enough sulfuric acid to keep
+copper in solution until it reaches the water table. As the
+chalcocite content of the sulfide mineralization being leached
+increases, the mineralogy and texture of iron oxides in the
+leached capping changes.
+Pyrite generates leached capping dominated by yellow to
+brown to black limonite, a high percentage of which is transported out of the original pyrite site. Chalcopyrite will generate goethite-dominated capping with a high percentage of the
+iron oxide remaining in the chalcopyrite site as a rectangular
+boxwork. Chalcocite generates hematite-dominated capping
+with most of the iron remaining in the chalcocite site or the
+site of the original sulfide mineral. Mapping the abundance of
+each iron oxide mineral species and texture, and identification
+of relict sulfide minerals based on the amount of indigenous
+and transported iron oxides, allow the grade of the subjacent chalcocite blanket to be estimated. The thickness of the
+blanket cannot be determined directly from leached capping,
+but leached capping interpretation is a powerful method for
+the evaluation of drilling targets in porphyry copper systems
+and is carried out during geologic mapping.
+Leaching ends when pyrite has been replaced by chalcocite to the extent that sulfuric acid generation is insufficient to
+leach remaining copper minerals. At this point the chalcocite
+blanket may oxidize and erode, along with hypogene copper
+minerals in low-pyrite parts of systems. The result is a weathered outcrop with mostly indigenous hematite in a varied but
+often very colorful mixture of various copper oxide minerals.
+In optimal conditions, the hypogene overprinting of earlier
+chalcopyrite-rich mineralization by later pyrite-rich sericitic
+alteration and the gradual drawdown of the water table creates
+an ideal chemical environment for the development of thick,
+high-grade chalcocite blankets.
+
+Copper-Oxide Minerals
+Copper-oxide deposits are concentrations of relatively
+soluble copper carbonate, silicate, and sulfate minerals
+(brochantite, malachite, azurite, chrysocolla, atacamite, and
+numerous other minerals). They may be found (1) adjacent to
+leached capping in arid weathering environments, (2) in the
+central part of porphyry copper systems where all hypogene
+
+
+=== PDF page 135
+R. Porphyry Copper Exploration and Resource Assessment Guides    121
+sulfide minerals have been replaced by chalcocite and the
+chalcocite begins to oxidize as described in the previous
+paragraph, and (3) in exotic deposits where the geochemical environment favored lateral transport of significant
+amounts of copper hundreds or thousands of meters from its
+initial hypogene position. The latter two settings can develop
+large deposits of continuous and high grade mineralization
+(section J, “Supergene Ore Characteristics”). Initial exploration for PCDs, following successful bulk mining in the early
+1900s, focused on copper oxide-rich portions of weathered
+porphyry copper systems, and drilling often missed higher
+grade chalcocite blankets under adjacent, but thoroughly
+leached, outcrops.
+Spatial relationships of copper oxides over unenriched
+hypogene copper mineralization, leached capping, and chalcocite enrichment (modified from Titley, 1982) are shown in
+figure R1. The highest grade volume of hypogene mineralization is not the site of the highest grade chalcocite enrichment.
+With the advent of heap leaching and solvent exchangeelectrowinning (SX–EW) technologies, zones of readily
+soluble copper-oxide minerals have become as attractive or
+more attractive for exploration than the chalcocite blankets.
+Other complications have been reported in the exploration of weathered porphyry copper systems. At Toquepala,
+Peru, Richard and Courtright (1958) noted that relatively
+pyritic, hematite-poor leached capping occurred over welldeveloped supergene chalcocite mineralization. This relationship resulted from development of an early chalcocite blanket,
+followed by rapid uplift of the entire region and concomitant
+drawdown of the water table to below the base of the early
+chalcocite blanket. Subsequent erosion and enrichment formed
+a new chalcocite blanket below the base of the earlier-formed
+blanket. Leached capping immediately above the second
+blanket, therefore, reflected the presence of low-grade protore
+and concealed the presence of the second stage blanket.
+
+Recognition of Permissive Terrain for Porphyry
+Copper Exploration and Assessment
+Postmineralization Cover and Proximity to
+Porphyry Copper Deposits
+The identification of permissive terrain requires recognition of large-scale features important for the localization
+and formation of porphyry copper deposits. Areas of postmineralization cover near porphyry copper deposits that are
+large enough to conceal porphyry copper systems constitute
+prospective sites of other deposits. Any partly concealed intrusion that has similar mineralogy, porphyritic texture, or age to
+an intrusion that can be genetically linked to nearby porphyry
+copper systems and that also extends under postmineralization
+cover may be indicative of a concealed system.
+
+Regional Structure and Intrusion Emplacement
+Regional structures are an important component of the
+evaluation of postmineralization rocks. Porphyry copper
+deposits are spatially, if not temporally, related to regional
+fault zones tens of kilometers or more in length, and covered
+areas along these fault zones are highly prospective. These
+fault zones and other elongated or aligned features, often
+termed lineaments or trends, are a very important aspect of
+regional porphyry copper exploration and assessment but
+can be easily misused where lineaments are not geologically
+justifiable. Regional faults may be obliterated by intrusions
+that generate porphyry copper systems, but elongation of the
+intrusions along the fault projection is evidence for structural
+control on intrusion emplacement. In addition to intrusion
+aspect, alignment of intrusions constitutes a regional vector
+along which younger rocks may conceal porphyry copper
+deposits.
+Perhaps the best example of regional structural control of
+porphyry copper deposits is the West Fissure in northern Chile
+that extends through Radomir Tomic, Chuquicamata-Exotica,
+MM, Escondida, and El Salvador. Another example is the
+alignment and elongation of Laramide intrusions and porphyry
+copper deposits in the Patagonia Mountains and Santa Rita
+Mountains of southern Arizona and northern Sonora in
+Mexico, including La Caridad, Cananea, Sonora, Red Mountain, Helvetia, Sierrita–Twin Buttes–Mission, and Silver Bell.
+
+Continental-Scale Permissive Terrains
+On a still larger scale, any covered ground in a porphyry
+copper province should be given a higher priority than covered
+ground in a region with no known porphyry copper occurrences. Taking this to a continental scale, most porphyry
+copper deposits are restricted to mountain belts that formed
+above subduction zones along convergent plate boundaries,
+although this scale may be too large to be useful for mineralresource assessments.
+
+Depth Limitations
+The depth to which porphyry copper deposits can be
+conventionally mined, although somewhat variable, has been
+set at 1 km in some mineral-resource assessments. The typical
+grade range of porphyry copper deposits cannot counter the
+steady increase in costs of conventional mining with depth.
+Existing oil field technology applied to solution copper mining
+and copper recovery from oxide and enriched deposits could
+enable economic recovery of copper from deep and low-grade
+resources. The utility of in-situ copper mining was demonstrated on a buried (800 m) oxidized and enriched zone in the
+Santa Cruz porphyry copper deposit in Arizona. Dilute sulfuric
+acid was circulated between adjacent injection and recovery
+
+
+=== PDF page 137
+S. Geoenvironmental Features    123
+Gangue minerals in the host rocks generally react to
+consume the acid generated by the oxidation of sulfides.
+Carbonate minerals, such as calcite, consume acid as described
+by reaction S7:
+CaCO3 + H+ → Ca2+ + HCO3–
+
+(S7)
+
+Aluminosilicate minerals such as feldspars can consume
+acid, even though they are not as reactive as carbonate minerals (Plumlee, 1999; Jambor and others, 2002). The reaction of
+these minerals typically adds dissolved constituents such as
+aluminum to the water and produces secondary phases. For
+example, acid neutralization by potassium feldspar can be
+described by reaction S8:
+KAlSi3O8 + H+ + 7 H2O → K+ + 3 H4SiO4(aq) + Al(OH)3(s) (S8)
+where dissolved potassium and silica and solid aluminum
+hydroxide result. Acid neutralization by anorthite can be
+described, for example, by reaction S9:
+CaAl2Si2O8 + 2 H+ + H2O → Ca2+ + Al2Si2O5(OH)4(s) (S9)
+where dissolved calcium and kaolinite result. The products in
+these acid-neutralization reacts will ultimately depend upon
+the activities of relevant components in solution.
+
+Pre-Mining Baseline Signatures in Soil,
+Sediment, and Water
+Baseline characterization studies of porphyry copper
+deposits are limited in the literature, particularly in regard
+to the diversity of climatic settings in which they are found.
+Therefore, extrapolation of the insights provided by the
+case studies summarized herein to other deposits should be
+done with caution. Baseline data are available in the literature for rock, soil, stream sediment, and groundwater and
+surface water from a variety of deposits. Data for soil from
+the tropical setting around Tanamá, Puerto Rico (Learned
+and Boissen, 1973), show different metal abundances in the
+B-horizon of residual soil over magnetite-rich (1.4 weight
+percent sulfur) and pyrite-rich (2.5 weight percent sulfur)
+copper ore zones. These data illustrate how acid, which is
+released as pyrite oxidizes, leaches metals from soil. An
+exception is molybdenum, which is not readily leached in
+low-pH environments. More recent work around the Pebble
+deposit in the tundra of southwestern Alaska produced data
+for transects crossing the deposit (Fey and others, 2008).
+Metals and related elements showed a range of values in soils
+in the study area including iron (2.3–7.4 weight percent),
+sulfur (0.02–0.87 weight percent), arsenic (7–78 ppm),
+cadmium (less than 0.1–0.6 ppm), copper (11.4–1,830 ppm),
+molybdenum (0.6–27.1 ppm), lead (7.1–17.4 ppm), and zinc
+(36–142 ppm).
+
+Stream-sediment data are available in the vicinity of
+several porphyry copper deposits in Arizona and Puerto Rico,
+and in the vicinity of the Pebble deposit, Alaska. Chaffee and
+others (1981) indicated that stream sediment from the area
+draining the unmined Red Mountain porphyry copper deposit
+in arid southeastern Arizona contains elevated abundances
+of molybdenum, lead, and tellurium. The Mineral Butte and
+Vekol, Arizona, deposits are other arid-climate porphyrycopper deposits for which pre-mining geochemical data are
+available. Chaffee (1976, Table 1, and 1977, Table 3) presents
+ranges, backgrounds, and geochemical anomaly thresholds
+for manganese, cadmium, copper, cobalt, fluorine, gold, lead,
+bismuth, mercury, molybdenum, silver, and zinc abundances
+in bedrock and residual soil samples collected in the vicinity
+of these deposits. Abundances of most of these elements are
+elevated in the vicinity of these deposits relative to those characteristic of other geologic environments; these elevated abundances identify appropriate baseline geochemical values that
+may be useful in setting remediation standards for mines associated with this deposit type in arid climates. In the vicinity of
+unmined porphyry copper deposits in the Cordillera Central
+in Puerto Rico, Plaza-Toledo (2005) found a range of values
+for various elements including iron (6.3–10.6 weight percent),
+arsenic (less than 10 ppm), cadmium (less than 2 ppm), copper
+(64–804 ppm), molybdenum (less than 2–10 ppm), lead
+(less than 4–14 ppm), and zinc (104–291 ppm). In the vicinity of unmined Pebble porphyry copper deposit in southwest
+Alaska, Fey and others (2008) found a range of values for
+various elements including iron (2.5–4.9 weight percent),
+arsenic (4–37 ppm), cadmium (less than 0.1–0.3 ppm),
+copper (3.2–75 ppm), molybdenum (1.6–6.5 ppm), lead
+(9–16.6 ppm), and zinc (59–115 ppm).
+Surface-water and groundwater data prior to mining
+are somewhat limited in the literature. Plaza-Toledo (2005)
+found surface waters downstream from unmined porphyry
+copper deposits in the Cordillera Central of Puerto Rico to
+reach maximum dissolved concentrations of 110 mg/L sulfate,
+0.56 mg/L aluminum, 0.13 mg/L copper, 15.9 mg/L iron, and
+0.04 mg/L zinc. The pH was high (7.7–8.6). Fey and others
+(2008) documented surface-water pH values between 4.1
+and 7.3 and specific-conductance values between 0.01 and
+0.40 mS/cm in the vicinity of the Pebble deposit. Alkalinity
+ranged between 0 and 100 mg/L CaCO3 equivalent, sulfate
+between less than 1 and 85 mg/L, and hardness between 2 and
+130 mg/L CaCO3 equivalent. Dissolved trace-element concentrations showed a range of values including arsenic (less than
+1–36.2 μg/L), cadmium (less than 0.2–11.6 μg/L), copper (less
+than 0.5–688 μg/L), iron (less than 20–4,260 μg/L), molybdenum (less than 2–21.9 μg/L), lead (less than 0.05–18.8 μg/L),
+and zinc (less than 0.5–68 μg/L). Leybourne and Cameron
+(2006) documented high-salinity groundwaters associated
+with the unmined Spence deposit in the Atacama Desert of
+Chile, reaching 10,000 to 55,000 mg/L, with one outlier at
+145,000 mg/L. The pH of the groundwaters varied widely
+between 4.7 and 9.2. Dissolved sulfate concentrations in
+groundwaters were between 5,000 and 10,000 mg/L.
+
+
+=== PDF page 139
+T. Knowledge Gaps and Future Research Directions    125
+4.7, which have been attributed to discharge from solventextraction operations rather than groundwater/rock interactions in the vicinity of the pits (Shevenell and others, 1999).
+In Nevada, total dissolved solids are generally less than 6 g/L,
+iron concentrations reach a maximum of 4.5 mg/L, arsenic
+is less than 0.05 mg/L, manganese is less than 5 mg/L, and
+selenium is less than 0.14 mg/L.
+
+Ecosystem Issues
+Acidic mine drainage and associated dissolved metals
+may pose threats to surrounding aquatic ecosystems depending upon geologic and hydrologic setting and engineering
+aspects of the mine and the waste piles. Host rocks with higher
+neutralization potentials, such as carbonate rocks, tend to limit
+the mobility of metals and related compounds. Hydrologic
+and climatic settings that are subject to distinct wetting and
+drying cycles associated with waste piles tend to promote the
+formation of efflorescent metal sulfate salts that may cause
+acute toxic effects to aquatic ecosystems if drainage directly
+enters surface water. Improperly constructed water-containment structures may allow contaminated mine water to enter
+surrounding surface water.
+Acidity will be associated with the pH of the water and
+the dissolved concentrations of ferrous and ferric iron, aluminum, and manganese; thus, because of incomplete hydrolysis
+of these elements and incomplete oxidation of dissolved iron
+and manganese, the pH may provide an inaccurate portrayal
+of the acidity of mine drainage (Kirby and Cravotta, 2005a,
+b). Elements or compounds with the greatest likelihood of
+causing problems for aquatic ecosystems and drinking-water
+sources for terrestrial organisms include, in alphabetical order,
+aluminum, arsenic, copper, iron, manganese, sulfate, and zinc.
+
+Human Health Issues
+Contaminated groundwater plumes associated with
+tailings impoundments may pose threats to drinking-water
+supplies, depending upon hydrologic and geologic setting
+and engineering aspects of the mine and the waste piles. Host
+rocks with higher neutralization potentials, such as carbonate rocks, tend to limit the mobility of metals and related
+compounds. Hydrologic and climatic settings that experience
+net evaporative loss of water may cause evaporative concentration of solutes that may enter groundwater used as drinking-water supplies in the vicinity of mines and waste piles.
+Improperly constructed water-containment structures may
+allow contaminated mine water to enter surrounding groundwater. Elements or compounds with the greatest likelihood of
+contaminating aquatic ecosystems and drinking-water sources
+for terrestrial organisms include, in alphabetical order, aluminum, arsenic, copper, iron, manganese, sulfate, and zinc.
+
+Climate Effects on Geoenvironmental Signatures
+The understanding of the effects of various climate
+regimes on the geoenvironmental signature specific to
+porphyry copper deposits is limited. In most cases, the intensity of environmental impact associated with sulfide-mineralbearing mineral deposits is greater in wet climates than in
+dry climates. Acidity and total metal concentrations in mine
+drainage in arid environments are several orders of magnitude
+greater than in more temperate climates because of the concentrating effects of mine-effluent evaporation and the resulting
+“storage” of metals and acidity in highly soluble metal-sulfatesalt minerals. However, minimal surface-water flow in these
+areas inhibits generation of significant volumes of highly
+acidic, metal-enriched drainage. Concentrated release of
+these stored contaminants to local watersheds may be initiated by precipitation following a dry spell. Present surface
+and near-surface chemical relations and mineral assemblages
+may reflect preexisting (wetter) climate in the Southwestern
+United States. Dold and Fontboté (2001) investigated the
+environmental-geochemical characteristics of tailings from
+Chilean porphyry copper deposits in hyperarid, Mediterranean,
+and alpine climates. They concluded that climatic variations
+provide fundamental controls on the mobility of metals. Under
+precipitation-dominant conditions, divalent metals such as
+copper, zinc, and manganese are leached in the oxidized zone
+of mine waste piles, are carried downward and are sequestered
+in the piles due to replacement sulfide minerals in the reduced
+zone of mine waste piles. Under evaporation-dominant conditions, leached solutes are carried upward due to capillary
+action and form efflorescent metal-sulfate salts, which are
+then available for later dissolution during heavy rainstorms or
+snowmelt.
+
+T. Knowledge Gaps and Future
+Research Directions
+(Peter G. Vikre and David A. John)
+Despite more than 100 years of bulk mining (see
+section C, “History of Porphyry Copper Deposits”) and
+research beginning with early USGS studies of porphyry
+copper deposits in southwestern North America (for example,
+Ransome, 1903, 1904, 1919; Lindgren, 1905; Emmons, 1910),
+many questions remain regarding the localization, characteristics, and genesis of these deposits that inhibit development
+of effective and cost-efficient techniques for assessment and
+exploration. Further, concealed PCDs magnify assessment
+and exploration challenges as exemplified by the relatively
+recent discovery, in the mature porphyry copper deposit
+

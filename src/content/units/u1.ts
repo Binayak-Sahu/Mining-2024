@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U1L1_FLOW } from "../flows/u1-l1";
 import { U1L1_S6_FLOW } from "../flows/u1-l1-s6";
 import { U1L1_S7_FLOW } from "../flows/u1-l1-s7";
+import { U1L2_FLOW } from "../flows/u1-l2";
 import { U1L3_FLOW } from "../flows/u1-l3";
 import { U1L4_FLOW } from "../flows/u1-l4";
 import { U1L5_FLOW } from "../flows/u1-l5";
@@ -212,35 +213,42 @@ export const U1: Unit = {
           kind: "theory",
           title: "How metal gets concentrated",
           lines: [
-            "A copper mine is profitable at 0.5 % Cu, yet average crust holds about 0.005 %. Something concentrated it a hundredfold.",
-            "Ore is ordinary crustal metal concentrated hundreds of times by a geological process: magma crystallisation, hot fluids, sedimentation or weathering.",
-            "In supergene enrichment, rain leaches metal from the oxidised top and re-deposits it just below the water table.",
+            "An ore deposit is a mineral deposit that has been tested and shown to be mineable at a profit.",
+            "Deposits are grouped by the geologic setting that formed them: intrusions, volcanic rocks, sediments, metamorphism, or surface weathering.",
+            "In supergene enrichment, acid rainwater leaches metal from the oxidised top and redeposits it below the water table.",
           ],
           sim: "u1-supergene",
           hotspots: [
-            { x: 200, y: 75, title: "Leached cap / gossan", body: "Oxygenated, acidic water dissolves Cu sulphides; iron stays behind as limonite-hematite 'gossan' — a classic exploration guide." },
-            { x: 300, y: 110, title: "Water table = redox boundary", body: "Above: oxidising. Below: reducing. Dissolved Cu²⁺ meets primary sulphides and precipitates." },
-            { x: 250, y: 124, title: "Enriched blanket", body: "Chalcocite (Cu₂S) replaces chalcopyrite and pyrite. Grades can be several times the primary ore — the first decades of many copper mines lived on it." },
-            { x: 200, y: 190, title: "Hypogene (primary) ore", body: "Original sulphides from magmatic-hydrothermal fluids, untouched by weathering." },
+            { x: 200, y: 75, title: "Leached cap / gossan", body: "Acid water has dissolved the copper, leaving porous, iron-oxide-rich rock (gossan). Its iron oxides help estimate the grade of the blanket below." },
+            { x: 300, y: 110, title: "Water table = redox boundary", body: "Above: oxidising and acid. Below: reducing and less acid, so dissolved copper is redeposited, replacing iron in the sulphides." },
+            { x: 250, y: 124, title: "Enriched blanket", body: "Chalcocite (Cu₂S) replaces pyrite and chalcopyrite. Grades reach up to eight times the primary ore, so these blankets are usually mined first." },
+            { x: 200, y: 190, title: "Hypogene (primary) ore", body: "The original (hypogene) sulphides, essentially unreacted by weathering." },
           ],
           chain: ["Uplift exposes sulphides to air and rain", "Pyrite oxidises → sulphuric acid", "Acid leaches Cu down to water table", "Reducing zone: Cu replaces Fe in sulphides", "Grade multiplies in a thin blanket"],
           drawers: [
-            { q: "The four genetic families with Indian examples?", a: "Magmatic: chromite in Sukinda ultramafics. Hydrothermal: Hutti and Kolar gold lodes. Sedimentary/exhalative: Rampura-Agucha Zn-Pb (SEDEX), banded iron formations of Bailadila and Noamundi. Supergene: enrichment of BIF to high-grade hematite and Cu blankets." },
-            { q: "Why does pyrite matter?", a: "Pyrite oxidation produces the sulphuric acid and Fe³⁺ that leach copper. Too little pyrite → weak leaching; carbonate host rock neutralises acid and Cu stays in the oxide zone." },
+            { q: "How are deposits classified?", a: "The USGS groups deposit models by the setting of their host rocks. Examples: podiform chromite (magmatic cumulates at spreading ridges), gold-quartz veins (faults from regional compression), sedimentary exhalative Zn-Pb (marine basins fed by faults), banded iron formation (chemical sediment, weathered to high-grade ore), bauxite (residual weathering), placer gold (where rivers slow)." },
+            { q: "Why does pyrite matter?", a: "Pyrite oxidation makes the sulphuric acid and ferric sulphate that leach copper; enough acid keeps copper in solution down to the water table. Enrichment is best with about five times as much pyrite as copper sulphide. Carbonate host rock consumes acid." },
           ],
           codex: {
             id: "u1-ore-genesis",
             title: "Ore genesis families",
             bullets: [
-              "Magmatic: segregation from melt (chromite, PGE, Ni-Cu sulphide)",
-              "Hydrothermal: hot fluids in veins/porphyries (Au, Cu, Pb-Zn)",
-              "Sedimentary: BIF iron, SEDEX Zn-Pb, placers, bauxite (residual)",
-              "Supergene: leach above water table, enrich below it",
-              "Gossan at surface = guide to buried sulphides",
+              "Ore deposit: tested, mineable at a profit",
+              "USGS classes by host-rock setting: intrusions, volcanics, sediments, metamorphic, surficial",
+              "Chromite cumulates; gold-quartz veins; SEDEX Zn-Pb; BIF; bauxite; placers",
+              "Supergene: leach above water table, enrich below it (up to 8×)",
+              "Pyrite makes the acid; carbonate consumes it",
+              "Leached cap iron oxides estimate the blanket grade",
             ],
             formulas: [{ expr: "g_b = g₀ (1 + η·H_l / H_b)", meaning: "Blanket grade by mass balance of leached metal" }],
             tags: ["ore deposits", "exploration"],
           },
+          flow: U1L2_FLOW,
+          flowSummary: [
+            "An ore deposit is one proven mineable at a profit; the USGS groups deposits by the geologic setting that formed them.",
+            "Supergene enrichment: pyrite makes acid that leaches copper above the water table, and below it copper replaces iron as chalcocite, up to eight times richer.",
+            "Enrichment needs pyrite, permeability and leaching faster than erosion; the leached cap guides drilling to the blanket.",
+          ],
         },
         {
           kind: "sim",
@@ -248,7 +256,7 @@ export const U1: Unit = {
           brief: "The primary ore at 0.5 % Cu is sub-economic. Adjust the weathering profile until the blanket reaches mill grade.",
           sim: "u1-supergene",
           goal: { text: "Blanket grade ≥ 2.0 % Cu with primary grade still 0.5 %", test: (p, o) => Math.abs(p.g0 - 0.5) < 0.01 && o.blanket >= 2 },
-          insight: "Thick leached columns feeding thin blankets give the highest enrichment — metal from a tall column is squeezed into a short one.",
+          insight: "Thick leached columns feeding thin blankets give the highest enrichment: copper leached from a large volume is redeposited in a smaller one.",
           concept: "Supergene mass balance",
         },
         {
@@ -262,7 +270,7 @@ export const U1: Unit = {
           options: ["Falls — more leaching destroys ore", "Rises — more metal is delivered to the same blanket", "Unchanged", "Blanket disappears"],
           answer: 1,
           optionWhy: ["Leaching strips the cap, but that metal is not lost; it is carried down and re-deposited in the blanket.", "", "More leached column means more metal arriving at the same blanket, so the grade must change.", "The blanket forms wherever metal meets reducing conditions below the water table; a thicker cap feeds it, not erases it."],
-          explain: "Blanket grade climbs from 1.3 % to 2.4 % Cu: more column, same receiver. Multiple stacked blankets record successive water-table positions.",
+          explain: "Blanket grade climbs from 1.3 % to 2.4 % Cu: more column, same receiver. At Toquepala, uplift dropped the water table and a second blanket formed below the first.",
           concept: "Supergene enrichment control",
         },
         {
@@ -286,7 +294,7 @@ export const U1: Unit = {
           ],
           steps: [
             { prompt: "Blanket grade g_b", answer: 0.6 * (1 + (0.75 * 120) / 40), unit: "% Cu", hint: "g0*(1+eta*Hl/Hb)", explain: "0.6 × (1 + 2.25) = 1.95 % Cu." },
-            { prompt: "Enrichment factor g_b / g₀", answer: 3.25, unit: "×", hint: "s1/g0", explain: "3.25× — enough to turn a marginal porphyry into a mine." },
+            { prompt: "Enrichment factor g_b / g₀", answer: 3.25, unit: "×", hint: "s1/g0", explain: "3.25×, within the up-to-eight-times enrichment reported for chalcocite blankets." },
           ],
           concept: "Supergene grade",
         },
@@ -295,11 +303,11 @@ export const U1: Unit = {
           title: "Ore genesis rapid-fire",
           seconds: 45,
           cards: [
-            { text: "Gossan is an iron-oxide cap over weathered sulphide ore.", truth: true, why: "Iron is insoluble under oxidising conditions and stays behind." },
+            { text: "Gossan is an iron-oxide cap over weathered sulphide ore.", truth: true, why: "Copper is dissolved and carried down; iron oxides stay in the leached cap." },
             { text: "Supergene enrichment occurs above the water table.", truth: false, why: "Leaching is above; enrichment (re-precipitation) is below, in the reducing zone." },
-            { text: "Sukinda chromite is a magmatic deposit.", truth: true, why: "Chromite segregated from ultramafic magma." },
-            { text: "Hutti gold is a sedimentary placer deposit.", truth: false, why: "Hutti is a hydrothermal (orogenic lode) gold deposit." },
-            { text: "Carbonate host rocks favour strong supergene copper enrichment.", truth: false, why: "Carbonates neutralise the acid, so Cu precipitates early as oxides/carbonates." },
+            { text: "Podiform chromite forms as magmatic cumulates.", truth: true, why: "In magma pockets along spreading plate boundaries." },
+            { text: "Placer gold collects where rivers speed up.", truth: false, why: "It settles where gradients flatten and flow slows." },
+            { text: "Carbonate host rocks favour strong supergene copper enrichment.", truth: false, why: "Carbonate consumes acid, and leaching needs enough acid to carry copper down." },
           ],
           concept: "Ore genesis",
         },

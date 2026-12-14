@@ -2478,6 +2478,160 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u1-l2": {
+    "usgs-b1693": [
+      {
+        "excerpt": "of sufficient size and grade that it might, under the most favorable",
+        "location": "Introduction, definitions"
+      },
+      {
+        "excerpt": "to be producible to yield a profit",
+        "location": "Introduction, definitions"
+      },
+      {
+        "excerpt": "The classification of deposits by the environment of formation of their host rocks",
+        "location": "Introduction, classification"
+      },
+      {
+        "excerpt": "Surficial and unconformity-related",
+        "location": "Table 1"
+      },
+      {
+        "excerpt": "Magmatic cumulates in elongate magma pockets along spreading plate boundaries",
+        "location": "Model 8a"
+      },
+      {
+        "excerpt": "Fault and joint systems produced by regional compression",
+        "location": "Model 36a"
+      },
+      {
+        "excerpt": "The faults are synsedimentary and serve as feeders for the stratiform deposits",
+        "location": "Model 31a"
+      },
+      {
+        "excerpt": "End product of weathering is high-grade supergene ore",
+        "location": "Model 34a"
+      },
+      {
+        "excerpt": "Surficial weathering on well-drained plateaus in region with warm to hot and wet climates",
+        "location": "Model 38b"
+      },
+      {
+        "excerpt": "where gradients flatten and river velocities lessen",
+        "location": "Model 39a"
+      }
+    ],
+    "usgs-sir2010-5070b": [
+      {
+        "excerpt": "redeposit them in more reducing, higher pH areas, that is, below the water table",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "an upper oxidized leached zone (gossan), a supergene zone beneath the gossan",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "The principal reactions that are necessary to initiate supergene processes are",
+        "location": "§L, p. 67, reactions L1–L3"
+      },
+      {
+        "excerpt": "the pyrite is again important because copper replaces iron",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "redeposited in higher concentrations in a smaller volume of rock",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "chalcocite (Cu2S, 79.8 percent copper)",
+        "location": "§L, p. 67"
+      },
+      {
+        "excerpt": "Enriched copper sulfide ores are invariably higher grade than underlying hypogene ore",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "with up to 8 times the grades of the original hypogene mineralization",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "considered to have formed at the top of the water table",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "sufficiently high to generate enough sulfuric acid to keep copper in solution",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "exceed the rate of erosion",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "about 5 times as much pyrite as copper sulfide minerals",
+        "location": "§J, p. 66"
+      },
+      {
+        "excerpt": "a layer of porous and partly decomposed iron oxide-rich rock",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "allow the grade of the subjacent chalcocite blanket to be estimated",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "The thickness of the blanket cannot be determined directly from leached capping",
+        "location": "§R, p. 120"
+      },
+      {
+        "excerpt": "many PCDs were discovered by drilling through leached capping",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "drilling often missed higher grade chalcocite blankets under adjacent, but thoroughly leached, outcrops",
+        "location": "§R, p. 121"
+      },
+      {
+        "excerpt": "Supergene ores are usually the first mined because of their proximity",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "controlled by a large number of factors including the presence",
+        "location": "§J, p. 65"
+      },
+      {
+        "excerpt": "The critical factor is sufficient permeability to allow water circulation",
+        "location": "§L, p. 68"
+      },
+      {
+        "excerpt": "Alternate wetting and drying cycles",
+        "location": "§L, p. 68"
+      },
+      {
+        "excerpt": "hypogene ore or protore is uplifted and exposed to oxidative weathering",
+        "location": "§L, p. 68"
+      },
+      {
+        "excerpt": "a new chalcocite blanket below the base of the earlier-formed blanket",
+        "location": "§R, p. 121"
+      },
+      {
+        "excerpt": "Carbonate minerals, such as calcite, consume acid",
+        "location": "§S, p. 123"
+      },
+      {
+        "excerpt": "acid neutralization capacity of host rocks",
+        "location": "§J, p. 66"
+      },
+      {
+        "excerpt": "The highest grade volume of hypogene mineralization is not the site",
+        "location": "§R, p. 121"
+      },
+      {
+        "excerpt": "the essentially unreacted material composing preoxidation mineral assemblages",
+        "location": "§L, p. 67"
+      }
+    ]
+  },
   "u1-l3": {
     "u1-usbm-ic9370": [
       {
