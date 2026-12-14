@@ -9192,15 +9192,15 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "at least two doors so spaced that whenever one door is opened",
-        "location": "Ch. XII, Gazette p. 248"
+        "location": "Reg. 158(4), Gazette p. 248"
       },
       {
         "excerpt": "shall not be propped or fixed so as to remain open",
-        "location": "Ch. XII, Gazette p. 248"
+        "location": "Reg. 159(4), Gazette p. 248"
       },
       {
         "excerpt": "there shall be throughout every working shift, a door attendant",
-        "location": "Ch. XII, Gazette p. 248"
+        "location": "Reg. 159(5), Gazette p. 248"
       }
     ]
   },
@@ -9527,6 +9527,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Precautions against spontaneous heating, Gazette p. 232"
       },
       {
+        "excerpt": "once at least in every seven days",
+        "location": "Reg. 137(12)(a), Gazette p. 232"
+      },
+      {
+        "excerpt": "once at least in every thirty days",
+        "location": "Reg. 137(12)(b), Gazette p. 232"
+      },
+      {
         "excerpt": "shall be immediately withdrawn from the mine",
         "location": "Precautions after a fire has broken out, Gazette p. 233"
       }
@@ -9687,6 +9695,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "which is not naturally wet throughout or which is not isolated by explosion-proof",
         "location": "Reg. 144(3), Gazette p. 239"
+      },
+      {
+        "excerpt": "not less than 75 per cent. of incombustible matter",
+        "location": "Reg. 144(3)(a), Gazette p. 239"
+      },
+      {
+        "excerpt": "85 per cent. of incombustible",
+        "location": "Reg. 144(3)(a), Gazette p. 239"
       },
       {
         "excerpt": "is always combined with not less than 30 per cent. by weight of water",

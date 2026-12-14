@@ -106,7 +106,7 @@ export const U7L6_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "The blast lifts overhead dust first. Extra floor dust cannot make up for coal dust left on the roof and ribs.",
-      "CMR 2017 requires the dust on the roof, sides and supports to be treated too, after the coal dust is cleaned off.",
+      "CMR 2017 Reg. 144(3)(a), (6)(a): after the coal dust is cleaned off, dust on floor, roof, sides and supports must hold at least 75 % incombustible matter (85 % in seams over 30 % volatile matter, dry ash-free).",
       "Surplus floor dust does not make up for coal dust left overhead, and overhead dust is raised first.",
       "Wetting only the floor leaves coal dust on the roof and ribs, and dust on ledges can stay dry.",
     ],

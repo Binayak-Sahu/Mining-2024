@@ -106,7 +106,7 @@ export const U7L5_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "CO alone does not prove a heating by itself. The regulations treat a steady rise in the ratio as the warning.",
-      "CMR 2017 requires that when repeated analyses show this ratio climbing, the heating is traced and tackled.",
+      "CMR 2017 Reg. 137(12): CO tested at least every 7 days, full analysis at least every 30 days. A steadily rising ratio means the heating is traced and tackled.",
       "Smoke is a sign a fire or heating may already have broken out, and everyone not needed must then be withdrawn. The ratio trend gives warning earlier.",
       "More air can feed a heating with oxygen without carrying the heat away, so it is not a safe answer to a rising ratio.",
     ],
