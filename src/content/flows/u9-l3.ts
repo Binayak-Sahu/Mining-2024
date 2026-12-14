@@ -4,8 +4,8 @@ import type { FlowScreen } from "@/lib/types";
 export const U9L3_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: "A rich ore pod lies deep under a thick cover of waste. What decides whether the ultimate pit should reach down to it?",
-    options: ["Its grade, whatever the depth", "Its value against the waste above", "How far the haul road must go", "Whether the fleet can reach it"],
+    q: "A rich ore pod lies under thick waste. What decides whether the pit reaches it?",
+    options: ["Its grade at any depth", "Its value vs the waste", "The haul road length", "The fleet's digging reach"],
     answer: 1,
     why: [
       "Grade alone ignores the waste that must be stripped first, and waste only costs money.",
@@ -49,7 +49,7 @@ export const U9L3_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "The floating cone method finds the optimum pit; that's why it is the most widely used.",
-    truth: "Floating cone is a heuristic with no mathematical proof. It tests one cone at a time, so blocks that pay only together are missed, and the pit can change with the search direction. It stays popular because it is simple, fast and handles varying slopes easily.",
+    truth: "Floating cone is a heuristic with no proof. Testing one cone at a time, it misses blocks that pay only together, and its pit can change with search direction. It is popular for being simple, fast and flexible on slopes.",
     src: ["leeds-pit-thesis"],
   },
   {
@@ -71,10 +71,10 @@ export const U9L3_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u9-pit",
     start: { price: 0.6, mc: 2 },
-    ask: "Mining cost is fixed at 2.0 per block. Raise the metal price factor until the optimal pit reaches the deep rich pod (9 benches).",
+    ask: "Cost is fixed at 2.0. Raise the price until pit depth reaches 9 benches.",
     goal: (p, o) => p.mc === 2 && o.maxDepth >= 9,
     couple: (p) => ({ ...p, mc: 2 }),
-    after: "The pit deepened bench by bench, then reached the pod once the price paid for its waste. Small changes in price can move the optimum pit significantly.",
+    after: "The pit deepened in steps and reached the pod once the price paid for its waste.",
     src: ["leeds-pit-thesis"],
   },
   {
@@ -90,7 +90,7 @@ export const U9L3_FLOW: FlowScreen[] = [
   {
     kind: "check",
     q: "Why do most pit optimisers maximise net profit rather than net present value?",
-    options: ["Profit and NPV give the same pit", "NPV needs a schedule, which needs a pit", "Discount rates are too hard to pick", "NPV has no place in mine planning"],
+    options: ["Profit and NPV give the same pit", "NPV needs a schedule first", "Discount rates are too hard to pick", "NPV has no place in mine planning"],
     answer: 1,
     why: [
       "They can differ; NPV is the ideal target, which is why scheduling follows the limit design.",
@@ -125,10 +125,10 @@ export const U9L3_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Safety Officer",
-    scene: "The pit is being re-optimised. To bring the deep pod in cheaply, the planner proposes steepening the final walls beyond the angles the slope design allows.",
+    scene: "The planner wants final walls steeper than the slope design allows, to reach the deep pod.",
     claimBy: "The planner",
-    claim: "Steeper walls mean less waste and more profit. The optimiser proves it.",
-    options: ["Agree: less waste is always better", "Disagree: steepest stable slope only", "Agree, if the price stays high", "Agree, and watch the walls closely"],
+    claim: "Steeper walls mean less waste. The optimiser proves it.",
+    options: ["Agree: less waste is always better", "No: steepest stable slope only", "Agree, if the price stays high", "Agree, and watch the walls closely"],
     answer: 1,
     why: [
       "Less waste is only half the trade: steeper slopes are more likely to fail.",
@@ -142,9 +142,9 @@ export const U9L3_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Surveyor",
-    scene: "A consultant's final pit shell came from a floating cone run. At the design review you are asked whether it is the true optimum.",
+    scene: "At a design review, a consultant's final pit shell turns out to come from a floating cone run.",
     claimBy: "The consultant",
-    claim: "Floating cone is the most widely used method, so the shell is optimal.",
+    claim: "Floating cone is widely used, so the shell is optimal.",
     options: ["Accept: wide use proves it", "Accept if run from both ends", "Reject: it needs an LG check", "Accept if the slopes are right"],
     answer: 2,
     why: [

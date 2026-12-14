@@ -516,6 +516,12 @@ Run `npm run audit:svg` after any diagram change.
 - Shared files: per-worker blocks appended to `src/content/references.ts` and `scripts/fetch-sources.mjs` (NPTEL SMT lectures for U4/U5, NPTEL vehicle module, NPTEL UG development and D&B transcripts, Hoek ch. 3/5/12/19, NIOSH/USBM papers). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-04.
 - Process: six worker agents in git worktrees, merged by hand (only the shared-file append blocks conflicted); fact-checker agent per unit, fixes applied by a separate agent; one design review. Details and gate results in the ROADMAP run log.
 
+## Phase 16 run 13 — u9-l3 (2026-12-14)
+- Content only, plus the `u9-pit` sim title and caption strings in `src/content/sims/u9.tsx` (no geometry, no compute) and today's date added to the `Reference.accessed` union in `src/lib/types.ts`. No component, store or service-worker code changed; no stage reordered; hotspot x/y untouched.
+- u9-l3 was unblocked: the Leeds PhD thesis (Khalokakaie 1999, White Rose eTheses) now downloads. New `src/content/flows/u9-l3.ts` attached to stage 0 with a `flowSummary`; `research/u9-l3.md` with legacy reconciliation and a fact-check section; ref `leeds-pit-thesis` (copyright, private cache via a "p16 run 13" block in `scripts/fetch-sources.mjs`).
+- Legacy fix: the "Mining cost doubles" predict ran at price 1.0, where the sim pit does not shrink; moved to 0.8 (9 → 5 benches).
+- u1 ore genesis and u8-l2 stay blocked (hosts refused by the network policy). Details and gate results in the ROADMAP run log.
+
 ## Phase 16 run 12 — u8-l6, new u8-l7, u8-l8, u8-l9, u8-l6 stage 6 (2026-12-08)
 - Content only, plus caption and option-label strings in `src/content/sims/u8.tsx` (koepe; no geometry, no compute). No component, store or service-worker code changed; existing stages untouched in order and count; hotspot x/y untouched.
 - u8-l6 stage 0 gets `src/content/flows/u8-l6.ts`; legacy lines, hotspot bodies, drawers, codex, numeric stage, crisis, boss and swipe text reconciled (rule 4.A). New appended theory stage "The winding rulebook" (u8-l6 stage 6, `flows/u8-l6-s6.ts`, codex `u8-winding-law`).
