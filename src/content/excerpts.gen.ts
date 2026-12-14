@@ -10581,7 +10581,7 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "L29, p. 29_5"
       },
       {
-        "excerpt": "Stoke's Law for Rep 1",
+        "excerpt": "Stoke's Law for Rep",
         "location": "L29, p. 29_4"
       }
     ],
