@@ -1,0 +1,2616 @@
+{
+ "_generated": "scripts/exam-pool.ts --write from coverage/map.json (2026-11-27); do not hand-edit",
+ "source": "G.S.R. 910(E), Board of Mining Examinations (Coal), Dhanbad 14-09-2018, Gazette of India Extraordinary No. 672 of 24-09-2018: Annexure I, First Class Manager's Certificate syllabus (pages 41-45)",
+ "papers": {
+  "a": "Mine Management, Legislation and General Safety",
+  "b": "Winning and Working",
+  "c": "Mine Ventilation"
+ },
+ "lines": [
+  {
+   "id": "FC.a01.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "Evolution of management"
+  },
+  {
+   "id": "FC.a01.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "theory and practice"
+  },
+  {
+   "id": "FC.a01.3",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "principles of scientific management"
+  },
+  {
+   "id": "FC.a01.4",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "elements of management function"
+  },
+  {
+   "id": "FC.a01.5",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "planning"
+  },
+  {
+   "id": "FC.a01.6",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "organization and control"
+  },
+  {
+   "id": "FC.a01.7",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Introduction",
+   "text": "structure and design of organization for mining enterprises"
+  },
+  {
+   "id": "FC.a02.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "Selection, training and development of human resources for mining enterprises"
+  },
+  {
+   "id": "FC.a02.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "leadership"
+  },
+  {
+   "id": "FC.a02.3",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "study of traditional leader behaviour"
+  },
+  {
+   "id": "FC.a02.4",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "autocratic, democratic and Laissez- Faire behaviours"
+  },
+  {
+   "id": "FC.a02.5",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "conflict management"
+  },
+  {
+   "id": "FC.a02.6",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "conflict in organization"
+  },
+  {
+   "id": "FC.a02.7",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "sources of conflict"
+  },
+  {
+   "id": "FC.a02.8",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "dealing with conflict"
+  },
+  {
+   "id": "FC.a02.9",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "organizing for conflict resolution"
+  },
+  {
+   "id": "FC.a02.10",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "conflict and growth"
+  },
+  {
+   "id": "FC.a02.11",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "individual motivation"
+  },
+  {
+   "id": "FC.a02.12",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Personal Management and Organizational behavior Selection",
+   "text": "two way personal communication"
+  },
+  {
+   "id": "FC.a03.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Production Management",
+   "text": "Determination of norms and standards of operations by work study, analysis of mine capacities and capability"
+  },
+  {
+   "id": "FC.a03.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Production Management",
+   "text": "production planning, scheduling and control"
+  },
+  {
+   "id": "FC.a03.3",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Production Management",
+   "text": "short term and long term planning"
+  },
+  {
+   "id": "FC.a03.4",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Production Management",
+   "text": "productivity"
+  },
+  {
+   "id": "FC.a03.5",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Production Management",
+   "text": "concepts and measurements"
+  },
+  {
+   "id": "FC.a03.6",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Production Management",
+   "text": "application of Ergonomics in mine operation"
+  },
+  {
+   "id": "FC.a04.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "Capital budgeting"
+  },
+  {
+   "id": "FC.a04.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "techniques for mining project evaluation"
+  },
+  {
+   "id": "FC.a04.3",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "payback period and IRR"
+  },
+  {
+   "id": "FC.a04.4",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "methods of cost analysis and cost control"
+  },
+  {
+   "id": "FC.a04.5",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "break-even charts"
+  },
+  {
+   "id": "FC.a04.6",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "working capital management"
+  },
+  {
+   "id": "FC.a04.7",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Financial Management",
+   "text": "ERP (Enterprise Resources Planning)"
+  },
+  {
+   "id": "FC.a05.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Mining Environment",
+   "text": "EIA (Environment Impact Assessment), EMP (Environment Management Plan), ETP (Effluent Treatment Plant), STP (Sewerage Treatment Plant), threat to environment from underground and surface mining, means of mitigation, treatment of pollutants, monitoring systems, water management"
+  },
+  {
+   "id": "FC.a05.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Mining Environment",
+   "text": "mine closure plan"
+  },
+  {
+   "id": "FC.a05.3",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Mining Environment",
+   "text": "R&R (rehabilitation and re-settlement). RFCTLARR Act, 2013 and laws related to forest land. Technical and biological reclamation and top soil management"
+  },
+  {
+   "id": "FC.a06.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Economic Impact of Mining",
+   "text": "Economics of mining effect on community –before, during and after mining"
+  },
+  {
+   "id": "FC.a06.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Economic Impact of Mining",
+   "text": "corporate social responsibility (CSR)"
+  },
+  {
+   "id": "FC.a07.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Materials Management for mining sector",
+   "text": "ABC analysis, Inventory Management"
+  },
+  {
+   "id": "FC.a08.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "Conflict management"
+  },
+  {
+   "id": "FC.a08.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "conflict in organization"
+  },
+  {
+   "id": "FC.a08.3",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "sources of conflict"
+  },
+  {
+   "id": "FC.a08.4",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "dealing with conflict"
+  },
+  {
+   "id": "FC.a08.5",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "organizing for conflict resolution"
+  },
+  {
+   "id": "FC.a08.6",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "conflict and growth"
+  },
+  {
+   "id": "FC.a08.7",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "Individual motivation"
+  },
+  {
+   "id": "FC.a08.8",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Behavioural Sciences for Management",
+   "text": "two way personal communication"
+  },
+  {
+   "id": "FC.a09.1",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Industrial Accident",
+   "text": "Study of human factors of industrial accidents"
+  },
+  {
+   "id": "FC.a09.2",
+   "paper": "a",
+   "section": "Mine Management",
+   "topic": "Industrial Accident",
+   "text": "their causes and remedies"
+  },
+  {
+   "id": "FC.a10.1",
+   "paper": "a",
+   "section": "Legislation",
+   "topic": "Health and Safety Laws",
+   "text": "The Mines Act, 1952"
+  },
+  {
+   "id": "FC.a10.2",
+   "paper": "a",
+   "section": "Legislation",
+   "topic": "Health and Safety Laws",
+   "text": "Mines Rules 1955, Coal Mine Regulation, 2017, Mines Rescue Rules, 1985, provisions of Central Electricity Authority (Measures relating to Safety and Electric Supply) Regulations, 2010 applicable to mines"
+  },
+  {
+   "id": "FC.a10.3",
+   "paper": "a",
+   "section": "Legislation",
+   "topic": "Health and Safety Laws",
+   "text": "Mine Vocational Training Rules, 1966, other rules and legislation as applicable to opencast coal mines"
+  },
+  {
+   "id": "FC.a11.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "Duty of Care, Occupational hazards of mining, causes and prevention of accidents and their classification"
+  },
+  {
+   "id": "FC.a11.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "accident statistics"
+  },
+  {
+   "id": "FC.a11.3",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "frequency rate and severity rates"
+  },
+  {
+   "id": "FC.a11.4",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "cause-wise analysis, basic causes of accident occurrence"
+  },
+  {
+   "id": "FC.a11.5",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "investigation into accidents and accident report"
+  },
+  {
+   "id": "FC.a11.6",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "in-depth study into various causes of accidents, measures for improving safety in mines"
+  },
+  {
+   "id": "FC.a11.7",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "TRAP (take responsibility in accident prevention)"
+  },
+  {
+   "id": "FC.a11.8",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "cost of accident"
+  },
+  {
+   "id": "FC.a11.9",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "SMP (Safety Management Plan)"
+  },
+  {
+   "id": "FC.a11.10",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety in Mines",
+   "text": "Elements of SMP, Preparation of SMP, Standard Operating Procedure (SOP) and Hazard Management Plans in opencast mines, dealing with accidents and emergencies in opencast mines, Causes of accident or incident"
+  },
+  {
+   "id": "FC.a12.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Accident Investigation methods and steps",
+   "text": "Accident Investigation methods and steps, Accident / Incident reporting, contribution of human elements in mine safety"
+  },
+  {
+   "id": "FC.a13.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Workers participation in safety management",
+   "text": "Workers participation in safety management"
+  },
+  {
+   "id": "FC.a14.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "ISO and safety audit",
+   "text": "ISO and safety audit"
+  },
+  {
+   "id": "FC.a14.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "ISO and safety audit",
+   "text": "safety conferences"
+  },
+  {
+   "id": "FC.a14.3",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "ISO and safety audit",
+   "text": "tripartite and bipartite committees"
+  },
+  {
+   "id": "FC.a15.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Role of information technology in safety management",
+   "text": "Role of information technology in safety management"
+  },
+  {
+   "id": "FC.a16.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Risk Management",
+   "text": "Theory and application, baseline, continuous and issue based risk assessment, how they are applied to technical areas, hazard identification, risk assessment techniques, Work Place Risk Assessment and Control (WRAC), Job Safety Analysis (JSA), Risk Matrix, Risk Management Options, Hierarchy of controls, Control Effectiveness, means of managing (minimizing or eliminating) risk, computer application and simulations, manager’s role in risk management, due diligence, application of risk assessment and risk management with reference to due diligence, Concept of Triggered Action Response Plan (TARP)"
+  },
+  {
+   "id": "FC.a17.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Airbone dust",
+   "text": "Generation, dispersion, measurement and control"
+  },
+  {
+   "id": "FC.a17.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Airbone dust",
+   "text": "suppression and treatment of mine dust"
+  },
+  {
+   "id": "FC.a17.3",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Airbone dust",
+   "text": "sampling and analysis of mine dust, Hazards due to dust in mines"
+  },
+  {
+   "id": "FC.a18.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Mine fires",
+   "text": "Cause of mine fires, spontaneous combustion, dealing with mine fires"
+  },
+  {
+   "id": "FC.a18.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Mine fires",
+   "text": "firefighting organization"
+  },
+  {
+   "id": "FC.a18.3",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Mine fires",
+   "text": "fires in quarries over developed pillars"
+  },
+  {
+   "id": "FC.a18.4",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Mine fires",
+   "text": "coal stack and waste dump fires, Hazards due to extraction of developed pillars, its mitigation, Hazards due to extraction of fiery seam or hot strata"
+  },
+  {
+   "id": "FC.a19.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Inrush of water",
+   "text": "Hazards and risk of mining operations, surface and underground, near water bodies or unconsolidated mass and its mitigation"
+  },
+  {
+   "id": "FC.a20.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Hazards due to Extreme weather condition in opencast mines and its mitigation",
+   "text": "Hazards due to Extreme weather condition in opencast mines and its mitigation"
+  },
+  {
+   "id": "FC.a21.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Occupational hazards in mining and precautions",
+   "text": "Occupational hazards in mining and precautions"
+  },
+  {
+   "id": "FC.a22.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Biological Hazards",
+   "text": "Biological Hazards, Chemical Hazards"
+  },
+  {
+   "id": "FC.a23.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Working at heights",
+   "text": "Working at heights"
+  },
+  {
+   "id": "FC.a24.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Mine Gases",
+   "text": "Generation, Properties and Effects, Detection of Mine Gases, Methanometers and Multi Gas Detectors, Gas Chromotograph, Flame Safety Lamps"
+  },
+  {
+   "id": "FC.a25.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Mine explosions",
+   "text": "Methane and Coal dust explosions, Explosion in quarries over developed pillars, Water gas explosion"
+  },
+  {
+   "id": "FC.a26.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "Emergency services, equipments and procedures, emergency control rooms, rescue and recovery"
+  },
+  {
+   "id": "FC.a26.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "procedure and responsibilities, safety of persons engaged in emergency response, investigations and reports"
+  },
+  {
+   "id": "FC.a26.3",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "assessment of damage, mine rescue"
+  },
+  {
+   "id": "FC.a26.4",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "mine gases and their physiological effects"
+  },
+  {
+   "id": "FC.a26.5",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "rescue equipments"
+  },
+  {
+   "id": "FC.a26.6",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "resuscitation and reviving apparatus"
+  },
+  {
+   "id": "FC.a26.7",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Disaster management",
+   "text": "selection and training for rescue work"
+  },
+  {
+   "id": "FC.a27.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "First aid and ambulance",
+   "text": "First aid and ambulance"
+  },
+  {
+   "id": "FC.a28.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Notified and occupational diseases",
+   "text": "Silicosis and pneumoconiosis, physiological aspects of breathing in dust laden atmosphere"
+  },
+  {
+   "id": "FC.a28.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Notified and occupational diseases",
+   "text": "dust sampling and sampling instruments"
+  },
+  {
+   "id": "FC.a28.3",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Notified and occupational diseases",
+   "text": "methods of counting and analysis"
+  },
+  {
+   "id": "FC.a28.4",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Notified and occupational diseases",
+   "text": "other mines diseases and their symptoms"
+  },
+  {
+   "id": "FC.a28.5",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Notified and occupational diseases",
+   "text": "preventions and treatment"
+  },
+  {
+   "id": "FC.a29.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Lighting",
+   "text": "General principles of artificial lighting"
+  },
+  {
+   "id": "FC.a29.2",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Lighting",
+   "text": "lighting standards and their assessment"
+  },
+  {
+   "id": "FC.a30.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Sanitation and health in mines",
+   "text": "Sanitation and health in mines"
+  },
+  {
+   "id": "FC.a31.1",
+   "paper": "a",
+   "section": "General Safety",
+   "topic": "Safety related issues in Crushing",
+   "text": "Safety related issues in Crushing, coal handling and transport system"
+  },
+  {
+   "id": "FC.b01.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "Nature and occurrence of coal seams"
+  },
+  {
+   "id": "FC.b01.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "description of Indian coalfields"
+  },
+  {
+   "id": "FC.b01.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "application of geology to mining"
+  },
+  {
+   "id": "FC.b01.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "geological structures"
+  },
+  {
+   "id": "FC.b01.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "folds, faults, fractures, fissures etc., methods of boring, boring through disturbed strata"
+  },
+  {
+   "id": "FC.b01.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "bore hole survey"
+  },
+  {
+   "id": "FC.b01.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "indicated and proved coal reserves"
+  },
+  {
+   "id": "FC.b01.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Geology",
+   "text": "interpretation of geological maps"
+  },
+  {
+   "id": "FC.b02.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "Legal requirement about outlets"
+  },
+  {
+   "id": "FC.b02.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "locationof outlets"
+  },
+  {
+   "id": "FC.b02.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "vertical shaft"
+  },
+  {
+   "id": "FC.b02.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "inclined shaft"
+  },
+  {
+   "id": "FC.b02.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "inclines"
+  },
+  {
+   "id": "FC.b02.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "shaft sinking and deepening"
+  },
+  {
+   "id": "FC.b02.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "drift drivage"
+  },
+  {
+   "id": "FC.b02.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "mechanized stone drifting"
+  },
+  {
+   "id": "FC.b02.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "methods of sinking: mechanized sinking in ordinary and water logged grounds, in running sand etc"
+  },
+  {
+   "id": "FC.b02.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "freezing, cementation and other special methods"
+  },
+  {
+   "id": "FC.b02.11",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opening of coal seams",
+   "text": "shaft supports, temporary and permanent, tubings, etc., recent developments"
+  },
+  {
+   "id": "FC.b03.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Developments and layout of mines including surface and underground arrangements",
+   "text": "Layout and development of shaft- top, pit-bottom, haulage arrangements, etc"
+  },
+  {
+   "id": "FC.b04.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Underground Mining Methods",
+   "text": "Choice of methods of mining coal seams and factors (depth, seam thickness, inclination, etc.) affecting the same"
+  },
+  {
+   "id": "FC.b04.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Underground Mining Methods",
+   "text": "statutory provisions"
+  },
+  {
+   "id": "FC.b05.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "Schemes of development"
+  },
+  {
+   "id": "FC.b05.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "design of bord and pillar working"
+  },
+  {
+   "id": "FC.b05.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "statutory provisions selection of equipment for development – mechanized loaders, continuous miners etc., preparatory arrangement for depillaring"
+  },
+  {
+   "id": "FC.b05.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "statutory provision for depillaring"
+  },
+  {
+   "id": "FC.b05.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "designing the system of pillar extraction with caving and stowing"
+  },
+  {
+   "id": "FC.b05.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "mechanization in depillaring operation"
+  },
+  {
+   "id": "FC.b05.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "types of loading machines - SDL, LHD, Continuous Miners etc"
+  },
+  {
+   "id": "FC.b05.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "roof management"
+  },
+  {
+   "id": "FC.b05.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "local fall and main fall"
+  },
+  {
+   "id": "FC.b05.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "indications of roof weighting"
+  },
+  {
+   "id": "FC.b05.11",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "air blasts and precautions against the same"
+  },
+  {
+   "id": "FC.b05.12",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "precautions against fire and inundation during depillaring"
+  },
+  {
+   "id": "FC.b05.13",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "multi-section and contiguous working"
+  },
+  {
+   "id": "FC.b05.14",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Bord and Pillar method",
+   "text": "liquidation of developed pillars"
+  },
+  {
+   "id": "FC.b06.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "Method of driving single and multiple heading gate roads"
+  },
+  {
+   "id": "FC.b06.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "longwall face layout - advancing and retreating faces"
+  },
+  {
+   "id": "FC.b06.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "orientation of longwall face"
+  },
+  {
+   "id": "FC.b06.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "support system for longwall gate roads"
+  },
+  {
+   "id": "FC.b06.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "powered support"
+  },
+  {
+   "id": "FC.b06.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "face transfer, operation of shearer and plough"
+  },
+  {
+   "id": "FC.b06.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "roof management and hard roof management"
+  },
+  {
+   "id": "FC.b06.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "periodic and main fall"
+  },
+  {
+   "id": "FC.b06.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "design of high productive longwall panel"
+  },
+  {
+   "id": "FC.b06.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "mini/short wall mining"
+  },
+  {
+   "id": "FC.b06.11",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Longwall mining",
+   "text": "communication and telemonitoring"
+  },
+  {
+   "id": "FC.b07.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "Board and pillar and longwall methods in multi-section"
+  },
+  {
+   "id": "FC.b07.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "multi-slice methods"
+  },
+  {
+   "id": "FC.b07.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "inclined slicing"
+  },
+  {
+   "id": "FC.b07.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "horizontal slicing and cross slicing in ascending and descending orders"
+  },
+  {
+   "id": "FC.b07.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "under-winning methods"
+  },
+  {
+   "id": "FC.b07.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "sublevel caving"
+  },
+  {
+   "id": "FC.b07.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "integral caving"
+  },
+  {
+   "id": "FC.b07.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "blasting gallery and descending shield methods"
+  },
+  {
+   "id": "FC.b07.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "hydraulic mining"
+  },
+  {
+   "id": "FC.b07.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Thick seam mining",
+   "text": "special methods of thick seam mining"
+  },
+  {
+   "id": "FC.b08.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Other special methods of mining",
+   "text": "Wide stall method"
+  },
+  {
+   "id": "FC.b08.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Other special methods of mining",
+   "text": "methods of mining thin seams"
+  },
+  {
+   "id": "FC.b08.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Other special methods of mining",
+   "text": "underground coal gasification, coal bed methane/ coal mine methane etc"
+  },
+  {
+   "id": "FC.b09.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "Mine Planning, Opening of coal seams and preparation for excavation"
+  },
+  {
+   "id": "FC.b09.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "box cut, types"
+  },
+  {
+   "id": "FC.b09.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "selection of site"
+  },
+  {
+   "id": "FC.b09.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "formation of production benches"
+  },
+  {
+   "id": "FC.b09.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "ripping"
+  },
+  {
+   "id": "FC.b09.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "types of rippers"
+  },
+  {
+   "id": "FC.b09.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "concept of rippability and cycle of operation"
+  },
+  {
+   "id": "FC.b09.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "drilling"
+  },
+  {
+   "id": "FC.b09.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "blast hole drills"
+  },
+  {
+   "id": "FC.b09.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "performance parameters"
+  },
+  {
+   "id": "FC.b09.11",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "requirement of number of drills"
+  },
+  {
+   "id": "FC.b09.12",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "blasting"
+  },
+  {
+   "id": "FC.b09.13",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "blast design"
+  },
+  {
+   "id": "FC.b09.14",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "factors influencing blast design"
+  },
+  {
+   "id": "FC.b09.15",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "deep hold blasting"
+  },
+  {
+   "id": "FC.b09.16",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "calculation of charge per hole"
+  },
+  {
+   "id": "FC.b09.17",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "ground vibration"
+  },
+  {
+   "id": "FC.b09.18",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "secondary blasting and problems of blasting"
+  },
+  {
+   "id": "FC.b09.19",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "side casting"
+  },
+  {
+   "id": "FC.b09.20",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Opencast Mining",
+   "text": "environment friendly non-blasting techniques such as Surface Miners and their safety aspects"
+  },
+  {
+   "id": "FC.b10.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "shovel dumper operation"
+  },
+  {
+   "id": "FC.b10.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "applicability of electric shovel and hydraulic excavators"
+  },
+  {
+   "id": "FC.b10.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "cycle time and productivity calculation"
+  },
+  {
+   "id": "FC.b10.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "estimation of equipment fleet"
+  },
+  {
+   "id": "FC.b10.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "dragline operation"
+  },
+  {
+   "id": "FC.b10.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "side casting"
+  },
+  {
+   "id": "FC.b10.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "side cast diagram"
+  },
+  {
+   "id": "FC.b10.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "calculation of reach"
+  },
+  {
+   "id": "FC.b10.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "cycle time"
+  },
+  {
+   "id": "FC.b10.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "productivity calculation"
+  },
+  {
+   "id": "FC.b10.11",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "bucket capacity requirement"
+  },
+  {
+   "id": "FC.b10.12",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "scrappers"
+  },
+  {
+   "id": "FC.b10.13",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "types"
+  },
+  {
+   "id": "FC.b10.14",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "methods of work"
+  },
+  {
+   "id": "FC.b10.15",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "push pull operation etc., Bucket Wheel Excavator - operational methods (lateral block, half block and full block, etc.,) productivity calculation"
+  },
+  {
+   "id": "FC.b10.16",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "Surface Miner - operational methods(wide/full base methods, wide/full bench, block mining, stepped cut, empty travel back, turn back and continuous mining methods)"
+  },
+  {
+   "id": "FC.b10.17",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "conveyors"
+  },
+  {
+   "id": "FC.b10.18",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "shiftable and high angle conveyors"
+  },
+  {
+   "id": "FC.b10.19",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "mode of operation etc"
+  },
+  {
+   "id": "FC.b10.20",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "OITDS (operator independent truck dispatch system)"
+  },
+  {
+   "id": "FC.b10.21",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "in-pit crushing and strip-mining"
+  },
+  {
+   "id": "FC.b10.22",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "opencast mining over developed coal seams"
+  },
+  {
+   "id": "FC.b10.23",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "high-wall mining"
+  },
+  {
+   "id": "FC.b10.24",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Discontinuous / cyclic methods of excavation and transport",
+   "text": "safety aspects"
+  },
+  {
+   "id": "FC.b11.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Construction of Haul roads and ramps",
+   "text": "width, super elevation / camber, central bund, side bund, slope, base, sub-base, surface, Surface friction, materials required, drainage, curve, visibility, machines to be used, maintenance, monitoring, Haul road crossings, T-junction, tri-junction, four-way crossings, parameters, Parking of HEMM, parking of dump trucks, GO-line design, Shelter construction, view point construction"
+  },
+  {
+   "id": "FC.b12.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Watering of mine roads for dust suppression",
+   "text": "Watering of mine roads for dust suppression, methods to be used, hazards due to overwatering, type of water spraying, spot or strip watering"
+  },
+  {
+   "id": "FC.b13.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Surface to Inseam Methane Drainage, Coal Bed Methane, Abandoned Mine Methane and Gas content of Coal"
+  },
+  {
+   "id": "FC.b13.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Resource and Reserve estimation"
+  },
+  {
+   "id": "FC.b13.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Methods of drilling and precautions required while exploration and extraction of methane"
+  },
+  {
+   "id": "FC.b13.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Gas production rate, project life and economy"
+  },
+  {
+   "id": "FC.b13.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Methods of Collection and conveying/transportation of methane"
+  },
+  {
+   "id": "FC.b13.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Installation of extraction wells"
+  },
+  {
+   "id": "FC.b13.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Extraction of Methane",
+   "text": "Hazards involved"
+  },
+  {
+   "id": "FC.b14.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "Theories of ground movement and strata control"
+  },
+  {
+   "id": "FC.b14.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "stress, strain - compressive and tensile, shear strength uniaxial and tri-axial strength, Poisson’s Ratio, Young’s Modulus, convergence, elasticity, lithostatic and hydrostatic pressure"
+  },
+  {
+   "id": "FC.b14.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "rock mass classification, strength of stooks"
+  },
+  {
+   "id": "FC.b14.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "shaft pillar"
+  },
+  {
+   "id": "FC.b14.5",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "protection of surface structures"
+  },
+  {
+   "id": "FC.b14.6",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "design and stability of structures in rock"
+  },
+  {
+   "id": "FC.b14.7",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "rock mass rating, design of support and reinforcement for underground excavations and open pits, support resistance, yielding and non-yielding supports, dynamic and static loading, measuring instruments, consolidated and unconsolidated fills, rock bolts, cable bolts, wire mesh, latest developments in mine supports, economics of support design, subsidence"
+  },
+  {
+   "id": "FC.b14.8",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "caving of rock mass"
+  },
+  {
+   "id": "FC.b14.9",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "bumps"
+  },
+  {
+   "id": "FC.b14.10",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "monitoring of rock mass performance"
+  },
+  {
+   "id": "FC.b14.11",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "roof management, mechanics of rock fragmentation"
+  },
+  {
+   "id": "FC.b14.12",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "monitoring of rock mass performance, Types of bench and dump slope failures, Theories of ground movement and strata control"
+  },
+  {
+   "id": "FC.b14.13",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "Dump types, internal and out of pit dumps, Dump construction, size, shape, Site selection and preparation for dumping, Methods of dumping, machines required for dump construction, consolidated and unconsolidated dumps, slope stability"
+  },
+  {
+   "id": "FC.b14.14",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "slope angle, benches, berms, factors affecting slope stability, design criteria and monitoring systems"
+  },
+  {
+   "id": "FC.b14.15",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "dump stability"
+  },
+  {
+   "id": "FC.b14.16",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of concepts of Rock Mechanics for designing the methods of mining and strata control",
+   "text": "dump management"
+  },
+  {
+   "id": "FC.b15.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Danger from different sources of water",
+   "text": "Danger from different sources of water"
+  },
+  {
+   "id": "FC.b15.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Danger from different sources of water",
+   "text": "precautions to prevent inundation, siltation, bench and dump failures"
+  },
+  {
+   "id": "FC.b15.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Danger from different sources of water",
+   "text": "designing drainage system, calculation of catchment area, sump and pump capacity, water dams, retaining walls, siltation ponds, gabion walls, water danger plans"
+  },
+  {
+   "id": "FC.b16.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Blasting",
+   "text": "Development of safe explosives"
+  },
+  {
+   "id": "FC.b16.2",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Blasting",
+   "text": "permitted explosives"
+  },
+  {
+   "id": "FC.b16.3",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Blasting",
+   "text": "composition and testing of safe explosives Milli-second detonators"
+  },
+  {
+   "id": "FC.b16.4",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Blasting",
+   "text": "alternatives of explosives. Use and safe handling of explosives in coal and stone drivages, blasting techniques and their relative efficiency, total cost concept"
+  },
+  {
+   "id": "FC.b17.1",
+   "paper": "b",
+   "section": "Winning and Working",
+   "topic": "Application of numerical modeling in mine design",
+   "text": "Application of numerical modeling in mine design, application of computers in mine design and operational controls"
+  },
+  {
+   "id": "FC.c01.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "Mine gases - generation, properties and effects"
+  },
+  {
+   "id": "FC.c01.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "sampling and analysis of mine air"
+  },
+  {
+   "id": "FC.c01.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "methane content"
+  },
+  {
+   "id": "FC.c01.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "methane drainage"
+  },
+  {
+   "id": "FC.c01.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "flame safety lamp"
+  },
+  {
+   "id": "FC.c01.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "Methanometers and multi-gas detectors"
+  },
+  {
+   "id": "FC.c01.7",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "gas chromatograph"
+  },
+  {
+   "id": "FC.c01.8",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "methane layering"
+  },
+  {
+   "id": "FC.c01.9",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "monitoring of different gases"
+  },
+  {
+   "id": "FC.c01.10",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "telemonitoring"
+  },
+  {
+   "id": "FC.c01.11",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Composition of mine atmosphere",
+   "text": "coal bed methane/coal mine methane"
+  },
+  {
+   "id": "FC.c02.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "Sources of heat in mines"
+  },
+  {
+   "id": "FC.c02.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "geothermal gradient"
+  },
+  {
+   "id": "FC.c02.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "heat flow in deep mines"
+  },
+  {
+   "id": "FC.c02.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "effects of heat and humidity"
+  },
+  {
+   "id": "FC.c02.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "psychometrics"
+  },
+  {
+   "id": "FC.c02.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "computation of thermodynamic properties of mine air"
+  },
+  {
+   "id": "FC.c02.7",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "basic modes of heat transfer in mines"
+  },
+  {
+   "id": "FC.c02.8",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "methods of calculation of heat flow and temperature rise in mine airways"
+  },
+  {
+   "id": "FC.c02.9",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "heat and moisture transfer in bord and pillar and longwall workings"
+  },
+  {
+   "id": "FC.c02.10",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "Computation of heat load due to various machines e.g. belt conveyor, power pack, stage loader, lump breaker, armoured flexible conveyor, shearer etc. in longwall gate roads and face and road header, continuous miner and underground sub-stations etc. in the mine"
+  },
+  {
+   "id": "FC.c02.11",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Heat and humidity",
+   "text": "air cooling and conditioning"
+  },
+  {
+   "id": "FC.c03.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Air flow in mines",
+   "text": "Laws of air flow"
+  },
+  {
+   "id": "FC.c03.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Air flow in mines",
+   "text": "resistance of airways"
+  },
+  {
+   "id": "FC.c03.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Air flow in mines",
+   "text": "resistance and splitting problems"
+  },
+  {
+   "id": "FC.c03.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Air flow in mines",
+   "text": "equivalent orifice"
+  },
+  {
+   "id": "FC.c03.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Air flow in mines",
+   "text": "flow control devices"
+  },
+  {
+   "id": "FC.c03.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Air flow in mines",
+   "text": "permissible air velocities"
+  },
+  {
+   "id": "FC.c04.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Natural ventilation",
+   "text": "Seasonal variations"
+  },
+  {
+   "id": "FC.c04.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Natural ventilation",
+   "text": "calculation of natural ventilation pressure"
+  },
+  {
+   "id": "FC.c04.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Natural ventilation",
+   "text": "thermodynamic principles and other short-cut methods"
+  },
+  {
+   "id": "FC.c05.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "Theory of different fans"
+  },
+  {
+   "id": "FC.c05.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "characteristics and suitability of fan"
+  },
+  {
+   "id": "FC.c05.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "selection, testing and output control"
+  },
+  {
+   "id": "FC.c05.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "fans in series and parallel"
+  },
+  {
+   "id": "FC.c05.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "reversal of air flow"
+  },
+  {
+   "id": "FC.c05.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "fan drift, diffuser and evasee"
+  },
+  {
+   "id": "FC.c05.7",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "booster and auxiliary fans"
+  },
+  {
+   "id": "FC.c05.8",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "ventilation of heading and sinking shafts"
+  },
+  {
+   "id": "FC.c05.9",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "standards of ventilation"
+  },
+  {
+   "id": "FC.c05.10",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mechanical ventilation",
+   "text": "ventilation calculation"
+  },
+  {
+   "id": "FC.c06.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "Ventilation layout"
+  },
+  {
+   "id": "FC.c06.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "determination of size of shafts and airways"
+  },
+  {
+   "id": "FC.c06.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "estimation of air quantity requirements"
+  },
+  {
+   "id": "FC.c06.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "ventilation network analysis"
+  },
+  {
+   "id": "FC.c06.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "Hardy Cross methods of iterative analysis and application of linear theory"
+  },
+  {
+   "id": "FC.c06.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "thermodynamic network analysis and computer application"
+  },
+  {
+   "id": "FC.c06.7",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "application of numerical modeling"
+  },
+  {
+   "id": "FC.c06.8",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "estimation of pressure requirement"
+  },
+  {
+   "id": "FC.c06.9",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "ventilation survey"
+  },
+  {
+   "id": "FC.c06.10",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Ventilation planning",
+   "text": "recent development in mine ventilation, ventilation plans"
+  },
+  {
+   "id": "FC.c07.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Airborne dust",
+   "text": "Generation, dispersion, measurement and control"
+  },
+  {
+   "id": "FC.c07.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Airborne dust",
+   "text": "suppression and treatment of coal dust"
+  },
+  {
+   "id": "FC.c07.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Airborne dust",
+   "text": "properties of stone dust"
+  },
+  {
+   "id": "FC.c07.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Airborne dust",
+   "text": "sampling and analysis of coal dust"
+  },
+  {
+   "id": "FC.c08.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "Cause of mine fires, spontaneous combustion, mechanism and susceptibility indices detection and prevention of spontaneous heating and mine fires"
+  },
+  {
+   "id": "FC.c08.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "dealing with mine fires"
+  },
+  {
+   "id": "FC.c08.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "sealing off fire-areas"
+  },
+  {
+   "id": "FC.c08.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "build-up of extinctive atmosphere"
+  },
+  {
+   "id": "FC.c08.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "pressure balancing"
+  },
+  {
+   "id": "FC.c08.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "fire fighting organization"
+  },
+  {
+   "id": "FC.c08.7",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "gas ratios and their limitations"
+  },
+  {
+   "id": "FC.c08.8",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "modified gas ratios"
+  },
+  {
+   "id": "FC.c08.9",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "reopening of sealed off fire areas"
+  },
+  {
+   "id": "FC.c08.10",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "fires in quarries over developed pillars"
+  },
+  {
+   "id": "FC.c08.11",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine fires",
+   "text": "coal stack and waste dump fires"
+  },
+  {
+   "id": "FC.c09.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine explosions",
+   "text": "Fire damp and coal dust explosions"
+  },
+  {
+   "id": "FC.c09.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine explosions",
+   "text": "cause and prevention"
+  },
+  {
+   "id": "FC.c09.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine explosions",
+   "text": "stone dust barrier"
+  },
+  {
+   "id": "FC.c09.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Mine explosions",
+   "text": "water barrier and other methods"
+  },
+  {
+   "id": "FC.c10.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Explosion in quarries over developed pillars",
+   "text": "Explosion in quarries over developed pillars"
+  },
+  {
+   "id": "FC.c10.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Explosion in quarries over developed pillars",
+   "text": "Water gas explosion"
+  },
+  {
+   "id": "FC.c11.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "Causes and prevention"
+  },
+  {
+   "id": "FC.c11.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "precautions and techniques of approaching old water logged working"
+  },
+  {
+   "id": "FC.c11.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "safety boring apparatus"
+  },
+  {
+   "id": "FC.c11.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "pattern of hole"
+  },
+  {
+   "id": "FC.c11.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "design and construction of water dams"
+  },
+  {
+   "id": "FC.c11.6",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "water lodgements"
+  },
+  {
+   "id": "FC.c11.7",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Inundation",
+   "text": "monsoon preparations, water danger plan"
+  },
+  {
+   "id": "FC.c12.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Rescue and Recovery",
+   "text": "Rescue and recovery in mines - rescue apparatus"
+  },
+  {
+   "id": "FC.c12.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Rescue and Recovery",
+   "text": "organization of rescue work"
+  },
+  {
+   "id": "FC.c12.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Rescue and Recovery",
+   "text": "investigation, emergency preparedness and response system"
+  },
+  {
+   "id": "FC.c12.4",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Rescue and Recovery",
+   "text": "emergency organization"
+  },
+  {
+   "id": "FC.c12.5",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Rescue and Recovery",
+   "text": "recovery of mine after explosion, fires and inundation"
+  },
+  {
+   "id": "FC.c13.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Illumination",
+   "text": "Cap lamps, layout and organization of lamp rooms"
+  },
+  {
+   "id": "FC.c13.2",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Illumination",
+   "text": "standards of illumination"
+  },
+  {
+   "id": "FC.c13.3",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Illumination",
+   "text": "photometry and illumination survey"
+  },
+  {
+   "id": "FC.c14.1",
+   "paper": "c",
+   "section": "Mine Ventilation",
+   "topic": "Risk Management",
+   "text": "Risk assessment and analysis with reference to mine environment, management of environmental risks"
+  }
+ ],
+ "lessonLines": {
+  "u1-l1": [
+   "FC.b01.1"
+  ],
+  "u1-l3": [
+   "FC.b01.4"
+  ],
+  "u1-l4": [
+   "FC.b01.5"
+  ],
+  "u1-l5": [
+   "FC.b01.5",
+   "FC.b01.6",
+   "FC.b13.3"
+  ],
+  "u1-l6": [
+   "FC.b01.7",
+   "FC.b13.2"
+  ],
+  "u10-l1": [
+   "FC.a10.1"
+  ],
+  "u10-l3": [
+   "FC.a11.9",
+   "FC.a11.10",
+   "FC.a13.1",
+   "FC.a15.1",
+   "FC.a16.1",
+   "FC.c14.1"
+  ],
+  "u10-l5": [
+   "FC.a10.2",
+   "FC.a26.1",
+   "FC.a26.2",
+   "FC.a26.3",
+   "FC.a26.4",
+   "FC.a26.5",
+   "FC.a26.6",
+   "FC.a26.7",
+   "FC.a27.1",
+   "FC.c12.1",
+   "FC.c12.2",
+   "FC.c12.3",
+   "FC.c12.4",
+   "FC.c12.5"
+  ],
+  "u2-l1": [
+   "FC.b02.1",
+   "FC.b02.2",
+   "FC.b02.3",
+   "FC.b02.4",
+   "FC.b02.5",
+   "FC.b02.6",
+   "FC.b02.9",
+   "FC.b02.11",
+   "FC.b03.1",
+   "FC.b14.4"
+  ],
+  "u2-l2": [
+   "FC.b02.1",
+   "FC.b02.2",
+   "FC.b02.3",
+   "FC.b02.4",
+   "FC.b02.5",
+   "FC.b02.6",
+   "FC.b02.9",
+   "FC.b02.11",
+   "FC.b03.1",
+   "FC.b14.4"
+  ],
+  "u2-l3": [
+   "FC.b02.9",
+   "FC.b02.10"
+  ],
+  "u2-l4": [
+   "FC.b02.7",
+   "FC.b02.8"
+  ],
+  "u2-l5": [
+   "FC.b02.7",
+   "FC.b02.8"
+  ],
+  "u3-l1": [
+   "FC.b14.2"
+  ],
+  "u3-l3": [
+   "FC.b14.3"
+  ],
+  "u3-l4": [
+   "FC.b02.11",
+   "FC.b05.8",
+   "FC.b06.7",
+   "FC.b14.7",
+   "FC.b14.11"
+  ],
+  "u3-l5": [
+   "FC.b05.2",
+   "FC.b14.3",
+   "FC.b14.4"
+  ],
+  "u3-l6": [
+   "FC.b14.12",
+   "FC.b14.13",
+   "FC.b14.14"
+  ],
+  "u3-l7": [
+   "FC.b14.1",
+   "FC.b14.5",
+   "FC.b14.7",
+   "FC.b14.9",
+   "FC.b14.12"
+  ],
+  "u4-l1": [
+   "FC.b09.8",
+   "FC.b09.9",
+   "FC.b09.10",
+   "FC.b09.11",
+   "FC.b13.3"
+  ],
+  "u4-l2": [
+   "FC.b16.1",
+   "FC.b16.2",
+   "FC.b16.3",
+   "FC.b16.4"
+  ],
+  "u4-l3": [
+   "FC.b09.12",
+   "FC.b09.13",
+   "FC.b09.14",
+   "FC.b09.15",
+   "FC.b09.16",
+   "FC.b09.18",
+   "FC.b14.11",
+   "FC.b16.1",
+   "FC.b16.2",
+   "FC.b16.3",
+   "FC.b16.4"
+  ],
+  "u4-l5": [
+   "FC.b09.17"
+  ],
+  "u5-l1": [
+   "FC.b09.1",
+   "FC.b09.2",
+   "FC.b09.3",
+   "FC.b09.4"
+  ],
+  "u5-l2": [
+   "FC.b09.19",
+   "FC.b10.1",
+   "FC.b10.2",
+   "FC.b10.5",
+   "FC.b10.6",
+   "FC.b10.7",
+   "FC.b10.8",
+   "FC.b10.11",
+   "FC.b10.15"
+  ],
+  "u5-l3": [
+   "FC.b10.1",
+   "FC.b10.3",
+   "FC.b10.4",
+   "FC.b10.9",
+   "FC.b10.10",
+   "FC.b10.15",
+   "FC.b10.20",
+   "FC.b11.1"
+  ],
+  "u5-l4": [
+   "FC.b11.1",
+   "FC.b12.1"
+  ],
+  "u5-l5": [
+   "FC.a05.3",
+   "FC.a18.4",
+   "FC.b14.12",
+   "FC.b14.13",
+   "FC.b14.15",
+   "FC.b14.16",
+   "FC.b15.2",
+   "FC.c08.11"
+  ],
+  "u6-l1": [
+   "FC.b05.1",
+   "FC.b05.2",
+   "FC.b05.3",
+   "FC.b05.4",
+   "FC.b05.5",
+   "FC.b05.6",
+   "FC.b05.7",
+   "FC.b05.8",
+   "FC.b05.9",
+   "FC.b05.10",
+   "FC.b05.11",
+   "FC.b05.12",
+   "FC.b05.13",
+   "FC.b05.14",
+   "FC.b08.1"
+  ],
+  "u6-l2": [
+   "FC.b06.1",
+   "FC.b06.2",
+   "FC.b06.3",
+   "FC.b06.4",
+   "FC.b06.5",
+   "FC.b06.6",
+   "FC.b06.7",
+   "FC.b06.8",
+   "FC.b06.9",
+   "FC.b06.10",
+   "FC.b06.11",
+   "FC.b07.1"
+  ],
+  "u6-l4": [
+   "FC.b05.5",
+   "FC.b07.6",
+   "FC.b07.7",
+   "FC.b14.8"
+  ],
+  "u7-l1": [
+   "FC.a24.1",
+   "FC.a26.4",
+   "FC.c01.1",
+   "FC.c01.2",
+   "FC.c01.3",
+   "FC.c01.4",
+   "FC.c01.5",
+   "FC.c01.6",
+   "FC.c01.7",
+   "FC.c01.8",
+   "FC.c01.9",
+   "FC.c01.10",
+   "FC.c01.11",
+   "FC.c09.1"
+  ],
+  "u7-l2": [
+   "FC.c03.1",
+   "FC.c03.2",
+   "FC.c03.3",
+   "FC.c03.4",
+   "FC.c03.5",
+   "FC.c03.6",
+   "FC.c05.9",
+   "FC.c05.10",
+   "FC.c06.1",
+   "FC.c06.2",
+   "FC.c06.3",
+   "FC.c06.4",
+   "FC.c06.5",
+   "FC.c06.6",
+   "FC.c06.7",
+   "FC.c06.8",
+   "FC.c06.9",
+   "FC.c06.10"
+  ],
+  "u7-l3": [
+   "FC.c04.1",
+   "FC.c04.2",
+   "FC.c04.3",
+   "FC.c05.1",
+   "FC.c05.2",
+   "FC.c05.3",
+   "FC.c05.4",
+   "FC.c05.5",
+   "FC.c05.6",
+   "FC.c05.7",
+   "FC.c05.8",
+   "FC.c05.9",
+   "FC.c05.10"
+  ],
+  "u7-l4": [
+   "FC.c02.1",
+   "FC.c02.2",
+   "FC.c02.3",
+   "FC.c02.4",
+   "FC.c02.5",
+   "FC.c02.6",
+   "FC.c02.7",
+   "FC.c02.8",
+   "FC.c02.9",
+   "FC.c02.10",
+   "FC.c02.11",
+   "FC.c04.3",
+   "FC.c06.6"
+  ],
+  "u7-l5": [
+   "FC.a18.1",
+   "FC.a18.2",
+   "FC.a18.3",
+   "FC.a18.4",
+   "FC.b05.12",
+   "FC.c08.1",
+   "FC.c08.2",
+   "FC.c08.3",
+   "FC.c08.4",
+   "FC.c08.5",
+   "FC.c08.6",
+   "FC.c08.7",
+   "FC.c08.8",
+   "FC.c08.9",
+   "FC.c08.10",
+   "FC.c08.11"
+  ],
+  "u7-l6": [
+   "FC.a17.1",
+   "FC.a17.2",
+   "FC.a17.3",
+   "FC.a25.1",
+   "FC.b12.1",
+   "FC.c07.1",
+   "FC.c07.2",
+   "FC.c07.3",
+   "FC.c07.4",
+   "FC.c09.1",
+   "FC.c09.2",
+   "FC.c09.3",
+   "FC.c09.4",
+   "FC.c10.1",
+   "FC.c10.2"
+  ],
+  "u7-l7": [
+   "FC.b15.3"
+  ],
+  "u8-l5": [
+   "FC.a10.2"
+  ],
+  "u9-l1": [
+   "FC.a04.1",
+   "FC.a04.2",
+   "FC.a04.3"
+  ],
+  "u9-l4": [
+   "FC.b06.11",
+   "FC.b10.20",
+   "FC.c01.10"
+  ]
+ }
+}

@@ -21,6 +21,9 @@ import { unitCounts, lessonQuestions } from "../src/lib/questions";
 import { runLawChecks } from "./lib/law-checks";
 import { readFileSync, existsSync } from "node:fs";
 import { MGMT_FLOWS } from "../src/content/mgmtFlows";
+import { buildSyllabus, SYLLABUS_GEN } from "./lib/syllabus";
+import { buildExamPool, SYLLABUS_LINES } from "../src/lib/examPool";
+import { LESSON_LINES, MGMT_LINES, LAW_STOP_LINES, CONTEXT_OK } from "../src/content/examTags";
 
 let errors = 0;
 let flows = 0;
@@ -342,6 +345,50 @@ console.log(`concept flows: ${flows}`);
   const law = runLawChecks(fail);
   checks += law.checks;
   console.log(law.summary);
+}
+// ---- DGMS exam pool (Phase 18.2): tags, stable ids, valid answers; syllabus.gen.json in step with coverage/map.json ----
+{
+  checks++;
+  if (readFileSync(SYLLABUS_GEN, "utf8") !== buildSyllabus()) fail("src/content/syllabus.gen.json is stale: run `npx tsx --tsconfig scripts/tsconfig.json scripts/exam-pool.ts --write`");
+  const books = ["osh", "cmr", "rules", "mgmt"].map((b) => JSON.parse(readFileSync(`src/content/law/${b}.json`, "utf8")));
+  const pool = buildExamPool(books);
+  const lineIds = new Set(SYLLABUS_LINES.map((l) => l.id));
+  const ids = new Set<string>();
+  for (const q of pool) {
+    checks++;
+    if (!q.id || ids.has(q.id)) fail(`exam pool: missing or repeated id "${q.id}"`);
+    ids.add(q.id);
+    if (!Array.isArray(q.paper) || q.paper.some((p) => !["a", "b", "c"].includes(p))) fail(`exam pool ${q.id}: bad paper tag`);
+    if (q.usable && !q.paper.length) fail(`exam pool ${q.id}: usable item without a paper`);
+    if (!q.usable && !q.drop) fail(`exam pool ${q.id}: unusable item without a reason`);
+    if (q.nitrOnly === q.paper.length > 0 && !q.offSyllabus) fail(`exam pool ${q.id}: NITR-only tag disagrees with its papers`);
+    for (const id of q.lines) if (!lineIds.has(id)) fail(`exam pool ${q.id}: unknown syllabus line ${id}`);
+    if (q.kind === "num") {
+      if (!Number.isFinite(q.answer)) fail(`exam pool ${q.id}: numeric answer not finite`);
+    } else if (!q.options || !Number.isInteger(q.answer) || q.answer < 0 || q.answer >= q.options.length) fail(`exam pool ${q.id}: answer index ${q.answer} outside its options`);
+  }
+  // Existing exam ids are kept unchanged.
+  for (const q of buildPool()) {
+    checks++;
+    if (!ids.has(q.id)) fail(`exam pool lost existing id ${q.id}`);
+  }
+  // Tag tables point at real things.
+  const stageKeys = new Set<string>();
+  for (const u of UNITS) for (const l of [...u.lessons, u.boss]) {
+    stageKeys.add(l.id);
+    l.stages.forEach((_, i) => stageKeys.add(`${l.id}#${i}`));
+  }
+  const stopIds = new Set(books.flatMap((b: { stops: { id: string }[] }) => b.stops.map((s) => s.id)));
+  const tagLines = [...Object.values(LESSON_LINES), ...Object.values(MGMT_LINES), ...Object.values(LAW_STOP_LINES).filter((v): v is string[] => !!v)].flat();
+  for (const id of tagLines) if (!lineIds.has(id)) fail(`examTags: unknown syllabus line ${id}`);
+  for (const k of Object.keys(LESSON_LINES)) if (!stageKeys.has(k)) fail(`examTags LESSON_LINES: no lesson/stage ${k}`);
+  for (const k of Object.keys(MGMT_LINES)) if (!MGMT_FLOWS[k]) fail(`examTags MGMT_LINES: ${k} has no Management flow`);
+  for (const k of Object.keys(MGMT_FLOWS)) if (!MGMT_LINES[k]) fail(`examTags MGMT_LINES: Management flow ${k} has no lines`);
+  for (const k of Object.keys(LAW_STOP_LINES)) if (!stopIds.has(k)) fail(`examTags LAW_STOP_LINES: no law stop ${k}`);
+  for (const k of CONTEXT_OK) if (!ids.has(k)) fail(`examTags CONTEXT_OK: no pool item ${k}`);
+  checks += 5;
+  const per = (p: string) => pool.filter((q) => q.usable && q.paper.includes(p as "a")).length;
+  console.log(`exam pool: ${pool.length} items, ${pool.filter((q) => q.usable).length} usable · paper a ${per("a")} · b ${per("b")} · c ${per("c")}`);
 }
 console.log(`${checks} stages checked across ${UNITS.length} units — ${errors} error(s).`);
 process.exit(errors ? 1 : 0);
