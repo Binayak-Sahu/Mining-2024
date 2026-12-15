@@ -105,11 +105,8 @@ function Start({ p, onReview }: { p: Paper; onReview: () => void }) {
           * {ASSUMPTION_LABEL}.
         </p>
         <ul className="t-secondary list-disc pl-5 space-y-2 mt-5">
-          <li>
-            One computer-based test of three hours, {DGMS_FORMAT.maxMarks} marks, pass at {DGMS_FORMAT.passMarks} ({FORMAT_CITES.duration}, 2.4, 2.6).
-          </li>
-          <li>Submit stays locked for the first hour, as no candidate may leave the hall before then ({FORMAT_CITES.lock}). You can still finish early for practice.</li>
-          <li>The clock keeps running if you leave the app, as it would in the hall. Your answers are saved; the paper submits itself at 0:00.</li>
+          <li>Submit is locked for the first hour ({FORMAT_CITES.lock}); you can finish early for practice.</li>
+          <li>The clock keeps running if you leave the app. Answers are saved; the paper submits itself at 0:00.</li>
         </ul>
         {active && active.paper !== p ? (
           <div className="mt-6 space-y-3">
@@ -275,8 +272,8 @@ function Hall({ a, onFinished }: { a: ActivePaper; onFinished: () => void }) {
   return (
     <div className="max-w-3xl mx-auto px-5 sm:px-6 py-4 sm:py-6 space-y-4" data-testid="paper-hall">
       {/* §5.13 instrument strip */}
-      <div className="card px-4 py-2 flex items-center gap-3 sticky top-2 z-20">
-        <span className={`t-readout flex items-center gap-2 ${left < 600 ? "text-danger-tint-text" : "text-fg"}`} style={{ fontSize: 20 }} role="timer" aria-label={`${clock(left)} left`} data-testid="paper-clock">
+      <div className="rounded-[18px] border-2 border-line bg-surface px-3 py-2 flex items-center gap-3 sticky top-2 z-20">
+        <span className={`t-readout t-heading flex items-center gap-2 ${left < 600 ? "text-danger-tint-text" : "text-fg"}`} role="timer" aria-label={`${clock(left)} left`} data-testid="paper-clock">
           <Timer size={18} aria-hidden /> <span className="readout">{clock(left)}</span>
         </span>
         <span className="readout t-label text-fg-2 ml-auto" style={{ fontWeight: 400 }} aria-label={`${nAnswered} of ${a.questions.length} answered`}>
@@ -339,14 +336,16 @@ function Hall({ a, onFinished }: { a: ActivePaper; onFinished: () => void }) {
             <MinusCircle size={16} aria-hidden /> Clear response
           </button>
         </div>
-        <div className="flex justify-between gap-3">
-          <button type="button" disabled={a.cur === 0} onClick={() => goTo(a.cur - 1)} className="btn-3d tone-ghost flex-1 sm:flex-none">
-            <ChevronLeft size={20} aria-hidden /> Previous
-          </button>
-          <button type="button" disabled={a.cur === a.questions.length - 1} onClick={() => goTo(a.cur + 1)} className="btn-3d tone-tech flex-1 sm:flex-none" data-testid="paper-next">
-            Next <ChevronRight size={20} aria-hidden />
-          </button>
-        </div>
+      </div>
+
+      {/* Sticky footer (§4): Previous / Next stay on screen above the phone tab bar while long options scroll. */}
+      <div className="sticky z-10 bottom-[calc(64px+env(safe-area-inset-bottom))] md:bottom-0 -mx-5 sm:mx-0 px-4 pt-3 pb-4 bg-canvas border-t-2 border-line flex justify-between gap-3" data-testid="paper-footer">
+        <button type="button" disabled={a.cur === 0} onClick={() => goTo(a.cur - 1)} className="btn-3d tone-ghost flex-1 sm:flex-none">
+          <ChevronLeft size={20} aria-hidden /> Previous
+        </button>
+        <button type="button" disabled={a.cur === a.questions.length - 1} onClick={() => goTo(a.cur + 1)} className="btn-3d tone-tech flex-1 sm:flex-none" data-testid="paper-next">
+          Next <ChevronRight size={20} aria-hidden />
+        </button>
       </div>
 
       <Sheet open={sheet === "grid"} onOpenChange={(v) => setSheet(v ? "grid" : null)} title="Questions">
@@ -562,7 +561,7 @@ function Result({ attempt, questions, onBack }: { attempt: PaperAttempt; questio
                   Source: {q.source}
                 </p>
                 {q.href && (
-                  <Link href={q.href} className="inline-flex items-center gap-1 min-h-[44px] mt-1 t-label text-action-tint-text" style={{ fontWeight: 700 }}>
+                  <Link href={q.href} className="btn-3d btn-sm tone-ghost mt-3">
                     {q.origin === "law" || q.origin === "mgmt" ? "Open the stop" : "Open the lesson"} <ChevronRight size={16} aria-hidden />
                   </Link>
                 )}

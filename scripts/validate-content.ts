@@ -23,6 +23,8 @@ import { readFileSync, existsSync } from "node:fs";
 import { MGMT_FLOWS } from "../src/content/mgmtFlows";
 import { buildSyllabus, SYLLABUS_GEN } from "./lib/syllabus";
 import { buildExamPool, SYLLABUS_LINES } from "../src/lib/examPool";
+import { drawPaper } from "../src/lib/dgmsPaper";
+import { ASSUMPTION_DEFAULTS } from "../src/content/examFormat";
 import { LESSON_LINES, MGMT_LINES, LAW_STOP_LINES, CONTEXT_OK } from "../src/content/examTags";
 
 let errors = 0;
@@ -387,6 +389,17 @@ console.log(`concept flows: ${flows}`);
   for (const k of Object.keys(LAW_STOP_LINES)) if (!stopIds.has(k)) fail(`examTags LAW_STOP_LINES: no law stop ${k}`);
   for (const k of CONTEXT_OK) if (!ids.has(k)) fail(`examTags CONTEXT_OK: no pool item ${k}`);
   checks += 5;
+  // DGMS papers (Phase 18.3): each paper draws the default number of questions, no repeats, valid answers, own paper.
+  for (const p of ["a", "b", "c"] as const) {
+    checks++;
+    const qs = drawPaper(pool, p, ASSUMPTION_DEFAULTS.questions);
+    if (qs.length !== ASSUMPTION_DEFAULTS.questions) fail(`DGMS paper (${p}): drew ${qs.length} of ${ASSUMPTION_DEFAULTS.questions} questions`);
+    if (new Set(qs.map((q) => q.id)).size !== qs.length) fail(`DGMS paper (${p}): repeated item`);
+    for (const q of qs) {
+      if (q.answer < 0 || q.answer >= q.options.length) fail(`DGMS paper (${p}) ${q.id}: answer outside options after shuffle`);
+      if (!q.topic.startsWith(`${p}:`)) fail(`DGMS paper (${p}) ${q.id}: topic ${q.topic} from another paper`);
+    }
+  }
   const per = (p: string) => pool.filter((q) => q.usable && q.paper.includes(p as "a")).length;
   console.log(`exam pool: ${pool.length} items, ${pool.filter((q) => q.usable).length} usable · paper a ${per("a")} · b ${per("b")} · c ${per("c")}`);
 }

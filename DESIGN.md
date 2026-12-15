@@ -420,6 +420,15 @@ Codex → **Law** tab (lucide `Landmark`), `teal` family; read-only, built from 
 - **Legislation paper** (`/exam/law/`): the §5.13 exam layout (timer, progress, question tiles, flag, previous/next). Start card: `unit-tile` with `Scale`, eyebrow "EXAM HALL · PAPER A · LEGISLATION", chips (25 questions · 30 minutes · Pass at 50 %). Questions show book short name and the stop's cite in the eyebrow and the role line above the prompt. Results: score in `success`/`danger` tint against 50 %, one tint tile per book, each question with the book's explanation on `surface-2` and an "Open the stop" link. The exam hall gets one `card press-card` link to it between the hero and the notes.
 - **Tools:** a calculator with a statutory line may carry a 52 px `tile-3d` link (lucide `Landmark`) to its regulation in the Law Library under Live output.
 
+### 5.8e DGMS paper simulator (Phase 18.3, 2026-12-15)
+Built from §4/§5 parts with no new colours or components.
+- **Exam hall:** a first card (`unit-tile` with lucide `ClipboardList`, eyebrow "EXAM HALL · DGMS FIRST CLASS", the page's one h1) with format chips; any chip that is an assumption carries `*` and a footnote. Route: two 52 px `tile-3d` radio rows (the §5.8d "Draw from" pattern), then the chosen route with a ghost "Change" and one `card press-card` per paper. A paper in progress shows a 56 px `tile-3d` Resume row with the time left. Ghost pills open "Exam assumptions" and "How papers are built" (§5.9 sheets). The Quick exam hero follows as an h2.
+- **Assumption label:** every owner-editable setting shows "Assumption — not stated in the DGMS notifications" on an `energy` tint strip; DGMS facts carry their G.S.R. clause.
+- **Hall (`/exam/paper/<a|b|c>/`):** a flat sticky strip (radius 18, 2 px `--edge`, no ledge): the clock (tabular, `danger` tint under 10 min), answered count, a ghost grid icon button (navigator sheet) and a ghost Submit (lucide `Lock` while locked). The question card: eyebrow "Q n OF N · m MARKS", the topic line, a "Mark for review" toggle, options as §5.13 `tile-3d` rows with A–D chips, and a "Clear response" control that keeps its space when hidden. Previous/Next sit in a sticky footer above the phone tab bar (`bottom: 64px + safe area`, 0 from md).
+- **Navigator sheet:** a legend with counts, then a 6/10-column grid of 44 px tiles: answered `success` tint, marked `energy` tint, visited but unanswered `danger` tint, not visited plain; the current tile has an `action` ring.
+- **Submit sheet:** three count tiles; while locked, the hall-rule sentence with the unlock countdown and a ghost "Finish early (practice)"; once unlocked, one `unit` "Submit paper".
+- **Result:** marks in `success`/`danger` tint against the pass line (a 2 px marker on the progress bar), three count tiles, the assumptions line, by-topic rows weakest first, filter pills (All / Wrong / Skipped), and review cards with "Why that fails" on `danger` tint, the explanation on `surface-2`, the source line and a ghost "Open the lesson / stop" pill.
+
 ### 5.9 Sheets, popovers, feedback (kept from v2)
 - **Sheets and popovers:**
   - face `--surface-2`, 2 px `--edge` border;
