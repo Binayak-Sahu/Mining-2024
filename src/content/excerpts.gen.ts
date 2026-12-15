@@ -3389,6 +3389,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "bore out a hole that has once been charged",
         "location": "Reg. 192(18)"
+      },
+      {
+        "excerpt": "nearer than thirty centimeters from the",
+        "location": "Reg. 204(6)"
       }
     ]
   },
@@ -3627,6 +3631,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "deepen or tamper with empty holes or sockets",
         "location": "Reg. 192(18)"
+      },
+      {
+        "excerpt": "a distance of 1.2 meters from the face",
+        "location": "Reg. 205(a)"
       }
     ]
   },
@@ -5025,6 +5033,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "a subsidence of the surface has taken place or is likely to take place",
         "location": "Reg. 128(3), Gazette p. 226"
+      },
+      {
+        "excerpt": "within 45 meters of any railway",
+        "location": "Reg. 119(1)"
       }
     ],
     "dgms-circulars": [
@@ -11235,6 +11247,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Reg. 81(1), PDF p. 45"
       },
       {
+        "excerpt": "once at least in every seven days, by raising each cage",
+        "location": "Reg. 81(10)(c)(i)"
+      },
+      {
+        "excerpt": "once at least in every three months, by attempting to land",
+        "location": "Reg. 81(10)(c)(ii)"
+      },
+      {
+        "excerpt": "less than ten",
+        "location": "Reg. 85(2)(d)"
+      },
+      {
+        "excerpt": "more than three and half years",
+        "location": "Reg. 85(4)(a)"
+      },
+      {
+        "excerpt": "recapped once at least in every six months",
+        "location": "Reg. 85(6)"
+      },
+      {
         "excerpt": "shall securely fix the drag or back-stay or cause it to be so fixed",
         "location": "Reg. 57(10), PDF p. 33"
       }
@@ -11363,6 +11395,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "The manager and engineer shall both be responsible",
         "location": "Reg. 97(9), PDF p. 57"
+      },
+      {
+        "excerpt": "at least thirty days before the",
+        "location": "Reg. 97(6)–(7)"
       }
     ],
     "usbm-ofr71-9": [
@@ -11687,6 +11723,18 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "have accurate plans and sections prepared afresh",
         "location": "Reg. 70(1) proviso, PDF p. 40"
+      },
+      {
+        "excerpt": "scale of the plan at least 25 centimeters long",
+        "location": "Reg. 64(1)(c)"
+      },
+      {
+        "excerpt": "corrected up-to-date which is",
+        "location": "Reg. 64(4)"
+      },
+      {
+        "excerpt": "within 60 meters of",
+        "location": "Reg. 65(8)"
       }
     ]
   },

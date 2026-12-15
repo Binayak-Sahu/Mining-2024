@@ -18,7 +18,7 @@ export const U8L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Plans are a mine's memory. A district's distance to flooded old workings, a river or a neighbour's boundary is only as good as the plan it is measured on. So the law makes plans accurate, current, certified and kept at the mine.",
+    text: "Plans are a mine's memory. A district's distance to flooded workings, a river or a boundary is only as good as the plan it is measured on. So plans must be accurate, corrected within three months, certified and kept at the mine.",
     src: ["cmr-2017", "niosh-gpr-2005"],
   },
   {
@@ -43,7 +43,7 @@ export const U8L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Every plan names the mine, owner and purpose, shows true north or the magnetic meridian with its date, and carries a drawn scale bar and the standard conventions. Survey stations are tied to the Survey of India national grid.",
+    text: "Every plan names the mine, owner and purpose, shows true north or the magnetic meridian with its date, and carries a scale bar at least 25 cm long and the standard conventions. Survey stations are tied to the Survey of India national grid.",
     src: ["cmr-2017"],
   },
   {
@@ -74,7 +74,7 @@ export const U8L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Near a neighbour's boundary, both mines sign a joint survey plan showing each other's workings, and a mine approaching the boundary tells its neighbour and lets the neighbour's surveyors in.",
+    text: "Near a neighbour's boundary, both mines sign a joint survey plan showing each other's workings. A mine whose workings extend within 60 m of the boundary tells its neighbour and lets the neighbour's surveyors in.",
     src: ["cmr-2017"],
   },
   {

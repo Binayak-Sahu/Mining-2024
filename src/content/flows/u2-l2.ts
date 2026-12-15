@@ -113,7 +113,7 @@ export const U2L2_FLOW: FlowScreen[] = [
     why: [
       "A second charge must never be placed in a misfired hole; it is dealt with by a relieving shot instead.",
       "Fencing off the place, with no work but locating and relieving the misfire, is what the rules require.",
-      "A relieving hole drilled in the shotfirer's presence is the required method, not a forbidden one.",
+      "A relieving hole at least 30 cm from the misfire, drilled in the shotfirer's presence, is the required method, not a forbidden one.",
       "After a relieving shot, the broken material must be searched for cartridges and detonators.",
     ],
     concept: "No second charge in a misfired hole",

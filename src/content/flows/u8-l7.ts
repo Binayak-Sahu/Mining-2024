@@ -126,7 +126,7 @@ export const U8L7_FLOW: FlowScreen[] = [
       "The code must exist before installation, not be written from experience after it.",
       "The manager and the engineer are both responsible for it, but timing is the issue: it comes before installation.",
       "Waiting for a failure defeats the purpose of a code of practice.",
-      "The manager must frame a code of practice for installing and running the belt and submit it to the Regional Inspector ahead of installation.",
+      "The manager must frame a code of practice for installing and running the belt and submit it to the Regional Inspector at least 30 days before installation (90 days to the Chief Inspector for a man-riding belt).",
     ],
     concept: "Belt code of practice comes first",
     src: ["cmr-2017"],
