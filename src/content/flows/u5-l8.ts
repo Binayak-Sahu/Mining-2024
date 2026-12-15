@@ -68,7 +68,7 @@ export const U5L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Coal Mines Regulations 2017: opencast excavations are reclaimed by backfilling or other means, under topsoil stacked separately for that purpose. A mine to be abandoned or closed gives advance notice, with reasons and the number of persons affected, and fences every opening permanently.",
+    text: "Coal Mines Regulations 2017: opencast excavations are reclaimed by backfilling or other means, under topsoil stacked separately for that purpose. A mine to be abandoned or closed gives 30 days' notice, with reasons and persons affected, and fences every opening permanently.",
     src: ["cmr-2017"],
   },
   {

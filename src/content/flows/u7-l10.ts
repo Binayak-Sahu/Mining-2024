@@ -49,7 +49,7 @@ export const U7L10_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Every person underground carries an adequate lamp. Safety lamps are numbered and issued against the user's name, cleaned, examined and locked by a certificated competent person before issue, and examined again on return. No one may wilfully unlock or open one.",
+    text: "Every person underground carries an adequate lamp. Safety lamps are numbered, issued against the user's name, cleaned, examined and locked before issue, and examined again on return. Each lamp in use is examined thoroughly at least once in seven days (Reg. 179(6)).",
     src: ["cmr-2017"],
   },
   {

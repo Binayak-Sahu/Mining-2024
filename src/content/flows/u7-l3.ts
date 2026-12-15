@@ -113,7 +113,7 @@ export const U7L3_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "The fan speed is normal, and more resistance in the mine would produce exactly this fall in air, so look at the mine side first.",
-      "Resistance is set underground, and more of it cuts the air. The regulations require any unusual water-gauge change to be investigated.",
+      "Resistance is set underground, and more of it cuts the air. CMR 2017 Reg. 46(1)(f): the ventilation officer checks the fan-drift water gauge at least once a day and investigates any unusual change.",
       "Speed costs power with its cube, and it would only hide a blockage that is still there.",
       "An unusual water-gauge change must be investigated, whatever its value.",
     ],

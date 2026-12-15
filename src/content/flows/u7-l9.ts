@@ -67,7 +67,7 @@ export const U7L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Drained gas is fuel in a pipe through the mine. So the law asks for no sparks inside gas boreholes, alarmed leak detectors at each collar, water separation, monitors along the line, and fail-closed valves splitting the pipe so a burst dilutes within limits.",
+    text: "Drained gas is fuel in a pipe through the mine. So the law asks for no sparks inside boreholes, alarmed leak detectors at each collar, water separation, monitors every 500 m along the line, and fail-closed valves so a burst dilutes within limits.",
     src: ["cmr-2017"],
   },
   {
