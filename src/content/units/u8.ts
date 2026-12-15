@@ -36,10 +36,10 @@ export const U8: Unit = {
           ],
           sim: "u8-bowditch",
           hotspots: [
-            { x: 57, y: 218, title: "Opening/closing station", body: "A closed traverse starts and ends on known positions. Summed latitudes and departures must equal the coordinate difference; the shortfall is the closing error." },
-            { x: 244, y: 153, title: "Traverse station", body: "The instrument backsights the previous station, then foresights the next, and the angle between them is read face left and face right." },
-            { x: 388, y: 96, title: "Precision", body: "This readout compares the perimeter with the linear closing error and shows it as 1 in N. Higher N means a smaller gap for the distance travelled." },
-            { x: 388, y: 46, title: "Adjusted traverse", body: "Each station shifts in proportion to its distance along the traverse from the start, so the figure closes. The surveyor signs the plotted result and answers for its accuracy." },
+            { x: 39, y: 244, title: "Opening/closing station", body: "A closed traverse starts and ends on known positions. Summed latitudes and departures must equal the coordinate difference; the shortfall is the closing error." },
+            { x: 257, y: 161, title: "Traverse station", body: "The instrument backsights the previous station, then foresights the next, and the angle between them is read face left and face right." },
+            { x: 394, y: 96, title: "Precision", body: "This readout compares the perimeter with the linear closing error and shows it as 1 in N. Higher N means a smaller gap for the distance travelled." },
+            { x: 394, y: 46, title: "Adjusted traverse", body: "Each station shifts in proportion to its distance along the traverse from the start, so the figure closes. The surveyor signs the plotted result and answers for its accuracy." },
           ],
           drawers: [
             { q: "Bowditch vs transit rule?", a: "Bowditch suits angles and lengths of equal precision: corrections grow with distance along the traverse. The transit rule suits angles more precise than lengths: each side's correction follows its own latitude or departure. Least squares is the most rigorous adjustment." },

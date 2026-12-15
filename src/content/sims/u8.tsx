@@ -68,24 +68,24 @@ export const bowditchSim: SimDef = {
     { key: "P", label: "Perimeter", unit: "m", digits: 1 },
   ],
   caption: "Bowditch: each leg's latitude and departure are corrected in proportion to its length — distributing the misclosure along the traverse.",
-  v3: { viewH: 250 },
+  v3: { viewH: 266 },
   render: (p) => {
     const t = traverse(p);
-    const k = 0.85;
-    const X = (x: number) => 60 + x * k;
-    const Y = (y: number) => 215 - y * k;
+    const k = 1.04;
+    const X = (x: number) => 18 + (x + 20) * k;
+    const Y = (y: number) => 244 - y * k;
     // Errors are exaggerated for visibility: ×400, stepped down only when the drawn lines would run under the legend box
-    // (x 252–388, y 22–136) or off the stage. Display only; every readout uses the true values.
+    // (x 258–394, y 22–134) or off the stage. Display only; every readout uses the true values.
     const exagBy = (ex: number) => (arr: [number, number][]) => arr.map(([x, y], i): [number, number] => [X(V[i % V.length][0] + (x - V[i % V.length][0]) * ex), Y(V[i % V.length][1] + (y - V[i % V.length][1]) * ex)]);
     const clear = (pl: [number, number][]) =>
       pl.every(([x, y], i) => {
-        if (x < 14 || x > 386 || y < 14 || y > 236) return false;
+        if (x < 14 || x > 386 || y < 14 || y > 252) return false;
         if (i === 0) return true;
         const [x0, y0] = pl[i - 1];
         for (let f = 0; f <= 1; f += 0.02) {
           const sx = x0 + (x - x0) * f;
           const sy = y0 + (y - y0) * f;
-          if (sx > 250 && sy > 20 && sy < 138) return false;
+          if (sx > 258 && sy > 20 && sy < 134) return false;
         }
         return true;
       });
@@ -96,23 +96,26 @@ export const bowditchSim: SimDef = {
     const adj = !!p.show;
     const line = adj ? cor : meas;
     const ends = meas;
-    const lab: [number, number, "start" | "middle" | "end"][] = [
-      [46, 222, "end"],
-      [150, 196, "middle"],
-      [252, 142, "start"],
-      [232, 50, "start"],
-      [107, 40, "end"],
-      [24, 112, "start"],
-    ];
+    // Station letters sit just inside the drawn corner, pulled toward the traverse's centre, so none runs off the stage.
+    const cx = V.reduce((a, v) => a + v[0], 0) / V.length;
+    const cy = V.reduce((a, v) => a + v[1], 0) / V.length;
+    const lab = V.map(([x, y]): [number, number, "start" | "middle" | "end"] => {
+      const dx = x - cx;
+      const dy = y - cy;
+      const d = Math.hypot(dx, dy) || 1;
+      const ox = (-dx / d) * 26;
+      const oy = (dy / d) * 26;
+      return [X(x) + ox, Y(y) + oy + 6, "middle"];
+    });
     return (
       <g>
         <defs>
           <clipPath id="u8bow-clip">
-            <rect x={0} y={0} width={400} height={250} rx={12} />
+            <rect x={0} y={0} width={400} height={266} rx={12} />
           </clipPath>
         </defs>
         <g clipPath="url(#u8bow-clip)">
-          <rect x={0} y={0} width={400} height={250} style={{ fill: U.light }} />
+          <rect x={0} y={0} width={400} height={266} style={{ fill: U.light }} />
         </g>
         <polygon points={polyline(truth)} style={{ fill: "#FFFFFF", stroke: INK3 }} strokeWidth={1.5} strokeLinejoin="round" />
         <polyline points={polyline(line)} fill="none" data-state={adj ? "safe" : "unsafe"} style={{ stroke: adj ? OK : BAD }} strokeWidth={2} strokeLinejoin="round" />
@@ -125,6 +128,7 @@ export const bowditchSim: SimDef = {
             {String.fromCharCode(65 + i)}
           </T>
         ))}
+        <g transform="translate(6 0)">
         <rect x={256} y={26} width={128} height={106} rx={8} style={{ fill: "#FFFFFF", stroke: INK3 }} strokeWidth={1.5} />
         <g opacity={adj ? 1 : 0.45}>
           <line x1={266} y1={42} x2={286} y2={42} data-state="safe" style={{ stroke: OK }} strokeWidth={2} />
@@ -148,7 +152,8 @@ export const bowditchSim: SimDef = {
         <T x={376} y={124} anchor="end" fill={ON_LIGHT}>
           True
         </T>
-        <T x={376} y={220} anchor="end" fill={ON_LIGHT}>
+        </g>
+        <T x={376} y={234} anchor="end" fill={ON_LIGHT}>
           {`Errors ×${ex}`}
         </T>
       </g>

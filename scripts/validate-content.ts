@@ -61,7 +61,7 @@ function checkFlow(at: string, flow: FlowScreen[], checkSim: (id: string, o?: Va
       const test = couple ? (p: Vals) => { const q = couple(p); return f.goal(q, def!.compute(q)); } : f.goal;
       if (def && !reachable(def, test, defaults(def, f.start))) fail(`${w}: nudge goal unreachable`);
     }
-    if (f.kind === "reveal" && (f.hotspot.x < 0 || f.hotspot.x > 400 || f.hotspot.y < 0 || f.hotspot.y > 240)) fail(`${w}: reveal hotspot out of bounds`);
+    if (f.kind === "reveal" && (f.hotspot.x < 0 || f.hotspot.x > 400 || f.hotspot.y < 0 || f.hotspot.y > 270)) fail(`${w}: reveal hotspot out of bounds`);
   });
 }
 let checks = 0;
@@ -187,7 +187,7 @@ for (const u of UNITS) {
           }
           if (s.lines.length < 1 || s.lines.length > 3) fail(`${at}: theory should have 1–3 lines`);
           s.hotspots.forEach((h) => {
-            if (h.x < 0 || h.x > 400 || h.y < 0 || h.y > 240) fail(`${at}: hotspot out of bounds ${h.title}`);
+            if (h.x < 0 || h.x > 400 || h.y < 0 || h.y > 270) fail(`${at}: hotspot out of bounds ${h.title}`);
           });
           if (!s.codex.id) fail(`${at}: codex id missing`);
           for (const sid of s.codex.sims ?? []) checkSim(sid);
