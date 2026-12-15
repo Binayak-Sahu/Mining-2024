@@ -113,7 +113,7 @@ export const U2L4_FLOW: FlowScreen[] = [
     why: [
       "Moving the cut is good practice, but it is not the required step.",
       "No waiting period replaces the cleaning and examination.",
-      "Loose rock is removed, the area near the face is washed down and examined for misfires and sockets; only then may the next round be fired.",
+      "Loose rock is removed, the area within 1.2 m of the face is washed down and examined for misfires and sockets; only then may the next round be fired.",
       "Re-drilling is a design choice, not the required safety step.",
     ],
     concept: "Clean and examine the face",

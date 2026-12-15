@@ -18,7 +18,7 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The automatic contrivance watches speed and position. It limits how fast the descending cage may land and controls the ascending cage. It is proved regularly by winding each cage past the last control point and by trying an overspeed landing.",
+    text: "The automatic contrivance watches speed and position. It limits how fast the descending cage may land and controls the ascending cage. It is proved every seven days by winding each cage past the last control point, and every three months by trying an overspeed landing.",
     src: ["cmr-2017"],
   },
   {
@@ -63,13 +63,13 @@ export const U8L6_S6_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The rope itself is regulated: cold-drawn steel wire, never spliced, non-spinning where persons ride without guides, and breaking load set well above its heaviest static load. Each rope has a certificate and a history book; where persons are wound, a spare is kept.",
+    text: "The rope itself is regulated: cold-drawn steel wire, never spliced, non-spinning where persons ride without guides, and breaking load at least ten times its heaviest static load. Each rope has a certificate and a history book; where persons are wound, a spare is kept.",
     src: ["cmr-2017"],
   },
   {
     kind: "misconception",
     claim: "A winding rope that still looks sound can stay in service as long as it lasts.",
-    truth: "A rope has a fixed service life, extended only by the Regional Inspector with a strength certificate from a recently cut piece. Drum-winder ropes are also recapped at intervals and after every overwind, cutting off a length that is opened up to check its inside.",
+    truth: "A rope has a service life of 3½ years, extended only by the Regional Inspector with a strength certificate from a recently cut piece. Drum-winder ropes are recapped at least every six months and after every overwind, cutting off at least 2 m to check its inside.",
     src: ["cmr-2017"],
   },
   {
