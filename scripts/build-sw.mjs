@@ -27,6 +27,10 @@ function walk(dir) {
       // Pages are requested as directory URLs ("lesson/u1-l1/") because of trailingSlash.
       if (rel === "index.html") rel = "./";
       else if (rel.endsWith("/index.html")) rel = rel.slice(0, -"index.html".length);
+      // Dynamic-route chunks live in folders like "[book]"; the browser requests them as "%5Bbook%5D", and the
+      // cache only matches the same spelling (owner-approved fix, Phase 19.1, 2026-12-15).
+      rel = rel.replace(/\[/g, "%5B").replace(/\]/g, "%5D");
+      hash.update(rel);
       files.push(rel);
     }
   }
