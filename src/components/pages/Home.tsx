@@ -331,7 +331,9 @@ function HomeAside() {
   const codexTotal = allCodex().length;
   const codexHave = hydrated ? Object.keys(s.codex).length : 0;
   const streak = hydrated ? liveStreak(s.streak, s.lastActiveDay) : 0;
-  const dow = (new Date().getDay() + 6) % 7;
+  // The export is built on another day than it is opened: work out "today" only on the phone (−1 = none yet),
+  // or the server's weekday stays ringed after hydration (React does not patch attributes).
+  const dow = hydrated ? (new Date().getDay() + 6) % 7 : -1;
   return (
     <aside className="hidden lg:block space-y-6 lg:sticky lg:top-24 self-start pt-8">
       <div className="card p-5">
