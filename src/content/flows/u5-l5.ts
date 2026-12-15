@@ -18,7 +18,7 @@ export const U5L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Tipped spoil stands at its natural angle of repose, and Indian coal law ties a spoil bank's slope to that angle, with a cap. A high bank must be benched, with each bench and the overall slope limited. Berms between decks flatten the overall slope.",
+    text: "Tipped spoil stands at its natural angle of repose, and Indian coal law caps a spoil bank's slope at 37.5°. A bank over 30 m is benched, no bench over 30 m, with an overall slope of at most 1 vertical to 1.5 horizontal.",
     visual: { focus: [0, 1, 2] },
     src: ["cmr-2017"],
   },

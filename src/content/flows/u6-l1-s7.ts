@@ -95,7 +95,7 @@ export const U6L1_S7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Working within 45 m of a railway, public road, building or other structure the mine does not own needs the Chief Inspector's written permission. The railway gets a copy of the application, and the structure must not be endangered until dismantled, diverted or vacated.",
+    text: "Working within 45 m of a railway, public road, building or other permanent structure the mine does not own needs the Chief Inspector's written permission. The railway gets a copy of the application, and the structure must not be endangered until dismantled, diverted or vacated.",
     src: ["cmr-2017"],
   },
   {

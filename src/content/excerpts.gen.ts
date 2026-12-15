@@ -6121,6 +6121,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "shall draw up a plan which shall instruct all shot-firers",
         "location": "Reg. 204(12)"
+      },
+      {
+        "excerpt": "nearer than thirty centimeters from the",
+        "location": "Reg. 204(6)"
       }
     ],
     "u4-gsr985": [
@@ -6929,6 +6933,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "suitably reclaimed by back filling or by any other means",
         "location": "Reg. 107"
+      },
+      {
+        "excerpt": "shall not exceed 37.5 degrees from the horizontal",
+        "location": "Reg. 108(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "the overall slope shall not exceed 1 vertical to 1.5 horizontal",
+        "location": "Reg. 108(4), Gazette p. 218"
       }
     ],
     "usbm-ofr52-84": [
@@ -7593,6 +7605,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "The top of every opencast working shall be kept securely fenced",
         "location": "Reg. 128(1)"
+      },
+      {
+        "excerpt": "not less than thirty days before such abandonment or discontinuance",
+        "location": "Reg. 5(1), Gazette p. 164"
       }
     ]
   },

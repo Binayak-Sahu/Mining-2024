@@ -86,7 +86,7 @@ export const U4L4_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "A misfired hole is simple to fix: drill out the charge, or reload it and fire again.",
-    truth: "CMR 2017 forbids both: never bore out a charged hole or recharge it. Drilling into misfires is a known cause of accidental detonation. Unless a faulty cable or connection was to blame, the shot-firer fires a relieving hole kept clear of it.",
+    truth: "CMR 2017 forbids both: never bore out a charged hole or recharge it. Drilling into misfires is a known cause of accidental detonation. Unless a faulty cable or connection was to blame, the shot-firer fires a relieving hole at least 30 cm from it, bored with a shot-firer present.",
     src: ["cmr-2017", "dgms-circulars"],
   },
   {
