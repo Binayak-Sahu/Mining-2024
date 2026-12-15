@@ -113,7 +113,7 @@ Not proposed, for the owner: the `ppv` entry cites DGMS TC 7/1997, which is not 
 | 16 | Deep theory for the 52 remaining theory stages | done 2026-12-14 (queue 75/75) |
 | 17 | Code Underground merge | done 2026-12-14 (17.0–17D; 14 Management stops hidden by decision) |
 | 18 | Exam realism | **in progress** (checklist under Phase 18) |
-| 19 | Real-phone polish | planned (+ carried-over items from 14) |
+| 19 | Real-phone polish | **in progress** (19.0 triage done 2026-12-15; checklist under Phase 19) |
 | 20 | Maintenance | planned |
 
 ### 14 — Trust, pacing & situations
@@ -412,6 +412,17 @@ Facts the papers build on: G.S.R. 910(E) §11.1 papers (a)/(b)/(c), degree holde
 - Performance budget: precache ≤ 10 MB.
 - Sound decision: keep the synth or move to a CC0 pack.
 - Final reviewer sweep.
+
+**Phase 19 checklist** (one run = the next unchecked row; sizes from the 19.0 triage, `docs/PHASE19_TRIAGE.md`):
+- [x] **19.0 Triage** (Opus, 2026-12-15): measured, reproduced, `docs/PHASE19_TRIAGE.md` written; no app changes. **Waiting for the owner's answers (triage §3)** before 19.1.
+- [ ] **19.1 Crash and trust fixes** (Opus, 1 run): T1 offline cold-open of dynamic pages (S2; one line in `build-sw.mjs`, **only if the owner approves the service-worker change**), with an offline check of every dynamic route group; T2 React #418 (not reproduced in 19.0: audit render-time branches on `useReducedMotion` and store values, one stress walk, 3 fresh-profile walks of `/` and `/lesson/u7-l2/`; if still not reproduced, log it into Inspector reports so the owner's phone catches it).
+- [ ] **19.2 Owner-report fixes** (Sonnet): `reports/inbox/` was empty at 19.0. Runs only when reports arrive; otherwise skipped.
+- [ ] **19.3 Sim label floor** (Sonnet): **already met** (446/446 labels at 18 units, `audit:sim` text 0). Left: u8-bowditch to `done-v2`, only if the owner approves moving pins A and C; else closed.
+- [ ] **19.4 Interaction polish** (Sonnet, 1 run): compact wrong-answer strip (`ConceptFlow`, `PredictOutcomeCard`), switch-track Profile toggles (4), role-variety validator rule (all units pass today); 44 px pills already met (verify only). Sandbox first, then production.
+- [ ] **19.5 Word caps** (Sonnet): size set by the owner's cap choice: as written ≈ 10 runs (19.5a–j: 71 lessons + 17 Management stops, ~8 lessons a run); 30/80/30 ≈ 4 runs; 35/90/35 1 run. Validator rules land in the first sub-run as warnings, become errors in the last.
+- [ ] **19.6 Performance + sound** (Opus, 1 run): precache per the owner's budget answer (26.5 MB stored, 6.4 MB gzipped; 375 pages × ~52 KB shell); `/design-system/` out of production; sound decision applied.
+- [ ] **19.7 Final sweep** (Opus, 1 run): design-reviewer whole app; `docs/PHONE_CHECKLIST.md`.
+- For Phase 18 (exam territory): T13 pinned Next footer on the paper, T14 pool-wide "longest option is correct" audit.
 
 ### 20 — Maintenance
 - A reference link checker.
