@@ -24,6 +24,7 @@ import { MGMT_FLOWS } from "../src/content/mgmtFlows";
 import { buildSyllabus, SYLLABUS_GEN } from "./lib/syllabus";
 import { buildExamPool, SYLLABUS_LINES } from "../src/lib/examPool";
 import { drawPaper } from "../src/lib/dgmsPaper";
+import { drawWeakSet, paperStats } from "../src/lib/examStats";
 import { ASSUMPTION_DEFAULTS } from "../src/content/examFormat";
 import { LESSON_LINES, MGMT_LINES, LAW_STOP_LINES, CONTEXT_OK } from "../src/content/examTags";
 
@@ -399,6 +400,23 @@ console.log(`concept flows: ${flows}`);
       if (q.answer < 0 || q.answer >= q.options.length) fail(`DGMS paper (${p}) ${q.id}: answer outside options after shuffle`);
       if (!q.topic.startsWith(`${p}:`)) fail(`DGMS paper (${p}) ${q.id}: topic ${q.topic} from another paper`);
     }
+  }
+  // Weak-spot practice and analytics (Phase 18.4): a synthetic attempt with every item wrong gives a set of at most 20
+  // distinct items, each with a valid answer; every syllabus line of the paper is listed once in the heat list.
+  for (const p of ["a", "b", "c"] as const) {
+    checks++;
+    const qs = drawPaper(pool, p, 30);
+    const sit = [{ papers: [p], items: qs.map((q) => [q.id, -1, 0, 5] as [string, number, 0 | 1, number]) }];
+    const w = drawWeakSet(pool, sit, [p], 20);
+    if (!w || !w.questions.length || w.questions.length > 20) fail(`weak set (${p}): ${w ? w.questions.length : "none"} questions`);
+    else {
+      if (new Set(w.questions.map((q) => q.id)).size !== w.questions.length) fail(`weak set (${p}): repeated item`);
+      for (const q of w.questions) if (q.answer < 0 || q.answer >= q.options.length) fail(`weak set (${p}) ${q.id}: bad answer index`);
+    }
+    const st = paperStats(pool, sit, [p])[0];
+    const nLines = SYLLABUS_LINES.filter((l) => l.paper === p).length;
+    if (st.total !== nLines || st.topics.reduce((a, t) => a + t.lines.length, 0) !== nLines) fail(`paperStats (${p}): lines ${st.total} != syllabus ${nLines}`);
+    if (st.tested === 0) fail(`paperStats (${p}): synthetic attempt tested no line`);
   }
   const per = (p: string) => pool.filter((q) => q.usable && q.paper.includes(p as "a")).length;
   console.log(`exam pool: ${pool.length} items, ${pool.filter((q) => q.usable).length} usable · paper a ${per("a")} · b ${per("b")} · c ${per("c")}`);

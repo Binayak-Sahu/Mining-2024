@@ -144,26 +144,29 @@ export function drawPaper(pool: ExamPoolItem[], p: Paper, n: number, rnd: () => 
     if (!tryTake(open[0].topic)) dry.add(open[0].topic);
   }
 
-  return shuffle([...chosen.values()], rnd).map(({ q, topic }) => {
-    const order = q.kind === "mcq" ? shuffle(q.options!.map((_, i) => i), rnd) : q.options!.map((_, i) => i);
-    const lawStop = q.origin === "law" ? q.lessonId : undefined;
-    return {
-      id: q.id,
-      kind: q.kind as "mcq" | "tf",
-      origin: q.origin,
-      prompt: q.prompt,
-      ...(q.context ? { context: q.context } : {}),
-      options: order.map((i) => q.options![i]),
-      answer: order.indexOf(q.answer),
-      ...(q.optionWhy ? { optionWhy: order.map((i) => q.optionWhy![i] ?? "") } : {}),
-      derivation: q.derivation.filter(Boolean),
-      source: q.source,
-      ...(hrefOf(q) ? { href: hrefOf(q) } : {}),
-      topic,
-      lines: q.lines.filter((l) => l.startsWith(`FC.${p}`)),
-      ...(lawStop ? { lawStop } : {}),
-    };
-  });
+  return shuffle([...chosen.values()], rnd).map(({ q, topic }) => toPaperQ(q, topic, p, rnd));
+}
+
+/** Freeze one pool item as a question: multiple-choice options shuffled (true/false keeps its order). */
+export function toPaperQ(q: ExamPoolItem, topic: string, p: Paper, rnd: () => number = Math.random): PaperQ {
+  const order = q.kind === "mcq" ? shuffle(q.options!.map((_, i) => i), rnd) : q.options!.map((_, i) => i);
+  const lawStop = q.origin === "law" ? q.lessonId : undefined;
+  return {
+    id: q.id,
+    kind: q.kind as "mcq" | "tf",
+    origin: q.origin,
+    prompt: q.prompt,
+    ...(q.context ? { context: q.context } : {}),
+    options: order.map((i) => q.options![i]),
+    answer: order.indexOf(q.answer),
+    ...(q.optionWhy ? { optionWhy: order.map((i) => q.optionWhy![i] ?? "") } : {}),
+    derivation: q.derivation.filter(Boolean),
+    source: q.source,
+    ...(hrefOf(q) ? { href: hrefOf(q) } : {}),
+    topic,
+    lines: q.lines.filter((l) => l.startsWith(`FC.${p}`)),
+    ...(lawStop ? { lawStop } : {}),
+  };
 }
 
 export interface PaperScore {

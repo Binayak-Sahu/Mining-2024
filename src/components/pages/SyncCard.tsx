@@ -1,16 +1,18 @@
 "use client";
 
 import { useRef, useState } from "react";
-import { Download, Upload, Smartphone, Scale } from "lucide-react";
+import { Download, Upload, Smartphone, Scale, ClipboardList } from "lucide-react";
 import { toast } from "sonner";
 import { downloadProgress } from "@/lib/sync";
 import { restoreFromFile } from "@/lib/restore";
 import { downloadLaw, importLaw } from "@/lib/lawSync";
+import { downloadExam, importExam } from "@/lib/examSync";
 
 /** Export / import progress JSON so XP, streaks, Codex unlocks and SRS move between PC and phone. */
 export function SyncCard() {
   const fileRef = useRef<HTMLInputElement>(null);
   const lawRef = useRef<HTMLInputElement>(null);
+  const examRef = useRef<HTMLInputElement>(null);
   const [mode, setMode] = useState<"merge" | "replace">("merge");
 
   // Law progress is a separate file (owner Q8); the main export (schema 2) is unchanged.
@@ -25,6 +27,21 @@ export function SyncCard() {
       toast.error((e as Error).message);
     } finally {
       if (lawRef.current) lawRef.current.value = "";
+    }
+  };
+
+  // Exam history (DGMS papers and weak-spot practice) is a third file (Phase 18.4).
+  const onExamFile = async (f: File | undefined) => {
+    if (!f) return;
+    try {
+      const text = await f.text();
+      if (mode === "replace" && !window.confirm("Replace ALL exam history on this device with the imported file?")) return;
+      const r = importExam(text, mode);
+      toast.success(`Exam history imported (${mode}): ${r.papers} paper attempts, ${r.practice} practice sets.`);
+    } catch (e) {
+      toast.error((e as Error).message);
+    } finally {
+      if (examRef.current) examRef.current.value = "";
     }
   };
 
@@ -72,6 +89,19 @@ export function SyncCard() {
           <Upload size={18} aria-hidden /> Import law progress
         </button>
         <input ref={lawRef} type="file" accept="application/json,.json" className="hidden" aria-label="Law progress file" onChange={(e) => onLawFile(e.target.files?.[0])} />
+      </div>
+      <div className="border-t-2 border-line pt-6 mt-6 t-card-title text-fg flex items-center gap-2">
+        <ClipboardList size={20} className="text-fg-2" aria-hidden /> Exam history
+      </div>
+      <p className="t-secondary">DGMS paper attempts, weak-line practice and your exam settings are saved in their own file. The Merge / Replace choice above applies to it too.</p>
+      <div className="grid sm:grid-cols-2 gap-3">
+        <button type="button" onClick={downloadExam} className="btn-3d tone-ghost" data-testid="export-exam">
+          <Download size={18} aria-hidden /> Export exam history
+        </button>
+        <button type="button" onClick={() => examRef.current?.click()} className="btn-3d tone-ghost">
+          <Upload size={18} aria-hidden /> Import exam history
+        </button>
+        <input ref={examRef} type="file" accept="application/json,.json" className="hidden" aria-label="Exam history file" data-testid="import-exam" onChange={(e) => onExamFile(e.target.files?.[0])} />
       </div>
     </div>
   );

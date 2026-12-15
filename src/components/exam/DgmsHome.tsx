@@ -2,7 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
-import { ChevronRight, ClipboardList, Info, SlidersHorizontal, Timer } from "lucide-react";
+import { BarChart3, ChevronRight, ClipboardList, Info, SlidersHorizontal, Timer } from "lucide-react";
 import { ASSUMPTION_DEFAULTS, DGMS_FORMAT, ROUTE_LABEL, ROUTE_PAPERS, type ExamRoute } from "@/content/examFormat";
 import { PAPER_NAMES } from "@/lib/examPool";
 import { useExam } from "@/lib/examStore";
@@ -115,6 +115,21 @@ export function DgmsHome() {
           </div>
         )}
       </div>
+
+      {route && (
+        <Link href="/exam/stats/" className="tile-3d mt-5 w-full flex items-center gap-3 px-4 min-h-[56px] text-left" data-testid="dgms-stats-link">
+          <BarChart3 size={20} className="text-action-tint-text shrink-0" aria-hidden />
+          <span className="min-w-0 flex-1">
+            <span className="t-secondary !text-fg block" style={{ fontWeight: 700 }}>
+              Analytics and weak-line practice
+            </span>
+            <span className="t-label text-fg-2 block" style={{ fontWeight: 400 }}>
+              Accuracy by topic and syllabus line, trend against the pass line
+            </span>
+          </span>
+          <ChevronRight size={20} className="text-fg-2 shrink-0" aria-hidden />
+        </Link>
+      )}
 
       <div className="mt-5 flex flex-wrap gap-3">
         <button type="button" onClick={() => setSheet("set")} className="btn-3d btn-sm tone-ghost" data-testid="dgms-open-assumptions">

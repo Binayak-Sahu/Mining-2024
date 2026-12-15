@@ -69,12 +69,26 @@ export interface PaperAttempt {
   items: AttemptItem[];
 }
 
+/** One weak-spot practice set (18.4): not a paper, so it never counts in the trend against the pass line. */
+export interface PracticeRun {
+  at: string;
+  /** Epoch ms of the finish (the merge key with `at`). */
+  endedAt: number;
+  /** Papers whose syllabus lines this set counts for (the route when it was drawn). */
+  papers: Paper[];
+  correct: number;
+  n: number;
+  items: AttemptItem[];
+}
+
 interface ExamState {
   route: ExamRoute | null;
   settings: ExamSettings;
   active: ActivePaper | null;
   last: { attempt: PaperAttempt; questions: PaperQ[] } | null;
   history: PaperAttempt[];
+  /** Weak-spot practice sets, newest last (18.4; added to version 1: an older save simply has none). */
+  practice: PracticeRun[];
 
   setRoute: (r: ExamRoute | null) => void;
   setSettings: (s: Partial<ExamSettings>) => void;
@@ -85,12 +99,15 @@ interface ExamState {
   finish: (attempt: PaperAttempt) => void;
   abandon: () => void;
   clearLast: () => void;
+  addPractice: (r: PracticeRun) => void;
+  /** Backup import: replace the exported fields (history, practice, route, settings). */
+  load: (d: Partial<Pick<ExamState, "route" | "settings" | "history" | "practice">>) => void;
   resetAll: () => void;
 }
 
 export const EXAM_STORE_KEY = "strata-exam-v1";
 /** Persisted fields (an exam backup would carry exactly these). */
-export const EXAM_KEYS = ["route", "settings", "active", "last", "history"] as const;
+export const EXAM_KEYS = ["route", "settings", "active", "last", "history", "practice"] as const;
 
 const initial = {
   route: null as ExamRoute | null,
@@ -98,6 +115,7 @@ const initial = {
   active: null as ActivePaper | null,
   last: null as ExamState["last"],
   history: [] as PaperAttempt[],
+  practice: [] as PracticeRun[],
 };
 
 const patchActive = (s: ExamState, f: (a: ActivePaper) => Partial<ActivePaper>) => (s.active ? { active: { ...s.active, ...f(s.active) } } : {});
@@ -143,6 +161,8 @@ export const useExam = create<ExamState>()(
         })),
       abandon: () => set({ active: null }),
       clearLast: () => set({ last: null }),
+      addPractice: (r) => set((s) => ({ practice: [...(s.practice ?? []), r].slice(-30) })),
+      load: (d) => set(d),
       resetAll: () => set({ ...initial }),
     }),
     { name: EXAM_STORE_KEY, version: 1, storage: createJSONStorage(() => localStorage) },
