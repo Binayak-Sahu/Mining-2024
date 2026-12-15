@@ -118,7 +118,7 @@ export function DgmsHome() {
 
       {route && (
         <Link href="/exam/stats/" className="tile-3d mt-5 w-full flex items-center gap-3 px-4 min-h-[56px] text-left" data-testid="dgms-stats-link">
-          <BarChart3 size={20} className="text-action-tint-text shrink-0" aria-hidden />
+          <BarChart3 size={20} className="text-fg-2 shrink-0" aria-hidden />
           <span className="min-w-0 flex-1">
             <span className="t-secondary !text-fg block" style={{ fontWeight: 700 }}>
               Analytics and weak-line practice

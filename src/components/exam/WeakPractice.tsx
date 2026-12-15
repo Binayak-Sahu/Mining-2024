@@ -191,9 +191,9 @@ export function WeakPractice() {
         </p>
         <div className="grid gap-3" role="radiogroup" aria-label="Options">
           {q.options.map((o, k) => {
-            const state = !answeredNow ? "" : k === q.answer ? "bg-success-tint" : k === r ? "bg-danger-tint" : "";
+            const state = !answeredNow ? undefined : k === q.answer ? "correct" : k === r ? "wrong" : "dim";
             return (
-              <button key={k} type="button" role="radio" aria-checked={r === k} disabled={answeredNow && r !== k && k !== q.answer} onClick={() => pick(k)} data-on={r === k} className={`tile-3d w-full flex items-center text-left px-4 py-3 t-secondary !text-fg ${state}`} style={{ fontWeight: 600 }} data-testid={`weak-opt-${k}`}>
+              <button key={k} type="button" role="radio" aria-checked={r === k} disabled={answeredNow && r !== k && k !== q.answer} onClick={() => pick(k)} data-state={state} className="tile-3d w-full flex items-center text-left px-4 py-3 t-secondary !text-fg" style={{ fontWeight: 600 }} data-testid={`weak-opt-${k}`}>
                 <span className="readout t-label mr-3 inline-flex w-8 h-8 shrink-0 items-center justify-center rounded-[8px] border-2 border-line-strong text-fg-2" style={{ fontWeight: 800 }} aria-hidden>
                   {String.fromCharCode(65 + k)}
                 </span>
@@ -205,7 +205,7 @@ export function WeakPractice() {
           })}
         </div>
         {answeredNow && (
-          <div className="rounded-[12px] bg-surface-2 px-4 py-3 space-y-2" data-testid="weak-why">
+          <div className="rounded-[18px] bg-surface-2 px-4 py-3 space-y-2" data-testid="weak-why">
             {r !== q.answer && q.optionWhy?.[r!] && <p className="t-secondary">{q.optionWhy[r!]}</p>}
             {q.derivation.map((d, j) => (
               <p key={j} className="t-secondary">
@@ -219,7 +219,7 @@ export function WeakPractice() {
         )}
       </div>
       <div className="sticky z-10 bottom-[calc(64px+env(safe-area-inset-bottom))] md:bottom-0 -mx-5 sm:mx-0 px-4 pt-3 pb-4 bg-canvas border-t-2 border-line flex justify-end gap-3">
-        <button type="button" onClick={next} className="btn-3d tone-tech flex-1 sm:flex-none" data-testid="weak-next">
+        <button type="button" onClick={next} className={`btn-3d flex-1 sm:flex-none ${answeredNow ? "tone-tech" : "tone-ghost"}`} data-testid="weak-next">
           {answeredNow ? (i + 1 >= qs.length ? "Finish" : "Next") : "Skip"} <ChevronRight size={20} aria-hidden />
         </button>
       </div>

@@ -45,10 +45,10 @@ function TrendChart({ marks }: { marks: number[] }) {
   return (
     <svg viewBox={`0 0 ${W} ${H}`} className="w-full h-auto" role="img" aria-label={`Marks of your last ${marks.length} attempts, pass line ${DGMS_FORMAT.passMarks}`} data-testid="trend-chart">
       <line x1={24} x2={W - 8} y1={y(DGMS_FORMAT.passMarks)} y2={y(DGMS_FORMAT.passMarks)} stroke="var(--fg-2)" strokeDasharray="5 4" strokeWidth={1.5} />
-      <text x={2} y={y(DGMS_FORMAT.passMarks) + 4} fontSize={11} fill="var(--fg-2)">
+      <text x={2} y={y(DGMS_FORMAT.passMarks) + 4} fontSize={14} fill="var(--fg-2)">
         {DGMS_FORMAT.passMarks}
       </text>
-      {marks.length > 1 && <polyline points={marks.map((m, i) => `${x(i)},${y(m)}`).join(" ")} fill="none" stroke="var(--action)" strokeWidth={2.5} />}
+      {marks.length > 1 && <polyline points={marks.map((m, i) => `${x(i)},${y(m)}`).join(" ")} fill="none" stroke="var(--text)" strokeWidth={2.5} />}
       {marks.map((m, i) => (
         <circle key={i} cx={x(i)} cy={y(m)} r={5} fill={m >= DGMS_FORMAT.passMarks ? "var(--success)" : "var(--danger)"} stroke="var(--surface)" strokeWidth={2} />
       ))}
@@ -103,7 +103,7 @@ export function ExamStats() {
         <div className="t-eyebrow">Exam hall · DGMS First Class</div>
         <h1 className="t-display text-fg mt-1">Where you stand</h1>
         <p className="t-secondary mt-2">
-          Worked out from your paper attempts and weak-line practice, using this app&apos;s own questions. They are not DGMS questions, and the syllabus gives every line the same weight, so every line counts the same here. A skipped question counts as not right.
+          From your paper attempts and weak-line practice. Every syllabus line counts the same, and a skipped question counts as not right.
         </p>
       </div>
 
@@ -126,11 +126,11 @@ export function ExamStats() {
 
       {ready && ps && (
         <>
-          <div className={`rounded-[12px] px-4 py-3 ${READY_CLASS[ready.level]}`} data-testid="stats-ready">
+          <div className={`rounded-[18px] px-4 py-3 ${READY_CLASS[ready.level]}`} data-testid="stats-ready">
             <div className="t-eyebrow !text-current">Readiness</div>
             <p className="t-secondary !text-current mt-1">{ready.text}</p>
             <p className="t-label !text-current mt-2" style={{ fontWeight: 400 }}>
-              This is based on this app&apos;s question pool, not DGMS&apos;s papers. Treat it as a guide, not a prediction.
+              Based on this app&apos;s questions, not DGMS&apos;s papers: a guide, not a prediction.
             </p>
           </div>
 
@@ -140,9 +140,11 @@ export function ExamStats() {
               <p className="t-secondary mt-2">No attempt of paper ({paper}) yet.</p>
             ) : (
               <>
-                <div className="mt-3">
-                  <TrendChart marks={t.attempts.map((a) => a.marks)} />
-                </div>
+                {t.attempts.length > 1 && (
+                  <div className="mt-3">
+                    <TrendChart marks={t.attempts.map((a) => a.marks)} />
+                  </div>
+                )}
                 <div className="mt-2" data-testid="stats-attempts">
                   {[...t.attempts].reverse().map((a) => (
                     <div key={a.id} className="ds-readout-row last:border-b-0 gap-3">
@@ -189,7 +191,7 @@ export function ExamStats() {
                     </div>
                     <Bar t={tp} />
                     <div className="t-label text-fg-2 mt-1 readout" style={{ fontWeight: 400 }}>
-                      {tp.tested}/{tp.lines.length} lines tested{tp.n ? ` · ${clock(tp.secs / tp.n)} per question` : ""}
+                      {tp.tested}/{tp.lines.length} lines tested{tp.n && tp.secs ? ` · ${clock(tp.secs / tp.n)} per question` : ""}
                     </div>
                   </summary>
                   <div className="px-4 pb-4 border-t-2 border-line">
@@ -204,7 +206,7 @@ export function ExamStats() {
                         {l.n > 0 && <Bar t={l} />}
                         {l.study.length > 0 && (
                           <div className="flex flex-wrap gap-2 mt-2">
-                            {l.study.map((s) => (
+                            {l.study.slice(0, 1).map((s) => (
                               <Link key={s.href} href={s.href} className="btn-3d btn-sm tone-ghost max-w-full" aria-label={`Open the lesson: ${s.label}`}>
                                 <span className="truncate">{s.label}</span>
                                 <ChevronRight size={14} aria-hidden className="shrink-0" />
