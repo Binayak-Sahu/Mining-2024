@@ -205,9 +205,9 @@ export function ExamStats() {
                         {l.study.length > 0 && (
                           <div className="flex flex-wrap gap-2 mt-2">
                             {l.study.map((s) => (
-                              <Link key={s.href} href={s.href} className="btn-3d btn-sm tone-ghost">
-                                Open the lesson <span className="sr-only">{s.label}</span>
-                                <ChevronRight size={14} aria-hidden />
+                              <Link key={s.href} href={s.href} className="btn-3d btn-sm tone-ghost max-w-full" aria-label={`Open the lesson: ${s.label}`}>
+                                <span className="truncate">{s.label}</span>
+                                <ChevronRight size={14} aria-hidden className="shrink-0" />
                               </Link>
                             ))}
                           </div>
