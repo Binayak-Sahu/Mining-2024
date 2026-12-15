@@ -562,3 +562,11 @@ Run `npm run audit:svg` after any diagram change.
 - Research: new `research/u1-l6.md`, `u9-l1.md`, `u9-l2.md`; `research/u1-l1.md` gains Stage 6 and Stage 7 sections (claims 41–88). Each has "Legacy text reconciled" and "Independent fact-check (fact-checker agent, run 8)".
 - New sources: NPTEL 123105637 *Mineral Economics and Business* (Swayam VTT transcripts, 20 lectures, private cache `nptel-meb`), NPTEL 103105110 fuels m1l3/m1l6, NIOSH Van Dyke et al. 2020 (CDC Stacks 93299). `src/lib/types.ts`: `Reference.accessed` accepts 2026-12-07.
 - u9-l2 renamed "Grade–Tonnage & Cut-off Grade" (Gy sampling theory dropped: no source). Details and gate results in the ROADMAP run log.
+
+## Phase 18.3 — DGMS paper simulator (2026-12-15)
+- `src/content/examFormat.ts`: format facts (3 h, 150, pass 75, first-hour lock, papers per route) with G.S.R. 555(E)/910(E) clause cites; assumption choices and defaults.
+- `src/lib/dgmsPaper.ts`: `topicQuotas` (largest remainder by syllabus lines, optional Legislation share), `drawPaper` (scarce topics first, share passing, one topic per item, ≥ 70 % word-overlap near repeats excluded, recent items last, MCQ options shuffled), `scorePaper`, `clock`.
+- `src/lib/examStore.ts`: `strata-exam-v1` v1 (route, settings, active paper snapshot, last finished paper, history ≤ 30 with `[id, response, correct, seconds]` items for 18.4). `src/lib/useExamPool.ts`: pool built once after the four law books load.
+- UI: `src/components/exam/{DgmsHome,DgmsPaper,ExamSheets}.tsx`, route `src/app/exam/paper/[p]/page.tsx`; `Exam.tsx` gains the DGMS section (Quick exam logic untouched). DESIGN.md §5.8e.
+- Validator: each paper draws the default 75 with no repeats, valid answers and own-paper topics.
+- QA hook: with `strata-qa` = "1", `strata-qa-paper-seconds` shortens the clock (lock = a third).

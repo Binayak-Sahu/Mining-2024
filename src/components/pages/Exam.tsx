@@ -9,6 +9,7 @@ import { useHydrated } from "@/lib/useHydrated";
 import { makePaper, isCorrect, type ExamPaper } from "@/lib/exam";
 import { evaluate, fmt } from "@/lib/calc";
 import { todayKey } from "@/lib/date";
+import { DgmsHome } from "@/components/exam/DgmsHome";
 
 type Resp = Record<number, string>;
 
@@ -91,15 +92,17 @@ export function Exam() {
     const noWeak = weak.every((w) => w.pct >= 60);
     return (
       <div className="max-w-5xl mx-auto px-5 sm:px-6 py-8 space-y-8">
+        {/* Phase 18.3: DGMS paper simulator (route, papers (a)/(b)/(c)); the Quick exam below is unchanged. */}
+        <DgmsHome />
         {/* §5.13 Exam hero: follows the theme (card, no gradient) */}
-        <div className="card p-5 sm:p-6">
+        <div className="card p-5 sm:p-6" data-testid="quick-exam">
           <div className="flex items-start gap-4">
             <span className="unit-tile w-14 h-14 shrink-0" aria-hidden>
               <GraduationCap size={26} />
             </span>
             <div className="min-w-0">
-              <div className="t-eyebrow">Exam hall · First-Class Unrestricted weighting</div>
-              <h1 className="t-display text-fg mt-1">DGMS Exam Simulator</h1>
+              <div className="t-eyebrow">Quick exam · First-Class Unrestricted weighting</div>
+              <h2 className="t-display text-fg mt-1">Quick mock exam</h2>
             </div>
           </div>
           <div className="mt-5 flex flex-wrap gap-2">
