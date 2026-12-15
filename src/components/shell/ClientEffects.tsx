@@ -6,6 +6,7 @@ import { installGlobalSfx } from "@/lib/sfx";
 import { toggleInspector } from "@/lib/inspector";
 import { toast } from "sonner";
 import { useStrata } from "@/lib/store";
+import { drainEarlyErrors } from "@/lib/reports";
 
 const PERSIST_FLAG = "strata-storage-persist";
 const BACKUP_NUDGE = "strata-backup-nudge";
@@ -63,6 +64,8 @@ export function ClientEffects() {
       unSub();
     };
   }, []);
+  // Hydration errors buffered before React ran (src/lib/reports.ts) become auto reports, and so do later ones.
+  useEffect(() => drainEarlyErrors(), []);
   // Shift+M toggles Inspector Mode (ignored while typing).
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {

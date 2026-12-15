@@ -51,6 +51,45 @@ export const useWhere = create<Where>()(() => ({ lessonId: null, stageIndex: nul
 
 export const BUILD = process.env.NEXT_PUBLIC_BUILD ?? "dev";
 
+/**
+ * Phase 19.1: React hydration errors (#418 and friends) happen in the first ~100 ms of a load, before any effect runs,
+ * only in production React and only now and then (see docs/PHASE19_TRIAGE.md T2). This module is loaded with the root
+ * layout before React hydrates, so the listener below buffers them; ClientEffects turns each into a report
+ * (note "auto: …") so a phone that hits one records route + build. It logs, it does not hide.
+ */
+export const HYDRATION_ERR_RE = /Minified React error #4(18|19|2[0-5])\b|hydrat/i;
+export const earlyErrors: { m: string; p: string }[] = [];
+let draining = false;
+if (typeof window !== "undefined")
+  window.addEventListener("error", (e) => {
+    const m = String(e.message || "");
+    if (!HYDRATION_ERR_RE.test(m)) return;
+    if (draining) autoReport(m.slice(0, 140), location.pathname);
+    else if (earlyErrors.length < 5) earlyErrors.push({ m: m.slice(0, 140), p: location.pathname });
+  });
+/** Called once after hydration: saves the buffered errors and reports later ones directly. */
+export function drainEarlyErrors() {
+  draining = true;
+  for (const e of earlyErrors.splice(0)) autoReport(e.m, e.p);
+}
+
+/** Saves one auto report (same shape as a manual one; device-local, never in progress or export). */
+export function autoReport(note: string, route: string) {
+  const w = useWhere.getState();
+  useReports.getState().add({
+    id: `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 6)}`,
+    at: new Date().toISOString(),
+    lessonId: w.lessonId,
+    stageIndex: w.stageIndex,
+    screenIndex: w.screenIndex,
+    route,
+    note: `auto: ${note}`,
+    viewport: `${window.innerWidth}×${window.innerHeight}@${window.devicePixelRatio}`,
+    userAgent: navigator.userAgent,
+    build: BUILD,
+  });
+}
+
 /** Open state of the Inspector "Report this screen" sheet (triggered from the headers). */
 export const useReportUi = create<{ open: boolean; setOpen: (v: boolean) => void }>()((set) => ({ open: false, setOpen: (open) => set({ open }) }));
 
