@@ -124,7 +124,7 @@ export const U6L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Indian law: no work in an upper seam over lower workings that may collapse. Two sections of a seam, or two close seams, need the Chief Inspector's written permission. Pillars sit one above another where practicable, with a minimum parting.",
+    text: "Indian law: no work in an upper seam over lower workings that may collapse. Two sections, or two seams within 9 m of each other, need the Chief Inspector's written permission. Pillars sit one above another where practicable; the parting is at least 3 m.",
     src: ["cmr-2017"],
   },
   {

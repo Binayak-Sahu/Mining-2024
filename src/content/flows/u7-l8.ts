@@ -23,7 +23,7 @@ export const U7L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Against surface water, every mine entrance sits above the highest flood level ever recorded, with a margin. Danger levels below that are marked on the surface, and when water rises toward one, everyone is withdrawn well in advance.",
+    text: "Against surface water, each entrance's lowest point sits at least 1.5 m above the highest flood level. Danger levels at least 1.2 m lower are marked on the surface; when water nears one, everyone is withdrawn.",
     src: ["cmr-2017"],
   },
   {
@@ -43,7 +43,7 @@ export const U7L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Mining can crack the strata above it. Over longwall panels in one study, streams ran dry, less so under thicker cover. So the law controls it: no working below a river, lake or tank, or near its banks, without the Chief Inspector's written permission.",
+    text: "Mining can crack the strata above it: in one study, streams ran dry over longwall panels. So the law controls it: no working below a river, lake or tank, or within 15 m of its banks, without the Chief Inspector's written permission.",
     src: ["usbm-ic9391", "cmr-2017"],
   },
   {
@@ -63,12 +63,12 @@ export const U7L8_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "If the plan puts the old workings well away, the heading can advance normally.",
-    truth: "Plans of old workings can be wrong. Unless the old workings have been physically proved free of water, a heading that comes within a set distance of them (measured in any direction, even between seams) needs the Chief Inspector's written permission.",
+    truth: "Plans of old workings can be wrong. Unless the old workings have been physically proved free of water, a working that comes within 60 m of them (measured in any direction, even between seams) needs the Chief Inspector's written permission.",
     src: ["niosh-gpr-2005", "cmr-2017"],
   },
   {
     kind: "explain",
-    text: "Such a heading is kept small and probed ahead: a borehole near the centre of the face, flank holes on each side, and holes above and below where needed. Drilled close together and kept ahead, they hit water before the face can hole through.",
+    text: "Such a heading is at most 2.4 m high and wide. Boreholes probe ahead: one central, flank holes, and holes above and below if needed, at most 5 m apart and at least 3 m ahead of the face.",
     src: ["cmr-2017"],
   },
   {

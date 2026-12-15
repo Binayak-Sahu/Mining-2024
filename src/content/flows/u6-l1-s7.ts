@@ -43,7 +43,7 @@ export const U6L1_S7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Saving clause: if the manager judges it necessary for haulage, ventilation or drainage, a gallery may cross a pillar or be widened after written notice and an offset plan reach the Regional Inspector, who can require protective works first if stability is at risk.",
+    text: "Saving clause: if the manager judges it necessary for haulage, ventilation or drainage, a gallery may cross a pillar or be widened once fourteen days' written notice and an offset plan reach the Regional Inspector, who can require protective works first.",
     src: ["cmr-2017"],
   },
   {
@@ -67,7 +67,7 @@ export const U6L1_S7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Apart from sinking or making outlets, nobody works below without two outlets to surface. Every working seam or section connects to both, for separate ways in and out. Their openings are in different buildings, the manager controls both, and a walkable passage joins them.",
+    text: "Nobody works below without two outlets to surface (sinking aside). Every working seam connects to both. Their openings are in different buildings, at least 13.5 m apart, under one manager, and a walkable passage at least 1.8 m high and 1.5 m wide joins them.",
     src: ["cmr-2017"],
   },
   {
@@ -95,17 +95,17 @@ export const U6L1_S7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Working within a set distance of a railway, public road, building or other structure the mine does not own needs the Chief Inspector's written permission. The railway gets a copy of the application, and the structure must not be endangered until dismantled, diverted or vacated.",
+    text: "Working within 45 m of a railway, public road, building or other structure the mine does not own needs the Chief Inspector's written permission. The railway gets a copy of the application, and the structure must not be endangered until dismantled, diverted or vacated.",
     src: ["cmr-2017"],
   },
   {
     kind: "check",
-    q: "Depillaring is planned within the set distance of a railway. Whose prior written permission does the railway rule itself require?",
+    q: "Depillaring is planned within 45 m of a railway. Whose prior written permission does the railway rule itself require?",
     options: ["The Regional Inspector alone", "The Chief Inspector", "The railway administration", "The owner of the mine"],
     answer: 1,
     why: [
       "Depillaring does need the Regional Inspector's permission, but the railway rule asks for a different authority.",
-      "Working within the set distance of a railway needs the Chief Inspector's prior written permission.",
+      "Working within 45 m of a railway needs the Chief Inspector's prior written permission.",
       "The railway is sent a copy of the application, which is not the same as granting permission.",
       "The rule restricts the owner's working; it does not make the owner the one who permits it.",
     ],

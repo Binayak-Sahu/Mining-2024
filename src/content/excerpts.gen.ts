@@ -7855,6 +7855,22 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "before introducing any machinery or new operation connected with his mine",
         "location": "Reg. 110(1), (3), Gazette p. 219"
+      },
+      {
+        "excerpt": "shall not be less than 13.5 meters distant from one another",
+        "location": "Reg. 71(6), Gazette p. 213"
+      },
+      {
+        "excerpt": "not less than 1.8 meters high",
+        "location": "Reg. 71(6)"
+      },
+      {
+        "excerpt": "within 45 meters of any railway",
+        "location": "Reg. 119(1)"
+      },
+      {
+        "excerpt": "if fourteen days",
+        "location": "Reg. 114(1)"
       }
     ],
     "dgms-circulars": [
@@ -8549,6 +8565,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "No development or extraction of coal by a system other than bord and pillar",
         "location": "Reg. 113(1), Gazette p. 221"
+      },
+      {
+        "excerpt": "within nine meters of each other",
+        "location": "Reg. 118(2), Gazette p. 222"
+      },
+      {
+        "excerpt": "not be less than three meters in thickness",
+        "location": "Reg. 118(5), Gazette p. 222"
       }
     ],
     "niosh-ic9486-ch10": [
@@ -9103,6 +9127,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "shall be kept effectively whitewashed",
         "location": "Reg. 174, Gazette pp. 253–254"
+      },
+      {
+        "excerpt": "once at least in every seven days, examine thoroughly every safety lamp",
+        "location": "Reg. 179(6), Gazette p. 255"
       }
     ]
   },
@@ -9319,6 +9347,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "found to be satisfactorily ventilated and in safe condition",
         "location": "Reg. on examinations, sub-reg. (3)"
+      },
+      {
+        "excerpt": "drift water gauge at least once in a day",
+        "location": "Reg. 46(1)(f), Gazette p. 183"
       }
     ],
     "niosh-ri9689": [
@@ -9897,6 +9929,30 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "to flood any part of the workings of his mine",
         "location": "Reg. 151(1), Gazette p. 244"
+      },
+      {
+        "excerpt": "shall be not less than 1.5 meters above the",
+        "location": "Reg. 149(2), Gazette p. 242"
+      },
+      {
+        "excerpt": "danger levels at least 1.2 meters",
+        "location": "Reg. 149(5), Gazette p. 242"
+      },
+      {
+        "excerpt": "within a horizontal distance of 15 meters from either bank",
+        "location": "Reg. 149(6)(b), Gazette p. 242"
+      },
+      {
+        "excerpt": "within a distance of 60 meters of any other working",
+        "location": "Reg. 150(3), Gazette p. 243"
+      },
+      {
+        "excerpt": "shall not exceed 2.4 meters",
+        "location": "Reg. 150(7), Gazette p. 244"
+      },
+      {
+        "excerpt": "in no case be less than three meters",
+        "location": "Reg. 150(8), Gazette p. 244"
       }
     ],
     "niosh-gpr-2005": [
@@ -10043,6 +10099,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "abandoned mine methane or coal mine methane",
         "location": "Reg. 236(1), (4)"
+      },
+      {
+        "excerpt": "every five hundred meters interval along the main pipeline",
+        "location": "Reg. 232(2), Gazette p. 272"
       }
     ]
   },
