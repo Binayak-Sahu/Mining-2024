@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-require-imports, @typescript-eslint/no-unused-vars -- plain Node/CJS check runner (Playwright from the global install) */
 // Phase 19.4 checks: compact wrong-answer strip, switch tracks, 44 px nav tabs, drill. Usage: NODE_PATH=$(npm root -g) node scripts/ui-checks-19-4.cjs (serve out/ on :4310 with the base path first).
 const { chromium } = require("playwright");
 const base = "http://localhost:4310/Mining-2024";

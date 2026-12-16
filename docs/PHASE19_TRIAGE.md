@@ -33,16 +33,16 @@ How measured: `npm run build` (no base path) and `out/precache.json`; a throwawa
 | T3 | Owner reports | — | none in `reports/inbox/` | — | 19.2 runs only when reports arrive |
 | T4 | Sim label floor ≥ 11 units (carried from 14.5) | S4 | **already met**: 446/446 labels at 18 units (v3e redraw, 2026-11-28); `audit:sim` enforces ≥ 17.8 units | — | 19.3 shrinks to u8-bowditch only |
 | T5 | u8-bowditch `unsure`: the traverse is under 60 % of the stage width because lesson pins A (57,218) and C (244,153) fix the scale | S4 | open (owner decision since 2026-11-28) | pins are content | 19.3, if you approve moving pins A and C |
-| T6 | Wrong answer needs a "Try again" tap before another option can be picked | S4 | open (`ConceptFlow.tsx:239`, `PredictOutcomeCard.tsx:60`; see `wrong-answer-sheet.png`) | design | 19.4 |
-| T7 | Profile toggles show "On/Off" text, no switch track | S4 | open (`Profile.tsx` `Toggle`, 4 toggles; `profile-toggles-*.png`) | design | 19.4 |
+| T6 | **[fixed 19.4]** Wrong answer needs a "Try again" tap before another option can be picked | S4 | open (`ConceptFlow.tsx:239`, `PredictOutcomeCard.tsx:60`; see `wrong-answer-sheet.png`) | design | 19.4 |
+| T7 | **[fixed 19.4]** Profile toggles show "On/Off" text, no switch track | S4 | open (`Profile.tsx` `Toggle`, 4 toggles; `profile-toggles-*.png`) | design | 19.4 |
 | T8 | 44 px Stage Jumper / Refill pills | S4 | **already met** (44 / 54 px) | — | 19.4: verify only |
-| T9 | Validator rule for role variety | S4 | open (rule missing; every unit already passes) | — | 19.4 |
+| T9 | **[fixed 19.4]** Validator rule for role variety | S4 | open (rule missing; every unit already passes) | — | 19.4 |
 | T10 | Word caps (scene ≤ 25, screen ≤ 65, `why` ≤ 25) | S4 | open: 98/107 lesson situations, 25/25 Management situations, 126 whys | screens were written to the older 40-word scene cap | 19.5, size depends on your answer (below) |
 | T11 | Precache 26.5 MB (6.4 MB gzipped) vs 10 MB budget | S3 | open | page count, not content: 375 pages × ~52 KB of near-identical app shell = 19.8 MB. Trimming the shell alone cannot reach 10 MB; only fewer pre-rendered pages (or not precaching them) can | 19.6, needs your choice (below) |
 | T12 | Sound: keep the synth or a CC0 pack | — | open (no decision in notes) | — | 19.6 |
 | T13 | Exam paper: pinned Next footer (design review, 17B3/18.3) | S4 | open | exam pages are Phase 18 territory | **for Phase 18** (or say Phase 19 may touch the exam pages now that 18 is complete) |
 | T14 | Exam: correct option visibly the longest in a sampled paper (18.3 decision 6) | S2 (exam trust) | open | content balance across the pool | **for Phase 18** (pool-wide audit); 19.5 keeps balance on every trimmed screen |
-| T16 | Law drill start screens (`/law/{cmr,osh,rules}/drill/`): "Stops I’ve finished (0 numbers)" text at 3.48:1 (16 px/600) when there is nothing to drill; `/design-system/` has 38 small-text and 1 contrast finding (sandbox, noindex) | S4 | found by the 19.0 sweep | dimmed empty option (may be meant as disabled) | 19.4 (contrast or a proper disabled state); sandbox leaves production in 19.6 |
+| T16 | **[fixed 19.4]** Law drill start screens (`/law/{cmr,osh,rules}/drill/`): "Stops I’ve finished (0 numbers)" text at 3.48:1 (16 px/600) when there is nothing to drill; `/design-system/` has 38 small-text and 1 contrast finding (sandbox, noindex) | S4 | found by the 19.0 sweep | dimmed empty option (may be meant as disabled) | 19.4 (contrast or a proper disabled state); sandbox leaves production in 19.6 |
 | T15 | Owner reviews still open from 15.5 (unit icons, stratum colours, DESIGN §5.14 text inputs) | — | open | — | not Phase 19 work; listed so they are not lost |
 
 ## 3. Decisions for the owner

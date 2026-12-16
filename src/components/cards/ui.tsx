@@ -225,6 +225,19 @@ function useVerdictSound(show: boolean, ok: boolean) {
 function VerdictRow({ ok, title, why, strip = false }: { ok: boolean; title: ReactNode; why?: ReactNode; /** Compact wrong-answer strip (DESIGN §5.9): the reason is always visible, no "Why?" pill, no button below. */ strip?: boolean }) {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
+  // Strip only: if the sheet covers the last answer, scroll just enough to bring it above the bar (no layout change).
+  useEffect(() => {
+    if (!strip) return;
+    const t = window.setTimeout(() => {
+      const bar = document.querySelector(".action-bar");
+      const tiles = document.querySelectorAll(".answer-tile");
+      const last = tiles[tiles.length - 1];
+      if (!bar || !last) return;
+      const over = last.getBoundingClientRect().bottom - bar.getBoundingClientRect().top + 16;
+      if (over > 0) window.scrollBy({ top: over, behavior: "auto" });
+    }, 450);
+    return () => window.clearTimeout(t);
+  }, [strip]);
   return (
     <div role="status" aria-live="polite" className="mb-3">
       <div className="flex items-center justify-between gap-3">
