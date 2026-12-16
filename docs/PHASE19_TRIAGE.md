@@ -38,8 +38,8 @@ How measured: `npm run build` (no base path) and `out/precache.json`; a throwawa
 | T8 | 44 px Stage Jumper / Refill pills | S4 | **already met** (44 / 54 px) | — | 19.4: verify only |
 | T9 | **[fixed 19.4]** Validator rule for role variety | S4 | open (rule missing; every unit already passes) | — | 19.4 |
 | T10 | Word caps (scene ≤ 25, screen ≤ 65, `why` ≤ 25) | S4 | open: 98/107 lesson situations, 25/25 Management situations, 126 whys | screens were written to the older 40-word scene cap | 19.5, size depends on your answer (below) |
-| T11 | Precache 26.5 MB (6.4 MB gzipped) vs 10 MB budget | S3 | open | page count, not content: 375 pages × ~52 KB of near-identical app shell = 19.8 MB. Trimming the shell alone cannot reach 10 MB; only fewer pre-rendered pages (or not precaching them) can | 19.6, needs your choice (below) |
-| T12 | Sound: keep the synth or a CC0 pack | — | open (no decision in notes) | — | 19.6 |
+| T11 | **[fixed 19.6]** Precache 26.5 MB (6.4 MB gzipped) vs 10 MB budget | S3 | budget = download size (owner, 19.0 decision 3): met before and after. 19.6: **17.3 MB stored, 5.0 MB gzipped, 868 files** (plain build) | the shell, as diagnosed: the layout placed 8 client components + the 5.4 KB SVG defs directly, so every page repeated 8 reference rows and the defs 3× (HTML, inline payload, index.txt). One `AppShell` client boundary: a law stop 33.9 + 19.6 KB → 20.5 + 8.4 KB. Plus `/design-system/` out of production and the mono font's unused cyrillic/vietnamese files dropped | 19.6 |
+| T12 | **[closed 19.6]** Sound: keep the synth or a CC0 pack | — | owner: keep the synth (19.0 decision 4); nothing to download, nothing changed | — | 19.6 |
 | T13 | Exam paper: pinned Next footer (design review, 17B3/18.3) | S4 | open | exam pages are Phase 18 territory | **for Phase 18** (or say Phase 19 may touch the exam pages now that 18 is complete) |
 | T14 | Exam: correct option visibly the longest in a sampled paper (18.3 decision 6) | S2 (exam trust) | open | content balance across the pool | **for Phase 18** (pool-wide audit); 19.5 keeps balance on every trimmed screen |
 | T16 | **[fixed 19.4]** Law drill start screens (`/law/{cmr,osh,rules}/drill/`): "Stops I’ve finished (0 numbers)" text at 3.48:1 (16 px/600) when there is nothing to drill; `/design-system/` has 38 small-text and 1 contrast finding (sandbox, noindex) | S4 | found by the 19.0 sweep | dimmed empty option (may be meant as disabled) | 19.4 (contrast or a proper disabled state); sandbox leaves production in 19.6 |
@@ -65,3 +65,22 @@ How measured: `npm run build` (no base path) and `out/precache.json`; a throwawa
   - So the phone can catch it: hydration errors are now saved as **auto reports** (note `auto: Minified React error #418…`, with route and build) in the device-local reports store. The listener is in `src/lib/reports.ts` (loaded before React hydrates; no bytes added per page) and `ClientEffects` saves them. Export them from Profile in Inspector Mode as usual.
   - 3 fresh-profile walks of `/` and `/lesson/u7-l2/` (Inspector on, clock +3 days, SW off/on/off): 0 occurrences each.
 - New S4 (for 19.4): the desktop top-nav tabs (Path, Warmup, Exam, Lab, Tools, Codex) are 37 px tall at 1440 px (< 44 px).
+
+## 6. Phase 19.6 (2026-12-16): performance + sound
+
+| | before (main 5de00ac) | after (p19-6) |
+|---|---|---|
+| Precache, plain build | 885 files, 26.57 MB stored, 6.35 MB gzipped | 868 files, **17.31 MB stored, 5.01 MB gzipped** |
+| Precache, base-path build | 26.6 MB | 868 files, 17.56 MB stored, 5.02 MB gzipped |
+| One law stop (`index.html` + `index.txt`) | 33.9 KB + 19.6 KB | 20.5 KB + 8.4 KB |
+| Lesson pages (172 files) | 4.50 MB | 2.28 MB |
+| Law, all books | 13.35 MB | 6.90 MB |
+
+Measured with the new read-only `node scripts/precache-size.mjs` (MiB, the same unit as build-sw).
+
+What changed (no page address, store, service-worker or content change):
+1. **One client boundary for the app frame.** `src/components/shell/AppShell.tsx` holds what `layout.tsx` placed one by one (providers, SVG defs, top bar, `<main>`, bottom nav, PWA register, effects, Inspector, toaster). Each client component in a server layout costs a ~0.6 KB reference row (its whole chunk list) in every page's inline payload and again in its `index.txt`; the server-rendered `<defs>` (5.4 KB) sat in the HTML, the inline payload and the `.txt`. Now one reference per page and the defs ship once, in a cached script. The HTML tree, and so the first paint, is the same (the defs are still server-rendered into every page).
+2. **`/design-system/` out of production.** Route file renamed `page.sandbox.tsx`; `next.config.ts` adds the `sandbox.tsx` page extension only in `next dev` or with `STRATA_SANDBOX=1`. Removes the page (285 KB), its chunks and the Onest / Plus Jakarta font files from the precache.
+3. **JetBrains Mono subsets.** `src/app/fonts/jetbrains-mono.css` (copied from the fontsource CSS) keeps latin, latin-ext and greek; cyrillic, cyrillic-ext and vietnamese are gone (no STRATA text uses those ranges; checked over `src/`).
+
+Looked at, not changed: KaTeX fonts (0.25 MB, 20 woff2; Fraktur/Script/Caligraphic/Typewriter ~90 KB could go only with a hand-kept KaTeX CSS); the big content chunks (lesson and law data, 1.2 MB and 0.6 MB, shared by every page and needed offline).

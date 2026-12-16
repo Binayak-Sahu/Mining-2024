@@ -1,7 +1,7 @@
 @import "tailwindcss";
 @import "@fontsource-variable/figtree/wght.css";
 /* JetBrains Mono stays loaded only because the sims' SVG text still names it (svg.tsx MONO); chrome never uses it (DESIGN §3). */
-@import "@fontsource-variable/jetbrains-mono/wght.css";
+@import "./fonts/jetbrains-mono.css";
 
 /*
  * STRATA design system v2 (DESIGN.md §2–§5). Since Phase 15.5b these are the app's only palette and base styles.
