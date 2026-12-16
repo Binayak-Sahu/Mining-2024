@@ -18,8 +18,16 @@ function buildStamp(): string {
  */
 const basePath = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
+/**
+ * The /design-system sandbox (Phase 19.6): its route file is `page.sandbox.tsx`, so it exists in
+ * `next dev` and in a build run with STRATA_SANDBOX=1, but not in the production export (no page,
+ * no precache entry, no Onest/Plus Jakarta fonts on the phone).
+ */
+const withSandbox = process.env.NODE_ENV !== "production" || process.env.STRATA_SANDBOX === "1";
+
 const nextConfig: NextConfig = {
   output: "export",
+  pageExtensions: withSandbox ? ["sandbox.tsx", "tsx", "ts", "jsx", "js"] : ["tsx", "ts", "jsx", "js"],
   trailingSlash: true,
   images: { unoptimized: true },
   basePath,
