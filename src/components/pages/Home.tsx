@@ -193,15 +193,15 @@ function Carousel({ index, onSettle, onPick, go }: { index: number; onSettle: (i
   );
 }
 
-/** Five page dots: a window around the current unit (8 px, active = unit ink), each a 44 px target. Keyed by slot, so no dot ever moves. */
+/** Five page dots: a window around the current unit (8 px, active = unit ink), each a 44 × 44 px target. Keyed by slot, so no dot ever moves. */
 function Dots({ index, onPick }: { index: number; onPick: (i: number) => void }) {
   const first = Math.min(Math.max(0, index - 2), ORDER.length - 5);
   return (
-    <div className="flex justify-center gap-1" aria-label="Unit pages" data-family={familyOf(UNITS[index].id)}>
+    <div className="flex justify-center" aria-label="Unit pages" data-family={familyOf(UNITS[index].id)}>
       {[0, 1, 2, 3, 4].map((k) => {
         const i = first + k;
         return (
-          <button key={k} type="button" aria-current={i === index ? "true" : undefined} aria-label={`Unit ${UNITS[i].n}: ${UNITS[i].shortTitle}`} onClick={() => onPick(i)} className="unit-dot inline-flex items-center justify-center rounded-full" style={{ width: 28, height: 44 }}>
+          <button key={k} type="button" aria-current={i === index ? "true" : undefined} aria-label={`Unit ${UNITS[i].n}: ${UNITS[i].shortTitle}`} onClick={() => onPick(i)} className="unit-dot inline-flex items-center justify-center rounded-full" style={{ width: 44, height: 44 }}>
             <span className="block rounded-full" style={{ width: 8, height: 8, background: i === index ? "var(--u-ink)" : "var(--edge-strong)" }} />
           </button>
         );

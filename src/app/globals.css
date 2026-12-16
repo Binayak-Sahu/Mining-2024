@@ -1530,6 +1530,13 @@ a.press-card:active {
 .home-glow {
   height: 280px;
 }
+/* Desktop: the glow sits in the 640 px column; fade its sides so it has no hard edge against the page. */
+@media (min-width: 768px) {
+  .home > .xfade-stack:first-child {
+    -webkit-mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+    mask-image: linear-gradient(to right, transparent, #000 20%, #000 80%, transparent);
+  }
+}
 .dark .home-glow {
   background: linear-gradient(to bottom, var(--u-glow) 0, var(--bg) 280px);
 }

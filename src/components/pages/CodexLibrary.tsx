@@ -3,7 +3,7 @@
 import { useCallback, useMemo, useState } from "react";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { Search, Lock, BookMarked, Sigma, Scale, Landmark } from "lucide-react";
+import { Search, Lock, BookMarked, Sigma, Scale, Landmark, ExternalLink } from "lucide-react";
 import { LawLibrary, isLibraryBook, type LibraryBookId } from "@/components/law/LawLibrary";
 import { STATUTES, statusLabel } from "@/content/statutes";
 import { allCodex, allFormulas, getSim, UNITS } from "@/content";
@@ -206,11 +206,13 @@ export function CodexLibrary() {
                         const r = REFS[id];
                         if (!r) return null;
                         return (
-                          <li key={id} className="t-label text-fg" style={{ fontWeight: 400 }}>
-                            <a href={r.url} target="_blank" rel="noreferrer" className="underline decoration-line-strong underline-offset-2 hover:decoration-current">
-                              {r.title}
-                            </a>{" "}
-                            <span className="text-fg-2">— {r.publisher}{r.where ? `, ${r.where}` : ""}</span>
+                          <li key={id}>
+                            <a href={r.url} target="_blank" rel="noreferrer" className="flex items-center gap-2 min-h-[44px] py-1 t-label text-fg hover:text-action-tint-text" style={{ fontWeight: 400 }}>
+                              <span className="flex-1">
+                                <span style={{ fontWeight: 600 }}>{r.title}</span> <span className="text-fg-2">— {r.publisher}{r.where ? `, ${r.where}` : ""}</span>
+                              </span>
+                              <ExternalLink size={16} className="shrink-0 text-fg-2" aria-hidden />
+                            </a>
                           </li>
                         );
                       })}

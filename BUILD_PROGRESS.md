@@ -571,6 +571,11 @@ Run `npm run audit:svg` after any diagram change.
 - Validator: each paper draws the default 75 with no repeats, valid answers and own-paper topics.
 - QA hook: with `strata-qa` = "1", `strata-qa-paper-seconds` shortens the clock (lock = a third).
 
+## Phase 19.7 — Final sweep (2026-12-16)
+- Whole-app design review (390×844 + 1440×900, light + dark). Fixes: `LawDrill.tsx` back link → `tone-ghost` pill; `CodexLibrary.tsx` source links → 44 px rows with an external icon; `cards/ui.tsx` `nb()` joins a number and its unit symbol (m, mm, cm, km, m², m³, m/s, kg, kV, kW, mg, kPa, MPa, ppm, °C, lux, dB, %) with a no-break space at render; `Home.tsx` dots 44 × 44; `globals.css` desktop Home glow side fade; `LawPath.tsx` eyebrow "Paper A · Legislation".
+- `docs/PHONE_CHECKLIST.md`: 20-step owner phone check (install, lesson, sim, law stop, drill, exam, offline, backup/restore, Repair app, themes, reports).
+- Open: KaTeX subscripts 12.6 px (R7), Inspector banner copy (R10), rare #418 (T2). Precache unchanged (17.31 MB stored / 5.01 MB gzipped, 868 files).
+
 ## Phase 19.6 — Performance + sound (2026-12-16)
 - Precache (plain build): 885 files, 26.57 MB stored, 6.35 MB gzipped → **868 files, 17.31 MB stored, 5.01 MB gzipped**. Base-path build: 17.56 MB / 5.02 MB. Owner budget = download size (≤ 10 MB): met.
 - `src/components/shell/AppShell.tsx`: one client boundary for the app frame (providers, SVG defs, top bar, `<main>`, bottom nav, PWA, effects, Inspector, toaster). `layout.tsx` keeps only the boot scripts. A law stop page went from 33.9 + 19.6 KB (html + txt) to 20.5 + 8.4 KB.
