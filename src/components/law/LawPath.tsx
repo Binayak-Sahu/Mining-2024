@@ -90,7 +90,7 @@ export function LawPath() {
         </div>
         <header className="px-6 mt-8 flex items-start gap-4">
           <div className="min-w-0 flex-1">
-            <div className="t-eyebrow">DGMS 1st class · Paper A · Legislation</div>
+            <div className="t-eyebrow">Paper A · Legislation</div>
             <h1 className="t-hero text-fg mt-2 text-balance">The law books</h1>
             <p className="t-secondary mt-2 text-balance">
               {books.length}

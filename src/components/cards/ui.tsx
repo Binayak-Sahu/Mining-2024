@@ -328,9 +328,11 @@ export interface CardProps<S> {
   screen?: number;
 }
 
-/** Keep "12 %"-style figures on one line (non-breaking space before the unit sign). */
+/** Keep "12 %" / "3 m"-style figures on one line (non-breaking space before a unit symbol; a word such as "metres" is left alone). */
 export function nb(t: string): string {
-  return t.replace(/(\d) %/g, "$1\u00a0%").replace(/(\d) (°C|ppm|MPa|m³)/g, "$1\u00a0$2");
+  return t
+    .replace(/(\d) %/g, "$1\u00a0%")
+    .replace(/(\d) (°C|ppm|kPa|MPa|m\/s|m³\/s|m³|m²|mm|cm|km|kg|kV|kW|mg|lux|dB|m)(?![\p{L}\p{N}])/gu, "$1\u00a0$2");
 }
 
 /** Footer content for a verdict: the §5.7 sheet's verdict row (with "Why?") above its full-width button. */

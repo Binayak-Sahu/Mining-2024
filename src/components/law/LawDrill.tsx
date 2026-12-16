@@ -159,9 +159,11 @@ function Drill({ book, items }: { book: LawBook; items: DrillItem[] }) {
           <button type="button" onClick={start} className="btn-3d tone-tech w-full" disabled={items.length === 0}>
             Start drill
           </button>
-          <Link href={`/law/${book.id}/`} className="inline-flex items-center gap-2 min-h-[44px] t-label text-fg-2 hover:text-fg" style={{ fontWeight: 700 }}>
-            <ArrowLeft size={16} aria-hidden /> {book.short} board
-          </Link>
+          <div>
+            <Link href={`/law/${book.id}/`} className="btn-3d btn-sm tone-ghost">
+              <ArrowLeft size={16} aria-hidden /> {book.short} board
+            </Link>
+          </div>
         </div>
       </div>
     );
