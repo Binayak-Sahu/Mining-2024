@@ -84,3 +84,24 @@ What changed (no page address, store, service-worker or content change):
 3. **JetBrains Mono subsets.** `src/app/fonts/jetbrains-mono.css` (copied from the fontsource CSS) keeps latin, latin-ext and greek; cyrillic, cyrillic-ext and vietnamese are gone (no STRATA text uses those ranges; checked over `src/`).
 
 Looked at, not changed: KaTeX fonts (0.25 MB, 20 woff2; Fraktur/Script/Caligraphic/Typewriter ~90 KB could go only with a hand-kept KaTeX CSS); the big content chunks (lesson and law data, 1.2 MB and 0.6 MB, shared by every page and needed offline).
+
+## 7. Phase 19.7 (2026-12-16): final sweep
+
+Design-reviewer over the whole app at 390×844 and 1440×900, light and dark (production build, service worker blocked). Clean: no horizontal overflow, no AA contrast failure, lesson CTA on screen, wrong-answer strip per §5.9, rank menu Backup & restore. One #418 in the sweep (`/lab/`, 1440 dark; not in 24 reloads): the known T2 race.
+
+| # | Finding | DESIGN | Done |
+|---|---|---|---|
+| R1 | Law drill start card: text-style back link | §8, §2.4 | **fixed**: `tone-ghost` pill (`LawDrill.tsx`) |
+| R2 | Codex sources: underlined links 17–37 px tall | §2.4, §4 | **fixed**: 44 px rows, external-link icon (`CodexLibrary.tsx`) |
+| R3 | Law option "3 m." wraps, leaving "m." alone | §3 units | **fixed**: `nb()` in `cards/ui.tsx` joins number + unit symbol with a no-break space at render (content unchanged) |
+| R4 | Home dots 28 × 44 hit area | §4, §7 | **fixed**: 44 × 44 |
+| R5 | Rare #418 on `/lab/` | §7 | known T2 (production React race), logged as auto report on the device |
+| R6 | Desktop Home glow has hard left/right edges | §4, §5.2 | **fixed**: side fade mask at ≥ 768 px (`globals.css`) |
+| R7 | KaTeX sub/superscripts in sims and Codex render 12.6 px | §3, §5.6 | open: a sim-render change (needs audit:svg and screenshots) or a DESIGN exemption for subscripts; owner choice |
+| R8 | Footer button moves ~9 px between screens | §5.9 | not reproduced: once the bar's spring settles the button bottom is 828 px (390) / 884 px (1440) on every state; the reviewer measured mid-animation |
+| R9 | Law Path eyebrow wraps with an orphan "· Legislation" | §5.8b | **fixed**: "Paper A · Legislation" |
+| R10 | Inspector banner takes two lines | §5.7 | open, Inspector only (low) |
+
+Exam pages (for Phase 18): no Never List breach, overflow, console error or contrast failure on `/exam/` and `/exam/paper/a/`; a paper in progress was not reviewed.
+
+Owner phone check: `docs/PHONE_CHECKLIST.md` (20 steps).
