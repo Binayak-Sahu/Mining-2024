@@ -102,7 +102,7 @@ export const U6L2_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Any shield can be driven to yield; that is not where the difference lies.",
-      "Legs inclined toward the face give an active horizontal force that stops blocks sliding on cracks; a four-leg canopy can rotate into a cavity until its tip lifts off the roof.",
+      "Legs inclined toward the face give an active horizontal force that stops blocks sliding on cracks; a four-leg canopy can rotate into a cavity, lifting its tip off the roof.",
       "Two-leg shields actually put higher contact pressure on the canopy and base; that is their main drawback.",
       "That describes the four-leg design; it is not what separates the two types here.",
     ],

@@ -56,7 +56,7 @@ export const U4L4_FLOW: FlowScreen[] = [
     options: ["Holes on adjacent delays fire together", "Detonators fail to fire at all", "Holes fire in exact reverse order", "Nothing: the timing errors simply average out"],
     answer: 0,
     why: [
-      "A powder-train delay is set by the length and burning rate of its powder, so it is not precise. Adjacent periods can fire almost together, adding to the charge per delay; skip a period where it matters. Electronic delays are very accurate.",
+      "A powder-train delay is set by powder length and burning rate, so it is not precise. Adjacent periods can fire almost together, adding to the charge per delay.",
       "Scatter changes when a detonator fires, not whether it fires.",
       "A spread of a few milliseconds blurs neighbouring periods; it does not reverse the whole sequence.",
       "Overlap between two holes still means more charge firing at once, which is what drives vibration.",
@@ -72,7 +72,7 @@ export const U4L4_FLOW: FlowScreen[] = [
     why: [
       "A stretched tube is the least of it. The real danger is what happens if it breaks.",
       "The danger is the detonator on the tube, not the booster.",
-      "DGMS reports shock tube firing when broken under tension, in manufacture and in the field, including after a worker pulled hard on a jammed tube. IC 8925 says never cut or trim a NONEL assembly.",
+      "DGMS reports shock tube firing when broken under tension, including after a worker pulled hard on a jammed tube. IC 8925 says never cut or trim a NONEL assembly.",
       "The cost is not the detonator: a snapped tube can set it off in the hole beside the crew.",
     ],
     concept: "A shock tube snapped under tension can fire",
@@ -96,7 +96,7 @@ export const U4L4_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "The regulation does not allow production work beside a marked misfire.",
-      "Opencast, a red flag marks the place, and no work other than locating or relieving the misfire is done there. The misfire is recorded in a bound book, and the next shift's shot-firer locates and blasts it.",
+      "Opencast, a red flag marks the place; only locating or relieving work is done there. The misfire is recorded, and the next shift's shot-firer locates and blasts it.",
       "The law does not let it wait: the next shift's shot-firer must locate and blast it.",
       "Marking the place does not make loading next to it acceptable.",
     ],
@@ -114,7 +114,7 @@ export const U4L4_FLOW: FlowScreen[] = [
     why: [
       "Slow drilling still strikes explosive. Drilling into misfires is a known cause of accidental detonation.",
       "Removing stemming from a charged hole is itself forbidden.",
-      "The place is for locating or relieving the misfire only. For deep holes, nobody drills until the shot-firer has checked for unexploded charges, and no drill or rod enters old hole butts.",
+      "Only locating or relieving the misfire is allowed there. For deep holes, nobody drills until the shot-firer has checked for unexploded charges; no drill enters old hole butts.",
       "A gap of your own choosing is not the rule: no drilling until the shot-firer has examined the place and relieved the misfire.",
     ],
     concept: "No drilling near a misfire until the shot-firer clears it",

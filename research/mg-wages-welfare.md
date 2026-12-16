@@ -50,3 +50,6 @@ None. The Mines Crèche Rules 1966 are listed in the repeal list of the Rules 20
 
 ## Further reading (tier 3, not cited)
 Mines Crèche Rules 1966 (historical); Code on Wages 2019; standard personnel-management textbooks on wage incentive plans.
+
+## Word-cap trims (19.5)
+- Screen 8 (situation): why[0] condensed (same siting condition: fumes, dust, odours, excessive noise).

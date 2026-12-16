@@ -8,9 +8,9 @@ export const U8L9_FLOW: FlowScreen[] = [
     options: ["Exactly where the old map says", "Always farther than the map shows", "The map alone can't settle it", "Farther, as old maps over-draw"],
     answer: 2,
     why: [
-      "Old maps are not proof. In a NIOSH field study a borehole met abandoned workings deeper than the map implied, and the authors suggested the mapped outline may not match their true extent.",
+      "Old maps are not proof. In a NIOSH field study a borehole met abandoned workings deeper than the map implied; the authors suggested the outline may not match true extent.",
       "Nothing guarantees the error is on the safe side. A map that may be wrong cannot prove the distance.",
-      "A mapped outline may not match the true extent of old workings, so the plan alone cannot be trusted for the distance. That is why plans must be accurate and current.",
+      "A mapped outline may not match the true extent of old workings, so the plan alone cannot prove the distance. Hence plans must be accurate and current.",
       "There is no source for old maps over-drawing. A map that may be wrong cannot be treated as proof of distance either way.",
     ],
     concept: "A plan is only as safe as its accuracy",
@@ -84,7 +84,7 @@ export const U8L9_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Royalty is not among what the abandonment plan must show.",
-      "The bearing and distance from a permanent surface mark tie the workings, with their water-dams and end levels, to the ground, so they can be placed after the mine has gone.",
+      "A bearing and distance from a permanent surface mark tie the workings, with their water-dams and end levels, to the ground, which lets them be located.",
       "The lease boundary is shown on other plans; this requirement ties a shaft to a fixed mark.",
       "The requirement is a bearing and distance, which locate the shaft; they say nothing about dates.",
     ],

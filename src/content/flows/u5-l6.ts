@@ -9,7 +9,7 @@ export const U5L6_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "There is no buffer in a continuous line: material has nowhere to go but the belt.",
-      "In a continuous system, excavation and transport are one flow. In a continuous system, if the excavation stops, transport stops too; the same holds for a stopped belt, because the machines work as one line. That is its main drawback.",
+      "In a continuous system, excavation and transport are one flow: if excavation stops, transport stops, and the same holds for a stopped belt. That is the main drawback.",
       "Switching to dumpers would make it a different, semi-continuous system; it does not happen on its own.",
       "The stop is immediate, because the excavator discharges straight onto the conveyor.",
     ],
@@ -88,7 +88,7 @@ export const U5L6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Shotfirer",
-    scene: "A coal bench lies beside a village, and the mine has been told no blasting may be done there. The coal is moderately hard and bedded; the next bench away is blasted as usual.",
+    scene: "A coal bench beside a village is under a no-blasting order. The coal is moderately hard and bedded; the next bench away is blasted as usual.",
     claimBy: "A contractor",
     claim: "Use small charges, close-spaced. Without blasting that coal stays in the ground.",
     options: ["Small charges, close-spaced, at night", "Leave the coal in place for good", "Blast it in the rainy season only", "Use a surface miner; no blasting"],

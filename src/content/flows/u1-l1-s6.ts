@@ -73,7 +73,7 @@ export const U1L1_S6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Overman",
-    scene: "Your district is short of hands. To save time, the shift's roof and rib notes are being written by a new driller who cannot yet tell sandstone from shale. The notes feed the mine's hazard map.",
+    scene: "Your district is short of hands. A new driller who cannot yet tell sandstone from shale is writing the shift's roof and rib notes. They feed the mine's hazard map.",
     claimBy: "The shift in-charge",
     claim: "Any notes are better than none; the geologist can sort them out later.",
     options: ["Let the driller carry on as before", "Have a trained person log junctions", "Log only after a roof fall has happened", "Stop logging and rely on the boreholes"],

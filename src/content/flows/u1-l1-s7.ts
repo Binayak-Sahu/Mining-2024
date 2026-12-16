@@ -9,7 +9,7 @@ export const U1L1_S7_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Burning changes the minerals: they lose water and gases, so ash cannot equal them.",
-      "Ash comes from the mineral matter, but on burning, shales and hydrated minerals lose their water and give off gases such as CO₂. Weight is lost, so ash is always less.",
+      "On burning, shales and hydrated minerals lose their water and give off gases such as CO₂. Weight is lost, so ash is always less.",
       "Nothing is gained in the ash; the minerals lose water and gases as they burn.",
       "Ash is the burnt remains of the mineral matter, so the two are closely linked.",
     ],
@@ -74,7 +74,7 @@ export const U1L1_S7_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "Your mine sells coking coal to a steel plant and non-coking coal to a power station. A new buyer's contract asks you to declare the coking coal's grade by its gross calorific value band.",
+    scene: "Your mine sells coking coal to steel plants and non-coking coal to power stations. A contract asks you to declare the coking coal's grade by gross calorific value band.",
     claimBy: "The buyer's agent",
     claim: "All Indian coal is graded by GCV, so declare the band.",
     options: ["Declare a GCV band as asked", "Grade it on ash content instead", "Grade it on sulphur content instead", "Grade it on ash plus moisture instead"],

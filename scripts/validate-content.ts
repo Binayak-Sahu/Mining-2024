@@ -45,13 +45,17 @@ function checkFlow(at: string, flow: FlowScreen[], checkSim: (id: string, o?: Va
     if (!f.src || f.src.length === 0) fail(`${w}: no src`);
     for (const id of f.src ?? []) if (!REFS[id]) fail(`${w}: src "${id}" missing from REFS`);
     if (f.kind === "situation") {
-      if (words(f.scene) > 40) fail(`${w}: situation scene is ${words(f.scene)} words (> 40)`);
+      // Phase 19.5 caps (decision 2): scene ≤ 30, scene + options ≤ 80. Law-book situations are built elsewhere and keep their 60 words.
+      const sceneW = words(f.scene), screenW = sceneW + f.options.reduce((a, x) => a + words(x), 0);
+      if (sceneW > 30) fail(`${w}: situation scene is ${sceneW} words (> 30)`);
+      if (screenW > 80) fail(`${w}: situation screen (scene + options) is ${screenW} words (> 80)`);
       if (!f.role) fail(`${w}: situation needs a role`);
     }
     if (f.kind === "predict" || f.kind === "check" || f.kind === "situation") {
       if (f.why.length !== f.options.length) fail(`${w}: why.length ${f.why.length} ≠ options ${f.options.length}`);
       if (f.answer < 0 || f.answer >= f.options.length) fail(`${w}: answer out of range`);
       if (f.why.some((x) => !x.trim())) fail(`${w}: every option needs a reason`);
+      f.why.forEach((x, k) => { if (words(x) > 30) fail(`${w}: why[${k}] is ${words(x)} words (> 30)`); });
     }
     if (f.kind === "explain" && words(f.text) > 45) fail(`${w}: explain is ${words(f.text)} words (> 45)`);
     if ("visual" in f && f.visual?.sim) checkSim(f.visual.sim, f.visual.params);

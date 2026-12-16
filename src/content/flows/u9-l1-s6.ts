@@ -48,7 +48,7 @@ export const U9L1S6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Exam candidate",
-    scene: "Revision group, the night before paper (a). A friend is working a break-even question in which sales volume has gone up, but the price, unit variable cost and fixed cost have not changed.",
+    scene: "Revision group, night before paper (a). A friend's break-even question: sales volume rose; price, unit variable cost and fixed cost did not change.",
     claimBy: "Your friend",
     claim: "More sales means a lower break-even point. Recalculate it.",
     options: ["Agree: break-even falls as sales rise", "Agree: break-even rises as sales rise", "Disagree: break-even stays the same", "Disagree: break-even no longer applies"],
@@ -81,7 +81,7 @@ export const U9L1S6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "The mine has just bought a ₹7 crore machine that will work for years. Preparing this year's cost sheet, the accounts clerk has entered the whole ₹7 crore as this year's expense.",
+    scene: "The mine has just bought a ₹7 crore machine that will work for years. The accounts clerk has entered the whole ₹7 crore as this year's expense.",
     claimBy: "The accounts clerk",
     claim: "We paid it this year, so it is this year's cost.",
     options: ["Accept it: cash paid is cost", "Spread it as depreciation over its life", "Leave it out of the cost sheet entirely", "Charge it all in the machine's last year"],

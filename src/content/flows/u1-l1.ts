@@ -102,7 +102,7 @@ export const U1L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Gas content is not fixed along a seam. Heat from an intrusion raises the coal's rank and generates methane locally.",
-      "Coal beside an intrusion can be expected to hold more gas, and a dyke can dam gas behind it. Plan horizontal boreholes from the face through the dyke before mining it.",
+      "Coal beside an intrusion can hold more gas, and a dyke can dam gas behind it. Plan horizontal boreholes from the face through the dyke.",
       "The dyke itself holds no coal, but the heated coal next to it does, and that coal is the concern.",
       "The usual remedy is drilling horizontal boreholes from the face through the dyke, not halting the district.",
     ],

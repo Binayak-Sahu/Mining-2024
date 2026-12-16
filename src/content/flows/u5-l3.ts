@@ -90,7 +90,7 @@ export const U5L3_FLOW: FlowScreen[] = [
     options: ["Take four: the shovel must not wait", "Take three: idle dumpers waste capital", "Take three, and run them faster", "Take four, then cut back to three later"],
     answer: 0,
     why: [
-      "Round trip over loading time, truncated, plus one: 22.5 ÷ 7 gives 3, plus 1 makes 4. The extra dumper absorbs the dumpers' less predictable cycles so the shovel keeps loading.",
+      "Round trip over loading time, truncated, plus one: 22.5 ÷ 7 gives 3, plus 1 is 4. The extra dumper absorbs less predictable cycles so the shovel keeps loading.",
       "Then the shovel idles every round, and the output the plan was built on is lost.",
       "Speeding is not a fleet plan: dumper operators must not drive too fast.",
       "Cutting back later brings the shovel's waiting straight back.",

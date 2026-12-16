@@ -64,7 +64,7 @@ export const U1L2_FLOW: FlowScreen[] = [
     why: [
       "Pyrite is an iron sulfide; its role is to make acid and to be replaced by copper.",
       "Erosion is a separate control: leaching must outpace it.",
-      "Enough pyrite makes enough acid to keep copper in solution down to the water table, and there copper replaces iron in it. Enrichment is best at about five times as much pyrite as copper sulfide.",
+      "Enough pyrite acid keeps copper in solution to the water table, where copper replaces iron. Enrichment is best at about five times as much pyrite as copper sulfide.",
       "Pyrite reacts with oxygen and water; that reaction is what starts the process.",
     ],
     hint: "What does oxidising pyrite produce?",

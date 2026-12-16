@@ -103,7 +103,7 @@ export const U6L1_S8_FLOW: FlowScreen[] = [
     why: [
       "A manual describes the machine; the law asks the mine for something more.",
       "A demonstration does not replace what the law requires before introduction.",
-      "Before introducing any machinery or new operation, the manager frames and enforces a code of practice for it: safe operation, examination and testing, and records. Transport rules must also have due regard to the machinery in use.",
+      "Before introducing machinery or new operation, the manager frames and enforces a code of practice: safe operation, examination, testing, records. Transport rules need due regard to the machinery in use.",
       "The duty to frame the code sits with the mine's manager, not the maker.",
     ],
     concept: "Code of practice before new machinery",

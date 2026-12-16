@@ -88,7 +88,7 @@ export const U7L8_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Overman",
-    scene: "Night shift, in a heading driven toward old workings under permission. You find water weeping from the face, more than this seam normally makes. The face is a little short of the shift target.",
+    scene: "Night shift, heading driven toward old workings under permission. Water weeps from the face, more than this seam normally makes. The face is just short of the shift target.",
     claimBy: "The Sirdar",
     claim: "Put a pump on it and finish the shift's advance.",
     options: ["Pump it and finish the shift's advance", "Stop pumping and report it at shift end", "Stop the working at once and report it", "Advance the face more slowly with pumping"],
@@ -105,7 +105,7 @@ export const U7L8_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Surveyor",
-    scene: "This monsoon the river rose above its highest recorded level. Water marks are visible on two trees along the bank. The office asks you to update the plan before the inspection.",
+    scene: "This monsoon the river rose above its highest recorded level. Water marks show on two trees on the bank. The office asks you to update the plan before inspection.",
     claimBy: "The office clerk",
     claim: "Just join the two marks on the plan; the level in between is obvious.",
     options: ["Join the marks on the plan as asked", "Fix permanent posts and survey the level", "Keep the old level until next monsoon", "Take the level from the dam's release log"],

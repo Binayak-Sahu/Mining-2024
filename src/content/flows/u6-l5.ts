@@ -130,7 +130,7 @@ export const U6L5_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "A longwall is planned in a lower seam, passing right beneath open main roads still in use in a seam far above. The interburden is thick and the roof of the mains is strong sandstone.",
+    scene: "A longwall is planned in a lower seam, beneath open main roads still in use in a seam far above. The interburden is thick; the mains' roof is strong sandstone.",
     claimBy: "The planning engineer",
     claim: "With that much rock between and roof that strong, the mains will not notice.",
     options: ["Agree: thick interburden always protects them", "Agree, if extra long bolts go into the mains", "Refuse: only if the mains are older than the plan", "Refuse: undermined open roads get damaged"],

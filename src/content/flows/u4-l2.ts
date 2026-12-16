@@ -98,7 +98,7 @@ export const U4L2_FLOW: FlowScreen[] = [
     why: [
       "The opposite: their flame depressants make them less energetic, with lower rock-breaking power.",
       "Permitted explosives still make fumes; the reason for them lies elsewhere.",
-      "They carry flame depressants such as sodium chloride so a shot is less likely to ignite explosive gas or coal dust. Below ground, CMR 2017 allows only permitted explosives, with narrow exceptions.",
+      "They carry flame depressants such as sodium chloride so a shot is less likely to ignite gas or coal dust. Below ground, CMR 2017 allows only permitted explosives, with exceptions.",
       "Water resistance varies between products and is not what makes an explosive permitted.",
     ],
     concept: "Permitted explosives limit ignition",
@@ -114,7 +114,7 @@ export const U4L2_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "A wet cloth does not make the air free of fumes.",
-      "Orange-brown is NO₂, a toxic gas that attacks the lungs. CMR 2017: nobody enters until the air is free of fumes and you, the shot-firer, have examined the place and made it safe.",
+      "Orange-brown is NO₂, a lung-attacking toxic gas. CMR 2017: nobody enters until the air is free of fumes and the shot-firer has examined the place and made it safe.",
       "A new shot makes more fumes, and nobody may approach the face until it has been examined.",
       "A short stay is still entry into fumes, before the place has been examined.",
     ],

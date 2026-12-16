@@ -88,7 +88,7 @@ export const MG_WAGES_WELFARE: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "The Rules: the crèche must not be close to any part of a building or construction worksite where obnoxious fumes, dust or odours are given off or where excessively noisy processes are carried on.",
+        "The Rules: a crèche must not be close to a building or construction worksite giving off obnoxious fumes, dust or odours, or with excessively noisy processes.",
         "The rule is about where the crèche is sited, so indoor measures do not meet it.",
         "The rule on siting is not met by a fee, and the Rules say a crèche is free to employees.",
         "The Rules set the siting condition up front, not as something to fix after an objection.",

@@ -115,7 +115,7 @@ export const U7L2_FLOW: FlowScreen[] = [
     options: ["Agree: one shut door is all a pair needs", "Refuse: doors must self-close, never propped", "Agree, if the fan speed is raised for the shift", "Refuse: only the Manager may open this door"],
     answer: 1,
     why: [
-      "CMR 2017 Reg. 158(4) needs two doors so one is always shut, but every door must also close itself. A propped door leaves the circuit one mishap from an air short circuit.",
+      "CMR 2017 Reg. 158(4) needs two doors so one is always shut, but doors must close themselves. A propped door leaves the circuit one mishap from an air short circuit.",
       "CMR 2017 Reg. 159(4)–(5): ventilation doors are self-closing and never propped open. A door opened this often needs a door attendant every shift.",
       "More fan pressure does not fix a propped door. The open door is a low-resistance path, so extra pressure mainly drives air through the leak.",
       "The rule concerns the door, not who opens it: it must close itself again, with an attendant where traffic is frequent.",

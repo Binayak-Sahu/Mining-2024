@@ -47,3 +47,6 @@ DGMS circulars on rescue; Mines Rescue Rules 1985 (historical).
 
 ## Fact-check (independent subagent, 2026-12-03)
 r. 139(1) is conditional (larger mines): flow now says 'at a larger below-ground mine' without the threshold; 'self-contained' breathing apparatus qualifier restored. No statutory number beyond r. 125(1). All PARTLY/UNSUPPORTED items fixed in the flow; re-validated (0 errors, all excerpts found).
+
+## Word-cap trims (19.5)
+- Screen 4 (check): why[0] condensed (dropped "That is the rule" and "on the boxes"); expiry-date rule kept.

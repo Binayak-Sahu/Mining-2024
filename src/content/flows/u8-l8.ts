@@ -84,7 +84,7 @@ export const U8L8_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "A single long sight keeps the full curvature and collimation error.",
-      "Reciprocal levelling: set up near each bank in turn, reading near and far staffs. The mean of the two height differences largely cancels these errors; refraction needs the readings taken at the same time.",
+      "Reciprocal levelling: set up near each bank in turn and read both staffs. The mean of the two height differences largely cancels these errors; refraction needs simultaneous readings.",
       "A longer staff changes nothing about the errors along the sight.",
       "Temperature affects refraction, but it does not cancel curvature or collimation error.",
     ],

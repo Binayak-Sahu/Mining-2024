@@ -102,7 +102,7 @@ export const U3L6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Surveyor",
-    scene: "After two days of rain you read the east-wall prisms. Movement has passed the Withdrawal Level in the mine's response plan. Two shovels and their dumpers are working below the wall.",
+    scene: "After two days of rain you read the east-wall prisms. Movement has passed the Withdrawal Level in the response plan. Two shovels and dumpers are working below the wall.",
     claimBy: "The shovel foreman",
     claim: "Let them finish the shift. We'll pull out at shift change.",
     options: ["Agree: finish the shift, then withdraw", "Agree, but keep the shovels slow and wary", "Call withdrawal from below the wall now", "Wait and re-read the prisms tomorrow"],

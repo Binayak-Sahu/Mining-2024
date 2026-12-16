@@ -85,7 +85,7 @@ export const U3L2_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "The roadway model needs Mohr–Coulomb c and φ. A trainee fitted them to the Hoek–Brown curve over σ3 from 0 to 30 MPa, though the roof skin carries almost no confinement.",
+    scene: "The model needs Mohr–Coulomb c and φ. A trainee fitted them to the Hoek–Brown curve over σ3 from 0 to 30 MPa, though the roof skin carries almost no confinement.",
     claimBy: "The trainee",
     claim: "c and φ are fixed rock properties, so one pair suits every stress range.",
     options: ["Agree: c and φ never change with stress", "Swap in intact-rock c and φ instead", "Refit them over the roof's own σ3 range", "Keep them and simply double c for safety"],

@@ -34,7 +34,7 @@ export const U9L8_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Sirdar",
-    scene: "The box cut is being widened. To save a trip, the dozer operator has started pushing the topsoil onto the overburden dump with the rest of the spoil. The haul road is busy and the shift is short.",
+    scene: "The box cut is being widened. To save a trip, the dozer operator is pushing the topsoil onto the overburden dump with the spoil. The haul road is busy.",
     claimBy: "The dozer operator",
     claim: "Soil is soil. It all ends up on the same dump anyway.",
     options: ["Stop: topsoil goes to its own store", "Let it go; the dump will be planted later", "Mix it in, but write it in the shift log", "Spread the topsoil thinly over the haul road"],
@@ -76,7 +76,7 @@ export const U9L8_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "The company has funded a glossy school-building campaign near the lease. Meanwhile, tailings seepage is killing crops in the next village and nobody has met the farmers. The board calls the CSR record excellent.",
+    scene: "The company funded a school-building campaign near the lease. Tailings seepage is killing crops in the next village; nobody has met the farmers. The board calls the CSR record excellent.",
     claimBy: "A board member",
     claim: "Our CSR spending speaks for itself. The seepage is a separate matter.",
     options: ["Agree; CSR and operations are separate", "Meet the farmers and stop the seepage", "Fund a second school in that village", "Wait for the farmers to file a complaint"],

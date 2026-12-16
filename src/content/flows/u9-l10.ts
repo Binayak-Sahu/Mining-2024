@@ -64,7 +64,7 @@ export const U9L10_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Surveyor",
-    scene: "Six months into production, a new round of infill holes has been drilled in the high-grade zone. The orebody model was built before mining began and has not been touched since.",
+    scene: "Six months into production, new infill holes have been drilled in the high-grade zone. The orebody model was built before mining and has not been touched since.",
     claimBy: "The section in-charge",
     claim: "The model was signed off at the start. Leave it alone.",
     options: ["Leave it; the original was signed off", "Use the new holes only in the next lease", "Average the old and new grades by eye", "Update the model with the new holes"],

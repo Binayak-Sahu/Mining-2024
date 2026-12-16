@@ -111,7 +111,7 @@ export const U1L6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "Your company may bid for a block at auction. The seller's brochure announces a 50 Mt reserve, but its report shows only reconnaissance and prospecting work, with no feasibility study at all.",
+    scene: "Your company may bid for a block at auction. The brochure announces a 50 Mt reserve, but its report shows only reconnaissance and prospecting, with no feasibility study.",
     claimBy: "The seller's agent",
     claim: "Fifty million tonnes are in there, so it is a reserve.",
     options: ["Accept it: tonnes found are reserve", "Call it a resource, not a reserve", "Accept it once a geologist signs it", "Reject it: reserves need a mining record"],

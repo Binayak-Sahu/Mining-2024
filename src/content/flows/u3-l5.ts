@@ -8,7 +8,7 @@ export const U3L5_FLOW: FlowScreen[] = [
     options: ["Each pillar carries more", "Nothing changes: same depth", "Less: there is less coal above", "Only the panel-edge pillars change"],
     answer: 0,
     why: [
-      "Each pillar holds up the rock over its own area plus its share of the galleries. Wider galleries add to that share, but the coal area carrying it stays the same.",
+      "Each pillar holds up the rock over its own area plus its share of the galleries. Wider galleries add to that share, but the coal area carrying it is unchanged.",
       "Depth sets the weight per square metre of roof, but each pillar now supports a bigger patch of roof.",
       "The overburden above is the same rock. Taking out coal does not lighten the roof; it leaves fewer square metres of coal to hold it.",
       "Every pillar in a wide panel of identical pillars shares the change, not just those at the edge.",
@@ -104,7 +104,7 @@ export const U3L5_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Ventilation Officer",
-    scene: "You tour a deep development district with the sirdar on second shift. Fresh slabs lie at the corners of two pillars, and one pillar has started to narrow at mid-height. Loading is behind target.",
+    scene: "You tour a deep development district with the sirdar. Fresh slabs lie at the corners of two pillars, and one pillar is narrowing at mid-height. Loading is behind target.",
     claimBy: "The loading in-charge",
     claim: "Corner slabs are only skin. The core is solid, so keep loading.",
     options: ["Agree: corner slabbing is only cosmetic", "Agree, and set a few props at the corners", "Withdraw men; report before going on", "Disagree, and have the crew trim the spall"],
@@ -112,7 +112,7 @@ export const U3L5_FLOW: FlowScreen[] = [
     why: [
       "Spalling at the corners and a waist at mid-height are recognised signs of an overloaded pillar, not surface damage.",
       "Corner props treat a symptom. The waist says the pillar itself is nearing its peak load.",
-      "Corner spalling and an hourglass waist mean stress is nearing strength, and one failure can overload the next pillar. Indian rules make a sirdar withdraw persons from a danger he cannot remove at once.",
+      "Corner spalling and an hourglass waist mean stress nears strength; one failure can overload the next pillar. A sirdar must withdraw persons from a danger he cannot remove at once.",
       "Trimming takes more width off the pillar, and width is what gives it strength.",
     ],
     concept: "Pillar spalling and waisting are warnings: withdraw and report",

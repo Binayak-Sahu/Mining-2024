@@ -29,7 +29,7 @@ export const U9L9_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "A supplier claims its new pump wears out no faster than the old type. Your trial of a few units shows slightly faster wear. The company has fixed its significance level before the trial.",
+    scene: "A supplier claims its new pump wears out no faster than the old type. Your trial of a few units shows slightly faster wear. The significance level was preset.",
     claimBy: "The purchase officer",
     claim: "If the test does not reject the supplier's claim, it proves the claim true.",
     options: ["Agree: not rejected means proven", "Agree, provided the trial ran a full year", "No: tests can only ever prove claims false", "No: it only shows the data fit the claim"],

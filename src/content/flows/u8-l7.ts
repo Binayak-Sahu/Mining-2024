@@ -33,7 +33,7 @@ export const U8L7_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Power is not the reason. Each flight depends on the next one taking its coal.",
-      "Each flight feeds the next, so the belts upstream of a stopped one have to stop as well, or the coal heaps up and wrecks equipment. Indian rules require sequence control and interlocks.",
+      "Each flight feeds the next, so belts upstream of a stopped one must stop too, or coal heaps up and wrecks equipment. Indian rules require sequence control and interlocks.",
       "Pull cords stop a belt from along its length; they are not what links the flights.",
       "Inspection is not the reason. The link is the coal flow from one flight to the next.",
     ],
@@ -126,7 +126,7 @@ export const U8L7_FLOW: FlowScreen[] = [
       "The code must exist before installation, not be written from experience after it.",
       "The manager and the engineer are both responsible for it, but timing is the issue: it comes before installation.",
       "Waiting for a failure defeats the purpose of a code of practice.",
-      "The manager must frame a code of practice for installing and running the belt and submit it to the Regional Inspector at least 30 days before installation (90 days to the Chief Inspector for a man-riding belt).",
+      "The manager must submit a code of practice to the Regional Inspector at least 30 days before installation (90 days to the Chief Inspector for a man-riding belt).",
     ],
     concept: "Belt code of practice comes first",
     src: ["cmr-2017"],

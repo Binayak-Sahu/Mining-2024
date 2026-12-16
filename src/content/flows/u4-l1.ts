@@ -112,7 +112,7 @@ export const U4L1_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "A rotary tricone rig is wet drilling in limestone. Dust still shows at the collar now and then. The operator wants to open the water valve fully for the rest of the shift.",
+    scene: "A rotary tricone rig is wet drilling in limestone. Dust still shows at the collar now and then. The operator wants to open the water valve fully.",
     claimBy: "The rig operator",
     claim: "More water is always better: full flow and the dust is gone for good.",
     options: ["Agree: full water flow is the safest", "Switch to dry drilling to save the bit", "Add water slowly until dust stops", "Agree, and halve the thrust as well"],
@@ -120,7 +120,7 @@ export const U4L1_FLOW: FlowScreen[] = [
     why: [
       "Beyond the point where dust stops, extra water adds no dust control but plugs the bit, binds the rods and wears tricone bearings fast.",
       "The law requires water on the cutting edge, or an approved equal device, while drilling stone. Dry drilling breaks that rule.",
-      "NIOSH advises raising water slowly to just the point where visible dust stops. Beyond that point more water plugs the bit, binds the rods and degrades tricone bits, whose life water can cut by half or more.",
+      "NIOSH advises raising water slowly only until visible dust stops. Beyond that, more water plugs the bit, binds the rods, and can cut tricone bit life by half or more.",
       "Less thrust only slows penetration; it does not fix the water problem.",
     ],
     concept: "Meter the water in wet drilling",

@@ -114,7 +114,7 @@ export const U0L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Depth sets the virgin vertical stress, but each pillar carries the overburden over its whole centre-to-centre area.",
-      "Tributary area is C1 × C2. Wider galleries raise it while the pillar area stays fixed, so average pillar stress rises. The pillars are no stronger, so the safety factor falls.",
+      "Tributary area is C1 × C2. Wider galleries raise it while pillar area stays fixed, so average stress rises and the safety factor falls.",
       "Measuring virgin stress is good practice, but it doesn't change how much roof each pillar now carries.",
       "Virgin stress depends on unit weight and depth, not on gallery width.",
     ],
@@ -128,7 +128,7 @@ export const U0L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "This is exactly the case the method assumes: an extensive area with identical pillars.",
-      "It ignores how the rock mass deforms. Centre pillars carry more than edge pillars, and longwall abutment loads need methods beyond it. It also breaks down for irregular pillars, a limited mined area or strongly varying cover.",
+      "It ignores rock-mass deformation: centre pillars carry more than edge pillars, and longwall abutment loads need other methods. It fails for irregular pillars, limited mined area or varying cover.",
       "The method is used for coal and stone pillars alike. Rock type is not the limiting factor.",
       "One depth goes straight into the estimate. It is strongly varying cover over the panel that makes the method unreliable.",
     ],

@@ -48,7 +48,7 @@ export const U9L5_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Surveyor",
-    scene: "For the third month running a working went past its marked limit. Production says survey should have re-marked it; survey says production should have asked. No job description says who calls whom.",
+    scene: "A working went past its marked limit again. Production says survey should have re-marked it; survey says production should have asked. No job description says who calls whom.",
     claimBy: "The production overman",
     claim: "It's just two hot-headed departments. Leave them to cool off.",
     options: ["Leave it; tempers will settle down", "Write down who owns re-marking", "Split the two crews onto other shifts", "Keep it quiet so nobody feels blamed"],

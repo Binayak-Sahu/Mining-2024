@@ -48,7 +48,7 @@ export const U9L6_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "The main conveyor carries the whole mine's output; if its gearbox fails, production stops until a new one arrives. The nearest supplier is a day away. Spare gearboxes tie up a lot of money in the store.",
+    scene: "The main conveyor carries the whole mine's output; if its gearbox fails, production stops. The nearest supplier is a day away. Spare gearboxes tie up a lot of money.",
     claimBy: "A finance officer",
     claim: "Go just-in-time: order a gearbox only when one fails.",
     options: ["Agree: JIT always cuts total cost", "Keep a critical spare in stock", "Agree, and order faster when it fails", "Hold no stock and repair failed units"],

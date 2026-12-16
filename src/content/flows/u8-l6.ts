@@ -121,7 +121,7 @@ export const U8L6_FLOW: FlowScreen[] = [
     why: [
       "Slip protects against jamming, but slip that is not caught can destroy ropes and wheel. Detecting it is the safeguard.",
       "A rope check cannot sound an alarm while the rope is slipping; the detector does.",
-      "The recommended test is to disconnect the drive at slow speed and see the winder shut down or alarm. Emergency stops are when slip is most likely, so those trips are the detector working.",
+      "The recommended test: disconnect the drive at slow speed; the winder should shut down or alarm. Slip mainly arises in emergency stops, so those trips are the detector working.",
       "Rope and wheel damage from slip does not depend on what is being wound.",
     ],
     concept: "Slip detection is a safeguard",

@@ -53,7 +53,7 @@ export const U9L7_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "The deposit is modelled but nobody has costed it yet. A planning engineer has already drafted the equipment list and a year-by-year calendar plan, and wants the board to sign it off this week.",
+    scene: "The deposit is modelled but not costed. A planning engineer has drafted the equipment list and a calendar plan and wants the board to sign off this week.",
     claimBy: "The planning engineer",
     claim: "The technical plan is ready, so the economics can follow later.",
     options: ["Approve it; the economics will catch up", "Send the draft list to suppliers for quotes", "Start the box cut to save a season", "Run the feasibility study first"],
@@ -89,7 +89,7 @@ export const U9L7_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "A new customer wants more ore. The face crews could lift output well above what the approved mining plan provides for, using a different bench sequence. The general manager wants it to start on Monday.",
+    scene: "A new customer wants more ore. Face crews could lift output well above the approved mining plan, using a different bench sequence. The general manager wants it to start Monday.",
     claimBy: "The general manager",
     claim: "The plan is only paperwork; we can raise output and tidy it up later.",
     options: ["Start Monday and update the plan at review", "Raise output only on the night shift", "Seek approval for a modified mining plan", "Ask the crews to keep it off the records"],

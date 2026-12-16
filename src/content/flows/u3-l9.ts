@@ -39,7 +39,7 @@ export const U3L9_FLOW: FlowScreen[] = [
     why: [
       "Distinct elements suit blocky jointed rock around an opening, not stress across a thin seam.",
       "Single-pillar formulas miss how load shifts across an irregular panel.",
-      "The seam is treated as a thin slit; mining is modelled by removing its stiffness. Boundary-element codes that model the seam as a thin layer are the ones used for pillar stress across a panel.",
+      "The seam is treated as a thin slit, and mining is modelled by removing its stiffness. Boundary-element codes like this are used for pillar stress across a panel.",
       "A 2D section suits an opening much longer than it is wide; pillar stress varies across the panel in both directions.",
     ],
     concept: "Displacement discontinuity models tabular seams",
@@ -102,7 +102,7 @@ export const U3L9_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "Your 2D elastic model of a new roadway, rock treated as uniform, shows low stress and a comfortable margin. The roof is shale with closely spaced joints, and the old district nearby had falls. Development starts Monday.",
+    scene: "Your uniform-rock 2D elastic model of a new roadway shows low stress and a comfortable margin. The roof is closely jointed shale, and the old district nearby had falls.",
     claimBy: "The consultant",
     claim: "The model shows it's stable, so no roof instruments are needed.",
     options: ["Instrument the modelled section; recheck", "Accept the model and skip instruments", "Halve the support density to save cost", "Rerun the same model with a much finer mesh"],

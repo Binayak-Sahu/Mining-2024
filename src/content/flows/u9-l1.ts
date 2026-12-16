@@ -98,7 +98,7 @@ export const U9L1_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Manager",
-    scene: "Capital allows one expansion this year. The small one: IRR 40 %, NPV ₹20 cr. The large one: IRR 22 %, NPV ₹180 cr. The cost of capital is 12 %.",
+    scene: "Capital allows one expansion this year. Small: IRR 40 %, NPV ₹20 cr. Large: IRR 22 %, NPV ₹180 cr. Cost of capital 12 %.",
     claimBy: "The finance head",
     claim: "Forty per cent beats twenty-two, so the small one is better.",
     options: ["Fund the small one for its higher IRR", "Fund the large one for its higher NPV", "Fund neither, as IRR and NPV disagree", "Fund the one that pays back sooner"],

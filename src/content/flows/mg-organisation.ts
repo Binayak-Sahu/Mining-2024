@@ -72,7 +72,7 @@ export const MG_ORGANISATION: MgmtFlow = {
     {
       kind: "situation",
       role: "Manager",
-      scene: "A mine manager finds that every resource request from a section waits for two senior sign-offs. Section staff say the delay is costly. An overman insists centralising everything is always the efficient way.",
+      scene: "A mine manager finds every section resource request waits for two senior sign-offs. Section staff say the delay is costly. An overman insists centralising everything is always efficient.",
       claimBy: "The overman",
       claim: "Keeping every decision central is always the most efficient arrangement.",
       options: [
@@ -119,7 +119,7 @@ export const MG_ORGANISATION: MgmtFlow = {
     {
       kind: "situation",
       role: "Engineer",
-      scene: "A planning engineer sits in a department and is also on a project team. The department head and the project lead give instructions that clash. A colleague says clashes mean the matrix has failed.",
+      scene: "A planning engineer sits in a department and on a project team. The department head and project lead give clashing instructions. A colleague says this means the matrix failed.",
       claimBy: "A colleague",
       claim: "Two bosses clashing proves that the structure has simply failed.",
       options: [
@@ -130,7 +130,7 @@ export const MG_ORGANISATION: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "The text names this as a known risk of accountability to two or more managers, The source says conflict arises if the managers are not aligned, and asks for good communication and conflict-management skills. It also lists a benefit.",
+        "The text names this as a known risk of dual accountability: conflict can arise if the managers are not aligned, so it asks for good communication and conflict-management skills.",
         "The text lists conflict as a risk built into the form, not as something a well-built matrix avoids.",
         "The text gives no rule that one reporting line wins. It stresses that the managers need to align.",
         "The text expects communication and conflict-management skills from all parties, not from the employee alone.",

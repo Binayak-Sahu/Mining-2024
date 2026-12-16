@@ -58,3 +58,8 @@ None material. 10-1 and 4-3 agree on mechanistic versus organic. 10-1 lists "dep
 
 ## Further reading (tier 3, not cited)
 Weber on bureaucracy; Daft, Organization Theory and Design; mining management texts on authority and delegation.
+
+## Word-cap trims (19.5)
+- Screen 6 (situation): scene shortened to 30 words or fewer; wording only.
+- Screen 9 (situation): scene shortened; why[0] shortened (dropped the "also lists a benefit" sentence and a duplicated clause). Deciding fact (conflict risk if managers not aligned) kept.
+- fact-check (19.5): 'conflict can arise' (claim 23 says risk, not certainty).

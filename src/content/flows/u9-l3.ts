@@ -132,7 +132,7 @@ export const U9L3_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Less waste is only half the trade: steeper slopes are more likely to fail.",
-      "The optimum plan uses the steepest slope that stays stable for the life of the mine. A failure can mean lost ore and production, repair work, and harm to people and machines.",
+      "The optimum uses the steepest slope that stays stable for the life of the mine. Failure can mean lost ore and production, repair work, and harm to people and machines.",
       "A higher price does not lower the chance that a steeper wall fails.",
       "The trade-off is set in the design: the optimum is the steepest slope that will remain stable.",
     ],

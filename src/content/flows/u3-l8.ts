@@ -102,7 +102,7 @@ export const U3L8_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Safety Officer",
-    scene: "A wireline extensometer across the crest of a cracked bench has alarmed three nights running. Each morning the surveyor finds birds on the wire. Haul trucks still use the ramp below.",
+    scene: "A wireline extensometer across a cracked bench crest has alarmed three nights running. Each morning the surveyor finds birds on the wire. Haul trucks still use the ramp below.",
     claimBy: "The shift in-charge",
     claim: "It's only birds. Switch the alarm off so the night shift can work.",
     options: ["Switch it off until the day shift returns", "Lengthen the wire so it moves less", "Raise the alarm threshold tenfold", "Keep it on, check, and deter the birds"],

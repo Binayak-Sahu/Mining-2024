@@ -9,7 +9,7 @@ export const U5L5_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Each deck can look fine while the whole mass, or the ground under it, slides.",
-      "In loose spoil the failure is usually circular: an arc through the slope, out at the toe, or down into a weak floor. Many spoil failures involved the natural soil beneath.",
+      "In loose spoil, failure is usually circular: an arc through the slope, out at the toe, or into a weak floor. Many spoil failures involved the natural soil beneath.",
       "Age of the spoil does not confine the slip to one deck; the arc can cut the whole dump.",
       "The slip surface is set by the dump's materials and water, not by where tipping happens.",
     ],
@@ -70,7 +70,7 @@ export const U5L5_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Surveyor",
-    scene: "After two days of rain, your monitoring line shows fresh cracks opening along a dump crest. Dozers are spreading spoil on top and a crew is clearing a drain at the toe.",
+    scene: "After two days of rain, monitoring shows fresh cracks along a dump crest. Dozers spread spoil on top; a crew clears a drain at the toe.",
     claimBy: "The dump supervisor",
     claim: "Cracks are just settlement. Fill them and keep tipping.",
     options: ["Withdraw people and machines, top and toe", "Fill the cracks with spoil and keep tipping", "Push spoil against the toe to buttress it now", "Move tipping to the far end of the dump"],

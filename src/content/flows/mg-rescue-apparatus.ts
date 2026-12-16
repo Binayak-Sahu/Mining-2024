@@ -50,7 +50,7 @@ export const MG_RESCUE_APPARATUS: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "That is the rule: none may be kept at a rescue station, rescue room or below-ground mine for use beyond the expiry date, which must be legibly marked on the boxes.",
+        "None may be kept at a rescue station, rescue room or below-ground mine for use beyond the expiry date, which must be legibly marked.",
         "The rule sets no exception for items that still pass a test.",
         "The rule makes no emergency exception: items are not to be kept for use beyond the expiry date.",
         "The rule gives the manager no power to extend an expiry date.",

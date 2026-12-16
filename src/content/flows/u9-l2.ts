@@ -85,7 +85,7 @@ export const U9L2_FLOW: FlowScreen[] = [
   {
     kind: "situation",
     role: "Engineer",
-    scene: "All rock is mined anyway; below cut-off it goes to the waste pile. The concentrator is full every shift; the mine and refinery have spare capacity. A planning meeting looks at the cut-off.",
+    scene: "All rock is mined anyway; below cut-off it goes to waste. The concentrator is full every shift; mine and refinery have spare capacity. Planning looks at the cut-off.",
     claimBy: "The production chief",
     claim: "Drop the cut-off so every tonne we mine gets treated.",
     options: ["Drop it to the mine-limited value", "Drop it to zero and treat everything", "Hold the concentrator-limited value", "Set it at the refinery-limited value"],

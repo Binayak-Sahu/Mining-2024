@@ -72,7 +72,7 @@ export const U3L7_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Telling neighbours is good practice, but it does not replace the statutory permission.",
-      "Working or extracting pillars within 45 m of a railway, public road or building needs the Chief Inspector's prior written permission, backed by plans, and the structure's stability must not be endangered until it is dismantled, diverted or vacated.",
+      "Working or extracting pillars within 45 m of a railway, public road or building needs the Chief Inspector's prior written permission, backed by plans.",
       "The Manager cannot authorise this alone; the permission must come from the Chief Inspector.",
       "The rule sets a 45 m distance from the structure and names no exemption for deep seams.",
     ],

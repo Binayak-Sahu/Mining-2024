@@ -85,7 +85,7 @@ export const U10L3_FLOW: FlowScreen[] = [
     options: ["Agree: start higher up the hierarchy than PPE", "Agree: but only after a training talk is done", "Disagree: PPE is cheaper, so buy that first", "Disagree: warning signs would do the same job"],
     answer: 0,
     why: [
-      "Elimination, substitution and engineering come first: they control exposure with little reliance on what workers do, and engineering controls tend to cost less to run over time. PPE can cover the gap while they are put in.",
+      "Elimination, substitution and engineering come first: they control exposure with little reliance on workers, and engineering controls tend to cost less over time. PPE covers the gap meanwhile.",
       "A training talk is an administrative control, one of the two weakest levels. It is no reason to delay an engineering fix.",
       "PPE can seem cheap, but it can get costly over time for a whole crew, and it works only if every worker wears it properly, every time.",
       "Signs work only if people notice and obey them, and the hazard stays where it is. That is weaker than an engineering control.",
