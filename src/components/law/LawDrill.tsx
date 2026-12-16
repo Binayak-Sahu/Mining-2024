@@ -137,7 +137,7 @@ function Drill({ book, items }: { book: LawBook; items: DrillItem[] }) {
             <legend className="t-label text-fg-2 mb-3">Draw from</legend>
             {(
               [
-                ["done", `Stops I’ve finished (${mine.length} numbers)`],
+                ["done", mine.length === 0 ? "Stops I’ve finished (none yet)" : `Stops I’ve finished (${mine.length} numbers)`],
                 ["all", `The whole book (${items.length} numbers)`],
               ] as const
             ).map(([k, label]) => (
@@ -148,7 +148,7 @@ function Drill({ book, items }: { book: LawBook; items: DrillItem[] }) {
                 disabled={k === "done" && mine.length === 0}
                 aria-pressed={pick === k}
                 data-on={pick === k}
-                className="tile-3d w-full flex items-center gap-3 text-left px-4 min-h-[52px] t-secondary !text-fg disabled:opacity-50"
+                className="tile-3d w-full flex items-center gap-3 text-left px-4 min-h-[52px] t-secondary !text-fg disabled:opacity-100 disabled:!text-fg-2 disabled:cursor-not-allowed"
                 style={{ fontWeight: 600 }}
               >
                 <span className={`w-5 h-5 shrink-0 rounded-full border-2 ${pick === k ? "border-action bg-action" : "border-line-strong"}`} aria-hidden />

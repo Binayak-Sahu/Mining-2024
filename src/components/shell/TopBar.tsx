@@ -176,7 +176,7 @@ export function TopBar() {
           {NAV.map(({ href, label, Icon }) => {
             const on = isOn(href, path);
             return (
-              <Link key={href} href={href} aria-current={on ? "page" : undefined} className={`relative flex items-center gap-1.5 rounded-xl px-3 py-2 text-[14px] font-bold ${on ? "text-fg" : "text-fg-3 hover:text-fg"}`}>
+              <Link key={href} href={href} aria-current={on ? "page" : undefined} className={`relative flex items-center gap-1.5 rounded-xl px-3 min-h-[44px] text-[14px] font-bold ${on ? "text-fg" : "text-fg-3 hover:text-fg"}`}>
                 {on && <motion.span layoutId="nav-pill" className="absolute inset-0 rounded-xl bg-surface border-2 border-line" transition={tactilePress} />}
                 <Icon size={16} className="relative" />
                 <span className="relative hidden lg:inline">{label}</span>

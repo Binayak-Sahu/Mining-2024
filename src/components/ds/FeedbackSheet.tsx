@@ -3,6 +3,7 @@
 import { useState } from "react";
 import { AnimatePresence, motion, useReducedMotion } from "framer-motion";
 import { fadeQuick, feedbackSheet } from "@/lib/motion";
+import { SwitchTrack } from "@/components/pages/Profile";
 
 /**
  * §5.7 feedback sheet, shown inside a phone-sized frame: it rises over the footer (y 100 % → 0, `feedbackSheet`).
@@ -30,7 +31,7 @@ export function FeedbackSheet() {
       <div className="relative overflow-hidden rounded-[20px] h-[460px]" style={{ border: "2px solid var(--line)", background: "var(--bg)" }}>
         <div className="p-5">
           <p className="t-body">A roof test reads 3 % methane in clean air. What is the best reading of that?</p>
-          <div data-state={verdict === "ok" ? "correct" : verdict === "no" ? "wrong" : "selected"} className="tile-3d mt-4" style={{ fontSize: 18, lineHeight: "28px" }}>
+          <div role="button" tabIndex={0} onClick={() => verdict === "no" && setVerdict(null)} data-state={verdict === "ok" ? "correct" : verdict === "no" ? "wrong" : "selected"} className="tile-3d mt-4" style={{ fontSize: 18, lineHeight: "28px" }}>
             It can&apos;t ignite, but the margin is thin
           </div>
         </div>
@@ -61,22 +62,47 @@ export function FeedbackSheet() {
                 >
                   {ok ? "Correct!" : "Not quite"}
                 </motion.div>
-                <button type="button" onClick={() => setWhy((w) => !w)} aria-expanded={why} className="btn-3d btn-sm tone-ghost shrink-0">
-                  Why?
-                </button>
+                {ok && (
+                  <button type="button" onClick={() => setWhy((w) => !w)} aria-expanded={why} className="btn-3d btn-sm tone-ghost shrink-0">
+                    Why?
+                  </button>
+                )}
               </div>
-              {why && (
-                <p className="t-secondary mt-3" style={{ color: "var(--text)" }}>
-                  {ok ? "Below the 5 % lower limit it cannot ignite, but mines need a wide margin below that limit." : "3 % is below the 5 % lower limit, so by itself it cannot ignite."}
-                </p>
+              {/* Wrong: compact strip (p19.4). The reason is always shown; there is no "Try again". Tapping the tile picks again. */}
+              {!ok && (
+                <>
+                  <p className="t-secondary mt-2" style={{ color: "var(--text)" }}>3 % is below the 5 % lower limit, so by itself it cannot ignite.</p>
+                  <p className="t-secondary mt-2" style={{ color: "var(--danger-tint-text)", fontWeight: 700 }}>Tap another answer, then Check.</p>
+                </>
               )}
-              <button type="button" onClick={() => setVerdict(null)} className={`btn-3d ${ok ? "tone-safe" : "tone-ink"} w-full mt-4`}>
-                {ok ? "Continue" : "Try again"}
-              </button>
+              {ok && why && (
+                <p className="t-secondary mt-3" style={{ color: "var(--text)" }}>Below the 5 % lower limit it cannot ignite, but mines need a wide margin below that limit.</p>
+              )}
+              {ok && (
+                <button type="button" onClick={() => setVerdict(null)} className="btn-3d tone-safe w-full mt-4">
+                  Continue
+                </button>
+              )}
             </motion.div>
           )}
         </AnimatePresence>
       </div>
+    </div>
+  );
+}
+
+/** DESIGN §5.15b: the switch track used by the Profile toggles. */
+export function SwitchDemo() {
+  const [a, setA] = useState(true);
+  const [b, setB] = useState(false);
+  return (
+    <div className="space-y-3">
+      {([[a, setA, "Theory-first lessons"], [b, setB, "Tactile sound & haptics"]] as const).map(([on, set, label]) => (
+        <button key={label} type="button" role="switch" aria-checked={on} onClick={() => set(!on)} className="tile-3d w-full flex items-center gap-3 px-4 py-3 text-left">
+          <span className="flex-1 t-label" style={{ fontWeight: 700 }}>{label}</span>
+          <SwitchTrack on={on} />
+        </button>
+      ))}
     </div>
   );
 }

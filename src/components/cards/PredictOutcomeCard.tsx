@@ -56,9 +56,7 @@ export function PredictOutcomeCard({ stage: authored, onMistake, onDone, seed }:
       footer={
         revealed ? (
           <PrimaryButton tone={ok ? "safe" : "ink"} onClick={onDone}>Continue</PrimaryButton>
-        ) : hint ? (
-          <PrimaryButton onClick={() => setHint(false)}>Try again</PrimaryButton>
-        ) : (
+        ) : hint ? undefined : (
           <PrimaryButton tone="tech" onClick={() => choose(sel)} disabled={sel === null}>
             Check
           </PrimaryButton>
@@ -96,7 +94,7 @@ export function PredictOutcomeCard({ stage: authored, onMistake, onDone, seed }:
           );
         })}
       </div>
-      <Feedback show={hint && first !== undefined} ok={false} title="Not quite — one more try">
+      <Feedback strip show={hint && first !== undefined} ok={false} title="Not quite — one more try">
         {first !== undefined && (stage.optionWhy?.[first] || "That outcome doesn't follow. Think about what changes first.")}
       </Feedback>
       <Feedback show={revealed} ok={ok} title={ok ? (tried.length ? "That's it" : "Prediction confirmed") : "The simulation disagrees"}>

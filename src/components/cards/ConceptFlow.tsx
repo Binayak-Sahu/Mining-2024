@@ -235,8 +235,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
       );
     else if (ph.verdict === "wrong" && ph.pick !== null)
       footer = (
-        <VerdictBar ok={false} title="Not quite" why={s.kind === "check" && s.hint && ph.tried.length > 1 ? <span className="font-semibold text-fg"><Lightbulb size={16} className="inline -mt-0.5 mr-1" />{s.hint}</span> : s.why[ph.pick]}>
-          <PrimaryButton onClick={() => setPh((p) => ({ ...p, pick: null, verdict: "none" }))}>Try again</PrimaryButton>
+        <VerdictBar ok={false} strip title="Not quite" why={s.kind === "check" && s.hint && ph.tried.length > 1 ? <span className="font-semibold text-fg"><Lightbulb size={16} className="inline -mt-0.5 mr-1" />{s.hint}</span> : s.why[ph.pick]}>
         </VerdictBar>
       );
     else footer = <PrimaryButton tone="tech" onClick={check} disabled={ph.pick === null}>Check</PrimaryButton>;

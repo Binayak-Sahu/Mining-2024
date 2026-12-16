@@ -9,7 +9,7 @@ import { CardsDemo } from "./Cards";
 import { PathNodes } from "./PathNodes";
 import { LessonTopBar } from "./LessonTopBar";
 import { TabBar } from "./TabBar";
-import { FeedbackSheet } from "./FeedbackSheet";
+import { FeedbackSheet, SwitchDemo } from "./FeedbackSheet";
 import { StageKinds } from "./StageKinds";
 import { Readouts } from "./Readouts";
 import { DesignSystemV3 } from "./v3/DesignSystemV3";
@@ -24,6 +24,7 @@ const SECTIONS = [
   ["topbar", "Lesson top bar", "With and without the Inspector strip.", TopBars],
   ["tabbar", "Bottom tab bar", "Drawn in place here; in the app it sits at the bottom of the screen.", TabBar],
   ["feedback", "Feedback sheet", "Opened by the buttons; it slides up over the footer.", FeedbackSheet],
+  ["switch", "Switch track", "Profile toggles: 52×32 track, 24 px thumb, the whole row is the target.", SwitchDemo],
   ["kinds", "Stage-kind labels", undefined, StageKinds],
   ["readouts", "Sim readouts", undefined, Readouts],
 ] as const;

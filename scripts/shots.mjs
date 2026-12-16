@@ -46,7 +46,6 @@ const STATES = [
       await page.getByText("Not quite").first().waitFor();
       await settle(page);
       await shoot("lesson-question-wrong");
-      await page.getByRole("button", { name: "Try again" }).click();
       await page.getByRole("radio", { name: /Yes, on its way down/ }).click();
       await page.getByRole("button", { name: "Check", exact: true }).click();
       await settle(page);

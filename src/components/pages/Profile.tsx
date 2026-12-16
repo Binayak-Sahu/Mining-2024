@@ -1,8 +1,8 @@
 "use client";
 
 import { useState } from "react";
-import { motion } from "framer-motion";
-import { stageSlide } from "@/lib/motion";
+import { motion, useReducedMotion } from "framer-motion";
+import { stageSlide, tactilePress, fadeQuick } from "@/lib/motion";
 import { Shield, Trash2, Unlock, Zap, BookOpen, BookMarked, Sigma, Flame, Trophy, HeartCrack, Repeat, Sun, Moon, MonitorSmartphone, Volume2, VolumeX, Palette } from "lucide-react";
 import { useStrata, liveStreak } from "@/lib/store";
 import { rankFor, RANKS } from "@/lib/ranks";
@@ -213,8 +213,23 @@ function Toggle({ on, onClick, Icon, title, desc, silent }: { on: boolean; onCli
         <span className="block t-label text-fg" style={{ fontWeight: 700 }}>{title}</span>
         <span className="block t-label text-fg-2" style={{ fontWeight: 400 }}>{desc}</span>
       </span>
-      <span className={`readout t-label shrink-0 ${on ? "text-action-tint-text" : "text-fg-2"}`} style={{ fontWeight: 800 }}>{on ? "On" : "Off"}</span>
+      <SwitchTrack on={on} />
     </button>
+  );
+}
+
+/** DESIGN §5.15b switch: 52×32 track, 24 px thumb that slides with `tactilePress`; the row is the 44 px+ target. */
+export function SwitchTrack({ on }: { on: boolean }) {
+  const reduce = useReducedMotion();
+  return (
+    <span aria-hidden data-switch={on ? "on" : "off"} className={`shrink-0 relative inline-block w-[52px] h-8 rounded-full border-2 ${on ? "bg-action border-action" : "bg-surface-2 border-line-strong"}`}>
+      <motion.span
+        className={`absolute top-[2px] left-[2px] w-6 h-6 rounded-full ${on ? "bg-[var(--action-on)]" : "bg-[var(--text-3)]"}`}
+        initial={false}
+        animate={{ x: on ? 20 : 0 }}
+        transition={reduce ? fadeQuick : tactilePress}
+      />
+    </span>
   );
 }
 
@@ -244,7 +259,7 @@ function PhoneKit() {
       <button type="button" role="switch" aria-checked={fps} data-on={fps} onClick={() => setFps(!fps)} className="tile-3d w-full flex items-center gap-3 px-4 py-3 min-h-[48px] text-left">
         <Gauge size={18} className={fps ? "text-action-tint-text" : "text-fg-2"} aria-hidden />
         <span className="flex-1 t-label text-fg" style={{ fontWeight: 700 }}>FPS meter</span>
-        <span className={`readout t-label ${fps ? "text-action-tint-text" : "text-fg-2"}`} style={{ fontWeight: 800 }}>{fps ? "On" : "Off"}</span>
+        <SwitchTrack on={fps} />
       </button>
       <Link href="/sound-test" className="tile-3d w-full flex items-center gap-3 px-4 py-3 min-h-[48px] text-left">
         <Music size={18} className="text-fg-2" aria-hidden />

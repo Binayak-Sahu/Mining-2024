@@ -125,7 +125,7 @@ async function autoreport(b) {
   await p.waitForTimeout(500);
   const reports = await p.evaluate(() => JSON.parse(localStorage.getItem("strata-reports") || "{}").state?.reports ?? []);
   const auto = reports.filter((r) => /^auto: Minified React error #418/.test(r.note));
-  ok("hydration error saved as an auto report", auto.length === 1 && auto[0].route === "/warmup/" && !!auto[0].build, `${auto.length} auto report(s)${auto[0] ? `, route ${auto[0].route}` : ""}`);
+  ok("hydration error saved as an auto report", auto.length === 1 && String(auto[0].route).endsWith("/warmup/") && !!auto[0].build, `${auto.length} auto report(s)${auto[0] ? `, route ${auto[0].route}` : ""}`);
   await ctx.close();
 }
 

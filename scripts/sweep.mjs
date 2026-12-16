@@ -126,16 +126,13 @@ for (const part of parts)
                   await radio.click();
                   await page.getByRole("button", { name: "Check", exact: true }).click();
                   await page.waitForTimeout(300);
-                  const again = page.getByRole("button", { name: "Try again" });
-                  if (await again.count()) {
-                    await again.click();
+                  if (await page.getByText("Tap another answer").count()) {
                     const radios = page.getByRole("radio");
                     for (let j = 1; j < (await radios.count()); j++) {
                       await radios.nth(j).click();
                       await page.getByRole("button", { name: "Check", exact: true }).click();
                       await page.waitForTimeout(250);
-                      if (await page.getByRole("button", { name: "Try again" }).count()) await page.getByRole("button", { name: "Try again" }).click();
-                      else break;
+                      if (!(await page.getByText("Tap another answer").count())) break;
                     }
                   }
                 }

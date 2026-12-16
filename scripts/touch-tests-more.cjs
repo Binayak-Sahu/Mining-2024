@@ -123,7 +123,7 @@ module.exports = async function more(t) {
       await tapEl(r);
       await tapEl(page.getByRole("button", { name: /^Check$/ }));
       await page.waitForTimeout(350);
-      if (await page.getByRole("button", { name: /Try again/ }).count()) { await tapEl(page.getByRole("button", { name: /Try again/ })); continue; }
+      if (await page.getByText("Tap another answer").count()) continue; // 19.4: compact strip, no Try again button
       break;
     }
     await page.waitForTimeout(400);

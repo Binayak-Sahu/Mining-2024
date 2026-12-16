@@ -331,6 +331,21 @@ console.log(`concept flows: ${flows}`);
   }
   console.log(`answer-slot balance (${items.length} multiple-choice items):\n  ` + rows.join("\n  "));
 }
+// Role variety (Phase 19.4): once a unit has 2 or more situation screens, they cannot all be the same job,
+// and no single role may carry more than 50 % of them.
+{
+  for (const u of UNITS) {
+    const roles: string[] = [];
+    for (const l of u.lessons) for (const st of l.stages) if (st.kind === "theory" && st.flow) for (const f of st.flow) if (f.kind === "situation") roles.push(f.role.trim().toLowerCase());
+    if (roles.length < 2) continue;
+    checks++;
+    const counts = new Map<string, number>();
+    for (const r of roles) counts.set(r, (counts.get(r) ?? 0) + 1);
+    const [top, n] = [...counts.entries()].sort((a, b) => b[1] - a[1])[0];
+    if (counts.size < 2) fail(`${u.id}: all ${roles.length} situation screens use the role "${top}"`);
+    else if (n / roles.length > 0.5) fail(`${u.id}: role "${top}" is ${n}/${roles.length} situation screens (> 50 %)`);
+  }
+}
 // Question counts (DESIGN.md §5.10): the one helper must be deterministic and give every unit a non-zero count.
 {
   const a = UNITS.map((u) => unitCounts(u));

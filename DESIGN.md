@@ -199,7 +199,7 @@ The draft eyebrow was 13 / 16, but the draft's own Never List bans text under 14
 | Answer pending | disabled "Check" |
 | Answer ready | `unit` "Check" |
 | After correct | `success` "Continue" |
-| After wrong | `danger`-tint sheet with `ink` "Try again" (clears the pick; the miss still goes to Warmup review) |
+| After wrong | compact `danger`-tint strip (§5.9): "Not quite" + the reason for the tapped option, no button. Tap another option directly, then Check (the miss still goes to Warmup review; hearts rules unchanged) |
 | Start a lesson or level | `unit` "Start" |
 
 - One filled button per screen. Secondary actions are `ghost` pills.
@@ -437,7 +437,8 @@ Built from §4/§5 parts with no new colours or components.
 - **Feedback sheet:** it rises from the bottom over the footer area.
   - Full width, radius 28 top, padding 20/24, background `success` tint or `danger` tint.
   - Row 1: the verdict (`title` 800 in tint text) on the left; a ghost "Why?" pill on the right.
-  - Row 2: a full-width button (`success` "Continue" / `ink` "Try again").
+  - Row 2: a full-width button (`success` "Continue"). Correct answers only.
+  - **Wrong answer = compact strip (Phase 19.4):** the same tint panel, but the reason for the tapped option is always visible (no "Why?" pill), followed by "Tap another answer, then Check." and no button; the tapped option stays red and struck-out options stay disabled. Tapping any remaining option dismisses the strip and enables Check. The strip never moves the options (bottom reserve rule below).
 - **No layout shift:** the scroll area always reserves bottom padding equal to the tallest footer state (footer + sheet), measured once.
 
 ### 5.10 Path nodes (v2 node circles; superseded on the unit board by §5.8 pedestals)
@@ -475,6 +476,12 @@ Built from §4/§5 parts with no new colours or components.
 
 ### 5.14 Backup & restore (v3)
 These live in the avatar menu as "Backup & restore" rows (Export, Restore, Repair app). Never put them as a link in a screen.
+
+### 5.15b Switch (Profile toggles, Phase 19.4)
+- A toggle row is a `tile-3d` button with `role="switch"` and `aria-checked`; the icon and text sit on the left, the **switch track** on the right.
+- Track 52×32, radius full, 2 px border. Off: `--surface-2` face, `--edge-strong` border, `--text-3` thumb. On: `--action` face and border, `--action-on` thumb.
+- Thumb 24 px, slides 20 px with `tactilePress` (`fadeQuick` under reduced motion). No "On/Off" text; the state is also in `aria-checked`.
+- The whole row (≥ 56 px tall) is the target, so the 52×32 track alone need not reach 44 px.
 
 ### 5.15 Course / unit header (v2 §5.10, re-coloured)
 - Unit pages use the §5.3 header (glow, eyebrow, `hero`, subtitle, illustration).

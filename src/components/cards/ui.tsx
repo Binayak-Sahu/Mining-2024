@@ -222,7 +222,7 @@ function useVerdictSound(show: boolean, ok: boolean) {
  * §5.7 row 1: the verdict word (`title` 800, tint text) with a ghost "Why?" pill that opens the existing
  * explanation inside the sheet. Correct verdicts scale 0.9 → 1.
  */
-function VerdictRow({ ok, title, why }: { ok: boolean; title: ReactNode; why?: ReactNode }) {
+function VerdictRow({ ok, title, why, strip = false }: { ok: boolean; title: ReactNode; why?: ReactNode; /** Compact wrong-answer strip (DESIGN §5.9): the reason is always visible, no "Why?" pill, no button below. */ strip?: boolean }) {
   const reduce = useReducedMotion();
   const [open, setOpen] = useState(false);
   return (
@@ -237,13 +237,19 @@ function VerdictRow({ ok, title, why }: { ok: boolean; title: ReactNode; why?: R
         >
           {title}
         </motion.div>
-        {why && (
+        {why && !strip && (
           <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} className="btn-3d btn-sm tone-ghost shrink-0">
             {open ? "Less" : "Why?"}
           </button>
         )}
       </div>
-      {why && open && <div className="t-secondary !text-fg mt-3 max-h-[40vh] overflow-y-auto">{typeof why === "string" ? nb(why) : why}</div>}
+      {why && !strip && open && <div className="t-secondary !text-fg mt-3 max-h-[40vh] overflow-y-auto">{typeof why === "string" ? nb(why) : why}</div>}
+      {strip && (
+        <>
+          {why && <div className="t-secondary !text-fg mt-2 max-h-[30vh] overflow-y-auto">{typeof why === "string" ? nb(why) : why}</div>}
+          <p className="t-secondary !text-danger-tint-text !font-bold mt-2">Tap another answer, then Check.</p>
+        </>
+      )}
     </div>
   );
 }
@@ -252,12 +258,12 @@ function VerdictRow({ ok, title, why }: { ok: boolean; title: ReactNode; why?: R
  * Verdict from inside a stage's content: portalled into the footer above its button, turning the footer into the
  * feedback sheet. The reason sits behind "Why?".
  */
-export function Feedback({ show, ok, title, children }: { show: boolean; ok: boolean; title: ReactNode; children?: ReactNode; compact?: boolean }) {
+export function Feedback({ show, ok, title, children, strip = false }: { show: boolean; ok: boolean; title: ReactNode; children?: ReactNode; compact?: boolean; strip?: boolean }) {
   const ctx = useContext(FeedbackSlot);
   useVerdictSound(show, ok);
   useVerdictTone(show, ok);
   if (!show || !ctx?.el) return null;
-  return createPortal(<VerdictRow ok={ok} title={title} why={children} />, ctx.el);
+  return createPortal(<VerdictRow ok={ok} title={title} why={children} strip={strip} />, ctx.el);
 }
 
 /** Class for a chunky answer tile (§5.2) in one of its states. */
@@ -315,12 +321,12 @@ export function nb(t: string): string {
 }
 
 /** Footer content for a verdict: the §5.7 sheet's verdict row (with "Why?") above its full-width button. */
-export function VerdictBar({ ok, title, why, children }: { ok: boolean; title: string; why?: ReactNode; children: ReactNode }) {
+export function VerdictBar({ ok, title, why, children, strip = false }: { ok: boolean; title: string; why?: ReactNode; children?: ReactNode; strip?: boolean }) {
   useVerdictSound(true, ok);
   useVerdictTone(true, ok);
   return (
     <div>
-      <VerdictRow ok={ok} title={title} why={why} />
+      <VerdictRow ok={ok} title={title} why={why} strip={strip} />
       {children}
     </div>
   );
