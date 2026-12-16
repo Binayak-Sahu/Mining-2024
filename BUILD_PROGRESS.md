@@ -570,3 +570,11 @@ Run `npm run audit:svg` after any diagram change.
 - UI: `src/components/exam/{DgmsHome,DgmsPaper,ExamSheets}.tsx`, route `src/app/exam/paper/[p]/page.tsx`; `Exam.tsx` gains the DGMS section (Quick exam logic untouched). DESIGN.md §5.8e.
 - Validator: each paper draws the default 75 with no repeats, valid answers and own-paper topics.
 - QA hook: with `strata-qa` = "1", `strata-qa-paper-seconds` shortens the clock (lock = a third).
+
+## Phase 19.6 — Performance + sound (2026-12-16)
+- Precache (plain build): 885 files, 26.57 MB stored, 6.35 MB gzipped → **868 files, 17.31 MB stored, 5.01 MB gzipped**. Base-path build: 17.56 MB / 5.02 MB. Owner budget = download size (≤ 10 MB): met.
+- `src/components/shell/AppShell.tsx`: one client boundary for the app frame (providers, SVG defs, top bar, `<main>`, bottom nav, PWA, effects, Inspector, toaster). `layout.tsx` keeps only the boot scripts. A law stop page went from 33.9 + 19.6 KB (html + txt) to 20.5 + 8.4 KB.
+- `/design-system/` is dev-only: `src/app/design-system/page.sandbox.tsx` + `pageExtensions` in `next.config.ts` (`next dev` or `STRATA_SANDBOX=1`).
+- `src/app/fonts/jetbrains-mono.css`: latin, latin-ext, greek only (cyrillic, cyrillic-ext, vietnamese dropped).
+- `scripts/precache-size.mjs`: read-only size report (stored + gzipped, groups, largest files).
+- Sound: synth kept (owner decision). No store, schema, page-address, service-worker or content change.
