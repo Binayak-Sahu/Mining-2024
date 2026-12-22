@@ -134,7 +134,7 @@ BUILD_PROGRESS.md         Phase-by-phase build log and decisions
   - `lesson#stage@screen` for flow predict, check and situation screens.
 
   Within each unit the correct option goes to the least-used slot. The validator prints the per-unit balance and fails if any slot holds more than 40 %, or if the correct option is the longest in more than 40 % of a unit's situation and check screens.
-- **Quote verification** (`scripts/verify-quotes.ts`, part of `npm run validate`): every quoted excerpt in `research/*.md` must be found in `research/cache/*.txt` (public domain), `research/cache/private/*.txt` (copyrighted, gitignored; `npm run fetch:sources`) or `sources/*.txt`. It also generates `src/content/excerpts.gen.ts` for the Source sheet.
+- **Quote verification** (`scripts/verify-quotes.ts`, part of `npm run validate`): every quoted excerpt in `research/*.md` must be found in `research/cache/*.txt` (public domain), `research/cache/private/*.txt` (copyrighted, gitignored; `npm run fetch:sources`) or `sources/*.txt`. It also generates `src/content/excerpts.gen.ts` for the Source sheet. Where a source text is missing (the deploy has no private cache), a quote is kept only if the committed `excerpts.gen.ts` already has it, identical, for the same lesson, reference and location; new or changed quotes are left out and listed under "NOT VERIFIED".
 - **Validator flow rules** now also require ≥ 1 situation per flow, matching `why`/options counts on situations, and a scene of ≤ 40 words.
 
 ### 6.2 State and persistence

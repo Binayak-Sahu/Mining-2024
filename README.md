@@ -19,7 +19,7 @@ NODE_PATH=$(npm root -g) npm run audit:svg   # measures every diagram for clippe
 One-time setup: **repo Settings → Pages → Build and deployment → Source: GitHub Actions**. The site is then served at `https://<user>.github.io/<repo-name>/`.
 
 ### Install on a phone (offline PWA)
-Open the site, then *Add to Home Screen* (iOS Safari) or *Install app* (Android Chrome). The service worker precaches the whole app (~3 MB), so lessons, simulations, the exam simulator and calculators all work offline. Use **Profile → Export / Import progress** (or the ⇄ icon in the header) to move progress between PC and phone.
+Open the site, then *Add to Home Screen* (iOS Safari) or *Install app* (Android Chrome). The service worker precaches the whole app (about 5 MB to download, 17.4 MB stored), so lessons, simulations, the exam simulator and calculators all work offline. Use **Profile → Export / Import progress** (or the ⇄ icon in the header) to move progress between PC and phone.
 
 Progress (XP, streak, hearts, Field Codex, spaced-repetition queue) is stored in the browser's `localStorage`.
 
@@ -34,7 +34,9 @@ Light (*Crisp Daylight*) and dark (*Underground Shift Mode*) themes. The header'
 | Lessons | 76 lessons + 11 Boss Exams, 409 interactive stages |
 | Expedition map | Duolingo-style winding path descending through 11 geological strata to the DGMS Command Level |
 | Simulations | 62 live SVG physics/engineering dioramas (free-play in the Sim Lab), with textures, animated airflow/cracks and on-canvas drag grips |
-| DGMS Exam Simulator | 385-question bank, timed 25-question papers, derivations, weak-unit analytics |
+| Exam practice | 385-question bank, timed 25-question papers, derivations, weak-unit analytics |
+| DGMS paper simulator | 3-hour papers (a), (b) and (c), drawn from 1,278 usable tagged questions (lessons, law books, statutes) |
+| Law books | OSH Code 2020, CMR 2017 and OSH (Central) Rules 2026: 226 stops, plus 17 sourced Management stops |
 | Field Calculators | Atkinson, pillar FoS, Kuz-Ram, PPV, BESR, dip & strike, pump/NPSH |
 | Statute register | 86 rules with citations and verification status |
 | Field Codex | 83 Swiss-style cheat sheets + verified formulas, searchable |
