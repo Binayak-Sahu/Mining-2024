@@ -47,8 +47,8 @@ export const GLOSSARY: GlossaryEntry[] = [
   { id: "topsoil", term: "Topsoil", aliases: [], plain: "The top layer of soil. It is saved, so plants can grow on the land again.", src: ["cmr-2017", "u5-nptel-smt2"] },
   { id: "shovel", term: "Shovel", aliases: ["shovels", "excavator"], plain: "A big digging machine with a bucket. Also called an excavator.", src: ["nptel-smt"] },
   { id: "dumper", term: "Dumper", aliases: ["dumpers"], plain: "A big mine truck that can tip out its own load.", src: ["nptel-smt"] },
-  { id: "haul-road", term: "Haul road", aliases: ["haul roads"], plain: "A road in or beside the pit, built for the dumpers.", src: ["nptel-smt"] },
-  { id: "berm", term: "Berm", aliases: ["berms"], plain: "A bank along the edge of a road or bench. It stops a vehicle from going over.", src: ["nptel-smt"] },
+  { id: "haul-road", term: "Haul road", aliases: ["haul roads"], plain: "A road into and out of the pit, built for the dumpers.", src: ["nptel-smt"] },
+  { id: "berm", term: "Berm", aliases: ["berms"], plain: "A bank along the edge of a road or bench, there to stop a vehicle going over.", src: ["nptel-smt"] },
   { id: "dump", term: "Dump", aliases: ["dumps"], plain: "The place where rock dug from above the coal is tipped. The law calls it a spoil bank.", src: ["nptel-smt", "cmr-2017"] },
   // u0-l6
   { id: "adit", term: "Adit", aliases: ["adits"], plain: "A level, or almost level, way into a mine from a hillside.", src: ["u2-nptel-ugdev"] },
@@ -60,7 +60,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   // u0-l9
   { id: "conveyor", term: "Conveyor", aliases: ["conveyors", "belt", "belts"], plain: "A long moving belt that carries coal.", src: ["niosh-minefires-ch2", "usbm-ic8506"] },
   { id: "crusher", term: "Crusher", aliases: ["crushers"], plain: "A machine that breaks big lumps into smaller ones.", src: ["nptel-smt"] },
-  { id: "siding", term: "Siding", aliases: ["sidings"], plain: "A side railway track where trains are loaded with the mine's coal.", src: ["dgms-circulars", "osh-code-2020"] },
+  { id: "siding", term: "Siding", aliases: ["sidings"], plain: "The railway track where trains are loaded with the mine's coal.", src: ["dgms-circulars", "osh-code-2020"] },
 ];
 
 const BY_ID = new Map(GLOSSARY.map((g) => [g.id, g]));

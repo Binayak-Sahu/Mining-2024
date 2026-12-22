@@ -17,13 +17,13 @@ const JOURNEY = { view: 1 };
 export const U0L9_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: `At ${name}, coal rides to the surface on one long moving belt. The belt is already full all day. Now a new machine digs coal twice as fast. How much more coal reaches the surface?`,
+    q: `At ${name}, coal rides to the surface on long moving belts. They are already full all day. Now a new machine digs coal twice as fast. How much more coal reaches the surface?`,
     options: ["Twice as much as before", "About half as much again", "No more than before"],
     answer: 2,
     why: [
       "Digging has doubled. But follow the coal: what must it travel on next?",
-      "That would need some spare room on the belt. Read again how full it is.",
-      "The belt was full, so the extra coal has to wait. A chain moves only as much as its slowest link.",
+      "That would need some spare room on the belts. Read again how full they are.",
+      "The belts were full, so the extra coal has to wait. A chain moves only as much as its slowest link.",
     ],
     concept: "The slowest link sets the pace",
     src: ["sccl-seminar-2010"],
@@ -31,19 +31,19 @@ export const U0L9_FLOW: FlowScreen[] = [
   {
     kind: "reveal",
     visual: { params: JOURNEY },
-    prompt: "One tonne is 1,000 kg, as heavy as twenty 50 kg sacks. Follow one tonne of coal from left to right. The picture is not to scale. Tap each pin.",
+    prompt: "One tonne is 1,000 kg, as heavy as twenty 50 kg sacks. Follow one tonne of coal from the face to the siding. The picture is not to scale. Tap each pin.",
     hotspot: { x: 61, y: 234, title: "Face", body: "The end of the tunnel, where coal is broken out of the coal layer. The journey starts here." },
     more: [
       { x: 178, y: 192, title: "Conveyor", body: "A long moving belt. It carries the coal up the incline, the sloping way out." },
       { x: 244, y: 100, title: "Crusher", body: "A machine that breaks big lumps into smaller ones." },
       { x: 330, y: 68, title: "Store", body: "Coal waits here until a train comes. This tall closed store is called a silo." },
-      { x: 288, y: 113, title: "Siding", body: "A side track where trains are loaded with the mine's coal." },
+      { x: 288, y: 113, title: "Siding", body: "A railway track where trains are loaded with the mine's coal." },
     ],
     src: ["niosh-minefires-ch2", "sccl-seminar-2010", "nptel-smt", "sccl-chp-jvr", "dgms-circulars", "cmr-2017"],
   },
   {
     kind: "explain",
-    text: "At the face (1), explosives break the coal loose, or a machine cuts it. Then it is loaded and carried a short way, often by an electric truck called a shuttle car. The car tips it where the belt begins (2).",
+    text: "At the face (1), explosives break the coal loose, or a machine cuts it. Then it is loaded and carried a short way, sometimes by a shuttle car, an electric truck. The car unloads it where the belt begins (2).",
     visual: { params: JOURNEY, bigPins: true, focus: [0, 1] },
     terms: ["face"],
     deeper: [
@@ -57,7 +57,7 @@ export const U0L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The belt is one long loop, turned by a motor at big rollers. The coal simply rides on top. One belt rarely does the whole trip. Each belt drops its coal on to the next, until the last one brings it up the incline.",
+    text: "The belt is one long loop, turned by a motor at big rollers. The coal simply rides on top. Usually there are several belts in a row. Each belt drops its coal on to the next, until the last one brings it up the incline.",
     visual: { params: JOURNEY, bigPins: true, focus: [1] },
     terms: ["incline"],
     src: ["usbm-ic8506", "niosh-minefires-ch2", "sccl-seminar-2010"],
@@ -68,7 +68,7 @@ export const U0L9_FLOW: FlowScreen[] = [
     options: ["Stop as well, at once", "Run on, so that no time is lost", "Run on at half speed until C is repaired"],
     answer: 0,
     why: [
-      "C cannot take the coal away. If A and B run on, coal piles up where they meet, so mines link the belts to stop together.",
+      "C cannot take the coal away. If A and B run on, coal piles up where B drops on to C. So the belts are linked to stop together.",
       "Think of the spot where B drops its coal on to C. Where would that coal go now?",
       "Half as much coal per minute would still arrive at C. And C is standing still.",
     ],
@@ -96,7 +96,7 @@ export const U0L9_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "How big is a store?",
-        text: "Plans from Singareni give an idea. One loading system had to fill trains of 3,600 to 4,000 tonnes, each in less than two hours. For a large opencast mine, the company planned a store of 21,000 tonnes. That is enough for five full trains. Its floor slopes so that coal slides out by itself on to belts below. Small and tall, or long and low, the idea is the same. A store cannot make a slow mine fast. Over a month, no more coal can leave than has come in. What it does is stop a short delay on one side from becoming a delay on the other.",
+        text: "Plans from Singareni give an idea. A tender asked for trains of 3,600 to 4,000 tonnes to be filled in under two hours each. For a large opencast mine, the company planned a store of 21,000 tonnes, about five full trains. Coal would slide down its sloping sides to openings, where feeders move it on to belts below. Tall or long, the idea is the same. A store cannot make a slow mine fast: over a long time, no more coal can leave than comes in. It stops a short delay on one side from becoming a delay on the other.",
         src: ["sccl-prewt-loading", "sccl-chp-jvr", "u5-nptel-smt2"],
       },
     ],
@@ -123,7 +123,7 @@ export const U0L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The last stop is the siding (1). At a modern plant, small samples are taken from the belt to check the quality. Each load is weighed, then dropped into a wagon. In India, trains mostly take coal far, and trucks take it short distances.",
+    text: "The last stop is the siding (1). In one Singareni plan, samples taken from the belt show the quality, and each load is weighed before it drops into a wagon. In India, trains mostly carry coal far, trucks short distances.",
     visual: { params: JOURNEY, bigPins: true, focus: [4] },
     terms: ["siding"],
     deeper: [
@@ -150,7 +150,7 @@ export const U0L9_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Belts can kill. In US coal mines from 1956 to 1966, most people killed by belts were pulled into the ends while cleaning them. So guards stay on. Never clean a moving belt. Cross only by a proper crossing. Pull cords stop the belt.",
+    text: "Belts can kill. In US coal mines from 1956 to 1966, most people killed by belts were pulled into the ends while cleaning them. So keep guards (covers) on. Never clean a moving belt. Cross only by a proper crossing. Pull cords stop it.",
     visual: { params: JOURNEY, bigPins: true, focus: [1] },
     terms: ["conveyor"],
     src: ["usbm-ic8506", "cmr-2017"],
@@ -163,13 +163,13 @@ export const U0L9_FLOW: FlowScreen[] = [
     claim: "I can scrape it out while it runs. Stopping costs us tonnes.",
     options: [
       "Let him scrape it, with another man ready at the pull cord",
-      "Have the belt stopped and locked off, then cleaned",
+      "Have the belt stopped and locked so nobody can start it, then cleaned",
       "Let him do it quickly, using a shovel with a long handle",
     ],
     answer: 1,
     why: [
       "The cord is for emergencies. By the time it is pulled, the roller may already have caught him.",
-      "Nobody may clean a machine in motion where it could hurt them. Locking the switch keeps others from starting it during the work.",
+      "The law bars cleaning a moving machine where it could hurt. Locking its switch, as a national safety conference advised, stops others restarting it during the work.",
       "A roller can grab the shovel, and the man holding it. The danger is the moving belt, not the time spent near it.",
     ],
     concept: "Stop, lock, then clean",

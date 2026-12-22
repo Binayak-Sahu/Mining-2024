@@ -9,9 +9,9 @@ export const U0L5: Lesson = {
   nextUp: "u0-l6",
   fromZero: true,
   shiftTask: {
-    look: "Ask for the plan of an opencast mine, or go to its approved viewing point with someone from the mine. Count the benches and find the haul road and the dump.",
+    look: "With the mine manager's permission, go with someone from the mine to a safe viewing place, or ask to see the mine plan. Count the benches and find the haul road and the dump.",
     why: "Once you can see benches, road and dump, you can tell which step of the work each machine is doing.",
-    safety: "stay behind the fence. Never walk on a haul road, stand under a bench front, or go near a working machine.",
+    safety: "stay with your guide. Never walk on a haul road, stand under a bench front, or go near a working machine.",
   },
   stages: [
     {
@@ -25,11 +25,11 @@ export const U0L5: Lesson = {
       sim: "u0-opencast",
       simParams: { s: 4 },
       hotspots: [
-        { x: 290, y: 147, title: "Flat top of a bench", body: "Machines stand and drive here." },
-        { x: 251, y: 147, title: "Steep front of a bench", body: "The side of the step. Never stand under it: stones can fall." },
+        { x: 290, y: 143, title: "Flat top of a bench", body: "Machines stand and drive here." },
+        { x: 232, y: 147, title: "Steep front of a bench", body: "The side of the step. Never stand under it: stones can fall." },
         { x: 296, y: 84, title: "Shovel", body: "Digs into the heap of broken rock and fills the dumper." },
         { x: 262, y: 84, title: "Dumper", body: "A big truck that tips out its own load." },
-        { x: 140, y: 136, title: "Haul road", body: "The road the dumpers use to leave the pit and come back." },
+        { x: 176, y: 149, title: "Haul road", body: "The road the dumpers use to leave the pit and come back." },
         { x: 230, y: 108, title: "Berm", body: "A strong bank at the edge, to hold back a dumper that loses control." },
       ],
       drawers: [],
@@ -41,7 +41,7 @@ export const U0L5: Lesson = {
           "Order of work: topsoil off, drill, blast, load, haul, dump",
           "Topsoil is stacked separately and used to cover the reclaimed land (CMR 2017, Reg. 108(1))",
           "Shovel (excavator) loads; dumper carries and tips; the haul road has berms at its edges and drains",
-          "Before a blast: warning given and everyone within 500 m in proper shelter (CMR 2017, Reg. 196(2)); after it, nobody enters until the place is declared safe (Reg. 203)",
+          "Before a blast: warning given and everyone within 500 m in proper shelter (CMR 2017, Reg. 196(2)); after it, no one else enters until the place is declared safe (Reg. 203)",
           "Blind spots of a dumper: in front, on one side and behind. Stay well clear",
           "Never stay under a bench front or at the foot of a dump in use",
           "Backfilling: overburden goes back into the part where the coal has been taken out",

@@ -58,6 +58,9 @@ const Clip = () => (
   </clipPath>
 );
 
+/** The bank at a tipping edge: it stops the dumper's back wheels. */
+const Stop = ({ y }: { y: number }) => <polygon points={pts([[32, y], [36, y - 8], [40, y]])} style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />;
+
 /** Coal in the ground, right (and left) of the pit, and the floor rock under everything. */
 function Ground({ x, left = true }: { x: number; left?: boolean }) {
   return (
@@ -123,12 +126,13 @@ function Refill() {
       <g clipPath="url(#u0-oc-clip)">
         <rect x={0} y={0} width={400} height={VH} style={{ fill: SURFACE }} />
         <Ground x={352} left={false} />
-        <polygon points={pts([[0, 150], [44, 150], [178, FLOOR], [0, FLOOR]])} fill={GREYS.light} style={line} strokeWidth={1.5} />
+        <polygon points={pts([[0, 150], [40, 150], [178, FLOOR], [0, FLOOR]])} fill={GREYS.light} style={line} strokeWidth={1.5} />
         <path d="M60 158 l7 -4 6 5 -6 5 z M84 178 l6 -5 7 4 -4 7 z M112 200 l7 -4 6 5 -7 5 z" fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />
+        <Stop y={150} />
         <rect x={352} y={G} width={48} height={7} style={{ fill: U.mid }} />
         <polyline points={pts(right(352).slice(0, 11))} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
       </g>
-      <Dumper x={24} y={150} tip={38} />
+      <Dumper x={18} y={150} tip={38} />
       <Shovel x={282} y={LEV[0]} />
       <T x={24} y={238} fill={ON_LIGHT} weight={700}>
         Loose rock
@@ -179,14 +183,17 @@ export const opencastSim: SimDef = {
           <polygon points={pts([[112, G], [edge, G], [edge, LEV[0]], [232, FLOOR], [112, FLOOR]])} fill={GREYS.light} />
           <polyline points={pts(ROAD)} fill="none" stroke={ON_LIGHT} strokeWidth={11} strokeLinejoin="round" />
           <polyline points={pts(ROAD)} fill="none" style={{ stroke: U.light }} strokeWidth={8} strokeLinejoin="round" />
+          {/* the bank along the drop side of the road */}
+          <polyline points={pts([[116, 111], [222, 137]])} fill="none" style={{ stroke: U.deep }} strokeWidth={3.5} strokeLinecap="round" />
           <Ground x={edge} />
-          {s > 0 && <polygon points={pts([[0, 60], [40, 60], [76, G], [0, G]])} fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
+          {s > 0 && <polygon points={pts([[0, 70], [40, 70], [80, G], [0, G]])} fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
           {s > 0 && <polygon points={pts([[84, G], [92, s === 1 ? 88 : 82], [101, s === 1 ? 88 : 82], [109, G]])} style={{ fill: U.mid, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />}
           <rect x={s === 0 ? 318 : soilFrom} y={G} width={90} height={7} style={{ fill: U.mid }} />
           <polyline points={pts(LEFT.slice(0, 11))} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
           <polyline points={pts([...right(edge).slice(0, 11), [FX[0], FLOOR]])} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
-          <polygon points="232,130 237,121 242,130" style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
-          {s === 6 && <path d="M46 63 l7 -3 5 5 -6 4 z M59 82 l6 -4 6 4 -5 5 z" fill={GREYS.light} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
+          <polygon points="232,130 238,116 244,130" style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
+          {s === 6 && <Stop y={70} />}
+          {s === 6 && <path d="M46 72 l7 -4 5 5 -6 4 z M61 84 l6 -4 6 4 -5 5 z" fill={GREYS.light} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
           {s === 2 &&
             [326, 335, 344].map((x, i) => (
               <line key={x} x1={x} x2={x} y1={G + 1} y2={i === 2 ? 118 : 128} style={{ stroke: ON_LIGHT }} strokeWidth={3} />
@@ -218,7 +225,7 @@ export const opencastSim: SimDef = {
           </>
         )}
         {s === 5 && <Dumper x={176} y={115} load turn={13} />}
-        {s === 6 && <Dumper x={20} y={60} tip={38} />}
+        {s === 6 && <Dumper x={18} y={70} tip={38} />}
         {s > 0 && (
           <T x={70} y={70} fill={INK} weight={700}>
             Dump

@@ -36,7 +36,7 @@ export const U0L5_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "How high and how wide is a bench?",
-        text: "In a mine worked by machines, benches in coal and hard rock may not be higher than the digging machine can dig or reach. Think about why. If the wall were taller than the reach of the shovel, nobody could pull down loose rock near the top. The flat part must be wider than the widest machine working on it. The size of the mine's trucks and the height of the bench count too. Before such a mine starts, a scientific study decides how it is to be worked and how steep its sides may be. The Chief Inspector can order or allow other sizes in writing. Soft ground, such as soil and clay, has a rule of its own.",
+        text: "In a mine worked by machines, benches in coal and hard rock may not be higher than the digging machine can dig or reach. Why? If the wall were taller than the reach of the shovel, the machine could not reach loose rock near the top. The flat part must be wider than the widest machine working on it. The size of the mine's trucks and the height of the bench count too. Before such a mine starts, a scientific study decides how it is to be worked and how steep its sides may be. The Chief Inspector can order or allow other sizes in writing. Soft ground, such as soil and clay, has a rule of its own.",
         src: ["cmr-2017"],
       },
     ],
@@ -50,21 +50,21 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Under the soil comes rock. If it is weak, a machine can dig it straight away. Strong rock must be broken first. So a drill makes a row of holes, down into the bench. The holes are there to carry explosive deep into the rock.",
+    text: "Under the soil comes rock. If it is very weak, a machine can dig it straight away. Strong rock must be broken first. So a drill makes holes down into the bench. They carry explosive deep into the rock.",
     visual: { params: { s: 2 } },
     terms: ["bench"],
     src: ["nptel-smt", "u4-nptel-smt-db"],
   },
   {
     kind: "explain",
-    text: "The holes are filled with explosive and fired. The blast turns solid rock into a loose heap. First, a warning is given, and everyone within 500 m must be under proper shelter. Nobody goes back in until the place is checked and declared safe.",
+    text: "Explosive goes into the holes. A warning is given, and everyone within 500 m takes proper shelter. Then the blast turns solid rock into a loose heap. Others stay out until the blaster, the shotfirer, has checked it and declared it safe.",
     visual: { params: { s: 3 } },
     src: ["u4-nptel-smt-db", "cmr-2017"],
   },
   {
     kind: "check",
     q: "The holes are drilled in strong rock. The shovel, a big digging machine, is waiting. What has to come next?",
-    options: ["Fill the holes with explosive and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
+    options: ["Load the holes with explosive and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
     answer: 0,
     why: [
       "Drill, blast, then dig. Everyone takes shelter before the firing. After it, the shovel finds a loose heap it can pick up.",
@@ -89,7 +89,7 @@ export const U0L5_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Who may use the haul road, and what keeps it safe",
-        text: "Indian rules for haul roads in coal mines do not allow people on foot, or on two wheels, to travel on them. Light vehicles such as jeeps should have a separate road. Where a road stands higher than the ground around it, it must have a strong wall or bank along it. A line of loose mud or overburden tipped there does not count as one. Each road also needs drains on one side, because water washes the fine material out of the road and spoils it. In dry weather the road is sprinkled with water for the opposite reason: wheels and wind raise dust from it.",
+        text: "Indian rules for haul roads in coal mines do not allow people on foot, or on two wheels, to travel on them. Light vehicles are to have a separate road. Where that can't be done, set places are marked for turning out, crossing and waiting. Where a road stands higher than the ground around it, it must have a strong wall or bank along it. A line of loose mud or overburden tipped there does not count as one. Each road also needs a drain along one side, because water washes sand out of the road and spoils it. Roads are also sprinkled, because wheels and wind raise dust. The Regional Inspector may permit differences in special conditions.",
         src: ["gsr-976-2018", "nptel-smt", "u5-nptel-smt2"],
       },
     ],
@@ -97,15 +97,15 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "At the dump, the dumper tips its load and drives back for more. Only overburden goes there. Coal is carried separately, for example to the plant. Never go to the foot of a dump in use: rock can slide or roll down.",
+    text: "The dumper tips its load at the dump and goes back for more. Rock from above the coal goes there, not the coal. Never go to the foot of a dump in use: rock can slide or roll down.",
     visual: { params: { s: 6 } },
-    terms: ["dump", "overburden"],
+    terms: ["dump"],
     src: ["nptel-smt", "cmr-2017"],
   },
   {
     kind: "misconception",
     claim: "A dumper driver sits high up, so he can see everyone around him.",
-    truth: "He cannot. On a big dumper studied in the USA, the biggest areas hidden from the driver were in front, on the right side and behind. Such hidden places are called blind spots. A person standing there may not be seen at all.",
+    truth: "He cannot. On a big dumper studied in the USA, the main areas hidden from the driver were in front, on the right side and behind. Such hidden places are called blind spots. A person standing there may not be seen at all.",
     visual: { sim: "u0-opencast", params: { s: 7 } },
     terms: ["dumper"],
     src: ["niosh-ri9672"],
@@ -116,8 +116,8 @@ export const U0L5_FLOW: FlowScreen[] = [
     options: ["Walk up behind it and knock on the body", "Stand close on the right side and wave until he sees you", "Stay well clear until he has stopped and signals you"],
     answer: 2,
     why: [
-      "Behind a reversing machine is the worst place. In a US study of deaths linked to blind spots, about two in three happened there.",
-      "Close to the right side is a blind spot too. He may not see your hand.",
+      "In a US study of blind-spot deaths, about two in three involved the hidden area behind a reversing machine.",
+      "The right side can be hidden too. On the truck studied, it was a main blind spot. He may not see your hand.",
       "He must have a clear view behind and sound a warning before he reverses. You help by never being there.",
     ],
     concept: "Keep out of blind spots",
@@ -131,7 +131,7 @@ export const U0L5_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Some may stay there. But water keeps running down to the lowest place it can find.",
-      "A small pit called a sump collects it, and pumps lift it out. In the rains, many mines prefer to work the upper benches.",
+      "A pit called a sump collects it, and pumps lift it out. In the rains, many mines prefer to work the upper benches.",
       "You cannot count on that. Without pumping, a mine can be flooded.",
     ],
     concept: "A pit collects water",
@@ -164,7 +164,7 @@ export const U0L5_FLOW: FlowScreen[] = [
     ],
     answer: 2,
     why: [
-      "A helmet cannot stop a big rock. The danger is the place, so he has to leave it.",
+      "A helmet may not save him from a falling rock. The danger is the place, so he has to leave it.",
       "When a stone falls, there may be no time to move. Watching does not make the place safe.",
       "Fresh stones and rain are both warnings. Keep others out too. An overman sees that bench sides are cleared of loose rock.",
     ],

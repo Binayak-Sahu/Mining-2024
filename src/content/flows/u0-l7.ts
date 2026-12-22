@@ -171,7 +171,7 @@ export const U0L7_FLOW: FlowScreen[] = [
     ],
     answer: 0,
     why: [
-      "Nobody may stay where a stopped fan leaves no air. Except to restore it, people return only after an appointed, competent person declares the place safe.",
+      "Nobody may stay in a place that depends on a stopped fan. Except to restore the air, people return only after an appointed, competent person declares it safe.",
       "Two people need fresh air just as much as ten. Gas may be gathering while they load.",
       "The air is going bad while you wait. And a restarted fan does not prove the place is safe: it must be checked first.",
     ],

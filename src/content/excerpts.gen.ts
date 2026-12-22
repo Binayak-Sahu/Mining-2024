@@ -2523,6 +2523,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "in bedded deposits mostly we go for the backfilling of the void area",
         "location": "Lecture 5"
+      },
+      {
+        "excerpt": "with the facility to discharge the load automatically",
+        "location": "Lecture 29"
       }
     ],
     "nptel-fuels-m2l8": [
@@ -2681,6 +2685,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "inspections may be necessary during periods of",
         "location": "Tension cracks"
+      },
+      {
+        "excerpt": "Fresh rubble at the toe or on the pit floor is a",
+        "location": "Rubble at the Toe"
       }
     ],
     "cmr-2017": [
@@ -2730,7 +2738,11 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "sides of benches are kept properly dressed",
-        "location": "Reg. 61(6)(a)"
+        "location": "Reg. 47(6)(a)"
+      },
+      {
+        "excerpt": "shall before any other person enters the place, make a careful",
+        "location": "Reg. 203(1) proviso"
       }
     ],
     "u5-nptel-smt2": [
@@ -2971,6 +2983,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "no such system shall be put in use except with the permission in writing",
         "location": "Reg. 97(7) proviso"
+      },
+      {
+        "excerpt": "shall travel by the travelling roadway",
+        "location": "Reg. 93(3)"
       }
     ],
     "sccl-seminar-2010": [
@@ -2992,6 +3008,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "15 chair car & 23 chair lift systems are in use",
+        "location": "Man-riding paper"
+      },
+      {
+        "excerpt": "set for 610mm rail gauge",
         "location": "Man-riding paper"
       }
     ],
@@ -3263,10 +3283,6 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "to open flames, explosives, and electrical sparking",
         "location": "Ch. 1, p. 6"
-      },
-      {
-        "excerpt": "The thickness of such layers can be less than 12 in",
-        "location": "Ch. 2, methane layers"
       }
     ],
     "dgms-circulars": [
@@ -3297,6 +3313,12 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "water collected in sumps and pumped out",
         "location": "Haulage roads"
+      }
+    ],
+    "niosh-ic9486-ch2": [
+      {
+        "excerpt": "The thickness of such layers can be less than 12 in",
+        "location": "Ch. 2, methane layers"
       }
     ]
   },

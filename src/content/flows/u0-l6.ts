@@ -66,7 +66,7 @@ export const U0L6_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "A long walk before the work begins",
-        text: "Walking down is easy. Walking back up after a shift is not. So where an incline is long, or the walk is very tiring, Indian law wants a proper system to carry people, approved by the Chief Inspector of Mines. One kind is the chair lift: single seats hang on a moving rope, much like a small ropeway. Another is the chair car, which runs on rails. Singareni, a coal company in southern India, began using such systems in 1990. It expects people to reach the face fresher. One of its mines, VK 7 Incline, has five openings in all: two inclines and three shafts. So a mine can mix the kinds.",
+        text: "Walking down is easy. Walking back up after a shift is not. So where an incline is long, or the walk is very tiring, Indian law wants a proper system to carry people, approved by the Chief Inspector of Mines. One kind is the chair lift: single seats hang on a moving rope, much like a small ropeway. Another is the chair car, which runs on rails. Singareni, a coal company in southern India, began using such systems in 1990. It expects people to reach their work fresher. One of its mines, VK 7 Incline, has five openings in all: two inclines and three shafts. So a mine can mix the kinds.",
         src: ["cmr-2017", "sccl-seminar-2010"],
       },
     ],
@@ -160,7 +160,7 @@ export const U0L6_FLOW: FlowScreen[] = [
     claim: "They are going up anyway. I will hold on tight.",
     options: [
       "Let him ride up this once, if he sits low and holds on tight",
-      "Stop the start, get him off, and send him by the walking road",
+      "Stop the haul, get him off, and send him by the walking road",
       "Tell the engine driver to pull slowly this time",
     ],
     answer: 1,
