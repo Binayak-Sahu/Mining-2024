@@ -76,7 +76,7 @@ export const U0: Unit = {
           sim: "u0-minelife",
           start: { s: 1 },
           goal: { text: "Find the step that turns drill holes and drawings into a way in for people", test: (p) => Math.round(p.s) === 3 },
-          insight: "Boreholes reach the coal in step 1, but they are made only for looking. People need a shaft, an incline or an open cut. Making that way in is called opening the mine.",
+          insight: "Boreholes reach the coal in step 1, but these were made for looking. People need a shaft, an incline or an open cut. Making that way in is called opening the mine.",
           concept: "Opening means making a way in",
         },
         {
@@ -105,9 +105,9 @@ export const U0: Unit = {
       nextUp: "u0-l1",
       fromZero: true,
       shiftTask: {
-        look: "Ask to see your mine's plan. Find the arrow or figures that show the dip, and one fault, if there is any.",
+        look: "Ask to see your mine's plan, which is its map. Find where it shows the dip, and one fault, if there is any.",
         why: "Dip tells you where water will run. A fault tells you where the seam jumps and the roof may be weak.",
-        safety: "use the plan, not the ground. If you ever meet broken rock underground, keep back and tell your overman or sirdar.",
+        safety: "use the plan, not the ground. If you see a break or a cracked roof underground, keep back and tell your sirdar or overman, the officials in charge of your area.",
       },
       stages: [
         {
@@ -138,7 +138,7 @@ export const U0: Unit = {
               "Undisturbed layers: the lower one is older",
               "Overburden: all the soil and rock above the coal",
               "Dip: the angle between a tilted layer and the level; water runs down the dip",
-              "Fault: a break where one side has moved; the seam goes on higher or lower",
+              "Fault: a break where one side has moved; the seam goes on, usually higher or lower",
               "Washout: a place where an ancient river cut the coal away",
               "Borehole depths: steady change hints at dip, a jump hints at a fault",
             ],
@@ -150,7 +150,7 @@ export const U0: Unit = {
           flowSummary: [
             "Swamp plants became peat. Burial, heat and time made it coal. Lesson 1.1, Coal Genesis, Rank & Macerals, goes deeper.",
             "Coal lies in a seam between rock layers. The soil and rock above it is the overburden.",
-            "Dip tilts a seam and a fault breaks it. Unit 1 teaches how both are measured.",
+            "A tilted seam has a dip. A fault breaks a seam and shifts it. Unit 1 teaches how both are measured.",
           ],
           viva: U0L3_VIVA,
         },
@@ -162,9 +162,9 @@ export const U0: Unit = {
           start: { T: 0, F: 0 },
           goal: {
             text: "Use some tilt and a slip of at least 10 m, so that the coal at hole B is 150 m deep (149 to 151 m)",
-            test: (p, o) => p.T > 0 && p.F >= 10 && o.b >= 149 && o.b <= 151,
+            test: (p, o) => p.T > 0 && p.F >= 10 && Math.round(o.b) >= 149 && Math.round(o.b) <= 151,
           },
-          insight: "Tilt and slip both made hole B deeper, and many mixtures give the same 150 m. Two holes cannot tell dip from a fault. That is why more boreholes are drilled in between.",
+          insight: "Tilt and slip both made hole B deeper, and many mixtures give the same 150 m. Two holes cannot tell dip from a fault. That is one reason more boreholes are drilled in between.",
           concept: "Two holes cannot tell dip from a fault",
         },
         {
@@ -176,10 +176,10 @@ export const U0: Unit = {
             { text: "Peat is a kind of hard rock.", truth: false, why: "Peat is soft, wet and spongy. Pressure, heat and time turn it into coal." },
             { text: "In undisturbed layers, the lower seam is older.", truth: true, why: "Each layer is laid on top of one that is already there." },
             { text: "Overburden is the rock below the seam.", truth: false, why: "It is the soil and rock above the coal. The rock below is the floor." },
-            { text: "Dip is the angle between a tilted seam and level ground.", truth: true, why: "A flat seam has no dip. Water runs down the dip." },
+            { text: "Dip is the angle between a tilted seam and a level line.", truth: true, why: "A flat seam has no dip. Water runs down the dip." },
             { text: "At a fault, the seam has ended for good.", truth: false, why: "One side has slipped. The seam usually goes on higher or lower." },
             { text: "The roof near a fault can be weak.", truth: true, why: "The rock there is often cracked, and blocks can fall." },
-            { text: "In a washout, an ancient river has cut into the coal.", truth: true, why: "Sand filled the gap, so miners find sandstone where coal should be." },
+            { text: "In a washout, an ancient river has cut into the coal.", truth: true, why: "Often sand filled the gap, so miners find sandstone where coal should be." },
           ],
           concept: "Coal and rock layers",
         },

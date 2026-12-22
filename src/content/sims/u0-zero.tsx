@@ -160,7 +160,7 @@ export const layersSim: SimDef = {
     );
     if (p.form === 1 || p.form === 2) {
       const early = p.form === 1;
-      const peatT = early ? 160 : 216;
+      const peatT = early ? 160 : 206;
       const peatB = early ? 206 : 238;
       return (
         <g>
@@ -173,7 +173,7 @@ export const layersSim: SimDef = {
               <g>
                 <rect x={0} y={66} width={400} height={50} fill={GREYS.light} />
                 <rect x={0} y={116} width={400} height={50} fill={GREYS.mid} />
-                <rect x={0} y={166} width={400} height={50} fill={GREYS.light} />
+                <rect x={0} y={166} width={400} height={40} fill={GREYS.light} />
               </g>
             )}
             <rect x={0} y={peatT} width={400} height={peatB - peatT} style={{ fill: U.mid }} />
@@ -202,7 +202,7 @@ export const layersSim: SimDef = {
               </T>
             </>
           )}
-          <T x={24} y={early ? 189 : 264} fill={ON_LIGHT} weight={700}>
+          <T x={24} y={early ? 189 : 228} fill={ON_LIGHT} weight={700}>
             {early ? "Peat" : "Peat, squeezed thin"}
           </T>
         </g>

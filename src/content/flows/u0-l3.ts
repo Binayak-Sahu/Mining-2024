@@ -15,11 +15,11 @@ const BROKEN = { T: 0, F: 20 };
 export const U0L3_FLOW: FlowScreen[] = [
   {
     kind: "predict",
-    q: `A drill goes down at ${name}. For ${depth} m it brings up only rock. Then it brings up coal. What was that coal, long ago?`,
+    q: `A drill goes down at ${name}. For ${depth} m it brings up only soil and rock. Then it brings up coal. What was that coal, long ago?`,
     options: ["Melted rock that cooled and turned black", "Plants that died in a swamp", "Ash left by huge forest fires"],
     answer: 1,
     why: [
-      "Some rocks do form that way. Coal burns because it is made from something that was once alive.",
+      "Some rocks do form that way. But coal can burn, and what burns in it came from living plants.",
       "Coal began as dead plants. They piled up in wet ground and were buried.",
       "Ash is what remains after the part that burns is gone. Coal still has that part.",
     ],
@@ -34,7 +34,7 @@ export const U0L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Dead leaves in a garden are gone in a year or two. Why did the swamp plants not disappear?",
+    q: "Dead leaves in a garden soon rot away. Why did the swamp plants not disappear?",
     options: ["Swamp plants were too hard to rot", "The swamp was too cold for rotting", "Water kept most of the air away"],
     answer: 2,
     why: [
@@ -47,19 +47,19 @@ export const U0L3_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Then a river floods the swamp and drops mud and sand on the peat. More follows, layer on layer. The load squeezes the peat, and deeper down it is hotter. Over millions of years, pressure and heat turn the soft peat into hard coal.",
+    text: "Then a river floods the swamp and drops mud and sand on the peat. More follows, layer on layer. The load squeezes the peat, and deeper down it is hotter. Over millions of years, this turns soft peat into harder, denser coal.",
     visual: { params: { form: 2 } },
     terms: ["peat"],
     src: ["usgs-c1143", "u1-niosh-ic9466", "u1-nptel-fuels-l1"],
   },
   {
     kind: "explain",
-    text: "The mud and sand became rock too: shale and sandstone. So coal lies between layers of rock, like the filling in a sandwich. If the swamp comes back later, another layer of coal can form above. A layer of coal is called a seam.",
+    text: "The mud and sand became rock too: shale from mud, sandstone from sand. So coal lies between rock layers, like a sandwich filling. If the swamp returns, another coal layer can form above. A layer of coal is called a seam.",
     visual: { params: FLAT, bigPins: true, focus: [1] },
     deeper: [
       {
-        title: "Why the ground had to sink",
-        text: "A thick layer of peat needs luck. The swamp must stay wet for thousands of years. If the land rises, the swamp dries out and the plants rot. If the sea or a river drowns it too soon, the plants stop growing. The best place is land that is stable or sinks slowly, at about the speed the peat grows. Then new plants always stand on top of old ones. When a flood finally wins, mud covers everything and that layer is finished. If the water later becomes shallow again, a new swamp can start on top. That is one way to get several seams, one above another, with rock between them.",
+        title: "Why the land had to stay steady",
+        text: "A thick layer of peat needs luck. The swamp must stay wet for thousands of years. If the land rises, the swamp dries out and the plants rot. If the sea or a river drowns it too soon, the plants stop growing. The best place is land that is stable or sinks slowly. There, new plants can keep piling up on old ones. When a flood finally wins, mud covers everything and that layer is finished. If the water later becomes shallow again, a new swamp can start on top. That is one way to get several seams, one above another, with rock between them.",
         src: ["usgs-c1143", "u1-niosh-ic9466", "u1-nptel-fuels-l1"],
       },
     ],
@@ -83,18 +83,17 @@ export const U0L3_FLOW: FlowScreen[] = [
     kind: "reveal",
     prompt: `This is the ground at ${name}, cut from the side. Holes A and B were drilled down to ${seam}. Tap each pin.`,
     visual: { params: FLAT },
-    hotspot: { x: 200, y: 110, title: "Overburden", body: `All the soil and rock above the coal. Here it is ${depth} m thick. The name fits: it is the burden lying over the coal.` },
+    hotspot: { x: 200, y: 110, title: "Overburden", body: `All the soil and rock above the coal. Here it is ${depth} m thick. An easy way to remember it: it is the burden lying over the coal.` },
     more: [
       { x: 270, y: 184, title: "Seam", body: `${seam}, the layer of coal. It is ${seamThickness} m thick. The picture draws it thicker.` },
       { x: 130, y: 164, title: "Roof rock", body: "The layer just above the seam. When coal is taken from under it, this rock becomes the roof over your head." },
       { x: 130, y: 205, title: "Floor rock", body: "The layer just below the seam. You will stand on it." },
     ],
-    terms: ["roof"],
     src: ["nptel-smt", "nptel-fuels-m2l8", "niosh-minefires-ch2", "u1-niosh-ic9466"],
   },
   {
     kind: "explain",
-    text: "The layers were laid flat. Later, huge forces in the earth can tilt them, like lifting one end of a table. The angle between a tilted seam and level ground is its dip. Now the coal at B is deeper, with more overburden above it.",
+    text: "The layers were laid flat. Later, huge forces can tilt them, like lifting one end of a table. The angle between a tilted seam and a level line is its dip. Now the coal at B is deeper, with more overburden above it.",
     visual: { params: TILTED },
     terms: ["seam", "overburden"],
     src: ["u1-usbm-ic9370"],
@@ -118,15 +117,15 @@ export const U0L3_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Finding faults before you meet them",
-        text: "Nobody can see a fault 100 m down. But boreholes give hints. Say the coal gets deeper by about the same amount from hole to hole. That looks like dip. If the depth suddenly jumps between two holes, there may be a fault between them. At one Singareni mine, 15 faults were worked out from the boreholes and the tunnels already dug. Even so, two faults nobody expected turned up later, during mining. Small faults slip easily between holes. So a mine's plan of the ground gets better as the mine goes on, and the people underground help to improve it.",
-        src: ["sccl-seminar-2010", "u1-usbm-ic9370"],
+        text: "From the surface, nobody can see a fault 100 m down. But boreholes give hints. Say the coal gets deeper by about the same amount from hole to hole. That looks like dip. If the depth suddenly jumps between two holes, there may be a fault between them. At one Singareni mine, boreholes and tunnels showed 15 faults. In one part of it, miners also ran into two faults they had not expected. Small faults slip easily between holes. So a mine's plan of the ground gets better as the mine goes on, and the people underground help to improve it.",
+        src: ["sccl-seminar-2010", "u1-usbm-ic9370", "u1-niosh-ic9466"],
       },
     ],
     src: ["u1-usbm-ic9370"],
   },
   {
     kind: "check",
-    q: "Four holes stand in a line, 100 m apart. They meet the same seam at 120 m, 125 m, 130 m and 160 m. What is the best guess?",
+    q: "Four holes stand in a line on level ground, 100 m apart. They meet the same seam at 120 m, 125 m, 130 m and 160 m. What is the best guess?",
     options: ["A steady dip through all four holes", "A gentle dip, then a fault before the last hole", "A flat seam, with one hole measured wrongly"],
     answer: 1,
     why: [
@@ -141,8 +140,8 @@ export const U0L3_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "A seam is like a sheet of paper: flat, whole and equally thick everywhere.",
-    truth: "It may dip or be cut by a fault. In places, an ancient river washed the peat away and left sand, so there is sandstone where coal should be. That gap is called a washout.",
-    terms: ["dip", "fault", "peat"],
+    truth: "It may dip or be cut by a fault. In places, an ancient river cut into the coal and left sand, so there is sandstone where coal should be. That gap is called a washout.",
+    terms: ["fault"],
     src: ["u1-usbm-ic9370", "u1-niosh-ic9466"],
   },
   {
@@ -150,17 +149,17 @@ export const U0L3_FLOW: FlowScreen[] = [
     role: "Overman",
     scene: `You are the overman of this part of ${seam}. The coal suddenly ends at a wall of broken rock. No fault is marked on the plan.`,
     claimBy: "A miner",
-    claim: "The seam is finished. Let us go and look for the other side.",
+    claim: "Let us dig into that rock right now and find the coal.",
     options: [
       "Agree, and dig on to find the coal quickly",
-      "Agree that it is finished, and close the place for good",
-      "Keep people back, make the roof safe, and have the break put on the plan",
+      "Say the seam is finished, and close the place for good",
+      "Fence it off, report it, make the roof safe, and get the break onto the plan",
     ],
     answer: 2,
     why: [
-      "Rock around a fault is often cracked, and blocks can fall. Nobody goes in until the roof is safe.",
-      "A fault moves the seam, it does not end it. How far it moved has to be measured first.",
-      "The roof near a fault is often weak. And the plan must show each fault, with how far and which way it moved.",
+      "Rock around a fault is often cracked, and blocks can fall. Make the roof safe first, and watch for gas and water.",
+      "A fault usually moves the seam rather than ending it. How far it moved must be worked out before anyone gives up on it.",
+      "The roof near a fault is often weak. Your seniors must know, and the plan must show each fault, with how far and which way it moved.",
     ],
     concept: "At a fault: safety first, then the plan",
     terms: ["overman", "fault"],
@@ -171,7 +170,7 @@ export const U0L3_FLOW: FlowScreen[] = [
 export const U0L3_VIVA: Viva = {
   q: "Someone hands you a piece of coal and asks: where did this come from, and why was it in a layer?",
   points: [
-    { text: "Plants died in a swamp, and water kept them from rotting away. They became peat.", screen: 1 },
+    { text: "Plants died in a swamp, and water slowed their rotting. They became peat.", screen: 1 },
     { text: "Mud and sand buried the peat. Pressure, heat and time made coal.", screen: 3 },
     { text: "The mud and sand became rock, so coal lies in a layer, called a seam.", screen: 4 },
     { text: "The rock and soil above the seam is the overburden.", screen: 6 },

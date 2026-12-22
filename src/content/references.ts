@@ -1443,7 +1443,7 @@ export const REFS: Record<string, Reference> = {
     accessed: "2026-12-22",
     tier: 2,
     licence: "copyright",
-    where: "Underground mining: room and pillar, conventional cycle, pp. 4–5",
+    where: "Surface mining: overburden; underground mining: room and pillar, conventional cycle, pp. 4–5",
   },
   "nptel-ugmetal-l35": {
     title: "Underground Mining of Metalliferous Deposits (NPTEL, noc25_mm69), lecture 35: Room and pillar mining, part 1",
