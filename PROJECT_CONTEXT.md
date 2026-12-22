@@ -153,7 +153,7 @@ BUILD_PROGRESS.md         Phase-by-phase build log and decisions
 - **QA flag:** `localStorage["strata-qa"] = "1"` keeps one heart so automated walkthroughs can traverse lessons.
 
 ### 6.3 Unlocks and Inspector Mode
-- Normal rules: lessons unlock sequentially; the first lesson of every unit is always open; a Boss Exam opens when every lesson in its unit is done; free-roam opens everything (and counts as genuine).
+- Normal rules: lessons unlock sequentially; the first lesson of every unit is always open; a Boss Exam opens when every lesson in its unit is done; from-zero lessons (`fromZero`, Phase 21) sit first in their unit, open in their own order and never lock another lesson, a warmup or a boss; a finished lesson always stays open; free-roam opens everything (and counts as genuine).
 - **Inspector Mode** (`masterUnlock`; Profile switch, `Shift+M`, or header key icon): every node becomes playable with an amber **MASTER** badge; Codex shows everything; the lesson player gets a **Stage Jumper** and **Refill Hearts**.
 - **Sandbox rule:** a run writes nothing to progress if the lesson is open only because of Inspector Mode, or once the Stage Jumper is used. A lesson's attempt is recorded on the first real answer, never on open. Verified: progress stays byte-identical after Inspector play.
 

@@ -57,6 +57,8 @@ The standard for every **new** lesson (approved by Bink, 2026-12-22). Follow the
 - **Explain it back\*:** `viva` on the theory stage, 3 to 5 key points, each linked to the screen that teaches it.
 - **See it on shift\*:** `shiftTask` on the lesson: something to look at, why, and the safety line. It must never ask him to enter a place he is not authorised to be in, or to slow the work.
 
+**Placement:** from-zero lessons come first in their unit, before the older lessons. `fromZero` keeps them from locking an older lesson or the boss (`src/lib/progress.ts`). Never change an existing lesson id, stage order or stage count.
+
 **The fictional mine**
 - Scenes are set in the mine in `src/content/mine.ts`. Its facts live only there: import them, never retype a number in a lesson.
 - A new mine or place needs a name checked against real mines. Its numbers must sit inside the legal limits in `statutes.ts`.

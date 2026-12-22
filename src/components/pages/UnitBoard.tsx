@@ -8,7 +8,7 @@ import * as Dialog from "@radix-ui/react-dialog";
 import { ArrowDown, ArrowLeft, ArrowUp, Trophy } from "lucide-react";
 import { getUnit } from "@/content";
 import { useStrata, type LessonRecord } from "@/lib/store";
-import { bossUnlocked, lessonUnlocked } from "@/lib/progress";
+import { bossUnlocked, lessonUnlocked, prerequisite, requiredLessons } from "@/lib/progress";
 import { useHydrated } from "@/lib/useHydrated";
 import { usePrefs } from "@/lib/prefs";
 import { familyOf } from "@/lib/family";
@@ -219,12 +219,12 @@ export function UnitBoard({ unitId }: { unitId: string }) {
       return it.lesson.id === cur ? "current" : "open";
     };
     const prereqOf = (it: LevelItem): string | null => {
-      const need = it.boss ? unit.lessons.findIndex((l) => !done[l.id]) : it.index - 1;
-      return need >= 0 ? `Lesson ${unit.n}.${need + 1}` : null;
+      const need = it.boss ? requiredLessons(unit.lessons).find((l) => !done[l.id]) : prerequisite(unit, it.index);
+      return need ? `Lesson ${unit.n}.${unit.lessons.indexOf(need) + 1}` : null;
     };
     return unitLevels(unit).map((lv) => {
       const nodes: BoardNode[] = lv.items.map((item) => ({ kind: "lesson", item, state: stateOf(item), slot: slot++, prereq: prereqOf(item) }));
-      const levelDone = lv.items.filter((it) => !it.boss).every((it) => !!done[it.lesson.id]);
+      const levelDone = requiredLessons(lv.items.filter((it) => !it.boss).map((it) => it.lesson)).every((l) => !!done[l.id]);
       const warm: BoardNode = { kind: "warmup", level: lv, slot: slot++, due, state: !levelDone && !free ? "locked" : warmDone ? "done" : "open" };
       // The boss closes the unit: it stays the last node, so the last level's warmup sits before it.
       const bossAt = nodes.findIndex((n) => n.kind === "lesson" && n.item.boss);

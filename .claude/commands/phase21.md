@@ -48,7 +48,7 @@ Two lessons per run, ids `u0-l2` to `u0-l9`, in this order. Drop or change any p
 | 8 | `u0-l9` | The life of one tonne of coal | From the face to the siding: cut, load, haul, crush, store, despatch |
 
 Rules for these lessons:
-- **Placement** follows the 21.0-C decision recorded in ROADMAP.md. If it is still open, ask before placing any lesson.
+- **Placement** (Bink, 2026-12-22): before `u0-l1`, in the order above, each with `fromZero: true`, so they never lock `u0-l1` or the boss.
 - **Same mine.** Kanheri Colliery is underground only, so invent a neighbouring fictional opencast mine for lessons 3, 4 and 8. Check that its name is not a real mine, and add its facts to `src/content/mine.ts`.
 - Reuse existing sims where they fit. At most one new simple picture or sim per lesson, under DESIGN.md §5.6.
 - Teach the idea, not the calculation: at most one small sum per lesson.
