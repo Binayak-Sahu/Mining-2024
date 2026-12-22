@@ -8999,6 +8999,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "the mine roof they once supported collapses",
         "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "panels were driven off to the left",
+        "location": "Ch. 2, mine descriptions"
       }
     ],
     "balasubrahmanyam-2026": [
@@ -9022,7 +9026,7 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "at every roadway junction",
-        "location": "Reg. 65 (levels on the underground plan)"
+        "location": "Reg. 65 (levels on the underground plan), Gazette p. 196"
       },
       {
         "excerpt": "moving front of any working place or the inbye end of any gallery",
@@ -9145,6 +9149,18 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "it should not be unnecessarily big",
         "location": "Lecture 35"
+      }
+    ],
+    "galvin-1999": [
+      {
+        "excerpt": "width of 6 m at a w/h ratio of 10",
+        "location": "p. 69"
+      }
+    ],
+    "doe-tid28879": [
+      {
+        "excerpt": "with a gradient to the rise so that the main roads reached the",
+        "location": "Case summaries, para 35"
       }
     ]
   },
