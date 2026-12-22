@@ -26,7 +26,8 @@ async function main() {
       return `<div style="${vars(dark)};background:var(--surface);color:var(--text);padding:16px;width:400px">${svg}<small>${s} ${outs}</small></div>`;
     }),
   );
-  const { chromium } = createRequire(import.meta.url)("playwright") as { chromium: { launch(): Promise<any> } } // eslint-disable-line @typescript-eslint/no-explicit-any;
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const { chromium } = createRequire(import.meta.url)("playwright") as { chromium: { launch(): Promise<any> } };
   const b = await chromium.launch();
   const page = await b.newPage({ viewport: { width: 900, height: 600 } });
   await page.setContent(`<body style="margin:0;font-family:Figtree,Arial,sans-serif;display:grid;grid-template-columns:1fr 1fr">${cells.join("")}</body>`);

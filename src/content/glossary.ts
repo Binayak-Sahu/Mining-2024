@@ -34,7 +34,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   { id: "regional-inspector", term: "Regional Inspector", aliases: [], plain: "The government mines inspector in charge of a region.", src: ["cmr-2017"] },
   // Unit 0, "Mining from Zero"
   { id: "borehole", term: "Borehole", aliases: ["boreholes"], plain: "A narrow hole drilled down from the surface to learn what lies below.", src: ["u5-nptel-smt2"] },
-  { id: "shaft", term: "Shaft", aliases: ["shafts"], plain: "A straight-down way into a mine. People or coal travel in something that hangs from a rope.", src: ["cmr-2017", "niosh-minefires-ch2"] },
+  { id: "shaft", term: "Shaft", aliases: ["shafts"], plain: "A way straight down into a mine, where a cage, a kind of lift, can travel.", src: ["cmr-2017", "niosh-minefires-ch2"] },
   { id: "incline", term: "Incline", aliases: ["inclines"], plain: "A sloping way into a mine.", src: ["cmr-2017"] },
   { id: "opencast", term: "Opencast", aliases: [], plain: "Mining dug from the surface, under the open sky.", src: ["nptel-smt"] },
   { id: "overburden", term: "Overburden", aliases: [], plain: "The soil and rock lying above the coal.", src: ["nptel-smt", "nptel-fuels-m2l8"] },

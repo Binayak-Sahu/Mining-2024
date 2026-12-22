@@ -2227,6 +2227,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "shall be completely filled in or kept securely fenced",
         "location": "Reg. 128(7)"
+      },
+      {
+        "excerpt": "working of opencast mines",
+        "location": "Reg. 2"
+      },
+      {
+        "excerpt": "fence, barrier or gate so designed and constructed as to prevent any person",
+        "location": "Reg. 128(6)"
       }
     ],
     "nptel-smt": [

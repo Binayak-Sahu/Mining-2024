@@ -33,13 +33,13 @@ export const U0L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "What counts as a mine? In Indian law it is any digging done to search for minerals or to get them out. Coal is a mineral. The mine's own drill holes, conveyors and workshops count too. So a mine is more than the hole.",
+    text: "What counts as a mine? In Indian law it is any digging done to search for minerals or to get them out. Coal is a mineral. The mine's own drill holes, coal-carrying belts and workshops count too. So a mine is more than the hole.",
     visual: { params: { s: 4 } },
     src: ["osh-code-2020"],
   },
   {
     kind: "explain",
-    text: "Step 1 is to find. Cheap tests from the surface hint at what lies below. If the hints are good, a rig drills a borehole (1). It brings up a long stick of rock, a core. Now you can see the coal (2).",
+    text: "Step 1 is to find. Cheap tests from the surface hint at what lies below. If the hints are good, a drilling machine makes a borehole (1). It brings up lengths of rock, called core. Here it has met the coal (2).",
     visual: { params: { s: 1 }, bigPins: true, focus: [0, 1] },
     terms: ["borehole"],
     deeper: [
@@ -57,7 +57,7 @@ export const U0L2_FLOW: FlowScreen[] = [
     options: ["Start digging between the two holes", "Stop drilling, because two holes agree", "Drill more boreholes, closer together"],
     answer: 2,
     why: [
-      "Two holes show two points. Between them the coal could be thin, broken or missing.",
+      "Two holes show two points. Between them the coal could be thin, cut away or missing.",
       "They agree about two points only. Nobody has looked at the ground in between.",
       "The first holes are far apart to save money. Good results justify closer ones, which fill the gaps.",
     ],
@@ -86,21 +86,21 @@ export const U0L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: `Step 3 is to open: make a way in. That can be a shaft, straight down, or an incline, a sloping tunnel. ${name} has two inclines (1), to coal ${depth} m deep. An opencast mine starts with a big cut from the surface.`,
+    text: `Step 3 is to open: make a way in. That can be a shaft, straight down, or an incline, a sloping tunnel. ${name} has two inclines (1), to coal ${depth} m deep. An opencast mine starts with a big cut from the surface instead.`,
     visual: { params: { s: 3 }, bigPins: true, focus: [2] },
     terms: ["shaft", "incline", "opencast"],
     deeper: [
       {
         title: "What the law wants before work starts",
-        text: "No mine may be opened, worked or opened again unless it has a manager, properly qualified and appointed. The owner must also send a notice to the Chief Inspector of Mines, the head of the government's mine safety office. A plan goes with it. The plan shows the mine's boundary, its shafts or other openings, and the main things on the surface. A Safety Management Plan goes with it too. On the day the mine really opens, the owner, agent or manager reports that date as well. So the inspectors know about a mine from its start.",
+        text: "A mine cannot open, run or restart without an appointed, qualified manager. A notice must also go to the government's Chief Inspector of Mines. A plan, which is a map, goes with it. It shows the mine's boundary, its shafts or other openings, and the main things on the surface. A written Safety Management Plan goes too. As soon as the mine has opened, the owner, agent or manager reports the actual date. So the inspectors know about a mine from its start.",
         src: ["cmr-2017"],
       },
     ],
-    src: ["niosh-minefires-ch2", "cmr-2017", "u5-nptel-smt2"],
+    src: ["niosh-minefires-ch2", "cmr-2017", "u5-nptel-smt2", "nptel-smt"],
   },
   {
     kind: "explain",
-    text: "Step 4 is to work. Coal comes out, often for 20 or 30 years. This is when the mine earns back its cost. In our picture, tunnels now run through the coal (1). Buildings and a coal heap stand above (2).",
+    text: "Step 4 is to work. Coal comes out. A mine may be planned to run for 20 or 30 years, so that it earns back its cost. In our picture, tunnels now run through the coal (1). Buildings and a coal heap stand above (2).",
     visual: { params: { s: 4 }, bigPins: true, focus: [3, 4] },
     src: ["u5-nptel-smt2"],
   },
@@ -124,7 +124,7 @@ export const U0L2_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Closing is also about people",
-        text: "A mine brings more than coal. Families move in, shops open, and a whole town may live on it. When the mine goes, that income goes too. So good closing looks after people as well as land. Workers and shopkeepers need other ways to earn. Houses in good condition can be handed over to the local administration. The land should end up useful, and able to look after itself without the mine. None of this can be done in the last week, so closing is done in phases, and the thinking has to start while the mine is still working.",
+        text: "A mine brings more than coal. Families move in, shops open, and a whole town may live on it. When the mine goes, that income goes too. So good closing looks after people as well as land. Workers and shopkeepers need other ways to earn. Sound houses need not be pulled down. The local authorities can take them over. The land should end up useful, and able to look after itself without the mine. Closing is done in phases, and the thinking starts while the mine is still working.",
         src: ["u5-nptel-smt2"],
       },
     ],
@@ -132,7 +132,7 @@ export const U0L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "Before a mine closes, the law wants its plan, the map of its tunnels, brought up to date. Who could be hurt if the map were wrong?",
+    q: "Before a mine closes, the law wants its plans, such as the map of its tunnels, brought up to date. Who could be hurt if that map were wrong?",
     options: ["Miners who later dig near the old tunnels", "Nobody, because the mine is empty and shut", "Only the company, which may have to pay a fine"],
     answer: 0,
     why: [
@@ -157,8 +157,8 @@ export const U0L2_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "A board cannot stop a child from falling in. The opening itself has to be made safe.",
-      "An opening that is out of use must be filled in or kept securely fenced. The danger did not stop when the work did.",
-      "The hole is just as deep as on its last working day.",
+      "The law wants an unused way in closed by a fence or barrier that really keeps people out. The danger did not stop when the work did.",
+      "The way in is still open. Producing no coal does not make it safe.",
     ],
     concept: "Old openings stay dangerous",
     terms: ["incline"],

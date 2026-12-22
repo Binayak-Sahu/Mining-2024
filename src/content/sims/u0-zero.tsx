@@ -68,13 +68,15 @@ export const mineLifeSim: SimDef = {
               {[30, 84].map((x) => (
                 <polygon key={x} points={pts(incline(x))} stroke={ON_LIGHT} />
               ))}
-              <rect x={226} y={SEAM_T + 3} width={148} height={SEAM_B - SEAM_T - 6} stroke={ON_DEEP} />
+              <rect x={214} y={SEAM_T + 3} width={160} height={SEAM_B - SEAM_T - 6} stroke={ON_DEEP} />
             </g>
           )}
           {s >= 3 &&
             [30, 84].map((x) => (
               <polygon key={x} points={pts(incline(x))} style={{ fill: s === 5 ? GREYS.light : U.light, stroke: ON_LIGHT }} strokeWidth={1.5} strokeLinejoin="round" />
             ))}
+          {/* the passage from the foot of the inclines to the workings */}
+          {s >= 4 && <rect x={150} y={SEAM_B - 12} width={92} height={12} style={{ fill: s === 5 ? GREYS.light : U.light }} />}
           {s >= 4 && ROOMS.map((x) => <rect key={x} x={x} y={SEAM_T} width={14} height={SEAM_B - SEAM_T} style={{ fill: s === 5 ? GREYS.light : U.light }} />)}
           {/* close: both mouths shut */}
           {s === 5 &&
