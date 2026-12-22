@@ -1405,6 +1405,26 @@ export const REFS: Record<string, Reference> = {
     where: "Pages 2–7 (coal preparation, washability test, float and sink test, washability curves, jig)",
   },
   // ---- u6-l8 sample lesson (2026-12-22) ----
+  "galvin-1999": {
+    title: "University of New South Wales Coal Pillar Strength Determinations for Australian and South African Mining Conditions",
+    author: "J.M. Galvin, B.K. Hebblewhite, M.D.G. Salamon",
+    publisher: "Proceedings of the Second International Workshop on Coal Pillar Mechanics and Design (NIOSH), via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/8286/cdc_8286_DS1.pdf",
+    accessed: "2026-12-22",
+    tier: 2,
+    licence: "copyright",
+    where: "p. 69, comparison of pillar formulas (bord width)",
+  },
+  "doe-tid28879": {
+    title: "A Review of Spontaneous Combustion Problems and Controls with Application to US Coal Mines",
+    author: "J.P.L. Bacharach, E.A.C. Chamberlain, D.A. Hall, S.B. Lord, D.J. Steele (PD-NCB Consultants)",
+    publisher: "US Department of Energy, TID-28879 (1978), via CDC Stacks",
+    url: "https://stacks.cdc.gov/view/cdc/219498/cdc_219498_DS1.pdf",
+    accessed: "2026-12-22",
+    tier: 2,
+    licence: "copyright",
+    where: "Case descriptions: rise side workings, gradient to the rise",
+  },
   "niosh-minefires-ch2": {
     title: "Behavioral and Organizational Dimensions of Underground Mine Fires, chapter 2: Overview of the underground environment and study settings",
     author: "US National Institute for Occupational Safety and Health (NIOSH)",

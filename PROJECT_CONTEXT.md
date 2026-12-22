@@ -18,12 +18,12 @@ STRATA is an interactive study platform for **B.Tech Mining Engineering and the 
 | Item | Count |
 |---|---|
 | Units | 11 (Unit 0 Orientation + Units 1–10) |
-| Lessons | 66 = 55 core lessons + 11 Boss Exams |
-| Stages | 379 across 7 card types |
-| SVG simulations | 61 (29 with on-canvas drag grips, 33 grips in total) |
-| Field Codex cheat sheets | 55 (plus verified formulas from every Equation Forge) |
+| Lessons | 87 = 76 core lessons + 11 Boss Exams |
+| Stages | 409 across 7 card types |
+| SVG simulations | 62 (29 with on-canvas drag grips, 33 grips in total) |
+| Field Codex cheat sheets | 83 (plus verified formulas from every Equation Forge) |
 | Statutes register | 19 rules with citations, 0 unconfirmed |
-| DGMS Exam Simulator bank | 379 questions |
+| DGMS Exam Simulator bank | 385 questions |
 | Field Calculators | 7 |
 
 **Curriculum:** 0 Orientation (σv = ρgH) · 1 Mining Geology, Exploration & Deposit Modelling · 2 Mine Development (access, shaft sinking, drivage) · 3 Rock Mechanics & Ground Control · 4 Drilling, Blasting & Fragmentation · 5 Opencast Mining & HEMM · 6 Underground Coal & Metalliferous Methods · 7 Ventilation, Thermodynamics & Hazards · 8 Surveying, Mineral Processing & Mine Electricals · 9 Mine Economics, Planning & Digital Mining · 10 Indian Mining Legislation, Safety Management & Rescue.

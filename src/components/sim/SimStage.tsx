@@ -29,6 +29,7 @@ export function SimStage({
   def,
   values,
   overlay,
+  interactive = false,
   onChange,
   still = false,
   met = false,
@@ -41,6 +42,8 @@ export function SimStage({
   def: SimDef;
   values: Vals;
   overlay?: ReactNode;
+  /** The overlay holds buttons (§5.17 multi-pin reveal): the svg is then a group, so screen readers can reach them. */
+  interactive?: boolean;
   onChange?: (v: Vals) => void;
   still?: boolean;
   met?: boolean;
@@ -113,7 +116,7 @@ export function SimStage({
           ref={svg}
           viewBox={`0 0 400 ${viewH}`}
           className={`w-full h-auto select-none ${drag !== null ? "cursor-grabbing" : ""}`}
-          role="img"
+          role={interactive ? "group" : "img"}
           aria-label={def.title}
           style={{ touchAction: drag !== null ? "none" : undefined }}
           onPointerMove={move}

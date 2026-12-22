@@ -80,14 +80,14 @@ export function ObjectiveLine({ objective }: { objective: Objective }) {
 
 /** Daylight "diorama plate" with the sim render, optional overlay and draggable direct-manipulation grips. */
 
-type CanvasProps = { def: SimDef; values: Vals; overlay?: ReactNode; onChange?: (v: Vals) => void; still?: boolean; objective?: Objective; focus?: [number, number][]; corner?: ReactNode; noObjectiveLine?: boolean; /** Codex thumbnail: a §5.6 sim hides its labels (data-thumb). */ thumb?: boolean };
+type CanvasProps = { def: SimDef; values: Vals; overlay?: ReactNode; onChange?: (v: Vals) => void; still?: boolean; interactive?: boolean; objective?: Objective; focus?: [number, number][]; corner?: ReactNode; noObjectiveLine?: boolean; /** Codex thumbnail: a §5.6 sim hides its labels (data-thumb). */ thumb?: boolean };
 
 /** Sim drawing: redrawn sims (`def.v3`) use the §5.6 stage, the rest the legacy plate. */
 export function SimCanvas(props: CanvasProps) {
   return props.def.v3 ? <V3Canvas {...props} /> : <LegacyCanvas {...props} />;
 }
 
-function V3Canvas({ def, values, overlay, onChange, still = false, objective, focus, corner, noObjectiveLine = false, thumb = false }: CanvasProps) {
+function V3Canvas({ def, values, overlay, onChange, still = false, interactive, objective, focus, corner, noObjectiveLine = false, thumb = false }: CanvasProps) {
   const wrap = useRef<HTMLDivElement>(null);
   const [onScreen, setOnScreen] = useState(true);
   useEffect(() => {
@@ -100,7 +100,7 @@ function V3Canvas({ def, values, overlay, onChange, still = false, objective, fo
   const t = useClock(!!def.animated && !still && onScreen);
   const stage = (
     <div ref={wrap}>
-      <SimStage def={def} values={values} overlay={overlay} onChange={onChange} still={still} met={!!objective?.met} focus={focus} corner={corner} thumb={thumb} t={t} />
+      <SimStage def={def} values={values} overlay={overlay} interactive={interactive} onChange={onChange} still={still} met={!!objective?.met} focus={focus} corner={corner} thumb={thumb} t={t} />
     </div>
   );
   if (!objective || noObjectiveLine) return stage;

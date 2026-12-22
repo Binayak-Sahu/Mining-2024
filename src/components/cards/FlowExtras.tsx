@@ -4,8 +4,8 @@
  * The four trial pieces of u6-l8 (DESIGN.md §5.17, "trial, one lesson only"): tap a word, Go deeper, Explain it back,
  * See it on shift. All are driven by optional content fields; a lesson without them never renders anything from here.
  */
-import { Fragment, useState, type ReactNode } from "react";
-import { ArrowRight, Check, HardHat, Layers, Undo2 } from "lucide-react";
+import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";
+import { ArrowRight, Check, HardHat, Layers } from "lucide-react";
 import type { Deeper, ShiftTask, Viva } from "@/lib/types";
 import { findTerm, glossaryEntry, type GlossaryEntry } from "@/content/glossary";
 import { REFS } from "@/content/references";
@@ -13,7 +13,7 @@ import { Sheet } from "@/components/shell/LessonSheets";
 import { PrimaryButton, nb } from "./ui";
 
 /** Text with the first match of each listed term made tappable. `used` is shared by all the text of one screen. */
-export function markTerms(text: string, terms: string[] | undefined, used: Set<string>, onOpen: (g: GlossaryEntry) => void): ReactNode {
+export function markTerms(text: string, terms: string[] | undefined, used: Set<string>, onOpen: (g: GlossaryEntry, from: HTMLElement) => void): ReactNode {
   const t = nb(text);
   if (!terms?.length) return t;
   const hits: { at: number; len: number; g: GlossaryEntry }[] = [];
@@ -33,7 +33,7 @@ export function markTerms(text: string, terms: string[] | undefined, used: Set<s
     out.push(
       <Fragment key={h.at}>
         {t.slice(from, h.at)}
-        <button type="button" className="law-term flow-term ds-focus" aria-haspopup="dialog" aria-label={`${word}: show meaning`} data-term={h.g.id} onClick={() => onOpen(h.g)}>
+        <button type="button" className="law-term flow-term ds-focus" aria-haspopup="dialog" aria-label={`${word}: show meaning`} data-term={h.g.id} onClick={(e) => onOpen(h.g, e.currentTarget)}>
           {word}
         </button>
       </Fragment>,
@@ -94,6 +94,13 @@ export interface VivaState {
 export const VIVA_FRESH: VivaState = { shown: false, said: [] };
 
 export function VivaBody({ viva, state, onState, onScreen }: { viva: Viva; state: VivaState; onState: (s: VivaState) => void; onScreen: (screen: number) => void }) {
+  // "Show the key points" unmounts itself: move focus to the instruction, so keyboard and screen-reader users follow.
+  const tickLine = useRef<HTMLParagraphElement>(null);
+  const wasShown = useRef(state.shown);
+  useEffect(() => {
+    if (state.shown && !wasShown.current) tickLine.current?.focus({ preventScroll: true });
+    wasShown.current = state.shown;
+  }, [state.shown]);
   return (
     <div className="space-y-6" data-testid="viva">
       <p className="flow-q text-fg">{nb(viva.q)}</p>
@@ -101,7 +108,7 @@ export function VivaBody({ viva, state, onState, onScreen }: { viva: Viva; state
         <p className="flow-body text-fg">Say it out loud first, in your own words. Nothing is recorded or scored.</p>
       ) : (
         <>
-          <p className="flow-body text-fg">Tick the points you said. For one you missed, tap the arrow to see its screen again.</p>
+          <p ref={tickLine} tabIndex={-1} className="flow-body text-fg outline-none">Tick the points you said. For one you missed, tap the arrow to see its screen again.</p>
           <ul className="space-y-3">
             {viva.points.map((p, k) => {
               const on = state.said.includes(k);
@@ -121,7 +128,7 @@ export function VivaBody({ viva, state, onState, onScreen }: { viva: Viva; state
                   </button>
                   {/* keeps its space when ticked, so nothing moves */}
                   <button type="button" onClick={() => onScreen(p.screen)} className={`w-11 h-11 shrink-0 rounded-full flex items-center justify-center text-fg-2 ${on ? "invisible" : ""}`} aria-label={`See the screen again: ${p.text}`}>
-                    <Undo2 size={20} aria-hidden />
+                    <ArrowRight size={20} aria-hidden />
                   </button>
                 </li>
               );
@@ -163,5 +170,17 @@ export function ShiftPanel({ task }: { task: ShiftTask }) {
 
 export function useTermSheet() {
   const [entry, setEntry] = useState<GlossaryEntry | null>(null);
-  return { entry, open: setEntry, close: () => setEntry(null) };
+  const from = useRef<HTMLElement | null>(null);
+  return {
+    entry,
+    open: (g: GlossaryEntry, el: HTMLElement) => {
+      from.current = el;
+      setEntry(g);
+    },
+    // The sheet has no Radix trigger, so hand focus back to the tapped word ourselves, after the sheet has let go of it.
+    close: () => {
+      setEntry(null);
+      window.setTimeout(() => from.current?.focus({ preventScroll: true }), 50);
+    },
+  };
 }

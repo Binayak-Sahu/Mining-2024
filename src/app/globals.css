@@ -1908,9 +1908,11 @@ a.press-card:active {
   cursor: pointer;
   outline: none;
 }
-.flow-pin:focus-visible circle:last-child {
-  stroke: var(--text);
-  stroke-width: 4;
+.flow-pin-focus {
+  opacity: 0;
+}
+.flow-pin:focus-visible .flow-pin-focus {
+  opacity: 1;
 }
 /* §5.17 tap-a-word in lesson flows (trial): the same inline look, plus a 44 px high tap area that takes no layout space. */
 .flow-term {

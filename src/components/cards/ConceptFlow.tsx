@@ -306,7 +306,23 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     const pins = [s.hotspot, ...s.more];
     const found = ph.found ?? 0;
     const shown = ph.show !== undefined ? pins[ph.show] : null;
-    const tap = (k: number) => setPh((p) => ({ ...p, show: k, found: Math.max(p.found ?? 0, k + 1), revealed: Math.max(p.found ?? 0, k + 1) >= pins.length }));
+    const tap = (k: number) => {
+      setPh((p) => ({ ...p, show: k, found: Math.max(p.found ?? 0, k + 1), revealed: Math.max(p.found ?? 0, k + 1) >= pins.length }));
+      window.setTimeout(() => revealBox.current?.scrollIntoView({ block: "nearest", behavior: reduce ? "auto" : "smooth" }), 250);
+    };
+    // Pins can sit closer than 44 px, so a tap goes to the nearest one (within 30 units) instead of to overlapping circles.
+    const tapNearest = (e: React.MouseEvent<SVGRectElement>) => {
+      const m = e.currentTarget.getScreenCTM();
+      if (!m) return;
+      const at = new DOMPoint(e.clientX, e.clientY).matrixTransform(m.inverse());
+      let best = -1;
+      let min = 30;
+      pins.slice(0, found + 1).forEach((h, k) => {
+        const d = Math.hypot(h.x - at.x, h.y - at.y);
+        if (d < min) [best, min] = [k, d];
+      });
+      if (best >= 0) tap(best);
+    };
     const overlay = (
       <g>
         {pins.slice(0, found + 1).map((h, k) => (
@@ -324,18 +340,22 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
             }}
             className="flow-pin"
           >
-            <circle cx={h.x} cy={h.y} r={k < found ? 18 : 30} fill="transparent" />
+            <circle cx={h.x} cy={h.y} r={16} fill="none" stroke="#141414" strokeWidth={7} className="flow-pin-focus" />
+            <circle cx={h.x} cy={h.y} r={16} fill="none" stroke="white" strokeWidth={3} className="flow-pin-focus" />
             {k === found && <circle cx={h.x} cy={h.y} r={6} fill="none" stroke={C.tech} strokeWidth={2} className="hotspot-ring" />}
+            {k === found && <circle cx={h.x} cy={h.y} r={14} fill="none" stroke="white" strokeWidth={2} />}
             <circle cx={h.x} cy={h.y} r={k === ph.show ? 11 : 9} fill={k < found ? C.safe : C.tech} stroke="white" strokeWidth={2} />
+            {k < found && <path d={`M${h.x - 4} ${h.y} l3 3 l5 -6`} fill="none" stroke="#141414" strokeWidth={2.2} strokeLinecap="round" strokeLinejoin="round" />}
           </g>
         ))}
+        <rect x={0} y={0} width={400} height={def.v3?.viewH ?? 300} fill="transparent" className="cursor-pointer" onClick={tapNearest} />
       </g>
     );
     body = (
       <div className="space-y-6">
         <p className="flow-body text-fg">{mark(s.prompt)}</p>
-        <SimCanvas def={def} values={values} still overlay={overlay} />
-        <div aria-live="polite" className="min-h-[90px]">
+        <SimCanvas def={def} values={values} still interactive overlay={overlay} />
+        <div ref={revealBox} aria-live="polite" className="min-h-[90px] scroll-mb-40">
           {shown && (
             <motion.div key={shown.title} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={fadeQuick}>
               <div className="t-heading text-fg">{shown.title}</div>
@@ -345,7 +365,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         </div>
       </div>
     );
-    footer = ph.revealed ? <PrimaryButton onClick={next}>{goOn}</PrimaryButton> : <PrimaryButton disabled>{`Tap the blue pin: ${found} of ${pins.length} found`}</PrimaryButton>;
+    footer = ph.revealed ? <PrimaryButton onClick={next}>{goOn}</PrimaryButton> : <PrimaryButton disabled>{`Tap the ringed pin: ${found} of ${pins.length} found`}</PrimaryButton>;
   } else if (s.kind === "reveal") {
     label = "Look closer";
     const def = getSim((s.visual?.sim ?? stage.sim)!); // validator: a sim-less stage has no reveal screen

@@ -500,7 +500,7 @@ Four optional pieces under test in "Bord & Pillar from Zero". They are driven by
   - No typing, microphone, hearts, XP or stored result.
 - **See it on shift** (`shiftTask` on a lesson): one flat `surface-2` panel (radius 20, no ledge) on the final screen, under the Codex list: eyebrow with lucide `HardHat`, what to look at, why, and a required bold safety line.
 - **Supporting options, same trial:**
-  - `more` on a reveal screen: several pins on one picture, met one at a time. The next pin pulses blue, found pins turn green and can be tapped again, and the disabled button counts them.
+  - `more` on a reveal screen: several pins on one picture, met one at a time. The next pin is blue with a white ring and pulses; found pins turn green with a tick and can be tapped again. A tap goes to the nearest pin within 30 units, so pins may sit closer than 44 px. The disabled button counts them.
   - `bigPins` on a flow visual: 13-unit pins with 14 px numbers, for text that refers to (1), (2), (3).
   - `nextUp` on a lesson: the lesson the final screen's "Next lesson" button opens.
 
