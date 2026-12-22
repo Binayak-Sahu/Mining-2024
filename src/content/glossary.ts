@@ -1,7 +1,7 @@
 /**
  * Tap-a-word glossary (from-zero lessons, DESIGN.md §5.17). A flow screen lists ids in `terms`; the first match of each
  * entry's term or alias on that screen becomes tappable. The lesson text itself carries no markup.
- * `plain` is everyday English, ≤ 20 words, and every entry is sourced (claims in research/u6-l8.md, u0-l2.md and u0-l3.md).
+ * `plain` is everyday English, ≤ 20 words, and every entry is sourced (claims in research/u6-l8.md and u0-l2.md to u0-l9.md).
  */
 export interface GlossaryEntry {
   id: string;
@@ -40,6 +40,27 @@ export const GLOSSARY: GlossaryEntry[] = [
   { id: "overburden", term: "Overburden", aliases: [], plain: "The soil and rock lying above the coal.", src: ["nptel-smt", "nptel-fuels-m2l8"] },
   { id: "peat", term: "Peat", aliases: [], plain: "Spongy, wet, half-rotted plants that pile up in a swamp. Coal begins as peat.", src: ["usgs-c1143", "u1-nptel-fuels-l1"] },
   { id: "fault", term: "Fault", aliases: ["faults"], plain: "A break in the rock where one side has moved past the other.", src: ["u1-usbm-ic9370"] },
+  // u0-l4
+  { id: "stripping-ratio", term: "Stripping ratio", aliases: ["stripping ratios"], plain: "How many cubic metres of overburden are moved to get one tonne of coal.", src: ["nptel-smt"] },
+  // u0-l5, opencast
+  { id: "bench", term: "Bench", aliases: ["benches"], plain: "One step in the side of an opencast pit, with a flat top and a steep front.", src: ["nptel-smt"] },
+  { id: "topsoil", term: "Topsoil", aliases: [], plain: "The top layer of soil. It is saved, so plants can grow on the land again.", src: ["cmr-2017", "u5-nptel-smt2"] },
+  { id: "shovel", term: "Shovel", aliases: ["shovels", "excavator"], plain: "A big digging machine with a bucket. Also called an excavator.", src: ["nptel-smt"] },
+  { id: "dumper", term: "Dumper", aliases: ["dumpers"], plain: "A big mine truck that can tip out its own load.", src: ["nptel-smt"] },
+  { id: "haul-road", term: "Haul road", aliases: ["haul roads"], plain: "A road in or beside the pit, built for the dumpers.", src: ["nptel-smt"] },
+  { id: "berm", term: "Berm", aliases: ["berms"], plain: "A bank along the edge of a road or bench. It stops a vehicle from going over.", src: ["nptel-smt"] },
+  { id: "dump", term: "Dump", aliases: ["dumps"], plain: "The place where rock dug from above the coal is tipped. The law calls it a spoil bank.", src: ["nptel-smt", "cmr-2017"] },
+  // u0-l6
+  { id: "adit", term: "Adit", aliases: ["adits"], plain: "A level, or almost level, way into a mine from a hillside.", src: ["u2-nptel-ugdev"] },
+  // u0-l7
+  { id: "firedamp", term: "Firedamp", aliases: [], plain: "The gas that comes out of coal and nearby rock, mostly methane. Mixed with air, it can explode.", src: ["kaku-2021-gases", "niosh-ic9486-ch6"] },
+  // u0-l8
+  { id: "sirdar", term: "Sirdar", aliases: ["sirdars"], plain: "The person who looks after one district of a mine on a shift and inspects it for danger.", src: ["cmr-2017"] },
+  { id: "district", term: "District", aliases: ["districts"], plain: "One part of a mine, given to an overman or a sirdar to look after.", src: ["cmr-2017"] },
+  // u0-l9
+  { id: "conveyor", term: "Conveyor", aliases: ["conveyors", "belt", "belts"], plain: "A long moving belt that carries coal.", src: ["niosh-minefires-ch2", "usbm-ic8506"] },
+  { id: "crusher", term: "Crusher", aliases: ["crushers"], plain: "A machine that breaks big lumps into smaller ones.", src: ["nptel-smt"] },
+  { id: "siding", term: "Siding", aliases: ["sidings"], plain: "A side railway track where trains are loaded with the mine's coal.", src: ["dgms-circulars", "osh-code-2020"] },
 ];
 
 const BY_ID = new Map(GLOSSARY.map((g) => [g.id, g]));

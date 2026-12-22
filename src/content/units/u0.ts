@@ -2,6 +2,12 @@ import type { Unit } from "@/lib/types";
 import { U0L1_FLOW } from "../flows/u0-l1";
 import { U0L2_FLOW, U0L2_VIVA } from "../flows/u0-l2";
 import { U0L3_FLOW, U0L3_VIVA } from "../flows/u0-l3";
+import { U0L4 } from "./u0-zero/l4";
+import { U0L5 } from "./u0-zero/l5";
+import { U0L6 } from "./u0-zero/l6";
+import { U0L7 } from "./u0-zero/l7";
+import { U0L8 } from "./u0-zero/l8";
+import { U0L9 } from "./u0-zero/l9";
 
 /** Orientation unit: one lesson touching all seven card engines on a single concept (σv = ρgH). */
 export const U0: Unit = {
@@ -102,7 +108,7 @@ export const U0: Unit = {
       unitId: "u0",
       title: "Coal, Seams and Rock Layers",
       subtitle: "From swamp to seam, dip and faults",
-      nextUp: "u0-l1",
+      nextUp: "u0-l4",
       fromZero: true,
       shiftTask: {
         look: "Ask to see your mine's plan, which is its map. Find where it shows the dip, and one fault, if there is any.",
@@ -185,6 +191,12 @@ export const U0: Unit = {
         },
       ],
     },
+    U0L4,
+    U0L5,
+    U0L6,
+    U0L7,
+    U0L8,
+    U0L9,
     {
       id: "u0-l1",
       unitId: "u0",

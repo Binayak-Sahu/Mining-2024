@@ -1,4 +1,102 @@
 {
+ "u0-airflow": {
+  "params": [
+   {
+    "key": "fan",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "default": 1,
+    "options": [
+     0,
+     1
+    ]
+   },
+   {
+    "key": "pipe",
+    "min": 0,
+    "max": 1,
+    "step": 1,
+    "default": 1,
+    "options": [
+     0,
+     1
+    ]
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "air",
+   "gas"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "fan": 0,
+     "pipe": 0
+    },
+    "readouts": [
+     {
+      "key": "air",
+      "raw": "0",
+      "text": "None",
+      "tone": "info"
+     },
+     {
+      "key": "gas",
+      "raw": "0",
+      "text": "Gathers under the roof",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "fan": 1,
+     "pipe": 1
+    },
+    "readouts": [
+     {
+      "key": "air",
+      "raw": "2",
+      "text": "Reaches the face",
+      "tone": "info"
+     },
+     {
+      "key": "gas",
+      "raw": "2",
+      "text": "Carried away",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "fan": 1,
+     "pipe": 0
+    },
+    "readouts": [
+     {
+      "key": "air",
+      "raw": "1",
+      "text": "Stops short of the face",
+      "tone": "info"
+     },
+     {
+      "key": "gas",
+      "raw": "1",
+      "text": "Still there at the face",
+      "tone": "info"
+     }
+    ],
+    "goal": "Keep the fan running, but find the setting where firedamp is still there at the face",
+    "goalMet": true
+   }
+  ]
+ },
  "u0-layers": {
   "params": [
    {
@@ -176,6 +274,94 @@
    }
   ]
  },
+ "u0-opencast": {
+  "params": [
+   {
+    "key": "s",
+    "min": 1,
+    "max": 6,
+    "step": 1,
+    "default": 1,
+    "options": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6
+    ]
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "job",
+   "machine"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "s": 1
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "1",
+      "text": "Take the topsoil off",
+      "tone": "info"
+     },
+     {
+      "key": "machine",
+      "raw": "1",
+      "text": "Shovel",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "s": 1
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "1",
+      "text": "Take the topsoil off",
+      "tone": "info"
+     },
+     {
+      "key": "machine",
+      "raw": "1",
+      "text": "Shovel",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "s": 3
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "3",
+      "text": "Break the rock",
+      "tone": "info"
+     },
+     {
+      "key": "machine",
+      "raw": "3",
+      "text": "Explosive in the holes",
+      "tone": "info"
+     }
+    ],
+    "goal": "Stop at the first step in which solid rock becomes a loose heap",
+    "goalMet": true
+   }
+  ]
+ },
  "u0-overburden": {
   "params": [
    {
@@ -286,6 +472,389 @@
      }
     ],
     "goal": "Find the depth where σv reaches coal's UCS (~20 MPa) at ρ = 2.5 t/m³",
+    "goalMet": true
+   }
+  ]
+ },
+ "u0-strip": {
+  "params": [
+   {
+    "key": "H",
+    "min": 30,
+    "max": 120,
+    "step": 3,
+    "default": 36
+   },
+   {
+    "key": "t",
+    "min": 2,
+    "max": 12,
+    "step": 0.4,
+    "default": 10
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "sr",
+   "coal"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "H": 30,
+     "t": 2
+    },
+    "readouts": [
+     {
+      "key": "sr",
+      "raw": "10.714285714285715",
+      "text": "10.7 m³/t",
+      "tone": "info"
+     },
+     {
+      "key": "coal",
+      "raw": "2.8",
+      "text": "2.8 t",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "H": 36,
+     "t": 10
+    },
+    "readouts": [
+     {
+      "key": "sr",
+      "raw": "2.5714285714285716",
+      "text": "2.6 m³/t",
+      "tone": "info"
+     },
+     {
+      "key": "coal",
+      "raw": "14",
+      "text": "14.0 t",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "H": 90,
+     "t": 10.8
+    },
+    "readouts": [
+     {
+      "key": "sr",
+      "raw": "5.9523809523809526",
+      "text": "6.0 m³/t",
+      "tone": "info"
+     },
+     {
+      "key": "coal",
+      "raw": "15.12",
+      "text": "15.1 t",
+      "tone": "info"
+     }
+    ],
+    "goal": "Keep at least 90 m of overburden, and bring the rock down to 6 m³ or less for each tonne of coal",
+    "goalMet": true
+   }
+  ]
+ },
+ "u0-tonne": {
+  "params": [
+   {
+    "key": "L",
+    "min": 100,
+    "max": 400,
+    "step": 50,
+    "default": 300
+   },
+   {
+    "key": "B",
+    "min": 100,
+    "max": 400,
+    "step": 50,
+    "default": 150
+   },
+   {
+    "key": "C",
+    "min": 100,
+    "max": 400,
+    "step": 50,
+    "default": 250
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "out",
+   "idle"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "L": 100,
+     "B": 100,
+     "C": 100
+    },
+    "readouts": [
+     {
+      "key": "out",
+      "raw": "100",
+      "text": "100 t/h",
+      "tone": "info"
+     },
+     {
+      "key": "idle",
+      "raw": "0",
+      "text": "0 t/h",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "L": 300,
+     "B": 150,
+     "C": 250
+    },
+    "readouts": [
+     {
+      "key": "out",
+      "raw": "150",
+      "text": "150 t/h",
+      "tone": "info"
+     },
+     {
+      "key": "idle",
+      "raw": "150",
+      "text": "150 t/h",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "L": 300,
+     "B": 250,
+     "C": 250
+    },
+    "readouts": [
+     {
+      "key": "out",
+      "raw": "250",
+      "text": "250 t/h",
+      "tone": "info"
+     },
+     {
+      "key": "idle",
+      "raw": "50",
+      "text": "50 t/h",
+      "tone": "info"
+     }
+    ],
+    "goal": "Get 250 t of coal through every hour by changing only one link",
+    "goalMet": true
+   }
+  ]
+ },
+ "u0-wayin": {
+  "params": [
+   {
+    "key": "way",
+    "min": 1,
+    "max": 3,
+    "step": 1,
+    "default": 2,
+    "options": [
+     1,
+     2,
+     3
+    ]
+   },
+   {
+    "key": "block",
+    "min": 0,
+    "max": 3,
+    "step": 1,
+    "default": 0,
+    "options": [
+     0,
+     1,
+     2,
+     3
+    ]
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "open",
+   "reach"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "way": 1,
+     "block": 0
+    },
+    "readouts": [
+     {
+      "key": "open",
+      "raw": "2",
+      "text": "2",
+      "tone": "info"
+     },
+     {
+      "key": "reach",
+      "raw": "2",
+      "text": "2",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "way": 2,
+     "block": 0
+    },
+    "readouts": [
+     {
+      "key": "open",
+      "raw": "2",
+      "text": "2",
+      "tone": "info"
+     },
+     {
+      "key": "reach",
+      "raw": "2",
+      "text": "2",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "way": 2,
+     "block": 3
+    },
+    "readouts": [
+     {
+      "key": "open",
+      "raw": "2",
+      "text": "2",
+      "tone": "info"
+     },
+     {
+      "key": "reach",
+      "raw": "1",
+      "text": "1",
+      "tone": "info"
+     }
+    ],
+    "goal": "Both ways in stay open at the top, but the crew can reach only one of them",
+    "goalMet": true
+   }
+  ]
+ },
+ "u0-who": {
+  "params": [
+   {
+    "key": "who",
+    "min": 1,
+    "max": 10,
+    "step": 1,
+    "default": 1,
+    "options": [
+     1,
+     2,
+     3,
+     4,
+     5,
+     6,
+     7,
+     8,
+     9,
+     10
+    ]
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "job",
+   "boss"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "who": 1
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "1",
+      "text": "Inspects a district for danger",
+      "tone": "info"
+     },
+     {
+      "key": "boss",
+      "raw": "1",
+      "text": "The overman",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "who": 1
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "1",
+      "text": "Inspects a district for danger",
+      "tone": "info"
+     },
+     {
+      "key": "boss",
+      "raw": "1",
+      "text": "The overman",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "who": 3
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "3",
+      "text": "Runs a part of the mine",
+      "tone": "info"
+     },
+     {
+      "key": "boss",
+      "raw": "3",
+      "text": "The manager",
+      "tone": "info"
+     }
+    ],
+    "goal": "The manager is ill today. Pick the person who must do the manager's duties",
     "goalMet": true
    }
   ]

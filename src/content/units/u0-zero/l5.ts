@@ -1,0 +1,88 @@
+import type { Lesson } from "@/lib/types";
+import { U0L5_FLOW, U0L5_VIVA } from "../../flows/u0-l5";
+
+export const U0L5: Lesson = {
+  id: "u0-l5",
+  unitId: "u0",
+  title: "An Opencast Mine from Zero",
+  subtitle: "Steps, machines and the order of work",
+  nextUp: "u0-l6",
+  fromZero: true,
+  shiftTask: {
+    look: "Ask for the plan of an opencast mine, or go to its approved viewing point with someone from the mine. Count the benches and find the haul road and the dump.",
+    why: "Once you can see benches, road and dump, you can tell which step of the work each machine is doing.",
+    safety: "stay behind the fence. Never walk on a haul road, stand under a bench front, or go near a working machine.",
+  },
+  stages: [
+    {
+      kind: "theory",
+      title: "How an opencast mine works",
+      lines: [
+        "The sides of the pit are cut in steps, called benches, so the walls are safer and machines can stand on them.",
+        "The order of work: topsoil off, drill, blast, load, haul, dump.",
+        "Overburden goes to the dump, or back into the emptied part of the pit. Topsoil goes on top at the end.",
+      ],
+      sim: "u0-opencast",
+      simParams: { s: 4 },
+      hotspots: [
+        { x: 290, y: 147, title: "Flat top of a bench", body: "Machines stand and drive here." },
+        { x: 251, y: 147, title: "Steep front of a bench", body: "The side of the step. Never stand under it: stones can fall." },
+        { x: 296, y: 84, title: "Shovel", body: "Digs into the heap of broken rock and fills the dumper." },
+        { x: 262, y: 84, title: "Dumper", body: "A big truck that tips out its own load." },
+        { x: 140, y: 136, title: "Haul road", body: "The road the dumpers use to leave the pit and come back." },
+        { x: 230, y: 108, title: "Berm", body: "A strong bank at the edge, to hold back a dumper that loses control." },
+      ],
+      drawers: [],
+      codex: {
+        id: "u0-opencast-mine",
+        title: "An opencast mine",
+        bullets: [
+          "Bench: one step of the pit, with a flat top for machines and a steep front",
+          "Order of work: topsoil off, drill, blast, load, haul, dump",
+          "Topsoil is stacked separately and used to cover the reclaimed land (CMR 2017, Reg. 108(1))",
+          "Shovel (excavator) loads; dumper carries and tips; the haul road has berms at its edges and drains",
+          "Before a blast: warning given and everyone within 500 m in proper shelter (CMR 2017, Reg. 196(2)); after it, nobody enters until the place is declared safe (Reg. 203)",
+          "Blind spots of a dumper: in front, on one side and behind. Stay well clear",
+          "Never stay under a bench front or at the foot of a dump in use",
+          "Backfilling: overburden goes back into the part where the coal has been taken out",
+        ],
+        formulas: [],
+        tags: ["opencast", "bench", "topsoil", "shovel", "dumper", "haul road", "berm", "dump", "backfilling", "blind spot"],
+        sims: ["u0-opencast"],
+      },
+      flow: U0L5_FLOW,
+      flowSummary: [
+        "Order of work: topsoil off, drill, blast, load, haul, dump. Later, the emptied pit is filled and the topsoil goes back on top.",
+        "Stay out from under bench fronts and dumps, off the haul road, and out of a dumper's blind spots.",
+        "Unit 5 goes deeper: Lesson 5.1 on the shape of the pit, 5.3 on shovels and dumpers, 5.4 on haul roads, 5.5 on dumps.",
+      ],
+      viva: U0L5_VIVA,
+    },
+    {
+      kind: "sim",
+      title: "Follow the order of work",
+      brief: "Tap the steps one by one and watch what happens to the slice of rock on the right.",
+      sim: "u0-opencast",
+      start: { s: 1 },
+      goal: { text: "Stop at the first step in which solid rock becomes a loose heap", test: (p) => Math.round(p.s) === 3 },
+      insight: "Drilling only makes holes, and the rock stays where it is. The blast breaks it. Only then can the shovel fill its bucket.",
+      concept: "Each step prepares the next",
+    },
+    {
+      kind: "swipe",
+      title: "True or false: the opencast mine",
+      seconds: 80,
+      cards: [
+        { text: "Topsoil is tipped on the dump together with the broken rock.", truth: false, why: "It is stacked separately, because it is needed to cover the land again." },
+        { text: "Strong rock is drilled first and blasted after that.", truth: true, why: "The holes carry the explosive into the rock." },
+        { text: "A dumper is a truck that can tip out its own load.", truth: true, why: "That is why it needs nobody to unload it at the dump." },
+        { text: "The haul road is a good short cut for people on foot.", truth: false, why: "Indian rules do not allow people on foot to travel on it. It is for the big machines." },
+        { text: "The driver of a big dumper can see the ground right behind him.", truth: false, why: "Behind the machine is one of its blind spots." },
+        { text: "A berm is there to stop a dumper from going over the edge.", truth: true, why: "It is a strong bank along the edge of a road or bench." },
+        { text: "Once the coal is out, overburden can go back into the empty part of the pit.", truth: true, why: "This is backfilling. It suits coal well, because coal lies in layers." },
+        { text: "The shade under a bench front is a safe place to rest.", truth: false, why: "Stones can fall from it, more easily after rain. Keep out from under it." },
+      ],
+      concept: "Inside an opencast mine",
+    },
+  ],
+};

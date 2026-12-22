@@ -2434,6 +2434,1314 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u0-l4": {
+    "nptel-smt": [
+      {
+        "excerpt": "remove first the waste rock",
+        "location": "Lecture 3, surface vs underground"
+      },
+      {
+        "excerpt": "without excavating the waste rock, you can directly enter into the ore body",
+        "location": "Lecture 3"
+      },
+      {
+        "excerpt": "From there we enter into the underground",
+        "location": "Lecture 3"
+      },
+      {
+        "excerpt": "without supporting the roof you cannot create an opening",
+        "location": "Lecture 3"
+      },
+      {
+        "excerpt": "it is dark only artificial light, lighting system has to",
+        "location": "Lecture 3"
+      },
+      {
+        "excerpt": "this stripping ratio is the volume of overburden divided by the tonnage",
+        "location": "Lecture 4, definition"
+      },
+      {
+        "excerpt": "you have to find out a volume area where you need to accommodate",
+        "location": "Lecture 4, definition"
+      },
+      {
+        "excerpt": "mineral is expressed in tonne because it is sold in tonne",
+        "location": "Lecture 4, definition"
+      },
+      {
+        "excerpt": "then only your slope will remain stable, otherwise it may fall",
+        "location": "Lecture 4, dipping ore body"
+      },
+      {
+        "excerpt": "surface mining is nothing but the horizontal slicing, through formation of benches",
+        "location": "Lecture 5"
+      },
+      {
+        "excerpt": "sufficient for excavating the overburden",
+        "location": "Lecture 4, BESR"
+      },
+      {
+        "excerpt": "if our stripping ratio is increasing more than 4.86",
+        "location": "Lecture 4, BESR example"
+      },
+      {
+        "excerpt": "dependent on a number of factors like labour rate, mechanization",
+        "location": "Lecture 4, economic stripping ratio"
+      },
+      {
+        "excerpt": "there is no clear demarcation",
+        "location": "Lecture 4, opening"
+      },
+      {
+        "excerpt": "this discussion should be based on the mathematical calculation, economic analysis",
+        "location": "Lecture 3, closing"
+      },
+      {
+        "excerpt": "Bingham Copper Mines is working at 1.2-kilometer depth",
+        "location": "Lecture 3, closing"
+      },
+      {
+        "excerpt": "the safety and risk control are better",
+        "location": "Lecture 3, features"
+      },
+      {
+        "excerpt": "big and big machines can be deployed in the surface mines",
+        "location": "Lecture 3"
+      },
+      {
+        "excerpt": "because we do not keep any pillars for the supporting",
+        "location": "Lecture 4, opening"
+      },
+      {
+        "excerpt": "The land requirement is not significant",
+        "location": "Lecture 3, features"
+      },
+      {
+        "excerpt": "the groundwater is being disturbed",
+        "location": "Lecture 3, drawbacks"
+      },
+      {
+        "excerpt": "in bedded deposits mostly we go for the backfilling of the void area",
+        "location": "Lecture 5"
+      }
+    ],
+    "nptel-fuels-m2l8": [
+      {
+        "excerpt": "Overburden is the soil and rocks to",
+        "location": "Surface mining, p. 3"
+      },
+      {
+        "excerpt": "comparatively less expensive compared to underground mining",
+        "location": "Surface mining, p. 2"
+      }
+    ],
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "Fresh air must be supplied to all working areas of a mine.",
+        "location": "Ch. 2, p. 22"
+      },
+      {
+        "excerpt": "are left in place to help support the mine workings",
+        "location": "Ch. 2, p. 20"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "density of coal is considered as 1.4 tonne per meter cube",
+        "location": "Lecture 34, worked problem"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "ultimate pit slope, dump slope and monitoring of slope stability",
+        "location": "Reg. 106(2), Gazette p. 218"
+      },
+      {
+        "excerpt": "the recommendations made in the report of scientific study",
+        "location": "Reg. 106(3), Gazette p. 218"
+      },
+      {
+        "excerpt": "a mine having both opencast and underground workings",
+        "location": "Reg. 27(3), first proviso"
+      },
+      {
+        "excerpt": "suitably reclaimed by back filling or by any other means",
+        "location": "Reg. 107"
+      },
+      {
+        "excerpt": "used to cover the reclaimed area",
+        "location": "Reg. 108(1)"
+      }
+    ],
+    "nptel-ugmetal": [
+      {
+        "excerpt": "the open cast minings have being transformed into block caving",
+        "location": "Lecture 57"
+      }
+    ],
+    "kaku-2021": [
+      {
+        "excerpt": "a number of opencast mines in various coalfields are working to",
+        "location": "p. 477 (PDF p. 491)"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "revealed that 36% of them were caused by dumpers, tippers, trucks",
+        "location": "Circular No. 22 of 2024, para 1, compilation p. 27"
+      },
+      {
+        "excerpt": "46% were due to run-overs",
+        "location": "Circular No. 22 of 2024, para 1"
+      }
+    ],
+    "usbm-ic9347": [
+      {
+        "excerpt": "Maximum subsidence of 3.0 ft",
+        "location": "Abstract"
+      }
+    ]
+  },
+  "u0-l5": {
+    "nptel-smt": [
+      {
+        "excerpt": "so that this portion should not topple down to the bottom",
+        "location": "Lecture 5"
+      },
+      {
+        "excerpt": "having a horizontal surface and also having a near vertical surface",
+        "location": "Lecture 5"
+      },
+      {
+        "excerpt": "shovel is utilized to excavate the in situ rock material",
+        "location": "Lecture 24"
+      },
+      {
+        "excerpt": "So, after drilling we have blasted this one",
+        "location": "Lecture 27, pit layout"
+      },
+      {
+        "excerpt": "after blasting this one we have deployed our excavator to take that material",
+        "location": "Lecture 27, pit layout"
+      },
+      {
+        "excerpt": "dumpers are taking the material and moving out from this",
+        "location": "Lecture 27, pit layout"
+      },
+      {
+        "excerpt": "shovel is nothing but an excavator",
+        "location": "Lecture 24"
+      },
+      {
+        "excerpt": "dumping onto the truck then returning with the lowering for filling",
+        "location": "Lecture 26, shovel cycle"
+      },
+      {
+        "excerpt": "dumpers are basically the trucks which are featured with automatic discharge system",
+        "location": "Lecture 28"
+      },
+      {
+        "excerpt": "All the ingress and egress is carried out through haul road only",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "safety berm is provided, so, that no dumper can topple down",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "take out the granular soils",
+        "location": "Lecture 46"
+      },
+      {
+        "excerpt": "sent to the overburden dump or we use those material to backfill",
+        "location": "Lecture 28"
+      },
+      {
+        "excerpt": "either to the crushing plant or to the stockpile",
+        "location": "Lecture 28"
+      },
+      {
+        "excerpt": "in bedded deposits mostly we go for the backfilling of the void area",
+        "location": "Lecture 5"
+      },
+      {
+        "excerpt": "You have to go for outside dumping",
+        "location": "Lecture 5"
+      }
+    ],
+    "niosh-girard-highwall": [
+      {
+        "excerpt": "To prevent small-scale failures from reaching",
+        "location": "Remove the hazard, catch benches"
+      },
+      {
+        "excerpt": "A rock fell from the quarry wall striking",
+        "location": "MSHA accident reports quoted"
+      },
+      {
+        "excerpt": "inspections may be necessary during periods of",
+        "location": "Tension cracks"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "the width of the widest machine plying on the bench plus",
+        "location": "Reg. 106(5)(a)–(c)"
+      },
+      {
+        "excerpt": "shall not be more than the digging height or reach",
+        "location": "Reg. 106(5)"
+      },
+      {
+        "excerpt": "Before starting a mechanised opencast working",
+        "location": "Reg. 106(2)"
+      },
+      {
+        "excerpt": "require or permit the height",
+        "location": "Reg. 106(6)"
+      },
+      {
+        "excerpt": "the top soil shall be stacked at a separate",
+        "location": "Reg. 108(1)"
+      },
+      {
+        "excerpt": "falling within a radius of 500 meters from the place of firing",
+        "location": "Reg. 196(2)(b)"
+      },
+      {
+        "excerpt": "the place has been declared safe in all respects",
+        "location": "Reg. 203(2)"
+      },
+      {
+        "excerpt": "endangered from material sliding or rolling down the face",
+        "location": "Reg. 108(7)"
+      },
+      {
+        "excerpt": "unless he has a clear view of the area behind",
+        "location": "Reg. 63(1)(h)"
+      },
+      {
+        "excerpt": "suitably reclaimed by back filling",
+        "location": "Reg. 107"
+      },
+      {
+        "excerpt": "there is no possibility of dumped material",
+        "location": "Reg. 108(3)"
+      },
+      {
+        "excerpt": "sides of benches are kept properly dressed",
+        "location": "Reg. 61(6)(a)"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "you have to restore this topsoil then gradually you have to open up",
+        "location": "Lecture 7, box cut"
+      },
+      {
+        "excerpt": "utilized after the mining for revegetation of the area",
+        "location": "Lecture 60"
+      },
+      {
+        "excerpt": "haul road is the main source of the dust generation",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "sump pit is the place where all the waters are allowed to accumulate",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "prefer to work in the upper benches because of the water logging",
+        "location": "Lecture 45"
+      },
+      {
+        "excerpt": "if you are not managing that one your mine will be inundated",
+        "location": "Lecture 7"
+      }
+    ],
+    "u4-nptel-smt-db": [
+      {
+        "excerpt": "the purpose of drilling is to place the explosive inside the rock mass",
+        "location": "Lecture 11"
+      },
+      {
+        "excerpt": "to make this portion of rock mass into a heap of fragments",
+        "location": "Lecture 19"
+      }
+    ],
+    "gsr-976-2018": [
+      {
+        "excerpt": "shall not be allowed to travel on the haul road",
+        "location": "Condition (8)"
+      },
+      {
+        "excerpt": "Separate haul road shall be provided for light vehicles",
+        "location": "Condition (7)"
+      },
+      {
+        "excerpt": "shall not be treated as strong parapet wall",
+        "location": "Condition (6)"
+      },
+      {
+        "excerpt": "Suitable drainage system shall be provided",
+        "location": "Condition (11)"
+      }
+    ],
+    "niosh-ri9672": [
+      {
+        "excerpt": "are to the front, the right side, and to the rear",
+        "location": "2.2 Equipment blind areas"
+      },
+      {
+        "excerpt": "workers in the rear blind area of reversing equipment (67%)",
+        "location": "2.1 Recent accidents"
+      }
+    ]
+  },
+  "u0-l6": {
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "entry to the coal seam via a horizontal tunnel",
+        "location": "Ch. 2, p. 19"
+      },
+      {
+        "excerpt": "is too deep for a slope to be feasible",
+        "location": "Ch. 2, p. 19"
+      },
+      {
+        "excerpt": "Air is drawn into a mine from the outside by one or more",
+        "location": "Ch. 2, p. 22"
+      }
+    ],
+    "u2-nptel-ugdev": [
+      {
+        "excerpt": "horizontal access or near horizontal access between surface to the underground",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "we need not to install any pumping there",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "this adit is possible when there is a hilly terrain exists",
+        "location": "Lecture 12, adit"
+      },
+      {
+        "excerpt": "this is the space provided for the walking of the personnel",
+        "location": "Lecture 14"
+      },
+      {
+        "excerpt": "this type of wagon, we call it rope haulage",
+        "location": "Lecture 14"
+      },
+      {
+        "excerpt": "conveying system is possible when the inclination is less",
+        "location": "Lecture 14"
+      },
+      {
+        "excerpt": "Vertical shaft is the construction just like a well",
+        "location": "Lecture 15"
+      },
+      {
+        "excerpt": "minimum length of construction",
+        "location": "Lecture 15"
+      },
+      {
+        "excerpt": "for all the deep seated deposit, we must have the vertical shaft",
+        "location": "Lecture 15, applicability"
+      },
+      {
+        "excerpt": "200 by sin 30 so that is 400 meter",
+        "location": "Lecture 14"
+      },
+      {
+        "excerpt": "transportation cost, plus construction cost and the maintenance",
+        "location": "Lecture 14"
+      },
+      {
+        "excerpt": "lowering and the taking out the cage through which the man",
+        "location": "Lecture 16"
+      },
+      {
+        "excerpt": "there must be at least two access to be provided for an underground mine",
+        "location": "Lecture 12"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "travelling distance from the incline or adit mouth or pit bottom",
+        "location": "Reg. 93(6)"
+      },
+      {
+        "excerpt": "two drifts in stone or two galleries in coal",
+        "location": "Reg. 65(4) proviso (underground plan)"
+      },
+      {
+        "excerpt": "coal measure drifts or staple shaft from one seam to another",
+        "location": "Chapter on explosives, blasting in stone drifts, sub-reg. (3)"
+      },
+      {
+        "excerpt": "every fan drift, duct or",
+        "location": "Chapter on ventilation, coverings of shafts, sub-reg. (3)"
+      },
+      {
+        "excerpt": "means an inclined passage or road either on the surface or belowground",
+        "location": "Reg. 2(zh)"
+      },
+      {
+        "excerpt": "any other vehicle moving on rail(s) for conveying materials",
+        "location": "Reg. 2(zzj)"
+      },
+      {
+        "excerpt": "a suitable man-riding system approved in writing by the Chief Inspector",
+        "location": "Reg. 71(3)(b)"
+      },
+      {
+        "excerpt": "other means of conveyance can",
+        "location": "Reg. 2(zzf)"
+      },
+      {
+        "excerpt": "every engine for winding shall be so situated in relation to the headgear",
+        "location": "Reg. 78(3)"
+      },
+      {
+        "excerpt": "permanent lining of metal, concrete or",
+        "location": "Reg. 72(3)"
+      },
+      {
+        "excerpt": "shall be kept securely fenced so designed and constructed",
+        "location": "Reg. 73(1)"
+      },
+      {
+        "excerpt": "No person shall get on or off a cage or other",
+        "location": "Reg. 90(1)"
+      },
+      {
+        "excerpt": "unless the working is provided with at least two shafts, inclines or other outlets",
+        "location": "Reg. 71(1)"
+      },
+      {
+        "excerpt": "which do not have their surface openings in the same building",
+        "location": "Reg. 71(1)(b)"
+      },
+      {
+        "excerpt": "connected with the other by means of a walkable passage",
+        "location": "Reg. 71(6)"
+      },
+      {
+        "excerpt": "so installed and maintained as to be constantly available for use",
+        "location": "Reg. 71(3)(a)"
+      },
+      {
+        "excerpt": "permit the employment belowground of restricted number of persons",
+        "location": "Reg. 71(2)"
+      },
+      {
+        "excerpt": "only such persons as are necessary to clear the obstruction",
+        "location": "Reg. 71(7)"
+      },
+      {
+        "excerpt": "Fluorescent or luminescent path finder or indicator",
+        "location": "Reg. 175(6)"
+      },
+      {
+        "excerpt": "kept closed and locked when there are no persons belowground",
+        "location": "Reg. 73(2)"
+      },
+      {
+        "excerpt": "constantly in a safe condition",
+        "location": "Reg. 71(4)"
+      },
+      {
+        "excerpt": "shall be examined, once at least in every seven days",
+        "location": "Reg. 75(1)"
+      },
+      {
+        "excerpt": "it shall not be used for any purpose, except as a natural airway",
+        "location": "Reg. 75(4)"
+      },
+      {
+        "excerpt": "No person shall ride on any tub or haulage rope",
+        "location": "Reg. 94(14)"
+      },
+      {
+        "excerpt": "shall ensure that no unauthorised person",
+        "location": "Reg. 57(11)"
+      },
+      {
+        "excerpt": "no such system shall be put in use except with the permission in writing",
+        "location": "Reg. 97(7) proviso"
+      }
+    ],
+    "sccl-seminar-2010": [
+      {
+        "excerpt": "driving additional shafts and inclines/drifts",
+        "location": "Paper on mass production technology"
+      },
+      {
+        "excerpt": "will slowly glide to catch the running rope",
+        "location": "Man-riding paper, 2.9"
+      },
+      {
+        "excerpt": "will leave the workmen relatively fresh at the face",
+        "location": "Man-riding paper, benefits"
+      },
+      {
+        "excerpt": "two inclines and three shafts",
+        "location": "VK 7 Incline paper, introduction"
+      },
+      {
+        "excerpt": "15 chair car & 23 chair lift systems are in use",
+        "location": "Man-riding paper"
+      }
+    ],
+    "usbm-ofr7-76": [
+      {
+        "excerpt": "skips, cages, platforms, buckets, mantrips",
+        "location": "Footnote on conveyances, 7-1"
+      }
+    ],
+    "msha-hsa-1999": [
+      {
+        "excerpt": "Avondale's single wood-lined mine shaft",
+        "location": "p. 12"
+      },
+      {
+        "excerpt": "flames were roaring up the shaft",
+        "location": "p. 12, \"Fire!\""
+      },
+      {
+        "excerpt": "could see that the shaft was blocked with debris",
+        "location": "p. 12, \"Rescue and Recovery\""
+      },
+      {
+        "excerpt": "all coal mines have two outlets to the surface",
+        "location": "p. 12, \"The Act of 1870\""
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "tion against rope failure",
+        "location": "Slope hoisting, brake cars"
+      },
+      {
+        "excerpt": "minimize derailment hazards",
+        "location": "Haulage, track"
+      }
+    ]
+  },
+  "u0-l7": {
+    "cmr-2017": [
+      {
+        "excerpt": "constantly provide in all parts of the mine belowground which are not",
+        "location": "Reg. 153(1)"
+      },
+      {
+        "excerpt": "adequate ventilation to clear away smoke, steam and dust",
+        "location": "Reg. 153(1)"
+      },
+      {
+        "excerpt": "to provide air containing sufficient oxygen",
+        "location": "Reg. 153(1)"
+      },
+      {
+        "excerpt": "excessive rise of temperature or humidity which may be harmful",
+        "location": "Reg. 153(1)"
+      },
+      {
+        "excerpt": "until the atmosphere in the area is free from dust, smoke or fumes",
+        "location": "Reg. 203(1)"
+      },
+      {
+        "excerpt": "19 per cent. of oxygen or more than 0.5 per cent. of carbon dioxide",
+        "location": "Reg. 153(2)(b)"
+      },
+      {
+        "excerpt": "which is not adequately ventilated shall be fenced or",
+        "location": "Reg. 164(2)"
+      },
+      {
+        "excerpt": "conducting the air to or from the face or blind end",
+        "location": "Reg. 161(1)(c)"
+      },
+      {
+        "excerpt": "does not exceed 0.75 in the general body of the return air",
+        "location": "Reg. 153(2)(c)"
+      },
+      {
+        "excerpt": "the supply of electric energy shall be cut off immediately",
+        "location": "Reg. 169(1)(e)"
+      },
+      {
+        "excerpt": "by a methane detector to be 0.1 per cent. or more",
+        "location": "Reg. 166(1)"
+      },
+      {
+        "excerpt": "any match or mobile phone or other apparatus of any kind",
+        "location": "Reg. 172(1)"
+      },
+      {
+        "excerpt": "Such search shall be made every time a person proceeds belowground",
+        "location": "Reg. 172(2), (4)"
+      },
+      {
+        "excerpt": "shall be guilty of an offence against this regulation",
+        "location": "Reg. 172(7)"
+      },
+      {
+        "excerpt": "have responsibility, charge and control of the",
+        "location": "Reg. 48(1)"
+      },
+      {
+        "excerpt": "sanitation, presence of gases, the state of the roof and sides",
+        "location": "Reg. 129(5)"
+      },
+      {
+        "excerpt": "shall be made with an approved flame safety lamp or any",
+        "location": "Reg. 129(6)"
+      },
+      {
+        "excerpt": "he shall not brush or waft it out",
+        "location": "Reg. 166(2)"
+      },
+      {
+        "excerpt": "steps to remove the gas by improving the",
+        "location": "Reg. 166(3)"
+      },
+      {
+        "excerpt": "has reported that the place is free from gas",
+        "location": "Reg. 166(5)"
+      },
+      {
+        "excerpt": "a body of rising water on surface can enter the mine",
+        "location": "Reg. 149(2)"
+      },
+      {
+        "excerpt": "all persons shall be withdrawn from the mine sufficiently in advance",
+        "location": "Reg. 149(5)"
+      },
+      {
+        "excerpt": "such working shall immediately be stopped and the Chief",
+        "location": "Reg. 150(6)"
+      },
+      {
+        "excerpt": "withdraw all persons from the mine or district",
+        "location": "Reg. 130(1)"
+      },
+      {
+        "excerpt": "No person shall enter or remain in any place which is dependent",
+        "location": "Reg. 161(3)"
+      },
+      {
+        "excerpt": "unless the place has been examined by a competent person and declared safe",
+        "location": "Reg. 161(3) proviso"
+      },
+      {
+        "excerpt": "with, except by or on the authority of an official",
+        "location": "Reg. 161(2)"
+      },
+      {
+        "excerpt": "shall be displayed at conspicuous places in the mine, both above and",
+        "location": "Reg. 157(3)"
+      },
+      {
+        "excerpt": "a sufficient quantity of air shall, at all times, reach it",
+        "location": "Reg. 161(1)(a)"
+      },
+      {
+        "excerpt": "an adequate supply of air to within",
+        "location": "Reg. 161(1)(c)"
+      },
+      {
+        "excerpt": "No lamp or light other than an approved safety",
+        "location": "Reg. 168"
+      }
+    ],
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "sweeping across its working faces carries away smoke, dust, and accumulations",
+        "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "the outside by one or more propeller-type, axial-vane fans",
+        "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "(fresh) and  …  (contaminated) aircourses",
+        "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "sources of open flame such as matches and cigarette lighters",
+        "location": "Ch. 2, Mine Dangers"
+      }
+    ],
+    "niosh-heat-2016": [
+      {
+        "excerpt": "represents the oxygen consumed by",
+        "location": "Ch. 5, closed circuit"
+      },
+      {
+        "excerpt": "atmospheric air usually average 20.90% and",
+        "location": "Ch. 5, open circuit"
+      }
+    ],
+    "niosh-ic9486-ch5": [
+      {
+        "excerpt": "Oxygen is depleted as coal, wood, or other organic",
+        "location": "Ch. 5, p. 73"
+      },
+      {
+        "excerpt": "oxygen deficiency before elevated methane levels occur",
+        "location": "Ch. 5, p. 74"
+      }
+    ],
+    "niosh-ic9486-ch6": [
+      {
+        "excerpt": "Methane is released into each mine airway from the coal seam",
+        "location": "Ch. 6, p. 79"
+      },
+      {
+        "excerpt": "a small fraction is retained in the coal",
+        "location": "Ch. 6, p. 78"
+      },
+      {
+        "excerpt": "Methane is the major component of gases in coal",
+        "location": "Ch. 6, p. 78"
+      },
+      {
+        "excerpt": "Methane is a colorless, odorless,",
+        "location": "Ch. 6, p. 79"
+      }
+    ],
+    "kaku-2021-gases": [
+      {
+        "excerpt": "ill ventilated dip workings, sealed off old workings",
+        "location": "p. 500 (PDF p. 514)"
+      }
+    ],
+    "niosh-npg": [
+      {
+        "excerpt": "Colorless, odorless gas.",
+        "location": "npgd0103"
+      }
+    ],
+    "niosh-ic9486-ch14": [
+      {
+        "excerpt": "4,000 ft3 of air actually reaches the face",
+        "location": "Ch. 14, p. 174"
+      },
+      {
+        "excerpt": "blowing systems also",
+        "location": "Ch. 14, p. 173"
+      },
+      {
+        "excerpt": "the face is 2.5 times that in the return",
+        "location": "Ch. 14, p. 174"
+      },
+      {
+        "excerpt": "must be promptly added as the tunnel advances",
+        "location": "Ch. 14, auxiliary systems"
+      },
+      {
+        "excerpt": "Ventilation duct setback from face is too great",
+        "location": "Table 14–1, p. 180"
+      }
+    ],
+    "niosh-ic9486-ch1": [
+      {
+        "excerpt": "The density of methane is roughly half that of air",
+        "location": "Ch. 1, p. 12"
+      },
+      {
+        "excerpt": "Methane layers are largely a result of inadequate ventilation.",
+        "location": "Ch. 1, p. 12"
+      },
+      {
+        "excerpt": "will become explosive when mixed with",
+        "location": "Ch. 1, p. 3"
+      },
+      {
+        "excerpt": "to open flames, explosives, and electrical sparking",
+        "location": "Ch. 1, p. 6"
+      },
+      {
+        "excerpt": "The thickness of such layers can be less than 12 in",
+        "location": "Ch. 2, methane layers"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "sudden rise of water in the river",
+        "location": "Circular of 22 May 2024, instance (i)"
+      },
+      {
+        "excerpt": "Rainwater entering the underground workings through the subsidence cracks",
+        "location": "Circular of 22 May 2024, instance (iv)"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "Because sandstones are often aquifers",
+        "location": "Paleochannels, effects on mining"
+      },
+      {
+        "excerpt": "threat of possible inundation when mining near the",
+        "location": "Folds, effects on mining"
+      },
+      {
+        "excerpt": "down dip along the limbs, collects there, and must be",
+        "location": "Folds, effects on mining"
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "water collected in sumps and pumped out",
+        "location": "Haulage roads"
+      }
+    ]
+  },
+  "u0-l8": {
+    "cmr-2017": [
+      {
+        "excerpt": "an official shall pass beyond any such station until all the",
+        "location": "Reg. 129(3)"
+      },
+      {
+        "excerpt": "mine or district and found to be satisfactorily ventilated",
+        "location": "Reg. 129(3)"
+      },
+      {
+        "excerpt": "shall be legibly marked",
+        "location": "Reg. 129(4)"
+      },
+      {
+        "excerpt": "a thorough supervision of all operations in the mine",
+        "location": "Reg. 35(1)"
+      },
+      {
+        "excerpt": "required to pass shall be placed under the charge of a sirdar",
+        "location": "Reg. 129(1)"
+      },
+      {
+        "excerpt": "sanitation, presence of gases, the state of the roof and sides",
+        "location": "Reg. 129(5)"
+      },
+      {
+        "excerpt": "of all the roadways and other places to",
+        "location": "Reg. 129(5)"
+      },
+      {
+        "excerpt": "shall be made with an approved flame safety lamp or any",
+        "location": "Reg. 129(6)"
+      },
+      {
+        "excerpt": "all persons as to their places of work and as to any special precautions",
+        "location": "Reg. 48(2)(c)"
+      },
+      {
+        "excerpt": "all persons shall be withdrawn from the place",
+        "location": "Reg. 166(3)(a)"
+      },
+      {
+        "excerpt": "shall not remove such accumulation until he has received",
+        "location": "Reg. 48(4)(c)"
+      },
+      {
+        "excerpt": "record without delay the",
+        "location": "Reg. 129(8)"
+      },
+      {
+        "excerpt": "district of the mine assigned to him by the manager or assistant manager",
+        "location": "Reg. 48(1)"
+      },
+      {
+        "excerpt": "be appointed to hold charge of the different districts of the mine",
+        "location": "Reg. 33(1)"
+      },
+      {
+        "excerpt": "in a mine or part thereof, and is as such superior to a sirdar",
+        "location": "Reg. 2(1)(zt)"
+      },
+      {
+        "excerpt": "ensure that the subordinate officials and competent persons in his district carry out",
+        "location": "Reg. 47(2)(c)"
+      },
+      {
+        "excerpt": "an adequate amount of air reaches every such working place",
+        "location": "Reg. 47(5)(b)"
+      },
+      {
+        "excerpt": "sufficient supplies of timber, support materials, brattice",
+        "location": "Reg. 47(4)"
+      },
+      {
+        "excerpt": "holds the rank immediately below the manager",
+        "location": "Reg. 2(1)(e)"
+      },
+      {
+        "excerpt": "under his charge, or part thereof, on every working day",
+        "location": "Reg. 45(2)"
+      },
+      {
+        "excerpt": "In the absence of the manager, the assistant manager shall have the same responsibility",
+        "location": "Reg. 45(4)"
+      },
+      {
+        "excerpt": "Certificate shall be granted to candidates after such examinations",
+        "location": "Reg. 11(1), 12(1)"
+      },
+      {
+        "excerpt": "means a person possessing a Manager’s or Overman’s Certificate",
+        "location": "Reg. 2(1)(zt)"
+      },
+      {
+        "excerpt": "Sirdar’s Certificate together with a gas testing certificate",
+        "location": "Reg. 247(2)"
+      },
+      {
+        "excerpt": "one or more persons holding a Surveyor’s Certificate",
+        "location": "Reg. 34(1)"
+      },
+      {
+        "excerpt": "daily personal supervision shall be",
+        "location": "Reg. 43(1)"
+      },
+      {
+        "excerpt": "the owner or agent shall promptly arrange to supply",
+        "location": "Reg. 43(4), (5)"
+      },
+      {
+        "excerpt": "be responsible for the accuracy of any plan and section",
+        "location": "Reg. 53(1)"
+      },
+      {
+        "excerpt": "to talk to them on matters of safety and invite suggestions thereon",
+        "location": "Reg. 44(1)"
+      },
+      {
+        "excerpt": "advise the manager on day to day problems of ventilation, gas, coal dust",
+        "location": "Reg. 46(1)(b)"
+      },
+      {
+        "excerpt": "a ventilation officer who shall be a person holding the following qualifications",
+        "location": "Reg. 31"
+      },
+      {
+        "excerpt": "who shall fire the shots himself",
+        "location": "Reg. 190(1)"
+      },
+      {
+        "excerpt": "appointed as shot-firer shall not be given any other duty",
+        "location": "Reg. 190(3)"
+      },
+      {
+        "excerpt": "carefully examine his working place before commencing work and also at intervals",
+        "location": "Reg. 132(2)(a)"
+      },
+      {
+        "excerpt": "if any dangerous condition is observed, cease all work at that place",
+        "location": "Reg. 132(2)(b)"
+      },
+      {
+        "excerpt": "which he may not be able to properly deal with himself",
+        "location": "Reg. 40(4)(b)"
+      },
+      {
+        "excerpt": "take reasonable care for their own safety and health",
+        "location": "Reg. 40(4)(a)"
+      },
+      {
+        "excerpt": "removed forthwith, withdraw all persons from such place",
+        "location": "Reg. 48(3); `g61` in statutes.ts"
+      },
+      {
+        "excerpt": "all approaches to the place have been fenced off",
+        "location": "Reg. 48(3)"
+      },
+      {
+        "excerpt": "means an Inspector of Mines having jurisdiction over a geographical area",
+        "location": "Reg. 2(1)(zza)"
+      },
+      {
+        "excerpt": "an official with a view to the safety or convenience of persons",
+        "location": "Reg. 40(1)"
+      },
+      {
+        "excerpt": "offer or render any service, or use any threat, to any other person",
+        "location": "Reg. 40(2)"
+      },
+      {
+        "excerpt": "be responsible for the observance by his assistants",
+        "location": "Reg. 49(b)"
+      }
+    ],
+    "osh-code-2020": [
+      {
+        "excerpt": "the manager shall be responsible for the overall management, control, supervision",
+        "location": "s. 67(1), (2); `act-17-18` in statutes.ts"
+      },
+      {
+        "excerpt": "takes part in the management, control, supervision or direction of such mine",
+        "location": "s. 2(1)(c)"
+      },
+      {
+        "excerpt": "making financial and other provisions and for taking such other steps",
+        "location": "s. 7(1)"
+      },
+      {
+        "excerpt": "behalf shall not give, otherwise than through the manager, instructions",
+        "location": "s. 67(3)"
+      },
+      {
+        "excerpt": "It shall not be a defence in any proceedings brought against the owner",
+        "location": "s. 7(3)"
+      },
+      {
+        "excerpt": "inquire into any accident or dangerous occurrence",
+        "location": "s. 35(1)(i)–(iii)"
+      },
+      {
+        "excerpt": "directly or indirectly interested in a workplace or work activity",
+        "location": "s. 34(8)"
+      },
+      {
+        "excerpt": "is of opinion that there is urgent and immediate danger to the life",
+        "location": "s. 38(1)(B)(d); `act-22-23` in statutes.ts"
+      },
+      {
+        "excerpt": "shall be entitled to payment of full wages for the period",
+        "location": "s. 38(1)(B)(e)"
+      },
+      {
+        "excerpt": "bring the same to the notice of the Inspector-cum-Facilitator",
+        "location": "s. 14(2)"
+      }
+    ],
+    "osh-rules-2026": [
+      {
+        "excerpt": "to take charge of the newly recruited staff and show them around the mine",
+        "location": "Rule 21(5)(b)"
+      },
+      {
+        "excerpt": "ordinarily employed, the employer shall appoint safety officer",
+        "location": "Rule 20(1); CMR Reg. 29"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "Director General of Mines Safety",
+        "location": "signature blocks of the circulars"
+      }
+    ]
+  },
+  "u0-l9": {
+    "sccl-seminar-2010": [
+      {
+        "excerpt": "serious bottleneck in improving productivity",
+        "location": "§4.1.2.3"
+      },
+      {
+        "excerpt": "coal from face to feeder breaker and from there coal is transported to surface",
+        "location": "VK-7, §4"
+      },
+      {
+        "excerpt": "loading of coal into mine tubs manually",
+        "location": "§3.0 existing method"
+      },
+      {
+        "excerpt": "manual loading is still continuing",
+        "location": "introduction of the SDL paper"
+      }
+    ],
+    "nptel-fuels-m2l8": [
+      {
+        "excerpt": "receive and transport the cut coal to the belt feeder",
+        "location": "p. 4"
+      }
+    ],
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "rubber-tired electrically powered haulage",
+        "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "transported out of the mine via a series of conveyor haulage belts",
+        "location": "Ch. 2, p. 21"
+      }
+    ],
+    "usbm-ic8506": [
+      {
+        "excerpt": "The angle of wrap and friction between pulley and belting will control",
+        "location": "Belt conveyors"
+      },
+      {
+        "excerpt": "all inby flights must shut down to prevent pileup",
+        "location": "Protective controls 2"
+      },
+      {
+        "excerpt": "Most victims were pulled into belt terminals or head or tail pieces",
+        "location": "Accident experience"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "sequential control and sequential interlock shall be provided",
+        "location": "Reg. 97(1)(d)"
+      },
+      {
+        "excerpt": "unless sufficient watering",
+        "location": "Reg. 143, (f)"
+      },
+      {
+        "excerpt": "Where coal is stacked on surface, suitable arrangement shall be made",
+        "location": "Reg. 137(17)"
+      },
+      {
+        "excerpt": "such guards shall be kept in position while the parts",
+        "location": "Reg. 211(2)"
+      },
+      {
+        "excerpt": "adjust, clean or lubricate machinery in motion",
+        "location": "Reg. 211(4)"
+      },
+      {
+        "excerpt": "a suitable cross-over or cross-under bridge",
+        "location": "Reg. 93(4)"
+      },
+      {
+        "excerpt": "stopped from any place along the entire length of the conveyor",
+        "location": "Reg. 97(1)(e)"
+      },
+      {
+        "excerpt": "warn persons of imminent dangers due to starting of the belt conveyor",
+        "location": "Reg. 97(5)"
+      }
+    ],
+    "nptel-smt": [
+      {
+        "excerpt": "it is taking the material onto the dumper",
+        "location": "Lecture 24"
+      },
+      {
+        "excerpt": "then it is dumped either in the crusher plant",
+        "location": "Lecture 24"
+      },
+      {
+        "excerpt": "the stockpile or to railway siding",
+        "location": "Lecture 28"
+      },
+      {
+        "excerpt": "it is in general it is not of uniform size",
+        "location": "Lecture 24"
+      },
+      {
+        "excerpt": "Large boulders cannot be taken in the conveyer system",
+        "location": "Lecture 28"
+      }
+    ],
+    "u4-ic8925": [
+      {
+        "excerpt": "large enough to cause a bottleneck later in the processing",
+        "location": "Secondary blasting"
+      }
+    ],
+    "nptel-fuels-m2l9": [
+      {
+        "excerpt": "starts with crushing and screening of freshly mined coal",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "presence of non-combustible material or ash",
+        "location": "p. 3"
+      },
+      {
+        "excerpt": "unwanted heavy non-coal part settles at the bottom",
+        "location": "p. 7"
+      }
+    ],
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "always should have the storage facilities",
+        "location": "Lecture 49"
+      },
+      {
+        "excerpt": "that should not affect the inland transportation system",
+        "location": "Lecture 49"
+      },
+      {
+        "excerpt": "for long distance in general we use the railway",
+        "location": "Lecture 49"
+      }
+    ],
+    "sccl-prewt-loading": [
+      {
+        "excerpt": "3600-4000 Tonnes",
+        "location": "System data 8"
+      },
+      {
+        "excerpt": "without any interruption to load the Rake in less than two hours",
+        "location": "Scope iv"
+      }
+    ],
+    "sccl-chp-jvr": [
+      {
+        "excerpt": "designed for self flowing of Coal",
+        "location": "1.2.3"
+      },
+      {
+        "excerpt": "assess the quality of the coal being dispatched",
+        "location": "1.2.6"
+      },
+      {
+        "excerpt": "quantity of Coal into the Wagon placed below it",
+        "location": "1.2.4"
+      }
+    ],
+    "doe-tid28879": [
+      {
+        "excerpt": "stored at the mine in vertical cylindrical bunkers",
+        "location": "§112"
+      },
+      {
+        "excerpt": "the process goes on until fire conditions supervene",
+        "location": "§106"
+      }
+    ],
+    "dgms-circulars": [
+      {
+        "excerpt": "Safe conduct of operation at railway sidings of the Mines",
+        "location": "Tech. Circular 07 of 2020"
+      },
+      {
+        "excerpt": "Shutdown procedures with lock out and tag out system",
+        "location": "12th National Conference, 2.1"
+      }
+    ],
+    "osh-code-2020": [
+      {
+        "excerpt": "sidings in or adjacent to and belonging to a mine",
+        "location": "s. 2(1)(zl)(vi)"
+      }
+    ],
+    "u1-nptel-fuels-l4": [
+      {
+        "excerpt": "ash is the inorganic residue remaining after combustion",
+        "location": "§1.3.1"
+      }
+    ],
+    "nptel-meb": [
+      {
+        "excerpt": "reduces efficiency and increases waste disposal cost",
+        "location": "L51"
+      }
+    ],
+    "u1-nptel-fuels-l3": [
+      {
+        "excerpt": "About 75% of the coal in India is consumed in the power sector.",
+        "location": "p. 3"
+      }
+    ]
+  },
   "u1-l1": {
     "u1-nptel-fuels-l1": [
       {

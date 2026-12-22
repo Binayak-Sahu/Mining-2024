@@ -39,6 +39,8 @@ const PRIVATE = {
   // ---- u6-l8 sample lesson ----
   "galvin-1999": "https://stacks.cdc.gov/view/cdc/8286/cdc_8286_DS1.pdf",
   "doe-tid28879": "https://stacks.cdc.gov/view/cdc/219498/cdc_219498_DS1.pdf",
+  "sccl-chp-jvr": "https://scclmines.com/scclnew/images/nits/VendormeetJVRCHP.pdf",
+  "sccl-prewt-loading": "https://scclmines.com/scclnew/images/nits/PTVM_09022021.pdf",
   "nptel-fuels-m2l8": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m2l8.pdf",
   "sccl-seminar-2010": "https://scclmines.com/downloads/NationalSeminarSOUVENIR.pdf",
   "u1-nptel-fuels-l6": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l6.pdf",

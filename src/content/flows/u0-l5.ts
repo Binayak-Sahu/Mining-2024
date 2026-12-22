@@ -1,0 +1,187 @@
+import type { FlowScreen, Viva } from "@/lib/types";
+import { PIT } from "../mine";
+
+/**
+ * Concept flow for u0-l5 stage 0, "An Opencast Mine from Zero". Every claim traces to research/u0-l5.md.
+ * Scenes are set in the fictional Belkhari Opencast Mine (src/content/mine.ts). Pins are for the u0-opencast picture:
+ * s = 0 draws it without machines, `view` 1 is the pit being refilled, s = 7 a dumper seen from above.
+ */
+const { name, short, overburden, benchHeight } = PIT;
+const BENCHES = overburden / benchHeight;
+
+export const U0L5_FLOW: FlowScreen[] = [
+  {
+    kind: "predict",
+    q: `At ${name}, the coal lies under ${overburden} m of soil and rock. The sides of the pit are cut like big stairs. Why not one straight wall?`,
+    options: [
+      "Stairs mean less digging than one straight wall",
+      "Stairs are safer, and machines can work on them",
+      "Stairs let the rain run out of the pit by itself",
+    ],
+    answer: 1,
+    why: [
+      "It is the other way round. Stairs make the pit wider at the top, so more has to be dug.",
+      "A tall straight wall could come down into the pit. On each step, falling stones can stop and machines can stand.",
+      "Rain runs down the stairs and collects at the bottom. Pumps have to lift it out.",
+    ],
+    concept: "Why a pit has steps",
+    terms: ["opencast"],
+    src: ["nptel-smt", "niosh-girard-highwall", "u5-nptel-smt2"],
+  },
+  {
+    kind: "explain",
+    text: `Each step is called a bench. It has a flat top (1), where machines stand and drive, and a steep front (2). At ${short}, ${BENCHES} benches of ${benchHeight} m each make up the ${overburden} m of overburden. The coal lies below them.`,
+    visual: { params: { s: 0 }, bigPins: true, focus: [0, 1] },
+    terms: ["overburden"],
+    deeper: [
+      {
+        title: "How high and how wide is a bench?",
+        text: "In a mine worked by machines, benches in coal and hard rock may not be higher than the digging machine can dig or reach. Think about why. If the wall were taller than the reach of the shovel, nobody could pull down loose rock near the top. The flat part must be wider than the widest machine working on it. The size of the mine's trucks and the height of the bench count too. Before such a mine starts, a scientific study decides how it is to be worked and how steep its sides may be. The Chief Inspector can order or allow other sizes in writing. Soft ground, such as soil and clay, has a rule of its own.",
+        src: ["cmr-2017"],
+      },
+    ],
+    src: ["nptel-smt", "cmr-2017"],
+  },
+  {
+    kind: "explain",
+    text: "Before a new piece of ground is dug, its topsoil comes off. This is the layer plants grow in. Indian law wants it stacked in a separate place, so that it can cover the land again later. Mixed with broken rock, it would be lost.",
+    visual: { params: { s: 1 } },
+    src: ["cmr-2017", "u5-nptel-smt2"],
+  },
+  {
+    kind: "explain",
+    text: "Under the soil comes rock. If it is weak, a machine can dig it straight away. Strong rock must be broken first. So a drill makes a row of holes, down into the bench. The holes are there to carry explosive deep into the rock.",
+    visual: { params: { s: 2 } },
+    terms: ["bench"],
+    src: ["nptel-smt", "u4-nptel-smt-db"],
+  },
+  {
+    kind: "explain",
+    text: "The holes are filled with explosive and fired. The blast turns solid rock into a loose heap. First, a warning is given, and everyone within 500 m must be under proper shelter. Nobody goes back in until the place is checked and declared safe.",
+    visual: { params: { s: 3 } },
+    src: ["u4-nptel-smt-db", "cmr-2017"],
+  },
+  {
+    kind: "check",
+    q: "The holes are drilled in strong rock. The shovel, a big digging machine, is waiting. What has to come next?",
+    options: ["Fill the holes with explosive and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
+    answer: 0,
+    why: [
+      "Drill, blast, then dig. Everyone takes shelter before the firing. After it, the shovel finds a loose heap it can pick up.",
+      "The rock is still solid. The holes only make room for the explosive that will break it.",
+      "Topsoil goes back at the very end, on land that has been refilled.",
+    ],
+    concept: "Drill, blast, then load",
+    terms: ["shovel"],
+    src: ["nptel-smt", "u4-nptel-smt-db"],
+  },
+  {
+    kind: "explain",
+    text: "Now the shovel (1) moves in. It is a big digging machine, also called an excavator. It fills its bucket from the heap, turns, and empties it into a dumper (2). A dumper is a big truck that tips out its own load.",
+    visual: { params: { s: 4 }, bigPins: true, focus: [2, 3] },
+    src: ["nptel-smt"],
+  },
+  {
+    kind: "explain",
+    text: "The full dumper drives out on the haul road (1), the road built for these machines. Along the edge of a drop stands a berm (2), a strong bank. If a dumper loses control, the berm should hold it back from the bench below.",
+    visual: { params: { s: 5 }, bigPins: true, focus: [4, 5] },
+    terms: ["haul-road", "berm", "dumper", "bench"],
+    deeper: [
+      {
+        title: "Who may use the haul road, and what keeps it safe",
+        text: "Indian rules for haul roads in coal mines do not allow people on foot, or on two wheels, to travel on them. Light vehicles such as jeeps should have a separate road. Where a road stands higher than the ground around it, it must have a strong wall or bank along it. A line of loose mud or overburden tipped there does not count as one. Each road also needs drains on one side, because water washes the fine material out of the road and spoils it. In dry weather the road is sprinkled with water for the opposite reason: wheels and wind raise dust from it.",
+        src: ["gsr-976-2018", "nptel-smt", "u5-nptel-smt2"],
+      },
+    ],
+    src: ["nptel-smt"],
+  },
+  {
+    kind: "explain",
+    text: "At the dump, the dumper tips its load and drives back for more. Only overburden goes there. Coal is carried separately, for example to the plant. Never go to the foot of a dump in use: rock can slide or roll down.",
+    visual: { params: { s: 6 } },
+    terms: ["dump", "overburden"],
+    src: ["nptel-smt", "cmr-2017"],
+  },
+  {
+    kind: "misconception",
+    claim: "A dumper driver sits high up, so he can see everyone around him.",
+    truth: "He cannot. On a big dumper studied in the USA, the biggest areas hidden from the driver were in front, on the right side and behind. Such hidden places are called blind spots. A person standing there may not be seen at all.",
+    visual: { sim: "u0-opencast", params: { s: 7 } },
+    terms: ["dumper"],
+    src: ["niosh-ri9672"],
+  },
+  {
+    kind: "check",
+    q: "You need to speak to a dumper driver. His machine is about to reverse. What do you do?",
+    options: ["Walk up behind it and knock on the body", "Stand close on the right side and wave until he sees you", "Stay well clear until he has stopped and signals you"],
+    answer: 2,
+    why: [
+      "Behind a reversing machine is the worst place. In a US study of deaths linked to blind spots, about two in three happened there.",
+      "Close to the right side is a blind spot too. He may not see your hand.",
+      "He must have a clear view behind and sound a warning before he reverses. You help by never being there.",
+    ],
+    concept: "Keep out of blind spots",
+    terms: ["dumper"],
+    src: ["niosh-ri9672", "cmr-2017"],
+  },
+  {
+    kind: "check",
+    q: `It rains all night at ${short}. In the morning, where is most of the water, and what gets it out?`,
+    options: ["Spread over the benches, and the sun dries it", "At the lowest place, and pumps lift it out", "Deep below the coal, and it drains away by itself"],
+    answer: 1,
+    why: [
+      "Some may stay there. But water keeps running down to the lowest place it can find.",
+      "A small pit called a sump collects it, and pumps lift it out. In the rains, many mines prefer to work the upper benches.",
+      "You cannot count on that. Without pumping, a mine can be flooded.",
+    ],
+    concept: "A pit collects water",
+    src: ["u5-nptel-smt2"],
+  },
+  {
+    kind: "explain",
+    text: "Coal lies in layers, so digging moves sideways. Behind it, overburden can go back into the emptied part. The saved topsoil then covers it, ready for plants. The law says every opencast digging must be made good, by filling it or another way.",
+    visual: { params: { view: 1 } },
+    terms: ["overburden", "topsoil"],
+    deeper: [
+      {
+        title: "Dump inside or dump outside?",
+        text: "When a pit is new, no part of it is empty yet, so the first overburden has to go to a dump on the ground outside. That takes up land. Later, the rock can be tipped into the part where the coal has already been taken out. This is called backfilling, or internal dumping. It works well for coal, because coal lies in wide layers and the digging moves sideways. Where a mineral goes steeply down, the pit keeps getting deeper in the same place. Rock tipped inside would only roll down onto the work, so it all has to go outside. Either way, the loose rock must be placed so that it cannot slide.",
+        src: ["nptel-smt", "cmr-2017"],
+      },
+    ],
+    src: ["nptel-smt", "cmr-2017", "u5-nptel-smt2"],
+  },
+  {
+    kind: "situation",
+    role: "Overman",
+    scene: "You are the overman here. After heavy rain, a helper sits in the shade, right under a bench front. A few fresh stones lie near his feet.",
+    claimBy: "The helper",
+    claim: "This rock has stood for weeks. It will not fall now.",
+    options: [
+      "Let him rest there, but make sure that he wears his helmet and boots",
+      "Ask him to keep watching the rock",
+      "Move him away, and have the front made safe",
+    ],
+    answer: 2,
+    why: [
+      "A helmet cannot stop a big rock. The danger is the place, so he has to leave it.",
+      "When a stone falls, there may be no time to move. Watching does not make the place safe.",
+      "Fresh stones and rain are both warnings. Keep others out too. An overman sees that bench sides are cleared of loose rock.",
+    ],
+    concept: "Never stay under a bench front",
+    terms: ["overman", "bench"],
+    src: ["niosh-girard-highwall", "cmr-2017"],
+  },
+];
+
+export const U0L5_VIVA: Viva = {
+  q: "A friend looks down into an opencast mine and asks: what is going on here? Explain the pit and the order of work.",
+  points: [
+    { text: "The sides are cut in benches: safer than one wall, and machines can stand on them.", screen: 1 },
+    { text: "Topsoil comes off first and is kept separately.", screen: 2 },
+    { text: "Strong rock is drilled, then blasted into a loose heap.", screen: 4 },
+    { text: "A shovel loads dumpers. They drive along the haul road and tip the rock at the dump.", screen: 8 },
+    { text: "The emptied part is filled again, and the topsoil goes back on top.", screen: 12 },
+  ],
+  src: ["nptel-smt", "u5-nptel-smt2", "u4-nptel-smt-db", "cmr-2017"],
+};

@@ -1,0 +1,90 @@
+import type { Lesson } from "@/lib/types";
+import { U0L7_FLOW, U0L7_VIVA } from "../../flows/u0-l7";
+
+/** Phase 21, "Mining from Zero": u0-l7. */
+export const U0L7: Lesson = {
+  id: "u0-l7",
+  unitId: "u0",
+  title: "Air, Gas and Water",
+  subtitle: "Why a mine must breathe, and stay dry",
+  nextUp: "u0-l8",
+  fromZero: true,
+  shiftTask: {
+    look: "Find the notice that says what to do if the main fan stops. Read it, or ask your sirdar to explain it to you.",
+    why: "Every mine with such a fan must display these standing orders, above and below ground. Know them before the day you need them.",
+    safety: "read the copy on the surface, before your shift. Never touch a fan, and never go past a fence to look for gas or water.",
+  },
+  stages: [
+    {
+      kind: "theory",
+      title: "Why a mine must breathe",
+      lines: [
+        "Still air below ground goes bad: oxygen is used up, and gas, smoke and dust build up. So fans keep fresh air moving through the mine.",
+        "Firedamp, mostly methane, comes out of the coal. It can't be seen or smelt, it can gather under the roof, and mixed with air it can explode.",
+        "Water comes from rivers, rain, wet rock and old tunnels. It collects in a sump and is pumped out.",
+      ],
+      sim: "u0-airflow",
+      simParams: { fan: 1, pipe: 1 },
+      hotspots: [
+        { x: 50, y: 142, title: "Small fan", body: "Stands in fresh air and blows it into the pipe. It must not draw used air round again." },
+        { x: 170, y: 142, title: "Air pipe", body: "Carries fresh air towards the face." },
+        { x: 318, y: 112, title: "Face", body: "The end of the tunnel, where coal is cut. The fresh air must reach it." },
+        { x: 170, y: 84, title: "Under the roof", body: "Firedamp is lighter than air, so in slow air it can gather here." },
+        { x: 200, y: 178, title: "Used air", body: "Flows back along the tunnel and takes gas and dust with it." },
+      ],
+      drawers: [],
+      codex: {
+        id: "u0-air-gas-water",
+        title: "Air, gas and water",
+        bullets: [
+          "Ventilation (CMR 2017, Reg. 153): bring enough oxygen, thin out gases, clear smoke and dust, keep heat and damp down",
+          "Air law: at least 19 % oxygen and at most 0.5 % carbon dioxide wherever people work or pass",
+          "Intake: fresh air in. Return: used air out",
+          "Firedamp: mostly methane; no colour, no smell; about half as heavy as air; explosive from about 5 % to 15 % in air",
+          "Blackdamp: too little oxygen, too much carbon dioxide and nitrogen; found in low and badly aired places",
+          "No phones, matches, smoking things or anything else that can make a flame or spark. Only approved lamps and torches give light",
+          "Gas found: don't wave it away; leave, report, fence off; back only when a competent person reports it free of gas (Reg. 166)",
+          "Small fan stops: out, and back in only after a competent person declares the place safe",
+          "Water: rivers, rain, wet rock, old tunnels; it collects in a sump and is pumped out",
+          "Unusual water at a face: work stops at once and it is reported (Reg. 150)",
+        ],
+        formulas: [],
+        tags: ["ventilation", "firedamp", "methane", "blackdamp", "intake", "return", "sump", "inrush"],
+        sims: ["u0-airflow"],
+      },
+      flow: U0L7_FLOW,
+      flowSummary: [
+        "Still air goes bad, so fans bring fresh air in by the intake and take used air out by the return. Lessons 7.2 and 7.3 go deeper.",
+        "Firedamp is mostly methane and can explode when mixed with air. If it is found, everyone leaves. Lesson 7.1, Mine Gases & Coward's Triangle, goes deeper.",
+        "Water is collected in a sump and pumped out. Unusual water means stop, get away and report. Lesson 7.8, Inrush & Inundation, goes deeper.",
+      ],
+      viva: U0L7_VIVA,
+    },
+    {
+      kind: "sim",
+      title: "The fan that fools you",
+      brief: "This is a model with nobody inside. In a real mine, nobody may start, stop or change this fan without an official's order.",
+      sim: "u0-airflow",
+      start: { fan: 1, pipe: 1 },
+      goal: { text: "Keep the fan running, but find the setting where firedamp is still there at the face", test: (p, o) => Math.round(p.fan) === 1 && Math.round(o.gas) === 1 },
+      insight: "You can hear the fan, but its air turns back before the face. A running fan does not prove the air is good. The air must reach the face, and only a test there shows whether gas is left.",
+      concept: "A running fan is not proof",
+    },
+    {
+      kind: "swipe",
+      title: "True or false: air, gas and water",
+      seconds: 80,
+      cards: [
+        { text: "Air below ground goes bad only if people breathe it.", truth: false, why: "Coal takes up oxygen and gives off gas even when nobody is there." },
+        { text: "Firedamp is mostly methane.", truth: true, why: "It has been locked in the coal since the coal formed." },
+        { text: "Your nose will warn you of firedamp in time.", truth: false, why: "Methane has no smell and no colour. Only a test can find it." },
+        { text: "In slow air, firedamp can gather under the roof.", truth: true, why: "It is about half as heavy as air." },
+        { text: "The intake carries used air out of the mine.", truth: false, why: "The intake brings fresh air in. The return carries used air out." },
+        { text: "If you find gas, leave at once and tell your superior.", truth: true, why: "Never try to wave it away. It is cleared with better airflow while people stay out." },
+        { text: "When a stopped fan runs again, you may walk straight back in.", truth: false, why: "A competent person must first check the place and declare it safe." },
+        { text: "Tunnels left long ago may be full of water.", truth: true, why: "Breaking into them can let the water burst in. That is an inrush." },
+      ],
+      concept: "Air, gas and water",
+    },
+  ],
+};

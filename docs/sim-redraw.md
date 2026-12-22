@@ -25,6 +25,12 @@ Status: `todo`, `done` (redrawn to v3, §5.6), `done-v2` (redrawn to v3.2, §5.6
 | `u6-thick` | U6 | done-v2 | exact (min, default, objective-met) | Thick-seam extraction — Blasting Gallery vs Longwall Top Coal Caving |
 | `u0-minelife` | U0 | done-v2 | exact (min, default, objective-met) | The life of a mine, seen from the side |
 | `u0-layers` | U0 | done-v2 | exact (min, default, objective-met) | Rock layers, tilted and broken |
+| `u0-strip` | U0 | done-v2 | exact (min, default, objective-met) | Rock to move for each tonne of coal |
+| `u0-opencast` | U0 | done-v2 | exact (min, default, objective-met) | An opencast mine, cut from the side |
+| `u0-wayin` | U0 | done-v2 | exact (min, default, objective-met) | Ways in, and ways out |
+| `u0-airflow` | U0 | done-v2 | exact (min, default, objective-met) | The end of a tunnel: fan, air pipe and firedamp |
+| `u0-who` | U0 | done-v2 | exact (min, default, objective-met) | Who does what in a mine |
+| `u0-tonne` | U0 | done-v2 | exact (min, default, objective-met) | The coal's journey and its slowest link |
 | `u6-bord` | U6 | done-v2 | exact (min, default, objective-met) | Bord and pillar panel, from above and from the side |
 | `u5-pit` | U5 | done-v2 | exact (min, default, objective-met) | Pit cross-section — stripping ratio vs break-even stripping ratio |
 | `u5-dragline` | U5 | done-v2 | exact (min, default, objective-met) | Dragline side-casting — spoil geometry and rehandle |

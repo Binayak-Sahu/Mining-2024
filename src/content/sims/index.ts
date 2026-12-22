@@ -1,6 +1,12 @@
 import type { SimDef } from "@/lib/types";
 import { U0_SIMS } from "./u0";
 import { U0_ZERO_SIMS } from "./u0-zero";
+import { U0_L4_SIMS } from "./u0-l4";
+import { U0L5_SIMS } from "./u0-l5";
+import { U0_L6_SIMS } from "./u0-l6";
+import { airflowSim } from "./u0-l7";
+import { U0_L8_SIMS } from "./u0-l8";
+import { tonneSim } from "./u0-l9";
 import { U1_SIMS } from "./u1";
 import { U2_SIMS } from "./u2";
 import { U3_SIMS } from "./u3";
@@ -14,4 +20,4 @@ import { U9_SIMS } from "./u9";
 import { U10_SIMS } from "./u10";
 import { PHASE6_SIMS } from "./phase6";
 
-export const ALL_SIMS: SimDef[] = [...U0_SIMS, ...U0_ZERO_SIMS, ...U1_SIMS, ...U2_SIMS, ...U3_SIMS, ...U4_SIMS, ...U5_SIMS, ...U6_SIMS, bordSim, ...U7_SIMS, ...U8_SIMS, ...U9_SIMS, ...U10_SIMS, ...PHASE6_SIMS];
+export const ALL_SIMS: SimDef[] = [...U0_SIMS, ...U0_ZERO_SIMS, ...U0_L4_SIMS, ...U0L5_SIMS, ...U0_L6_SIMS, airflowSim, ...U0_L8_SIMS, tonneSim, ...U1_SIMS, ...U2_SIMS, ...U3_SIMS, ...U4_SIMS, ...U5_SIMS, ...U6_SIMS, bordSim, ...U7_SIMS, ...U8_SIMS, ...U9_SIMS, ...U10_SIMS, ...PHASE6_SIMS];
