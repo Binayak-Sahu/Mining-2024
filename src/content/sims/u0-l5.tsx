@@ -189,8 +189,11 @@ export const opencastSim: SimDef = {
           {s > 0 && <polygon points={pts([[0, 70], [40, 70], [80, G], [0, G]])} fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
           {s > 0 && <polygon points={pts([[84, G], [92, s === 1 ? 88 : 82], [101, s === 1 ? 88 : 82], [109, G]])} style={{ fill: U.mid, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />}
           <rect x={s === 0 ? 318 : soilFrom} y={G} width={90} height={7} style={{ fill: U.mid }} />
-          <polyline points={pts(LEFT.slice(0, 11))} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
-          <polyline points={pts([...right(edge).slice(0, 11), [FX[0], FLOOR]])} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
+          {/* steps stand against the light back wall, so their edges stay dark in both themes; the ground line meets the sky */}
+          <polyline points={pts(LEFT.slice(1, 11))} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} strokeLinejoin="round" />
+          <polyline points={pts(LEFT.slice(0, 2))} fill="none" style={line} strokeWidth={2.5} />
+          <polyline points={pts([...right(edge).slice(1, 11), [FX[0], FLOOR]])} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} strokeLinejoin="round" />
+          <polyline points={pts(right(edge).slice(0, 2))} fill="none" style={line} strokeWidth={2.5} />
           <polygon points="232,130 238,116 244,130" style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
           {s === 6 && <Stop y={70} />}
           {s === 6 && <path d="M46 72 l7 -4 5 5 -6 4 z M61 84 l6 -4 6 4 -5 5 z" fill={GREYS.light} style={line} strokeWidth={1.5} strokeLinejoin="round" />}

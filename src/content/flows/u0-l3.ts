@@ -151,8 +151,8 @@ export const U0L3_FLOW: FlowScreen[] = [
     claimBy: "A miner",
     claim: "Let us dig into that rock right now and find the coal.",
     options: [
-      "Agree, and dig on to find the coal quickly",
-      "Say the seam is finished, and close the place for good",
+      "Agree, and let the crew dig on into the rock until they find the coal",
+      "Say the seam ends here, stop all work and close the place for good",
       "Fence it off, report it, make the roof safe, and get the break onto the plan",
     ],
     answer: 2,

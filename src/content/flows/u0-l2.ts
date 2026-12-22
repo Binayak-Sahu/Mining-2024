@@ -150,7 +150,7 @@ export const U0L2_FLOW: FlowScreen[] = [
     claimBy: "A contractor",
     claim: "Nobody works there now, so it is not our problem.",
     options: [
-      "Put up a warning board and check it again next month",
+      "Put up a warning board, and come back to check on it next month",
       "Keep people away now, and get the opening fenced or filled",
       "Leave it, since no coal has come out of it for years",
     ],

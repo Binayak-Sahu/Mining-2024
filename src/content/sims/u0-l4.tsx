@@ -13,8 +13,8 @@ const SEAM_X = 3;
 export const COAL_DENSITY = 1.4;
 /** Top edge of the pit side, and the side of one 1 m³ box in the heap. */
 const EDGE = 156;
-const BOX = 11;
-const PER_ROW = 9;
+const BOX = 15;
+const PER_ROW = 8;
 
 export const strip = (H: number, t: number) => ({ sr: H / (t * COAL_DENSITY), coal: t * COAL_DENSITY });
 
@@ -74,10 +74,10 @@ export const stripSim: SimDef = {
         {!p.bare && (
           <>
             <Heap sr={o.sr} />
-            <T x={170} y={70} fill={INK} weight={700}>
+            <T x={180} y={70} fill={INK} weight={700}>
               Rock to move for
             </T>
-            <T x={170} y={92} fill={INK} weight={700}>
+            <T x={180} y={92} fill={INK} weight={700}>
               1 tonne of coal
             </T>
           </>
@@ -85,7 +85,8 @@ export const stripSim: SimDef = {
         <T x={24} y={(GROUND + top) / 2 + 6} fill={ON_LIGHT} weight={700}>
           Overburden
         </T>
-        <T x={24} y={bot + 22} fill={ON_LIGHT} weight={700}>
+        <line x1={44} x2={44} y1={bot - 4} y2={bot + 10} stroke={ON_LIGHT} strokeWidth={1.5} />
+        <T x={24} y={bot + 27} fill={ON_LIGHT} weight={700}>
           Seam
         </T>
       </g>

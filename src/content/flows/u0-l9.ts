@@ -164,7 +164,7 @@ export const U0L9_FLOW: FlowScreen[] = [
     options: [
       "Let him scrape it, with another man ready at the pull cord",
       "Have the belt stopped and locked so nobody can start it, then cleaned",
-      "Let him do it quickly, using a shovel with a long handle",
+      "Let him do it quickly, standing back and using a long-handled shovel",
     ],
     answer: 1,
     why: [

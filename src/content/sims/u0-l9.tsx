@@ -105,7 +105,7 @@ export const tonneSim: SimDef = {
           const slow = cap <= o.out;
           return (
             <g key={key}>
-              <rect x={x} y={MID - (cap * SCALE) / 2} width={W} height={cap * SCALE} rx={4} style={{ fill: U.light, stroke: slow ? INK : INK3 }} strokeWidth={slow ? 5 : 1.5} />
+              <rect x={x} y={MID - (cap * SCALE) / 2} width={W} height={cap * SCALE} rx={4} style={{ fill: U.light, stroke: slow ? INK : INK3 }} strokeWidth={slow ? 2.5 : 1.5} />
               <T x={x + W / 2} y={42} anchor="middle" fill={INK} weight={700}>
                 {name}
               </T>

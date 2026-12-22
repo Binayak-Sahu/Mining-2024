@@ -62,7 +62,7 @@ export const U0L8: Lesson = {
     {
       kind: "sim",
       title: "Find the right person",
-      brief: "Tap a name to see the person's job and who is one step above.",
+      brief: "Choose a name from the buttons to see that person's job and who is one step above.",
       sim: "u0-who",
       start: { who: 1 },
       goal: { text: "The manager is ill today. Pick the person who must do the manager's duties", test: (p) => Math.round(p.who) === 3 },
