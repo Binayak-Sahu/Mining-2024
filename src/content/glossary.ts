@@ -1,5 +1,5 @@
 /**
- * Tap-a-word glossary (trial, u6-l8 only; DESIGN.md §5.17). A flow screen lists ids in `terms`; the first match of each
+ * Tap-a-word glossary (from-zero lessons, DESIGN.md §5.17). A flow screen lists ids in `terms`; the first match of each
  * entry's term or alias on that screen becomes tappable. The lesson text itself carries no markup.
  * `plain` is everyday English, ≤ 20 words, and every entry is sourced (claims in research/u6-l8.md).
  */

@@ -487,8 +487,8 @@ These live in the avatar menu as "Backup & restore" rows (Export, Restore, Repai
 - Unit pages use the §5.3 header (glow, eyebrow, `hero`, subtitle, illustration).
 - The lesson and question counts stay computed from content by the one `src/lib` helper: lucide `BookOpen` + "N lessons", lucide `CircleHelp` + "N questions".
 
-### 5.17 Sample-lesson pieces (**trial, one lesson only**: `u6-l8`, 2026-12-22)
-Four optional pieces under test in "Bord & Pillar from Zero". They are driven by optional content fields, so a lesson without them looks and behaves as before. **Do not use them in another lesson until Bink approves the trial.** Code: `src/components/cards/FlowExtras.tsx`, `src/content/glossary.ts`.
+### 5.17 From-zero lesson pieces (**approved 2026-12-22, standard for new lessons**; reference example `u6-l8`)
+Four pieces, first built for "Bord & Pillar from Zero" and approved by Bink after he used the whole lesson. Every new lesson uses them and sets `fromZero: true`; the validator then requires a viva, a shift task with its safety line and at least one "Go deeper". They are driven by optional content fields, so a lesson without them looks and behaves as before. Existing lessons are not converted unless a roadmap step says so. Code: `src/components/cards/FlowExtras.tsx`, `src/content/glossary.ts`.
 - **Tap a word** (`terms` on a flow screen): the first match of each listed glossary word is an inline button with the §5.8c look (2 px dotted underline in family ink).
   - Its tap area is 44 px high, drawn by a pseudo-element, so line spacing does not change.
   - Tap opens a §5.9 sheet: the word as title, the meaning in `flow-body` (≤ 20 words), then a `label` source line.
@@ -499,7 +499,7 @@ Four optional pieces under test in "Bord & Pillar from Zero". They are driven by
   - Then 3–5 `tile-3d` checkbox rows (≥ 56 px). Each has a 44 px arrow button that opens the screen teaching that point; its Continue reads "Back to the key points". The arrow hides when the row is ticked but keeps its space.
   - No typing, microphone, hearts, XP or stored result.
 - **See it on shift** (`shiftTask` on a lesson): one flat `surface-2` panel (radius 20, no ledge) on the final screen, under the Codex list: eyebrow with lucide `HardHat`, what to look at, why, and a required bold safety line.
-- **Supporting options, same trial:**
+- **Supporting options, same approval:**
   - `more` on a reveal screen: several pins on one picture, met one at a time. The next pin is blue with a white ring and pulses; found pins turn green with a tick and can be tapped again. A tap goes to the nearest pin within 30 units, so pins may sit closer than 44 px. The disabled button counts them.
   - `bigPins` on a flow visual: 13-unit pins with 14 px numbers, for text that refers to (1), (2), (3).
   - `params: { dip: 0 }` on a `u6-bord` flow visual: hides the picture's "Dip" arrow until the screen that teaches the word.

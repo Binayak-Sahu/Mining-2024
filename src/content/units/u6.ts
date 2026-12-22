@@ -734,13 +734,14 @@ export const U6: Unit = {
         },
       ],
     },
-    /* ------------------------------------------------------------ 6.8 Sample lesson (trial of the §5.17 pieces) */
+    /* ------------------------------------------------------------ 6.8 From-zero lesson (reference example, §5.17) */
     {
       id: "u6-l8",
       unitId: "u6",
       title: "Bord & Pillar from Zero",
       subtitle: "The words, the layout and why pillars stay",
       nextUp: "u6-l1",
+      fromZero: true,
       shiftTask: {
         look: "At one gallery, judge by eye: is it wider than 4.8 m, or higher than 3 m?",
         why: "Those are the general legal limits for a gallery. The law allows exceptions, for example with the Regional Inspector's written permission.",

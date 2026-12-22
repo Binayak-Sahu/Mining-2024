@@ -83,7 +83,7 @@ function checkFlow(at: string, flow: FlowScreen[], checkSim: (id: string, o?: Va
       const test = couple ? (p: Vals) => { const q = couple(p); return f.goal(q, def!.compute(q)); } : f.goal;
       if (def && !reachable(def, test, defaults(def, f.start))) fail(`${w}: nudge goal unreachable`);
     }
-    // §5.17 trial pieces: tappable words exist and occur on the screen; "Go deeper" is sourced and short.
+    // §5.17 pieces: tappable words exist and occur on the screen; "Go deeper" is sourced and short.
     if (f.terms) {
       const text =
         f.kind === "predict" || f.kind === "check" ? f.q : f.kind === "explain" ? f.text : f.kind === "misconception" ? f.truth : f.kind === "situation" ? f.scene : f.kind === "reveal" ? [f.prompt, f.hotspot.body, ...(f.more ?? []).map((h) => h.body)].join(" ") : "";
@@ -287,7 +287,7 @@ for (const u of UNITS) {
   }
 }
 
-// ---- §5.17 trial pieces: glossary entries, shift tasks, next-lesson pointers ----
+// ---- §5.17 pieces: glossary entries, shift tasks, next-lesson pointers ----
 {
   const seen = new Set<string>();
   for (const g of GLOSSARY) {
@@ -304,6 +304,13 @@ for (const u of UNITS) {
       if (l.shiftTask) {
         checks++;
         for (const k of ["look", "why", "safety"] as const) if (!l.shiftTask[k]?.trim()) fail(`${l.id}: shiftTask needs "${k}"`);
+      }
+      if (l.fromZero) {
+        checks++;
+        const theory = l.stages.flatMap((s) => (s.kind === "theory" ? [s] : []));
+        if (!theory.some((s) => s.viva)) fail(`${l.id}: from-zero lesson needs a viva ("Explain it back")`);
+        if (!l.shiftTask?.safety?.trim()) fail(`${l.id}: from-zero lesson needs a shiftTask with its safety line`);
+        if (!theory.some((s) => s.flow?.some((f) => f.kind === "explain" && f.deeper?.length))) fail(`${l.id}: from-zero lesson needs at least one "Go deeper"`);
       }
       if (l.nextUp && (l.nextUp === l.id || !u.lessons.some((x) => x.id === l.nextUp))) fail(`${l.id}: nextUp "${l.nextUp}" is not another lesson of ${u.id}`);
     }

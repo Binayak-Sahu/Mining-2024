@@ -1,7 +1,7 @@
 "use client";
 
 /**
- * The four trial pieces of u6-l8 (DESIGN.md §5.17, "trial, one lesson only"): tap a word, Go deeper, Explain it back,
+ * The four from-zero lesson pieces (DESIGN.md §5.17, approved 2026-12-22): tap a word, Go deeper, Explain it back,
  * See it on shift. All are driven by optional content fields; a lesson without them never renders anything from here.
  */
 import { Fragment, useEffect, useRef, useState, type ReactNode } from "react";

@@ -125,25 +125,25 @@ export interface TheoryStage {
   flow?: FlowScreen[];
   /** ≤ 3 short bullets for the flow's closing summary (only what the flow taught). */
   flowSummary?: string[];
-  /** Trial (u6-l8 only, DESIGN.md §5.17): "Explain it back", an oral-exam question after the flow summary. Skippable, never scored or saved. */
+  /** §5.17: "Explain it back", an oral-exam question after the flow summary. Skippable, never scored or saved. */
   viva?: Viva;
 }
 
-/** Trial (§5.17): one oral-exam question with 3–5 key points; `screen` is the flow screen that teaches the point. */
+/** §5.17: one oral-exam question with 3–5 key points; `screen` is the flow screen that teaches the point. */
 export interface Viva {
   q: string;
   points: { text: string; screen: number }[];
   src: string[];
 }
 
-/** Trial (§5.17): an optional "Go deeper" entry on an explain screen (≤ 120 words; the main flow never depends on it). */
+/** §5.17: an optional "Go deeper" entry on an explain screen (≤ 120 words; the main flow never depends on it). */
 export interface Deeper {
   title: string;
   text: string;
   src: string[];
 }
 
-/** Trial (§5.17): one thing to notice on the next underground visit. `safety` is required. */
+/** §5.17: one thing to notice on the next underground visit. `safety` is required. */
 export interface ShiftTask {
   look: string;
   why: string;
@@ -155,7 +155,7 @@ export interface FlowVisual {
   sim?: string;
   params?: Vals;
   focus?: number[];
-  /** Trial (§5.17): pins with 14 px numbers, for screens whose text refers to them as (1), (2), (3). */
+  /** §5.17: pins with 14 px numbers, for screens whose text refers to them as (1), (2), (3). */
   bigPins?: boolean;
 }
 
@@ -176,11 +176,11 @@ export interface LawScreenMeta {
   role?: string;
 }
 
-/** One screen of a concept flow. `terms` (trial, §5.17) lists glossary ids (src/content/glossary.ts) made tappable at their first match. Every screen cites reference ids from src/content/references.ts (law flows: `law.cite`). */
+/** One screen of a concept flow. `terms` (§5.17) lists glossary ids (src/content/glossary.ts) made tappable at their first match. Every screen cites reference ids from src/content/references.ts (law flows: `law.cite`). */
 export type FlowScreen = { terms?: string[] } & (
   | { kind: "predict"; q: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[] }
   | { kind: "explain"; text: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta; deeper?: Deeper[] }
-  /** `more` (trial, §5.17): further pins on the same picture, met one at a time after `hotspot`. */
+  /** `more` (§5.17): further pins on the same picture, met one at a time after `hotspot`. */
   | { kind: "reveal"; prompt: string; hotspot: Hotspot; more?: Hotspot[]; visual?: FlowVisual; src: string[] }
   | { kind: "check"; q: string; options: string[]; answer: number; why: string[]; hint?: string; concept: string; src: string[]; law?: LawScreenMeta }
   | { kind: "misconception"; claim: string; truth: string; visual?: { sim: string; params?: Vals }; src: string[] }
@@ -339,10 +339,12 @@ export interface Lesson {
   stages: Stage[];
   /** Phase 17C: law-book stops shown as "Go deeper in the law books" links when the lesson ends. Never changes stages. */
   lawLinks?: LawLink[];
-  /** Trial (§5.17): "See it on shift" panel on the final screen. */
+  /** §5.17: "See it on shift" panel on the final screen. */
   shiftTask?: ShiftTask;
-  /** Trial (§5.17): lesson id the final screen's "Next lesson" opens instead of the next one in the unit. */
+  /** §5.17: lesson id the final screen's "Next lesson" opens instead of the next one in the unit. */
   nextUp?: string;
+  /** "From-zero" lesson (approved format, §5.17): the validator then requires a viva, a shift task with its safety line and a "Go deeper". */
+  fromZero?: boolean;
 }
 
 export interface Unit {
