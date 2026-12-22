@@ -30,6 +30,11 @@ export const PIT = {
   overburden: 36,
   /** Seam thickness, m. */
   seamThickness: 10,
-  /** Height of each step (bench) in the rock above the coal, m: 4 benches make 36 m. */
-  benchHeight: 9,
+  /**
+   * The 36 m is soft ground (soil, clay) on top and hard rock below. Reg. 106(4) CMR 2017 allows benches of at most 3 m in soft
+   * ground, so it is cut as one 3 m bench. Reg. 106(5) governs the rock: 3 benches of 11 m, each within the reach of the shovel.
+   */
+  softGround: 3,
+  /** Height of each bench in the hard rock, m: 3 + 3 × 11 = 36. */
+  rockBench: 11,
 } as const;

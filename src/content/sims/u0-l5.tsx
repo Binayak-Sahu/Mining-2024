@@ -6,17 +6,23 @@ import { T, GREYS, INK, ON_DEEP, ON_LIGHT, SURFACE, U, pts } from "@/components/
 type P = [number, number];
 
 const VH = 300;
-/** Ground level, then the flat tops of the benches going down; the last one is the top of the coal. */
+/**
+ * Heights follow PIT in mine.ts: 3 m of soft ground (one low bench, Reg. 106(4) CMR 2017), 3 rock benches of 11 m, 10 m of coal.
+ * Ground level, then the top of the rock and the flat tops of the benches going down; the last one is the top of the coal.
+ */
 const G = 100;
-const LEV = [130, 160, 190, 220];
+const LEV = [110, 147, 184, 220];
 const FLOOR = 254;
 const FX = [140, 192] as const;
 
-/** Rock left of the pit: four small steps. */
-const LEFT: P[] = [[0, G], [112, G], [112, 130], [119, 130], [119, 160], [126, 160], [126, 190], [133, 190], [133, 220], [FX[0], 220], [FX[0], FLOOR], [0, FLOOR]];
-/** Rock right of the pit, where the work goes on. `x` is the edge of the ground: 318 before the blast, 352 once the slice is gone. */
-const right = (x: number): P[] => [[400, G], [x, G], [x, LEV[0]], [232, LEV[0]], [232, LEV[1]], [224, LEV[1]], [224, LEV[2]], [208, LEV[2]], [208, LEV[3]], [FX[1], LEV[3]], [FX[1], FLOOR], [400, FLOOR]];
-const ROAD: P[] = [[110, 103], [232, 133], [126, 163], [214, 193], [138, 223], [188, 252]];
+/** Where the soft ground is cut back, left and right. */
+const SL = 94;
+const SR = 377;
+/** Ground left of the pit: one low, wide step in the soft ground, then three rock steps. */
+const LEFT: P[] = [[0, G], [SL, G], [SL, LEV[0]], [124, LEV[0]], [124, LEV[1]], [129, LEV[1]], [129, LEV[2]], [134, LEV[2]], [134, LEV[3]], [FX[0], LEV[3]], [FX[0], FLOOR], [0, FLOOR]];
+/** Ground right of the pit, where the work goes on. `x` is the edge of the top rock bench: 318 before the blast, 346 once the slice is gone. */
+const right = (x: number): P[] => [[400, G], [SR, G], [SR, LEV[0]], [x, LEV[0]], [x, LEV[1]], [232, LEV[1]], [232, LEV[2]], [214, LEV[2]], [214, LEV[3]], [FX[1], LEV[3]], [FX[1], FLOOR], [400, FLOOR]];
+const ROAD: P[] = [[92, 102], [126, 107], [232, 150], [138, 176], [206, 201], [148, 227], [187, 252]];
 
 const JOBS = ["Look around", "Take the topsoil off", "Drill holes", "Break the rock", "Fill the dumper", "Drive out of the pit", "Tip the rock"];
 const MACHINES = ["Nothing yet", "Shovel", "Drill", "Explosive in the holes", "Shovel and dumper", "Dumper", "Dumper"];
@@ -57,6 +63,9 @@ const Clip = () => (
     <rect x={0} y={0} width={400} height={VH} rx={12} />
   </clipPath>
 );
+
+/** Top of the dump beside the pit. */
+const DUMP = 79;
 
 /** The bank at a tipping edge: it stops the dumper's back wheels. */
 const Stop = ({ y }: { y: number }) => <polygon points={pts([[32, y], [36, y - 8], [40, y]])} style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />;
@@ -125,15 +134,15 @@ function Refill() {
       </defs>
       <g clipPath="url(#u0-oc-clip)">
         <rect x={0} y={0} width={400} height={VH} style={{ fill: SURFACE }} />
-        <Ground x={352} left={false} />
+        <Ground x={346} left={false} />
         <polygon points={pts([[0, 150], [40, 150], [178, FLOOR], [0, FLOOR]])} fill={GREYS.light} style={line} strokeWidth={1.5} />
         <path d="M60 158 l7 -4 6 5 -6 5 z M84 178 l6 -5 7 4 -4 7 z M112 200 l7 -4 6 5 -7 5 z" fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />
         <Stop y={150} />
-        <rect x={352} y={G} width={48} height={7} style={{ fill: U.mid }} />
-        <polyline points={pts(right(352).slice(0, 11))} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
+        <rect x={SR} y={G} width={400 - SR} height={7} style={{ fill: U.mid }} />
+        <polyline points={pts(right(346).slice(0, 11))} fill="none" style={line} strokeWidth={2.5} strokeLinejoin="round" />
       </g>
       <Dumper x={18} y={150} tip={38} />
-      <Shovel x={282} y={LEV[0]} />
+      <Shovel x={282} y={LEV[1]} />
       <T x={24} y={238} fill={ON_LIGHT} weight={700}>
         Loose rock
       </T>
@@ -164,14 +173,14 @@ export const opencastSim: SimDef = {
     { key: "job", label: "Job", format: (v) => JOBS[Math.round(v)] ?? "" },
     { key: "machine", label: "Done with", format: (v) => MACHINES[Math.round(v)] ?? "" },
   ],
-  caption: "Belkhari, a made-up mine. Not to scale: real haul roads climb far more gently.",
+  caption: "Belkhari, a made-up mine. Not to scale: real benches are much wider, and haul roads climb far more gently.",
   v3: { viewH: VH },
   render: (p) => {
     if (p.s === 7) return <Blind />;
     if (p.view === 1) return <Refill />;
     const s = Math.round(p.s);
-    const edge = s >= 3 ? 352 : 318;
-    const soilFrom = s === 1 ? 336 : 352;
+    const edge = s >= 3 ? 346 : 318;
+    const soilFrom = s === 0 ? SR : 389;
     return (
       <g>
         <defs>
@@ -180,66 +189,76 @@ export const opencastSim: SimDef = {
         <g clipPath="url(#u0-oc-clip)">
           <rect x={0} y={0} width={400} height={VH} style={{ fill: SURFACE }} />
           {/* the wall at the back of the pit, with the haul road climbing across it */}
-          <polygon points={pts([[112, G], [edge, G], [edge, LEV[0]], [232, FLOOR], [112, FLOOR]])} fill={GREYS.light} />
+          <polygon points={pts([[SL, G], [SR, G], [SR, LEV[0]], [edge, LEV[0]], [edge, LEV[1]], [232, FLOOR], [SL, FLOOR]])} fill={GREYS.light} />
           <polyline points={pts(ROAD)} fill="none" stroke={ON_LIGHT} strokeWidth={11} strokeLinejoin="round" />
           <polyline points={pts(ROAD)} fill="none" style={{ stroke: U.light }} strokeWidth={8} strokeLinejoin="round" />
           {/* the bank along the drop side of the road */}
-          <polyline points={pts([[116, 111], [222, 137]])} fill="none" style={{ stroke: U.deep }} strokeWidth={3.5} strokeLinecap="round" />
+          <polyline points={pts([[132, 116], [222, 152.5]])} fill="none" style={{ stroke: U.deep }} strokeWidth={3.5} strokeLinecap="round" />
           <Ground x={edge} />
-          {s > 0 && <polygon points={pts([[0, 70], [40, 70], [80, G], [0, G]])} fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
-          {s > 0 && <polygon points={pts([[84, G], [92, s === 1 ? 88 : 82], [101, s === 1 ? 88 : 82], [109, G]])} style={{ fill: U.mid, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />}
-          <rect x={s === 0 ? 318 : soilFrom} y={G} width={90} height={7} style={{ fill: U.mid }} />
+          {s > 0 && <polygon points={pts([[0, DUMP], [40, DUMP], [68, G], [0, G]])} fill={GREYS.mid} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
+          {s > 0 && <polygon points={pts([[70, G], [77, s === 1 ? 93 : 89], [83, s === 1 ? 93 : 89], [90, G]])} style={{ fill: U.mid, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />}
+          <rect x={soilFrom} y={G} width={400 - soilFrom} height={7} style={{ fill: U.mid }} />
+          {/* where the soft ground ends and the rock begins */}
+          <path d={`M0 ${LEV[0]} H${SL} M${SR} ${LEV[0]} H400`} stroke={ON_LIGHT} strokeWidth={1.5} />
           {/* steps stand against the light back wall, so their edges stay dark in both themes; the ground line meets the sky */}
           <polyline points={pts(LEFT.slice(1, 11))} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} strokeLinejoin="round" />
           <polyline points={pts(LEFT.slice(0, 2))} fill="none" style={line} strokeWidth={2.5} />
           <polyline points={pts([...right(edge).slice(1, 11), [FX[0], FLOOR]])} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} strokeLinejoin="round" />
           <polyline points={pts(right(edge).slice(0, 2))} fill="none" style={line} strokeWidth={2.5} />
-          <polygon points="232,130 238,116 244,130" style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
-          {s === 6 && <Stop y={70} />}
-          {s === 6 && <path d="M46 72 l7 -4 5 5 -6 4 z M61 84 l6 -4 6 4 -5 5 z" fill={GREYS.light} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
+          <polygon points="232,147 238,133 244,147" style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
+          {s === 6 && <Stop y={DUMP} />}
+          {s === 6 && <path d="M43 80 l6 -4 5 5 -6 4 z M55 90 l5 -4 6 4 -5 5 z" fill={GREYS.light} style={line} strokeWidth={1.5} strokeLinejoin="round" />}
           {s === 2 &&
-            [326, 335, 344].map((x, i) => (
-              <line key={x} x1={x} x2={x} y1={G + 1} y2={i === 2 ? 118 : 128} style={{ stroke: ON_LIGHT }} strokeWidth={3} />
+            [322, 330, 338].map((x, i) => (
+              <line key={x} x1={x} x2={x} y1={LEV[0] + 1} y2={i === 2 ? 130 : 145} style={{ stroke: ON_LIGHT }} strokeWidth={3} />
             ))}
           {(s === 3 || s === 4) && (
             <polygon
-              points={pts(s === 3 ? [[272, 130], [288, 119], [304, 114], [322, 106], [340, 107], [352, 103], [352, 130]] : [[310, 130], [322, 117], [338, 110], [352, 105], [352, 130]])}
+              points={pts(s === 3 ? [[266, 147], [282, 134], [298, 128], [316, 118], [334, 119], [346, 114], [346, 147]] : [[304, 147], [316, 132], [332, 123], [346, 117], [346, 147]])}
               fill={GREYS.mid}
               style={line}
               strokeWidth={1.5}
               strokeLinejoin="round"
             />
           )}
-          {s === 3 && <path d="M286 129 L294 119 L304 128 L312 114 L324 126 L332 108 M304 128 L324 126 L340 128 L352 114" fill="none" stroke={ON_LIGHT} strokeWidth={1.5} strokeLinejoin="round" />}
-          {s === 4 && <path d="M322 129 L330 116 L342 128 L346 110" fill="none" stroke={ON_LIGHT} strokeWidth={1.5} strokeLinejoin="round" />}
+          {s === 3 && <path d="M280 146 L288 132 L298 145 L306 125 L318 143 L326 120 M298 145 L318 143 L334 145 L346 127" fill="none" stroke={ON_LIGHT} strokeWidth={1.5} strokeLinejoin="round" />}
+          {s === 4 && <path d="M316 146 L324 129 L336 145 L340 121" fill="none" stroke={ON_LIGHT} strokeWidth={1.5} strokeLinejoin="round" />}
         </g>
-        {s === 1 && <Shovel x={312} y={G} />}
+        {s === 1 && <Shovel x={353} y={LEV[0]} />}
         {s === 2 && (
           <g>
-            <line x1={344} x2={344} y1={G} y2={52} style={line} strokeWidth={5} strokeLinecap="round" />
-            <polygon points="348,92 348,76 368,76 374,84 374,92" style={{ fill: U.mid, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
-            <rect x={340} y={93} width={38} height={7} rx={3} fill={GREYS.deep} style={line} strokeWidth={1.5} />
+            <line x1={338} x2={338} y1={LEV[0]} y2={62} style={line} strokeWidth={5} strokeLinecap="round" />
+            <polygon points="341,102 341,86 359,86 366,94 366,102" style={{ fill: U.mid, stroke: INK }} strokeWidth={1.5} strokeLinejoin="round" />
+            <rect x={334} y={103} width={35} height={7} rx={3} fill={GREYS.deep} style={line} strokeWidth={1.5} />
           </g>
         )}
         {s === 4 && (
           <>
-            <Dumper x={262} y={LEV[0]} load />
-            <Shovel x={294} y={LEV[0]} />
+            <Dumper x={260} y={LEV[1]} load />
+            <Shovel x={290} y={LEV[1]} />
           </>
         )}
-        {s === 5 && <Dumper x={176} y={115} load turn={13} />}
-        {s === 6 && <Dumper x={18} y={70} tip={38} />}
+        {s === 5 && <Dumper x={176} y={123.5} load turn={22} />}
+        {s === 6 && <Dumper x={18} y={DUMP} tip={38} />}
         {s > 0 && (
           <T x={70} y={70} fill={INK} weight={700}>
             Dump
           </T>
         )}
         {s === 1 && (
-          <T x={122} y={90} fill={INK} weight={700}>
+          <T x={96} y={92} fill={INK} weight={700}>
             Topsoil
           </T>
         )}
-        <T x={376} y={181} anchor="end" fill={ON_LIGHT} weight={700}>
+        {s === 0 && (
+          <>
+            <line x1={388} x2={388} y1={84} y2={105} style={line} strokeWidth={1.5} />
+            <T x={376} y={78} anchor="end" fill={INK} weight={700}>
+              Soft ground
+            </T>
+          </>
+        )}
+        <T x={376} y={203} anchor="end" fill={ON_LIGHT} weight={700}>
           Overburden
         </T>
         <T x={376} y={244} anchor="end" fill={ON_DEEP} weight={700}>

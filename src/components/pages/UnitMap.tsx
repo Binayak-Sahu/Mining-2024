@@ -177,7 +177,7 @@ export function UnitMap({ unitId }: { unitId: string }) {
               </Link>
             </h1>
             <p className="t-secondary mt-2 text-balance" lang="en" data-testid="unit-subtitle">
-              {nbh(unit.title)}
+              {nbh(unit.title === unit.shortTitle ? unit.blurb : unit.title)}
             </p>
             <p className="t-secondary mt-2 flex items-center gap-x-3 gap-y-1 flex-wrap">
               <span className="inline-flex items-center gap-1.5 whitespace-nowrap">

@@ -6,8 +6,9 @@ import { PIT } from "../mine";
  * Scenes are set in the fictional Belkhari Opencast Mine (src/content/mine.ts). Pins are for the u0-opencast picture:
  * s = 0 draws it without machines, `view` 1 is the pit being refilled, s = 7 a dumper seen from above.
  */
-const { name, short, overburden, benchHeight } = PIT;
-const BENCHES = overburden / benchHeight;
+const { name, short, overburden, softGround, rockBench } = PIT;
+const ROCK = overburden - softGround;
+const BENCHES = ROCK / rockBench;
 
 export const U0L5_FLOW: FlowScreen[] = [
   {
@@ -30,14 +31,13 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: `Each step is called a bench. It has a flat top (1), where machines stand and drive, and a steep front (2). At ${short}, ${BENCHES} benches of ${benchHeight} m each make up the ${overburden} m of overburden. The coal lies below them.`,
+    text: `Each step is a bench: a flat top (1) for machines and a steep front (2). At ${short}, the top ${softGround} m is soft ground like soil, cut as one low bench. Below it, ${ROCK} m of hard rock makes ${BENCHES} benches of ${rockBench} m.`,
     visual: { params: { s: 0 }, bigPins: true, focus: [0, 1] },
-    terms: ["overburden"],
     deeper: [
       {
         title: "How high and how wide is a bench?",
-        text: "In a mine worked by machines, benches in coal and hard rock may not be higher than the digging machine can dig or reach. Why? If the wall were taller than the reach of the shovel, the machine could not reach loose rock near the top. The flat part must be wider than the widest machine working on it. The size of the mine's trucks and the height of the bench count too. Before such a mine starts, a scientific study decides how it is to be worked and how steep its sides may be. The Chief Inspector can order or allow other sizes in writing. Soft ground, such as soil and clay, has a rule of its own.",
-        src: ["cmr-2017"],
+        text: "For coal mines worked by machines, Indian law has two rules. Soft ground, such as soil, clay or gravel, can slide. Its benches must be kept low, and much wider than they are high. In coal and hard rock, a bench may be as high as the digging machine can dig or reach, but no higher. Otherwise the machine could not reach loose rock near the top. The flat part must be wider than the widest machine working on it. The size of the mine's trucks and the bench height count too. A scientific study decides the method and how steep the sides may be. The Chief Inspector can order or allow other sizes in writing.",
+        src: ["cmr-2017", "u5-nptel-smt3"],
       },
     ],
     src: ["nptel-smt", "cmr-2017"],
@@ -50,10 +50,10 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Under the soil comes rock. If it is very weak, a machine can dig it straight away. Strong rock must be broken first. So a drill makes holes down into the bench. They carry explosive deep into the rock.",
+    text: "Soft ground can be dug without blasting. Here it has been cut back already. The hard rock below must be broken first. So a drill makes holes down into the rock bench. They carry explosive deep into the rock.",
     visual: { params: { s: 2 } },
     terms: ["bench"],
-    src: ["nptel-smt", "u4-nptel-smt-db"],
+    src: ["nptel-smt", "u4-nptel-smt-db", "u5-nptel-smt2"],
   },
   {
     kind: "explain",
@@ -63,7 +63,7 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "check",
-    q: "The holes are drilled in strong rock. The shovel, a big digging machine, is waiting. What has to come next?",
+    q: "The holes are drilled in hard rock. The shovel, a big digging machine, is waiting. What has to come next?",
     options: ["Put explosive in the holes and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
     answer: 0,
     why: [
@@ -177,9 +177,9 @@ export const U0L5_FLOW: FlowScreen[] = [
 export const U0L5_VIVA: Viva = {
   q: "A friend looks down into an opencast mine and asks: what is going on here? Explain the pit and the order of work.",
   points: [
-    { text: "The sides are cut in benches: safer than one wall, and machines can stand on them.", screen: 1 },
+    { text: "The sides are cut in benches: safer than one wall, and machines can stand on them. In soft ground they are low.", screen: 1 },
     { text: "Topsoil comes off first and is kept separately.", screen: 2 },
-    { text: "Strong rock is drilled, then blasted into a loose heap.", screen: 4 },
+    { text: "Hard rock is drilled, then blasted into a loose heap.", screen: 4 },
     { text: "A shovel loads dumpers. They drive along the haul road and tip the rock at the dump.", screen: 8 },
     { text: "The emptied part is filled again, and the topsoil goes back on top.", screen: 12 },
   ],

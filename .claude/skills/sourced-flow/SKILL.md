@@ -48,7 +48,7 @@ The standard for every **new** lesson (approved by Bink, 2026-12-22). Follow the
 **Writing**
 - The reader has never seen a mine. Use no mining word before it is explained on a screen or tappable on that screen. This includes titles, options and `why` texts, where words can't be tapped: explain them first.
 - One idea per screen. Say why before what. Compare with everyday things ("like columns in a car park").
-- 12 to 16 flow screens, about 10 minutes.
+- 12 to 16 flow screens, about 15 minutes for the whole lesson (approved by Bink, 2026-12-22).
 - Safety content is never simplified until it becomes wrong. If plain wording changes a rule's meaning, keep the longer wording.
 
 **Pieces** (set `fromZero: true` on the lesson; the validator then requires those marked *)

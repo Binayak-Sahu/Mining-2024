@@ -9,14 +9,14 @@ import { U0L7 } from "./u0-zero/l7";
 import { U0L8 } from "./u0-zero/l8";
 import { U0L9 } from "./u0-zero/l9";
 
-/** Orientation unit: one lesson touching all seven card engines on a single concept (σv = ρgH). */
+/** Unit 0, "Mining from Zero" (renamed by Bink, 2026-12-22): eight beginner lessons, then u0-l1, one lesson touching all seven card engines on a single concept (σv = ρgH). */
 export const U0: Unit = {
   id: "u0",
   n: 0,
-  title: "Field Orientation: How STRATA Trains You",
-  short: "Orientation",
-  shortTitle: "Field Orientation",
-  blurb: "One concept — overburden stress — run through all five mastery stages so you learn the controls.",
+  title: "Mining from Zero",
+  short: "From Zero",
+  shortTitle: "Mining from Zero",
+  blurb: "What a mine is, how it works, and who keeps it safe. Start here if mining is new to you.",
   lessons: [
     /* ---- Phase 21, "Mining from Zero": from-zero lessons come first and never lock u0-l1 or the boss ---- */
     {

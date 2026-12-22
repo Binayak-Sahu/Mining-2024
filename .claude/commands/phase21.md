@@ -9,6 +9,7 @@ Owner notes for this run (may be empty): $ARGUMENTS
 
 **Goal (Bink):** a mining graduate's knowledge from this app, without reading textbooks. He is strong in numericals and weak in theory.
 **Format:** approved by Bink on 2026-12-22 after he used the whole of `u6-l8` (no word was unclear; he used "Go deeper"). It is the standard for every new lesson: `.claude/skills/sourced-flow/SKILL.md` "From-zero lesson", DESIGN.md §5.17.
+**Length:** about 15 minutes per from-zero lesson (approved by Bink, 2026-12-22).
 
 ## 0. Start
 - Run `date`. `git fetch origin`, then branch from the latest `main` (the session's own branch, else `p21-<run>`).

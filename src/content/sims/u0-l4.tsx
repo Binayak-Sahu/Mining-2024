@@ -44,17 +44,19 @@ export const stripSim: SimDef = {
     { key: "sr", label: "Stripping ratio", unit: "m³/t", digits: 1 },
     { key: "coal", label: "Coal under each square metre", unit: "t", digits: 1 },
   ],
-  caption: "Made-up ground. The seam is drawn 3 times thicker. Each box is 1 m³ of rock.",
+  caption: "Made-up ground. The seam is drawn 3 times thicker. Each box is 1 m³ of rock. Real steps are much wider.",
   v3: { viewH: VH },
   render: (p, o) => {
     const top = GROUND + p.H * M;
     const bot = top + p.t * M * SEAM_X;
-    // Steps down the side: rock steps are PIT.benchHeight high, and the side leans back as it goes down.
-    const n = Math.max(1, Math.round(p.H / PIT.benchHeight));
-    const h = (top - GROUND) / n;
+    // Steps down the side: one low, wide step in the soft ground on top, then rock steps at most PIT.rockBench high.
+    const soft = PIT.softGround * M;
+    const n = Math.max(1, Math.ceil((p.H - PIT.softGround) / PIT.rockBench));
+    const h = (top - GROUND - soft) / n;
     const w = h * 0.6;
-    const side: [number, number][] = [];
-    for (let i = 0; i < n; i++) side.push([EDGE + i * w, GROUND + i * h], [EDGE + i * w, GROUND + (i + 1) * h]);
+    const x0 = EDGE + 3 * soft;
+    const side: [number, number][] = [[EDGE, GROUND], [EDGE, GROUND + soft]];
+    for (let i = 0; i < n; i++) side.push([x0 + i * w, GROUND + soft + i * h], [x0 + i * w, GROUND + soft + (i + 1) * h]);
     const cut: [number, number][] = [...side, [340, top], [340, bot], [400, bot]];
     return (
       <g>

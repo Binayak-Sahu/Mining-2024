@@ -2741,6 +2741,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Reg. 47(6)(a)"
       },
       {
+        "excerpt": "overburden consisting of alluvial soil, morum, gravel, clay, debris or other",
+        "location": "Reg. 106(4)"
+      },
+      {
+        "excerpt": "the width thereof shall not be less than three times the height",
+        "location": "Reg. 106(4)"
+      },
+      {
         "excerpt": "shall before any other person enters the place, make a careful",
         "location": "Reg. 203(1) proviso"
       }
@@ -2769,6 +2777,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "if you are not managing that one your mine will be inundated",
         "location": "Lecture 7"
+      },
+      {
+        "excerpt": "excavation of the soft material without blasting",
+        "location": "Lecture 34, recap of ripper lectures"
       }
     ],
     "u4-nptel-smt-db": [
@@ -2807,6 +2819,12 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "workers in the rear blind area of reversing equipment (67%)",
         "location": "2.1 Recent accidents"
+      }
+    ],
+    "u5-nptel-smt3": [
+      {
+        "excerpt": "may occur in the top benches where the loose materials are",
+        "location": "Lecture 58, circular failure"
       }
     ]
   },

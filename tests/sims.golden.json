@@ -804,7 +804,7 @@
      {
       "key": "job",
       "raw": "1",
-      "text": "Inspects a district for danger",
+      "text": "Inspects a district",
       "tone": "info"
      },
      {
@@ -824,7 +824,7 @@
      {
       "key": "job",
       "raw": "1",
-      "text": "Inspects a district for danger",
+      "text": "Inspects a district",
       "tone": "info"
      },
      {
@@ -844,7 +844,7 @@
      {
       "key": "job",
       "raw": "3",
-      "text": "Runs a part of the mine",
+      "text": "Runs part of the mine",
       "tone": "info"
      },
      {
