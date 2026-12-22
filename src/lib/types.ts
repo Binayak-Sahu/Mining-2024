@@ -155,6 +155,8 @@ export interface FlowVisual {
   sim?: string;
   params?: Vals;
   focus?: number[];
+  /** Trial (§5.17): pins with 14 px numbers, for screens whose text refers to them as (1), (2), (3). */
+  bigPins?: boolean;
 }
 
 /**

@@ -788,7 +788,7 @@ export const U6: Unit = {
           flow: U6L8_FLOW,
           flowSummary: [
             "Bord and pillar cuts galleries through the seam and leaves pillars to hold up the roof.",
-            "Deeper coal needs larger pillar centres, so less is taken in development. In Seam 4 it is about 34 %.",
+            "Deeper coal needs larger pillar centres, so less is taken in development. In Seam\u00a04 it is about 34 %.",
             "With permission, depillaring takes the pillars later and leaves goaf. The next lesson, Bord & Pillar Depillaring, starts there.",
           ],
           viva: U6L8_VIVA,

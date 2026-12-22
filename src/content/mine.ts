@@ -6,7 +6,7 @@
  */
 export const MINE = {
   name: "Kanheri Colliery",
-  seam: "Seam 4",
+  seam: "Seam\u00a04", // no-break space: the name never splits over two lines
   fictional: true,
   /** Depth of the seam below the surface, m. */
   depth: 120,

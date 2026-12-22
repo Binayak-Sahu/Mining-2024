@@ -23,12 +23,13 @@ function Visual({ stage, v }: { stage: TheoryStage; v?: FlowVisual }) {
   const def = getSim((v?.sim ?? stage.sim)!); // validator: a sim-less stage has no visual without its own sim
   const values = defaults(def, v?.params ?? stage.simParams);
   const pins = (v?.focus ?? []).map((i) => stage.hotspots[i]).filter(Boolean);
+  const big = v?.bigPins;
   const overlay = (
     <g>
       {pins.map((h, i) => (
         <g key={i}>
-          <circle cx={h.x} cy={h.y} r={9} fill={C.tech} stroke="white" strokeWidth={2} />
-          <text x={h.x} y={h.y + 3.5} fontSize={9} fill="white" textAnchor="middle" fontWeight={700}>
+          <circle cx={h.x} cy={h.y} r={big ? 13 : 9} fill={C.tech} stroke="white" strokeWidth={2} />
+          <text x={h.x} y={h.y + (big ? 6.4 : 3.5)} fontSize={big ? 18 : 9} fill="white" textAnchor="middle" fontWeight={700}>
             {i + 1}
           </text>
         </g>
@@ -321,7 +322,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
               e.preventDefault();
               tap(k);
             }}
-            style={{ cursor: "pointer" }}
+            className="flow-pin"
           >
             <circle cx={h.x} cy={h.y} r={k < found ? 18 : 30} fill="transparent" />
             {k === found && <circle cx={h.x} cy={h.y} r={6} fill="none" stroke={C.tech} strokeWidth={2} className="hotspot-ring" />}

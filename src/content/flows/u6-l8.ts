@@ -77,7 +77,7 @@ export const U6L8_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "Main roadways (1) lead into the seam. Galleries turn off them into a panel (2), a group of pillars worked as one unit. A wide band of coal, the barrier (3), surrounds the panel. If pillars fail, it keeps the failure inside.",
-    visual: { focus: [0, 1, 2] },
+    visual: { bigPins: true, focus: [0, 1, 2] },
     terms: ["seam", "gallery"],
     deeper: [
       {
@@ -91,7 +91,7 @@ export const U6L8_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "At each face (1) the same jobs repeat. Drill the coal and blast it. Let air clear the fumes, then check the place is safe. Load the coal and support the new roof. Small vehicles carry the coal to a conveyor belt and out.",
-    visual: { focus: [3] },
+    visual: { bigPins: true, focus: [3] },
     terms: ["face", "roof"],
     deeper: [
       {
@@ -105,14 +105,14 @@ export const U6L8_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "Every face needs fresh air. It comes in along one roadway, the intake (1). It sweeps the face (2) and carries off smoke, dust and methane gas. It leaves by another roadway, the return (3). Walls called stoppings keep the two apart.",
-    visual: { focus: [4, 3, 5] },
+    visual: { bigPins: true, focus: [4, 3, 5] },
     terms: ["face", "stopping"],
     src: ["niosh-minefires-ch2"],
   },
   {
     kind: "explain",
     text: "The work has two phases. Development cuts galleries and leaves pillars. Later, depillaring takes the pillars too, starting at the inbye end (1) and working back outbye (2). The roof behind can then cave in. That emptied area is the goaf.",
-    visual: { focus: [6, 7] },
+    visual: { bigPins: true, focus: [6, 7] },
     terms: ["gallery", "pillar", "inbye", "outbye", "roof"],
     src: ["niosh-minefires-ch2", "nptel-fuels-m2l8", "cmr-2017"],
   },
