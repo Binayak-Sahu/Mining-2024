@@ -117,7 +117,7 @@ export const U0L3_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Finding faults before you meet them",
-        text: "From the surface, nobody can see a fault 100 m down. But boreholes give hints. Say the coal gets deeper by about the same amount from hole to hole. That looks like dip. If the depth suddenly jumps between two holes, there may be a fault between them. At one Singareni mine, boreholes and tunnels showed 15 faults. In one part of it, miners also ran into two faults they had not expected. Small faults slip easily between holes. So a mine's plan of the ground gets better as the mine goes on, and the people underground help to improve it.",
+        text: "From the surface, nobody can see a fault 100 m down. But boreholes give hints. Say the coal gets deeper by about the same amount from hole to hole. That looks like dip. If the depth suddenly jumps between two holes, there may be a fault between them. At one Singareni mine, boreholes and tunnels showed 15 faults. In one part of it, miners ran into two faults they had not expected. Small faults slip easily between holes. So a mine's plan of the ground gets better as the mine goes on, and the people underground help to improve it.",
         src: ["sccl-seminar-2010", "u1-usbm-ic9370", "u1-niosh-ic9466"],
       },
     ],

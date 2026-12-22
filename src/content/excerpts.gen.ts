@@ -2343,6 +2343,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "channels are commonly eroded into the peat swamp",
         "location": "Origin and history of the coal seam"
+      },
+      {
+        "excerpt": "difficult when exploratory drillholes are",
+        "location": "Introduction"
       }
     ],
     "niosh-minefires-ch2": [
@@ -2403,6 +2407,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "A washout is a channel that has partly or totally cut",
         "location": "Paleochannels"
+      },
+      {
+        "excerpt": "Faults also provide a conduit for water and gas flow",
+        "location": "Faults, Effects on mining"
       }
     ],
     "sccl-seminar-2010": [
@@ -2419,6 +2427,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "every fault with the amount and direction",
         "location": "Reg. 65(1)(b)(iv), (vi)"
+      },
+      {
+        "excerpt": "that dangerous places are adequately fenced off",
+        "location": "Reg. 47"
       }
     ]
   },

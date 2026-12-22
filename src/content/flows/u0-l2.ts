@@ -100,7 +100,7 @@ export const U0L2_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Step 4 is to work. Coal comes out. A mine may be planned to run for 20 or 30 years, so that its costly machines are well used. In our picture, tunnels now run through the coal (1). Buildings and a coal heap stand above (2).",
+    text: "Step 4 is to work: coal comes out. A mine may be planned to run for 20 or 30 years, so its costly machines are well used. In our picture, tunnels now run through the coal (1). Buildings and a coal heap stand above (2).",
     visual: { params: { s: 4 }, bigPins: true, focus: [3, 4] },
     src: ["u5-nptel-smt2"],
   },
