@@ -1903,6 +1903,19 @@ a.press-card:active {
     min-height: 0;
   }
 }
+/* §5.17 tap-a-word in lesson flows (trial): the same inline look, plus a 44 px high tap area that takes no layout space. */
+.flow-term {
+  position: relative;
+}
+.flow-term::after {
+  content: "";
+  position: absolute;
+  left: -4px;
+  right: -4px;
+  top: 50%;
+  height: 44px;
+  transform: translateY(-50%);
+}
 /* Glossary chip in the index: a §4 pill with a 44 px touch height. */
 .law-term-chip {
   display: inline-flex;

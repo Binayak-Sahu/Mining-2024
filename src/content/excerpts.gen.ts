@@ -8928,6 +8928,226 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u6-l8": {
+    "mark-mccall-1997": [
+      {
+        "excerpt": "removes the main support to the overburden and allows the ground to cave",
+        "location": "Introduction, IC 9446 p. 1"
+      }
+    ],
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "a coalbed (or  … ) must be reached from the surface",
+        "location": "Ch. 2, p. 18"
+      },
+      {
+        "excerpt": "are left in place to help support the mine workings",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "while the ceiling above is called the ",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "The mine floor is typically called a",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "they are connected by perpendicular tunnels",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "a working section where mining activities take place",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "means away from the working face of the mine. The opposite is",
+        "location": "Ch. 2, p. 22, footnote 1"
+      },
+      {
+        "excerpt": "must have its roof supported",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "from the face to a conveyor belt dumping point",
+        "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "The machine has a rotating drum",
+        "location": "Ch. 2, p. 21"
+      },
+      {
+        "excerpt": "They bind together layers of rock strata located above the cut",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "Fresh air must be supplied to all working areas of a mine.",
+        "location": "Ch. 2, p. 22"
+      },
+      {
+        "excerpt": "aircourses are separated by concrete block walls",
+        "location": "Ch. 2, p. 22"
+      },
+      {
+        "excerpt": "carries away smoke, dust, and accumulations of methane gas",
+        "location": "Ch. 2, p. 22"
+      },
+      {
+        "excerpt": "This advancement is generally known as",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "the mine roof they once supported collapses",
+        "location": "Ch. 2, p. 21"
+      }
+    ],
+    "balasubrahmanyam-2026": [
+      {
+        "excerpt": "Bord-and-pillar (room-and-pillar) mining remains important in India",
+        "location": "§4.1"
+      },
+      {
+        "excerpt": "charge–blast–ventilate–load cycle with mechanical cutting and immediate loading",
+        "location": "§4.3"
+      },
+      {
+        "excerpt": "roof or floor horizons, leaving coal in",
+        "location": "§4.1"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "The dimensions of pillars and galleries, and the shape of pillars",
+        "location": "Reg. 111(1), Gazette p. 219"
+      },
+      {
+        "excerpt": "at every roadway junction",
+        "location": "Reg. 65 (levels on the underground plan)"
+      },
+      {
+        "excerpt": "moving front of any working place or the inbye end of any gallery",
+        "location": "Reg. 2(u), Gazette p. 162"
+      },
+      {
+        "excerpt": "wherefrom a pillar or part thereof",
+        "location": "Reg. 2(ze), Gazette p. 162"
+      },
+      {
+        "excerpt": "Depillaring operations.",
+        "location": "Reg. 112, Gazette p. 220"
+      },
+      {
+        "excerpt": "The distance between the centres of any two adjacent pillars",
+        "location": "Reg. 111(4), Gazette p. 219"
+      },
+      {
+        "excerpt": "16.5 19.5 22.5 25.5",
+        "location": "Reg. 111(4) table, Gazette p. 220"
+      },
+      {
+        "excerpt": "shall normally be rectangular in shape",
+        "location": "Reg. 111(3), Gazette p. 219"
+      },
+      {
+        "excerpt": "exempt a mine or part thereof to form pillars in variance",
+        "location": "Reg. 111(5), Gazette p. 220"
+      },
+      {
+        "excerpt": "No extraction or reduction of pillars shall be commenced, conducted or",
+        "location": "Reg. 112(1), Gazette p. 220"
+      },
+      {
+        "excerpt": "enforce in his district the provisions of the Act",
+        "location": "Reg. 47(3), Gazette p. 184"
+      },
+      {
+        "excerpt": "no gallery in a seam or section shall exceed three meters in height",
+        "location": "Reg. 111(2), Gazette p. 219"
+      },
+      {
+        "excerpt": "an Inspector of Mines having jurisdiction over a geographical area",
+        "location": "Reg. 2(zza), Gazette p. 163"
+      }
+    ],
+    "mark-karabin-2002": [
+      {
+        "excerpt": "generally the weakest link because of its wide span",
+        "location": "Final stump or pushout"
+      },
+      {
+        "excerpt": "Man-made supports cannot carry the full weight of the overburden.",
+        "location": "Rock mechanics of coal pillar recovery"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "makes with a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The mine water flows down dip",
+        "location": "Folds, effects on mining"
+      },
+      {
+        "excerpt": "Mining in the up-dip direction allows water to flow away from the face.",
+        "location": "Folds, effects on mining"
+      },
+      {
+        "excerpt": "the line defmed by the intersection of the fault plane and a horizontal surface",
+        "location": "Faults, Definition and description"
+      }
+    ],
+    "kaku-2021": [
+      {
+        "excerpt": "joining a level gallery with a waterlogged dip gallery",
+        "location": "p. 177 (PDF p. 191)"
+      }
+    ],
+    "zipf-ch59": [
+      {
+        "excerpt": "surrounded by barrier pillars",
+        "location": "§59.2"
+      },
+      {
+        "excerpt": "limit the potential failure to just one panel",
+        "location": "Containment approach"
+      },
+      {
+        "excerpt": "leaves valuable resources in the earth",
+        "location": "Introduction"
+      }
+    ],
+    "usbm-ic9403": [
+      {
+        "excerpt": "Mains, submains, and panels should be planned",
+        "location": "Multiple-seam planning"
+      },
+      {
+        "excerpt": "barrier pillars that are left between the development sections",
+        "location": "Barrier pillars"
+      },
+      {
+        "excerpt": "are proportional to overburden",
+        "location": "Interaction and depth"
+      }
+    ],
+    "nptel-fuels-m2l8": [
+      {
+        "excerpt": "area is examined for safety for entering the loading machine",
+        "location": "p. 5"
+      },
+      {
+        "excerpt": "retreat toward the panel entries",
+        "location": "p. 5"
+      }
+    ],
+    "nptel-ugmetal-l35": [
+      {
+        "excerpt": "it should not be unnecessarily big",
+        "location": "Lecture 35"
+      }
+    ]
+  },
   "u7-l1": {
     "niosh-ic9486-ch1": [
       {

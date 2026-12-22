@@ -26,7 +26,7 @@ export const ROLE_META: Record<SituationRole, { Icon: LucideIcon }> = {
  * the scene, and someone's claim in a speech bubble. Compact so the options stay above the fold.
  * Motion is transform-only (presets from src/lib/motion.ts), so the global MotionConfig (reducedMotion="user") turns it off.
  */
-export function SituationHeader({ role, roleText, scene, claim, claimBy, visual }: { role: SituationRole; /** Law flows: the role as written ("You are the banksman"). */ roleText?: string; scene: string; claim?: string; claimBy?: string; visual?: ReactNode }) {
+export function SituationHeader({ role, roleText, scene, claim, claimBy, visual }: { role: SituationRole; /** Law flows: the role as written ("You are the banksman"). */ roleText?: string; /** Plain text, or text with tappable words (§5.17). */ scene: ReactNode; claim?: string; claimBy?: string; visual?: ReactNode }) {
   const m = ROLE_META[role];
   return (
     <div className="space-y-6">
@@ -39,7 +39,7 @@ export function SituationHeader({ role, roleText, scene, claim, claimBy, visual 
         </span>
       </div>
       {visual}
-      <p className="flow-body text-fg">{nb(scene)}</p>
+      <p className="flow-body text-fg">{scene}</p>
       {claim && (
         <motion.div initial={{ opacity: 0, y: 8 }} animate={{ opacity: 1, y: 0 }} transition={{ ...feedbackSheet, delay: 0.15 }} className="relative ml-3 rounded-2xl rounded-tl-md bg-surface-2 px-4 py-3">
           <span className="absolute -top-2 left-3 w-4 h-4 rotate-45 bg-surface-2" aria-hidden />

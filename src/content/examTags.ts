@@ -29,6 +29,7 @@ export const LESSON_LINES: Record<string, string[]> = {
   "u6-l1#8": ["FC.b04.1"], // research: pit-top/pit-bottom layouts (b03.1) not taught
   "u6-l5": ["FC.b05.14", "FC.b07.1", "FC.b07.6", "FC.b07.7", "FC.b10.23", "FC.b10.24"], // research: b07.2–5, .8–.10, b08.1–2, b10.22 uncovered
   "u6-l7": ["FC.b05.5"],
+  "u6-l8": ["FC.b05.1", "FC.b05.2"], // sample lesson: development layout; pillar size and share taken
   // u6-l6 placer/marine/solution: hydraulicking and UCG dropped, so no DGMS line (NITR-only)
   // U7
   "u7-l8": ["FC.a19.1", "FC.b05.12", "FC.b15.1", "FC.b15.2", "FC.b15.3", "FC.c11.1", "FC.c11.2", "FC.c11.3", "FC.c11.4", "FC.c11.5", "FC.c11.6", "FC.c11.7", "FC.c12.5"],

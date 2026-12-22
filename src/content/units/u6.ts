@@ -9,6 +9,7 @@ import { U6L4_FLOW } from "../flows/u6-l4";
 import { U6L5_FLOW } from "../flows/u6-l5";
 import { U6L6_FLOW } from "../flows/u6-l6";
 import { U6L7_FLOW } from "../flows/u6-l7";
+import { U6L8_FLOW, U6L8_VIVA } from "../flows/u6-l8";
 
 export const U6: Unit = {
   id: "u6",
@@ -730,6 +731,96 @@ export const U6: Unit = {
             "Hydraulic fill is usable only once it drains: tailings are deslimed, barricades hold the fill, and filtered pipes carry the water off.",
             "Pneumatic and paste fill use little or no water. In coal, Indian rules require stowing packed tight to the roof, and strong, stiff fill around pillars resists their sideways movement.",
           ],
+        },
+      ],
+    },
+    /* ------------------------------------------------------------ 6.8 Sample lesson (trial of the §5.17 pieces) */
+    {
+      id: "u6-l8",
+      unitId: "u6",
+      title: "Bord & Pillar from Zero",
+      subtitle: "The words, the layout and why pillars stay",
+      nextUp: "u6-l1",
+      shiftTask: {
+        look: "At one gallery, judge by eye: is it wider than 4.8 m, or higher than 3 m?",
+        why: "Those are the legal limits for a gallery, unless the Regional Inspector has allowed more in writing.",
+        safety: "look only from places you are authorised to be. Never enter a goaf or unsupported ground, and never slow the work.",
+      },
+      stages: [
+        {
+          kind: "theory",
+          title: "Tunnels and pillars",
+          lines: [
+            "Bord and pillar mining cuts tunnels, called bords or galleries, through a coal seam and leaves blocks of coal, called pillars, to hold up the roof.",
+            "Deeper seams need larger pillar centres, so development takes a smaller share of the coal.",
+            "Later, with permission, depillaring takes the pillars and leaves goaf.",
+          ],
+          sim: "u6-bord",
+          simParams: { H: 120, B: 4.2 },
+          hotspots: [
+            { x: 62, y: 75, title: "Main roadway", body: "Leads into the seam from the way out." },
+            { x: 207, y: 100, title: "Panel", body: "A group of pillars and galleries worked as one unit." },
+            { x: 85, y: 100, title: "Barrier", body: "A wide band of coal left around the panel." },
+            { x: 322, y: 100, title: "Face", body: "The far end of a gallery, where coal is being cut." },
+            { x: 85, y: 149.5, title: "Intake", body: "Fresh air comes in this way." },
+            { x: 85, y: 50.5, title: "Return", body: "Used air leaves this way." },
+            { x: 281, y: 75, title: "Far end of the panel", body: "Depillaring starts here." },
+            { x: 133, y: 75, title: "Way-out end of the panel", body: "Depillaring finishes here." },
+          ],
+          drawers: [],
+          codex: {
+            id: "u6-bord-basics",
+            title: "Bord & pillar basics",
+            bullets: [
+              "Bord (gallery): tunnel cut through the seam; pillar: block of coal left to hold up the roof",
+              "Junction: where galleries cross; face: far end of a gallery, where coal is cut",
+              "Dip: downhill; rise: uphill; level: across the slope",
+              "Inbye: towards the face; outbye: away from it",
+              "Panel: pillars worked as one unit; barrier: wide band of coal around it",
+              "Air: intake, face, return; stoppings keep fresh and used air apart",
+              "Phase 1 development, phase 2 depillaring; the emptied area is the goaf",
+              "Least pillar centres grow with depth: CMR 2017 Reg. 111(4)",
+            ],
+            formulas: [{ expr: "e = 1 - \\left(\\dfrac{C-B}{C}\\right)^2", meaning: "Share of coal taken in development, square pillars", vars: "C pillar centres, B gallery width" }],
+            tags: ["bord and pillar", "gallery", "pillar", "panel", "inbye", "outbye", "dip", "rise"],
+            sims: ["u6-bord"],
+          },
+          flow: U6L8_FLOW,
+          flowSummary: [
+            "Bord and pillar cuts galleries through the seam and leaves pillars to hold up the roof.",
+            "Deeper coal needs larger pillar centres, so less is taken in development. In Seam 4 it is about 34 %.",
+            "With permission, depillaring takes the pillars later and leaves goaf. The next lesson, Bord & Pillar Depillaring, starts there.",
+          ],
+          viva: U6L8_VIVA,
+        },
+        {
+          kind: "sim",
+          title: "How deep before it costs you?",
+          brief: "Seam 4 slopes, so parts of it lie deeper. Drag the depth and watch the pillars. The purple strip in the outlined square is the coal taken.",
+          sim: "u6-bord",
+          start: { H: 120, B: 4.2 },
+          goal: {
+            text: "Keep galleries 4.2 m wide. Find a depth where development takes less than 25 % of the coal.",
+            test: (p, o) => Math.abs(p.B - 4.2) < 0.01 && o.e < 25,
+          },
+          insight: "Past 240 m the least centres jump to 39.5 m, and development takes only about 20 %. The rest waits in the pillars.",
+          concept: "Pillar size grows with depth",
+        },
+        {
+          kind: "swipe",
+          title: "True or false: bord & pillar basics",
+          seconds: 80,
+          cards: [
+            { text: "Bord and gallery both mean a tunnel cut through the seam.", truth: true, why: "Both words name the tunnel. The block left between tunnels is the pillar." },
+            { text: "Inbye means towards the way out.", truth: false, why: "Inbye is towards the face. Outbye is away from it." },
+            { text: "Water in the mine runs towards the rise.", truth: false, why: "Water runs downhill, towards the dip. Rise is the uphill direction." },
+            { text: "The face is the far end of a gallery, where coal is being cut.", truth: true, why: "It moves forward as the work goes on." },
+            { text: "A barrier is a wall that keeps fresh and used air apart.", truth: false, why: "That wall is a stopping. A barrier is a wide band of coal around a panel." },
+            { text: "For the same gallery width, deeper pillars must be further apart, centre to centre.", truth: true, why: "Reg. 111(4) raises the least centres with depth, because the pillars carry more rock." },
+            { text: "Bigger pillars let you take more coal during development.", truth: false, why: "Bigger pillars keep more coal in the ground for now. They are safer, not richer." },
+            { text: "Goaf is the area where pillars have already been taken out.", truth: true, why: "It is what depillaring leaves behind." },
+          ],
+          concept: "Bord and pillar vocabulary",
         },
       ],
     },

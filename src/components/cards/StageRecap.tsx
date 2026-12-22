@@ -20,11 +20,11 @@ export function StageRecap({ stage }: { stage: Stage }) {
           {stage.flow.map((f, k) => {
             if (f.kind === "explain") return <P key={k}>{f.text}</P>;
             if (f.kind === "reveal")
-              return (
-                <P key={k}>
-                  <b>{f.hotspot.title}.</b> {f.hotspot.body}
+              return [f.hotspot, ...(f.more ?? [])].map((h, n) => (
+                <P key={`${k}.${n}`}>
+                  <b>{h.title}.</b> {h.body}
                 </P>
-              );
+              ));
             if (f.kind === "misconception")
               return (
                 <P key={k}>

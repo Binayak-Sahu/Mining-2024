@@ -125,6 +125,29 @@ export interface TheoryStage {
   flow?: FlowScreen[];
   /** ≤ 3 short bullets for the flow's closing summary (only what the flow taught). */
   flowSummary?: string[];
+  /** Trial (u6-l8 only, DESIGN.md §5.17): "Explain it back", an oral-exam question after the flow summary. Skippable, never scored or saved. */
+  viva?: Viva;
+}
+
+/** Trial (§5.17): one oral-exam question with 3–5 key points; `screen` is the flow screen that teaches the point. */
+export interface Viva {
+  q: string;
+  points: { text: string; screen: number }[];
+  src: string[];
+}
+
+/** Trial (§5.17): an optional "Go deeper" entry on an explain screen (≤ 120 words; the main flow never depends on it). */
+export interface Deeper {
+  title: string;
+  text: string;
+  src: string[];
+}
+
+/** Trial (§5.17): one thing to notice on the next underground visit. `safety` is required. */
+export interface ShiftTask {
+  look: string;
+  why: string;
+  safety: string;
 }
 
 /** A visual shown on a flow screen: a sim render with optional parameters and focused hotspot pins (indexes into the stage's hotspots). */
@@ -151,11 +174,12 @@ export interface LawScreenMeta {
   role?: string;
 }
 
-/** One screen of a concept flow. Every screen cites reference ids from src/content/references.ts (law flows: `law.cite`). */
-export type FlowScreen =
+/** One screen of a concept flow. `terms` (trial, §5.17) lists glossary ids (src/content/glossary.ts) made tappable at their first match. Every screen cites reference ids from src/content/references.ts (law flows: `law.cite`). */
+export type FlowScreen = { terms?: string[] } & (
   | { kind: "predict"; q: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[] }
-  | { kind: "explain"; text: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta }
-  | { kind: "reveal"; prompt: string; hotspot: Hotspot; visual?: FlowVisual; src: string[] }
+  | { kind: "explain"; text: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta; deeper?: Deeper[] }
+  /** `more` (trial, §5.17): further pins on the same picture, met one at a time after `hotspot`. */
+  | { kind: "reveal"; prompt: string; hotspot: Hotspot; more?: Hotspot[]; visual?: FlowVisual; src: string[] }
   | { kind: "check"; q: string; options: string[]; answer: number; why: string[]; hint?: string; concept: string; src: string[]; law?: LawScreenMeta }
   | { kind: "misconception"; claim: string; truth: string; visual?: { sim: string; params?: Vals }; src: string[] }
   /** `couple` maps every change to a constrained state (e.g. O₂ tied to CH₄ along the air-dilution line). */
@@ -164,7 +188,8 @@ export type FlowScreen =
    * Role-based situation: you are someone on the job, a scene (≤ 40 words, framing may be invented) and
    * optionally someone's claim (often the wrong belief). The fact that decides the answer must be sourced.
    */
-  | { kind: "situation"; role: SituationRole; scene: string; claim?: string; claimBy?: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta };
+  | { kind: "situation"; role: SituationRole; scene: string; claim?: string; claimBy?: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta }
+);
 
 export type SituationRole = "Manager" | "Overman" | "Sirdar" | "Shotfirer" | "Ventilation Officer" | "Surveyor" | "Safety Officer" | "DGMS Inspector" | "Engineer" | "Exam candidate";
 
@@ -175,7 +200,7 @@ export interface Reference {
   author: string;
   publisher: string;
   url: string;
-  accessed: "2026-11-25" | "2026-11-28" | "2026-11-29" | "2026-12-02" | "2026-12-03" | "2026-12-04" | "2026-12-07" | "2026-12-08" | "2026-12-14";
+  accessed: "2026-11-25" | "2026-11-28" | "2026-11-29" | "2026-12-02" | "2026-12-03" | "2026-12-04" | "2026-12-07" | "2026-12-08" | "2026-12-14" | "2026-12-22";
   tier: 1 | 2 | 3;
   licence: "public-domain" | "govt-India" | "free-personal-use" | "copyright";
   /** Where in the source the cited material sits. */
@@ -312,6 +337,10 @@ export interface Lesson {
   stages: Stage[];
   /** Phase 17C: law-book stops shown as "Go deeper in the law books" links when the lesson ends. Never changes stages. */
   lawLinks?: LawLink[];
+  /** Trial (§5.17): "See it on shift" panel on the final screen. */
+  shiftTask?: ShiftTask;
+  /** Trial (§5.17): lesson id the final screen's "Next lesson" opens instead of the next one in the unit. */
+  nextUp?: string;
 }
 
 export interface Unit {

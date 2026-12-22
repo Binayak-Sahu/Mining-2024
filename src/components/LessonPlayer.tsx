@@ -9,6 +9,7 @@ import { Heart, BookMarked, RotateCcw, ArrowRight, ShieldAlert, Crown, Trophy, Z
 import { getLesson, getUnit, UNITS } from "@/content";
 import { usePrefs } from "@/lib/prefs";
 import { genuinelyOpen } from "@/lib/progress";
+import { ShiftPanel } from "@/components/cards/FlowExtras";
 import { useStrata } from "@/lib/store";
 import { BOSS_BONUS, HEARTS_PER_LESSON, LESSON_BONUS, STAGE_XP } from "@/lib/ranks";
 import { nextLesson } from "@/lib/progress";
@@ -312,7 +313,7 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
   };
 
   if (finished) {
-    const nxt = unit ? nextLesson(unit, lesson) : null;
+    const nxt = unit ? (unit.lessons.find((l) => l.id === lesson.nextUp) ?? nextLesson(unit, lesson)) : null;
     const stagesN = law ? law.mc : lesson.stages.length;
     const acc = Math.max(0, Math.round(((stagesN - Math.min(stagesN, mistakesTotal)) / stagesN) * 100));
     const boss = !!lesson.boss;
@@ -366,6 +367,8 @@ export function LessonPlayer({ lessonId, law }: { lessonId: string; law?: LawRun
               </ul>
             </motion.div>
           )}
+
+          {!law && lesson.shiftTask && <ShiftPanel task={lesson.shiftTask} />}
 
           {!law && lesson.lawLinks && lesson.lawLinks.length > 0 && (
             <motion.section initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ ...fadeQuick, delay: 0.9 }} className="mt-8 w-full text-left" data-family="teal" aria-labelledby="law-links-h" data-testid="lesson-law-links">

@@ -16,6 +16,7 @@ import { ChevronLeft } from "lucide-react";
 import { SituationHeader } from "./Situation";
 import { CiteChip, NumbersStrip, useLawCtx } from "@/components/law/LawContext";
 import { nb } from "./ui";
+import { GoDeeper, TermSheet, VIVA_FRESH, VivaBody, VivaFooter, markTerms, useTermSheet, type VivaState } from "./FlowExtras";
 import { CardFrame, OptionKey, PrimaryButton, VerdictBar, optionClass, type CardProps } from "./ui";
 
 function Visual({ stage, v }: { stage: TheoryStage; v?: FlowVisual }) {
@@ -40,14 +41,16 @@ function Visual({ stage, v }: { stage: TheoryStage; v?: FlowVisual }) {
 const LAW_EYEBROW = { osh: "Law · OSH Code 2020", cmr: "Law · CMR 2017", rules: "Law · OSH Rules 2026", mgmt: "Law · Management" } as const;
 const lawOf = (f: FlowScreen): LawScreenMeta | undefined => ("law" in f ? f.law : undefined);
 
-type Phase = { pick: number | null; tried: number[]; verdict: "none" | "wrong" | "right"; revealed: boolean; met: boolean };
+type Phase = { pick: number | null; tried: number[]; verdict: "none" | "wrong" | "right"; revealed: boolean; met: boolean; /** Multi-pin reveal (§5.17): pins found so far, and the one whose text shows. */ found?: number; show?: number };
 const FRESH: Phase = { pick: null, tried: [], verdict: "none", revealed: false, met: false };
 
 export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, screen }: CardProps<TheoryStage>) {
   const screens = stage.flow ?? [];
   // Warmup review renders exactly one screen (a per-screen SRS item) and finishes after it.
   const single = screen !== undefined && screen >= 0 && screen < screens.length;
-  const total = single ? 1 : screens.length + 1; // + summary
+  const viva = single ? undefined : stage.viva;
+  const lastScreen = screens.length + (viva ? 1 : 0); // summary, then "Explain it back" when the stage has one
+  const total = single ? 1 : lastScreen + 1;
   const [i, setI] = useState(single ? (screen as number) : 0);
   const [ph, setPh] = useState<Phase>(FRESH);
   const missed = useRef<Set<number>>(new Set());
@@ -58,6 +61,10 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   const [furthest, setFurthest] = useState(single ? (screen as number) : 0);
   const done = useRef<Map<number, Phase>>(new Map());
   const review = !single && i < furthest;
+  const [vivaState, setVivaState] = useState<VivaState>(VIVA_FRESH);
+  // A trip from "Explain it back" to a missed screen: Continue then returns to the key points.
+  const [fromViva, setFromViva] = useState(false);
+  const { entry: termEntry, open: openTerm, close: closeTerm } = useTermSheet();
   const touch0 = useRef<{ x: number; y: number; ok: boolean } | null>(null);
 
   useEffect(() => {
@@ -69,7 +76,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   }, [i, total, onSubProgress, single]);
 
   const go = (to: number) => {
-    const target = Math.max(0, Math.min(to, screens.length));
+    const target = Math.max(0, Math.min(to, lastScreen));
     setNudgeVals(null);
     setPh(done.current.get(target) ?? FRESH);
     setI(target);
@@ -77,6 +84,10 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   };
   const next = () => {
     if (single) return onDone();
+    if (fromViva) {
+      setFromViva(false);
+      return go(lastScreen);
+    }
     if (!review) done.current.set(i, { ...ph, verdict: ph.verdict === "none" ? "right" : ph.verdict, revealed: true, met: true });
     setFurthest((f) => Math.max(f, i + 1));
     go(i + 1);
@@ -135,8 +146,12 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     const key = `${stageIndex}@${i}`;
     if (s.kind === "explain") addNote({ key, stageIndex, kind: "explain", text: s.text });
     if (s.kind === "misconception") addNote({ key, stageIndex, kind: "misconception", title: `Not: “${s.claim}”`, text: s.truth });
-    if (s.kind === "reveal" && ph.revealed) addNote({ key, stageIndex, kind: "reveal", title: s.hotspot.title, text: s.hotspot.body });
-  }, [s, i, ph.revealed, single, stageIndex, addNote]);
+    if (s.kind === "reveal" && ph.revealed && !s.more) addNote({ key, stageIndex, kind: "reveal", title: s.hotspot.title, text: s.hotspot.body });
+    if (s.kind === "reveal" && s.more) {
+      const h = [s.hotspot, ...s.more][ph.show ?? -1];
+      if (h) addNote({ key: `${key}.${ph.show}`, stageIndex, kind: "reveal", title: h.title, text: h.body });
+    }
+  }, [s, i, ph.revealed, ph.show, single, stageIndex, addNote]);
 
   const check = () => {
     if (review) return;
@@ -157,8 +172,31 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   let body: React.ReactNode = null;
   let footer: React.ReactNode = null;
   let label = "";
+  const goOn = single ? "Done" : fromViva ? "Back to the key points" : "Continue";
+  // Tap-a-word (§5.17): the first match of each listed term on this screen, across all its marked text.
+  const used = new Set<string>();
+  const mark = (t: string) => markTerms(t, s?.terms, used, openTerm);
+  const fileLabel = (
+    <>
+      <BookMarked size={18} /> File to Codex
+    </>
+  );
 
-  if (!s) {
+  if (!s && viva && i > screens.length) {
+    label = "Explain it back";
+    body = (
+      <VivaBody
+        viva={viva}
+        state={vivaState}
+        onState={setVivaState}
+        onScreen={(k) => {
+          setFromViva(true);
+          go(k);
+        }}
+      />
+    );
+    footer = <VivaFooter state={vivaState} onState={setVivaState} onDone={onDone} doneLabel={fileLabel} />;
+  } else if (!s) {
     label = "Summary";
     body = (
       <div className="space-y-4">
@@ -183,10 +221,10 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
       <PrimaryButton onClick={onDone}>
         <Check size={18} /> Finish stop
       </PrimaryButton>
+    ) : viva ? (
+      <PrimaryButton onClick={next}>Continue</PrimaryButton>
     ) : (
-      <PrimaryButton onClick={onDone}>
-        <BookMarked size={18} /> File to Codex
-      </PrimaryButton>
+      <PrimaryButton onClick={onDone}>{fileLabel}</PrimaryButton>
     );
   } else if (s.kind === "predict" || s.kind === "check" || s.kind === "situation") {
     label = s.kind === "predict" ? "Predict first" : s.kind === "situation" ? "On the job" : "Check yourself";
@@ -195,11 +233,11 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
       <div className="space-y-8">
         {s.kind === "predict" && s.visual && <Visual stage={stage} v={s.visual} />}
         {s.kind === "situation" ? (
-          <SituationHeader role={s.role} roleText={s.law?.role} scene={s.scene} claim={s.claim} claimBy={s.claimBy} visual={s.visual ? <Visual stage={stage} v={s.visual} /> : undefined} />
+          <SituationHeader role={s.role} roleText={s.law?.role} scene={mark(s.scene)} claim={s.claim} claimBy={s.claimBy} visual={s.visual ? <Visual stage={stage} v={s.visual} /> : undefined} />
         ) : (
           <div className="space-y-2">
             {s.kind === "check" && s.law?.role && <p className="t-label text-fg-2">{s.law.role}</p>}
-            <p className="flow-q text-fg">{nb(s.q)}</p>
+            <p className="flow-q text-fg">{mark(s.q)}</p>
           </div>
         )}
         <div className="grid gap-3" role="radiogroup">
@@ -230,7 +268,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     if (ph.verdict === "right")
       footer = (
         <VerdictBar ok title={s.kind === "predict" && ph.tried.length === 0 ? "Good prediction" : s.kind === "situation" && ph.tried.length === 0 ? "Right call" : "That's it"} why={s.why[s.answer]}>
-          <PrimaryButton tone="safe" onClick={next}>{single ? "Done" : "Continue"}</PrimaryButton>
+          <PrimaryButton tone="safe" onClick={next}>{goOn}</PrimaryButton>
         </VerdictBar>
       );
     else if (ph.verdict === "wrong" && ph.pick !== null)
@@ -246,7 +284,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         {s.visual && <Visual stage={stage} v={s.visual} />}
         <div className="space-y-2">
           {s.law?.heading && <h2 className="t-heading text-fg">{s.law.heading}</h2>}
-          <p className="flow-body text-fg">{nb(s.text)}</p>
+          <p className="flow-body text-fg">{mark(s.text)}</p>
         </div>
         {s.law?.nums && <NumbersStrip nums={s.law.nums} />}
         {s.law?.example && (
@@ -255,9 +293,58 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
             <p className="flow-body text-fg">{nb(s.law.example)}</p>
           </div>
         )}
+        {s.deeper && s.deeper.length > 0 && <GoDeeper items={s.deeper} />}
       </div>
     );
-    footer = <PrimaryButton onClick={next}>Continue</PrimaryButton>;
+    footer = <PrimaryButton onClick={next}>{goOn}</PrimaryButton>;
+  } else if (s.kind === "reveal" && s.more) {
+    label = "Look closer";
+    // §5.17: several pins on one picture, met one at a time. The next pin pulses; found pins stay tappable to re-read.
+    const def = getSim((s.visual?.sim ?? stage.sim)!);
+    const values = defaults(def, s.visual?.params ?? stage.simParams);
+    const pins = [s.hotspot, ...s.more];
+    const found = ph.found ?? 0;
+    const shown = ph.show !== undefined ? pins[ph.show] : null;
+    const tap = (k: number) => setPh((p) => ({ ...p, show: k, found: Math.max(p.found ?? 0, k + 1), revealed: Math.max(p.found ?? 0, k + 1) >= pins.length }));
+    const overlay = (
+      <g>
+        {pins.slice(0, found + 1).map((h, k) => (
+          <g
+            key={h.title}
+            role="button"
+            aria-label={k < found ? `Show again: ${h.title}` : `Reveal: ${h.title}`}
+            tabIndex={0}
+            data-pin={k}
+            onClick={() => tap(k)}
+            onKeyDown={(e) => {
+              if (e.key !== "Enter" && e.key !== " ") return;
+              e.preventDefault();
+              tap(k);
+            }}
+            style={{ cursor: "pointer" }}
+          >
+            <circle cx={h.x} cy={h.y} r={k < found ? 18 : 30} fill="transparent" />
+            {k === found && <circle cx={h.x} cy={h.y} r={6} fill="none" stroke={C.tech} strokeWidth={2} className="hotspot-ring" />}
+            <circle cx={h.x} cy={h.y} r={k === ph.show ? 11 : 9} fill={k < found ? C.safe : C.tech} stroke="white" strokeWidth={2} />
+          </g>
+        ))}
+      </g>
+    );
+    body = (
+      <div className="space-y-6">
+        <p className="flow-body text-fg">{mark(s.prompt)}</p>
+        <SimCanvas def={def} values={values} still overlay={overlay} />
+        <div aria-live="polite" className="min-h-[90px]">
+          {shown && (
+            <motion.div key={shown.title} initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={fadeQuick}>
+              <div className="t-heading text-fg">{shown.title}</div>
+              <p className="flow-body text-fg mt-2">{mark(shown.body)}</p>
+            </motion.div>
+          )}
+        </div>
+      </div>
+    );
+    footer = ph.revealed ? <PrimaryButton onClick={next}>{goOn}</PrimaryButton> : <PrimaryButton disabled>{`Tap the blue pin: ${found} of ${pins.length} found`}</PrimaryButton>;
   } else if (s.kind === "reveal") {
     label = "Look closer";
     const def = getSim((s.visual?.sim ?? stage.sim)!); // validator: a sim-less stage has no reveal screen
@@ -293,7 +380,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         </AnimatePresence>
       </div>
     );
-    footer = ph.revealed ? <PrimaryButton onClick={next}>Continue</PrimaryButton> : <PrimaryButton disabled>Find the pin to continue</PrimaryButton>;
+    footer = ph.revealed ? <PrimaryButton onClick={next}>{goOn}</PrimaryButton> : <PrimaryButton disabled>Find the pin to continue</PrimaryButton>;
   } else if (s.kind === "misconception") {
     label = "Common trap";
     body = (
@@ -304,12 +391,12 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         </div>
         <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ ...fadeQuick, delay: 0.25 }} className="rounded-[20px] bg-success-tint p-5">
           <div className="t-label !font-bold text-success-tint-text mb-1">What actually happens</div>
-          <p className="flow-body text-fg">{s.truth}</p>
+          <p className="flow-body text-fg">{mark(s.truth)}</p>
         </motion.div>
         {s.visual && <Visual stage={stage} v={s.visual} />}
       </div>
     );
-    footer = <PrimaryButton onClick={next}>Continue</PrimaryButton>;
+    footer = <PrimaryButton onClick={next}>{goOn}</PrimaryButton>;
   } else if (s.kind === "nudge" && nudgeDef && nudgeStart) {
     label = "Try it";
     const vals = nudgeVals ?? nudgeStart;
@@ -329,7 +416,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     );
     footer = ph.met ? (
       <VerdictBar ok title="You found it" why={s.after}>
-        <PrimaryButton tone="safe" onClick={next}>Continue</PrimaryButton>
+        <PrimaryButton tone="safe" onClick={next}>{goOn}</PrimaryButton>
       </VerdictBar>
     ) : (
       <PrimaryButton disabled>Reach the target to continue</PrimaryButton>
@@ -337,6 +424,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   }
 
   return (
+    <>
     <CardFrame kind="theory" title={stage.title} eyebrow={lawCtx ? { label: LAW_EYEBROW[lawCtx.book], Icon: Scale } : undefined} compact={i > 0 && !single} footer={footer} footerKey={`${i}-${ph.verdict}-${ph.revealed}-${ph.met}`}>
       <AnimatePresence mode="wait" initial={false}>
         <motion.div
@@ -370,5 +458,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
         </motion.div>
       </AnimatePresence>
     </CardFrame>
+    <TermSheet entry={termEntry} onClose={closeTerm} />
+    </>
   );
 }

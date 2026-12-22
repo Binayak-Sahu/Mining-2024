@@ -36,6 +36,9 @@ const PRIVATE = {
   // ---- p16 run 8: U1 ----
   "u1-vandyke-2020": "https://stacks.cdc.gov/view/cdc/93299/cdc_93299_DS1.pdf",
   "u1-nptel-fuels-l3": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l3.pdf",
+  // ---- u6-l8 sample lesson ----
+  "nptel-fuels-m2l8": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m2l8.pdf",
+  "balasubrahmanyam-2026": "https://www.preprints.org/frontend/manuscript/2f5551b7a56cb5772d23e92c45cdc734/download_pub",
   "u1-nptel-fuels-l6": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l6.pdf",
 };
 
@@ -96,6 +99,7 @@ const VTT_BASE = "https://storage.googleapis.com/swayam-node1-production.appspot
 const VTT = {
   "nptel-ugmetal": [10, 39, 41, 42, 49, 52, 57, 58, 56],
   "nptel-backfill": [44, 45],
+  "nptel-ugmetal-l35": [35],
 };
 for (const [id, lecs] of Object.entries(VTT)) {
   const txt = join(out, `${id}.txt`);

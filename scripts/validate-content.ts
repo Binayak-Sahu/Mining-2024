@@ -14,8 +14,9 @@ import { createElement, type ReactNode } from "react";
 import { buildPool, makePaper, isCorrect } from "../src/lib/exam";
 import { TOOLS } from "../src/components/pages/Tools";
 import { STATUTES } from "../src/content/statutes";
+import { GLOSSARY, findTerm, glossaryEntry } from "../src/content/glossary";
 import { REFS } from "../src/content/references";
-import type { FlowScreen } from "../src/lib/types";
+import type { FlowScreen, Viva } from "../src/lib/types";
 import { allMcItems, arrange } from "../src/lib/shuffle";
 import { unitCounts, lessonQuestions } from "../src/lib/questions";
 import { runLawChecks } from "./lib/law-checks";
@@ -31,6 +32,23 @@ import { LESSON_LINES, MGMT_LINES, LAW_STOP_LINES, CONTEXT_OK } from "../src/con
 let errors = 0;
 let flows = 0;
 const words = (t: string) => t.trim().split(/\s+/).filter(Boolean).length;
+
+const usedTerms = new Set<string>();
+const checkSrc = (w: string, src: string[]) => {
+  if (!src?.length) fail(`${w}: no src`);
+  for (const id of src ?? []) if (!REFS[id]) fail(`${w}: src "${id}" missing from REFS`);
+};
+/** §5.17 "Explain it back": a question, 3–5 points, each linked to a real screen, sourced. */
+function checkViva(at: string, v: Viva, flow: FlowScreen[]) {
+  checks++;
+  if (!v.q.trim()) fail(`${at}: viva needs a question`);
+  if (v.points.length < 3 || v.points.length > 5) fail(`${at}: viva has ${v.points.length} points (needs 3–5)`);
+  v.points.forEach((p, k) => {
+    if (!p.text.trim()) fail(`${at}: viva point ${k} is empty`);
+    if (!flow[p.screen]) fail(`${at}: viva point ${k} links to screen ${p.screen}, which does not exist`);
+  });
+  checkSrc(`${at}: viva`, v.src);
+}
 
 /** Concept-flow rules: sourced screens, aligned reasons, ≤ 45-word explanations, Brilliant shape, reachable nudges. */
 function checkFlow(at: string, flow: FlowScreen[], checkSim: (id: string, o?: Vals) => SimDef | null) {
@@ -65,6 +83,25 @@ function checkFlow(at: string, flow: FlowScreen[], checkSim: (id: string, o?: Va
       const test = couple ? (p: Vals) => { const q = couple(p); return f.goal(q, def!.compute(q)); } : f.goal;
       if (def && !reachable(def, test, defaults(def, f.start))) fail(`${w}: nudge goal unreachable`);
     }
+    // §5.17 trial pieces: tappable words exist and occur on the screen; "Go deeper" is sourced and short.
+    if (f.terms) {
+      const text =
+        f.kind === "predict" || f.kind === "check" ? f.q : f.kind === "explain" ? f.text : f.kind === "misconception" ? f.truth : f.kind === "situation" ? f.scene : f.kind === "reveal" ? [f.prompt, f.hotspot.body, ...(f.more ?? []).map((h) => h.body)].join(" ") : "";
+      if (new Set(f.terms).size !== f.terms.length) fail(`${w}: repeated glossary term`);
+      for (const id of f.terms) {
+        const g = glossaryEntry(id);
+        if (!g) fail(`${w}: term "${id}" missing from the glossary`);
+        else if (!findTerm(text, g)) fail(`${w}: term "${id}" does not occur in the screen's tappable text`);
+        else usedTerms.add(id);
+      }
+    }
+    if (f.kind === "explain")
+      for (const d of f.deeper ?? []) {
+        if (!d.title.trim() || !d.text.trim()) fail(`${w}: deeper entry needs a title and text`);
+        if (words(d.text) > 120) fail(`${w}: deeper "${d.title}" is ${words(d.text)} words (> 120)`);
+        checkSrc(`${w}: deeper "${d.title}"`, d.src);
+      }
+    if (f.kind === "reveal") for (const h of f.more ?? []) if (h.x < 0 || h.x > 400 || h.y < 0 || h.y > 270) fail(`${w}: reveal pin "${h.title}" out of bounds`);
     if (f.kind === "reveal" && (f.hotspot.x < 0 || f.hotspot.x > 400 || f.hotspot.y < 0 || f.hotspot.y > 270)) fail(`${w}: reveal hotspot out of bounds`);
   });
 }
@@ -196,6 +233,7 @@ for (const u of UNITS) {
           if (!s.codex.id) fail(`${at}: codex id missing`);
           for (const sid of s.codex.sims ?? []) checkSim(sid);
           if (s.flow) checkFlow(at, s.flow, checkSim);
+          if (s.viva) checkViva(at, s.viva, s.flow ?? []);
           break;
         }
         case "sim": {
@@ -247,6 +285,29 @@ for (const u of UNITS) {
       }
     });
   }
+}
+
+// ---- §5.17 trial pieces: glossary entries, shift tasks, next-lesson pointers ----
+{
+  const seen = new Set<string>();
+  for (const g of GLOSSARY) {
+    checks++;
+    if (seen.has(g.id)) fail(`glossary: duplicate id ${g.id}`);
+    seen.add(g.id);
+    if (!g.term.trim() || !g.plain.trim()) fail(`glossary ${g.id}: needs a term and a plain meaning`);
+    if (words(g.plain) > 20) fail(`glossary ${g.id}: plain is ${words(g.plain)} words (> 20)`);
+    checkSrc(`glossary ${g.id}`, g.src);
+    if (!usedTerms.has(g.id)) fail(`glossary ${g.id}: no flow screen uses it`);
+  }
+  for (const u of UNITS)
+    for (const l of [...u.lessons, u.boss]) {
+      if (l.shiftTask) {
+        checks++;
+        for (const k of ["look", "why", "safety"] as const) if (!l.shiftTask[k]?.trim()) fail(`${l.id}: shiftTask needs "${k}"`);
+      }
+      if (l.nextUp && (l.nextUp === l.id || !u.lessons.some((x) => x.id === l.nextUp))) fail(`${l.id}: nextUp "${l.nextUp}" is not another lesson of ${u.id}`);
+    }
+  console.log(`glossary: ${GLOSSARY.length} words`);
 }
 
 const ids = new Set<string>();

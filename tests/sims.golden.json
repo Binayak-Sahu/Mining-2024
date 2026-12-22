@@ -5749,6 +5749,115 @@
    }
   ]
  },
+ "u6-bord": {
+  "params": [
+   {
+    "key": "H",
+    "min": 30,
+    "max": 400,
+    "step": 5,
+    "default": 120
+   },
+   {
+    "key": "B",
+    "min": 3,
+    "max": 4.8,
+    "step": 0.1,
+    "default": 4.2
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "c",
+   "w",
+   "e"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "H": 30,
+     "B": 3
+    },
+    "readouts": [
+     {
+      "key": "c",
+      "raw": "12",
+      "text": "12.0 m",
+      "tone": "info"
+     },
+     {
+      "key": "w",
+      "raw": "9",
+      "text": "9.0 m",
+      "tone": "info"
+     },
+     {
+      "key": "e",
+      "raw": "43.75",
+      "text": "43.8 %",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "H": 120,
+     "B": 4.2
+    },
+    "readouts": [
+     {
+      "key": "c",
+      "raw": "22.5",
+      "text": "22.5 m",
+      "tone": "info"
+     },
+     {
+      "key": "w",
+      "raw": "18.3",
+      "text": "18.3 m",
+      "tone": "info"
+     },
+     {
+      "key": "e",
+      "raw": "33.84888888888889",
+      "text": "33.8 %",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "H": 245,
+     "B": 4.2
+    },
+    "readouts": [
+     {
+      "key": "c",
+      "raw": "39.5",
+      "text": "39.5 m",
+      "tone": "info"
+     },
+     {
+      "key": "w",
+      "raw": "35.3",
+      "text": "35.3 m",
+      "tone": "info"
+     },
+     {
+      "key": "e",
+      "raw": "20.135234738022778",
+      "text": "20.1 %",
+      "tone": "info"
+     }
+    ],
+    "goal": "Keep galleries 4.2 m wide. Find a depth where development takes less than 25 % of the coal.",
+    "goalMet": true
+   }
+  ]
+ },
  "u6-cave": {
   "params": [
    {
