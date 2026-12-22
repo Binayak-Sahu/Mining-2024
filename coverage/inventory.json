@@ -2,6 +2,278 @@
  {
   "unit": "u0",
   "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l2",
+  "title": "What Is a Mine?",
+  "subtitle": "Find, plan, open, work, close",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "The life of a mine",
+    "flow": 13,
+    "text": "A mine's life has five steps: find the coal, plan the mine, open it, work it and close it. | Money is spent in small steps first. Each good result earns the next, bigger one. | A closed mine must still be safe: openings shut, plan up to date, land put to use. | Borehole | Coal in the core | Incline | Tunnels in the coal | Surface buildings | Closed opening | New use for the land",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Walk through a mine's life",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: the life of a mine",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l3",
+  "title": "Coal, Seams and Rock Layers",
+  "subtitle": "From swamp to seam, dip and faults",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "How coal got into layers",
+    "flow": 13,
+    "text": "Coal began as plants that died in swamps, piled up as peat, and were buried under mud and sand. | Pressure, heat and time turned peat into coal, and mud and sand into rock. So coal lies in layers, called seams. | Later the layers could tilt (dip) or break and slip (fault). The soil and rock above a seam is the overburden. | Overburden | Seam | Roof rock | Floor rock | Fault",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Tilt it and break it",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: coal and its layers",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l4",
+  "title": "Opencast or Underground?",
+  "subtitle": "Rock above, coal below, and what it costs",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "From the top, or from below",
+    "flow": 14,
+    "text": "Opencast mining takes off all the overburden first, then the coal. Underground mining leaves nearly all of that rock in place. | Stripping ratio: cubic metres of overburden moved for each tonne of coal. Thick overburden raises it, a thick seam lowers it. | No fixed depth decides the method. Opencast pays until moving the rock costs more than the coal can pay for. | Rock for one tonne | Seam | Overburden removed | Coal taken out",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Deep, but still worth digging?",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: opencast or underground",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l5",
+  "title": "An Opencast Mine from Zero",
+  "subtitle": "Steps, machines and the order of work",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "How an opencast mine works",
+    "flow": 14,
+    "text": "The sides of the pit are cut in steps, called benches, so the walls are safer and machines can stand on them. | The order of work: topsoil off, drill, blast, load, haul, dump. | Overburden goes to the dump, or back into the emptied part of the pit. Topsoil goes on top at the end. | Flat top of a bench | Steep front of a bench | Shovel | Dumper | Haul road | Berm",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Follow the order of work",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: the opencast mine",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l6",
+  "title": "The Way In",
+  "subtitle": "Adit, incline, shaft, and two ways out",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "Three ways in, two ways out",
+    "flow": 14,
+    "text": "Coal is reached by an adit (level, from a hillside), an incline (sloping) or a shaft (straight down). | Depth and the shape of the land decide first; then the cost. | Every working needs at least two ways out to the surface, joined below. Air uses them too: in by one, out by the other. | Cage | Headgear | Lining | Shaft top",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Block a way and find the way out",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: ways in and out",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l7",
+  "title": "Air, Gas and Water",
+  "subtitle": "Why a mine must breathe, and stay dry",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "Why a mine must breathe",
+    "flow": 14,
+    "text": "Still air below ground goes bad: oxygen is used up, and gas, smoke and dust build up. So fans keep fresh air moving through the mine. | Firedamp, mostly methane, comes out of the coal. It can't be seen or smelt, it can gather under the roof, and mixed with air it can explode. | Water comes from rivers, rain, wet rock and old tunnels. It collects in a sump and is pumped out. | Small fan | Air pipe | Face | Under the roof | Used air",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "The fan that fools you",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: air, gas and water",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l8",
+  "title": "Who Does What",
+  "subtitle": "One shift, from miner to inspector",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "The people of one shift",
+    "flow": 14,
+    "text": "The sirdar inspects a district before and during the shift. The overman, one rung up, is in charge of a district too. | The assistant manager runs a part of the mine, the manager runs all of it, and the owner and agent provide the money. | If you see danger, stop work there. If you can't deal with it, tell an official at once. Government inspectors check from outside. | Government inspector | Manager | Overman | Sirdar | Surveyor | Shotfirer",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Find the right person",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: who does what",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
+  "lesson": "u0-l9",
+  "title": "The Life of One Tonne of Coal",
+  "subtitle": "Face, belt, crusher, store, train",
+  "boss": false,
+  "stages": [
+   {
+    "i": 0,
+    "kind": "theory",
+    "title": "From the face to the train",
+    "flow": 14,
+    "text": "Coal is broken at the face, loaded, and carried out by belts or, in an opencast mine, by dumpers. | A crusher breaks the big lumps. A store holds the coal until a train comes to the siding. | The whole chain moves only as much as its slowest link. | Face | Conveyor | Crusher | Store | Siding",
+    "flowScreens": []
+   },
+   {
+    "i": 1,
+    "kind": "sim",
+    "title": "Find the slowest link",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   },
+   {
+    "i": 2,
+    "kind": "swipe",
+    "title": "True or false: the coal's journey",
+    "flow": 0,
+    "text": "",
+    "flowScreens": []
+   }
+  ]
+ },
+ {
+  "unit": "u0",
+  "unitTitle": "Field Orientation: How STRATA Trains You",
   "lesson": "u0-l1",
   "title": "The Weight Above Your Head",
   "subtitle": "Vertical stress σv = ρgH through all 5 stages",

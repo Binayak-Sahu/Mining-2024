@@ -57,14 +57,14 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Explosive goes into the holes. A warning is given, and everyone within 500 m takes proper shelter. Then the blast turns solid rock into a loose heap. Others stay out until the blaster, the shotfirer, has checked it and declared it safe.",
+    text: "Explosive goes into the holes. A warning is given, and everyone within 500 m takes proper shelter. The blast turns solid rock into a loose heap. Nobody else goes in until the shotfirer, who fires the blast, has checked and declared it safe.",
     visual: { params: { s: 3 } },
     src: ["u4-nptel-smt-db", "cmr-2017"],
   },
   {
     kind: "check",
     q: "The holes are drilled in strong rock. The shovel, a big digging machine, is waiting. What has to come next?",
-    options: ["Load the holes with explosive and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
+    options: ["Put explosive in the holes and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
     answer: 0,
     why: [
       "Drill, blast, then dig. Everyone takes shelter before the firing. After it, the shovel finds a loose heap it can pick up.",
@@ -89,7 +89,7 @@ export const U0L5_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Who may use the haul road, and what keeps it safe",
-        text: "Indian rules for haul roads in coal mines do not allow people on foot, or on two wheels, to travel on them. Light vehicles are to have a separate road. Where that can't be done, set places are marked for turning out, crossing and waiting. Where a road stands higher than the ground around it, it must have a strong wall or bank along it. A line of loose mud or overburden tipped there does not count as one. Each road also needs a drain along one side, because water washes sand out of the road and spoils it. Roads are also sprinkled, because wheels and wind raise dust. The Regional Inspector may permit differences in special conditions.",
+        text: "Indian rules for haul roads in coal mines do not allow people on foot, or on two wheels, to travel on them. Light vehicles are to have a separate road. Where that can't be done, set places are marked for turning out, crossing and waiting. Where a road stands higher than the ground around it, it must have a strong wall or bank along it. A line of loose mud or overburden tipped there does not count as one. Each road also needs a drain along one side, because water washes sand out of the road and spoils it. Roads are also sprinkled with water, because wheels and wind raise dust. The Regional Inspector may permit differences in special conditions.",
         src: ["gsr-976-2018", "nptel-smt", "u5-nptel-smt2"],
       },
     ],

@@ -18,10 +18,10 @@ STRATA is an interactive study platform for **B.Tech Mining Engineering and the 
 | Item | Count |
 |---|---|
 | Units | 11 (Unit 0 Orientation + Units 1–10) |
-| Lessons | 87 = 76 core lessons + 11 Boss Exams |
-| Stages | 409 across 7 card types |
-| SVG simulations | 62 (29 with on-canvas drag grips, 33 grips in total) |
-| Field Codex cheat sheets | 83 (plus verified formulas from every Equation Forge) |
+| Lessons | 95 = 84 core lessons + 11 Boss Exams |
+| Stages | 433 across 7 card types |
+| SVG simulations | 70 (29 with on-canvas drag grips, 33 grips in total) |
+| Field Codex cheat sheets | 91 (plus verified formulas from every Equation Forge) |
 | Statutes register | 19 rules with citations, 0 unconfirmed |
 | DGMS Exam Simulator bank | 385 questions |
 | Field Calculators | 7 |

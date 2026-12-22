@@ -25,6 +25,10 @@ _Proposed statutory changes are listed here as old → new, source, location, an
 
 **Reported wording fixes (not applied, owner to approve; found by the owner's other chat, not re-verified in this run):** `g49` the 22.5 m shaft-bottom covering applies only in sinking shafts deeper than 45 m (Reg 84(7)(b)); `g74` its signal code is the working-shaft code (Reg 80(3)), distinct from the sinking-shaft code (Reg 84(5)(c)); `boundary-barrier` "galleries ≤ 4.8 m wide" should read as always column (5) of Reg 111(4) per Reg 121(2). The lessons built in 18.1 do not teach these wordings.
 
+**Phase 21 (2026-12-22): possible NEW entries, none used in a lesson.** The beginner lessons leave these numbers out. All are "old: none". Say which you want and each gets its exact wording for approval:
+- G.S.R. 976(E), 01-10-2018 (haul roads): road widths; edge wall as high as the largest tyre's diameter. (1 in 16 is G41, still held.)
+- CMR 2017: Reg. 106(4) bench height in soft ground; Reg. 161(1)(c) distance of the air pipe from the face; Reg. 129(5) time between inspections; Reg. 43(1) manager's visits; Regs. 29 and 31 which mines need which officials; Regs. 71(3)(b) and 93(6) when people must be carried.
+
 **Phase 16 run 1 (2026-11-28): proposed NEW entries for `src/content/statutes.ts`** (none exist today, so "old" is "—"). All text is in `sources/CMR 2017.txt` (G.S.R. 1449(E), 27-11-2017). The flows already teach these rules **without** regulation numbers or values; approving them lets later flows cite the number and value.
 
 
@@ -115,7 +119,7 @@ Not proposed, for the owner: the `ppv` entry cites DGMS TC 7/1997, which is not 
 | 18 | Exam realism | **in progress** (checklist under Phase 18) |
 | 19 | Real-phone polish | **done 2026-12-16** (19.0–19.7; 19.2 runs again only when phone reports arrive; owner phone check: `docs/PHONE_CHECKLIST.md`) |
 | 20 | Maintenance | planned |
-| 21 | Mining from Zero (eight beginner lessons in Unit 0) | **in progress** (checklist under Phase 21, `/phase21`) |
+| 21 | Mining from Zero (eight beginner lessons in Unit 0) | **done 2026-12-22** (21.0–21.5; Unit 0 title and boss proposal wait for Bink) |
 
 ### 14 — Trust, pacing & situations
 - [x] 14.0 CLAUDE.md, ROADMAP, reviewer agents, sourced-flow skill.
@@ -455,11 +459,25 @@ Goal (Bink): a mining graduate's knowledge from this app, without textbooks. Ful
   - [x] B. Format is a rule: `sourced-flow` skill, DESIGN §5.17, validator `fromZero` (2026-12-22)
   - [x] C. Lesson placement: Bink chose option 1; `u6-l8` is first in Unit 6 and the lock rule is changed (2026-12-22)
   - [x] D. Clutter report and README numbers (2026-12-22; nothing deleted)
-- [ ] **21.1 Lessons 1 and 2** (`u0-l2` What is a mine?, `u0-l3` Coal, seams and rock layers)
-- [ ] **21.2 Lessons 3 and 4** (`u0-l4` Opencast or underground?, `u0-l5` An opencast mine from zero)
-- [ ] **21.3 Lessons 5 and 6** (`u0-l6` The way in, `u0-l7` Air, gas and water)
-- [ ] **21.4 Lessons 7 and 8** (`u0-l8` Who does what, `u0-l9` The life of one tonne of coal)
-- [ ] **21.5 Unit check**
+- [x] **21.1 Lessons 1 and 2** (`u0-l2` What is a mine?, `u0-l3` Coal, seams and rock layers) (2026-12-22)
+- [x] **21.2 Lessons 3 and 4** (`u0-l4` Opencast or underground?, `u0-l5` An opencast mine from zero) (2026-12-22)
+- [x] **21.3 Lessons 5 and 6** (`u0-l6` The way in, `u0-l7` Air, gas and water) (2026-12-22)
+- [x] **21.4 Lessons 7 and 8** (`u0-l8` Who does what, `u0-l9` The life of one tonne of coal) (2026-12-22)
+- [x] **21.5 Unit check** (2026-12-22; title, blurb and boss exam below wait for Bink's yes)
+
+**21.5 read-through, all eight in order as a beginner**
+- *Word used before it is taught:* "face" in `u0-l6` (taught in `u0-l7`), changed to "work". None left. "Dip" and "roof" have harder glossary entries written for `u6-l8`; they are explained in the lesson text of `u0-l3`/`u0-l7`.
+- *Contradictions:* one, fixed: `u0-l9` said one belt in one place and several in another.
+- *Repeated on purpose:* sump and pump (`u0-l5` pit, `u0-l7` below ground); topsoil and reclaiming the land (`u0-l4` why, `u0-l5` how).
+
+**Proposal for Unit 0, not applied (Bink to answer):**
+1. Title "Mining from Zero" in place of the current one; short text: "What a mine is, how it works, and who keeps it safe. Start here if mining is new to you."
+2. Boss exam: leave it as it is and still tied only to `u0-l1` (stress and overburden). Add a separate short beginner check later, if wanted.
+
+**For later (found in this run, not changed; other lessons are out of scope):**
+- `u5-l4` gives the berm height from a US rule of thumb (tyre rolling radius); G.S.R. 976(E) asks for the full diameter of the largest tyre. Compare before the next edit of `u5-l4`.
+- The `u5-pit` sim uses a coal density of 1.5 t/m³, `u0-l4` uses 1.4. Both are plausible; use one value.
+- Upgrade when Deshmukh is added: see the notes in `research/u0-l2.md` to `u0-l9.md`.
 
 **21.0-C finding: saved data is safe to reorder, locks are not.**
 - Keyed by id and stage index, so not affected by order: progress records, spaced repetition, sync/export, Codex, formulas, resume, exam tags and coverage. The exam pool (ids, tags, usable flags; law books not loaded) is identical with `u6-l8` moved first.

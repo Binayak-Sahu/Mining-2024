@@ -173,6 +173,12 @@ DGMS_OVERRIDE = {
  "comminution": r"comminution|grinding|liberation",  # "in-pit crushing" is a transport system
  "waste-dump": r"waste dump|\bdumps\b|dump (?:stab|management|construction|slope|failure)|dumping|reclamation|bench and dump",
 }
+# Phase 21 "Mining from Zero": beginner introductions. Listed on their own and kept out of COVERED, so they neither
+# count as covering a syllabus line nor change the exam simulator's tags (syllabus.gen.json is built from map.json).
+INTRO = [("u0-l2", "The life of a mine", ["u1-l6", "u9-l7"]), ("u0-l3", "Coal, seams, dip, faults", ["u1-l1", "u1-l3"]),
+ ("u0-l4", "Opencast or underground, stripping ratio", ["u5-l1"]), ("u0-l5", "Benches, haul roads, dumps, order of work", ["u5-l1", "u5-l3", "u5-l4", "u5-l5"]),
+ ("u0-l6", "Shafts, inclines, adits, two ways out", ["u2-l1"]), ("u0-l7", "Airflow, firedamp, water", ["u7-l1", "u7-l2", "u7-l3", "u7-l8"]),
+ ("u0-l8", "Officials and inspectors", ["u10-l1"]), ("u0-l9", "Coal from the face to the siding", ["u8-l3", "u8-l4", "u8-l7", "u7-l5"])]
 # anything left over gets this
 OTHER = ("g-other", "(?!)", ("review", ""), "Unclassified (review)", "")
 
@@ -366,7 +372,7 @@ def write_md(out):
           "- **Three papers:** (a) Mine Management, Legislation and General Safety; (b) Winning and Working; (c) Mine Ventilation. Under §11.1 a mining **degree** holder sits only (a); a mining **diploma** holder or a candidate with other qualifications sits (a), (b) and (c).",
           "- **Marks:** G.S.R. 555(E) (11-08-2021) substituted §2: each subject is one 3-hour CBT, maximum 150 marks, pass at 75. The original 80 CBT + 20 oral scheme of §2.4–2.6 no longer applies. Neither document gives marks per topic, so lines are counted unweighted.",
           "- **Legislation line is dated.** The 2018 syllabus names the Mines Act 1952, Mines Rules 1955, Mines Rescue Rules 1985 and MVTR 1966. For STRATA those are historical: the OSH Code 2020 and the OSH (Central) Rules 2026 replace them (see CLAUDE.md). The syllabus line is mapped as written; teaching follows current law.",
-          "- **Mapping is topical.** A line is COVERED when a lesson's subject matches it by the rules in `build_map.py`; it does not prove depth. Only u0-l1, u7-l1 (stage 0) and u10-l3 (stage 0) are sourced ConceptFlows.",
+          "- **Mapping is topical.** A line is COVERED when a lesson's subject matches it by the rules in `build_map.py`; it does not prove depth. The Phase 16 gap lessons and u6-l8 were added after the map was built and are not in the inventory yet, so the gap list is older than the app.",
           "- Screen ids are `lessonId#stageIndex` (a stage's position in `src/content/units/*.ts`). ConceptFlow screens live inside stage 0 of their lesson.",
           "- NITR: 64 of 93 MN-coded subjects on the curriculum page have a published syllabus; 29 show \"Course Syllabus Not Found\" (listed in `sources/README.md`). Duplicate subjects (same text under old and new codes) are mapped once; labs and projects are not mapped.", "",
           "## Totals", "",
@@ -376,6 +382,9 @@ def write_md(out):
         L.append(f"| ({k}) {name} | {len({r['topic'] for r in rs})} | {len(rs)} | {sum(1 for r in rs if r['lessons'])} | {sum(1 for r in rs if r['gaps'])} | {sum(1 for r in rs if not r['lessons'])} |")
     L.append(f"| **All** | {len({(r['paper'], r['topic']) for r in d})} | {len(d)} | {sum(1 for r in d if r['lessons'])} | {sum(1 for r in d if r['gaps'])} | {sum(1 for r in d if not r['lessons'])} |")
     L += ["", f"- NITR theory lines (unique): {sum(1 for r in nt if 'dupOf' not in r)}; with a covered lesson: {sum(1 for r in nt if 'dupOf' not in r and r['lessons'])}; with a gap: {sum(1 for r in nt if 'dupOf' not in r and r['gaps'])}; fully GAP: {sum(1 for r in nt if 'dupOf' not in r and not r['lessons'])}", ""]
+    L += ["## Beginner introductions (Phase 21, Unit 0)", "", "These lessons teach the first words of a topic. They do not count as covering a syllabus line, and their questions are not used in the exam simulator through this map.", "",
+          "| Lesson | Title | Introduces | Goes deeper in |", "|---|---|---|---|"]
+    L += [f"| {i} | {LES[i]['title']} | {t} | {', '.join(g)} |" for i, t, g in INTRO] + [""]
     c, full, pa = unit_counts(out)
     L += ["## Lines per unit (Phase 16 order)", "", "Syllabus lines with a covered lesson in the unit (a line can count for several units). Order = DGMS lines, then NITR lines. Paper (a) only = the order for a degree holder, who sits only paper (a).", "",
           "| Unit | DGMS lines | (a) | (b) | (c) | NITR lines | Order (all papers) | Order (paper a only) |", "|---|---|---|---|---|---|---|---|"]

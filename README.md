@@ -31,15 +31,15 @@ Light (*Crisp Daylight*) and dark (*Underground Shift Mode*) themes. The header'
 | | |
 |---|---|
 | Units | Orientation + 10 curriculum units, each with a Unit Boss Exam |
-| Lessons | 76 lessons + 11 Boss Exams, 409 interactive stages |
+| Lessons | 84 lessons + 11 Boss Exams, 433 interactive stages |
 | Expedition map | Duolingo-style winding path descending through 11 geological strata to the DGMS Command Level |
-| Simulations | 62 live SVG physics/engineering dioramas (free-play in the Sim Lab), with textures, animated airflow/cracks and on-canvas drag grips |
+| Simulations | 70 live SVG physics/engineering dioramas (free-play in the Sim Lab), with textures, animated airflow/cracks and on-canvas drag grips |
 | Exam practice | 385-question bank, timed 25-question papers, derivations, weak-unit analytics |
 | DGMS paper simulator | 3-hour papers (a), (b) and (c), drawn from 1,278 usable tagged questions (lessons, law books, statutes) |
 | Law books | OSH Code 2020, CMR 2017 and OSH (Central) Rules 2026: 226 stops, plus 17 sourced Management stops |
 | Field Calculators | Atkinson, pillar FoS, Kuz-Ram, PPV, BESR, dip & strike, pump/NPSH |
 | Statute register | 86 rules with citations and verification status |
-| Field Codex | 83 Swiss-style cheat sheets + verified formulas, searchable |
+| Field Codex | 91 Swiss-style cheat sheets + verified formulas, searchable |
 
 ### The five-stage loop (every lesson)
 1. **Field Theory** — 2–3 sentences, an interactive hotspot schematic, causal-chain animation and "first principles" drawers. Completing it files a cheat sheet to the Codex.

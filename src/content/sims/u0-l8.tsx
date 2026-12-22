@@ -46,16 +46,16 @@ const INSPECTOR: Box = { who: 10, lines: ["Government inspector"], x: LX, y: 14,
 
 const JOBS = [
   "",
-  "Inspects a district for danger",
+  "Inspects a district",
   "In charge of a district",
-  "Runs a part of the mine",
+  "Runs part of the mine",
   "Runs the whole mine",
-  "Provides what the law needs",
-  "Fires the explosive charges",
+  "Meets the law's needs",
+  "Fires the explosives",
   "Keeps the plans true",
-  "Spreads safe ways of working",
-  "Watches over the mine's air",
-  "Checks that the law is kept",
+  "Spreads safe working",
+  "Watches over the air",
+  "Checks the law is kept",
 ];
 const BOSS = ["", "The overman", "The assistant manager", "The manager", "The owner or agent", "Nobody on this ladder", "The mine's officials", "The manager", "The manager", "The manager", "The government"];
 
