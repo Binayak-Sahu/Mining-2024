@@ -40,7 +40,7 @@ const PRIVATE = {
   "galvin-1999": "https://stacks.cdc.gov/view/cdc/8286/cdc_8286_DS1.pdf",
   "doe-tid28879": "https://stacks.cdc.gov/view/cdc/219498/cdc_219498_DS1.pdf",
   "nptel-fuels-m2l8": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m2l8.pdf",
-  "balasubrahmanyam-2026": "https://www.preprints.org/frontend/manuscript/2f5551b7a56cb5772d23e92c45cdc734/download_pub",
+  "sccl-seminar-2010": "https://scclmines.com/downloads/NationalSeminarSOUVENIR.pdf",
   "u1-nptel-fuels-l6": "https://archive.nptel.ac.in/content/storage2/courses/103105110/m1l6.pdf",
 };
 

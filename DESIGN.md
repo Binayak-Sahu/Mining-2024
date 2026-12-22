@@ -502,6 +502,7 @@ Four optional pieces under test in "Bord & Pillar from Zero". They are driven by
 - **Supporting options, same trial:**
   - `more` on a reveal screen: several pins on one picture, met one at a time. The next pin is blue with a white ring and pulses; found pins turn green with a tick and can be tapped again. A tap goes to the nearest pin within 30 units, so pins may sit closer than 44 px. The disabled button counts them.
   - `bigPins` on a flow visual: 13-unit pins with 14 px numbers, for text that refers to (1), (2), (3).
+  - `params: { dip: 0 }` on a `u6-bord` flow visual: hides the picture's "Dip" arrow until the screen that teaches the word.
   - `nextUp` on a lesson: the lesson the final screen's "Next lesson" button opens.
 
 ---

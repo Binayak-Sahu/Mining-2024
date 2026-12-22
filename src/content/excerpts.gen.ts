@@ -9005,18 +9005,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Ch. 2, mine descriptions"
       }
     ],
-    "balasubrahmanyam-2026": [
+    "sccl-seminar-2010": [
       {
-        "excerpt": "Bord-and-pillar (room-and-pillar) mining remains important in India",
-        "location": "§4.1"
+        "excerpt": "total underground coal production in India comes from board and pillar mining",
+        "location": "PDF p. 18; \"Room and Pillar (Board and Pillar)\", PDF p. 76"
       },
       {
-        "excerpt": "charge–blast–ventilate–load cycle with mechanical cutting and immediate loading",
-        "location": "§4.3"
-      },
-      {
-        "excerpt": "roof or floor horizons, leaving coal in",
-        "location": "§4.1"
+        "excerpt": "conventional drilling and blasting and loading of coal",
+        "location": "PDF p. 200; continuous miners at two SCCL mines, PDF p. 20"
       }
     ],
     "cmr-2017": [
@@ -9071,6 +9067,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "an Inspector of Mines having jurisdiction over a geographical area",
         "location": "Reg. 2(zza), Gazette p. 163"
+      },
+      {
+        "excerpt": "make a careful examination and with his assistants, if any, make the place safe",
+        "location": "Reg. 203(1)-(2)"
+      },
+      {
+        "excerpt": "roof and sides in the vicinity thereof have been examined and made safe",
+        "location": "Reg. 124(15)"
+      },
+      {
+        "excerpt": "dressing the roof and",
+        "location": "Reg. 123(8)(c)"
+      },
+      {
+        "excerpt": "Overhanging sides shall be dressed down",
+        "location": "Reg. 124(11)"
+      },
+      {
+        "excerpt": "provision of temporary support",
+        "location": "Reg. 123(6)"
       }
     ],
     "mark-karabin-2002": [
@@ -9133,6 +9149,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "are proportional to overburden",
         "location": "Interaction and depth"
+      },
+      {
+        "excerpt": "barrier pillars that are left between the development sections",
+        "location": "Barrier pillars; an Indian panel also left remnant pillars on purpose (sccl-seminar-2010, PDF p. 119)"
       }
     ],
     "nptel-fuels-m2l8": [
@@ -9161,6 +9181,12 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "with a gradient to the rise so that the main roads reached the",
         "location": "Case summaries, para 35"
+      }
+    ],
+    "u4-ic8925": [
+      {
+        "excerpt": "until any loose rock has been barred",
+        "location": "Postshot safety, p. 92 (covers surface and underground blasting)"
       }
     ]
   },

@@ -8,6 +8,9 @@ import { MINE } from "../mine";
  */
 const { name, seam, depth, galleryWidth, seamThickness } = MINE;
 
+/** The picture without its "Dip" arrow, until the dip and rise screen teaches the word. */
+const NO_DIP = { H: depth, B: galleryWidth, dip: 0 };
+
 export const U6L8_FLOW: FlowScreen[] = [
   {
     kind: "predict",
@@ -29,32 +32,33 @@ export const U6L8_FLOW: FlowScreen[] = [
   {
     kind: "explain",
     text: "Miners cut tunnels (purple) through the coal and leave big blocks (grey) between them. The blocks help hold up the rock, like columns in a car park. A tunnel is a bord, a block is a pillar. The method is called bord and pillar.",
-    visual: {},
-    src: ["niosh-minefires-ch2", "balasubrahmanyam-2026", "galvin-1999"],
+    visual: { params: NO_DIP },
+    src: ["niosh-minefires-ch2", "sccl-seminar-2010", "galvin-1999"],
   },
   {
     kind: "reveal",
+    visual: { params: NO_DIP },
     prompt: `The top picture shows ${seam} from above. The lower one shows it cut from the side. Tap each blue pin to meet seven words.`,
-    hotspot: { x: 182, y: 222, title: "Seam", body: `The layer of coal. Ours is ${seamThickness} m thick.` },
+    hotspot: { x: 182, y: 238, title: "Seam", body: `The layer of coal. Ours is ${seamThickness} m thick.` },
     more: [
-      { x: 157.5, y: 204, title: "Roof", body: "The rock right above your head when you stand in a tunnel." },
-      { x: 306, y: 238, title: "Floor", body: "The rock under your feet." },
-      { x: 231.75, y: 92, title: "Gallery", body: "A tunnel cut through the seam. Bord and gallery mean the same thing here." },
-      { x: 231.75, y: 67, title: "Pillar", body: "A block of coal left standing, with galleries on all sides." },
-      { x: 256.5, y: 92, title: "Junction", body: "Where two galleries cross. The gap under the roof is widest here, so the roof needs extra care." },
-      { x: 322, y: 92, title: "Face", body: "The far end of a gallery, where coal is cut. It moves forward as work goes on." },
+      { x: 157.5, y: 220, title: "Roof", body: "The rock right above your head when you stand in a tunnel." },
+      { x: 306, y: 254, title: "Floor", body: "The rock under your feet." },
+      { x: 231.75, y: 110, title: "Gallery", body: "A tunnel cut through the seam. Bord and gallery mean the same thing here." },
+      { x: 231.75, y: 85, title: "Pillar", body: "A block of coal left standing, with galleries on all sides." },
+      { x: 256.5, y: 110, title: "Junction", body: "Where two galleries cross. The gap under the roof is widest here, so the roof needs extra care." },
+      { x: 322, y: 110, title: "Face", body: "The far end of a gallery, where coal is cut. It moves forward as work goes on." },
     ],
     src: ["niosh-minefires-ch2", "cmr-2017", "mark-karabin-2002", "galvin-1999"],
   },
   {
     kind: "reveal",
     prompt: `${seam} slopes gently, like a tilted table. Miners give directions by that slope and by the face. Tap each pin.`,
-    hotspot: { x: 361, y: 100, title: "Dip", body: "Downhill along the seam. Water in the mine runs this way." },
+    hotspot: { x: 361, y: 118, title: "Dip", body: "Downhill along the seam. Water in the mine runs this way." },
     more: [
-      { x: 361, y: 32, title: "Rise", body: "Uphill along the seam, the opposite of dip." },
-      { x: 231.75, y: 42.5, title: "Level", body: "A gallery driven straight across the slope, towards neither dip nor rise. It stays flat, like a path round a hillside." },
-      { x: 322, y: 141.5, title: "Inbye", body: "Towards the face. You walk inbye to reach your work." },
-      { x: 62, y: 141.5, title: "Outbye", body: "Away from the face, back towards the way out." },
+      { x: 361, y: 50, title: "Rise", body: "Uphill along the seam, the opposite of dip." },
+      { x: 231.75, y: 60.5, title: "Level", body: "A gallery driven straight across the slope, towards neither dip nor rise. It stays flat, like a path round a hillside." },
+      { x: 322, y: 159.5, title: "Inbye", body: "Towards the face. You walk inbye to reach your work." },
+      { x: 62, y: 159.5, title: "Outbye", body: "Away from the face, back towards the way out." },
     ],
     terms: ["face", "dip", "rise"],
     src: ["u1-usbm-ic9370", "doe-tid28879", "niosh-minefires-ch2", "cmr-2017", "kaku-2021"],
@@ -90,17 +94,17 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "At each face (1) the same jobs repeat. Drill the coal and blast it. Let air clear the fumes, then check the place is safe. Load the coal and support the new roof. Small vehicles carry the coal to a conveyor belt and out.",
+    text: "At a blasted face (1), the jobs repeat. Drill, blast, let air clear the fumes. Before others enter, examine the roof, dress down loose rock and add temporary supports where needed. Then load coal. The new roof also needs permanent supports, like roof bolts.",
     visual: { bigPins: true, focus: [3] },
-    terms: ["face", "roof"],
+    terms: ["face", "roof", "dressing"],
     deeper: [
       {
         title: "Cutting without blasting",
-        text: "Some mines use a continuous miner instead of drilling and blasting. It is a machine on crawler tracks with a turning drum full of cutting bits. The drum cuts coal straight from the face, and arms sweep it onto a short conveyor that carries it to the back. Shuttle cars, which are electric vehicles on rubber tyres, take turns to carry it to the belt. The machine cuts and loads in one go. The roof over the last cut still has to be supported before that place is cut again, often with steel bolts that bind the rock layers into a beam. In India these machines are changing how bord and pillar mines work.",
-        src: ["niosh-minefires-ch2", "balasubrahmanyam-2026"],
+        text: "Some mines use a continuous miner instead of drilling and blasting. It is a machine on crawler tracks with a turning drum full of cutting bits. The drum cuts coal straight from the face, and arms sweep it onto a short conveyor that carries it to the back. Shuttle cars, which are electric vehicles on rubber tyres, take turns to carry it to the belt. The machine cuts and loads in one go. The roof over the last cut still has to be supported before that place is cut again, often with steel bolts that bind the rock layers into a beam. Some Indian mines use these machines too.",
+        src: ["niosh-minefires-ch2", "sccl-seminar-2010"],
       },
     ],
-    src: ["balasubrahmanyam-2026", "nptel-fuels-m2l8", "niosh-minefires-ch2"],
+    src: ["cmr-2017", "u4-ic8925", "sccl-seminar-2010", "nptel-fuels-m2l8", "niosh-minefires-ch2"],
   },
   {
     kind: "explain",
@@ -160,7 +164,7 @@ export const U6L8_FLOW: FlowScreen[] = [
     claim: "The coal left in pillars is wasted.",
     truth: "The pillars are doing a job: they hold up the roof while the panel is opened. Where conditions allow, depillaring takes them later and leaves goaf. It needs written permission from the Regional Inspector. Some coal does stay behind, for example in barriers.",
     terms: ["panel", "depillaring", "goaf", "regional-inspector", "barrier"],
-    src: ["niosh-minefires-ch2", "cmr-2017", "balasubrahmanyam-2026"],
+    src: ["niosh-minefires-ch2", "cmr-2017", "usbm-ic9403", "sccl-seminar-2010"],
   },
   {
     kind: "situation",

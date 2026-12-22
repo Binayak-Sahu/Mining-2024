@@ -1455,15 +1455,15 @@ export const REFS: Record<string, Reference> = {
     licence: "copyright",
     where: "Pillar size as a balance between safety and ore left behind",
   },
-  "balasubrahmanyam-2026": {
-    title: "A Six-Gate Study-to-Assurance Framework for Thick Coal Seam Mining (preprint, not peer reviewed)",
-    author: "N. Balasubrahmanyam",
-    publisher: "Preprints.org (2026), CC BY 4.0, doi 10.20944/preprints202609.1039.v1",
-    url: "https://www.preprints.org/frontend/manuscript/2f5551b7a56cb5772d23e92c45cdc734/download_pub",
+  "sccl-seminar-2010": {
+    title: "National Seminar on Underground Coal Mining: souvenir",
+    author: "Singareni Collieries Company Limited with the Directorate General of Mines Safety (papers by several authors)",
+    publisher: "SCCL, Hyderabad (28 August 2010)",
+    url: "https://scclmines.com/downloads/NationalSeminarSOUVENIR.pdf",
     accessed: "2026-12-22",
     tier: 2,
     licence: "copyright",
-    where: "§4.1 bord-and-pillar variants; §4.3 continuous-miner systems",
+    where: "PDF pp. 18, 20, 76, 119, 200: Indian bord and pillar, continuous miners, coal left behind",
   },
   "kaku-2021": {
     title: "A Study of Mine Management, Legislation & General Safety (Coal), revised edition 2021",

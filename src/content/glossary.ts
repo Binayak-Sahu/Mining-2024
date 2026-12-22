@@ -29,6 +29,7 @@ export const GLOSSARY: GlossaryEntry[] = [
   { id: "development", term: "Development", aliases: [], plain: "The first phase: cutting galleries through the seam and leaving pillars.", src: ["niosh-minefires-ch2"] },
   { id: "depillaring", term: "Depillaring", aliases: [], plain: "The second phase: taking out the pillars that were left standing.", src: ["cmr-2017", "niosh-minefires-ch2"] },
   { id: "goaf", term: "Goaf", aliases: [], plain: "An area where pillars, or parts of them, have been taken out, and which is no longer a working place.", src: ["cmr-2017"] },
+  { id: "dressing", term: "Dressing", aliases: ["dress down", "dressed down", "dress"], plain: "Bringing down loose rock from the roof and sides, so it cannot fall on anyone.", src: ["cmr-2017", "u4-ic8925"] },
   { id: "overman", term: "Overman", aliases: [], plain: "The mine official in charge of one part of the mine, called a district.", src: ["cmr-2017"] },
   { id: "regional-inspector", term: "Regional Inspector", aliases: [], plain: "The government mines inspector in charge of a region.", src: ["cmr-2017"] },
 ];

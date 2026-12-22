@@ -11,8 +11,8 @@ export function bord(p: Record<string, number>) {
 
 /** Drawing scale: viewBox units per metre, for the plan and for widths in the side view. */
 const K = 2.2;
-const PLAN_H = 160;
-const CY = 92;
+const PLAN_H = 176;
+const CY = 110;
 const MAIN_X = [36, 62];
 const COL0 = 108;
 
@@ -48,22 +48,22 @@ export const bordSim: SimDef = {
     { key: "e", label: "Coal taken in development", unit: "%", digits: 1 },
   ],
   caption: "Square pillars at the least centres of Reg. 111(4), CMR 2017. Barrier and heights are not to scale.",
-  v3: { viewH: 280 },
+  v3: { viewH: 296 },
   render: (p) => {
     const { pitch, cols, rows, face } = bordGrid(p);
     const g = p.B * K;
     const top = rows[0];
     const bot = rows[rows.length - 1];
     // side view: the seam stays put and the ground surface rises as the seam gets deeper
-    const seamT = 214;
-    const seamB = 230;
-    const ground = clamp(206 - ((p.H - 30) / 370) * 38, 168, 206);
+    const seamT = 230;
+    const seamB = 246;
+    const ground = clamp(222 - ((p.H - 30) / 370) * 38, 184, 222);
     const strips = [...MAIN_X, ...cols];
     return (
       <g>
         <defs>
           <clipPath id="u6-bord-clip">
-            <rect x={0} y={0} width={400} height={280} rx={12} />
+            <rect x={0} y={0} width={400} height={296} rx={12} />
           </clipPath>
         </defs>
         <g clipPath="url(#u6-bord-clip)">
@@ -88,21 +88,29 @@ export const bordSim: SimDef = {
           <rect x={cols[1]} y={top} width={pitch} height={pitch} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} />
 
           {/* side view: rock, seam with the galleries cut through it, floor */}
-          <rect x={0} y={PLAN_H} width={400} height={280 - PLAN_H} style={{ fill: SURFACE }} />
+          <rect x={0} y={PLAN_H} width={400} height={296 - PLAN_H} style={{ fill: SURFACE }} />
           <rect x={0} y={ground} width={400} height={seamT - ground} fill={GREYS.mid} />
           <line x1={0} x2={400} y1={ground} y2={ground} style={{ stroke: INK }} strokeWidth={2.5} />
           <rect x={0} y={seamT} width={400} height={seamB - seamT} fill={GREYS.deep} />
           {strips.map((x, i) => (
             <rect key={`s${x}`} x={x - g / 2} y={seamT} width={g} height={seamB - seamT} style={{ fill: i < 2 ? U.mid : U.light }} />
           ))}
-          <rect x={0} y={seamB} width={400} height={280 - seamB} fill={GREYS.light} />
+          <rect x={0} y={seamB} width={400} height={296 - seamB} fill={GREYS.light} />
           <line x1={0} x2={400} y1={seamB} y2={seamB} style={{ stroke: INK3 }} strokeWidth={1.5} />
         </g>
-        <Arrow x1={361} y1={44} x2={361} y2={114} color={ON_DEEP} />
-        <T x={361} y={140} anchor="middle" fill={ON_DEEP} weight={700}>
-          Dip
+        <T x={112} y={42} fill={ON_DEEP} weight={700}>
+          From above
         </T>
-        <T x={24} y={252} fill={ON_LIGHT} weight={700}>
+        {/* a flow screen may pass dip: 0 to hide the word until it has been taught */}
+        {p.dip !== 0 && (
+          <>
+            <Arrow x1={361} y1={62} x2={361} y2={132} color={ON_DEEP} />
+            <T x={361} y={158} anchor="middle" fill={ON_DEEP} weight={700}>
+              Dip
+            </T>
+          </>
+        )}
+        <T x={24} y={268} fill={ON_LIGHT} weight={700}>
           {`Side view, ${p.H} m deep`}
         </T>
       </g>
