@@ -32,6 +32,7 @@ const SOURCE_FILE: Record<string, string> = {
   "niosh-hoc": "research/cache/niosh-hoc.txt",
   "cmr-2017-153": "src/content/statutes.ts",
   "cmr-2017": "sources/CMR 2017.txt",
+  "osh-code-2020": "sources/OSH Code 2020.txt",
   "osh-rules-2026": "sources/Occupational_Safety_Rules, 2026.txt",
   "dgms-circulars": "sources/DGMScircularsfrom20182024_06122024.txt",
 };

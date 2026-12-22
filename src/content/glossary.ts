@@ -1,7 +1,7 @@
 /**
  * Tap-a-word glossary (from-zero lessons, DESIGN.md §5.17). A flow screen lists ids in `terms`; the first match of each
  * entry's term or alias on that screen becomes tappable. The lesson text itself carries no markup.
- * `plain` is everyday English, ≤ 20 words, and every entry is sourced (claims in research/u6-l8.md).
+ * `plain` is everyday English, ≤ 20 words, and every entry is sourced (claims in research/u6-l8.md, u0-l2.md and u0-l3.md).
  */
 export interface GlossaryEntry {
   id: string;
@@ -32,6 +32,14 @@ export const GLOSSARY: GlossaryEntry[] = [
   { id: "dressing", term: "Dressing", aliases: ["dress down", "dressed down", "dress"], plain: "Bringing down loose rock from the roof and sides, so it cannot fall on anyone.", src: ["cmr-2017", "u4-ic8925"] },
   { id: "overman", term: "Overman", aliases: [], plain: "The mine official in charge of one part of the mine, called a district.", src: ["cmr-2017"] },
   { id: "regional-inspector", term: "Regional Inspector", aliases: [], plain: "The government mines inspector in charge of a region.", src: ["cmr-2017"] },
+  // Unit 0, "Mining from Zero"
+  { id: "borehole", term: "Borehole", aliases: ["boreholes"], plain: "A narrow hole drilled down from the surface to learn what lies below.", src: ["u5-nptel-smt2"] },
+  { id: "shaft", term: "Shaft", aliases: ["shafts"], plain: "A straight-down way into a mine. People or coal travel in something that hangs from a rope.", src: ["cmr-2017", "niosh-minefires-ch2"] },
+  { id: "incline", term: "Incline", aliases: ["inclines"], plain: "A sloping way into a mine.", src: ["cmr-2017"] },
+  { id: "opencast", term: "Opencast", aliases: [], plain: "Mining dug from the surface, under the open sky.", src: ["nptel-smt"] },
+  { id: "overburden", term: "Overburden", aliases: [], plain: "The soil and rock lying above the coal.", src: ["nptel-smt", "nptel-fuels-m2l8"] },
+  { id: "peat", term: "Peat", aliases: [], plain: "Spongy, wet, half-rotted plants that pile up in a swamp. Coal begins as peat.", src: ["usgs-c1143", "u1-nptel-fuels-l1"] },
+  { id: "fault", term: "Fault", aliases: ["faults"], plain: "A break in the rock where one side has moved past the other.", src: ["u1-usbm-ic9370"] },
 ];
 
 const BY_ID = new Map(GLOSSARY.map((g) => [g.id, g]));

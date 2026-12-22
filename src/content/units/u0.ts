@@ -1,5 +1,7 @@
 import type { Unit } from "@/lib/types";
 import { U0L1_FLOW } from "../flows/u0-l1";
+import { U0L2_FLOW, U0L2_VIVA } from "../flows/u0-l2";
+import { U0L3_FLOW, U0L3_VIVA } from "../flows/u0-l3";
 
 /** Orientation unit: one lesson touching all seven card engines on a single concept (σv = ρgH). */
 export const U0: Unit = {
@@ -10,6 +12,179 @@ export const U0: Unit = {
   shortTitle: "Field Orientation",
   blurb: "One concept — overburden stress — run through all five mastery stages so you learn the controls.",
   lessons: [
+    /* ---- Phase 21, "Mining from Zero": from-zero lessons come first and never lock u0-l1 or the boss ---- */
+    {
+      id: "u0-l2",
+      unitId: "u0",
+      title: "What Is a Mine?",
+      subtitle: "Find, plan, open, work, close",
+      nextUp: "u0-l3",
+      fromZero: true,
+      shiftTask: {
+        look: "Ask to see your mine's surface plan in the office. Find one thing that belongs to opening the mine, and one that belongs to working it.",
+        why: "Every shaft, road and building belongs to some step in the mine's life. Once you see the steps, the plan is easier to read.",
+        safety: "do this on paper, in the office. Never walk up to an old shaft, incline or pit edge to check.",
+      },
+      stages: [
+        {
+          kind: "theory",
+          title: "The life of a mine",
+          lines: [
+            "A mine's life has five steps: find the coal, plan the mine, open it, work it and close it.",
+            "Money is spent in small steps first. Each good result earns the next, bigger one.",
+            "A closed mine must still be safe: openings shut, plan up to date, land put to use.",
+          ],
+          sim: "u0-minelife",
+          simParams: { s: 4 },
+          hotspots: [
+            { x: 200, y: 140, title: "Borehole", body: "A narrow hole drilled down to learn what lies below." },
+            { x: 200, y: 203, title: "Coal in the core", body: "Where the drill passes through the coal, the core shows how thick it is." },
+            { x: 103, y: 153, title: "Incline", body: "A sloping way in from the surface to the coal." },
+            { x: 299, y: 203, title: "Tunnels in the coal", body: "Cut one after another while the mine works." },
+            { x: 192, y: 74, title: "Surface buildings", body: "Offices, workshops and stores belong to the mine too." },
+            { x: 56, y: 109, title: "Closed opening", body: "Shut for good, so nobody can fall or walk in." },
+            { x: 232, y: 62, title: "New use for the land", body: "Trees, for example." },
+          ],
+          drawers: [],
+          codex: {
+            id: "u0-mine-life",
+            title: "The life of a mine",
+            bullets: [
+              "Mine (OSH Code 2020, s. 2(1)(zl)): any excavation made to search for or obtain minerals; its boreholes, conveyors and workshops count too",
+              "1 Find: surface tests, then boreholes and core; first far apart, then closer",
+              "2 Plan: feasibility report (does it pay?), then detailed project report, DPR (how?)",
+              "3 Open: shaft (straight down), incline (sloping), or a first cut from the surface for an opencast mine",
+              "4 Work: coal comes out for years; pumping and road repair keep the mine alive",
+              "5 Close: remove machines and unsafe buildings, shut every opening, update the plan, give the land a new use",
+            ],
+            formulas: [],
+            tags: ["mine", "borehole", "feasibility", "DPR", "shaft", "incline", "closure"],
+            sims: ["u0-minelife"],
+          },
+          flow: U0L2_FLOW,
+          flowSummary: [
+            "A mine's life: find, plan, open, work, close. Spending starts small and grows only when results are good.",
+            "Support jobs such as pumping bring out no coal, but the mine stops without them.",
+            "Closing means safe openings, an up-to-date plan and land with a new use. Lesson 9.7, Mine Planning: From Prospect to Closure Plan, goes deeper.",
+          ],
+          viva: U0L2_VIVA,
+        },
+        {
+          kind: "sim",
+          title: "Walk through a mine's life",
+          brief: "Tap the steps one by one and watch the ground change.",
+          sim: "u0-minelife",
+          start: { s: 1 },
+          goal: { text: "Stop at the first step in which a person could reach the coal", test: (p) => Math.round(p.s) === 3 },
+          insight: "Boreholes reach the coal in step 1, but only a drill fits down them. People need a shaft, an incline or an open cut, and that is what opening a mine means.",
+          concept: "Opening means making a way in",
+        },
+        {
+          kind: "swipe",
+          title: "True or false: the life of a mine",
+          seconds: 80,
+          cards: [
+            { text: "The biggest spending comes before the first borehole.", truth: false, why: "It is the other way round. Early steps are kept cheap, and spending grows as results get better." },
+            { text: "A core is a stick of rock brought up from a borehole.", truth: true, why: "It shows which rocks lie below, and how deep and thick the coal is." },
+            { text: "An incline is a way in that goes straight down.", truth: false, why: "Straight down is a shaft. An incline slopes." },
+            { text: "Coal that would cost more to mine than it earns is left in the ground.", truth: true, why: "The planning step checks this before the big money is spent." },
+            { text: "Pumping water is part of keeping a mine working.", truth: true, why: "It brings out no coal, but without it water would stop the work." },
+            { text: "A mine's workshops are not part of the mine.", truth: false, why: "In Indian law the mine's own workshops and conveyors count as part of it." },
+            { text: "Once a mine shuts, its openings can be left as they are.", truth: false, why: "They must be closed off permanently, so nobody can fall or walk in." },
+            { text: "The plan is brought up to date before a mine closes.", truth: true, why: "Miners who later work nearby need to know where the old tunnels are." },
+          ],
+          concept: "Steps in a mine's life",
+        },
+      ],
+    },
+    {
+      id: "u0-l3",
+      unitId: "u0",
+      title: "Coal, Seams and Rock Layers",
+      subtitle: "From swamp to seam, dip and faults",
+      nextUp: "u0-l1",
+      fromZero: true,
+      shiftTask: {
+        look: "Ask to see your mine's plan. Find the arrow or figures that show the dip, and one fault, if there is any.",
+        why: "Dip tells you where water will run. A fault tells you where the seam jumps and the roof may be weak.",
+        safety: "use the plan, not the ground. If you ever meet broken rock underground, keep back and tell your overman or sirdar.",
+      },
+      stages: [
+        {
+          kind: "theory",
+          title: "How coal got into layers",
+          lines: [
+            "Coal began as plants that died in swamps, piled up as peat, and were buried under mud and sand.",
+            "Pressure, heat and time turned peat into coal, and mud and sand into rock. So coal lies in layers, called seams.",
+            "Later the layers could tilt (dip) or break and slip (fault). The soil and rock above a seam is the overburden.",
+          ],
+          sim: "u0-layers",
+          simParams: { T: 0, F: 0 },
+          hotspots: [
+            { x: 200, y: 110, title: "Overburden", body: "All the soil and rock above the coal." },
+            { x: 270, y: 184, title: "Seam", body: "The layer of coal." },
+            { x: 130, y: 164, title: "Roof rock", body: "The layer just above the seam." },
+            { x: 130, y: 205, title: "Floor rock", body: "The layer just below the seam." },
+            { x: 200, y: 190, title: "Fault", body: "A break where one side has slipped past the other." },
+          ],
+          drawers: [],
+          codex: {
+            id: "u0-coal-layers",
+            title: "Coal, seams and rock layers",
+            bullets: [
+              "Swamp plants die; water slows rotting; peat piles up",
+              "Mud and sand bury the peat; pressure, heat and millions of years make coal",
+              "Mud becomes shale, sand becomes sandstone, so a seam lies between rock layers",
+              "Undisturbed layers: the lower one is older",
+              "Overburden: all the soil and rock above the coal",
+              "Dip: the angle between a tilted layer and the level; water runs down the dip",
+              "Fault: a break where one side has moved; the seam goes on higher or lower",
+              "Washout: a place where an ancient river cut the coal away",
+              "Borehole depths: steady change hints at dip, a jump hints at a fault",
+            ],
+            formulas: [],
+            tags: ["coal", "peat", "seam", "overburden", "dip", "fault", "washout"],
+            sims: ["u0-layers"],
+          },
+          flow: U0L3_FLOW,
+          flowSummary: [
+            "Swamp plants became peat. Burial, heat and time made it coal. Lesson 1.1, Coal Genesis, Rank & Macerals, goes deeper.",
+            "Coal lies in a seam between rock layers. The soil and rock above it is the overburden.",
+            "Dip tilts a seam and a fault breaks it. Unit 1 teaches how both are measured.",
+          ],
+          viva: U0L3_VIVA,
+        },
+        {
+          kind: "sim",
+          title: "Tilt it and break it",
+          brief: "Move both sliders. Watch how deep the coal is at hole B.",
+          sim: "u0-layers",
+          start: { T: 0, F: 0 },
+          goal: {
+            text: "Use some tilt and a slip of at least 10 m, so that the coal at hole B is 150 m deep (149 to 151 m)",
+            test: (p, o) => p.T > 0 && p.F >= 10 && o.b >= 149 && o.b <= 151,
+          },
+          insight: "Tilt and slip both made hole B deeper, and many mixtures give the same 150 m. Two holes cannot tell dip from a fault. That is why more boreholes are drilled in between.",
+          concept: "Two holes cannot tell dip from a fault",
+        },
+        {
+          kind: "swipe",
+          title: "True or false: coal and its layers",
+          seconds: 80,
+          cards: [
+            { text: "Coal began as plants.", truth: true, why: "Plants died in swamps, piled up as peat and were buried." },
+            { text: "Peat is a kind of hard rock.", truth: false, why: "Peat is soft, wet and spongy. Pressure, heat and time turn it into coal." },
+            { text: "In undisturbed layers, the lower seam is older.", truth: true, why: "Each layer is laid on top of one that is already there." },
+            { text: "Overburden is the rock below the seam.", truth: false, why: "It is the soil and rock above the coal. The rock below is the floor." },
+            { text: "Dip is the angle between a tilted seam and level ground.", truth: true, why: "A flat seam has no dip. Water runs down the dip." },
+            { text: "At a fault, the seam has ended for good.", truth: false, why: "One side has slipped. The seam usually goes on higher or lower." },
+            { text: "The roof near a fault can be weak.", truth: true, why: "The rock there is often cracked, and blocks can fall." },
+            { text: "In a washout, an ancient river has cut into the coal.", truth: true, why: "Sand filled the gap, so miners find sandstone where coal should be." },
+          ],
+          concept: "Coal and rock layers",
+        },
+      ],
+    },
     {
       id: "u0-l1",
       unitId: "u0",

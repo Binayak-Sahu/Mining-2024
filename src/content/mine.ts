@@ -14,4 +14,22 @@ export const MINE = {
   seamThickness: 2.8,
   /** Gallery width, m. */
   galleryWidth: 4.2,
+  /** Sloping ways in from the surface. */
+  inclines: 2,
+} as const;
+
+/**
+ * The fictional opencast mine next door, for lessons about surface mining. Belkhari Opencast Mine does NOT exist (web searches on
+ * 2026-12-22 found no mine or coal block of that name; the nearest are Belpahar and similar names).
+ */
+export const PIT = {
+  name: "Belkhari Opencast Mine",
+  short: "Belkhari",
+  fictional: true,
+  /** Thickness of soil and rock above the coal, m. */
+  overburden: 36,
+  /** Seam thickness, m. */
+  seamThickness: 10,
+  /** Height of each step (bench) in the rock above the coal, m: 4 benches make 36 m. */
+  benchHeight: 9,
 } as const;

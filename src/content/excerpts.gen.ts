@@ -2100,6 +2100,320 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       }
     ]
   },
+  "u0-l2": {
+    "u5-nptel-smt2": [
+      {
+        "excerpt": "exploration phases, mining phases, and post mining phases",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "if the results are found interesting encouraging in that case",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "We can carry out geophysical prospecting with a very little investment",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "they take out the core, take out the rock core",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "the core is represented in a scale that is called litholog",
+        "location": "Lecture 6"
+      },
+      {
+        "excerpt": "that time we may decrease these distances to smaller distances",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "first do the feasibility analysis of the deposit",
+        "location": "Lecture 8, recap"
+      },
+      {
+        "excerpt": "economically feasible possible or not that is called feasibility report",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "manpower requirement and their management, sequential operations and calendar plan",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "geophysical prospecting maybe costing us few lakhs of rupees",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "depending on the market situation and time to time it may change",
+        "location": "Lecture 7, cut-off grade"
+      },
+      {
+        "excerpt": "the mining is carried out with the box cut operation",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "20 years or 30 years then mine has to run",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "if you are not managing that one your mine will be inundated",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "those who are dangerous structures that has to be demolished",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "either we have to go for revegetation or reconstruction",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "we have to think of the rehabilitation of them",
+        "location": "Lecture 8"
+      }
+    ],
+    "osh-code-2020": [
+      {
+        "excerpt": "means any excavation where any operation for the purpose of",
+        "location": "s. 2(1)(zl)"
+      },
+      {
+        "excerpt": "all workshops and stores situated within the precincts of a mine",
+        "location": "s. 2(1)(zl)(i), (v), (viii)"
+      },
+      {
+        "excerpt": "means all substances which can be obtained from the earth by",
+        "location": "s. 2(1)(zm)"
+      }
+    ],
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "is opened vertically from the surface to the coalbed",
+        "location": "Ch. 2, p. 19"
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "means an inclined passage or road either on the surface or belowground",
+        "location": "Reg. 2(zh)"
+      },
+      {
+        "excerpt": "in which a cage or other means of conveyance can",
+        "location": "Reg. 2(zzf)"
+      },
+      {
+        "excerpt": "No mine shall be opened, worked or re-opened",
+        "location": "Reg. 27(1)"
+      },
+      {
+        "excerpt": "accompanied by a plan showing the boundaries of the mine",
+        "location": "Reg. 3(1), (2)"
+      },
+      {
+        "excerpt": "actual date of opening to the Chief Inspector",
+        "location": "Reg. 3(3)"
+      },
+      {
+        "excerpt": "structure of a permanent character sufficient effectively to prevent persons falling",
+        "location": "Reg. 128(8)"
+      },
+      {
+        "excerpt": "the plan and section shall be brought up-to-",
+        "location": "Reg. 64(4) proviso"
+      },
+      {
+        "excerpt": "physically examined and found to be free from accumulation of water",
+        "location": "Reg. 150(3)"
+      },
+      {
+        "excerpt": "shall be completely filled in or kept securely fenced",
+        "location": "Reg. 128(7)"
+      }
+    ],
+    "nptel-smt": [
+      {
+        "excerpt": "just under the sky, then it is called Surface Mining",
+        "location": "Lecture 3"
+      }
+    ],
+    "niosh-gpr-2005": [
+      {
+        "excerpt": "As a result of the Quecreek Mine inundation incident",
+        "location": "Field studies, Site 1A"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "adjacent drill site lacks such a sandstone",
+        "location": "Paleochannels, prediction"
+      }
+    ]
+  },
+  "u0-l3": {
+    "usgs-c1143": [
+      {
+        "excerpt": "Coal begins as peat, which forms in swamps having",
+        "location": "The Plants"
+      },
+      {
+        "excerpt": "covers them and slows or prevents rapid decomposition",
+        "location": "The Plants"
+      },
+      {
+        "excerpt": "change slows to a virtual halt",
+        "location": "Biological and Chemical Processes"
+      },
+      {
+        "excerpt": "The most resistant parts, such as bark",
+        "location": "Biological and Chemical Processes"
+      },
+      {
+        "excerpt": "located in tropical, temperate, and cool climates",
+        "location": "Swamp Geometry, Location, and Climate"
+      },
+      {
+        "excerpt": "sediment may bury the swamp, which results in the termination",
+        "location": "Swamp Geometry, Location, and Climate"
+      },
+      {
+        "excerpt": "Over millions of years, burial, compression by overlying",
+        "location": "Origins"
+      },
+      {
+        "excerpt": "ever denser, drier, more carbon rich, and harder material",
+        "location": "Coal Rank"
+      },
+      {
+        "excerpt": "a stable to slowly sinking land surface",
+        "location": "Origins"
+      }
+    ],
+    "u1-nptel-fuels-l1": [
+      {
+        "excerpt": "accumulation and subsequent physical and chemical alteration of plant material",
+        "location": "§1.1.1"
+      },
+      {
+        "excerpt": "spongy, water-saturated, plant-derived organic material, known as peat",
+        "location": "§1.1.1"
+      },
+      {
+        "excerpt": "the heat that increases with depth",
+        "location": "§1.1.1"
+      },
+      {
+        "excerpt": "this cycle went on again and again",
+        "location": "§1.1.1, in-situ theory"
+      }
+    ],
+    "usgs-geotime": [
+      {
+        "excerpt": "others are portions of large masses of once molten rock that cooled",
+        "location": "Paragraph 1"
+      },
+      {
+        "excerpt": "layer was deposited first and was, therefore, the oldest layer exposed",
+        "location": "Hutton's principle"
+      }
+    ],
+    "u1-niosh-ic9466": [
+      {
+        "excerpt": "floods the peat swamp with silt and clay, the future coal mine",
+        "location": "Origin and history of the coal seam"
+      },
+      {
+        "excerpt": "by thick sand blankets, eventually becoming strong, massive",
+        "location": "Origin and history of the coal seam"
+      },
+      {
+        "excerpt": "vegetation using the underlying clay as a seat earth",
+        "location": "Origin and history of the coal seam"
+      },
+      {
+        "excerpt": "existed, relatively undisturbed, at sea level for",
+        "location": "Origin and history of the coal seam"
+      },
+      {
+        "excerpt": "channels are commonly eroded into the peat swamp",
+        "location": "Origin and history of the coal seam"
+      }
+    ],
+    "niosh-minefires-ch2": [
+      {
+        "excerpt": "a coalbed (or  … ) must be reached from the surface",
+        "location": "Ch. 2, p. 18"
+      },
+      {
+        "excerpt": "while the ceiling above is called the ",
+        "location": "Ch. 2, p. 20"
+      },
+      {
+        "excerpt": "The mine floor is typically called a",
+        "location": "Ch. 2, p. 20"
+      }
+    ],
+    "nptel-smt": [
+      {
+        "excerpt": "So, this rock cap is called overburden.",
+        "location": "Lecture 3"
+      }
+    ],
+    "nptel-fuels-m2l8": [
+      {
+        "excerpt": "Overburden is the soil and rocks to",
+        "location": "Surface mining"
+      }
+    ],
+    "u1-usbm-ic9370": [
+      {
+        "excerpt": "flat-lying strata being deformed by later tectonic events",
+        "location": "Background"
+      },
+      {
+        "excerpt": "makes with a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The mine water flows down dip",
+        "location": "Folds, effects on mining"
+      },
+      {
+        "excerpt": "that have been displaced relative to each other by tectonic",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "coal seam at a rock wall",
+        "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "through roof or floor rock may be dangerous for mining",
+        "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "blocks of rock can fall free after the coal is removed",
+        "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "A washout is a channel that has partly or totally cut",
+        "location": "Paleochannels"
+      }
+    ],
+    "sccl-seminar-2010": [
+      {
+        "excerpt": "15 faults were interpreted from the exploratory boreholes",
+        "location": "GDK-11 Incline paper, \"General\""
+      },
+      {
+        "excerpt": "two unexpected faults were intersected",
+        "location": "GDK-11 Incline paper, \"Development of B1 & B2 panels\""
+      }
+    ],
+    "cmr-2017": [
+      {
+        "excerpt": "every fault with the amount and direction",
+        "location": "Reg. 65(1)(b)(iv), (vi)"
+      }
+    ]
+  },
   "u1-l1": {
     "u1-nptel-fuels-l1": [
       {

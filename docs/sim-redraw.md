@@ -23,6 +23,8 @@ Status: `todo`, `done` (redrawn to v3, §5.6), `done-v2` (redrawn to v3.2, §5.6
 | `u6-cave` | U6 | done-v2 | exact (min, default, objective-met) | Block caving — draw ellipsoids and drawpoint spacing |
 | `u6-lwcycle` | U6 | done-v2 | exact (min, default, objective-met) | Longwall face cycle — DERD shearer, AFC snake and shield advance |
 | `u6-thick` | U6 | done-v2 | exact (min, default, objective-met) | Thick-seam extraction — Blasting Gallery vs Longwall Top Coal Caving |
+| `u0-minelife` | U0 | done-v2 | exact (min, default, objective-met) | The life of a mine, seen from the side |
+| `u0-layers` | U0 | done-v2 | exact (min, default, objective-met) | Rock layers, tilted and broken |
 | `u6-bord` | U6 | done-v2 | exact (min, default, objective-met) | Bord and pillar panel, from above and from the side |
 | `u5-pit` | U5 | done-v2 | exact (min, default, objective-met) | Pit cross-section — stripping ratio vs break-even stripping ratio |
 | `u5-dragline` | U5 | done-v2 | exact (min, default, objective-met) | Dragline side-casting — spoil geometry and rehandle |

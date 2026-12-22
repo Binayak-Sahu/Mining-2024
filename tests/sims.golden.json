@@ -1,4 +1,181 @@
 {
+ "u0-layers": {
+  "params": [
+   {
+    "key": "T",
+    "min": 0,
+    "max": 10,
+    "step": 0.5,
+    "default": 0
+   },
+   {
+    "key": "F",
+    "min": 0,
+    "max": 20,
+    "step": 1,
+    "default": 0
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "a",
+   "b"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "T": 0,
+     "F": 0
+    },
+    "readouts": [
+     {
+      "key": "a",
+      "raw": "120",
+      "text": "120 m",
+      "tone": "info"
+     },
+     {
+      "key": "b",
+      "raw": "120",
+      "text": "120 m",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "T": 0,
+     "F": 0
+    },
+    "readouts": [
+     {
+      "key": "a",
+      "raw": "120",
+      "text": "120 m",
+      "tone": "info"
+     },
+     {
+      "key": "b",
+      "raw": "120",
+      "text": "120 m",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "T": 2,
+     "F": 19
+    },
+    "readouts": [
+     {
+      "key": "a",
+      "raw": "120",
+      "text": "120 m",
+      "tone": "info"
+     },
+     {
+      "key": "b",
+      "raw": "149.4762308475243",
+      "text": "149 m",
+      "tone": "info"
+     }
+    ],
+    "goal": "Use some tilt and a slip of at least 10 m, so that the coal at hole B is 150 m deep (149 to 151 m)",
+    "goalMet": true
+   }
+  ]
+ },
+ "u0-minelife": {
+  "params": [
+   {
+    "key": "s",
+    "min": 1,
+    "max": 5,
+    "step": 1,
+    "default": 1,
+    "options": [
+     1,
+     2,
+     3,
+     4,
+     5
+    ]
+   }
+  ],
+  "handles": [],
+  "outputs": [
+   "job",
+   "way"
+  ],
+  "states": [
+   {
+    "name": "min",
+    "vals": {
+     "s": 1
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "1",
+      "text": "Drilling to find the coal",
+      "tone": "info"
+     },
+     {
+      "key": "way",
+      "raw": "0",
+      "text": "None yet",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "default",
+    "vals": {
+     "s": 1
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "1",
+      "text": "Drilling to find the coal",
+      "tone": "info"
+     },
+     {
+      "key": "way",
+      "raw": "0",
+      "text": "None yet",
+      "tone": "info"
+     }
+    ]
+   },
+   {
+    "name": "objective-met",
+    "vals": {
+     "s": 3
+    },
+    "readouts": [
+     {
+      "key": "job",
+      "raw": "3",
+      "text": "Making the way in",
+      "tone": "info"
+     },
+     {
+      "key": "way",
+      "raw": "1",
+      "text": "Being made",
+      "tone": "info"
+     }
+    ],
+    "goal": "Stop at the first step in which a person could reach the coal",
+    "goalMet": true
+   }
+  ]
+ },
  "u0-overburden": {
   "params": [
    {
