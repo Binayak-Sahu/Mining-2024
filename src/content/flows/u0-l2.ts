@@ -151,13 +151,13 @@ export const U0L2_FLOW: FlowScreen[] = [
     claim: "Nobody works there now, so it is not our problem.",
     options: [
       "Put up a warning board, and come back to check on it next month",
-      "Keep people away now, and get the opening fenced or filled",
+      "Keep people away now, and get the opening closed for good",
       "Leave it, since no coal has come out of it for years",
     ],
     answer: 1,
     why: [
       "A board cannot stop a child from falling in. The opening itself has to be made safe.",
-      "The law wants an unused way in closed by a fence or barrier that really keeps people out. The danger did not stop when the work did.",
+      "The law wants a way in that people can walk through, and that is no longer used, closed permanently. The danger did not stop when the work did.",
       "The way in is still open. Producing no coal does not make it safe.",
     ],
     concept: "Old openings stay dangerous",

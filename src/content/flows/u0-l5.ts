@@ -57,17 +57,17 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Explosive goes into the holes. A warning is given, and everyone within 500 m takes proper shelter. The blast turns solid rock into a loose heap. Nobody else goes in until the shotfirer, who fires the blast, has checked and declared it safe.",
+    text: "First, warning is given and everyone else within 500 m takes proper shelter. Then explosive goes into the holes. The blast turns solid rock into a loose heap. Nobody else goes in until the shotfirer, who fires the blast, has checked and declared it safe.",
     visual: { params: { s: 3 } },
     src: ["u4-nptel-smt-db", "cmr-2017"],
   },
   {
     kind: "check",
     q: "The holes are drilled in hard rock. The shovel, a big digging machine, is waiting. What has to come next?",
-    options: ["Put explosive in the holes and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes"],
+    options: ["Send people to shelter, then load explosive and fire", "Start digging in the solid rock between the holes", "Spread the topsoil back over the holes and level it"],
     answer: 0,
     why: [
-      "Drill, blast, then dig. Everyone takes shelter before the firing. After it, the shovel finds a loose heap it can pick up.",
+      "Warning and shelter come before any explosive goes in. After the blast, the shovel finds a loose heap it can pick up.",
       "The rock is still solid. The holes only make room for the explosive that will break it.",
       "Topsoil goes back at the very end, on land that has been refilled.",
     ],
@@ -97,9 +97,9 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "The dumper tips its load at the dump and goes back for more. Rock from above the coal goes there, not the coal. Never go to the foot of a dump in use: rock can slide or roll down.",
+    text: "The dumper tips its rock at the dump and goes back for more. Uncovered coal is dug too, but goes to a crusher or a stockyard. Never go to the foot of a dump in use: rock can slide or roll down.",
     visual: { params: { s: 6 } },
-    terms: ["dump"],
+    terms: ["dump", "crusher"],
     src: ["nptel-smt", "cmr-2017"],
   },
   {
@@ -148,6 +148,11 @@ export const U0L5_FLOW: FlowScreen[] = [
         text: "When a pit is new, no part of it is empty yet, so the first overburden has to go to a dump on the ground outside. That takes up land. Later, the rock can be tipped into the part where the coal has already been taken out. This is called backfilling, or internal dumping. It works well for coal, because coal lies in wide layers and the digging moves sideways. Where a mineral goes steeply down, the pit keeps getting deeper in the same place. Rock tipped inside would only roll down onto the work, so it all has to go outside. Either way, the loose rock must be placed so that it cannot slide.",
         src: ["nptel-smt", "cmr-2017"],
       },
+      {
+        title: "How the coal itself is dug",
+        text: "Once the rock above is gone, the seam lies open. The coal can be dug in two ways. In the first, it is broken by blasting, with the same rules for warning and shelter, and a shovel loads it into dumpers. In the second, there is no blasting. A surface miner, a big machine on crawler tracks, drives over the coal. A turning drum with picks slices off a layer. The machine then loads it into a truck or leaves it in a row on the ground. Either way, the coal does not go to the dump. It goes to the crusher, which breaks big lumps, or to a stockyard, which is a storage place.",
+        src: ["nptel-smt", "u5-nptel-smt2", "cmr-2017"],
+      },
     ],
     src: ["nptel-smt", "cmr-2017", "u5-nptel-smt2"],
   },
@@ -179,8 +184,8 @@ export const U0L5_VIVA: Viva = {
   points: [
     { text: "The sides are cut in benches: safer than one wall, and machines can stand on them. In soft ground they are low.", screen: 1 },
     { text: "Topsoil comes off first and is kept separately.", screen: 2 },
-    { text: "Hard rock is drilled, then blasted into a loose heap.", screen: 4 },
-    { text: "A shovel loads dumpers. They drive along the haul road and tip the rock at the dump.", screen: 8 },
+    { text: "Hard rock is drilled. After warning and shelter, explosive goes in and the blast makes a loose heap.", screen: 4 },
+    { text: "A shovel loads dumpers. They drive along the haul road and tip the rock at the dump. Uncovered coal goes to a crusher or stockyard.", screen: 8 },
     { text: "The emptied part is filled again, and the topsoil goes back on top.", screen: 12 },
   ],
   src: ["nptel-smt", "u5-nptel-smt2", "u4-nptel-smt-db", "cmr-2017"],

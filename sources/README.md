@@ -12,6 +12,7 @@ Primary documents supplied by the owner. Text versions sit next to each PDF (`<n
 | `OSH Code 2020.pdf` | 86 | native text layer |
 | `Occupational_Safety_Rules, 2026.pdf` | 180 | native text layer |
 | `Gazette_Notification_of_Exam_Bye_Laws_Under_CMR_2017.pdf` | 105 | native text layer on all 105 pages, no OCR (G.S.R. 910(E), see below) |
+| `GSR_640E_2025_Assistant_Manager_Scale.pdf` | 8 | native text layer (English pages 5–8; the Hindi text extracts badly). Was `266204.pdf` until 2026-12-23. |
 
 Note: the owner brief said 137 of 156 pages were scanned. `pdfinfo` reports 155 pages and the per-page check found 135 without a text layer (a page counts as scanned when `pdftotext` returns under 40 characters).
 
@@ -55,6 +56,10 @@ NIT Rourkela B.Tech Mining (4 yr) curriculum, fetched 2026-11-26 from https://ww
 
 ## Missing
 - Nothing outstanding. G.S.R. 910(E) was added on 2026-11-26 (see below).
+
+## G.S.R. 640(E): scale of assistant managers
+- `GSR_640E_2025_Assistant_Manager_Scale.pdf` + `.txt`: notification of the Board of Mining Examination under CMR 2017 Reg. 30, "Dhanbad, the 16th September, 2025". It supersedes G.S.R. 427(E) of 13-06-2019. Underground mines are scaled by monthly output, opencast mines by average material handled.
+- Supplied by Bink under its Gazette upload number, `266204.pdf`; renamed on 2026-12-23. Notes written before that date that call it missing are out of date.
 
 ## G.S.R. 910(E): exam bye-laws (added 2026-11-26 by Bink)
 - `Gazette_Notification_of_Exam_Bye_Laws_Under_CMR_2017.pdf` + `.txt`: G.S.R. 910(E) of the Board of Mining Examinations (Coal), under CMR 2017 Regs 12(1) and 12(4). 105 pages, Hindi then English; native text layer (`pdftotext -layout`; checked 2026-11-27: every page has text, pages 39, 41 and 44 match a fresh extraction line for line, no OCR pages).

@@ -34,6 +34,7 @@ const SOURCE_FILE: Record<string, string> = {
   "cmr-2017": "sources/CMR 2017.txt",
   "gsr-976-2018": "sources/GAZETTE_NOTIFICATIONS_03072024.txt",
   "niosh-ic9486-ch5": "research/cache/niosh-ic9486.txt",
+  "niosh-ic9486-ch12": "research/cache/niosh-ic9486.txt",
   "niosh-ic9486-ch14": "research/cache/niosh-ic9486.txt",
   "osh-code-2020": "sources/OSH Code 2020.txt",
   "osh-rules-2026": "sources/Occupational_Safety_Rules, 2026.txt",

@@ -76,6 +76,11 @@ export const U0L8_FLOW: FlowScreen[] = [
         text: "The posts below need a certificate from the Board of Mining Examination, normally given after an exam. An assistant manager must hold a Manager's Certificate. An overman must hold an Overman's or a Manager's Certificate. The sirdar's inspections need at least a Sirdar's Certificate, and below ground a gas testing certificate as well. A surveyor needs a Surveyor's Certificate. So a higher certificate can fill a lower post: a person with a Manager's Certificate may be appointed as an overman. The certificate shows which posts a person may hold. The written appointment shows which post he really has in this mine. That is why you ask \"what are you appointed as?\", not only \"what did you pass?\"",
         src: ["cmr-2017"],
       },
+      {
+        title: "When the manager is away",
+        text: "The assistant manager takes over the duties and the responsibility. The manager is still not free of his own. Sometimes the manager can't supervise the mine every day, or can't do his duties for another reason. Then one person must be named, in writing, to act as manager. The owner, the agent or the manager does this. The person must be competent and hold a Manager's Certificate. The Regional Inspector must be told at once, with the reason and the dates. Such an arrangement is for a limited time. To make it longer, the Chief Inspector must agree first, in writing. The acting manager has the same duties and responsibility as the manager.",
+        src: ["cmr-2017"],
+      },
     ],
     src: ["cmr-2017"],
   },

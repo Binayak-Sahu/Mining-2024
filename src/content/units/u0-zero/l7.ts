@@ -26,11 +26,11 @@ export const U0L7: Lesson = {
       sim: "u0-airflow",
       simParams: { fan: 1, pipe: 1 },
       hotspots: [
-        { x: 50, y: 142, title: "Small fan", body: "Stands in fresh air and blows it into the pipe. It must not draw used air round again." },
+        { x: 50, y: 142, title: "Small fan", body: "Stands in fresh air, before the used air comes out, and blows into the pipe. It must not draw used air round again." },
         { x: 170, y: 142, title: "Air pipe", body: "Carries fresh air towards the face." },
         { x: 318, y: 112, title: "Face", body: "The end of the tunnel, where coal is cut. The fresh air must reach it." },
         { x: 170, y: 84, title: "Under the roof", body: "Firedamp is lighter than air, so in slow air it can gather here." },
-        { x: 200, y: 178, title: "Used air", body: "Flows back along the tunnel and takes gas and dust with it." },
+        { x: 200, y: 178, title: "Used air", body: "Flows back, takes gas and dust with it, and leaves through the side tunnel with the main airflow. It never reaches the fan." },
       ],
       drawers: [],
       codex: {
@@ -40,7 +40,7 @@ export const U0L7: Lesson = {
           "Ventilation (CMR 2017, Reg. 153): bring enough oxygen, thin out gases, clear smoke and dust, keep heat and damp down",
           "Air law: at least 19 % oxygen and at most 0.5 % carbon dioxide wherever people work or pass",
           "Intake: fresh air in. Return: used air out",
-          "Firedamp: mostly methane; no colour, no smell; about half as heavy as air; explosive from about 5 % to 15 % in air",
+          "Firedamp: mostly methane; no colour, no smell; about half as heavy as air; explosive from about 5 % to 15 % in air, and from less when coal dust is in the air too",
           "Blackdamp: too little oxygen, too much carbon dioxide and nitrogen; found in low and badly aired places",
           "No phones, matches, smoking things or anything else that can make a flame or spark. Only approved lamps and torches give light",
           "Gas found: don't wave it away; leave, report, fence off; back only when a competent person reports it free of gas (Reg. 166)",
@@ -55,7 +55,7 @@ export const U0L7: Lesson = {
       flow: U0L7_FLOW,
       flowSummary: [
         "Still air goes bad, so fans bring fresh air in by the intake and take used air out by the return. Lessons 7.2 and 7.3 go deeper.",
-        "Firedamp is mostly methane and can explode when mixed with air. If it is found, everyone leaves. Lesson 7.1, Mine Gases & Coward's Triangle, goes deeper.",
+        "Firedamp is mostly methane and can explode when mixed with air. If it is found, everyone leaves. Lesson 7.1 goes deeper, and 7.6 does so for coal dust.",
         "Water is collected in a sump and pumped out. Unusual water means stop, get away and report. Lesson 7.8, Inrush & Inundation, goes deeper.",
       ],
       viva: U0L7_VIVA,

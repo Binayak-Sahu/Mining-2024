@@ -1529,6 +1529,16 @@ export const REFS: Record<string, Reference> = {
     licence: "public-domain",
     where: "Ch. 5, pp. 73–74: how oxygen runs low in old workings",
   },
+  "niosh-ic9486-ch12": {
+    title: "Handbook for Methane Control in Mining (IC 9486), ch. 12: Explosion hazards of coal dust in the presence of methane",
+    author: "K.L. Cashdollar, M.J. Sapko, in F.N. Kissell (ed.), NIOSH",
+    publisher: "NIOSH / CDC, US Dept. of Health and Human Services, 2006",
+    url: "https://stacks.cdc.gov/view/cdc/6882/cdc_6882_DS1.pdf",
+    accessed: "2026-12-23",
+    tier: 2,
+    licence: "public-domain",
+    where: "Ch. 12, p. 149: methane and coal dust together",
+  },
   "niosh-ic9486-ch14": {
     title: "Handbook for Methane Control in Mining (IC 9486), ch. 14: Preventing methane gas explosions during tunnel construction",
     author: "F.N. Kissell (ed.), NIOSH",

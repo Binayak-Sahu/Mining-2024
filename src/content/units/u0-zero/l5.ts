@@ -19,7 +19,7 @@ export const U0L5: Lesson = {
       title: "How an opencast mine works",
       lines: [
         "The sides of the pit are cut in steps, called benches, so the walls are safer and machines can stand on them.",
-        "The order of work: topsoil off, drill, blast, load, haul, dump.",
+        "The order of work for the rock: topsoil off, drill, blast, load, haul, dump. Then the uncovered coal is dug.",
         "Overburden goes to the dump, or back into the emptied part of the pit. Topsoil goes on top at the end.",
       ],
       sim: "u0-opencast",
@@ -38,10 +38,11 @@ export const U0L5: Lesson = {
         title: "An opencast mine",
         bullets: [
           "Bench: one step of the pit, with a flat top for machines and a steep front. Low and wide in soft ground, taller in hard rock",
-          "Order of work: topsoil off, drill, blast, load, haul, dump",
+          "Order of work for the rock: topsoil off, drill, blast, load, haul, dump",
+          "Coal, once uncovered: broken by blasting, or cut by a surface miner; then taken to a crusher or stockyard, not to the dump",
           "Topsoil is stacked separately and used to cover the reclaimed land (CMR 2017, Reg. 108(1))",
           "Shovel (excavator) loads; dumper carries and tips; the haul road has berms at its edges and drains",
-          "Before a blast: warning given and everyone within 500 m in proper shelter (CMR 2017, Reg. 196(2)); after it, no one else enters until the place is declared safe (Reg. 203)",
+          "Before any hole is charged or fired: warning given and everyone within 500 m in proper shelter (CMR 2017, Reg. 196(2)); after the blast, no one else enters until the place is declared safe (Reg. 203)",
           "Blind spots of a dumper: in front, on one side and behind. Stay well clear",
           "Never stay under a bench front or at the foot of a dump in use",
           "Backfilling: overburden goes back into the part where the coal has been taken out",
@@ -52,7 +53,7 @@ export const U0L5: Lesson = {
       },
       flow: U0L5_FLOW,
       flowSummary: [
-        "Order of work: topsoil off, drill, blast, load, haul, dump. Later, the emptied pit is filled and the topsoil goes back on top.",
+        "Order of work for the rock: topsoil off, drill, blast, load, haul, dump. Then the uncovered coal is dug. Later, the emptied pit is filled and the topsoil goes back on top.",
         "Stay out from under bench fronts and dumps, off the haul road, and out of a dumper's blind spots.",
         "Unit 5 goes deeper: Lesson 5.1 on the shape of the pit, 5.3 on shovels and dumpers, 5.4 on haul roads, 5.5 on dumps.",
       ],

@@ -60,10 +60,10 @@ export const U6: Unit = {
             bullets: [
               "Bord (gallery): tunnel cut through the seam; pillar: block of coal left to hold up the roof",
               "Junction: where galleries cross; face: far end of a gallery, where coal is cut",
-              "Dip: downhill; rise: uphill; level: across the slope",
+              "Dip: downhill, and also how steep the seam is; rise: uphill; level: across the slope",
               "Inbye: towards the face; outbye: away from it",
-              "Panel: a large group of pillars; barrier: wide band of coal around it",
-              "Blasted face: drill, blast, clear fumes; examine, dress, temporary support where needed; load. Permanent support is needed too",
+              "Panel: a large group of pillars; barrier: wide band of coal around it, meant to stop a failure from spreading",
+              "Blasted face: drill; others take shelter; test for gas; put in explosive; test again; fire; clear fumes; examine, dress, temporary support where needed; load. Permanent support is needed too",
               "Air: intake, face, return; stoppings keep fresh and used air apart",
               "Phase 1 development, phase 2 depillaring; the emptied area is the goaf",
               "Least pillar centres grow with depth: CMR 2017 Reg. 111(4)",

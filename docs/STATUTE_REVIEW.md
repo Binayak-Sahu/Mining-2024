@@ -165,7 +165,7 @@ Note: MCDR 2017 governs minerals other than coal. Even with the text in `sources
 
 | id | rule | blocked by |
 |---|---|---|
-| L3 | Assistant-manager scale (G.S.R. 640(E), 2025) | The Gazette G.S.R. 640(E) is not in `sources/`. Add the PDF to `sources/` and it can be checked next run. |
+| L3 | Assistant-manager scale (G.S.R. 640(E), 2025) | No longer blocked: the Gazette is `sources/GSR_640E_2025_Assistant_Manager_Scale.pdf`. Wording proposed in `ROADMAP.md` (statute gate), waiting for approval. |
 
 ## Conflicts and overlaps
 

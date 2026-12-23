@@ -53,7 +53,7 @@ export const U6L8_FLOW: FlowScreen[] = [
   {
     kind: "reveal",
     prompt: `${seam} slopes gently, like a tilted table. Miners give directions by that slope and by the face. Tap each pin.`,
-    hotspot: { x: 361, y: 118, title: "Dip", body: "Downhill along the seam. Water in the mine runs this way." },
+    hotspot: { x: 361, y: 118, title: "Dip", body: "Downhill along the seam. Water in the mine runs this way. Dip also means the angle: how steep the seam is." },
     more: [
       { x: 361, y: 50, title: "Rise", body: "Uphill along the seam, the opposite of dip." },
       { x: 231.75, y: 60.5, title: "Level", body: "A gallery driven straight across the slope, towards neither dip nor rise. It stays flat, like a path round a hillside." },
@@ -80,7 +80,7 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Main tunnels, called main roadways (1), lead into the seam. Galleries turn off them into a panel (2), a large group of pillars. A wide band of coal, the barrier (3), surrounds the panel. If pillars fail, it keeps the failure inside.",
+    text: "Main tunnels, called main roadways (1), lead into the seam. Galleries turn off them into a panel (2), a large group of pillars. A wide band of coal, the barrier (3), surrounds the panel. If pillars fail, it is meant to keep the failure inside.",
     visual: { bigPins: true, focus: [0, 1, 2] },
     terms: ["seam", "gallery"],
     deeper: [
@@ -94,10 +94,15 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "At a blasted face (1), the jobs repeat. Drill, blast, let air clear the fumes. Before others enter, examine the roof, dress down loose rock and add temporary supports where needed. Then load coal. The new roof also needs permanent supports, like roof bolts.",
+    text: "At a blasted face (1), the jobs repeat. Drill. Others shelter. Test for gas, put in explosive, test again, fire. Let fumes clear. Before others enter, examine the roof, dress it and support it where needed. Then load. The roof also needs permanent supports.",
     visual: { bigPins: true, focus: [3] },
     terms: ["face", "roof", "dressing"],
     deeper: [
+      {
+        title: "Why shelter first, and why test twice?",
+        text: "The person who fires the blast is the shotfirer. Before he puts any explosive in, he sees that everyone nearby, except his assistants, has taken proper shelter, and that nobody can walk up to the place. Then he tests for firedamp, which can explode, all around the face. He tests immediately before he puts the explosive in, and again before he fires. If he finds gas, he does not go on. The place must first be cleared of gas and declared safe. A hole that gives off gas, or has a break in it, gets no explosive. After the blast, nobody else goes in until he has examined the place and it has been declared safe.",
+        src: ["cmr-2017"],
+      },
       {
         title: "Cutting without blasting",
         text: "Some mines use a continuous miner instead of drilling and blasting. It is a machine on crawler tracks with a turning drum full of cutting bits. The drum cuts coal straight from the face, and arms sweep it onto a short conveyor that carries it to the back. Shuttle cars, which are electric vehicles on rubber tyres, take turns to carry it to the belt. The machine cuts and loads in one go. The roof over the last cut still has to be supported before that place is cut again, often with steel bolts that bind the rock layers into a beam. Some Indian mines use these machines too.",
@@ -108,8 +113,8 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Every face needs fresh air. It comes in along one roadway, the intake (1). It sweeps the face (2) and carries off smoke, dust and methane gas. It leaves by another roadway, the return (3). Walls called stoppings keep the two apart.",
-    visual: { bigPins: true, focus: [4, 3, 5] },
+    text: "Fresh air comes in by one roadway, the intake (1). It sweeps the face (2) and carries off smoke, dust and methane. It leaves by the return (3). Walls called stoppings, the dark bars, keep them apart. Where they cross, one uses a bridge.",
+    visual: { params: { air: 1 }, bigPins: true, focus: [4, 3, 5] },
     terms: ["face", "stopping"],
     src: ["niosh-minefires-ch2"],
   },

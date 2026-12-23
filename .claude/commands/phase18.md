@@ -35,7 +35,7 @@ Goal: the owner can approve 74+ pending entries in a few batches instead of one 
   - **Batch A — Gazette-backed, numbers verified** (source is CMR 2017, OSH Code 2020, OSH (Central) Rules 2026, a DGMS circular or another Gazette in sources/, and every number was found). Recommend approve.
   - **Batch B — Gazette-backed, needs a human look** (a number not found verbatim, a derived value, OCR text, or wording that goes beyond the source). Show the source sentence next to the proposed rule.
   - **Batch C — secondary source only** (NPTEL, textbook, paper; e.g. G54 coal grades, G56 mining-plan review). Recommend hold until the primary notification is in sources/, and name that notification.
-  - **Blocked** — source not in sources/ (e.g. L3 needs G.S.R. 640(E)).
+  - **Blocked** — source not in sources/ (L3 is no longer blocked: G.S.R. 640(E) is in `sources/`).
   - Per entry: id, one-line rule, source + location, check result, lessons that currently teach it "without numbers" (from the research files / ROADMAP "used in" column).
 - Also check: do any pending entries conflict with each other or with existing statutes.ts entries? List conflicts.
 - Report the batch sizes and STOP. The owner answers in the next run's notes, e.g. "approved batch A; B: approve G9, G12, hold the rest; C: hold".

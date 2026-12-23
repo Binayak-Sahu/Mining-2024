@@ -79,6 +79,19 @@ export const bordSim: SimDef = {
           {MAIN_X.map((x) => (
             <rect key={`m${x}`} x={x - g / 2} y={0} width={g} height={PLAN_H} style={{ fill: U.mid }} />
           ))}
+          {/* air: 1 (the ventilation screen only): stoppings, and the return carried over the intake roadway on an air crossing */}
+          {p.air === 1 && (
+            <g>
+              <rect x={MAIN_X[1] - g / 2 - 2} y={top - g / 2} width={g + 4} height={g} style={{ fill: U.light }} />
+              {[top - g / 2, top + g / 2].map((y) => (
+                <line key={y} x1={MAIN_X[1] - g / 2 - 3} x2={MAIN_X[1] + g / 2 + 3} y1={y} y2={y} stroke={ON_LIGHT} strokeWidth={2.5} />
+              ))}
+              <rect x={(MAIN_X[0] + MAIN_X[1]) / 2 - 2.5} y={bot - g / 2} width={5} height={g} fill={ON_LIGHT} />
+              {cols.slice(0, -1).map((x) => (
+                <rect key={x} x={x - g / 2} y={bot - pitch / 2 - 2.5} width={g} height={5} fill={ON_LIGHT} />
+              ))}
+            </g>
+          )}
           {/* one repeat of the grid: gallery strip (coal taken) + pillar (coal left) */}
           <path
             d={`M${cols[1]} ${top} h${pitch} v${pitch} h${-pitch} z M${cols[1] + g / 2} ${top + g / 2} v${pitch - g} h${pitch - g} v${-(pitch - g)} z`}

@@ -9,6 +9,8 @@ const RT = 84;
 const FB = 204;
 const FACE = 318;
 const PIPE_END = [160, 278];
+/** The side tunnel in the far wall, where the main airflow turns off: left and right edge. */
+const SIDE = [92, 144];
 
 const AIR = ["None", "Stops short of the face", "Reaches the face"];
 const GAS = ["Gathers under the roof", "Still there at the face", "Carried away"];
@@ -58,8 +60,20 @@ function Water() {
   );
 }
 
+/** Used air turning into the side tunnel (fixed dark: the tunnel's grey is the same in both themes). */
+function UsedAirOut() {
+  return (
+    <g>
+      <path d={`M${SIDE[1]} 178 H138 Q128 178 128 172`} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} />
+      <Arrow x1={128} y1={176} x2={128} y2={160} color={ON_LIGHT} />
+    </g>
+  );
+}
+
 /**
  * u0-airflow: the end of a gallery, cut from the side, with its small fan and air pipe.
+ * The main airflow comes in from the left, past the fan, and leaves by the side tunnel (SIDE). The dead end starts beyond it, so
+ * used air joins the main airflow after the fan and is never drawn in again (CMR 2017, Reg. 161(1)(a)).
  * It shows three outcomes only (no air, air that stops short, air that reaches the face); it calculates nothing.
  * The hidden parameter `w` = 1 (flow screens only) draws the ground instead, with the places water comes from.
  */
@@ -98,23 +112,28 @@ export const airflowSim: SimDef = {
           <rect x={FACE} y={RT} width={400 - FACE} height={FB - RT} fill={GREYS.deep} />
           <rect x={0} y={FB} width={400} height={VH - FB} fill={GREYS.light} />
           {/* firedamp: a layer under the roof, gone when air sweeps the face */}
-          {s === 0 && <polygon points={pts([[70, RT], [FACE, RT], [FACE, RT + 40], [150, RT + 34], [96, RT + 14]])} style={{ fill: U.mid }} />}
+          {s === 0 && <polygon points={pts([[146, RT], [FACE, RT], [FACE, RT + 40], [176, RT + 34], [152, RT + 14]])} style={{ fill: U.mid }} />}
           {s === 1 && <polygon points={pts([[200, RT], [FACE, RT], [FACE, RT + 40], [220, RT + 34], [206, RT + 14]])} style={{ fill: U.mid }} />}
+          {/* the side tunnel: a floor that runs away from you and a dark far end */}
+          <rect x={SIDE[0]} y={RT + 14} width={SIDE[1] - SIDE[0]} height={FB - RT - 14} fill={GREYS.light} style={{ stroke: INK }} strokeWidth={1.5} />
           <path d={`M0 ${RT} H${FACE} V${FB} H0`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinejoin="round" />
         </g>
         {/* fan and pipe */}
         <rect x={64} y={135} width={end - 64} height={14} style={{ fill: U.light, stroke: INK }} strokeWidth={1.5} />
         <rect x={34} y={126} width={32} height={32} rx={6} style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} />
+        {/* the main airflow, moved by the main fan: in from the left, out by the side tunnel */}
+        <path d={`M12 190 H${SIDE[0]}`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
+        <path d={`M${SIDE[0]} 190 H98 Q110 190 110 180`} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} />
+        <Arrow x1={110} y1={182} x2={110} y2={160} color={ON_LIGHT} />
+        {s > 0 && <UsedAirOut />}
         {s === 1 && (
           <g>
-            <path d="M168 142 H204 Q226 142 226 160 Q226 178 204 178 H96" fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
-            <Arrow x1={110} y1={178} x2={84} y2={178} />
+            <path d={`M168 142 H204 Q226 142 226 160 Q226 178 204 178 H${SIDE[1]}`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
           </g>
         )}
         {s === 2 && (
           <g>
-            <path d="M286 142 H292 Q304 142 304 154 V166 Q304 178 292 178 H96" fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
-            <Arrow x1={110} y1={178} x2={84} y2={178} />
+            <path d={`M286 142 H292 Q304 142 304 154 V166 Q304 178 292 178 H${SIDE[1]}`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
           </g>
         )}
         {s < 2 && (
@@ -122,8 +141,11 @@ export const airflowSim: SimDef = {
             Firedamp
           </T>
         )}
-        <T x={24} y={50} fill={ON_LIGHT} weight={700}>
+        <T x={376} y={50} anchor="end" fill={ON_LIGHT} weight={700}>
           Roof
+        </T>
+        <T x={118} y={74} anchor="middle" fill={ON_LIGHT} weight={700}>
+          Side tunnel
         </T>
         <T x={24} y={240} fill={ON_LIGHT} weight={700}>
           Floor

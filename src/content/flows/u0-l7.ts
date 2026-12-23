@@ -71,7 +71,7 @@ export const U0L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A new tunnel is like a pocket: open at one end only. The main airflow passes it by. So a small fan (1), standing in fresh air, blows it through a pipe (2) to the face (3), where coal is cut. Used air flows back.",
+    text: "A new tunnel is like a pocket: open at one end only. The main airflow turns off before it. So a small fan (1), standing in fresh air, blows air through a pipe (2) to the face (3), where coal is cut.",
     visual: { params: GOOD, bigPins: true, focus: [0, 1, 2] },
     deeper: [
       {
@@ -91,7 +91,7 @@ export const U0L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Mixed with air, firedamp can explode. A flame or spark can set off about 5 % to 15 % gas. Less will not explode, but it is not safe: the law acts far lower. Richer gas becomes explosive when more air mixes in.",
+    text: "Mixed with air, firedamp can explode. A flame or spark can set off about 5 % to 15 % gas. Less will not explode alone, but with coal dust in the air it can. Richer gas becomes explosive when more air mixes in.",
     terms: ["firedamp"],
     deeper: [
       {
@@ -100,7 +100,7 @@ export const U0L7_FLOW: FlowScreen[] = [
         src: ["cmr-2017", "niosh-ic9486-ch1"],
       },
     ],
-    src: ["niosh-ic9486-ch1", "niosh-ic9486-ch6"],
+    src: ["niosh-ic9486-ch1", "niosh-ic9486-ch6", "niosh-ic9486-ch12", "cmr-2017"],
   },
   {
     kind: "check",
@@ -124,7 +124,7 @@ export const U0L7_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "It's only a little gas under the roof. Wave it away with your shirt.",
-    truth: "Never. The law forbids it, and waving can mix the gas with air into an explosive mixture. Leave at once and tell your superior. Everyone leaves and the place is fenced off. The competent person in charge clears the gas with better airflow. Nobody returns until a competent person reports it free of gas.",
+    truth: "Never. The law forbids it, and waving can mix the gas with air into an explosive mixture. Leave at once and tell your superior. Everyone leaves and the place is fenced off. The competent person in charge has it cleared with better airflow. A sirdar first waits for his superior's instructions. Nobody returns until a competent person reports it free of gas.",
     src: ["cmr-2017", "niosh-ic9486-ch1"],
   },
   {

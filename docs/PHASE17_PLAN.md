@@ -1,5 +1,7 @@
 # Phase 17 plan: Code Underground merge
 
+> **Correction, 2026-12-23:** G.S.R. 640(E) is in `sources/` (`sources/GSR_640E_2025_Assistant_Manager_Scale.pdf`, formerly `266204.pdf`). Lines below that call it missing (L3, Q9, the two assistant-manager cards) are out of date.
+
 Written 2026-11-29 (17.0 audit, Opus). Nothing in `src/` was changed in this run. **Status: approved by the owner 2026-11-29** (answers to §10 recorded in ROADMAP.md, "Phase 17 owner answers"). 17A done 2026-11-29. Changes from this plan made in 17A: the shuffle key is `law:<stop>@sit|q<k>` (not a screen index); law flows have no hearts (Q7); wrong options may be rewritten (Q3).
 
 All counts below come from scripts run on the extracted `BOOKS` literal, not from reading the file (`JSON.parse` of the text between `const BOOKS = ` and `const BOOK_ORDER`, 1,932,405 bytes).

@@ -2235,6 +2235,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "fence, barrier or gate so designed and constructed as to prevent any person",
         "location": "Reg. 128(6)"
+      },
+      {
+        "excerpt": "permanently closed so as to effectively prevent persons from entering",
+        "location": "Reg. 73(2) proviso"
       }
     ],
     "nptel-smt": [
@@ -2311,6 +2315,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "this cycle went on again and again",
         "location": "§1.1.1, in-situ theory"
+      },
+      {
+        "excerpt": "coal seams of India are of drift origin",
+        "location": "Lecture 1, Drift theory"
       }
     ],
     "usgs-geotime": [
@@ -2411,6 +2419,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "Faults also provide a conduit for water and gas flow",
         "location": "Faults, Effects on mining"
+      },
+      {
+        "excerpt": "intersection of the fault plane and a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "an adequate gradient to propel ground water down dip",
+        "location": "Folds, Effects on mining"
       }
     ],
     "sccl-seminar-2010": [
@@ -2671,6 +2687,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "You have to go for outside dumping",
         "location": "Lecture 5"
+      },
+      {
+        "excerpt": "it is dumped either in the crusher plant, or in the stock yard",
+        "location": "Lecture on shovel excavation"
       }
     ],
     "niosh-girard-highwall": [
@@ -2751,6 +2771,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "shall before any other person enters the place, make a careful",
         "location": "Reg. 203(1) proviso"
+      },
+      {
+        "excerpt": "the shot-firer shall not charge or fire a shot",
+        "location": "Reg. 196(2)(a), (b)"
+      },
+      {
+        "excerpt": "before a shot is charged, stemmed or",
+        "location": "Reg. 196(1)"
       }
     ],
     "u5-nptel-smt2": [
@@ -2781,6 +2809,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "excavation of the soft material without blasting",
         "location": "Lecture 34, recap of ripper lectures"
+      },
+      {
+        "excerpt": "as the drum is rotating the cutting peaks are cutting the material",
+        "location": "Lecture 31"
+      },
+      {
+        "excerpt": "either left in the floor or it is taken by the machine itself",
+        "location": "Lectures 31-32"
       }
     ],
     "u4-nptel-smt-db": [
@@ -3193,6 +3229,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "No lamp or light other than an approved safety",
         "location": "Reg. 168"
+      },
+      {
+        "excerpt": "to ensure that it does not re-",
+        "location": "Reg. 161(1)(a)(i)"
+      },
+      {
+        "excerpt": "shall not remove such accumulation until he has received",
+        "location": "Reg. 48(4)(c)"
       }
     ],
     "niosh-minefires-ch2": [
@@ -3337,6 +3381,12 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "The thickness of such layers can be less than 12 in",
         "location": "Ch. 2, methane layers"
+      }
+    ],
+    "niosh-ic9486-ch12": [
+      {
+        "excerpt": "coal dust is added to the methane-air mixture, the LFL of the mixture is reduced",
+        "location": "Ch. 12, p. 149"
       }
     ]
   },
@@ -3513,6 +3563,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "be responsible for the observance by his assistants",
         "location": "Reg. 49(b)"
+      },
+      {
+        "excerpt": "shall authorise in writing a person whom he considers competent, to act as",
+        "location": "Reg. 27(6)"
+      },
+      {
+        "excerpt": "such person holds a Manager",
+        "location": "Reg. 27(6)(i)"
+      },
+      {
+        "excerpt": "no such authorisation shall have effect for a period in excess of thirty days",
+        "location": "Reg. 27(6)(ii)"
+      },
+      {
+        "excerpt": "a written notice intimating that such an authorisation has",
+        "location": "Reg. 27(6)(iii)"
+      },
+      {
+        "excerpt": "have the same responsibilities, discharge the same duties, and be subject to the same",
+        "location": "Reg. 27(7)"
       }
     ],
     "osh-code-2020": [
@@ -10685,6 +10755,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "panels were driven off to the left",
         "location": "Ch. 2, mine descriptions"
+      },
+      {
+        "excerpt": "each other, air bridges",
+        "location": "Ch. 2, ventilation"
       }
     ],
     "sccl-seminar-2010": [
@@ -10769,6 +10843,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "provision of temporary support",
         "location": "Reg. 123(6)"
+      },
+      {
+        "excerpt": "before a shot is charged, stemmed or",
+        "location": "Reg. 196(1)"
+      },
+      {
+        "excerpt": "Immediately before charging a shot-hole or a round of shot-holes, and again before firing",
+        "location": "Reg. 201(2)"
+      },
+      {
+        "excerpt": "no shot-hole shall be charged, stemmed or fired in that place",
+        "location": "Reg. 201(1)"
+      },
+      {
+        "excerpt": "No shot-hole shall be charged if any break is found therein",
+        "location": "Reg. 201(3)"
+      },
+      {
+        "excerpt": "no shot shall be fired until the place has been cleared of gas",
+        "location": "Reg. 201(4)"
       }
     ],
     "mark-karabin-2002": [
@@ -10796,6 +10890,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       },
       {
         "excerpt": "the line defmed by the intersection of the fault plane and a horizontal surface",
+        "location": "Faults, Definition and description"
+      },
+      {
+        "excerpt": "The dip is the angle the fault",
         "location": "Faults, Definition and description"
       }
     ],

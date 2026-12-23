@@ -59,7 +59,7 @@ export const U0L3_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Why the land had to stay steady",
-        text: "A thick layer of peat needs luck. The swamp must stay wet for thousands of years. If the land rises, the swamp dries out and the plants rot. If the sea or a river drowns it too soon, the plants stop growing. The best place is land that is stable or sinks slowly. There, new plants can keep piling up on old ones. When a flood finally wins, mud covers everything and that layer is finished. If the water later becomes shallow again, a new swamp can start on top. That is one way to get several seams, one above another, with rock between them.",
+        text: "A thick layer of peat needs luck. The swamp must stay wet for thousands of years. If the land rises, the swamp dries out and the plants rot. If the sea or a river drowns it too soon, the plants stop growing. The best place is land that is stable or sinks slowly. There, new plants can keep piling up on old ones. When a flood finally wins, mud covers everything and that layer is finished. Later a new swamp can start on top. That is one way to get several seams, with rock between them. In India, moving water is thought to have carried the dead plants into the swamp from elsewhere. Lesson 1.1 explains both ideas.",
         src: ["usgs-c1143", "u1-niosh-ic9466", "u1-nptel-fuels-l1"],
       },
     ],
@@ -96,6 +96,13 @@ export const U0L3_FLOW: FlowScreen[] = [
     text: "The layers were laid flat. Later, huge forces can tilt them, like lifting one end of a table. The angle between a tilted seam and a level line is its dip. Now the coal at B is deeper, with more overburden above it.",
     visual: { params: TILTED },
     terms: ["seam", "overburden"],
+    deeper: [
+      {
+        title: "Dip has two meanings, and strike goes with it",
+        text: "Miners use the word dip in two ways. It is the angle of the slope: \"the dip is 5°\". It is also the downhill direction: \"water runs to the dip\". Uphill is called the rise. There is a third direction. Hold a book at a slant and draw a level line across it, neither up nor down. On a seam, that level line is called the strike. The dip runs straight down the slope, at a right angle to the strike. So a tunnel driven along the strike stays level, and a tunnel driven to the dip goes downhill.",
+        src: ["u1-usbm-ic9370", "doe-tid28879"],
+      },
+    ],
     src: ["u1-usbm-ic9370"],
   },
   {

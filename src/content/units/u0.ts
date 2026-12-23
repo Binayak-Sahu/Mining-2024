@@ -143,7 +143,7 @@ export const U0: Unit = {
               "Mud becomes shale, sand becomes sandstone, so a seam lies between rock layers",
               "Undisturbed layers: the lower one is older",
               "Overburden: all the soil and rock above the coal",
-              "Dip: the angle between a tilted layer and the level; water runs down the dip",
+              "Dip: the angle between a tilted layer and the level, and also the downhill direction; water runs down the dip. Strike: the level direction across the slope",
               "Fault: a break where one side has moved; the seam goes on, usually higher or lower",
               "Washout: a place where an ancient river cut the coal away",
               "Borehole depths: steady change hints at dip, a jump hints at a fault",
