@@ -1,5 +1,5 @@
 import type { SimDef } from "@/lib/types";
-import { T, textW, OK, INK, INK3, ON_LIGHT, ON_DEEP, GREYS, U, BAD, OK_LIGHT, BAD_LIGHT, Arrow, pts, clamp, LBL } from "@/components/sim/v3";
+import { T, OK, INK, INK3, ON_LIGHT, ON_DEEP, GREYS, U, BAD, OK_LIGHT, BAD_LIGHT, Arrow, pts, clamp, LBL } from "@/components/sim/v3";
 import { SvgTex } from "@/components/sim/Tex";
 
 /* ---------------- Depillaring goaf & main fall ---------------- */
@@ -259,7 +259,7 @@ export const stopeSim: SimDef = {
   render: (p, o) => {
     const k = 9;
     const cx = 200;
-    const dip = 0.55; // slope of vein (dx per dy)
+    const dip = -0.55; // slope of vein (dx per dy, y down): the rock at the upper left lies above it, so that side is the hanging wall
     const top = 36;
     const bot = 190;
     const half = (p.W * k) / 2;
@@ -268,8 +268,7 @@ export const stopeSim: SimDef = {
     const vein = pts([[xAt(top) - half, top], [xAt(top) + half, top], [xAt(bot) + half, bot], [xAt(bot) - half, bot]]);
     const slough = pts([[xAt(top) - half - ov * 0.7, top + 16], [xAt(top) - half, top + 16], [xAt(bot) - half, bot - 16], [xAt(bot) - half - ov * 0.7, bot - 16]]);
     const fw = pts([[xAt(top) + half, top + 16], [xAt(top) + half + ov * 0.3, top + 16], [xAt(bot) + half + ov * 0.3, bot - 16], [xAt(bot) + half, bot - 16]]);
-    const hwFits = xAt(top) - half - ov * 0.7 - 12 - textW("Hanging wall") > 28;
-    const yL = 146;
+    const yL = 94;
     const slL = xAt(yL) - half - ov * 0.7;
     const barX = 262;
     const barW = 90;
@@ -286,10 +285,10 @@ export const stopeSim: SimDef = {
         <polygon points={slough} fill={GREYS.mid} />
         <polygon points={fw} fill={GREYS.mid} />
         <polygon points={vein} style={{ fill: U.mid, stroke: ON_LIGHT }} strokeWidth={2.5} strokeLinejoin="round" />
-        <T x={28} y={hwFits ? 50 : 222} fill={ON_LIGHT}>
+        <T x={28} y={40} fill={ON_LIGHT}>
           Hanging wall
         </T>
-        <T x={266} y={50} fill={ON_LIGHT}>
+        <T x={372} y={166} anchor="end" fill={ON_LIGHT}>
           Footwall
         </T>
         <line x1={slL - 12} y1={yL - 6} x2={slL + Math.min(4, ov * 0.35)} y2={yL - 6} style={{ stroke: GREYS.deep }} strokeWidth={1.5} strokeLinecap="round" />

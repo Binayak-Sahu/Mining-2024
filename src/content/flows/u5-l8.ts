@@ -58,8 +58,8 @@ export const U5L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Abandonment is a temporary stop in the hope of reopening: accesses are kept up and inspected. Closure is permanent: machinery is withdrawn, entries sealed for good, and the land left physically and chemically stable for a planned end use, with little need for long-term monitoring.",
-    src: ["u5-nptel-smt2"],
+    text: "In Indian law, abandoned workings will not be worked again; disused ones are stopped for now but accessible; discontinued ones are inaccessible but likely to be worked again. Mine closure is permanent: machinery withdrawn, entries sealed, the land left stable for a planned end use.",
+    src: ["cmr-2017", "u5-nptel-smt2"],
   },
   {
     kind: "explain",
@@ -96,10 +96,10 @@ export const U5L8_FLOW: FlowScreen[] = [
     why: [
       "Closure aims for physical and chemical stability, which reduces the need for long-term monitoring and maintenance.",
       "Closure withdraws the machinery; only sound buildings may pass to the local administration.",
-      "Open, inspected accesses belong to a temporary abandonment; on closure every entry is closed permanently.",
+      "Open accesses belong to a disused working, stopped only for now; on closure every entry is closed permanently.",
       "A permanent guard is lifelong upkeep, the very thing closure is meant to avoid.",
     ],
     concept: "Closure means stable, not watched",
-    src: ["u5-nptel-smt2"],
+    src: ["u5-nptel-smt2", "cmr-2017"],
   },
 ];

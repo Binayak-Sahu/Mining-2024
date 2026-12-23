@@ -368,7 +368,7 @@ export const haulSim: SimDef = {
   title: "Haul road physics — resistance, rimpull, speed and super-elevation",
   params: [
     { key: "gvw", label: "Gross vehicle weight", min: 100, max: 450, step: 10, unit: "t", default: 300 },
-    { key: "P", label: "Engine power at wheels", min: 500, max: 2500, step: 50, unit: "kW", default: 1500 },
+    { key: "P", label: "Engine power", min: 500, max: 2500, step: 50, unit: "kW", default: 1500 },
     { key: "rr", label: "Rolling resistance", min: 1.5, max: 8, step: 0.5, unit: "%", default: 4 },
     { key: "gr", label: "Grade (+ up / − down)", min: -10, max: 12, step: 0.25, unit: "%", default: 10 },
     { key: "Rc", label: "Curve radius", min: 30, max: 300, step: 5, unit: "m", default: 80 },
@@ -484,7 +484,7 @@ export const dumpSim: SimDef = {
   outputs: [
     { key: "Ht", label: "Total dump height", unit: "m", digits: 0 },
     { key: "bo", label: "Overall slope angle", unit: "°", digits: 1, tone: (v) => (v <= 28 ? "ok" : "warn") },
-    { key: "fos", label: "FOS (infinite slope at z = H/2)", digits: 2, tone: (v) => (v >= 1.2 ? "ok" : v >= 1 ? "warn" : "crit") },
+    { key: "fos", label: "FOS (infinite slope at z = H/2)", digits: 2, tone: (v) => (v >= 1.3 ? "ok" : v >= 1 ? "warn" : "crit") },
   ],
   caption: "Simplified effective-stress infinite-slope check of the overall dump profile (γ = 18 kN/m³). Detailed design uses limit-equilibrium circular/non-circular analyses including the foundation.",
   // §5.6d redraw (v3.2): same toe (40, 215) and scale as the legacy section, so hotspots stay put.
@@ -506,7 +506,7 @@ export const dumpSim: SimDef = {
       }
     }
     const crest = pp[pp.length - 1];
-    const safe = o.fos >= 1.2;
+    const safe = o.fos >= 1.3; // DGMS 2020 slope guidelines, para 3.2 (statutes g43)
     const col = safe ? OK : BAD;
     const poly = [...pp, [400, y], [400, base]] as [number, number][];
     // labels on the left, with 1.5 px leaders to the part they name

@@ -49,7 +49,7 @@ export const U7: Unit = {
           codex: {
             id: "u7-gases",
             title: "Mine gases & explosibility",
-            bullets: ["CH₄: LEL 5 %, UEL 15 %, nose ≈ 12 % O₂; layers at roof", "CO: colourless, odourless, density ≈ 0.97 × air: only a detector finds it", "CO₂: colourless, odourless, density ≈ 1.53 × air", "Statutory air quality: O₂ ≥ 19 %, CO₂ ≤ 0.5 % (CMR 2017 Reg. 153)", "CH₄ ≤ 0.75 % in district return air, ≤ 1.25 % anywhere (CMR 2017 Reg. 153(2)(c))", "Electricity cut off if district gas > 1.25 % (CMR 2017 Reg. 169)", "Gas 'detected' at 0.1 / 0.5 / 1.25 % for Degree I / II / III mines → withdraw persons & fence the place (CMR 2017 Reg. 166)", "CO ≤ 50 ppm (0.005 %); withdraw persons at ≥ 50 ppm (CMR 2017 & DGMS circulars)", "Fuel-rich mixtures become explosive when diluted with air"],
+            bullets: ["CH₄: LEL 5 %, UEL 15 %, nose ≈ 12 % O₂; layers at roof", "CO: colourless, odourless, density ≈ 0.97 × air: only a detector finds it", "CO₂: colourless, odourless, density ≈ 1.53 × air", "Statutory air quality: O₂ ≥ 19 %, CO₂ ≤ 0.5 % (CMR 2017 Reg. 153)", "CH₄ ≤ 0.75 % in district return air, ≤ 1.25 % anywhere (CMR 2017 Reg. 153(2)(c))", "Electricity cut off if district gas > 1.25 % (CMR 2017 Reg. 169)", "Gas 'detected' at 0.1 / 0.5 / 1.25 % for Degree I / II / III mines → withdraw persons & fence the place (CMR 2017 Reg. 166)", "CO ≤ 50 ppm (0.005 %); withdraw persons at ≥ 50 ppm (DGMS documents; CMR 2017 gives no figure)", "Fuel-rich mixtures become explosive when diluted with air"],
             formulas: [{ expr: "O₂ = 20.9·(1 − CH₄/100)", meaning: "Oxygen expected when methane dilutes fresh air (air ≈ 20.9 % O₂)" }],
             tags: ["gases", "methane", "Coward"],
           },
@@ -238,7 +238,7 @@ export const U7: Unit = {
           kind: "crisis",
           title: "Door left open",
           alarm: "FACE AIR LOW — DISTRICT 4",
-          scenario: "Face quantity in district 4 has collapsed from 18 to 4 m³/s. A tub train is stuck across a ventilation door near the intake, holding it open; the second door of the pair is missing.",
+          scenario: "In a Degree II gassy mine, face quantity in district 4 has collapsed from 18 to 4 m³/s. A tub train is stuck across a ventilation door near the intake, holding it open; the second door of the pair is missing.",
           seconds: 45,
           telemetry: [
             { label: "Face Q", value: "4 m³/s", tone: "crit" },
@@ -259,7 +259,7 @@ export const U7: Unit = {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Clear the door, restore and erect the missing door so they work as a pair, check face quantity and gas, and withdraw/de-energise if gas limits are reached meanwhile", correct: true, why: "Doors must be in pairs so one is always closed; working places need statutory air." },
+                { text: "Withdraw everyone from the face, fence it off and report; then clear the door and restore the pair", correct: true, why: "In a Degree II mine 0.9 % already counts as gas detected (0.5 % or more), so people leave first and return only when a competent person reports the place free from gas (Reg. 166). If the district's gas passes 1.25 %, the power is cut too (Reg. 169)." },
                 { text: "Prop the door permanently open for haulage convenience", why: "Creates a permanent short circuit." },
                 { text: "Increase fan speed", why: "Feeds the short circuit." },
               ],
@@ -379,7 +379,7 @@ export const U7: Unit = {
               label: "Immediate",
               prompt: "First actions?",
               options: [
-                { text: "Cut auxiliary fan supply, have the manager decide on cutting the mine's power, withdraw persons under the approved standing orders, and try the standby fan", correct: true, why: "CMR 2017 cuts auxiliary fans at once on a main fan stoppage, leaves the power decision to the manager, and requires approved standing orders for withdrawal." },
+                { text: "Clear the auxiliary-fan headings at once, cut those fans, withdraw persons under the standing orders, try the standby fan", correct: true, why: "CMR 2017 cuts auxiliary fans at once on a main fan stoppage, and nobody may stay in a place that depends on one. The manager decides on the power; approved standing orders govern withdrawal." },
                 { text: "Keep working; NVP will ventilate the mine", why: "Natural draft changes with the seasons and can even reverse." },
                 { text: "Open all doors to let air circulate", why: "Open doors short-circuit the air once the fan restarts." },
               ],
@@ -462,7 +462,7 @@ export const U7: Unit = {
           question: "Statutory status?",
           options: ["Now non-compliant", "Still compliant — limits are on wet bulb", "Work must stop", "Velocity must double"],
           answer: 1,
-          optionWhy: ["Compliance is judged on wet bulb; it is still below 30.5 °C.", "", "Stopping work applies above 33.5 °C wet bulb; this is well below.", "Extra air velocity is required only above 30.5 °C wet bulb."],
+          optionWhy: ["31 °C is above 30.5 °C, so the air must move at 1 m/s or more. It moves at 1.2 m/s, so the face is still legal.", "", "Stopping work applies above 33.5 °C wet bulb; this is well below.", "The law asks for at least 1 m/s here, and 1.2 m/s already meets it."],
           explain: "The regulation works on wet-bulb temperature; relative humidity falls as dry bulb rises. (Heat stress still rises: air temperature is one of its factors.)",
           concept: "Wet-bulb basis",
         },
@@ -571,9 +571,9 @@ export const U7: Unit = {
         {
           kind: "sim",
           title: "Read an active-fire signature",
-          brief: "Enter a bag sample that this sim scores as an active coal fire: Graham's ratio above 2, with a Jones–Trickett ratio inside the sim's 0.4–1.6 band.",
+          brief: "Enter a bag sample that this sim scores as an active coal fire: Graham's ratio above 2, with a Jones–Trickett ratio in the coal range, 0.5 to 1.",
           sim: "u7-sponcom",
-          goal: { text: "GR ≥ 2 and 0.4 ≤ JTR ≤ 1.6", test: (_, o) => o.gr >= 2 && o.jtr >= 0.4 && o.jtr <= 1.6 },
+          goal: { text: "GR ≥ 2 and 0.5 ≤ JTR < 1", test: (_, o) => o.gr >= 2 && o.jtr >= 0.5 && o.jtr < 1 },
           insight: "In this model, a fire sample pairs high CO with a marked oxygen deficiency. In a real mine, single samples still need a trend before they mean much.",
           concept: "Fire signatures",
         },
@@ -609,7 +609,7 @@ export const U7: Unit = {
           steps: [
             { prompt: "N₂ = 100 − O₂ − CO₂ − CO", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).n2, unit: "%", hint: "100-o2-co2-co", explain: "79.59 %." },
             { prompt: "O₂ deficiency", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).def, unit: "%", hint: "0.265*s1-o2", explain: "≈ 1.49 %." },
-            { prompt: "Graham's ratio", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).gr, unit: "%", hint: "100*co/s2", explain: "≈ 0.81: compare it with earlier samples; the trend is what counts." },
+            { prompt: "Graham's ratio", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).gr, unit: "%", hint: "100*co/s2", explain: "≈ 0.80: compare it with earlier samples; the trend is what counts. And 120 ppm CO is above the 50 ppm limit: get people out and report it." },
           ],
           concept: "Gas ratio numerical",
         },
@@ -691,12 +691,12 @@ export const U7: Unit = {
         },
         {
           kind: "sim",
-          title: "Dust a gassy return",
-          brief: "Firedamp is present in this roadway's general body. Bring the roadway dust to the higher incombustible target.",
+          title: "Dust a high-volatile seam",
+          brief: "This seam has more than 30 % volatile matter (dry, ash-free). Bring the roadway dust to the higher legal incombustible target.",
           sim: "u7-dust",
           start: { gas: 1 },
-          goal: { text: "Firedamp present and incombustible ≥ 85 %", test: (p, o) => p.gas === 1 && o.inc >= 85 },
-          insight: "In this model that is roughly 4 kg of stone dust per kg of coal dust. Belt roads and transfer points make coal dust fastest, so their share falls fastest.",
+          goal: { text: "Volatile matter above 30 % and incombustible ≥ 85 %", test: (p, o) => p.gas === 1 && o.inc >= 85 },
+          insight: "The legal target follows the coal, not the gas: 75 % below 30 % volatile matter, 85 % above it (Reg. 144). In this model 85 % is roughly 4 kg of stone dust per kg of coal dust. Belt roads and transfer points make coal dust fastest, so their share falls fastest.",
           concept: "Stone dusting",
         },
         {
@@ -725,7 +725,7 @@ export const U7: Unit = {
         {
           kind: "numeric",
           title: "Redusting a belt road",
-          problem: "Coal dust 1.5 kg/m with 25 % ash and 3 % moisture. Target 85 % incombustible.",
+          problem: "Coal dust 1.5 kg/m with 25 % ash and 3 % moisture, in a seam above 30 % volatile matter. Target 85 % incombustible.",
           givens: [
             { sym: "Mc", label: "coal dust", value: 1.5, unit: "kg/m" },
             { sym: "a", label: "inert in coal dust", value: 0.28, unit: "" },
@@ -857,7 +857,7 @@ export const U7: Unit = {
               label: "Diagnosis",
               prompt: "Why cavitating now?",
               options: [
-                { text: "Sump drawn down below design level (higher suction lift) and silt-laden water clogging suction strainers → NPSHa fell below NPSHr", correct: true, why: "Lift and suction losses both rose." },
+                { text: "Silt washed in by the rain has choked the suction strainers", correct: true, why: "The sump is rising, so the suction lift is smaller, not larger. Only the extra suction loss explains it: NPSHa fell below NPSHr." },
                 { text: "Motor voltage too high", why: "Not a cause of cavitation." },
                 { text: "Rising main too large", why: "Reduces friction; not cavitation." },
               ],
@@ -895,7 +895,7 @@ export const U7: Unit = {
           hotspots: [],
           drawers: [
             { q: "Why not mine under a river?", a: "Mining can crack the strata above it: in one study over longwall panels, streams ran dry above the panels, less so under thicker cover. Working below or near a river, canal, lake or tank needs the Chief Inspector's written permission, and the workings are marked out belowground." },
-            { q: "What if the face starts to weep?", a: "Seepage that is not normal to the seam, or even a suspicion of it, stops the working at once. The Chief Inspector and Regional Inspector are told, and the working is not extended again without written permission." },
+            { q: "What if the face starts to weep?", a: "Seepage that is not normal to the seam, or even a suspicion of it, stops the working at once. Bring everyone out of the heading, and out of the district if it is in danger, and report it. The Chief Inspector and Regional Inspector are told, and the working is not extended again without the Chief Inspector's written permission." },
             { q: "Who runs a probed heading?", a: "An official holding a Manager's or Overman's certificate, specially authorised, supervises it directly. A bound book records the working's size and every borehole, countersigned daily by the manager." },
           ],
           codex: {
@@ -908,7 +908,7 @@ export const U7: Unit = {
               "Upstream dams: arrange communication to learn release quantity and timing",
               "Below or near rivers, lakes, tanks: Chief Inspector's written permission; depth from hard ground under sand",
               "Near old workings not proved free of water: permission; centre, flank (above/below) boreholes ahead",
-              "Abnormal seepage → stop at once, inform Chief Inspector and Regional Inspector",
+              "Abnormal seepage → stop at once, bring people out, inform Chief Inspector and Regional Inspector",
               "Old plans can misplace abandoned workings",
             ],
             tags: ["inundation", "water", "boreholes", "CMR"],
@@ -918,7 +918,7 @@ export const U7: Unit = {
           flowSummary: [
             "Surface water: entrances above the highest flood level, flood levels by actual survey, and withdrawal before water reaches the danger level.",
             "Old workings may not be where the plan says: near any not proved free of water, the face is advanced only with permission and boreholes ahead.",
-            "Seepage that is not normal to the seam stops the working at once, and the inspectors are told.",
+            "Seepage that is not normal to the seam stops the working at once; people come out and the inspectors are told.",
           ],
         },
       ],
@@ -986,7 +986,7 @@ export const U7: Unit = {
           hotspots: [],
           drawers: [
             { q: "Infrared or catalytic?", a: "Infrared detectors read without oxygen and up to 100 % methane, but water vapour and dust can trouble them, and ethane can exaggerate their reading. Catalytic detectors need methane below about 8 % and oxygen above 10 %." },
-            { q: "Bump test vs calibration?", a: "A bump test before each shift exposes the detector to gas strong enough to set off its alarm: a quick check of the key functions. Calibration uses a known methane–air mixture and is done periodically." },
+            { q: "Bump test vs calibration?", a: "A bump test before each shift is good practice: it exposes the detector to gas strong enough to set off its alarm: a quick check of the key functions. Calibration uses a known methane–air mixture and is done at specified intervals (CMR 2017 Reg. 133(8))." },
             { q: "Lamp-room rules?", a: "Lamps are cleaned, examined and locked before issue and examined on return; damage is recorded and countersigned by the manager. Burnt gauges are never reconditioned, no repaired part is used, and an electric safety lamp is never hung or held by its cable." },
           ],
           codex: {
@@ -996,7 +996,7 @@ export const U7: Unit = {
               "Catalytic sensor: valid with CH₄ < 8 % and O₂ > 10 %; above 8 % it can jump then fall",
               "Infrared: works without O₂; ethane can exaggerate it",
               "Low-O₂ borehole gas: infrared, or dilute the sample with air",
-              "Bump test each shift ≠ calibration",
+              "Bump test each shift (good practice) ≠ calibration (required)",
               "Safety lamps: numbered, issued by name, examined and locked by a Manager's, Overman's or Gas-testing certificate holder (or a Lamp Checker's certificate holder)",
               "Defective lamp: put out the flame, report; no one may wilfully unlock or open a lamp",
               "UG lighting: face 10 lux, haulage/travelling roads 5 lux, pit bottom 20 lux",
@@ -1066,12 +1066,12 @@ export const U7: Unit = {
             label: "Action",
             prompt: "Response?",
             options: [
-              { text: "Stop and isolate the belt, warn and withdraw persons downwind (return side), fight the fire with proper equipment if safe, and report", correct: true, why: "Persons in the return are at greatest risk." },
+              { text: "Withdraw all not needed for the fire from the mine, downwind first; stop the belt, fight it if safe, report", correct: true, why: "At smoke or any sign of fire, everyone not needed to deal with it leaves the mine at once (Reg. 138(1)). Those downwind are in the smoke, so they go first." },
               { text: "Keep the belt running to carry burning material out", why: "Spreads fire." },
             ],
           },
         ],
-        debrief: "Belt fires spread fast and fill returns with toxic smoke.",
+        debrief: "Belt fires spread fast and carry toxic smoke to everyone downwind.",
         concept: "Belt fire",
       },
       {

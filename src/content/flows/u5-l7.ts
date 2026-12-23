@@ -48,7 +48,7 @@ export const U5L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Indian coal law treats surface workplaces like underground ones: dust is minimised and suppressed, respirable dust is sampled at least monthly near the most-exposed worker, an exceedance brings immediate action and a report to the Regional Inspector, and repeated excess stops the operation.",
+    text: "Indian coal law treats surface workplaces like underground ones: dust is minimised and suppressed, and respirable dust is sampled at least monthly near the most-exposed worker. An exceedance brings immediate action and a report. Repeated excess, or a failed dust device, stops that operation.",
     src: ["cmr-2017"],
   },
   {
@@ -57,15 +57,15 @@ export const U5L7_FLOW: FlowScreen[] = [
     scene: "This month's sample beside a drill operator shows respirable dust above the permissible limit. The drill's water system has been off for a week.",
     claimBy: "The drill supervisor",
     claim: "Give the operator a better mask and carry on drilling. That solves it.",
-    options: ["Fix dust control; tell the Inspector", "Better masks, and carry on drilling", "Sample again next month and compare", "Move the operator downwind of the drill"],
+    options: ["Stop the drill, fix its water, tell the Inspector", "Better masks, and carry on drilling", "Sample again next month and compare", "Move the operator downwind of the drill"],
     answer: 0,
     why: [
-      "An exceedance calls for immediate steps to cut the emission and notice to the Regional Inspector; here that means restoring wet drilling.",
+      "When a dust device fails, the machine stops until it works again. The exceedance also goes to the Regional Inspector.",
       "A mask does not meet the duty to minimise and suppress the dust where it is made.",
       "Waiting a month ignores the duty to act immediately once the limit is exceeded.",
       "Moving the operator changes where he stands, not the dust at its source; the duty is to suppress it there.",
     ],
-    concept: "Exceedance: act at the source and report",
+    concept: "Dust device failed: stop, fix, report",
     src: ["cmr-2017", "niosh-ic9465"],
   },
   {

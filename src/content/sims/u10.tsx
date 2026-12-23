@@ -154,7 +154,7 @@ export const gassySim: SimDef = {
   compute: (p) => ({ deg: gassiness(p) }),
   outputs: [
     { key: "deg", label: "Classification", format: (v) => `Degree ${["", "I", "II", "III"][v]}`, tone: (v) => (v === 1 ? "ok" : v === 2 ? "warn" : "crit") },
-    { key: "deg", label: "Key implication", format: (v) => ["", "Least gassy — still test regularly", "Gassy: flameproof/IS apparatus, permitted explosives, stricter gas testing", "Most gassy: strictest controls; continuous monitoring, drainage often needed"][v] },
+    { key: "deg", label: "Key implication", format: (v) => ["", "Least gassy; still permitted explosives and gas tests", "Flameproof/IS apparatus; sheathed or equally safe explosives", "Most gassy: Degree II rules plus the strictest controls; continuous monitoring, drainage often needed"][v] },
   ],
   caption: "Degree I: ≤ 0.1 % inflammable gas in general body AND emission ≤ 1 m³/t. Degree II: > 0.1 % or > 1 m³/t up to 10 m³/t. Degree III: > 10 m³/t.",
   animated: true,
@@ -382,7 +382,7 @@ export const ftaSim: SimDef = {
 /* ---------------- Closed-circuit breathing apparatus mission planner ---------------- */
 
 const WORK = [
-  { name: "Rest / standby", q: 1.0 },
+  { name: "Rest / standby", q: 0.3 },
   { name: "Moderate (walking, light work)", q: 2.0 },
   { name: "Heavy (carrying, stretcher, sealing)", q: 3.0 },
 ];
@@ -416,7 +416,7 @@ export const scbaSim: SimDef = {
     { key: "workTime", label: "Working time at site", unit: "min", digits: 0, tone: (v) => (v >= 20 ? "ok" : v > 0 ? "warn" : "crit") },
     { key: "turn", label: "Turn-around gauge reading", unit: "bar", digits: 0 },
   ],
-  caption: "Consumption = metabolic O₂ + 0.2 L/min allowance. The team turns back when the gauge reaches the turn-around pressure — whichever member reaches it first.",
+  caption: "Counts oxygen only: the law also limits time at work in a set. Consumption = metabolic O₂ + 0.2 L/min allowance. The team turns back when the gauge reaches the turn-around pressure — whichever member reaches it first.",
   animated: true,
   v3: { viewH: 250 },
   handles: [{ key: "travel", axis: "x", at: (p, o) => [30 + p.travel * (340 / Math.max(o.dur, 1)), 59], toValue: (x, p) => (x - 30) / (340 / Math.max(scbaSim.compute(p).dur, 1)), color: "#3B82F6" }],

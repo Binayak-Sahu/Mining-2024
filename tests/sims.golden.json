@@ -2058,7 +2058,7 @@
      {
       "key": "deg",
       "raw": "1",
-      "text": "Least gassy — still test regularly",
+      "text": "Least gassy; still permitted explosives and gas tests",
       "tone": "info"
      }
     ]
@@ -2079,7 +2079,7 @@
      {
       "key": "deg",
       "raw": "1",
-      "text": "Least gassy — still test regularly",
+      "text": "Least gassy; still permitted explosives and gas tests",
       "tone": "info"
      }
     ]
@@ -2100,7 +2100,7 @@
      {
       "key": "deg",
       "raw": "2",
-      "text": "Gassy: flameproof/IS apparatus, permitted explosives, stricter gas testing",
+      "text": "Flameproof/IS apparatus; sheathed or equally safe explosives",
       "tone": "info"
      }
     ],
@@ -2411,20 +2411,20 @@
      },
      {
       "key": "dur",
-      "raw": "83.33333333333334",
-      "text": "83 min",
+      "raw": "200",
+      "text": "200 min",
       "tone": "info"
      },
      {
       "key": "workTime",
-      "raw": "65.00000000000001",
-      "text": "65 min",
+      "raw": "170",
+      "text": "170 min",
       "tone": "ok"
      },
      {
       "key": "turn",
-      "raw": "16",
-      "text": "16 bar",
+      "raw": "12.5",
+      "text": "13 bar",
       "tone": "info"
      }
     ]
@@ -5916,9 +5916,9 @@
    {
     "name": "objective-met",
     "vals": {
-     "n": 3,
+     "n": 4,
      "h": 30,
-     "b": 33,
+     "b": 37,
      "a": 37,
      "phi": 32,
      "c": 15,
@@ -5927,24 +5927,24 @@
     "readouts": [
      {
       "key": "Ht",
-      "raw": "90",
-      "text": "90 m",
+      "raw": "120",
+      "text": "120 m",
       "tone": "info"
      },
      {
       "key": "bo",
-      "raw": "25.889515583661158",
-      "text": "25.9 °",
+      "raw": "23.943178327336078",
+      "text": "23.9 °",
       "tone": "ok"
      },
      {
       "key": "fos",
-      "raw": "1.2058635193345402",
-      "text": "1.21",
+      "raw": "1.303956044305365",
+      "text": "1.30",
       "tone": "ok"
      }
     ],
-    "goal": "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.2",
+    "goal": "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.3",
     "goalMet": true
    }
   ]
@@ -8571,7 +8571,7 @@
      {
       "key": "jtr",
       "raw": "0",
-      "text": "0.00 (no fire / bad sample)",
+      "text": "0.00 (may be going out)",
       "tone": "info"
      }
     ]
@@ -8612,7 +8612,7 @@
      {
       "key": "jtr",
       "raw": "0.3506797125292225",
-      "text": "0.35 (no fire / bad sample)",
+      "text": "0.35 (may be going out)",
       "tone": "info"
      }
     ]
@@ -8622,20 +8622,20 @@
     "vals": {
      "o2": 20.2,
      "co2": 0.3,
-     "co": 550,
+     "co": 1550,
      "h2": 0
     },
     "readouts": [
      {
       "key": "def",
-      "raw": "0.852924999999999",
-      "text": "0.85 %",
+      "raw": "0.8264250000000004",
+      "text": "0.83 %",
       "tone": "info"
      },
      {
       "key": "gr",
-      "raw": "6.448398159275442",
-      "text": "6.45 %",
+      "raw": "18.755482953686048",
+      "text": "18.76 %",
       "tone": "crit"
      },
      {
@@ -8646,18 +8646,18 @@
      },
      {
       "key": "yr",
-      "raw": "35.17308086877514",
-      "text": "35.2 %",
+      "raw": "36.30093474906977",
+      "text": "36.3 %",
       "tone": "info"
      },
      {
       "key": "jtr",
-      "raw": "0.40009379488231717",
-      "text": "0.40 (methane burning)",
+      "raw": "0.5036754696433431",
+      "text": "0.50 (coal range)",
       "tone": "info"
      }
     ],
-    "goal": "GR ≥ 2 and 0.4 ≤ JTR ≤ 1.6",
+    "goal": "GR ≥ 2 and 0.5 ≤ JTR < 1",
     "goalMet": true
    }
   ]

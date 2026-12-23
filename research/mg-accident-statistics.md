@@ -23,6 +23,8 @@ Accessed 2026-12-03. Tier 1 statute only. Only the **reporting, recording and in
 | 11 | The inquiry identifies the hazardous condition that caused it | osh-rules-2026 | "along with identification of the hazardous condition" | r. 179(2) |
 | 12 | …and the persons it believes responsible | osh-rules-2026 | "identify the persons which the competent" | r. 179(2) |
 | 13 | The report has conclusive findings and recommendations to prevent recurrence | osh-rules-2026 | "recommendations" | r. 179(3) |
+| 14 | At signs of fire, everyone not needed to deal with it leaves the mine at once | cmr-2017 | "other than those whose presence in the mine is deemed necessary" | Reg. 138(1) |
+| 15 | A district found dangerous is cleared of people at once | cmr-2017 | "withdraw all persons from the mine or district" | Reg. 130(1) |
 
 ## Disagreements
 None.
@@ -37,3 +39,6 @@ DGMS annual accident statistics; ILO code of practice on recording and notificat
 
 ## Fact-check (independent subagent, 2026-12-03)
 Verdicts applied: scope and qualifiers added (wherever possible; coal mines; owner, agent and manager; immediately following), unsourced distractor rationale reworded. Only statutory number stated: 48 hours (in statutes.ts).
+
+## Audit fixes (2026-12-23)
+- A3-02: the fire and inrush screens withdraw people first, then report.

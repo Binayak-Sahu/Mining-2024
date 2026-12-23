@@ -35,13 +35,13 @@ export const U7L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "3 % is below the 5 % lower limit, so this mixture by itself cannot ignite.",
-      "In methane–air alone, below 5 % it cannot ignite, but experience shows mines need a large margin below that limit.",
-      "Not explosive does not mean safe. The margin to 5 % is small, and methane can build up in a layer at the roof.",
+      "In methane–air alone, below 5 % it cannot ignite, but experience shows mines need a large margin below that limit. At 3 % everyone still leaves.",
+      "Not explosive does not mean safe. In any coal mine, 3 % counts as gas detected: everyone leaves the place and it is fenced off.",
       "The upper limit is 15 %. 3 % is far below the lower limit.",
     ],
     hint: "Compare 3 % with both 5 % and the need for a safety margin.",
     concept: "Below LEL is not explosive, but a wide safety margin is still required",
-    src: ["niosh-ic9486-ch1"],
+    src: ["niosh-ic9486-ch1", "cmr-2017"],
   },
   {
     kind: "predict",
@@ -128,12 +128,12 @@ export const U7L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "1.25 % is well below 5 %, so neither number is in the explosive range.",
-      "The legal limit sits far below 5 %, matching the large safety margin the handbook calls for.",
-      "Work is governed by the statutory limits (1.25 % at any place, lower in return air), not by the 5 % explosive limit.",
+      "The legal limit sits far below 5 %, matching the large safety margin the handbook calls for. In Degree I and II mines people leave even earlier.",
+      "1.25 % is the legal ceiling. In Degree I and II mines people leave earlier: at 0.1 % and 0.5 %.",
       "Stoichiometric is about 9.4 %, deep inside the explosive range.",
     ],
     concept: "Statutory methane limits sit far below the LEL as a safety margin",
-    src: ["cmr-2017-153", "niosh-ic9486-ch1"],
+    src: ["cmr-2017-153", "cmr-2017", "niosh-ic9486-ch1"],
   },
   {
     kind: "situation",
@@ -145,11 +145,11 @@ export const U7L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "In methane–air alone that is true, but mines need a wide margin below 5 %. The legal limit sits far lower.",
-      "CMR 2017 allows inflammable gas up to 1.25 % at any place. 3 % is well over it, whatever the explosive limit says.",
+      "1.25 % is the most allowed at any place. At 3 % everyone leaves, the place is fenced, and nobody returns until it is found free of gas.",
       "15 % is where mixtures stop being explosive. Working limits sit far below even the 5 % lower limit.",
       "The upper limit is 15 %. 3 % sits below the lower limit, not above the upper one.",
     ],
     concept: "Statutory gas limits apply well below the LEL",
-    src: ["cmr-2017-153", "niosh-ic9486-ch1"],
+    src: ["cmr-2017-153", "cmr-2017", "niosh-ic9486-ch1"],
   },
 ];

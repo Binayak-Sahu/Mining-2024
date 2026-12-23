@@ -294,7 +294,7 @@ export const U6: Unit = {
           hotspots: [],
           drawers: [
             { q: "How did the Bureau of Mines study judge continuous haulage?", a: "On reliability above all, then on how much coal it can take in steady running and in surges, how simple it is, how far it reaches and how well it fits the layout. Capital and running cost, toughness against weight on floor and roof, service life, lump size and spillage also count." },
-            { q: "Why not rails on a steep drift?", a: "A wheel on a rail has little traction. Above about 3 % grade, the safety and efficiency of rail haulage suffer, so steeper roads call for a different haulage system." },
+            { q: "Why not locomotives on a steep drift?", a: "A wheel on a rail has little traction. Above about 3 % grade, the safety and efficiency of locomotive haulage suffer, and Indian coal-mine law forbids a locomotive on track beyond a set gradient. Below ground it also needs the Chief Inspector's written permission. On inclined roads ropes can haul the tubs instead, or another haulage system is used." },
             { q: "What must the manager write down?", a: "A code of transport rules suited to the machines and local conditions, sent to the Regional Inspector (who can order changes), handed to every driver, operator and official and posted in languages the workers understand. Any new machinery or operation also gets its own code of practice before it starts." },
           ],
           codex: {
@@ -305,7 +305,7 @@ export const U6: Unit = {
               "Shuttle cars: intermittent flow; about half the face cycle lost to car change",
               "Continuous haulage: up to about double output per shift for a successful system",
               "Haulage criteria: capacity (steady and surge), reach, flexibility, reliability, rugged but light, little spillage",
-              "Rail haulage: poor on grades above about 3 % (low wheel–rail traction); single track with passing tracks",
+              "Locomotive haulage: poor on grades above about 3 % (low wheel–rail traction), and forbidden in Indian coal mines beyond a set gradient; ropes haul on inclined roads; single track with passing tracks",
               "Transport deaths second only to roof falls in the US study; track-haulage deaths: collisions, run over or crushed, derailments, runaways",
               "Haulage roads: overhead and side clearance, shelter holes, smooth ribs, sound roof support",
               "India: code of transport rules; code of practice before new machinery",
@@ -316,7 +316,7 @@ export const U6: Unit = {
           flow: U6L1_S8_FLOW,
           flowSummary: [
             "Thick-seam longwall method choice weighs dip, thickness, coal properties, recovery and productivity.",
-            "Shuttle cars cost about half the face cycle; continuous haulage could give up to double the output, and rail suffers on grades above about 3 %.",
+            "Shuttle cars cost about half the face cycle; continuous haulage could give up to double the output, and locomotives suffer on grades above about 3 %.",
             "Haulage kills: clear roads and shelter holes, a written code of transport rules, and a code of practice before any new machinery.",
           ],
         },
@@ -389,7 +389,7 @@ export const U6: Unit = {
         {
           kind: "predict",
           title: "Bulkier goaf",
-          scenario: "A blocky roof bulks more on caving: k rises from 1.25 to 1.45.",
+          scenario: "The immediate roof changes to a weaker rock that breaks up small, so it bulks more on caving: k rises from 1.25 to 1.45.",
           sim: "u6-longwall",
           before: { k: 1.25 },
           after: { k: 1.45 },
@@ -855,7 +855,7 @@ export const U6: Unit = {
         question: "Shield utilisation…",
         options: ["Falls", "Rises above 100 % — shields overloaded", "Unchanged", "Halves"],
         answer: 1,
-        optionWhy: ["A stiffer, thicker main roof loads the shields more, not less.", "", "Demand changed with the roof, so utilisation cannot stay the same.", "Halving is the wrong direction entirely."],
+        optionWhy: ["A taller face leaves a bigger void, so more roof caves and loads the shields more, not less.", "", "The void grew: caving height m/(k − 1) goes from 10 m to 15 m, so utilisation cannot stay the same.", "Halving is the wrong direction entirely."],
         explain: "Required ≈ 723 t vs 600 t rating.",
         concept: "Height vs shield load",
       },
@@ -864,8 +864,17 @@ export const U6: Unit = {
         title: "Fire in the goaf, stowing proposed",
         alarm: "CO RISING — DEPILLARED PANEL",
         scenario: "CO is rising from a caved depillared panel adjoining a village; options include sealing and switching remaining extraction to hydraulic sand stowing.",
-        seconds: 40,
+        seconds: 45,
         phases: [
+          {
+            label: "First action",
+            prompt: "What comes before any stowing or sealing?",
+            options: [
+              { text: "Start the sand stowing at once with the full shift below", why: "The full shift would stay below ground with a fire." },
+              { text: "Withdraw everyone not needed to deal with the fire from the mine", correct: true, why: "At signs of a fire or heating, everyone whose presence is not needed to deal with it leaves the mine at once (Reg. 138(1))." },
+              { text: "Wait for a second CO reading before moving anyone", why: "The duty starts with the first sign that a heating may have begun." },
+            ],
+          },
           {
             label: "Engineering",
             prompt: "Why does stowing help both problems?",
@@ -875,7 +884,7 @@ export const U6: Unit = {
             ],
           },
         ],
-        debrief: "Method choice is also a fire and subsidence control.",
+        debrief: "People first, then the fire. Method choice is also a fire and subsidence control.",
         concept: "Stowing benefits",
       },
       {

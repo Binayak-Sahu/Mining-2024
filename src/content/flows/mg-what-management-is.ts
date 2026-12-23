@@ -1,10 +1,10 @@
 import type { MgmtFlow } from "../mgmtFlows";
 
-/** Management book stop, "What management is, and the schools behind it" (re-sourced in 17D). Taught from OpenStax Principles of Management ch. 1 and 3 only; no statutory claim. Every claim traces to research/mg-what-management-is.md. */
+/** Management book stop, "What management is, and the schools behind it" (re-sourced in 17D). Taught from OpenStax Principles of Management ch. 1 and 3, with Fayol's own five functions from Khanna (1999); no statutory claim. Every claim traces to research/mg-what-management-is.md. */
 export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
   topic: "What managers do and the main schools of management thought",
   summary: [
-    "Managers plan, organize, direct and control; much of their work is talking and listening, grouped by Mintzberg into interpersonal, informational and decisional roles.",
+    "Fayol's five: planning, organizing, commanding, coordinating, controlling. Later books list staffing and directing instead of commanding and coordinating. Much of a manager's work is talking and listening, grouped by Mintzberg into interpersonal, informational and decisional roles.",
     "Taylor, Fayol and Weber each sought logical systems at a different level of management; human relations later added attitudes and social factors.",
     "Systems thinkers saw firms as open to their environment; the contingency school held that no universal rules exist, and evidence-based management favours tested practice.",
   ],
@@ -13,25 +13,25 @@ export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
       kind: "predict",
       q: "Henri Fayol, a French mining executive, set out five functions of management. Which list is it?",
       options: [
-        "Planning, organizing, staffing, controlling, directing",
-        "Planning, budgeting, recruiting, reporting, auditing",
+        "Planning, organizing, commanding, coordinating, controlling",
+        "Planning, organizing, staffing, directing, controlling",
         "Forecasting, drilling, blasting, loading, transporting",
         "Selecting, training, timing, rewarding, promoting workers",
       ],
       answer: 0,
       why: [
-        "The source gives Fayol's five functions as planning, organizing, staffing, controlling and directing.",
-        "Fayol's functions describe what managers do day to day; they are not these accounting steps.",
+        "These are Fayol's own five: forecasting and planning, organizing, command, coordination and control.",
+        "This is the later textbook list. Staffing and directing are not in Fayol's own five.",
         "These are mining operations, not management functions.",
         "These are tools for managing workers, not Fayol's list of functions.",
       ],
       concept: "Fayol's five functions of management",
-      src: ["openstax-pom-ch3"],
+      src: ["khanna-1999"],
     },
     {
       kind: "explain",
-      text: "Managers carry out four kinds of work: planning, organizing, directing and controlling. Fayol, a French mining executive, listed five functions: planning, organizing, staffing, controlling and directing. He wanted to help top managers decide where their company is headed.",
-      src: ["openstax-pom-ch1", "openstax-pom-ch3"],
+      text: "Fayol, a French mining executive, listed five functions for top managers: forecasting and planning, organizing, commanding, coordinating and controlling. Later textbooks usually list planning, organizing, staffing, directing and controlling. Commanding and coordinating drop out; staffing and directing come in.",
+      src: ["khanna-1999", "kaku-2021", "openstax-pom-ch3"],
     },
     {
       kind: "explain",

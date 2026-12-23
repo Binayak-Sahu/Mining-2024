@@ -30,17 +30,17 @@ export const U5L4_FLOW: FlowScreen[] = [
   {
     kind: "nudge",
     sim: "u5-haul",
-    start: { gvw: 300, P: 1500, gr: 8, rr: 6 },
-    ask: "This 8 % ramp has a rutted surface (6 % rolling resistance) and the loaded truck crawls. Keep the grade at 8 % and get the speed back to 15 km/h or more.",
-    goal: (p, o) => p.gr === 8 && o.v >= 15,
+    start: { gvw: 300, P: 1500, gr: 6, rr: 6 },
+    ask: "This 6 % ramp is rutted, so the loaded truck makes only 13 km/h. Change only the road surface (see More controls) and reach 18 km/h.",
+    goal: (p, o) => p.gvw === 300 && p.P === 1500 && p.gr === 6 && o.v >= 18,
     after: "Only a firm, graded surface (about 2 %) gets there. The engine did not change: the road did.",
-    src: ["usbm-ofr114", "u5-nptel-vehicle"],
+    src: ["usbm-ofr114", "u5-nptel-vehicle", "gsr-976-2018"],
   },
   {
     kind: "explain",
-    text: "Power is force times speed, so with fixed power every extra per cent of resistance costs speed. A flatter ramp raises uphill speed and makes the descent safer: safety and output pull together. A Chief Inspector's general order sets the ramp standards.",
+    text: "Power is force times speed, so with fixed power every extra per cent of resistance costs speed. A flatter ramp raises uphill speed and makes the descent safer: safety and output pull together. Indian coal mines: no haul road steeper than 1 in 16.",
     visual: { focus: [1] },
-    src: ["u5-nptel-vehicle", "usbm-ic8758", "cmr-2017"],
+    src: ["u5-nptel-vehicle", "usbm-ic8758", "gsr-976-2018"],
   },
   {
     kind: "misconception",
@@ -70,8 +70,8 @@ export const U5L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Each lane leaves half the widest truck's width clear on each side: over 2 widths for one lane, about 3.5 for two. An edge berm stands at least the tyre's rolling radius high; a badly built berm can be worse than none.",
-    src: ["usbm-ic8758", "nptel-smt"],
+    text: "Indian coal-mine haul roads are one-way: the largest vehicle's width plus 5 m. If not practicable: at least 3 times the width plus 5 m. Roads above the surrounding ground need an edge wall at least as high as the largest tyre, not dumped mud.",
+    src: ["gsr-976-2018"],
   },
   {
     kind: "situation",
