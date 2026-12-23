@@ -70,7 +70,7 @@ export const U5L4_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Indian coal-mine haul roads are one-way: the largest vehicle's width plus 5 m. If not practicable: at least 3 times the width plus 5 m. Above the surrounding ground, the edge wall is at least the largest tyre's diameter; dumped mud does not count.",
+    text: "Indian coal-mine haul roads are one-way: the largest vehicle's width plus 5 m. If not practicable: at least 3 times the width plus 5 m. Roads above the surrounding ground need an edge wall at least as high as the largest tyre, not dumped mud.",
     src: ["gsr-976-2018"],
   },
   {

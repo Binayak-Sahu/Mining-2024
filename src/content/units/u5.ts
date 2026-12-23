@@ -548,9 +548,9 @@ export const U5: Unit = {
         {
           kind: "sim",
           title: "A 90 m dump that stands",
-          brief: "The plan needs ≥ 90 m of dump height on this site with ru = 0.1. Achieve FOS ≥ 1.3, the least the DGMS guidelines accept for any dump slope.",
+          brief: "The plan needs ≥ 90 m of dump height on this site with ru = 0.1. Keep the spoil's strength as it is (φ′ 32°, c′ 15 kPa) and achieve FOS ≥ 1.3, the least the DGMS guidelines accept for any dump slope.",
           sim: "u5-dump",
-          goal: { text: "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.3", test: (p, o) => o.Ht >= 90 && p.ru >= 0.1 && o.fos >= 1.3 },
+          goal: { text: "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.3", test: (p, o) => o.Ht >= 90 && p.ru >= 0.1 && p.phi === 32 && p.c === 15 && o.fos >= 1.3 },
           insight: "At 3 × 30 m, even 40 m berms fall just short of 1.3: use more, lower decks or a flatter face. Drainage keeps ru down. A steep, high single lift has the steepest overall slope of all. A permanent or long-standing dump needs more: FOS 1.5.",
           concept: "Dump geometry",
         },

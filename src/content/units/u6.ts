@@ -305,7 +305,7 @@ export const U6: Unit = {
               "Shuttle cars: intermittent flow; about half the face cycle lost to car change",
               "Continuous haulage: up to about double output per shift for a successful system",
               "Haulage criteria: capacity (steady and surge), reach, flexibility, reliability, rugged but light, little spillage",
-              "Locomotive haulage: poor on grades above about 3 % (low wheel–rail traction), and forbidden in India beyond a set gradient; ropes haul on inclined roads; single track with passing tracks",
+              "Locomotive haulage: poor on grades above about 3 % (low wheel–rail traction), and forbidden in coal mines beyond a set gradient; ropes haul on inclined roads; single track with passing tracks",
               "Transport deaths second only to roof falls in the US study; track-haulage deaths: collisions, run over or crushed, derailments, runaways",
               "Haulage roads: overhead and side clearance, shelter holes, smooth ribs, sound roof support",
               "India: code of transport rules; code of practice before new machinery",

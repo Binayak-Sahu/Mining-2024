@@ -96,7 +96,7 @@ export const U7L8_FLOW: FlowScreen[] = [
     why: [
       "Pumping copes with water already in the heading; it says nothing about what lies ahead.",
       "Waiting until shift end leaves the working running and the inspectors uninformed meanwhile.",
-      "Abnormal seepage stops the working at once. If the district is dangerous, everyone is withdrawn from it. The inspectors are told; only the Chief Inspector's written permission restarts it.",
+      "Bring everyone out of the heading, and out of the district if it is dangerous. The inspectors are told; only the Chief Inspector's written permission restarts work.",
       "Any advance, slow or not, still drives toward the source of the water.",
     ],
     concept: "Abnormal seepage stops the face",

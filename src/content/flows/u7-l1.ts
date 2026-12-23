@@ -128,8 +128,8 @@ export const U7L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "1.25 % is well below 5 %, so neither number is in the explosive range.",
-      "The legal limit sits far below 5 %, matching the large safety margin the handbook calls for. People leave even earlier, when gas is detected.",
-      "1.25 % is the legal ceiling. People leave earlier in most mines: at 0.1 % in Degree I and 0.5 % in Degree II.",
+      "The legal limit sits far below 5 %, matching the large safety margin the handbook calls for. In Degree I and II mines people leave even earlier.",
+      "1.25 % is the legal ceiling. In Degree I and II mines people leave earlier: at 0.1 % and 0.5 %.",
       "Stoichiometric is about 9.4 %, deep inside the explosive range.",
     ],
     concept: "Statutory methane limits sit far below the LEL as a safety margin",

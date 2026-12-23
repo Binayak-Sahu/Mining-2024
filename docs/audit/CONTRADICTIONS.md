@@ -2,6 +2,8 @@
 
 Covers runs A2, A3, A4, A6 and A7 (Units 10, 7, 6, 5 and the live Management stops), compared with each other and with Units 0, 1, 3, 4, 9, `statutes.ts` and the law books. Report only: nothing in the app was changed.
 
+**Update 2026-12-23:** X1 to X11 are all fixed (owner's approval), and so are the two "Needs Bink" points: Fayol's own five are Khanna's list, and the 50 ppm CO rule stays with the DGMS documents as its source. Still for the owner: those documents say "more than 50 ppm", the app's rule says "50 ppm or more".
+
 ## Real contradictions between units
 | No. | Subject | One place says | Another place says | Right | Finding |
 |---|---|---|---|---|---|

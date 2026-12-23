@@ -157,12 +157,12 @@ export const U10: Unit = {
           ],
           drawers: [
             { q: "Statutory air quality?", a: "CMR 2017 Reg. 153: air where persons work or pass must have at least 19 % oxygen and not more than 0.5 % CO₂; inflammable gas must not exceed 0.75 % in a district's return air or 1.25 % anywhere. Reg. 169: electricity is cut off if district gas exceeds 1.25 %. Reg. 166: gas counts as 'detected' at 0.1 % (Degree I), 0.5 % (Degree II) or 1.25 % (Degree III) — persons are then withdrawn from that place and it is fenced off." },
-            { q: "Statutory air quantity?", a: "CMR 2017 Reg. 153(2)(a): ventilation must deliver at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output. Reg. 153(2)(d): wet bulb may not exceed 33.5 °C, and above 30.5 °C the air velocity must be at least 1.0 m/s. CO: at most 50 ppm, and persons are withdrawn at 50 ppm or more. That figure comes from DGMS documents, each written for one case: blasting in opencast fire areas, diesel equipment below ground, and gas sensors that cut the power. The regulation gives no figure; it only bars noxious gas in a quantity likely to affect health." },
+            { q: "Statutory air quantity?", a: "CMR 2017 Reg. 153(2)(a): ventilation must deliver at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output. Reg. 153(2)(d): wet bulb may not exceed 33.5 °C, and above 30.5 °C the air velocity must be at least 1.0 m/s. CO: at most 50 ppm, and persons are withdrawn at 50 ppm or more. That figure comes from DGMS documents, each written for one case: blasting in opencast fire areas, diesel equipment below ground, and a suggested gas sensor that cuts the power. The regulation gives no figure; it only bars noxious gas in a quantity likely to affect health." },
           ],
           codex: {
             id: "u10-gassy",
             title: "Gassiness & air standards",
-            bullets: ["Degree I: ≤ 1 m³/t and ≤ 0.1 % in general body (CMR 2017 Reg. 2)", "Degree II: 1–10 m³/t or > 0.1 % in general body (Reg. 2)", "Degree III: > 10 m³/t in belowground workings (Reg. 2(1)(zc))", "O₂ ≥ 19 %, CO₂ ≤ 0.5 % (Reg. 153)", "CH₄ ≤ 0.75 % district return, ≤ 1.25 % anywhere (Reg. 153(2)(c))", "Power cut off if district gas > 1.25 % (Reg. 169)", "Gas 'detected' at 0.1 / 0.5 / 1.25 % by degree → withdraw & fence (Reg. 166)", "Quantity: max(6 m³/min per person in largest shift, 2.5 m³/min per t/day) (Reg. 153(2)(a))", "CO ≤ 50 ppm — withdraw persons at ≥ 50 ppm (DGMS documents; CMR 2017 gives no figure)"],
+            bullets: ["Degree I: ≤ 1 m³/t and ≤ 0.1 % in general body (CMR 2017 Reg. 2)", "Degree II: 1–10 m³/t or > 0.1 % in general body (Reg. 2)", "Degree III: > 10 m³/t in belowground workings (Reg. 2(1)(zc))", "O₂ ≥ 19 %, CO₂ ≤ 0.5 % (Reg. 153)", "CH₄ ≤ 0.75 % district return, ≤ 1.25 % anywhere (Reg. 153(2)(c))", "Power cut off if district gas > 1.25 % (Reg. 169)", "Gas 'detected' at 0.1 / 0.5 / 1.25 % by degree → withdraw & fence (Reg. 166)", "Quantity: max(6 m³/min per person in largest shift, 2.5 m³/min per t/day) (Reg. 153(2)(a))", "CO ≤ 50 ppm — withdraw persons at ≥ 50 ppm (DGMS documents, for particular cases; CMR 2017 gives no figure)"],
             formulas: [{ expr: "Q = max(6·N, 2.5·T) m³/min", meaning: "Minimum air quantity", vars: "N persons at one time · T tonnes/day" }],
             tags: ["gassiness", "CMR", "air standards"],
           },
@@ -515,7 +515,7 @@ export const U10: Unit = {
           brief: "The fire seat is 40 minutes' travel away and sealing needs heavy work. Plan for at least 20 minutes of working time.",
           sim: "u10-scba",
           goal: { text: "Heavy workload, 40 min travel, ≥ 20 min working time", test: (p, o) => p.work === 2 && p.travel === 40 && o.workTime >= 20 },
-          insight: "Heavy work and long travel consume most of a 4-hour-class set. Fresh-air bases advanced closer to the incident shorten travel — the biggest lever. The legal limit on time at work in a set still applies.",
+          insight: "Heavy work and long travel consume most of a 4-hour-class set. Fresh-air bases advanced closer to the incident shorten travel — the biggest lever. Check the whole time in the set, travel included, against the legal limit too.",
           concept: "Mission planning",
         },
         {

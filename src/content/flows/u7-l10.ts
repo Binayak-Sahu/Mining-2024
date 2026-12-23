@@ -38,7 +38,7 @@ export const U7L10_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Good practice is a bump test before each shift: a known gas strong enough to trip the alarm. It proves the key functions work. Calibration is separate, with a known methane–air mix. Indian law requires it at intervals the Chief Inspector specifies.",
+    text: "Good practice is a bump test before each shift: a known gas strong enough to trip the alarm. It proves the key functions work. Calibration is separate, with a known methane–air mix. Indian coal-mine law requires it at a specified interval.",
     src: ["niosh-ic9486-ch2", "cmr-2017"],
   },
   {
