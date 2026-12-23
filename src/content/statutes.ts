@@ -843,6 +843,15 @@ export const STATUTES: Statute[] = [
     verifiedBy: "text",
     note: "Underground only: do not use this scale for opencast mines. They have a separate scale in the same notification, based on average material handled. Statute gate L3, approved 2026-12-23.",
   },
+  {
+    id: "assistant-managers-opencast",
+    topic: "Duties & hours",
+    rule: "OPENCAST mines only. The number of assistant managers depends on average material handled (AMH): coal plus overburden per year, averaged over the three preceding financial years. There are six bands: up to 6, 18, 36, 60 and 100 million m³, and above 100. In the mine's band, add three parts: A, general-shift posts; B, posts needed in each shift or back shift; C, extra posts by AMH. Where haul roads exceed 10 km in total, haul road maintenance gets its own assistant manager, even where AMH does not exceed 36 million m³. Part A includes one for every 20 tonnes of explosives used per day, or part of it. At least 30 % of the scale must hold a First Class Manager's Certificate; one restricted to opencast counts. More are appointed to cover leave and rest.",
+    citation: "G.S.R. 640(E), 16-09-2025, \"Opencast mines\", PDF pp. 5–8 (under CMR 2017 Reg. 30)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Opencast only: underground mines have a separate scale based on monthly output (see assistant-managers). Read from the page images. Statute gate L4, approved 2026-12-23.",
+  },
 ];
 
 export const STATUS_LABEL: Record<StatuteStatus, string> = {
