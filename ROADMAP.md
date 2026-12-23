@@ -548,9 +548,29 @@ Goal (Bink): a mining graduate's knowledge from this app, without textbooks. Ful
   - **New scripts:** `audit:sim`, `golden:record`, `test:golden`, `scripts/shots-sims.mjs` (screenshots + live checks), `scripts/preview-sim.tsx` (dev preview). `audit:svg` reads each sim's viewBox and Figtree.
   - **Changes worth knowing:** u0-overburden's rule-of-thumb note moved from the drawing to the sim caption, and its working line to the formula line under the stage; the dragline sim's ground line and boom are paths so the lesson's dragline pin may sit on them; u6-cave ellipsoids are clipped to the ore column (the legacy drawing overflowed at long draw heights).
 
+## Course audit
+Full rules: `.claude/commands/audit.md` (`/audit`). An audit run changes no lesson, sim, statute or app code: it writes `docs/audit/<run>.md` and ticks its row here. Fixes need the owner's approval, by finding id.
+
+**Course audit checklist** (one run = the next unchecked row, then stop):
+- [ ] A1: Unit 0 beginner lessons (`u0-l2` to `u0-l9`) and `u6-l8`
+- [ ] A2: Unit 10 (safety and DGMS)
+- [ ] A3: Management stops that are live
+- [ ] A4: Unit 7, first half
+- [ ] A5: Unit 7, second half
+- [ ] A6: Unit 6 (except `u6-l8`)
+- [ ] A7: Unit 5
+- [ ] A8: Unit 3
+- [ ] A9: Units 1 and 2
+- [ ] A10: Unit 4 and `u0-l1`
+- [ ] A11: Unit 8
+- [ ] A12: Unit 9
+- [ ] A13: Law books (split by book if needed)
+- [ ] A14: Whole-course summary
+
 ## Run log
 | date (UTC) | run | outcome |
 |---|---|---|
+| 2026-12-23 | `/audit` command created (docs only); merged to `main` | `.claude/commands/audit.md` and the "Course audit" checklist (A1–A14) added. No app change. |
 | 2026-12-23 | Statute gate G75 (Bink): soft-ground benches, Reg. 106(4); merged to `main` | New `g75` in `statutes.ts` with the approved wording; `g30` narrowed to coal and other rock, citation without (4); both notes cross-refer and say mechanised opencast only, manual follows Reg. 105. No lesson, exam question or Reg. 105 number added (87 statutes; pool 1,278 usable, unchanged). **Gates:** validate 0 errors (quotes 3,612 found, 0 not found), reconcile: `g30` and `g75` all found, tsc, lint, build + base-path build, audit:svg 0/0/0/0, audit:sim 70/70, golden 70/70, touch 50/50, Codex statutes tab and `u0-l5` at 390×844 light + dark, Inspector byte-identical |
 | 2026-12-22 | Phase 21 follow-up (Bink): Unit 0 renamed, `u0-l5` benches corrected; merged to `main` | **Unit 0** is "Mining from Zero" with the approved short text, shown on the unit page (`UnitMap` shows `blurb` when title and short title are the same). Boss exam unchanged. **`u0-l5`:** Belkhari had four 9 m benches through "soil and rock", against CMR 2017 Reg. 106(4). Now 3 m of soft ground as one low, wide bench and 33 m of hard rock as 3 benches of 11 m (`mine.ts`); only rock is drilled and blasted; picture, pins, deeper text, viva and codex follow. `u0-l4` picture follows, its text and sum are unchanged; `u0-l9` agrees as it was. No new statutory number on screen; Reg. 106(4) wording is under "Statute gate: pending". **Length:** about 15 minutes for from-zero lessons (`sourced-flow`, `/phase21`). **Fact-checker:** changed claims checked, fixes sent back, 0 open. **Correction to the row below:** `test:golden` was 69/70, not passing; the shortened `u0-who` job names had not been re-recorded. Re-recorded now (text only). **Gates:** validate 0 errors (quotes 3,612 found, 0 not found), tsc, lint, build + base-path build, audit:svg 902 renders 0/0/0/0, audit:sim 70/70, golden 70/70, touch 50/50, `u0-l4`/`l5`/`l9` and Home, unit and board pages at 390×844 light + dark, Inspector byte-identical |
 | 2026-12-22 | Phase 21.1–21.5 in one go (asked by Bink); **Phase 21 complete**; merged to `main` | **New:** eight beginner lessons `u0-l2` to `u0-l9` before `u0-l1`, 8 simple pictures, fictional opencast mine Belkhari in `mine.ts`, `research/u0-l2.md` to `u0-l9.md`. **Fact-checker:** all eight, changed claims sent back, 0 unsupported left (examples fixed: a misread two-exits rule, blast re-entry wording, who may clear gas). **Design-reviewer:** once over all eight; fixed seam label, heap size, dark step edges, outline width, answer lengths, one brief. **Not changed (shared app parts):** pin-dim overlay corners in `SimStage`, wrapping word readouts, blind-spot picture below its text in `u0-l5` screen 10. **Coverage:** beginner lessons listed on their own, so exam tags are unchanged (1,278 usable). **Gates:** validate 0 errors (3,378 stages; quotes 3,608 found, 0 not found; clean clone 1,908 found + 1,700 kept, 0 lines lost versus `main`), tsc, lint, build + base-path build, audit:svg 902 renders 0/0/0/0, audit:sim 70/70, golden, touch 50/50, all eight walked at 390×844 light + dark, Inspector byte-identical on `u0-l8` (control run without it changes the file). No store, sync, service-worker, statute or dependency change |
