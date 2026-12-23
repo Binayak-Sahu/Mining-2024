@@ -57,7 +57,7 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A warning is given. Everyone within 500 m takes proper shelter, except the shotfirer, who fires the blast, and his helpers. Then explosive goes in. The blast turns solid rock into a loose heap. Nobody else enters until he has checked and declared it safe.",
+    text: "A warning is given. Everyone within 500 m takes proper shelter, except the shotfirer, who fires the blast, and his helpers. Explosive goes in. They shelter too, then fire. The blast leaves a loose heap. Others wait until he has checked and declared it safe.",
     visual: { params: { s: 3 } },
     src: ["u4-nptel-smt-db", "cmr-2017"],
   },

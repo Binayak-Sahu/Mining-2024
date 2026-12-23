@@ -10873,6 +10873,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Reg. 192(11)"
       },
       {
+        "excerpt": "properly drilled, charged and stemmed shot-hole",
+        "location": "Reg. 192(13)"
+      },
+      {
         "excerpt": "any other place situated on its return side",
         "location": "Reg. 201(1)"
       }

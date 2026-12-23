@@ -94,7 +94,7 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "At a blasted face (1), jobs repeat. Drill. Others shelter. Test for gas. If none, put in explosive, test again and fire. Let fumes clear. Before others enter, examine the roof, dress and support it where needed. Then load. The roof also needs permanent supports.",
+    text: "At a blasted face (1), jobs repeat. Drill. Others shelter. Test for gas. If none, put in explosive, plug the holes, test again, take shelter, fire. Let fumes clear. Before others enter, examine, dress and support the roof where needed. Load. Permanent supports are needed.",
     visual: { bigPins: true, focus: [3] },
     terms: ["face", "roof", "dressing"],
     deeper: [
