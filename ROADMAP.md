@@ -566,25 +566,29 @@ Goal (Bink): a mining graduate's knowledge from this app, without textbooks. Ful
 ## Course audit
 Full rules: `.claude/commands/audit.md` (`/audit`). An audit run changes no lesson, sim, statute or app code: it writes `docs/audit/<run>.md` and ticks its row here. Fixes need the owner's approval, by finding id.
 
-**Course audit checklist** (one run = the next unchecked row, then stop):
+**Course audit checklist** (run in waves, one agent per unit: "Superfast mode" in `CLAUDE.md`):
 - [x] A1: Unit 0 beginner lessons (`u0-l2` to `u0-l9`) and `u6-l8`
 - [ ] A2: Unit 10 (safety and DGMS)
 - [ ] A3: Management stops that are live
-- [ ] A4: Unit 7, first half
-- [ ] A5: Unit 7, second half
+- [ ] A4: Unit 7 (A5, its second half, is now part of A4: units are never split)
 - [ ] A6: Unit 6 (except `u6-l8`)
 - [ ] A7: Unit 5
 - [ ] A8: Unit 3
-- [ ] A9: Units 1 and 2
+- [ ] A9a: Unit 1
+- [ ] A9b: Unit 2
 - [ ] A10: Unit 4 and `u0-l1`
 - [ ] A11: Unit 8
 - [ ] A12: Unit 9
-- [ ] A13: Law books (split by book if needed)
+- [ ] A13a: Law book, CMR 2017
+- [ ] A13b: Law book, OSH Code 2020
+- [ ] A13c: Law book, OSH (Central) Rules 2026
+- [ ] A13d: Law book, Management
 - [ ] A14: Whole-course summary
 
 ## Run log
 | date (UTC) | run | outcome |
 |---|---|---|
+| 2026-12-23 | "Superfast mode" added (Bink; docs only); merged to `main` | `CLAUDE.md` and `.claude/commands/audit.md`: audits run in waves of up to 5 Opus agents, one whole unit each; building uses up to 4 Sonnet agents in worktrees; the lead plans, reviews and merges. Replaces "no subagents". Checklist: A5 joined to A4, A9 and A13 listed one unit or book per row. No app change. **Gates:** validate 0 errors (quotes 3,637 found, 0 not found), tsc, lint, base-path build. Not run: browser walk, touch suite, Inspector, audit:svg (docs only). |
 | 2026-12-23 | L4 statute applied (Bink); merged to `main` | `statutes.ts`: new `assistant-managers-opencast`, OPENCAST only, with the approved wording (fact-checked against pp. 5–8 before approval). No lesson, picture or saved key changed. Gates: validate 0 errors, tsc, lint, build + base-path build, touch 50/50, Codex at 390×844 light + dark (0 console errors, 0 overflow). |
 | 2026-12-23 | L3 statute + `u6-l8` split (Bink); merged to `main` | `statutes.ts`: new `assistant-managers`, UNDERGROUND only (L3 applied). L4 opencast scale proposed, not applied. `u6-l8` screen 7 split into "Firing safely" and "Going back in safely"; flow is now 15 screens + summary + viva, viva links moved with it, no stage or pin changed. **Saved progress:** the new screen has its own saved number (`savedAs`, `src/lib/flowKeys.ts`), so all 700 answer-key and stage-list lines are identical before and after; a review saved before the split opens the same question. **Fact-checker:** 2 partly, both fixed with its wording.  **Design-reviewer:** no blockers; the shared picture dimming (`SimStage`, 4.36:1) is still open. **Gates:** validate 0 errors (quotes 3,637 found, 0 not found), tsc, lint, build + base-path build, audit:svg 902 renders 0/0/0/0, audit:sim 70/70, golden 70/70, touch 50/50, `u6-l8` and Warmup at 390×844 light + dark (0 console errors, 0 overflow), Inspector byte-identical on `u0-l7`. |
 | 2026-12-23 | `/audit fix A1` (all 12 findings approved by Bink); merged to `main` | Lessons `u0-l2`, `l3`, `l5`, `l7`, `l8` and `u6-l8`: text, "Go deeper" sheets, Codex, viva, word list; pictures `u0-airflow` (side tunnel, fresh and used air) and `u6-bord` (stoppings and air bridge, `u6-l8` screen 8 only). No pin moved, no screen or stage added, no `statutes.ts` change. `sources/266204.pdf` renamed `GSR_640E_2025_Assistant_Manager_Scale.pdf` (+ `.txt`); L3 wording proposed under the statute gate. **Fact-checker:** two rounds, 1 wrong and 7 partly, all fixed (the last two with its own wording). **Design-reviewer:** 3 of 4 should-fix done; not done: labels on dimmed pictures measure 3.4:1, a shared app part (`SimStage` spotlight). **Gates:** validate 0 errors (quotes 3,637 found, 0 not found), tsc, lint, build + base-path build, audit:svg 902 renders 0/0/0/0, audit:sim 70/70, golden 70/70, touch 50/50, six lessons walked at 390×844 light + dark (0 console errors in the final walk, 0 overflow; one known #418 in an earlier walk), Inspector byte-identical on `u0-l7` with seeded progress. |

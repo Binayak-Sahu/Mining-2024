@@ -1,6 +1,6 @@
 ---
-description: Course audit — do the next unchecked run of the "Course audit" checklist (reports only, changes no lesson), or audit one unit, fix approved findings, or write the summary
-argument-hint: "[empty = next run | u10 | fix A1 | summary]"
+description: Course audit — finish the unchecked runs of the "Course audit" checklist in waves (reports only, changes no lesson), or audit one unit, fix approved findings, or write the summary
+argument-hint: "[empty = all unchecked runs | u10 | fix A1 | summary]"
 ---
 
 # /audit
@@ -8,14 +8,33 @@ argument-hint: "[empty = next run | u10 | fix A1 | summary]"
 Arguments for this run (may be empty): $ARGUMENTS
 
 Usage:
-- `/audit`: do the next unchecked run in the checklist, then stop
+- `/audit`: do every unchecked run in the checklist, in waves (Superfast mode below), then the summary, then stop
 - `/audit u10`: audit that unit now
 - `/audit fix A1`: fix the findings the owner has approved from that run
 - `/audit summary`: combine all finished runs into one page
 
-**Model:** Opus. **No subagents** for the audit itself: one reader must see every lesson in the run, to catch contradictions. If the session is not on Opus, say so and stop.
+**Model:** Opus, for the lead and for every audit agent. If the session is not on Opus, say so and stop.
 
 **An audit run changes no lesson, sim, statute or app code.** It only writes its report and ticks the checklist.
+
+## Superfast mode
+The general rules are in CLAUDE.md. For audits:
+
+**The lead** (this session) plans the waves, checks the findings, ticks `ROADMAP.md`, commits and merges. It never hands these off.
+
+**Audit agents**
+- Up to 5 Opus subagents per wave, one whole unit (or one whole law book) each. Never split a unit: one reader must see every lesson in it, to catch contradictions.
+- An agent follows this file from "Your role" to "Report", and writes only its own `docs/audit/<run>.md`. It does not run git, does not run commands that write into the repo (`npm run validate`, `build`, `extract:law`), and starts no agents of its own.
+- It saves its report as it goes. It returns its Dangerous and Wrong findings, verdicts, Part 4 score, and what it could not verify.
+
+**After each wave, the lead**
+1. Opens the source itself for every Dangerous and Wrong finding. If the source does not support a finding, drop it, or lower its severity. Keep the id, and record the reason under "Lead check" in that report.
+2. Looks for contradictions between units (and with earlier runs) and records them in `docs/audit/cross-unit.md`.
+3. Ticks the rows, adds a run-log row and commits.
+
+**Always**
+- If `strata-library` is not attached, list what could not be checked.
+- Accuracy beats speed. If usage is running out: save, commit, and say what is left.
 
 ## Your role
 Be a strict DGMS examiner, an experienced Indian mine manager, and a good teacher. Your job is to find what is wrong or weak, not to confirm that the work is good. Do not invent findings to look thorough: "no problems found" is a valid result for a lesson.
@@ -28,19 +47,19 @@ The ticks are kept in `ROADMAP.md` under "Course audit". This is the list of run
 - A1: Unit 0 beginner lessons (`u0-l2` to `u0-l9`) and `u6-l8`
 - A2: Unit 10 (safety and DGMS)
 - A3: Management stops that are live
-- A4: Unit 7, first half
-- A5: Unit 7, second half
+- A4: Unit 7 (whole; A5 was its second half and is now part of A4)
 - A6: Unit 6 (except `u6-l8`)
 - A7: Unit 5
 - A8: Unit 3
-- A9: Units 1 and 2
+- A9a: Unit 1
+- A9b: Unit 2
 - A10: Unit 4 and `u0-l1`
 - A11: Unit 8
 - A12: Unit 9
-- A13: Law books (split by book if needed)
+- A13: Law books, one agent per book: A13a CMR 2017, A13b OSH Code 2020, A13c OSH (Central) Rules 2026, A13d Management
 - A14: Whole-course summary
 
-If a run does not fit one session well, split it (A4a, A4b) rather than reading faster.
+Never split a unit. If one is too long to finish, save the report, say which lessons are left, and carry on later rather than reading faster.
 
 ## Before judging
 Read CLAUDE.md, the `sourced-flow` skill, `u6-l8` in full, and `docs/audit/` from earlier runs. Then read **every** lesson in the run completely, including quiz reasons, "Go deeper", viva, sims, tasks, boss exam and Codex, before writing the first finding.
@@ -106,21 +125,22 @@ Save as you go to `docs/audit/<run>.md`, so nothing is lost if the session stops
 
 This repo is public: do not paste long passages from the private books.
 
-Then tell the owner, in plain English and short:
+An agent stops here and returns its result to the lead. When all runs are done, the lead runs `/audit summary` and tells the owner, in plain English and short:
 1. Every **dangerous** and **wrong** finding, with the live link and screen number
-2. One table: lesson, verdict, main reason
-3. The Part 4 score and verdict, and the questions I could not answer after this unit
-4. The three most valuable improvements for this unit
+2. One table: lesson, verdict, main reason (point to the summary if it is long)
+3. The Part 4 score and verdict of each unit
+4. The most valuable improvements
 5. What you could not verify
 6. The ids you want approved for fixing, as one question
 
-Then stop. Do not fix anything, and do not start the next run.
+Then stop. Do not fix anything.
 
 ## /audit fix <run>
 - Fix only ids the owner approved in chat. "Fix all wrong ones" counts for that severity in that run only.
 - Follow CLAUDE.md and the `sourced-flow` skill. Source every changed claim. New or changed statute wording goes through the statute gate, even when approved here.
 - Never change stage order, stage count, lesson ids or existing hotspot positions to make a fix. If a fix needs that, stop and explain.
-- Send every changed claim to the `fact-checker` agent, then run all gates and merge as CLAUDE.md says.
+- Superfast mode applies: up to 4 Sonnet subagents, one lesson each, in separate worktrees; only the lead edits shared files and merges, one merge at a time.
+- Send every changed claim to the `fact-checker` agent, and send its fixes back to it. Then run all gates and merge as CLAUDE.md says.
 - Mark each id Fixed, or Not fixed with the reason, in the audit file.
 - **Upgrade** and **Rebuild** verdicts are not done here. They become a separate phase.
 

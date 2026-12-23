@@ -65,6 +65,26 @@ If any gate fails, push only the working branch and record what is broken in `RO
 
 **Always merge to `main` (Bink, 2026-11-28):** at the end of every run, once all gates pass, merge the working branch into `main` and push `main`, so the changes appear on the live site. No need to ask first. Record the merge in the `ROADMAP.md` run log.
 
+## Superfast mode (Bink, 2026-12-23)
+Opus is the lead: it plans, reviews and merges. These three are never handed to a subagent.
+
+**Audits (`/audit`)**
+- Waves of up to 5 Opus subagents, one whole unit each. Never split a unit.
+- Each agent writes only its own `docs/audit/<run>.md`. Audits change no lesson.
+- After each wave the lead opens the source for every Dangerous and Wrong finding and drops what the source does not support. Then the lead looks for contradictions between units, and commits.
+- If `strata-library` is not attached, list what could not be checked.
+
+**Building and fixing (only after Bink approves)**
+- Up to 4 Sonnet subagents, one lesson each, in separate worktrees.
+- Only the lead edits shared files: `statutes.ts`, `glossary.ts`, `references.ts`, `mine.ts`, the sims index, `tests/sims.golden.json`, `ROADMAP.md`.
+- The `fact-checker` checks every changed claim, and checks its fixes again.
+- One merge at a time, with the full gates before each. Read results in full, not only the last lines.
+
+**Limits**
+- Accuracy beats speed. If they conflict, slow down and tell Bink.
+- Statute wording always waits for Bink's approval (statute gate).
+- If usage is running out: save, commit, and say what is left.
+
 ## Working style
 - Run `date` at the start and at each checkpoint.
 - Commit at every checkpoint. Commit messages end with the session attribution lines.
