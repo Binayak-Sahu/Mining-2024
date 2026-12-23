@@ -94,7 +94,7 @@ export const U7L9_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "Finishing the hole keeps methane extraction work going while ventilation is disturbed.",
-      "Whenever normal ventilation is disturbed, all methane exploration or extraction work stops at once and waits until it is restored.",
+      "When normal ventilation is disturbed, methane exploration and extraction stop at once until it is restored. The crew then follows the approved standing orders for a fan stoppage, withdrawal included.",
       "More checks do not replace the stop the law requires.",
       "A slower drill is still extraction work while ventilation is disturbed.",
     ],

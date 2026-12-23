@@ -36,11 +36,13 @@ Accessed 2026-12-03. Tier 2 (open textbook) only. The old card text is stripped,
 | 23 | The contingency school's key statement is "it depends" | openstax-pom-ch3 | "it depends" | 3-7-contingency-and-system-management |
 | 24 | Before the contingency school, scholars sought the one best way of managing | openstax-pom-ch3 | "management scholars sought the one best way of managing" | 3-7-contingency-and-system-management |
 | 25 | Evidence-based management recommends practices that have been tested | openstax-pom-ch3 | "recommend managerial practices that have been tested" | 3-7-contingency-and-system-management |
+| 26 | Fayol's own five functions: forecasting and planning, organising, command, coordination, control | khanna-1999 | "Forecasting and planning … Command … Coordination, and … Control" | printed p. 15-14 |
+| 27 | Later textbook list: planning, organising, staffing, directing, controlling | kaku-2021 | "Staffing … Directing" | printed p. 361 |
 
 On screen: one verbatim quote per source: "these contacts are his work" (ch1, claim 4) and "it depends" (ch3, claim 23). Everything else is paraphrase.
 
 ## Disagreements
-None. Note the book gives two lists: four responsibilities (planning, organizing, directing, controlling; ch. 1) and Fayol's five functions (adds staffing; ch. 3). Both are taught as what the source says.
+See "Audit fixes (2026-12-23)" for Fayol's list. The OpenStax book gives two lists: four responsibilities (planning, organizing, directing, controlling; ch. 1) and Fayol's five functions (adds staffing; ch. 3). Only the second question, whose list is Fayol's, was changed.
 
 ## Dropped (no source in these two files)
 - Any claim about Indian mining management practice, the Mines Act or statutory manager duties (no Tier 1 text used here).
@@ -49,3 +51,7 @@ None. Note the book gives two lists: four responsibilities (planning, organizing
 
 ## Further reading (tier 3, not cited)
 Mintzberg, The Nature of Managerial Work; Fayol, General and Industrial Management; Weber, The Theory of Social and Economic Organization.
+
+## Audit fixes (2026-12-23)
+- A3-01, decided by Bink: Khanna's five are taught as Fayol's own list; staffing and directing as the later textbook list.
+- **Disagreement:** OpenStax ch. 3 (claim 13) credits planning, organizing, staffing, controlling and directing to Fayol. Khanna and Kaku do not. Claim 13 is no longer taught.

@@ -8,13 +8,13 @@ export const U7L10_FLOW: FlowScreen[] = [
     options: ["The gas may be above the sensor's range", "The gas may be thinning out up there", "The detector may need a fresh bump test", "The cavity may be safe below 5 % methane"],
     answer: 0,
     why: [
-      "Above about 8 % methane, catalytic sensors can read up fast and then decline or wander: a tip-off to possibly explosive gas.",
+      "Above about 8 % methane, catalytic sensors can jump up, then fall or wander: a tip-off to possibly explosive gas. Leave at once, and report it.",
       "The reading jumped before it fell, which is not what a steadily clearing pocket gives.",
       "A bump test is a routine pre-shift check; it does not explain this reading pattern.",
       "The falling number cannot be trusted here, so it says nothing about being below 5 %.",
     ],
     concept: "Catalytic sensors mislead above 8 %",
-    src: ["niosh-ic9486-ch1", "niosh-ic9486-ch2"],
+    src: ["niosh-ic9486-ch1", "niosh-ic9486-ch2", "cmr-2017"],
   },
   {
     kind: "explain",
@@ -38,8 +38,8 @@ export const U7L10_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Before each shift, a bump test exposes the detector to a known gas strong enough to trip its alarm. It proves the key functions work. Calibration is separate: a known methane–air mix, done periodically. A gas other than the calibration gas can give large errors.",
-    src: ["niosh-ic9486-ch2"],
+    text: "Good practice is a bump test before each shift: a known gas strong enough to trip the alarm. It proves the key functions work. Calibration is separate, with a known methane–air mix. Indian law requires it at intervals the Chief Inspector specifies.",
+    src: ["niosh-ic9486-ch2", "cmr-2017"],
   },
   {
     kind: "misconception",

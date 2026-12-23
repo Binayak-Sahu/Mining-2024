@@ -41,7 +41,7 @@ export const U10: Unit = {
             { x: 385, y: 150, title: "Duty card", body: "Select each position to see its core statutory role." },
           ],
           drawers: [
-            { q: "Why can't the agent overrule the manager on safety?", a: "The manager holds the statutory competency certificate and the duty for safe operation. Instructions from the owner or agent that would contravene the regulations must not be followed; the manager must record such instructions and the law holds interfering superiors liable." },
+            { q: "Why can't the agent overrule the manager on safety?", a: "The manager holds the statutory competency certificate and the duty for safe operation. An instruction that would break the regulations is not followed. The owner or agent must confirm any instruction to the manager in writing at once and, except in an emergency, may instruct the manager's staff on their statutory duties only through the manager (OSH Code s. 67)." },
             { q: "Vicarious liability?", a: "Owner, agent and manager can be held responsible for contraventions by persons under them unless they prove they took all reasonable steps (due diligence) to prevent them." },
             { q: "Hours and age (OSH Code)?", a: "At most 8 hours a day (s. 25) and 48 a week (Rules r. 64); below-ground hours as notified by the Centre; no one under 18 in any mine, apprentices/trainees of 16+ under supervision excepted (s. 70)." },
             { q: "Where is the full law?", a: "In the Law books: the OSH Code 2020, CMR 2017 and the OSH (Central) Rules 2026, stop by stop, with the exact Gazette text of every section in the Codex Law Library. This lesson ends with links to the stops it summarises." },
@@ -68,10 +68,10 @@ export const U10: Unit = {
           title: "Agent vs manager",
           scenario: "The agent instructs the manager to postpone roof-support work in a district to meet a dispatch target.",
           question: "What does the law expect?",
-          options: ["Manager complies — the agent represents the owner", "Manager must not comply with an instruction contravening the regulations; support work proceeds and the instruction is recorded", "Manager resigns", "Overman decides"],
+          options: ["Manager complies — the agent represents the owner", "Manager must not comply with an instruction contravening the regulations; support work goes ahead", "Manager resigns", "Overman decides"],
           answer: 1,
-          optionWhy: ["Statutory duties sit with the manager personally and cannot be delegated away by an agent's instruction.", "", "Resigning walks away from the duty to keep the mine safe; the law expects the manager to refuse and record the instruction.", "The overman acts under the manager; he cannot override the regulations either."],
-          explain: "Statutory duties cannot be overridden by commercial instructions; interfering superiors share liability.",
+          optionWhy: ["Statutory duties sit with the manager personally and cannot be delegated away by an agent's instruction.", "", "Resigning walks away from the duty to keep the mine safe; the law expects the manager to refuse the instruction and carry on with the support work.", "The overman acts under the manager; he cannot override the regulations either."],
+          explain: "A dispatch target does not cancel a statutory duty. The agent must also confirm the instruction in writing at once (OSH Code s. 67(2)), so there is a record of who asked for what.",
           concept: "Manager's statutory authority",
         },
         {
@@ -146,7 +146,7 @@ export const U10: Unit = {
           lines: [
             "Two seams, same coal: one gives off a little methane, the other a lot, and they are run under different rulebooks.",
             "Coal seams are classified into Degree I, II or III by the rate of methane emission per tonne of coal and the inflammable gas in the general body of air.",
-            "Higher degrees bring stricter requirements: flameproof or intrinsically safe apparatus, permitted explosives, more frequent and continuous gas monitoring.",
+            "Permitted explosives are the rule below ground at every degree. Degree II and III need permitted sheathed ones, or others equally safe, plus flameproof or intrinsically safe apparatus and closer gas monitoring.",
           ],
           sim: "u10-gassy",
           hotspots: [
@@ -157,12 +157,12 @@ export const U10: Unit = {
           ],
           drawers: [
             { q: "Statutory air quality?", a: "CMR 2017 Reg. 153: air where persons work or pass must have at least 19 % oxygen and not more than 0.5 % CO₂; inflammable gas must not exceed 0.75 % in a district's return air or 1.25 % anywhere. Reg. 169: electricity is cut off if district gas exceeds 1.25 %. Reg. 166: gas counts as 'detected' at 0.1 % (Degree I), 0.5 % (Degree II) or 1.25 % (Degree III) — persons are then withdrawn from that place and it is fenced off." },
-            { q: "Statutory air quantity?", a: "CMR 2017 Reg. 153(2)(a): ventilation must deliver at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output. Reg. 153(2)(d): wet bulb may not exceed 33.5 °C, and above 30.5 °C the air velocity must be at least 1.0 m/s. CO is held below 50 ppm — persons are withdrawn at 50 ppm or more." },
+            { q: "Statutory air quantity?", a: "CMR 2017 Reg. 153(2)(a): ventilation must deliver at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output. Reg. 153(2)(d): wet bulb may not exceed 33.5 °C, and above 30.5 °C the air velocity must be at least 1.0 m/s. CO is held below 50 ppm and persons are withdrawn at 50 ppm or more: that figure comes from DGMS documents. The regulation itself gives none; it only bars any noxious gas in a quantity likely to affect health." },
           ],
           codex: {
             id: "u10-gassy",
             title: "Gassiness & air standards",
-            bullets: ["Degree I: ≤ 1 m³/t and ≤ 0.1 % in general body (CMR 2017 Reg. 2)", "Degree II: 1–10 m³/t or > 0.1 % in general body (Reg. 2)", "Degree III: > 10 m³/t in belowground workings (Reg. 2(1)(zc))", "O₂ ≥ 19 %, CO₂ ≤ 0.5 % (Reg. 153)", "CH₄ ≤ 0.75 % district return, ≤ 1.25 % anywhere (Reg. 153(2)(c))", "Power cut off if district gas > 1.25 % (Reg. 169)", "Gas 'detected' at 0.1 / 0.5 / 1.25 % by degree → withdraw & fence (Reg. 166)", "Quantity: max(6 m³/min per person in largest shift, 2.5 m³/min per t/day) (Reg. 153(2)(a))", "CO ≤ 50 ppm — withdraw persons at ≥ 50 ppm (CMR 2017 & DGMS circulars)"],
+            bullets: ["Degree I: ≤ 1 m³/t and ≤ 0.1 % in general body (CMR 2017 Reg. 2)", "Degree II: 1–10 m³/t or > 0.1 % in general body (Reg. 2)", "Degree III: > 10 m³/t in belowground workings (Reg. 2(1)(zc))", "O₂ ≥ 19 %, CO₂ ≤ 0.5 % (Reg. 153)", "CH₄ ≤ 0.75 % district return, ≤ 1.25 % anywhere (Reg. 153(2)(c))", "Power cut off if district gas > 1.25 % (Reg. 169)", "Gas 'detected' at 0.1 / 0.5 / 1.25 % by degree → withdraw & fence (Reg. 166)", "Quantity: max(6 m³/min per person in largest shift, 2.5 m³/min per t/day) (Reg. 153(2)(a))", "CO ≤ 50 ppm — withdraw persons at ≥ 50 ppm (DGMS documents; CMR 2017 gives no figure)"],
             formulas: [{ expr: "Q = max(6·N, 2.5·T) m³/min", meaning: "Minimum air quantity", vars: "N persons at one time · T tonnes/day" }],
             tags: ["gassiness", "CMR", "air standards"],
           },
@@ -238,7 +238,7 @@ export const U10: Unit = {
               label: "Statutory action",
               prompt: "What must happen?",
               options: [
-                { text: "Report to DGMS for reclassification, and immediately apply Degree II precautions — remove/replace non-FLP apparatus, use permitted explosives, intensify gas testing", correct: true, why: "Precautions follow the actual hazard; classification must be notified." },
+                { text: "Report to DGMS for reclassification, and immediately apply Degree II precautions — withdraw non-FLP apparatus, use only permitted sheathed explosives or others equally safe, test for gas more often", correct: true, why: "Precautions follow the actual hazard; classification must be notified. Permitted explosives were already needed at Degree I; Degree II asks for sheathed or equally safe ones (Reg. 198)." },
                 { text: "Continue until the next annual review", why: "Exposes persons to an unmanaged ignition risk." },
                 { text: "Increase production to finish the seam quickly", why: "Irrelevant to compliance." },
               ],
@@ -310,7 +310,7 @@ export const U10: Unit = {
           question: "Residual risk band?",
           options: ["Low", "Medium", "Still High (16)", "Eliminated"],
           answer: 2,
-          optionWhy: ["PPE and training cannot make a 4 × 4 risk low; likelihood is unchanged.", "Medium would need likelihood or consequence to fall two steps; PPE trims consequence by one at best.", "", "Elimination is the top of the hierarchy; this control sits at the bottom."],
+          optionWhy: ["PPE cannot make a 4 × 4 risk low; likelihood is unchanged.", "Medium would need likelihood or consequence to fall three steps; PPE trims consequence by one at best.", "", "Elimination is the top of the hierarchy; this control sits at the bottom."],
           explain: "Consequence drops one step at best; likelihood is untouched.",
           concept: "PPE limits",
         },
@@ -481,8 +481,8 @@ export const U10: Unit = {
           kind: "theory",
           title: "A rescuer's mission is measured in litres of oxygen",
           lines: [
-            "A rescue team's limit is not courage but litres of oxygen; the turn-back point is set before they go in.",
-            "Closed-circuit breathing apparatus recycles exhaled air: an alkali canister absorbs CO₂ and a cylinder adds the oxygen the body consumes — about 1 L/min at rest, 3 L/min or more in heavy work.",
+            "A rescue team's limit is not courage but litres of oxygen, and the turn-back point is set before they go in. The law also limits how long anyone may stay at work in a set, however much oxygen is left.",
+            "Closed-circuit breathing apparatus recycles exhaled air: an alkali canister absorbs CO₂ and a cylinder adds the oxygen the body consumes: about 0.3 L/min sitting still, several times more in heavy work.",
             "Duration therefore depends on workload; teams plan travel, work and a reserve, and turn back at a calculated gauge pressure.",
           ],
           sim: "u10-scba",
@@ -501,7 +501,7 @@ export const U10: Unit = {
           codex: {
             id: "u10-rescue",
             title: "Rescue & breathing apparatus",
-            bullets: ["O₂ use ≈ 1 L/min rest → 3 L/min+ heavy work", "Duration = V × P / consumption", "Turn-around = return O₂ / V + reserve", "CO₂ absorbed by alkali (LiOH/soda lime)", "KO₂ self-rescuers generate O₂ from breath", "CO casualty: fresh air + oxygen, CPR if needed", "OSH (Central) Rules 2026: stations, rooms, trained persons"],
+            bullets: ["O₂ use ≈ 0.3 L/min sitting still; several times more in heavy work", "Duration = V × P / consumption, but time at work in a set has a legal limit too (OSH (Central) Rules 2026 r. 151(7))", "Turn-around = return O₂ / V + reserve", "CO₂ absorbed by alkali (LiOH/soda lime)", "KO₂ self-rescuers generate O₂ from breath", "CO casualty: fresh air + oxygen, CPR if needed", "OSH (Central) Rules 2026: stations, rooms, trained persons"],
             formulas: [
               { expr: "t = V·P / q", meaning: "Apparatus duration (min)", vars: "V L · P bar · q L/min" },
               { expr: "4KO₂ + 2CO₂ → 2K₂CO₃ + 3O₂", meaning: "Self-rescuer oxygen generation" },
@@ -515,7 +515,7 @@ export const U10: Unit = {
           brief: "The fire seat is 40 minutes' travel away and sealing needs heavy work. Plan for at least 20 minutes of working time.",
           sim: "u10-scba",
           goal: { text: "Heavy workload, 40 min travel, ≥ 20 min working time", test: (p, o) => p.work === 2 && p.travel === 40 && o.workTime >= 20 },
-          insight: "Heavy work and long travel consume most of a 4-hour-class set. Fresh-air bases advanced closer to the incident shorten travel — the biggest lever.",
+          insight: "Heavy work and long travel consume most of a 4-hour-class set. Fresh-air bases advanced closer to the incident shorten travel — the biggest lever. The legal limit on time at work in a set still applies.",
           concept: "Mission planning",
         },
         {

@@ -1505,7 +1505,7 @@ export const REFS: Record<string, Reference> = {
     accessed: "2026-12-22",
     tier: 1,
     licence: "govt-India",
-    where: "Conditions (6), (8) and (11): edge walls, no walkers, drainage",
+    where: "Conditions (3), (5), (6), (8) and (11): widths, gradient, edge walls, no walkers, drainage",
   },
   // Phase 21, u0-l6
   "msha-hsa-1999": {
@@ -1598,6 +1598,16 @@ export const REFS: Record<string, Reference> = {
     accessed: "2026-12-22",
     tier: 2,
     licence: "copyright",
-    where: "p. 177: level gallery, dip gallery; p. 477: old pillars dug by opencast mines",
+    where: "p. 177: level gallery, dip gallery; p. 361: functions of management; p. 477: old pillars dug by opencast mines",
+  },
+  "khanna-1999": {
+    title: "Industrial Engineering and Management (1999)",
+    author: "O.P. Khanna",
+    publisher: "Dhanpat Rai Publications (owner's private library copy)",
+    url: "https://github.com/Binayak-Sahu/strata-library",
+    accessed: "2026-12-23",
+    tier: 2,
+    licence: "copyright",
+    where: "p. 15-14: Fayol's own list of management functions",
   },
 };

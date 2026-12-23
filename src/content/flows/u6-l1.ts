@@ -66,26 +66,26 @@ export const U6L1_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "Roof that bridges a large extracted area without caving is safe roof.",
-    truth: "The bridging only lasts until the pressure arch breaks down; then the remnants under it can collapse at once, and one such collapse blew out 26 stoppings. Indian rules ask for as little un-collapsed roof as possible, mindful of air blast.",
+    truth: "The bridging only lasts until the pressure arch breaks down; then the remnants under it can collapse at once, and one such collapse blew out 26 stoppings. Plan against it from the start: full extraction, or barriers of unsplit pillars.",
     src: ["chase-mark-1997", "cmr-2017"],
   },
   {
     kind: "check",
-    q: "A depillaring panel lies under thick massive sandstone, and the goaf has not caved for weeks. Which response fits both the research and the regulations?",
+    q: "A depillaring panel lies under thick massive sandstone, and the goaf has not caved for weeks. What do the regulations ask for?",
     options: [
       "Split the remaining pillars into thin fenders",
       "Slow the extraction so the roof can settle",
-      "Extract fully; induce caving if it still hangs",
+      "Withdraw people, then bring the goaf down",
       "Leave the area as it is and seal it off",
     ],
     answer: 2,
     why: [
       "Fenders left in the goaf help the roof bridge, and in one case about a hundred of them collapsed at once when the arch broke.",
       "Operators found that a slow or idle pillar line lets normally stable pillars take weight.",
-      "Full extraction cuts the roof's bridging; if it still does not break, caving can be induced with explosives, and the rules want the goaf brought down regularly.",
+      "People come out of the danger first. Then the goaf is brought down: the rules want as little un-collapsed roof as possible, mindful of air blast.",
       "Sealing does not shrink the hanging span; the bridged load can still come down at once.",
     ],
-    concept: "Keep the un-collapsed area small",
+    concept: "People out first, then bring the goaf down",
     src: ["chase-mark-1997", "cmr-2017"],
   },
   {

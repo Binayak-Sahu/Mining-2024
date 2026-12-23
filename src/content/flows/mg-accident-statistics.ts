@@ -1,6 +1,6 @@
 import type { MgmtFlow } from "../mgmtFlows";
 
-/** Management book stop 21, "Accident statistics, costs and investigation" (re-sourced in 17D.2). Only reporting, recording and inquiry are taught; rate formulas have no source. Every claim traces to research/mg-accident-statistics.md. */
+/** Management book stop 21, "Accident statistics, costs and investigation" (re-sourced in 17D.2). Only reporting, recording and inquiry are taught; rate formulas have no source. Where an event is still running, people leave first (CMR 2017). Every claim traces to research/mg-accident-statistics.md. */
 export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
   topic: "Reporting, recording and inquiry",
   summary: [
@@ -15,13 +15,13 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
       options: ["Yes, as a dangerous occurrence, even with no injury", "No, only accidents that injure someone are reportable", "Only if the fire burns for longer than a full shift", "Only if the Inspector asks for a report later"],
       answer: 0,
       why: [
-        "OSH (Central) Rules 2026, rule 7(3) and (4): dangerous occurrences, including spontaneous heating or outbreak of fire or smoke in below-ground mines, are reported whether or not they cause injury.",
+        "People not needed for the fire leave first (CMR Reg. 138(1)). Then it is reported: rule 7(4) lists fire or smoke below ground, injury or not.",
         "Dangerous occurrences are reportable whether or not they cause bodily injury.",
         "The rule sets no duration condition for the listed occurrences.",
         "The duty to report falls on the employer without being asked.",
       ],
       concept: "Dangerous occurrences are reported without injury",
-      src: ["osh-rules-2026"],
+      src: ["osh-rules-2026", "cmr-2017"],
     },
     {
       kind: "explain",
@@ -71,20 +71,20 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
       claimBy: "The shift in-charge",
       claim: "No one was hurt, so there is nothing to report outside the mine.",
       options: [
-        "Report it: an inrush of water is a listed dangerous occurrence",
+        "Withdraw the people, then report it: an inrush is a listed occurrence",
         "Agree: no injury, so only the shift book is needed",
         "Wait and see whether the pumps keep coping before deciding",
         "Report it only if production is lost for a full shift",
       ],
       answer: 0,
       why: [
-        "Rule 7(4)(ix) lists an eruption or inrush of water or other liquid matter in mines as a dangerous occurrence, reportable whether or not anyone is injured.",
+        "A dangerous district is cleared of people at once (CMR Reg. 130(1)). Then rule 7(4)(ix) makes an inrush of water reportable, whether or not anyone is injured.",
         "The Rules make the listed occurrences reportable regardless of injury.",
         "The listed occurrence is reportable when it happens, whatever the pumps do afterwards.",
         "The rule sets no production-loss condition.",
       ],
-      concept: "An inrush of water is a reportable dangerous occurrence",
-      src: ["osh-rules-2026"],
+      concept: "Inrush: people out first, then report it",
+      src: ["osh-rules-2026", "cmr-2017"],
     },
     {
       kind: "check",
