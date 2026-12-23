@@ -79,7 +79,7 @@ src/
     index.ts              Registry: UNITS, getLesson, getUnit, getSim, allLessons, allCodex
     units/u0.ts … u10.ts  Lesson content (stages, hotspots, codex sheets)
     sims/u0.tsx … u10.tsx, phase6.tsx   The 61 SimDefs; sims/index.ts exports ALL_SIMS
-    statutes.ts           19-rule statute register (status, citation, verifiedBy)
+    statutes.ts           87-rule statute register (status, citation, verifiedBy)
   lib/
     types.ts              Domain types (Stage union, SimDef, SimHandle, CodexEntry, …)
     store.ts              Progress store (zustand persist)

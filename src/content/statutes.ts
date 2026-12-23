@@ -495,11 +495,20 @@ export const STATUTES: Statute[] = [
   {
     id: "g30",
     topic: "Workings & support",
-    rule: "Mechanised opencast: method of working, ultimate pit slope, dump slope and slope monitoring designed by a scientific study kept at the mine; owner, agent and manager comply; in coal and rock, bench height not more than the digging height or reach of the machine; bench width by the widest machine, dumper width and bench height, whichever is more; the Chief Inspector may require or permit otherwise by written order.",
-    citation: "CMR 2017 Reg. 106(2)–(6)",
+    rule: "Mechanised opencast: method of working, ultimate pit slope, dump slope and slope monitoring designed by a scientific study kept at the mine; owner, agent and manager comply; in coal and in rock other than soft ground, bench height not more than the digging height or reach of the machine; bench width by the widest machine, dumper width and bench height, whichever is more; the Chief Inspector may require or permit otherwise by written order.",
+    citation: "CMR 2017 Reg. 106(2)–(3), (5)–(6)",
     status: "verified",
     verifiedBy: "text",
-    note: "Statute gate G30, approved 2026-12-14; text-checked in the 18.0 review pack.",
+    note: "Mechanised opencast only; manual opencast workings follow Reg. 105. Benches in soft ground (soil, clay, gravel and similar) have their own rule: see the entry for Reg. 106(4). Statute gate G30, approved 2026-12-14; narrowed 2026-12-23, when Reg. 106(4) got its own entry.",
+  },
+  {
+    id: "g75",
+    topic: "Workings & support",
+    rule: "Mechanised opencast, overburden of alluvial soil, morum, gravel, clay, debris or similar ground: bench height not more than 3 m, bench width at least three times the height; the Chief Inspector may require or permit otherwise by written order, subject to conditions specified in it.",
+    citation: "CMR 2017 Reg. 106(4) and (6)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Mechanised opencast only. Do not use these limits for manual opencast workings: Reg. 105 has different ones. Benches in coal and in other rock: see the entry for Reg. 106(2)–(3), (5)–(6). Statute gate G75, approved 2026-12-23.",
   },
   {
     id: "g31",
