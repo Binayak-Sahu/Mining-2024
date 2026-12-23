@@ -293,6 +293,8 @@ for (const u of UNITS) {
           break;
         case "swipe":
           if (s.cards.length < 3) fail(`${at}: swipe needs ≥ 3 cards`);
+          // The calm drill (no clock) is a trial on u0-l2 only (Bink, 2026-12-23).
+          if (s.seconds === undefined && l.id !== "u0-l2") fail(`${at}: swipe needs seconds`);
           if (s.cards.some((c) => c.deeper) && !l.stages.some((x) => x.kind === "theory" && x.flow?.some((f) => f.kind === "explain" && f.deeper?.length))) fail(`${at}: a "Deeper" card needs a "Go deeper" sheet in the lesson`);
           break;
         case "order":

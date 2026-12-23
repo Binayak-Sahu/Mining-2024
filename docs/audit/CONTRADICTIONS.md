@@ -10,7 +10,7 @@ Covers runs A2, A3, A4, A6 and A7 (Units 10, 7, 6, 5 and the live Management sto
 | X3 | Abandoned | `u5-l8`: a temporary stop | CMR law book: no intention of working again; `u9-l7` and `u7-l8` also use it for good | CMR Reg. 2(1)(a) | A7-06 |
 | X4 | Hanging wall and footwall | `u6-l3` picture: footwall drawn above the vein | `u1-l4`: the block above is the hanging wall | `u1-l4` | A6-03 |
 | X5 | Water breaking in | `mg-accident-statistics` screen 7: "Report it", people not mentioned | `u7-l7` emergency: warn and withdraw people, then report | `u7-l7` | A3-02 (Unclear) |
-| X6 | CO rising from a caved panel | `u6-boss`: only asks why stowing helps; people not mentioned | `u7-l5` screen 12: at smoke, everyone not needed is withdrawn | A gap, not a false statement: add people first | New, Unclear |
+| X6 | CO rising from a caved panel | `u6-boss`: only asks why stowing helps; people not mentioned | `u7-l5` last theory screen: at smoke, everyone not needed is withdrawn | A gap, not a false statement: add people first | New, Unclear |
 
 ## Contradictions inside one unit
 | No. | Subject | The clash | Right | Finding |
