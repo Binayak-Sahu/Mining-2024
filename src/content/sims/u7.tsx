@@ -465,7 +465,7 @@ export const sponcomSim: SimDef = {
     { key: "gr", label: "Graham's ratio", unit: "%", digits: 2, tone: (_, o) => (["ok", "warn", "crit", "crit"] as const)[Math.max(0, o.grc)] ?? "info" },
     { key: "grc", label: "Interpretation (GR)", format: (v) => (v < 0 ? "No O₂ deficiency — ratio invalid" : ["Normal (< 0.5)", "Heating — investigate (0.5–1)", "Serious heating (1–2)", "Active fire likely (> 2)"][v]), tone: (v) => (v <= 0 ? "ok" : v === 1 ? "warn" : "crit") },
     { key: "yr", label: "Young's ratio CO₂/def", unit: "%", digits: 1 },
-    { key: "jtr", label: "Jones–Trickett ratio", digits: 2, format: (v) => (!Number.isFinite(v) ? "—" : v < 0.5 ? `${v.toFixed(2)} (may be going out, or a bad sample)` : v < 1 ? `${v.toFixed(2)} (coal range)` : v <= 1.6 ? `${v.toFixed(2)} (wood range)` : `${v.toFixed(2)} (invalid > 1.6)`) },
+    { key: "jtr", label: "Jones–Trickett ratio", digits: 2, format: (v) => (!Number.isFinite(v) ? "—" : v < 0.5 ? `${v.toFixed(2)} (may be going out)` : v < 1 ? `${v.toFixed(2)} (coal range)` : v <= 1.6 ? `${v.toFixed(2)} (wood range)` : `${v.toFixed(2)} (invalid > 1.6)`) },
   ],
   caption: "Ratios use oxygen deficiency so dilution by fresh air cancels out. Trend them over time — a rising Graham's ratio matters more than one value.",
   animated: true,
@@ -578,7 +578,7 @@ export const dustSim: SimDef = {
     { key: "MsReq", label: "Stone dust needed", unit: "kg/m", digits: 2 },
     { key: "conc", label: "If raised in 12 m² roadway", unit: "g/m³", digits: 0, tone: (v) => (v >= 50 ? "crit" : "ok") },
   ],
-  caption: "Legal targets (CMR 2017 Reg. 144): at least 75 % incombustible in seams below 30 % volatile matter, 85 % above it. Coal dust clouds above roughly 50 g/m³ can propagate explosions.",
+  caption: "Where stone dust is used, CMR 2017 Reg. 144 asks for at least 75 % incombustible in seams below 30 % volatile matter, 85 % above it. Coal dust clouds above roughly 50 g/m³ can propagate explosions.",
   animated: true,
   // §5.6d redraw (v3.2): arch, floor dust band and cloud keep their legacy y places (lesson hotspots); the 3rd pin (380,212) sits outside the inset.
   v3: { viewH: 250 },

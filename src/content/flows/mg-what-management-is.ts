@@ -26,7 +26,7 @@ export const MG_WHAT_MANAGEMENT_IS: MgmtFlow = {
         "These are tools for managing workers, not Fayol's list of functions.",
       ],
       concept: "Fayol's five functions of management",
-      src: ["khanna-1999", "openstax-pom-ch3"],
+      src: ["khanna-1999"],
     },
     {
       kind: "explain",

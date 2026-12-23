@@ -82,7 +82,7 @@ export const U6L1_FLOW: FlowScreen[] = [
     why: [
       "Fenders left in the goaf help the roof bridge, and in one case about a hundred of them collapsed at once when the arch broke.",
       "Operators found that a slow or idle pillar line lets normally stable pillars take weight.",
-      "People come out of the danger first. Then the goaf is brought down: the rules want as little un-collapsed roof as possible, mindful of air blast.",
+      "A danger that cannot be removed at once means people are withdrawn. The goaf is then brought down wherever possible: as little un-collapsed roof as possible, mindful of air blast.",
       "Sealing does not shrink the hanging span; the bridged load can still come down at once.",
     ],
     concept: "People out first, then bring the goaf down",

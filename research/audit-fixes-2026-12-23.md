@@ -14,7 +14,7 @@ Covers `u10-l1`, `u10-l2`, `u10-l5`, the Unit 6 and Unit 7 boss exams, and the s
 | 8 | Smoke or signs of fire: everyone not needed to deal with it leaves the mine at once | cmr-2017 | "shall be immediately withdrawn from the mine" | Reg. 138(1) |
 | 9 | Blasting in fire areas, opencast coal: above 50 ppm CO everyone leaves the area | gsr-976-2018 | "If CO is more than 50 ppm, all persons from the area shall be withdrawn" | G.S.R. 986(E) of 01-10-2018, condition 11 (same Gazette compilation) |
 | 10 | Diesel equipment below ground is not run where a noxious gas in the roadway passes its tabled limit (CO 0.005 %, 50 ppm) | dgms-circulars | "concentration of any noxious gas at any point in the roadway exceeds the" | DGMS (S&T)/(Tech.) Circular No. 1 of 2018, Annexure para 7.1(iv) |
-| 11 | Degree II and III mines: power cut-off when noxious gases pass 50 ppm | dgms-circulars | "cut off power in case the percentage of CH4 exceeds 0.75% and noxious gases" | DGMS (Tech.) Circular No. 4 of 2020, para 3.4 |
+| 11 | A suggested measure for Degree II and III mines: a sensor in a panel's immediate return cuts the power when noxious gases exceed 50 ppm | dgms-circulars | "cut off power in case the percentage of CH4 exceeds 0.75% and noxious gases" | DGMS (Tech.) Circular No. 4 of 2020, para 3.4 |
 | 12 | CMR 2017 gives no CO figure, only a general bar | cmr-2017 | "any noxious gas in quantity likely to affect the health of any person" | Reg. 153(2)(b) |
 
 ## Derived
@@ -23,4 +23,4 @@ Covers `u10-l1`, `u10-l2`, `u10-l5`, the Unit 6 and Unit 7 boss exams, and the s
 
 ## Notes
 - The 50 ppm rule is unchanged (owner's instruction). Only its source changed. The three DGMS documents each cover one case; none is a general limit for all mine air, and the statute note says what each covers.
-- No source was found for the sim's moderate and heavy oxygen rates (2 and 3 L/min); they stay as planning figures.
+- No source was found for the sim's moderate and heavy oxygen rates (2 and 3 L/min); they stay as planning figures. A set at rest therefore shows a very long time, which the legal limit would cut short.

@@ -259,7 +259,7 @@ export const U7: Unit = {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Stop work, withdraw everyone from the face and fence it off; then clear the door and restore the pair, and let people back only after the air and gas are checked", correct: true, why: "In a Degree II mine 0.9 % already counts as gas detected (0.5 % or more), so people leave first (Reg. 166). The door is repaired after that. If the district's gas passes 1.25 %, the power is cut too (Reg. 169)." },
+                { text: "Stop work, withdraw everyone from the face, fence it off and report; then clear the door and restore the pair; people return only when a competent person reports the place free from gas", correct: true, why: "In a Degree II mine 0.9 % already counts as gas detected (0.5 % or more), so people leave first (Reg. 166). The door is repaired after that. If the district's gas passes 1.25 %, the power is cut too (Reg. 169)." },
                 { text: "Prop the door permanently open for haulage convenience", why: "Creates a permanent short circuit." },
                 { text: "Increase fan speed", why: "Feeds the short circuit." },
               ],
@@ -571,9 +571,9 @@ export const U7: Unit = {
         {
           kind: "sim",
           title: "Read an active-fire signature",
-          brief: "Enter a bag sample that this sim scores as an active coal fire: Graham's ratio above 2, with a Jones–Trickett ratio inside the sim's 0.4–1.6 band.",
+          brief: "Enter a bag sample that this sim scores as an active coal fire: Graham's ratio above 2, with a Jones–Trickett ratio in the coal range, 0.5 to 1.",
           sim: "u7-sponcom",
-          goal: { text: "GR ≥ 2 and 0.4 ≤ JTR ≤ 1.6", test: (_, o) => o.gr >= 2 && o.jtr >= 0.4 && o.jtr <= 1.6 },
+          goal: { text: "GR ≥ 2 and 0.5 ≤ JTR < 1", test: (_, o) => o.gr >= 2 && o.jtr >= 0.5 && o.jtr < 1 },
           insight: "In this model, a fire sample pairs high CO with a marked oxygen deficiency. In a real mine, single samples still need a trend before they mean much.",
           concept: "Fire signatures",
         },
@@ -609,7 +609,7 @@ export const U7: Unit = {
           steps: [
             { prompt: "N₂ = 100 − O₂ − CO₂ − CO", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).n2, unit: "%", hint: "100-o2-co2-co", explain: "79.59 %." },
             { prompt: "O₂ deficiency", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).def, unit: "%", hint: "0.265*s1-o2", explain: "≈ 1.49 %." },
-            { prompt: "Graham's ratio", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).gr, unit: "%", hint: "100*co/s2", explain: "≈ 0.81: compare it with earlier samples; the trend is what counts. And 120 ppm CO is above 50 ppm: nobody stays in this air." },
+            { prompt: "Graham's ratio", answer: ratios({ o2: 19.6, co2: 0.8, co: 120, h2: 0 }).gr, unit: "%", hint: "100*co/s2", explain: "≈ 0.80: compare it with earlier samples; the trend is what counts. And 120 ppm CO is above the 50 ppm limit: get people out and report it." },
           ],
           concept: "Gas ratio numerical",
         },
@@ -895,7 +895,7 @@ export const U7: Unit = {
           hotspots: [],
           drawers: [
             { q: "Why not mine under a river?", a: "Mining can crack the strata above it: in one study over longwall panels, streams ran dry above the panels, less so under thicker cover. Working below or near a river, canal, lake or tank needs the Chief Inspector's written permission, and the workings are marked out belowground." },
-            { q: "What if the face starts to weep?", a: "Seepage that is not normal to the seam, or even a suspicion of it, stops the working at once. Bring everyone out of the heading and report it. The Chief Inspector and Regional Inspector are told, and the working is not extended again without written permission." },
+            { q: "What if the face starts to weep?", a: "Seepage that is not normal to the seam, or even a suspicion of it, stops the working at once. Bring everyone out of the heading, and out of the district if it is in danger, and report it. The Chief Inspector and Regional Inspector are told, and the working is not extended again without the Chief Inspector's written permission." },
             { q: "Who runs a probed heading?", a: "An official holding a Manager's or Overman's certificate, specially authorised, supervises it directly. A bound book records the working's size and every borehole, countersigned daily by the manager." },
           ],
           codex: {
@@ -908,7 +908,7 @@ export const U7: Unit = {
               "Upstream dams: arrange communication to learn release quantity and timing",
               "Below or near rivers, lakes, tanks: Chief Inspector's written permission; depth from hard ground under sand",
               "Near old workings not proved free of water: permission; centre, flank (above/below) boreholes ahead",
-              "Abnormal seepage → stop at once, inform Chief Inspector and Regional Inspector",
+              "Abnormal seepage → stop at once, bring people out, inform Chief Inspector and Regional Inspector",
               "Old plans can misplace abandoned workings",
             ],
             tags: ["inundation", "water", "boreholes", "CMR"],
@@ -918,7 +918,7 @@ export const U7: Unit = {
           flowSummary: [
             "Surface water: entrances above the highest flood level, flood levels by actual survey, and withdrawal before water reaches the danger level.",
             "Old workings may not be where the plan says: near any not proved free of water, the face is advanced only with permission and boreholes ahead.",
-            "Seepage that is not normal to the seam stops the working at once, and the inspectors are told.",
+            "Seepage that is not normal to the seam stops the working at once; people come out and the inspectors are told.",
           ],
         },
       ],
@@ -986,7 +986,7 @@ export const U7: Unit = {
           hotspots: [],
           drawers: [
             { q: "Infrared or catalytic?", a: "Infrared detectors read without oxygen and up to 100 % methane, but water vapour and dust can trouble them, and ethane can exaggerate their reading. Catalytic detectors need methane below about 8 % and oxygen above 10 %." },
-            { q: "Bump test vs calibration?", a: "A bump test before each shift exposes the detector to gas strong enough to set off its alarm: a quick check of the key functions. Calibration uses a known methane–air mixture and is done periodically." },
+            { q: "Bump test vs calibration?", a: "A bump test before each shift is good practice: it exposes the detector to gas strong enough to set off its alarm: a quick check of the key functions. Calibration uses a known methane–air mixture and is done at specified intervals (CMR 2017 Reg. 133(8))." },
             { q: "Lamp-room rules?", a: "Lamps are cleaned, examined and locked before issue and examined on return; damage is recorded and countersigned by the manager. Burnt gauges are never reconditioned, no repaired part is used, and an electric safety lamp is never hung or held by its cable." },
           ],
           codex: {
@@ -996,7 +996,7 @@ export const U7: Unit = {
               "Catalytic sensor: valid with CH₄ < 8 % and O₂ > 10 %; above 8 % it can jump then fall",
               "Infrared: works without O₂; ethane can exaggerate it",
               "Low-O₂ borehole gas: infrared, or dilute the sample with air",
-              "Bump test each shift ≠ calibration",
+              "Bump test each shift (good practice) ≠ calibration (required)",
               "Safety lamps: numbered, issued by name, examined and locked by a Manager's, Overman's or Gas-testing certificate holder (or a Lamp Checker's certificate holder)",
               "Defective lamp: put out the flame, report; no one may wilfully unlock or open a lamp",
               "UG lighting: face 10 lux, haulage/travelling roads 5 lux, pit bottom 20 lux",
@@ -1071,7 +1071,7 @@ export const U7: Unit = {
             ],
           },
         ],
-        debrief: "Belt fires spread fast and fill returns with toxic smoke.",
+        debrief: "Belt fires spread fast and carry toxic smoke to everyone downwind.",
         concept: "Belt fire",
       },
       {

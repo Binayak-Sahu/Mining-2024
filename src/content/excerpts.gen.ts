@@ -1937,10 +1937,6 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "3-5-administrative-and-bureaucratic-management"
       },
       {
-        "excerpt": "Planning Organizing Staffing Controlling Directing",
-        "location": "3-5-administrative-and-bureaucratic-management"
-      },
-      {
         "excerpt": "aid top managers in setting the direction of their company",
         "location": "3-5-administrative-and-bureaucratic-management"
       },
@@ -8781,7 +8777,7 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
         "location": "Condition (3)"
       },
       {
-        "excerpt": "less than three times width of the largest vehicle plying on that road plus 5m",
+        "excerpt": "three times width of the largest vehicle plying on that road plus 5m",
         "location": "Condition (3)"
       },
       {

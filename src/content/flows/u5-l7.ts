@@ -48,7 +48,7 @@ export const U5L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Indian coal law treats surface workplaces like underground ones: dust is minimised and suppressed, and respirable dust is sampled at least monthly near the most-exposed worker. An exceedance brings immediate action and a report. Repeated excess, or a failed dust device, stops the work.",
+    text: "Indian coal law treats surface workplaces like underground ones: dust is minimised and suppressed, and respirable dust is sampled at least monthly near the most-exposed worker. An exceedance brings immediate action and a report. Repeated excess, or a failed dust device, stops that operation.",
     src: ["cmr-2017"],
   },
   {

@@ -35,8 +35,8 @@ export const U7L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "3 % is below the 5 % lower limit, so this mixture by itself cannot ignite.",
-      "In methane–air alone, below 5 % it cannot ignite, but experience shows mines need a large margin below that limit.",
-      "Not explosive does not mean safe. In any mine, 3 % counts as gas detected: everyone leaves the place and it is fenced off.",
+      "In methane–air alone, below 5 % it cannot ignite, but experience shows mines need a large margin below that limit. At 3 % everyone still leaves.",
+      "Not explosive does not mean safe. In any coal mine, 3 % counts as gas detected: everyone leaves the place and it is fenced off.",
       "The upper limit is 15 %. 3 % is far below the lower limit.",
     ],
     hint: "Compare 3 % with both 5 % and the need for a safety margin.",
@@ -128,8 +128,8 @@ export const U7L1_FLOW: FlowScreen[] = [
     answer: 1,
     why: [
       "1.25 % is well below 5 %, so neither number is in the explosive range.",
-      "The legal limit sits far below 5 %, matching the large safety margin the handbook calls for.",
-      "1.25 % is the ceiling, not the signal. In Degree I mines people leave at 0.1 %, in Degree II mines at 0.5 %.",
+      "The legal limit sits far below 5 %, matching the large safety margin the handbook calls for. People leave even earlier, when gas is detected.",
+      "1.25 % is the legal ceiling. People leave earlier in most mines: at 0.1 % in Degree I and 0.5 % in Degree II.",
       "Stoichiometric is about 9.4 %, deep inside the explosive range.",
     ],
     concept: "Statutory methane limits sit far below the LEL as a safety margin",

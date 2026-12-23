@@ -133,7 +133,7 @@ export const U5: Unit = {
               label: "Statutory action",
               prompt: "What must happen?",
               options: [
-                { text: "Stop, move people and the shovel clear, fence it off, then bring down the overhang and re-bench", correct: true, why: "A danger that cannot be removed at once means everyone is withdrawn and the approaches are fenced (Reg. 48(3)). Then the overhang is dealt with and the bench kept within the machine's reach." },
+                { text: "Stop, move people and the shovel clear, fence it off, then bring down the overhang and re-bench", correct: true, why: "If a danger cannot be removed at once, everyone is withdrawn and the sirdar stays until it is removed or the approaches are fenced (Reg. 48(3)). Then the overhang is dealt with and the bench kept within the machine's reach." },
                 { text: "Keep loading but post a watchman", why: "A watchman cannot stop a falling boulder." },
                 { text: "Send a worker up to pry loose rocks", why: "Puts a person at the edge of an unstable face." },
               ],
@@ -295,7 +295,7 @@ export const U5: Unit = {
           brief: "The default fleet is over-trucked. Find a balanced configuration.",
           sim: "u5-match",
           goal: { text: "0.95 ≤ MF ≤ 1.05", test: (_, o) => o.mf >= 0.95 && o.mf <= 1.05 },
-          insight: "Six trucks almost balance this haul (MF 0.95), but the shovel still waits a little; by the lesson's rule (truck cycle ÷ loading time, drop the fraction, add one) a mine would run seven. Fleet size must be re-matched whenever haul distance changes — every bench deeper, every dump further.",
+          insight: "Six trucks almost balance this haul (MF 0.95), but the shovel still waits a little; by the lesson's rule (truck cycle ÷ loading time, drop the fraction, add one) a mine would run seven. (This goal asks only for the closest balance.) Fleet size must be re-matched whenever haul distance changes — every bench deeper, every dump further.",
           concept: "Match factor",
         },
         {
@@ -390,16 +390,17 @@ export const U5: Unit = {
             "Rimpull × speed = power, so on a ramp the total resistance fixes the speed; on downgrades the retarder must turn the energy into heat.",
           ],
           sim: "u5-haul",
+          simParams: { gr: 6 },
           hotspots: [
             { x: 139, y: 112, title: "Truck on ramp", body: "Required rimpull F = GVW·g·(RR + GR)/100 kN for GVW in tonnes." },
-            { x: 237, y: 111, title: "Ramp gradient", body: "The Chief Inspector's order allows no haul road steeper than 1 in 16 (6.25 %). A flatter ramp lets loaded trucks climb much faster, and a long steep descent can overheat the retarder." },
+            { x: 237, y: 111, title: "Ramp gradient", body: "The Chief Inspector's order allows no haul road steeper than 1 in 16 (6.25 %) unless the Regional Inspector permits it. A flatter ramp lets loaded trucks climb much faster, and a long steep descent can overheat the retarder." },
             { x: 320, y: 170, title: "Curve", body: "Superelevation (banking) and tyre side friction together resist the outward pull on a curve. Sharper curves and higher speeds need more; about 5 % banking is the usual maximum." },
             { x: 260, y: 22, title: "Total resistance", body: "TR = RR + GR. Effective grade concept: a 3 % RR road behaves like an extra 3 % climb." },
           ],
           drawers: [
             { q: "What sets rolling resistance?", a: "Mostly tyres sinking into loose material. It is quoted in pounds per ton of vehicle weight (20 lb per ton = 1 %): about 40 lb per ton (2 %) on cement or asphalt, 200–400 lb per ton (10–20 %) on loose gravel or muddy, rutted ground. A good surface cuts operating cost." },
             { q: "Why retarders?", a: "Descending loaded, gravity drives the truck. Dynamic or hydraulic retarders hold the speed by turning the descent's energy into heat, and makers publish charts of the speed each truck can hold on each downgrade. Too steep for too long overheats them, and they never replace the service brakes." },
-            { q: "Road width and berms?", a: "G.S.R. 976(E) of 2018, made under CMR 2017 Reg. 101, sets them. Roads are one-way, the largest vehicle's width plus 5 m; where that is not practicable, at least 3 times that width plus 5 m. A road above the surrounding ground needs a parapet wall or embankment: at least 1 m wide at the top, 2.5 m at the bottom, and as high as the diameter of the largest tyre. Dumped mud or overburden does not count. Ramps up to 1 in 10, at most 50 m at a stretch, are for crawler machines only. The Regional Inspector may permit variations in special conditions." },
+            { q: "Road width and berms?", a: "G.S.R. 976(E) of 2018, made under CMR 2017 Reg. 101, sets them. Roads are one-way, the largest vehicle's width plus 5 m; where that is not practicable, at least 3 times that width plus 5 m. A road above the surrounding ground needs a parapet wall or embankment: at least 1 m wide at the top, 2.5 m at the bottom, and at least as high as the diameter of the largest tyre. Dumped mud or overburden does not count. Ramps up to 1 in 10, at most 50 m at a stretch, are for crawler machines only; dumpers stay on haul roads of 1 in 16 or flatter. The Regional Inspector may permit variations in special conditions." },
           ],
           codex: {
             id: "u5-haul",
@@ -412,7 +413,7 @@ export const U5: Unit = {
           flowSummary: [
             "Rolling resistance (tyres sinking in) plus grade resistance (weight pulling downhill) is what the rimpull must beat; a rutted road can cost as much as a steep ramp.",
             "With fixed power, more resistance means less speed; retarders shed descent energy as heat, can overheat, and never replace the brakes.",
-            "Curves need banking plus side friction; law sets the width, a gradient of at most 1 in 16, and an edge wall as high as the largest tyre's diameter; escape lanes and drains do the rest.",
+            "Curves need banking plus side friction; coal-mine law sets the width, a gradient of at most 1 in 16, and, above the surrounding ground, an edge wall at least as high as the largest tyre's diameter; escape lanes and drains do the rest.",
           ],
         },
         {
@@ -550,7 +551,7 @@ export const U5: Unit = {
           brief: "The plan needs ≥ 90 m of dump height on this site with ru = 0.1. Achieve FOS ≥ 1.3, the least the DGMS guidelines accept for any dump slope.",
           sim: "u5-dump",
           goal: { text: "Height ≥ 90 m, ru ≥ 0.1, FOS ≥ 1.3", test: (p, o) => o.Ht >= 90 && p.ru >= 0.1 && o.fos >= 1.3 },
-          insight: "Wider berms (or more, lower decks) flatten the overall slope; drainage keeps ru down. A steep, high single lift has the steepest overall slope of all. A permanent or long-standing dump needs more: FOS 1.5.",
+          insight: "At 3 × 30 m, even 40 m berms fall just short of 1.3: use more, lower decks or a flatter face. Drainage keeps ru down. A steep, high single lift has the steepest overall slope of all. A permanent or long-standing dump needs more: FOS 1.5.",
           concept: "Dump geometry",
         },
         {
@@ -558,8 +559,8 @@ export const U5: Unit = {
           title: "Monsoon saturation",
           scenario: "A dump with FOS ~1.3 receives heavy monsoon infiltration; ru rises from 0.1 to 0.4.",
           sim: "u5-dump",
-          before: { ru: 0.1, b: 40 },
-          after: { ru: 0.4, b: 40 },
+          before: { ru: 0.1, b: 40, a: 36.5 },
+          after: { ru: 0.4, b: 40, a: 36.5 },
           question: "FOS becomes…",
           options: ["Still ≥ 1.3", "Around 0.9 — failure likely", "Higher", "Unaffected"],
           answer: 1,
@@ -693,7 +694,7 @@ export const U5: Unit = {
           hotspots: [],
           drawers: [
             { q: "Water or chemicals on a haul road?", a: "Watering once an hour cut dust by about 40 %, and doubling the rate only to about 55 %. Salts draw moisture from the air; binders and films seal the surface (the best chemical result measured was 82 %). Where spillage keeps landing, frequent plain watering does better." },
-            { q: "What does the law ask about dust?", a: "Coal Mines Regulations 2017: minimise and suppress dust at workplaces below ground or on the surface; sample respirable dust at least monthly within a metre of the most-exposed worker, on the return side of the source; act at once on an exceedance and inform the Regional Inspector; stop an operation that keeps exceeding." },
+            { q: "What does the law ask about dust?", a: "Coal Mines Regulations 2017: minimise and suppress dust at workplaces below ground or on the surface; sample respirable dust at least monthly within a metre of the most-exposed worker, on the return side of the source; act at once on an exceedance and inform the Regional Inspector; stop an operation that keeps exceeding, and any machine whose dust device fails until it is put right." },
             { q: "Why pop shooting rather than plaster shooting?", a: "A plaster (mud-cap) charge on a boulder uses under half its shock energy; the rest goes off as noise and air overpressure that frighten nearby people. A small drilled (pop) charge is generally preferred. Ground vibration at houses is kept below the DGMS PPV limits." },
           ],
           codex: {
@@ -703,7 +704,7 @@ export const U5: Unit = {
               "Drilling: the main source of respirable dust; wet drilling or dry collector with deck shroud",
               "Enclosed, filtered cabs for dozer, loader and dumper operators",
               "Haul roads: watering (about 40 % hourly, 55 % doubled) or salts, binders, films; silty roads rebuilt",
-              "CMR 2017: minimise and suppress dust; monthly sampling; exceedance → act and notify",
+              "CMR 2017: minimise and suppress dust; monthly sampling; exceedance → act and notify; failed dust device → that machine stops",
               "Mine water: sump pits, pumped out, discharged as per the Ministry of Environment's guidelines; garland drains",
               "Plaster shooting wastes shock energy as noise; pop shooting preferred",
               "PPV at houses held below DGMS limits (TC 7/1997)",
@@ -714,7 +715,7 @@ export const U5: Unit = {
           flow: U5L7_FLOW,
           flowSummary: [
             "Drilling makes most respirable dust (wet drilling, shrouds, sealed cabs); haul roads make the most visible dust (watering or chemicals, rebuild silty roads).",
-            "Coal law makes the mine minimise and sample dust, act at once on an exceedance, report it, and stop an operation that keeps exceeding.",
+            "Coal law makes the mine minimise and sample dust, act at once on an exceedance, report it, and stop an operation that keeps exceeding or a machine whose dust device fails.",
             "Mine water is discharged as per the Ministry of Environment's guidelines, garland drains keep rain out, and ground vibration at nearby houses is held to DGMS limits; plaster shooting wastes energy as noise.",
           ],
         },

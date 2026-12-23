@@ -96,7 +96,7 @@ export const U5L1_FLOW: FlowScreen[] = [
     options: ["Stop: the bench exceeds the machine's reach", "Keep loading: the face will fall into the bucket", "Keep loading, but with a spotter watching the top", "Stop, then send someone up to pry it loose"],
     answer: 0,
     why: [
-      "Bench height must not exceed the machine's digging height or reach. If an overhang cannot be removed at once, the sirdar withdraws everyone and fences the place.",
+      "Bench height must not exceed the machine's digging height or reach. If a danger cannot be removed at once, everyone is withdrawn and the approaches are fenced.",
       "Waiting for the face to fall puts the shovel and its operator under it.",
       "A spotter cannot stop the face falling. The bench itself is beyond the machine's reach.",
       "Putting a person up at an unstable edge adds a second danger. The fix is the bench height.",

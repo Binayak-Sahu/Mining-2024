@@ -41,7 +41,7 @@ export const U10: Unit = {
             { x: 385, y: 150, title: "Duty card", body: "Select each position to see its core statutory role." },
           ],
           drawers: [
-            { q: "Why can't the agent overrule the manager on safety?", a: "The manager holds the statutory competency certificate and the duty for safe operation. An instruction that would break the regulations is not followed. The owner or agent must confirm any instruction to the manager in writing at once and, except in an emergency, may instruct the manager's staff on their statutory duties only through the manager (OSH Code s. 67)." },
+            { q: "Why can't the agent overrule the manager on safety?", a: "The manager holds the statutory competency certificate and the duty for safe operation. No instruction lifts a duty that the regulations place on the manager. The owner or agent must confirm any instruction to the manager in writing at once and, except in an emergency, may instruct the manager's staff on their statutory duties only through the manager (OSH Code s. 67)." },
             { q: "Vicarious liability?", a: "Owner, agent and manager can be held responsible for contraventions by persons under them unless they prove they took all reasonable steps (due diligence) to prevent them." },
             { q: "Hours and age (OSH Code)?", a: "At most 8 hours a day (s. 25) and 48 a week (Rules r. 64); below-ground hours as notified by the Centre; no one under 18 in any mine, apprentices/trainees of 16+ under supervision excepted (s. 70)." },
             { q: "Where is the full law?", a: "In the Law books: the OSH Code 2020, CMR 2017 and the OSH (Central) Rules 2026, stop by stop, with the exact Gazette text of every section in the Codex Law Library. This lesson ends with links to the stops it summarises." },
@@ -70,7 +70,7 @@ export const U10: Unit = {
           question: "What does the law expect?",
           options: ["Manager complies — the agent represents the owner", "Manager must not comply with an instruction contravening the regulations; support work goes ahead", "Manager resigns", "Overman decides"],
           answer: 1,
-          optionWhy: ["Statutory duties sit with the manager personally and cannot be delegated away by an agent's instruction.", "", "Resigning walks away from the duty to keep the mine safe; the law expects the manager to refuse the instruction and carry on with the support work.", "The overman acts under the manager; he cannot override the regulations either."],
+          optionWhy: ["Statutory duties sit with the manager personally and cannot be delegated away by an agent's instruction.", "", "Resigning walks away from the duty to keep the mine safe; the manager still has to meet the regulations, so the support work goes on.", "The overman acts under the manager; he cannot override the regulations either."],
           explain: "A dispatch target does not cancel a statutory duty. The agent must also confirm the instruction in writing at once (OSH Code s. 67(2)), so there is a record of who asked for what.",
           concept: "Manager's statutory authority",
         },
@@ -157,7 +157,7 @@ export const U10: Unit = {
           ],
           drawers: [
             { q: "Statutory air quality?", a: "CMR 2017 Reg. 153: air where persons work or pass must have at least 19 % oxygen and not more than 0.5 % CO₂; inflammable gas must not exceed 0.75 % in a district's return air or 1.25 % anywhere. Reg. 169: electricity is cut off if district gas exceeds 1.25 %. Reg. 166: gas counts as 'detected' at 0.1 % (Degree I), 0.5 % (Degree II) or 1.25 % (Degree III) — persons are then withdrawn from that place and it is fenced off." },
-            { q: "Statutory air quantity?", a: "CMR 2017 Reg. 153(2)(a): ventilation must deliver at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output. Reg. 153(2)(d): wet bulb may not exceed 33.5 °C, and above 30.5 °C the air velocity must be at least 1.0 m/s. CO is held below 50 ppm and persons are withdrawn at 50 ppm or more: that figure comes from DGMS documents. The regulation itself gives none; it only bars any noxious gas in a quantity likely to affect health." },
+            { q: "Statutory air quantity?", a: "CMR 2017 Reg. 153(2)(a): ventilation must deliver at least the greater of 6 m³/min per person employed in the largest shift and 2.5 m³/min per tonne of daily output. Reg. 153(2)(d): wet bulb may not exceed 33.5 °C, and above 30.5 °C the air velocity must be at least 1.0 m/s. CO: at most 50 ppm, and persons are withdrawn at 50 ppm or more. That figure comes from DGMS documents, each written for one case: blasting in opencast fire areas, diesel equipment below ground, and gas sensors that cut the power. The regulation gives no figure; it only bars noxious gas in a quantity likely to affect health." },
           ],
           codex: {
             id: "u10-gassy",
@@ -310,7 +310,7 @@ export const U10: Unit = {
           question: "Residual risk band?",
           options: ["Low", "Medium", "Still High (16)", "Eliminated"],
           answer: 2,
-          optionWhy: ["PPE cannot make a 4 × 4 risk low; likelihood is unchanged.", "Medium would need likelihood or consequence to fall three steps; PPE trims consequence by one at best.", "", "Elimination is the top of the hierarchy; this control sits at the bottom."],
+          optionWhy: ["PPE cannot make a 4 × 4 risk low; likelihood is unchanged.", "Medium would need three steps down in all; PPE trims consequence by one at best.", "", "Elimination is the top of the hierarchy; this control sits at the bottom."],
           explain: "Consequence drops one step at best; likelihood is untouched.",
           concept: "PPE limits",
         },
@@ -481,8 +481,8 @@ export const U10: Unit = {
           kind: "theory",
           title: "A rescuer's mission is measured in litres of oxygen",
           lines: [
-            "A rescue team's limit is not courage but litres of oxygen, and the turn-back point is set before they go in. The law also limits how long anyone may stay at work in a set, however much oxygen is left.",
-            "Closed-circuit breathing apparatus recycles exhaled air: an alkali canister absorbs CO₂ and a cylinder adds the oxygen the body consumes: about 0.3 L/min sitting still, several times more in heavy work.",
+            "A rescue team's limit is not courage but litres of oxygen, and the turn-back point is set before they go in. The law also limits how long a rescuer may stay at work in a set at one time, however much oxygen is left.",
+            "Closed-circuit breathing apparatus recycles exhaled air: an alkali canister absorbs CO₂ and a cylinder adds the oxygen the body consumes: about 0.3 L/min sitting still, much more in heavy work.",
             "Duration therefore depends on workload; teams plan travel, work and a reserve, and turn back at a calculated gauge pressure.",
           ],
           sim: "u10-scba",

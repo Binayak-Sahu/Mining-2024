@@ -294,7 +294,7 @@ export const U6: Unit = {
           hotspots: [],
           drawers: [
             { q: "How did the Bureau of Mines study judge continuous haulage?", a: "On reliability above all, then on how much coal it can take in steady running and in surges, how simple it is, how far it reaches and how well it fits the layout. Capital and running cost, toughness against weight on floor and roof, service life, lump size and spillage also count." },
-            { q: "Why not locomotives on a steep drift?", a: "A wheel on a rail has little traction. Above about 3 % grade, the safety and efficiency of locomotive haulage suffer, and Indian law forbids a locomotive on track beyond a set gradient. Below ground it also needs the Chief Inspector's written permission. On steeper roads a rope can pull the tubs, or another haulage system is used." },
+            { q: "Why not locomotives on a steep drift?", a: "A wheel on a rail has little traction. Above about 3 % grade, the safety and efficiency of locomotive haulage suffer, and Indian coal-mine law forbids a locomotive on track beyond a set gradient. Below ground it also needs the Chief Inspector's written permission. On inclined roads ropes can haul the tubs instead, or another haulage system is used." },
             { q: "What must the manager write down?", a: "A code of transport rules suited to the machines and local conditions, sent to the Regional Inspector (who can order changes), handed to every driver, operator and official and posted in languages the workers understand. Any new machinery or operation also gets its own code of practice before it starts." },
           ],
           codex: {
@@ -305,7 +305,7 @@ export const U6: Unit = {
               "Shuttle cars: intermittent flow; about half the face cycle lost to car change",
               "Continuous haulage: up to about double output per shift for a successful system",
               "Haulage criteria: capacity (steady and surge), reach, flexibility, reliability, rugged but light, little spillage",
-              "Locomotive haulage: poor on grades above about 3 % (low wheel–rail traction), and forbidden in India beyond a set gradient; rope haulage takes steeper roads; single track with passing tracks",
+              "Locomotive haulage: poor on grades above about 3 % (low wheel–rail traction), and forbidden in India beyond a set gradient; ropes haul on inclined roads; single track with passing tracks",
               "Transport deaths second only to roof falls in the US study; track-haulage deaths: collisions, run over or crushed, derailments, runaways",
               "Haulage roads: overhead and side clearance, shelter holes, smooth ribs, sound roof support",
               "India: code of transport rules; code of practice before new machinery",

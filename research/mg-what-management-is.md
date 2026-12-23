@@ -23,7 +23,6 @@ Accessed 2026-12-03. Tier 2 (open textbook) only. The old card text is stripped,
 | 10 | Taylor focused on frontline managers who handle workers | openstax-pom-ch3 | "Taylor focused on frontline managers, those who handle workers" | 3-5-administrative-and-bureaucratic-management |
 | 11 | All three stressed logical, rational systems to coordinate and control | openstax-pom-ch3 | "each stressed the need for logical, rational systems" | 3-5-administrative-and-bureaucratic-management |
 | 12 | Fayol was a French mining executive | openstax-pom-ch3 | "Henri Fayol was a French mining executive" | 3-5-administrative-and-bureaucratic-management |
-| 13 | Fayol's five functions: planning, organizing, staffing, controlling, directing | openstax-pom-ch3 | "Planning Organizing Staffing Controlling Directing" | 3-5-administrative-and-bureaucratic-management |
 | 14 | Fayol sought to aid top managers in setting company direction | openstax-pom-ch3 | "aid top managers in setting the direction of their company" | 3-5-administrative-and-bureaucratic-management |
 | 15 | Weber: bureaucracy is a system of fixed rules impartially administered | openstax-pom-ch3 | "a system of fixed rules that are impartially administered" | 3-5-administrative-and-bureaucratic-management |
 | 16 | Weber: knowledge, not birth, should be the basis of hiring and promotion | openstax-pom-ch3 | "knowledge, not birth circumstances, should be the basis of hiring and promotion" | 3-5-administrative-and-bureaucratic-management |
@@ -54,4 +53,4 @@ Mintzberg, The Nature of Managerial Work; Fayol, General and Industrial Manageme
 
 ## Audit fixes (2026-12-23)
 - A3-01, decided by Bink: Khanna's five are taught as Fayol's own list; staffing and directing as the later textbook list.
-- **Disagreement:** OpenStax ch. 3 (claim 13) credits planning, organizing, staffing, controlling and directing to Fayol. Khanna and Kaku do not. Claim 13 is no longer taught.
+- **Disagreement:** OpenStax ch. 3 (former claim 13, removed) credits planning, organizing, staffing, controlling and directing to Fayol. Khanna and Kaku do not. Its list is no longer taught as Fayol's.

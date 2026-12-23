@@ -48,7 +48,7 @@ export const U6L1_S8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A locomotive depends on a wheel gripping a rail, and that grip is low. Above about 3 % grade, its safety and efficiency suffer. A rope can pull tubs up steeper roads. Most track is single, with passing tracks, because double track costs too much.",
+    text: "A locomotive depends on a wheel gripping a rail, and that grip is low. Above about 3 % grade, its safety and efficiency suffer. On inclines, ropes can haul tubs instead. Most track is single, with passing tracks, because double track costs too much.",
     src: ["usbm-ic8506", "cmr-2017"]  },
   {
     kind: "check",
@@ -56,7 +56,7 @@ export const U6L1_S8_FLOW: FlowScreen[] = [
     options: ["Wheel-on-rail grip is too low", "Rails cannot be laid on a slope", "Locomotives cannot run on any slope", "Track on a slope cannot be lit"],
     answer: 0,
     why: [
-      "1 in 12 is about 8 %. Low wheel grip makes locomotive haulage suffer above about 3 %, and Indian law does not allow a locomotive on track this steep.",
+      "1 in 12 is about 8 %. Low wheel grip makes locomotives suffer above about 3 %, and Indian coal-mine law does not allow a locomotive on track this steep.",
       "Track is laid on grades in mines; laying it is not the limit the study gives.",
       "Locomotives do run on gentle grades. Below ground in India they need the Chief Inspector's written permission, and a legal gradient limit applies.",
       "Lighting is not the limit the study gives.",

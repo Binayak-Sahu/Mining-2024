@@ -15,7 +15,7 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
       options: ["Yes, as a dangerous occurrence, even with no injury", "No, only accidents that injure someone are reportable", "Only if the fire burns for longer than a full shift", "Only if the Inspector asks for a report later"],
       answer: 0,
       why: [
-        "People not needed for the fire leave first (CMR Reg. 138(1)). Then it is reported: rule 7(4) lists fire or smoke below ground, injury or not.",
+        "In a coal mine, people not needed leave first (CMR Reg. 138(1)). Then it is reported: rule 7(4) lists fire or smoke below ground, injury or not.",
         "Dangerous occurrences are reportable whether or not they cause bodily injury.",
         "The rule sets no duration condition for the listed occurrences.",
         "The duty to report falls on the employer without being asked.",
@@ -78,7 +78,7 @@ export const MG_ACCIDENT_STATISTICS: MgmtFlow = {
       ],
       answer: 0,
       why: [
-        "A dangerous district is cleared of people at once (CMR Reg. 130(1)). Then rule 7(4)(ix) makes an inrush of water reportable, whether or not anyone is injured.",
+        "In a coal mine, a district found dangerous is cleared at once (CMR Reg. 130(1)). Then rule 7(4)(ix) makes an inrush of water reportable, whether or not anyone is injured.",
         "The Rules make the listed occurrences reportable regardless of injury.",
         "The listed occurrence is reportable when it happens, whatever the pumps do afterwards.",
         "The rule sets no production-loss condition.",
