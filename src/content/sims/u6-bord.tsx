@@ -83,8 +83,16 @@ export const bordSim: SimDef = {
           {p.air === 1 && (
             <g>
               <rect x={MAIN_X[1] - g / 2 - 2} y={top - g / 2} width={g + 4} height={g} style={{ fill: U.light }} />
-              {[top - g / 2, top + g / 2].map((y) => (
-                <line key={y} x1={MAIN_X[1] - g / 2 - 3} x2={MAIN_X[1] + g / 2 + 3} y1={y} y2={y} stroke={ON_LIGHT} strokeWidth={3.5} />
+              {/* bridge symbol: two thin edges that open out at both ends */}
+              {[-1, 1].map((k) => (
+                <path
+                  key={k}
+                  d={`M${MAIN_X[1] - g / 2 - 5} ${top + k * (g / 2 + 5)} L${MAIN_X[1] - g / 2 - 1} ${top + (k * g) / 2} H${MAIN_X[1] + g / 2 + 1} l4 ${k * 5}`}
+                  fill="none"
+                  stroke={ON_DEEP}
+                  strokeWidth={2}
+                  strokeLinejoin="round"
+                />
               ))}
               <rect x={(MAIN_X[0] + MAIN_X[1]) / 2 - 3.5} y={bot - g / 2} width={7} height={g} fill={ON_LIGHT} />
               {cols.slice(0, -1).map((x) => (
@@ -111,9 +119,14 @@ export const bordSim: SimDef = {
           <rect x={0} y={seamB} width={400} height={296 - seamB} fill={GREYS.light} />
           <line x1={0} x2={400} y1={seamB} y2={seamB} style={{ stroke: INK3 }} strokeWidth={1.5} />
         </g>
-        <T x={112} y={42} fill={ON_DEEP} weight={700}>
+        <T x={p.air === 1 ? 190 : 112} y={42} fill={ON_DEEP} weight={700}>
           From above
         </T>
+        {p.air === 1 && (
+          <T x={76} y={38} fill={ON_DEEP} weight={700}>
+            Bridge
+          </T>
+        )}
         {/* a flow screen may pass dip: 0 to hide the word until it has been taught */}
         {p.dip !== 0 && (
           <>

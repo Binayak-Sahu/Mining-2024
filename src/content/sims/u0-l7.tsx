@@ -60,16 +60,6 @@ function Water() {
   );
 }
 
-/** Used air turning into the side tunnel (fixed dark: the tunnel's grey is the same in both themes). */
-function UsedAirOut() {
-  return (
-    <g>
-      <path d={`M${SIDE[1]} 178 H138 Q128 178 128 172`} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} />
-      <Arrow x1={128} y1={176} x2={128} y2={160} color={ON_LIGHT} />
-    </g>
-  );
-}
-
 /**
  * u0-airflow: the end of a gallery, cut from the side, with its small fan and air pipe.
  * The main airflow comes in from the left, past the fan, and leaves by the side tunnel (SIDE). The dead end starts beyond it, so
@@ -114,26 +104,39 @@ export const airflowSim: SimDef = {
           {/* firedamp: a layer under the roof, gone when air sweeps the face */}
           {s === 0 && <polygon points={pts([[146, RT], [FACE, RT], [FACE, RT + 40], [176, RT + 34], [152, RT + 14]])} style={{ fill: U.mid }} />}
           {s === 1 && <polygon points={pts([[200, RT], [FACE, RT], [FACE, RT + 40], [220, RT + 34], [206, RT + 14]])} style={{ fill: U.mid }} />}
-          {/* the side tunnel: a floor that runs away from you and a dark far end */}
-          <rect x={SIDE[0]} y={RT + 14} width={SIDE[1] - SIDE[0]} height={FB - RT - 14} fill={GREYS.light} style={{ stroke: INK }} strokeWidth={1.5} />
+          {/* the side tunnel, looking into it: dark far end, lines of roof and floor running away */}
+          <rect x={SIDE[0] + 14} y={RT + 20} width={SIDE[1] - SIDE[0] - 28} height={54} fill={GREYS.deep} />
+          <path
+            d={`M${SIDE[0]} ${FB} V${RT} l14 20 v54 l-14 46 M${SIDE[1]} ${FB} V${RT} l-14 20 v54 l14 46 M${SIDE[0] + 14} ${RT + 20} H${SIDE[1] - 14} M${SIDE[0] + 14} ${RT + 74} H${SIDE[1] - 14}`}
+            fill="none"
+            style={{ stroke: INK }}
+            strokeWidth={1.5}
+            strokeLinejoin="round"
+          />
           <path d={`M0 ${RT} H${FACE} V${FB} H0`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinejoin="round" />
         </g>
         {/* fan and pipe */}
         <rect x={64} y={135} width={end - 64} height={14} style={{ fill: U.light, stroke: INK }} strokeWidth={1.5} />
         <rect x={34} y={126} width={32} height={32} rx={6} style={{ fill: U.deep, stroke: INK }} strokeWidth={1.5} />
         {/* the main airflow, moved by the main fan: in from the left, out by the side tunnel */}
-        <path d={`M12 190 H${SIDE[0]}`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
-        <path d={`M${SIDE[0]} 190 H98 Q110 190 110 180`} fill="none" stroke={ON_LIGHT} strokeWidth={2.5} />
-        <Arrow x1={110} y1={182} x2={110} y2={160} color={ON_LIGHT} />
-        {s > 0 && <UsedAirOut />}
-        {s === 1 && (
+        <path d="M12 192 H98 Q111 192 111 180" fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
+        <Arrow x1={111} y1={182} x2={111} y2={161} />
+        <T x={24} y={180} weight={700}>
+          Fresh
+        </T>
+        {s > 0 && (
           <g>
-            <path d={`M168 142 H204 Q226 142 226 160 Q226 178 204 178 H${SIDE[1]}`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
-          </g>
-        )}
-        {s === 2 && (
-          <g>
-            <path d={`M286 142 H292 Q304 142 304 154 V166 Q304 178 292 178 H${SIDE[1]}`} fill="none" style={{ stroke: INK }} strokeWidth={2.5} strokeLinecap="round" />
+            <path
+              d={s === 1 ? "M168 142 H204 Q226 142 226 160 Q226 178 204 178 H138 Q126 178 126 174" : "M286 142 H292 Q304 142 304 154 V166 Q304 178 292 178 H138 Q126 178 126 174"}
+              fill="none"
+              style={{ stroke: INK }}
+              strokeWidth={2.5}
+              strokeDasharray="6 4"
+            />
+            <Arrow x1={126} y1={176} x2={126} y2={161} />
+            <T x={252} y={197} anchor="middle" weight={700}>
+              Used
+            </T>
           </g>
         )}
         {s < 2 && (
