@@ -46,7 +46,7 @@ Bink wants a mining graduate's knowledge from this app, without reading textbook
 The ticks are kept in `ROADMAP.md` under "Course audit". This is the list of runs:
 - A1: Unit 0 beginner lessons (`u0-l2` to `u0-l9`) and `u6-l8`
 - A2: Unit 10 (safety and DGMS)
-- A3: Management stops that are live
+- A3: Management stops that are live (the whole Management law book as shown in the app)
 - A4: Unit 7 (whole; A5 was its second half and is now part of A4)
 - A6: Unit 6 (except `u6-l8`)
 - A7: Unit 5
@@ -56,7 +56,7 @@ The ticks are kept in `ROADMAP.md` under "Course audit". This is the list of run
 - A10: Unit 4 and `u0-l1`
 - A11: Unit 8
 - A12: Unit 9
-- A13: Law books, one agent per book: A13a CMR 2017, A13b OSH Code 2020, A13c OSH (Central) Rules 2026, A13d Management
+- A13: Law books, one agent per book: A13a CMR 2017, A13b OSH Code 2020, A13c OSH (Central) Rules 2026. The Management book is A3
 - A14: Whole-course summary
 
 Never split a unit. If one is too long to finish, save the report, say which lessons are left, and carry on later rather than reading faster.

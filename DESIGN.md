@@ -506,7 +506,8 @@ Four pieces, first built for "Bord & Pillar from Zero" and approved by Bink afte
   - `nextUp` on a lesson: the lesson the final screen's "Next lesson" button opens.
 
 ### 5.17b Practice round (**trial on `u0-l2` only, Bink 2026-12-23**; do not use elsewhere until he approves it)
-Three pieces after the flow. None has a rushing clock except the true/false drill, which allows about 17 s a card.
+Three pieces after the flow. None has a clock and none costs a heart.
+- **Calm true/false** (a swipe stage without `seconds`): no clock, no hearts. A missed card goes to the end of the pile and returns until it is answered right; the counter then reads "Missed cards · N left". The result counts first tries only ("N/14 right first time"), and the drill goes to review if any card was missed. After a miss the sheet title says "Wrong. It comes back" (or "Wrong. Try it again" on the last card); the reason stays behind "Why?" so that the sheet stays short. Swipe stages with `seconds` keep the clock and the hearts.
 - **"Deeper" cards** (`deeper` on a swipe card): an `eyebrow` with lucide `Layers` at the bottom left of the card and above the card in the results list; one line on the start screen explains it. Trial exception to "No check depends on it" (§5.17).
 - **You decide** (a crisis stage without `seconds`): the crisis card as a calm story.
   - Eyebrow `Signpost` "You decide". No clock, alarm panel or siren, and no heart is lost; a miss still goes to review.

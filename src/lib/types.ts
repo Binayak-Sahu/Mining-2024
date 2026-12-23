@@ -305,7 +305,8 @@ export interface SwipeCardItem {
 export interface SwipeStage {
   kind: "swipe";
   title: string;
-  seconds: number;
+  /** Omit for the calm drill (DESIGN §5.17b): no clock, no hearts, and a missed card returns at the end until it is answered right. */
+  seconds?: number;
   cards: SwipeCardItem[];
   concept: string;
 }

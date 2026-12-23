@@ -89,7 +89,6 @@ export const U0: Unit = {
         {
           kind: "swipe",
           title: "True or false: the life of a mine",
-          seconds: 240,
           cards: [
             { text: "The biggest spending comes before the first borehole.", truth: false, why: "It is the other way round. Early steps are kept cheap, and spending grows as results get better." },
             { text: "Core is worth its cost, because it shows how deep and how thick the coal is.", truth: true, why: "Core is the rock a borehole brings up. Tests from the surface give only hints. Core lets you see the rock itself." },

@@ -51,22 +51,26 @@ interface Verdict {
 }
 
 export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<SwipeStage>) {
+  /** Calm drill (no `seconds`): no clock, no hearts; missed cards join the end of the queue until answered right. */
+  const calm = stage.seconds === undefined;
+  const total = stage.cards.length;
   const [started, setStarted] = useState(false);
+  const [queue, setQueue] = useState(() => stage.cards.map((_, k) => k));
   const [i, setI] = useState(0);
   const [verdicts, setVerdicts] = useState<Verdict[]>([]);
-  const [left, setLeft] = useState(stage.seconds);
+  const [left, setLeft] = useState(stage.seconds ?? 0);
   const [flash, setFlash] = useState<null | { ok: boolean; why: string }>(null);
   const [exitDir, setExitDir] = useState(0);
-  const finished = i >= stage.cards.length;
-  const timeUp = left <= 0;
+  const finished = i >= queue.length;
+  const timeUp = !calm && left <= 0;
   const onMistakeRef = useRef(onMistake);
   onMistakeRef.current = onMistake;
 
   useEffect(() => {
-    if (!started || finished || timeUp) return;
+    if (calm || !started || finished || timeUp) return;
     const id = setInterval(() => setLeft((l) => Math.max(0, l - 1)), 1000);
     return () => clearInterval(id);
-  }, [started, finished, timeUp]);
+  }, [calm, started, finished, timeUp]);
 
   // When time runs out, the remaining cards are recorded as unanswered (one heart for the lapse).
   useEffect(() => {
@@ -80,10 +84,16 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
 
   const answer = (said: boolean) => {
     if (finished || timeUp) return;
-    const card = stage.cards[i];
+    const index = queue[i];
+    const card = stage.cards[index];
     const ok = said === card.truth;
-    if (!ok) onMistake(`${stage.concept}: ${card.text}`);
-    setVerdicts((v) => [...v, { index: i, said, ok }]);
+    const firstTry = i < total;
+    // The results and the review record keep the first try only.
+    if (firstTry) {
+      if (!ok) onMistake(`${stage.concept}: ${card.text}`, calm ? { heart: false } : undefined);
+      setVerdicts((v) => [...v, { index, said, ok }]);
+    }
+    if (calm && !ok) setQueue((q) => [...q, index]);
     setFlash({ ok, why: card.why });
     setExitDir(said ? 1 : -1);
     setI((n) => n + 1);
@@ -96,10 +106,19 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
 
   if (!started) {
     return (
-      <CardFrame kind="swipe" title={stage.title} footer={<PrimaryButton tone="tech" onClick={() => setStarted(true)}>Start drill · {stage.cards.length} cards · {stage.seconds}s</PrimaryButton>}>
-        <p className="flow-body text-fg">
-          Rapid statutory recall. Swipe <b className="text-success-tint-text">right = TRUE / compliant</b>, swipe <b className="text-danger-tint-text">left = FALSE / violation</b>. Each wrong call costs a safety heart.
-        </p>
+      <CardFrame kind="swipe" title={stage.title} footer={<PrimaryButton tone="tech" onClick={() => setStarted(true)}>Start drill · {total} cards{calm ? "" : ` · ${stage.seconds}s`}</PrimaryButton>}>
+        {calm ? (
+          <>
+            <p className="flow-body text-fg">
+              Swipe <b className="text-success-tint-text">right = TRUE</b>, swipe <b className="text-danger-tint-text">left = FALSE</b>.
+            </p>
+            <p className="flow-body text-fg">No clock, and no hearts lost. A card you miss comes back at the end until you get it right.</p>
+          </>
+        ) : (
+          <p className="flow-body text-fg">
+            Rapid statutory recall. Swipe <b className="text-success-tint-text">right = TRUE / compliant</b>, swipe <b className="text-danger-tint-text">left = FALSE / violation</b>. Each wrong call costs a safety heart.
+          </p>
+        )}
         {stage.cards.some((c) => c.deeper) && (
           <p className="flow-body text-fg">
             Cards marked <DeeperTag className="align-middle" /> ask about the “Go deeper” sheets in this lesson.
@@ -118,18 +137,20 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
     <CardFrame kind="swipe" title={stage.title} footer={finished && <PrimaryButton onClick={onDone}>Continue</PrimaryButton>}>
       <div className="flex items-center justify-between t-label">
         <span className="readout text-fg-2">
-          {Math.min(i + 1, stage.cards.length)}/{stage.cards.length}
+          {calm && finished ? "All cards done" : i >= total && !finished ? `Missed cards · ${queue.length - i} left` : `${Math.min(i + 1, total)}/${total}`}
         </span>
-        <span className={`readout font-bold flex items-center gap-1 ${left <= 5 ? "text-danger-tint-text" : "text-fg"}`}>
-          <Timer size={16} aria-hidden /> {left}s
-        </span>
+        {!calm && (
+          <span className={`readout font-bold flex items-center gap-1 ${left <= 5 ? "text-danger-tint-text" : "text-fg"}`}>
+            <Timer size={16} aria-hidden /> {left}s
+          </span>
+        )}
       </div>
 
       {!finished ? (
         <>
           <div className="relative h-56">
             <AnimatePresence custom={exitDir}>
-              <SwipeItem key={i} text={stage.cards[i].text} deeper={stage.cards[i].deeper} exitDir={exitDir} onDragEnd={onDragEnd} />
+              <SwipeItem key={i} text={stage.cards[queue[i]].text} deeper={stage.cards[queue[i]].deeper} exitDir={exitDir} onDragEnd={onDragEnd} />
             </AnimatePresence>
           </div>
           <div className="grid grid-cols-2 gap-3">
@@ -141,7 +162,7 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
             </button>
           </div>
           {flash && (
-            <Feedback key={i} show ok={flash.ok} title={flash.ok ? "Correct call" : "Wrong call"}>
+            <Feedback key={i} show ok={flash.ok} title={flash.ok ? "Correct call" : !calm ? "Wrong call" : queue.length - i === 1 ? "Wrong. Try it again" : "Wrong. It comes back"}>
               {flash.why}
             </Feedback>
           )}
@@ -149,7 +170,7 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
       ) : (
         <div className="space-y-2">
           <div className="t-title readout text-fg">
-            {correct}/{stage.cards.length} <span className="t-label text-fg-2">correct</span>
+            {correct}/{total} <span className="t-label text-fg-2">{calm ? "right first time" : "correct"}</span>
           </div>
           {verdicts.map((v) => {
             const c = stage.cards[v.index];
@@ -159,7 +180,7 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
                 <div className="font-semibold text-fg">
                   {c.truth ? "TRUE" : "FALSE"}: {c.text}
                 </div>
-                <div className="text-fg-2 text-[14px] mt-0.5">{v.said === null ? "Unanswered. " : ""}{c.why}</div>
+                <div className="text-fg-2 text-[14px] mt-0.5">{v.said === null ? "Unanswered. " : ""}{c.why}{calm && !v.ok && " You got it right on a later try."}</div>
               </div>
             );
           })}
