@@ -3583,6 +3583,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "have the same responsibilities, discharge the same duties, and be subject to the same",
         "location": "Reg. 27(7)"
+      },
+      {
+        "excerpt": "of illness or other cause over which the manager has no control",
+        "location": "Reg. 27(10)"
       }
     ],
     "osh-code-2020": [
@@ -10863,6 +10867,14 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "no shot shall be fired until the place has been cleared of gas",
         "location": "Reg. 201(4)"
+      },
+      {
+        "excerpt": "sand and clay or water shall be used as stemming",
+        "location": "Reg. 192(11)"
+      },
+      {
+        "excerpt": "any other place situated on its return side",
+        "location": "Reg. 201(1)"
       }
     ],
     "mark-karabin-2002": [

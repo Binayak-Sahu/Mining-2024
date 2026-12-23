@@ -71,7 +71,7 @@ export const U0L7_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "A new tunnel is like a pocket: open at one end only. The main airflow turns off before it. So a small fan (1), standing in fresh air, blows air through a pipe (2) to the face (3), where coal is cut.",
+    text: "A new tunnel is like a pocket: open at one end only. Here the main airflow turns off before it. So a small fan (1), standing in fresh air, blows air through a pipe (2) to the face (3), where coal is cut.",
     visual: { params: GOOD, bigPins: true, focus: [0, 1, 2] },
     deeper: [
       {
@@ -124,7 +124,7 @@ export const U0L7_FLOW: FlowScreen[] = [
   {
     kind: "misconception",
     claim: "It's only a little gas under the roof. Wave it away with your shirt.",
-    truth: "Never. The law forbids it, and waving can mix the gas with air into an explosive mixture. Leave at once and tell your superior. Everyone leaves and the place is fenced off. The competent person in charge has it cleared with better airflow. A sirdar first waits for his superior's instructions. Nobody returns until a competent person reports it free of gas.",
+    truth: "Never. The law forbids it, and waving can mix the gas with air into an explosive mixture. Leave at once and tell your superior. Everyone leaves and the place is fenced off. The competent person in charge has it cleared with better airflow. A sirdar does not start clearing it until his superior gives instructions. Nobody returns until a competent person reports it free of gas.",
     src: ["cmr-2017", "niosh-ic9486-ch1"],
   },
   {

@@ -94,13 +94,13 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "At a blasted face (1), the jobs repeat. Drill. Others shelter. Test for gas, put in explosive, test again, fire. Let fumes clear. Before others enter, examine the roof, dress it and support it where needed. Then load. The roof also needs permanent supports.",
+    text: "At a blasted face (1), jobs repeat. Drill. Others shelter. Test for gas. If none, put in explosive, test again and fire. Let fumes clear. Before others enter, examine the roof, dress and support it where needed. Then load. The roof also needs permanent supports.",
     visual: { bigPins: true, focus: [3] },
     terms: ["face", "roof", "dressing"],
     deeper: [
       {
         title: "Why shelter first, and why test twice?",
-        text: "The person who fires the blast is the shotfirer. Before he puts any explosive in, he sees that everyone nearby, except his assistants, has taken proper shelter, and that nobody can walk up to the place. Then he tests for firedamp, which can explode, all around the face. He tests immediately before he puts the explosive in, and again before he fires. If he finds gas, he does not go on. The place must first be cleared of gas and declared safe. A hole that gives off gas, or has a break in it, gets no explosive. After the blast, nobody else goes in until he has examined the place and it has been declared safe.",
+        text: "The shotfirer fires the blast. Before he puts any explosive in, he sees that everyone nearby, except his helpers, has taken proper shelter, and that nobody can walk up. Then he tests all around for firedamp, which can explode: immediately before the explosive goes in, and again before he fires. If there is gas, nothing is loaded or fired there, or farther along the used air's path, until the gas is cleared and the place declared safe. A hole that gives off gas, or has a break in it, gets no explosive. He takes shelter himself before firing. Afterwards, nobody else goes in until he has examined the place and it is declared safe.",
         src: ["cmr-2017"],
       },
       {
@@ -113,7 +113,7 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "Fresh air comes in by one roadway, the intake (1). It sweeps the face (2) and carries off smoke, dust and methane. It leaves by the return (3). Walls called stoppings, the dark bars, keep them apart. Where they cross, one uses a bridge.",
+    text: "Fresh air comes in by one roadway, the intake (1). It sweeps the face (2) and carries off dust and methane. It leaves by the return (3). Walls called stoppings, the dark bars, keep them apart. Where they cross, an air bridge carries one over.",
     visual: { params: { air: 1 }, bigPins: true, focus: [4, 3, 5] },
     terms: ["face", "stopping"],
     src: ["niosh-minefires-ch2"],

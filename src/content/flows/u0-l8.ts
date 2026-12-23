@@ -78,7 +78,7 @@ export const U0L8_FLOW: FlowScreen[] = [
       },
       {
         title: "When the manager is away",
-        text: "The assistant manager takes over the duties and the responsibility. The manager is still not free of his own. Sometimes the manager can't supervise the mine every day, or can't do his duties for another reason. Then one person must be named, in writing, to act as manager. The owner, the agent or the manager does this. The person must be competent and hold a Manager's Certificate. The Regional Inspector must be told at once, with the reason and the dates. Such an arrangement is for a limited time. To make it longer, the Chief Inspector must agree first, in writing. The acting manager has the same duties and responsibility as the manager.",
+        text: "The assistant manager takes over the duties and responsibility, but the manager is not freed of his own. If the manager is away, or can't supervise every day or do his duties for any other reason, a competent person must be named in writing to act as manager. The owner, agent or manager does this. The person must hold a Manager's Certificate, normally of the grade this mine needs. A lower grade is allowed only for illness or another cause beyond control, or with the Chief Inspector's written permission. The Regional Inspector gets a written notice at once, with the reason and dates. The arrangement is for a limited time, unless the Chief Inspector agrees to more in writing first.",
         src: ["cmr-2017"],
       },
     ],

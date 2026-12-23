@@ -59,7 +59,7 @@ export const U0L3_FLOW: FlowScreen[] = [
     deeper: [
       {
         title: "Why the land had to stay steady",
-        text: "A thick layer of peat needs luck. The swamp must stay wet for thousands of years. If the land rises, the swamp dries out and the plants rot. If the sea or a river drowns it too soon, the plants stop growing. The best place is land that is stable or sinks slowly. There, new plants can keep piling up on old ones. When a flood finally wins, mud covers everything and that layer is finished. Later a new swamp can start on top. That is one way to get several seams, with rock between them. In India, moving water is thought to have carried the dead plants into the swamp from elsewhere. Lesson 1.1 explains both ideas.",
+        text: "A thick layer of peat needs luck. The swamp must stay wet for thousands of years. If the land rises, the swamp dries out and the plants rot. If the sea or a river drowns it too soon, the plants stop growing. The best place is land that is stable or sinks slowly. There, new plants can keep piling up on old ones. When a flood finally wins, mud covers everything and that layer is finished. Later a new swamp can start on top. That is one way to get several seams, with rock between them. For Indian coal, moving water is thought to have carried the dead plants into the swamp from elsewhere. Lesson 1.1 explains both ideas.",
         src: ["usgs-c1143", "u1-niosh-ic9466", "u1-nptel-fuels-l1"],
       },
     ],

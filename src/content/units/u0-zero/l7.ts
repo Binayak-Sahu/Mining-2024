@@ -30,7 +30,7 @@ export const U0L7: Lesson = {
         { x: 170, y: 142, title: "Air pipe", body: "Carries fresh air towards the face." },
         { x: 318, y: 112, title: "Face", body: "The end of the tunnel, where coal is cut. The fresh air must reach it." },
         { x: 170, y: 84, title: "Under the roof", body: "Firedamp is lighter than air, so in slow air it can gather here." },
-        { x: 200, y: 178, title: "Used air", body: "Flows back, takes gas and dust with it, and leaves through the side tunnel with the main airflow. It never reaches the fan." },
+        { x: 200, y: 178, title: "Used air", body: "Flows back, takes gas and dust with it, and leaves through the side tunnel with the main airflow. It must never reach the fan." },
       ],
       drawers: [],
       codex: {

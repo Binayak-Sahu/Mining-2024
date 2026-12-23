@@ -84,11 +84,11 @@ export const bordSim: SimDef = {
             <g>
               <rect x={MAIN_X[1] - g / 2 - 2} y={top - g / 2} width={g + 4} height={g} style={{ fill: U.light }} />
               {[top - g / 2, top + g / 2].map((y) => (
-                <line key={y} x1={MAIN_X[1] - g / 2 - 3} x2={MAIN_X[1] + g / 2 + 3} y1={y} y2={y} stroke={ON_LIGHT} strokeWidth={2.5} />
+                <line key={y} x1={MAIN_X[1] - g / 2 - 3} x2={MAIN_X[1] + g / 2 + 3} y1={y} y2={y} stroke={ON_LIGHT} strokeWidth={3.5} />
               ))}
-              <rect x={(MAIN_X[0] + MAIN_X[1]) / 2 - 2.5} y={bot - g / 2} width={5} height={g} fill={ON_LIGHT} />
+              <rect x={(MAIN_X[0] + MAIN_X[1]) / 2 - 3.5} y={bot - g / 2} width={7} height={g} fill={ON_LIGHT} />
               {cols.slice(0, -1).map((x) => (
-                <rect key={x} x={x - g / 2} y={bot - pitch / 2 - 2.5} width={g} height={5} fill={ON_LIGHT} />
+                <rect key={x} x={x - g / 2} y={bot - pitch / 2 - 4} width={g} height={8} fill={ON_LIGHT} />
               ))}
             </g>
           )}

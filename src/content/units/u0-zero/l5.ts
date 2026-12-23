@@ -39,10 +39,10 @@ export const U0L5: Lesson = {
         bullets: [
           "Bench: one step of the pit, with a flat top for machines and a steep front. Low and wide in soft ground, taller in hard rock",
           "Order of work for the rock: topsoil off, drill, blast, load, haul, dump",
-          "Coal, once uncovered: broken by blasting, or cut by a surface miner; then taken to a crusher or stockyard, not to the dump",
+          "Coal, once uncovered: for example broken by blasting, or cut by a surface miner; then taken to a crusher or stockyard, not to the dump",
           "Topsoil is stacked separately and used to cover the reclaimed land (CMR 2017, Reg. 108(1))",
           "Shovel (excavator) loads; dumper carries and tips; the haul road has berms at its edges and drains",
-          "Before any hole is charged or fired: warning given and everyone within 500 m in proper shelter (CMR 2017, Reg. 196(2)); after the blast, no one else enters until the place is declared safe (Reg. 203)",
+          "Before any hole is charged or fired: warning given and everyone within 500 m in proper shelter, except the shotfirer and his helpers, who shelter before firing (CMR 2017, Reg. 196); after the blast, no one else enters until the place is declared safe (Reg. 203)",
           "Blind spots of a dumper: in front, on one side and behind. Stay well clear",
           "Never stay under a bench front or at the foot of a dump in use",
           "Backfilling: overburden goes back into the part where the coal has been taken out",

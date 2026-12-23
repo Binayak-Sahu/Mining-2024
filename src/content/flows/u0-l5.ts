@@ -57,7 +57,7 @@ export const U0L5_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "First, warning is given and everyone else within 500 m takes proper shelter. Then explosive goes into the holes. The blast turns solid rock into a loose heap. Nobody else goes in until the shotfirer, who fires the blast, has checked and declared it safe.",
+    text: "A warning is given. Everyone within 500 m takes proper shelter, except the shotfirer, who fires the blast, and his helpers. Then explosive goes in. The blast turns solid rock into a loose heap. Nobody else enters until he has checked and declared it safe.",
     visual: { params: { s: 3 } },
     src: ["u4-nptel-smt-db", "cmr-2017"],
   },
@@ -73,7 +73,7 @@ export const U0L5_FLOW: FlowScreen[] = [
     ],
     concept: "Drill, blast, then load",
     terms: ["shovel"],
-    src: ["nptel-smt", "u4-nptel-smt-db"],
+    src: ["nptel-smt", "u4-nptel-smt-db", "cmr-2017"],
   },
   {
     kind: "explain",
@@ -150,7 +150,7 @@ export const U0L5_FLOW: FlowScreen[] = [
       },
       {
         title: "How the coal itself is dug",
-        text: "Once the rock above is gone, the seam lies open. The coal can be dug in two ways. In the first, it is broken by blasting, with the same rules for warning and shelter, and a shovel loads it into dumpers. In the second, there is no blasting. A surface miner, a big machine on crawler tracks, drives over the coal. A turning drum with picks slices off a layer. The machine then loads it into a truck or leaves it in a row on the ground. Either way, the coal does not go to the dump. It goes to the crusher, which breaks big lumps, or to a stockyard, which is a storage place.",
+        text: "Once the rock above is gone, the seam lies open. It can be dug in more than one way. Here are two. In the first, it is broken by blasting, with the same rules for warning and shelter, and a shovel loads it into dumpers. In the second, there is no blasting. A surface miner, a big machine on crawler tracks, drives over the coal. A turning drum with picks slices off a layer. The machine then loads it into a truck or leaves it in a row on the ground. Either way, the coal does not go to the dump. It goes to the crusher, which breaks big lumps, or to a stockyard, which is a storage place.",
         src: ["nptel-smt", "u5-nptel-smt2", "cmr-2017"],
       },
     ],
