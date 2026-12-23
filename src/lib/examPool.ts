@@ -13,6 +13,7 @@
  * B.Tech syllabus only) or, for a non-mining part of the OSH Code, `offSyllabus`; neither goes into a DGMS paper.
  * `usable` = fit for a DGMS paper: has a paper, is answerable out of context, is not a duplicate of an earlier item.
  */
+import { savedNumbers } from "@/lib/flowKeys";
 import { UNITS } from "@/content";
 import { STATUTES } from "@/content/statutes";
 import { MGMT_FLOWS } from "@/content/mgmtFlows";
@@ -150,11 +151,12 @@ export function buildExamPool(books: LawBook[]): ExamPoolItem[] {
     for (const l of u.lessons) {
       l.stages.forEach((s, i) => {
         if (s.kind !== "theory" || !s.flow) return;
+        const nums = savedNumbers(s.flow);
         s.flow.forEach((f, k) => {
           if (f.kind !== "check" && f.kind !== "situation") return;
           const sit = f.kind === "situation";
           drafts.push({
-            id: `${l.id}#${i}@${k}`,
+            id: `${l.id}#${i}@${nums[k]}`,
             unitId: u.id,
             unitN: u.n,
             kind: "mcq",

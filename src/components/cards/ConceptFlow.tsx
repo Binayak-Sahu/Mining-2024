@@ -1,5 +1,6 @@
 "use client";
 
+import { savedNumbers } from "@/lib/flowKeys";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { BookMarked, Check, Lightbulb, Scale } from "lucide-react";
@@ -45,8 +46,11 @@ const lawOf = (f: FlowScreen): LawScreenMeta | undefined => ("law" in f ? f.law 
 type Phase = { pick: number | null; tried: number[]; verdict: "none" | "wrong" | "right"; revealed: boolean; met: boolean; /** Multi-pin reveal (§5.17): pins found so far, and the one whose text shows. */ found?: number; show?: number };
 const FRESH: Phase = { pick: null, tried: [], verdict: "none", revealed: false, met: false };
 
-export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, screen }: CardProps<TheoryStage>) {
+export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, screen: savedScreen }: CardProps<TheoryStage>) {
   const screens = stage.flow ?? [];
+  // Review items name a screen by its saved number, which can differ from its position (flowKeys).
+  const nums = useMemo(() => savedNumbers(stage.flow ?? []), [stage.flow]);
+  const screen = savedScreen === undefined ? undefined : nums.indexOf(savedScreen);
   // Warmup review renders exactly one screen (a per-screen SRS item) and finishes after it.
   const single = screen !== undefined && screen >= 0 && screen < screens.length;
   const viva = single ? undefined : stage.viva;
@@ -127,9 +131,9 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
   // Law screens arrive already in their display order (`lawArrange`), so they are not shuffled again.
   const s: FlowScreen | null = useMemo(() => {
     if (!raw || (raw.kind !== "predict" && raw.kind !== "check" && raw.kind !== "situation") || lawOf(raw)) return raw;
-    const sh = shuffleItem(`${seed ?? stage.title}@${i}`, raw.options, raw.answer, raw.why);
+    const sh = shuffleItem(`${seed ?? stage.title}@${nums[i]}`, raw.options, raw.answer, raw.why);
     return { ...raw, options: sh.options, why: sh.why as string[], answer: sh.answer };
-  }, [raw, stage.title, seed, i]);
+  }, [raw, stage.title, seed, i, nums]);
 
   // The top bar's ⋯ menu shows the sources behind the screen on show (§5.6); cleared when the flow unmounts.
   const srcKey = s ? s.src.join("|") : "";
@@ -162,7 +166,7 @@ export function ConceptFlow({ stage, onMistake, onDone, onSubProgress, seed, scr
     } else {
       if (!missed.current.has(i)) {
         missed.current.add(i);
-        onMistake(s.concept, { heart: false, screen: i });
+        onMistake(s.concept, { heart: false, screen: nums[i] });
       }
       setPh((p) => ({ ...p, verdict: "wrong", tried: [...p.tried, p.pick as number] }));
     }

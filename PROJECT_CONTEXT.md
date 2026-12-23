@@ -131,7 +131,7 @@ BUILD_PROGRESS.md         Phase-by-phase build log and decisions
 - **Balanced option order** (`src/lib/shuffle.ts`, Phase 14): content keeps its authored option order. Every multiple-choice item is displayed in a deterministic order derived from its key:
   - `lesson#stage` for legacy predict;
   - `lesson#stage#phase` for each crisis decision;
-  - `lesson#stage@screen` for flow predict, check and situation screens.
+  - `lesson#stage@screen` for flow predict, check and situation screens. `screen` is the saved number: the position, unless the flow has a later-added screen with `savedAs` (`src/lib/flowKeys.ts`).
 
   Within each unit the correct option goes to the least-used slot. The validator prints the per-unit balance and fails if any slot holds more than 40 %, or if the correct option is the longest in more than 40 % of a unit's situation and check screens.
 - **Quote verification** (`scripts/verify-quotes.ts`, part of `npm run validate`): every quoted excerpt in `research/*.md` must be found in `research/cache/*.txt` (public domain), `research/cache/private/*.txt` (copyrighted, gitignored; `npm run fetch:sources`) or `sources/*.txt`. It also generates `src/content/excerpts.gen.ts` for the Source sheet. Where a source text is missing (the deploy has no private cache), a quote is kept only if the committed `excerpts.gen.ts` already has it, identical, for the same lesson, reference and location; new or changed quotes are left out and listed under "NOT VERIFIED".

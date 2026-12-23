@@ -94,9 +94,9 @@ export const U6L8_FLOW: FlowScreen[] = [
   },
   {
     kind: "explain",
-    text: "At a blasted face (1), jobs repeat. Drill. Others shelter. Test for gas. If none, put in explosive, plug the holes, test again, take shelter, fire. Let fumes clear. Before others enter, examine, dress and support the roof where needed. Load. Permanent supports are needed.",
+    text: "Firing safely at a blasted face (1) means keeping this order. Drill the holes. Others take shelter. Test for gas. If there is none, put in explosive and plug the holes. Test again. The shotfirer takes shelter too, then fires.",
     visual: { bigPins: true, focus: [3] },
-    terms: ["face", "roof", "dressing"],
+    terms: ["face"],
     deeper: [
       {
         title: "Why shelter first, and why test twice?",
@@ -110,6 +110,15 @@ export const U6L8_FLOW: FlowScreen[] = [
       },
     ],
     src: ["cmr-2017", "u4-ic8925", "sccl-seminar-2010", "nptel-fuels-m2l8", "niosh-minefires-ch2"],
+  },
+  {
+    kind: "explain",
+    // Added 2026-12-23 when the blasting screen was split; 14 is the first unused number, so saved reviews keep theirs.
+    savedAs: 14,
+    text: "Going back in safely has an order too. Let the fumes clear. Before others enter, examine the roof, dress it and support it where needed. Then load the coal. The roof also needs permanent supports.",
+    visual: { bigPins: true, focus: [3] },
+    terms: ["roof", "dressing"],
+    src: ["cmr-2017", "u4-ic8925", "sccl-seminar-2010", "nptel-fuels-m2l8"],
   },
   {
     kind: "explain",
@@ -199,9 +208,9 @@ export const U6L8_VIVA: Viva = {
   points: [
     { text: "Tunnels called bords or galleries are cut through the coal seam.", screen: 1 },
     { text: "Blocks of coal called pillars are left to hold up the roof.", screen: 1 },
-    { text: "Deeper coal needs bigger pillars, so less is taken at first.", screen: 9 },
-    { text: "Air comes in one way, sweeps the face and leaves another way.", screen: 7 },
-    { text: "Later the pillars are taken too, and the empty area is the goaf.", screen: 8 },
+    { text: "Deeper coal needs bigger pillars, so less is taken at first.", screen: 10 },
+    { text: "Air comes in one way, sweeps the face and leaves another way.", screen: 8 },
+    { text: "Later the pillars are taken too, and the empty area is the goaf.", screen: 9 },
   ],
   src: ["niosh-minefires-ch2", "cmr-2017"],
 };

@@ -177,7 +177,8 @@ export interface LawScreenMeta {
 }
 
 /** One screen of a concept flow. `terms` (§5.17) lists glossary ids (src/content/glossary.ts) made tappable at their first match. Every screen cites reference ids from src/content/references.ts (law flows: `law.cite`). */
-export type FlowScreen = { terms?: string[] } & (
+/** `savedAs`: only on a screen added to an already published flow; see src/lib/flowKeys.ts. */
+export type FlowScreen = { terms?: string[]; savedAs?: number } & (
   | { kind: "predict"; q: string; options: string[]; answer: number; why: string[]; concept: string; visual?: FlowVisual; src: string[] }
   | { kind: "explain"; text: string; visual?: FlowVisual; src: string[]; law?: LawScreenMeta; deeper?: Deeper[] }
   /** `more` (§5.17): further pins on the same picture, met one at a time after `hotspot`. */

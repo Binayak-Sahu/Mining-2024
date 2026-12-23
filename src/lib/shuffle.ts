@@ -1,4 +1,5 @@
 import { UNITS } from "@/content";
+import { savedNumbers } from "@/lib/flowKeys";
 
 /**
  * Deterministic answer-option ordering.
@@ -8,7 +9,7 @@ import { UNITS } from "@/content";
  * is shown in an order derived from a stable key:
  *   predict            `${lessonId}#${stageIndex}`
  *   crisis phase       `${lessonId}#${stageIndex}#${phase}`
- *   flow screen        `${lessonId}#${stageIndex}@${screenIndex}`
+ *   flow screen        `${lessonId}#${stageIndex}@${screenNumber}` (src/lib/flowKeys.ts)
  * Within each unit the correct option is dealt to the least-used slot, so no slot carries more than
  * its share — balance is guaranteed by construction, not by luck. The wrong
  * options fill the remaining slots in a hashed order.
@@ -54,11 +55,13 @@ export function allMcItems(): McItem[] {
             const a = ph.options.findIndex((o) => o.correct);
             out.push({ key: `${l.id}#${i}#${p}`, unitId: u.id, n: ph.options.length, answer: Math.max(0, a), kind: "crisis", options: ph.options.map((o) => o.text) });
           });
-        if (s.kind === "theory" && s.flow)
+        if (s.kind === "theory" && s.flow) {
+          const nums = savedNumbers(s.flow);
           s.flow.forEach((f, k) => {
             if (f.kind === "predict" || f.kind === "check" || f.kind === "situation")
-              out.push({ key: `${l.id}#${i}@${k}`, unitId: u.id, n: f.options.length, answer: f.answer, kind: f.kind === "predict" ? "flow-predict" : f.kind, options: f.options });
+              out.push({ key: `${l.id}#${i}@${nums[k]}`, unitId: u.id, n: f.options.length, answer: f.answer, kind: f.kind === "predict" ? "flow-predict" : f.kind, options: f.options });
           });
+        }
       });
     }
   }

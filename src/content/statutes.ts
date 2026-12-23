@@ -834,6 +834,15 @@ export const STATUTES: Statute[] = [
     verifiedBy: "text",
     note: "Statute gate L1, approved 2026-12-14. The 4.8 m is the gallery-width heading of column (5) in the reg 111(4) table (see pillar-table), reached by the cross-reference.",
   },
+  {
+    id: "assistant-managers",
+    topic: "Duties & hours",
+    rule: "UNDERGROUND mines only. Above 7,000 tonnes a month: one assistant manager up to and including 10,000 tonnes, plus one for every further 5,000 tonnes or part of it. Above 20,000 tonnes, at least one must hold a First Class Manager's Certificate. Output means the monthly average of the previous financial year.",
+    citation: "G.S.R. 640(E), 16-09-2025, \"Underground mines\", PDF p. 5 (under CMR 2017 Reg. 30)",
+    status: "verified",
+    verifiedBy: "text",
+    note: "Underground only: do not use this scale for opencast mines. They have a separate scale in the same notification, based on average material handled. Statute gate L3, approved 2026-12-23.",
+  },
 ];
 
 export const STATUS_LABEL: Record<StatuteStatus, string> = {

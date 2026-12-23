@@ -16,6 +16,7 @@ import { useLaw, bookOfStop } from "@/lib/lawStore";
 import { loadLawBook, loadLawText } from "@/lib/lawLoad";
 import { drillItems, drillStage } from "@/lib/lawDrill";
 import { lawFlow } from "@/lib/lawFlow";
+import { savedNumbers } from "@/lib/flowKeys";
 import type { LawBookId } from "@/lib/law";
 import { LawProvider } from "@/components/law/LawContext";
 
@@ -32,11 +33,11 @@ interface Item {
   law?: { book: LawBookId; title: string };
 }
 
-/** First check screen of a flow — where legacy whole-stage SRS entries for a flow theory stage now point. */
+/** Saved number of a flow's first check screen — where legacy whole-stage SRS entries for a flow theory stage now point. */
 function firstCheck(st: Stage): number | undefined {
   if (st.kind !== "theory" || !st.flow) return undefined;
   const k = st.flow.findIndex((f) => f.kind === "check");
-  return k >= 0 ? k : 0;
+  return savedNumbers(st.flow)[k >= 0 ? k : 0];
 }
 
 const WARMUP_SIZE = 5;

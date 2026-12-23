@@ -13,6 +13,7 @@ import { renderToStaticMarkup } from "react-dom/server";
 import { createElement, type ReactNode } from "react";
 import { buildPool, makePaper, isCorrect } from "../src/lib/exam";
 import { TOOLS } from "../src/components/pages/Tools";
+import { savedNumbers } from "../src/lib/flowKeys";
 import { STATUTES } from "../src/content/statutes";
 import { GLOSSARY, findTerm, glossaryEntry } from "../src/content/glossary";
 import { REFS } from "../src/content/references";
@@ -234,6 +235,8 @@ for (const u of UNITS) {
           for (const sid of s.codex.sims ?? []) checkSim(sid);
           if (s.flow) checkFlow(at, s.flow, checkSim);
           if (s.viva) checkViva(at, s.viva, s.flow ?? []);
+          const nums = savedNumbers(s.flow ?? []);
+          if (new Set(nums).size !== nums.length) fail(`${at}: two flow screens share a saved number (savedAs)`);
           break;
         }
         case "sim": {
