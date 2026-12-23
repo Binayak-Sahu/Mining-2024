@@ -133,7 +133,7 @@ export const U5: Unit = {
               label: "Statutory action",
               prompt: "What must happen?",
               options: [
-                { text: "Stop, move people and the shovel clear, fence it off, then bring down the overhang and re-bench", correct: true, why: "If a danger cannot be removed at once, everyone is withdrawn and the sirdar stays until it is removed or the approaches are fenced (Reg. 48(3)). Then the overhang is dealt with and the bench kept within the machine's reach." },
+                { text: "Clear people and shovel, fence it off, then bring down the overhang", correct: true, why: "If a danger cannot be removed at once, everyone is withdrawn and the sirdar stays until it is removed or the approaches are fenced (Reg. 48(3)). Then the overhang is dealt with, the bench re-cut and kept within the machine's reach." },
                 { text: "Keep loading but post a watchman", why: "A watchman cannot stop a falling boulder." },
                 { text: "Send a worker up to pry loose rocks", why: "Puts a person at the edge of an unstable face." },
               ],
@@ -820,7 +820,7 @@ export const U5: Unit = {
             label: "Design fix",
             prompt: "Engineering correction?",
             options: [
-              { text: "Re-grade to 1 in 16 or flatter, set speed limits from retarder curves, and provide runaway lanes", correct: true, why: "Removes the hazard at source. No haul road may be steeper than 1 in 16; a 10 % road for dumpers breaks that rule unless the Regional Inspector has permitted it." },
+              { text: "Re-grade to 1 in 16 or flatter, with speed limits and runaway lanes", correct: true, why: "Removes the hazard at source. No haul road may be steeper than 1 in 16; a 10 % road for dumpers breaks that rule unless the Regional Inspector has permitted it." },
               { text: "Hire more experienced operators", why: "Doesn't fix the physics." },
             ],
           },

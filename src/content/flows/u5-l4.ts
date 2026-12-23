@@ -31,7 +31,7 @@ export const U5L4_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u5-haul",
     start: { gvw: 300, P: 1500, gr: 6, rr: 6 },
-    ask: "This 6 % ramp is within the legal limit, but its surface is rutted (6 % rolling resistance) and the loaded truck makes only 13 km/h. Keep truck, engine and grade as they are; get it to 18 km/h or more.",
+    ask: "This 6 % ramp is rutted, so the loaded truck makes only 13 km/h. Change only the road surface (see More controls) and reach 18 km/h.",
     goal: (p, o) => p.gvw === 300 && p.P === 1500 && p.gr === 6 && o.v >= 18,
     after: "Only a firm, graded surface (about 2 %) gets there. The engine did not change: the road did.",
     src: ["usbm-ofr114", "u5-nptel-vehicle", "gsr-976-2018"],

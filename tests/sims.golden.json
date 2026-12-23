@@ -2058,7 +2058,7 @@
      {
       "key": "deg",
       "raw": "1",
-      "text": "Least gassy: permitted explosives below ground, regular gas tests",
+      "text": "Least gassy; still permitted explosives and gas tests",
       "tone": "info"
      }
     ]
@@ -2079,7 +2079,7 @@
      {
       "key": "deg",
       "raw": "1",
-      "text": "Least gassy: permitted explosives below ground, regular gas tests",
+      "text": "Least gassy; still permitted explosives and gas tests",
       "tone": "info"
      }
     ]
@@ -2100,7 +2100,7 @@
      {
       "key": "deg",
       "raw": "2",
-      "text": "Gassy: flameproof/IS apparatus, sheathed or equally safe permitted explosives, stricter gas testing",
+      "text": "Flameproof/IS apparatus; sheathed or equally safe explosives",
       "tone": "info"
      }
     ],

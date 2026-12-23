@@ -32,7 +32,7 @@ export const U5L5_FLOW: FlowScreen[] = [
     kind: "nudge",
     sim: "u5-dump",
     start: { n: 3, h: 30, b: 20, ru: 0.3 },
-    ask: "After heavy rain this 90 m dump has ru = 0.3 and is below FOS 1. Get it to FOS 1.3 or more, the least DGMS guidelines accept, without changing the decks or the spoil itself.",
+    ask: "After heavy rain this 90 m dump is below FOS 1. Change only berm width and water (see More controls) and reach 1.3, the least DGMS guidelines accept.",
     goal: (p, o) => p.n === 3 && p.h === 30 && p.a === 37 && p.phi === 32 && p.c === 15 && o.fos >= 1.3,
     after: "It takes both here: draining the dump (lower ru) and widening the berms. 1.3 is the least for any dump slope; a permanent or long-standing one needs 1.5.",
     src: ["dgms-circulars", "usbm-ofr52-84"],

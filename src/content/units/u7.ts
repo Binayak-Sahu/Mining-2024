@@ -259,7 +259,7 @@ export const U7: Unit = {
               label: "Statutory action",
               prompt: "Response?",
               options: [
-                { text: "Stop work, withdraw everyone from the face, fence it off and report; then clear the door and restore the pair; people return only when a competent person reports the place free from gas", correct: true, why: "In a Degree II mine 0.9 % already counts as gas detected (0.5 % or more), so people leave first (Reg. 166). The door is repaired after that. If the district's gas passes 1.25 %, the power is cut too (Reg. 169)." },
+                { text: "Withdraw everyone from the face, fence it off and report; then clear the door and restore the pair", correct: true, why: "In a Degree II mine 0.9 % already counts as gas detected (0.5 % or more), so people leave first and return only when a competent person reports the place free from gas (Reg. 166). If the district's gas passes 1.25 %, the power is cut too (Reg. 169)." },
                 { text: "Prop the door permanently open for haulage convenience", why: "Creates a permanent short circuit." },
                 { text: "Increase fan speed", why: "Feeds the short circuit." },
               ],
@@ -379,7 +379,7 @@ export const U7: Unit = {
               label: "Immediate",
               prompt: "First actions?",
               options: [
-                { text: "Withdraw persons under the approved standing orders, those in headings on auxiliary fans at once; cut the auxiliary fan supply, have the manager decide on the mine's power, and try the standby fan", correct: true, why: "CMR 2017 cuts auxiliary fans at once on a main fan stoppage, and nobody may stay in a place that depends on one. The manager decides on the power; approved standing orders govern withdrawal." },
+                { text: "Clear the auxiliary-fan headings at once, cut those fans, withdraw persons under the standing orders, try the standby fan", correct: true, why: "CMR 2017 cuts auxiliary fans at once on a main fan stoppage, and nobody may stay in a place that depends on one. The manager decides on the power; approved standing orders govern withdrawal." },
                 { text: "Keep working; NVP will ventilate the mine", why: "Natural draft changes with the seasons and can even reverse." },
                 { text: "Open all doors to let air circulate", why: "Open doors short-circuit the air once the fan restarts." },
               ],
@@ -857,7 +857,7 @@ export const U7: Unit = {
               label: "Diagnosis",
               prompt: "Why cavitating now?",
               options: [
-                { text: "Silt and rubbish washed in by the rain have choked the suction strainers → suction losses rose and NPSHa fell below NPSHr", correct: true, why: "The sump is rising, so the suction lift is smaller, not larger. Only the extra suction loss explains it." },
+                { text: "Silt washed in by the rain has choked the suction strainers", correct: true, why: "The sump is rising, so the suction lift is smaller, not larger. Only the extra suction loss explains it: NPSHa fell below NPSHr." },
                 { text: "Motor voltage too high", why: "Not a cause of cavitation." },
                 { text: "Rising main too large", why: "Reduces friction; not cavitation." },
               ],
@@ -1066,7 +1066,7 @@ export const U7: Unit = {
             label: "Action",
             prompt: "Response?",
             options: [
-              { text: "Withdraw everyone not needed to fight the fire from the mine, those downwind first; stop and isolate the belt, fight the fire with proper equipment if safe, and report", correct: true, why: "At smoke or any sign of fire, everyone not needed to deal with it leaves the mine at once (Reg. 138(1)). Those downwind are in the smoke, so they go first." },
+              { text: "Withdraw all not needed for the fire from the mine, downwind first; stop the belt, fight it if safe, report", correct: true, why: "At smoke or any sign of fire, everyone not needed to deal with it leaves the mine at once (Reg. 138(1)). Those downwind are in the smoke, so they go first." },
               { text: "Keep the belt running to carry burning material out", why: "Spreads fire." },
             ],
           },

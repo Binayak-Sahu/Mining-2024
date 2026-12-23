@@ -154,7 +154,7 @@ export const gassySim: SimDef = {
   compute: (p) => ({ deg: gassiness(p) }),
   outputs: [
     { key: "deg", label: "Classification", format: (v) => `Degree ${["", "I", "II", "III"][v]}`, tone: (v) => (v === 1 ? "ok" : v === 2 ? "warn" : "crit") },
-    { key: "deg", label: "Key implication", format: (v) => ["", "Least gassy: permitted explosives below ground, regular gas tests", "Gassy: flameproof/IS apparatus, sheathed or equally safe permitted explosives, stricter gas testing", "Most gassy: Degree II rules plus the strictest controls; continuous monitoring, drainage often needed"][v] },
+    { key: "deg", label: "Key implication", format: (v) => ["", "Least gassy; still permitted explosives and gas tests", "Flameproof/IS apparatus; sheathed or equally safe explosives", "Most gassy: Degree II rules plus the strictest controls; continuous monitoring, drainage often needed"][v] },
   ],
   caption: "Degree I: ≤ 0.1 % inflammable gas in general body AND emission ≤ 1 m³/t. Degree II: > 0.1 % or > 1 m³/t up to 10 m³/t. Degree III: > 10 m³/t.",
   animated: true,

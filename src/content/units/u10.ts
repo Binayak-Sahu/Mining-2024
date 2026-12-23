@@ -68,7 +68,7 @@ export const U10: Unit = {
           title: "Agent vs manager",
           scenario: "The agent instructs the manager to postpone roof-support work in a district to meet a dispatch target.",
           question: "What does the law expect?",
-          options: ["Manager complies — the agent represents the owner", "Manager must not comply with an instruction contravening the regulations; support work goes ahead", "Manager resigns", "Overman decides"],
+          options: ["Manager complies — the agent represents the owner", "The regulations stand, so the support work goes ahead", "Manager resigns", "Overman decides"],
           answer: 1,
           optionWhy: ["Statutory duties sit with the manager personally and cannot be delegated away by an agent's instruction.", "", "Resigning walks away from the duty to keep the mine safe; the manager still has to meet the regulations, so the support work goes on.", "The overman acts under the manager; he cannot override the regulations either."],
           explain: "A dispatch target does not cancel a statutory duty. The agent must also confirm the instruction in writing at once (OSH Code s. 67(2)), so there is a record of who asked for what.",
@@ -238,7 +238,7 @@ export const U10: Unit = {
               label: "Statutory action",
               prompt: "What must happen?",
               options: [
-                { text: "Report to DGMS for reclassification, and immediately apply Degree II precautions — withdraw non-FLP apparatus, use only permitted sheathed explosives or others equally safe, test for gas more often", correct: true, why: "Precautions follow the actual hazard; classification must be notified. Permitted explosives were already needed at Degree I; Degree II asks for sheathed or equally safe ones (Reg. 198)." },
+                { text: "Apply Degree II precautions at once and report to DGMS for reclassification", correct: true, why: "Precautions follow the actual hazard: withdraw non-FLP apparatus and test for gas more often. Permitted explosives were already needed at Degree I; Degree II asks for sheathed or equally safe ones (Reg. 198)." },
                 { text: "Continue until the next annual review", why: "Exposes persons to an unmanaged ignition risk." },
                 { text: "Increase production to finish the seam quickly", why: "Irrelevant to compliance." },
               ],
