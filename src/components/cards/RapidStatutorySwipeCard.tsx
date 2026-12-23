@@ -2,11 +2,20 @@
 
 import { useEffect, useRef, useState } from "react";
 import { motion, AnimatePresence, useMotionValue, useTransform, type PanInfo } from "framer-motion";
-import { Check, X, Timer } from "lucide-react";
+import { Check, X, Timer, Layers } from "lucide-react";
 import type { SwipeStage } from "@/lib/types";
 import { CardFrame, Feedback, PrimaryButton, type CardProps } from "./ui";
 
-function SwipeItem({ text, exitDir, onDragEnd }: { text: string; exitDir: number; onDragEnd: (e: unknown, info: PanInfo) => void }) {
+/** Marks a card that tests a "Go deeper" sheet. */
+function DeeperTag({ className = "" }: { className?: string }) {
+  return (
+    <span className={`t-eyebrow inline-flex items-center gap-1.5 ${className}`} data-testid="deeper-tag">
+      <Layers size={16} aria-hidden /> Deeper
+    </span>
+  );
+}
+
+function SwipeItem({ text, deeper, exitDir, onDragEnd }: { text: string; deeper?: boolean; exitDir: number; onDragEnd: (e: unknown, info: PanInfo) => void }) {
   const x = useMotionValue(0);
   const rotate = useTransform(x, [-220, 220], [-14, 14]);
   const yes = useTransform(x, [20, 110], [0, 1]);
@@ -21,7 +30,7 @@ function SwipeItem({ text, exitDir, onDragEnd }: { text: string; exitDir: number
       animate={{ scale: 1, opacity: 1, y: 0 }}
       exit={{ x: exitDir * 360, opacity: 0, rotate: exitDir * 18, transition: { duration: 0.28 } }}
       style={{ x, rotate, touchAction: "pan-y" }}
-      className="absolute inset-0 card p-6 flex items-center text-left cursor-grab active:cursor-grabbing"
+      className={`absolute inset-0 card p-6 flex items-center text-left cursor-grab active:cursor-grabbing ${deeper ? "!pb-12" : ""}`}
     >
       <motion.span style={{ opacity: yes }} className="absolute left-5 top-5 rotate-[-12deg] rounded-xl border-[3px] border-success px-3 py-1 text-success-tint-text font-black tracking-[0.12em] text-lg">
         TRUE
@@ -30,6 +39,7 @@ function SwipeItem({ text, exitDir, onDragEnd }: { text: string; exitDir: number
         FALSE
       </motion.span>
       <p className="relative t-body-lg !font-bold text-fg">{text}</p>
+      {deeper && <DeeperTag className="absolute left-6 bottom-4" />}
     </motion.div>
   );
 }
@@ -90,6 +100,11 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
         <p className="flow-body text-fg">
           Rapid statutory recall. Swipe <b className="text-success-tint-text">right = TRUE / compliant</b>, swipe <b className="text-danger-tint-text">left = FALSE / violation</b>. Each wrong call costs a safety heart.
         </p>
+        {stage.cards.some((c) => c.deeper) && (
+          <p className="flow-body text-fg">
+            Cards marked <DeeperTag className="align-middle" /> ask about the “Go deeper” sheets in this lesson.
+          </p>
+        )}
         <p className="t-secondary">
           Values reflect commonly examined provisions of the OSH Code 2020, the OSH (Central) Rules 2026, CMR 2017, MMR 1961 and allied rules. Always verify against the current gazette text and DGMS circulars.
         </p>
@@ -114,7 +129,7 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
         <>
           <div className="relative h-56">
             <AnimatePresence custom={exitDir}>
-              <SwipeItem key={i} text={stage.cards[i].text} exitDir={exitDir} onDragEnd={onDragEnd} />
+              <SwipeItem key={i} text={stage.cards[i].text} deeper={stage.cards[i].deeper} exitDir={exitDir} onDragEnd={onDragEnd} />
             </AnimatePresence>
           </div>
           <div className="grid grid-cols-2 gap-3">
@@ -140,6 +155,7 @@ export function RapidStatutorySwipeCard({ stage, onMistake, onDone }: CardProps<
             const c = stage.cards[v.index];
             return (
               <div key={v.index} className={`rounded-[12px] px-4 py-3 text-[16px] leading-[24px] ${v.ok ? "bg-success-tint" : "bg-danger-tint"}`}>
+                {c.deeper && <DeeperTag className="!text-fg-2" />}
                 <div className="font-semibold text-fg">
                   {c.truth ? "TRUE" : "FALSE"}: {c.text}
                 </div>

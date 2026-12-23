@@ -469,7 +469,7 @@ Built from §4/§5 parts with no new colours or components.
 ### 5.12 Stage-kind label (kept from v2)
 - Stage types are not colour-coded.
 - Each shows an `eyebrow` in `--text-3` with a 16 px lucide icon before it.
-- Icons: Field theory `BookOpen`, Intuition lab `FlaskConical`, Equation forge `Sigma`, Workbench `Wrench`, Crisis `Siren`, Boss `Crown`.
+- Icons: Field theory `BookOpen`, Intuition lab `FlaskConical`, Equation forge `Sigma`, Workbench `Wrench`, Crisis `Siren`, You decide `Signpost`, Put it in order `ListOrdered`, Boss `Crown`.
 
 ### 5.13 Instrument panels follow the theme (kept from v2)
 - Tools calculators, the sim telemetry strip and the Exam hero use `--surface`, card border and `readout` type.
@@ -504,6 +504,18 @@ Four pieces, first built for "Bord & Pillar from Zero" and approved by Bink afte
   - `bigPins` on a flow visual: 13-unit pins with 14 px numbers, for text that refers to (1), (2), (3).
   - `params: { dip: 0 }` on a `u6-bord` flow visual: hides the picture's "Dip" arrow until the screen that teaches the word.
   - `nextUp` on a lesson: the lesson the final screen's "Next lesson" button opens.
+
+### 5.17b Practice round (**trial on `u0-l2` only, Bink 2026-12-23**; do not use elsewhere until he approves it)
+Three pieces after the flow. None has a rushing clock except the true/false drill, which allows about 17 s a card.
+- **"Deeper" cards** (`deeper` on a swipe card): an `eyebrow` with lucide `Layers` at the bottom left of the card and above the card in the results list; one line on the start screen explains it. Trial exception to "No check depends on it" (§5.17).
+- **You decide** (a crisis stage without `seconds`): the crisis card as a calm story.
+  - Eyebrow `Signpost` "You decide". No clock, alarm panel or siren, and no heart is lost; a miss still goes to review.
+  - Each decision shows its `scene` (`flow-body`), then the question and the answer tiles.
+  - The feedback sheet opens with the reason already showing ("Good decision" / "What happens next"). After a wrong choice it shows the consequence, then the right call; the next scene goes on from the right call.
+- **Put it in order** (an `order` stage): one list of answer tiles, shuffled but always in the same shuffled order. No dragging.
+  - Tap a tile to give it the next number (32 px badge); tap again to take the number back. "Check the order" turns on when every tile has a number.
+  - Wrong: the correct start turns green, the first step placed too early turns red, and the sheet says why it has to wait. "Fix it" keeps the correct start. From the second miss, a ghost "Show me": it lists the right order with a plain "Here is the order" line, never the success sheet. No heart is lost.
+  - Right: the tiles move into order (`tactilePress`) and turn green.
 
 ---
 

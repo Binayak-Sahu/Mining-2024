@@ -2169,6 +2169,26 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "we have to think of the rehabilitation of them",
         "location": "Lecture 8"
+      },
+      {
+        "excerpt": "we have to find out a list of possible mining techniques",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "you have to submit that report to the bank",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "then only you go for preparing the detailed project report",
+        "location": "Lecture 7"
+      },
+      {
+        "excerpt": "indirectly opening some shop et cetera at this position",
+        "location": "Lecture 8"
+      },
+      {
+        "excerpt": "the chronology of the core is properly maintained",
+        "location": "Lecture 6"
       }
     ],
     "osh-code-2020": [
@@ -2183,6 +2203,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "means all substances which can be obtained from the earth by",
         "location": "s. 2(1)(zm)"
+      },
+      {
+        "excerpt": "all levels and inclined planes in the course of being driven",
+        "location": "s. 2(1)(zl)(iii)"
       }
     ],
     "niosh-minefires-ch2": [
@@ -2239,6 +2263,10 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
       {
         "excerpt": "permanently closed so as to effectively prevent persons from entering",
         "location": "Reg. 73(2) proviso"
+      },
+      {
+        "excerpt": "extended further except with the prior permission in writing",
+        "location": "Reg. 150(3)"
       }
     ],
     "nptel-smt": [
@@ -2255,7 +2283,11 @@ export const EXCERPTS: Record<string, Record<string, { excerpt: string; location
     ],
     "u1-usbm-ic9370": [
       {
-        "excerpt": "adjacent drill site lacks such a sandstone",
+        "excerpt": "washout is a channel that has partly or totally cut",
+        "location": "Paleochannels, washouts"
+      },
+      {
+        "excerpt": "More extensive drilling, supplemented with careful underground mapping",
         "location": "Paleochannels, prediction"
       }
     ]

@@ -117,6 +117,7 @@ export function StageRecap({ stage }: { stage: Stage }) {
             const c = ph.options.find((o) => o.correct);
             return (
               <P key={k}>
+                {ph.scene ? `${ph.scene} ` : ""}
                 <b>{ph.prompt}</b> <span className="text-emerald-800 font-semibold">→ {c?.text}</span>
               </P>
             );
@@ -133,11 +134,23 @@ export function StageRecap({ stage }: { stage: Stage }) {
         </P>
       ));
       break;
+    case "order":
+      body = (
+        <>
+          {stage.steps.map((s, k) => (
+            <P key={k}>
+              {k + 1}. {s.text}
+            </P>
+          ))}
+          <P>{stage.debrief}</P>
+        </>
+      );
+      break;
   }
   return (
     <div className="space-y-3">
       <div className="t-eyebrow">
-        {m.label} · read-only
+        {stage.kind === "crisis" && stage.seconds === undefined ? "You decide" : m.label} · read-only
       </div>
       <h3 className="text-[20px] font-bold text-slate-900">{stage.title}</h3>
       {body}

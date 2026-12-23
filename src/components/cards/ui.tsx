@@ -4,7 +4,7 @@ import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
 import { createContext, useCallback, useContext, useEffect, useId, useMemo, useRef, useState, type ReactNode } from "react";
 import { createPortal } from "react-dom";
 import type { StageKind } from "@/lib/types";
-import { BookOpen, FlaskConical, Eye, Sigma, Wrench, Siren, Scale } from "lucide-react";
+import { BookOpen, FlaskConical, Eye, Sigma, Wrench, Siren, Scale, ListOrdered } from "lucide-react";
 import { sfx } from "@/lib/sfx";
 import { fadeQuick, feedbackSheet } from "@/lib/motion";
 
@@ -17,6 +17,7 @@ export const STAGE_META: Record<StageKind, { label: string; short: string; Icon:
   numeric: { label: "Quantitative workbench", short: "Workbench", Icon: Wrench },
   crisis: { label: "Shift crisis", short: "Shift Crisis", Icon: Siren },
   swipe: { label: "Statutory swipe", short: "Statutory Swipe", Icon: Scale },
+  order: { label: "Put it in order", short: "Order", Icon: ListOrdered },
 };
 
 /**
@@ -222,12 +223,12 @@ function useVerdictSound(show: boolean, ok: boolean) {
  * §5.7 row 1: the verdict word (`title` 800, tint text) with a ghost "Why?" pill that opens the existing
  * explanation inside the sheet. Correct verdicts scale 0.9 → 1.
  */
-function VerdictRow({ ok, title, why, strip = false }: { ok: boolean; title: ReactNode; why?: ReactNode; /** Compact wrong-answer strip (DESIGN §5.9): the reason is always visible, no "Why?" pill, no button below. */ strip?: boolean }) {
+function VerdictRow({ ok, title, why, strip = false, startOpen = false }: { ok: boolean; title: ReactNode; why?: ReactNode; /** The reason shows at once; the pill still folds it away. */ startOpen?: boolean; /** Compact wrong-answer strip (DESIGN §5.9): the reason is always visible, no "Why?" pill, no button below. */ strip?: boolean }) {
   const reduce = useReducedMotion();
-  const [open, setOpen] = useState(false);
-  // Strip only: if the sheet covers the last answer, scroll just enough to bring it above the bar (no layout change).
+  const [open, setOpen] = useState(startOpen);
+  // Strip and start-open: if the sheet covers the last answer, scroll just enough to bring it above the bar (no layout change).
   useEffect(() => {
-    if (!strip) return;
+    if (!strip && !startOpen) return;
     const t = window.setTimeout(() => {
       const bar = document.querySelector(".action-bar");
       const tiles = document.querySelectorAll(".answer-tile");
@@ -237,7 +238,7 @@ function VerdictRow({ ok, title, why, strip = false }: { ok: boolean; title: Rea
       if (over > 0) window.scrollBy({ top: over, behavior: "auto" });
     }, 450);
     return () => window.clearTimeout(t);
-  }, [strip]);
+  }, [strip, startOpen]);
   return (
     <div role="status" aria-live="polite" className="mb-3">
       <div className="flex items-center justify-between gap-3">
@@ -271,12 +272,12 @@ function VerdictRow({ ok, title, why, strip = false }: { ok: boolean; title: Rea
  * Verdict from inside a stage's content: portalled into the footer above its button, turning the footer into the
  * feedback sheet. The reason sits behind "Why?".
  */
-export function Feedback({ show, ok, title, children, strip = false }: { show: boolean; ok: boolean; title: ReactNode; children?: ReactNode; compact?: boolean; strip?: boolean }) {
+export function Feedback({ show, ok, title, children, strip = false, startOpen = false }: { startOpen?: boolean; show: boolean; ok: boolean; title: ReactNode; children?: ReactNode; compact?: boolean; strip?: boolean }) {
   const ctx = useContext(FeedbackSlot);
   useVerdictSound(show, ok);
   useVerdictTone(show, ok);
   if (!show || !ctx?.el) return null;
-  return createPortal(<VerdictRow ok={ok} title={title} why={children} strip={strip} />, ctx.el);
+  return createPortal(<VerdictRow ok={ok} title={title} why={children} strip={strip} startOpen={startOpen} />, ctx.el);
 }
 
 /** Class for a chunky answer tile (§5.2) in one of its states. */

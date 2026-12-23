@@ -5,7 +5,7 @@ import type { Lesson, Stage, Unit } from "./types";
  * wrong. One helper so every screen shows the same number; computed from content, never typed.
  *
  * Counted: concept-flow predict, check and situation screens; predict stages; equation stages (one assembled
- * equation); each numeric step; each crisis phase; each swipe card. Boss lessons count the same way.
+ * equation); an ordering stage (one order); each numeric step; each crisis phase; each swipe card. Boss lessons count the same way.
  * Not counted: read-only screens (explain, reveal, misconception, briefings) and open goal tasks (sim stages, flow
  * nudges), which have no wrong answer.
  */
@@ -15,6 +15,7 @@ export function stageQuestions(s: Stage): number {
       return (s.flow ?? []).filter((f) => f.kind === "predict" || f.kind === "check" || f.kind === "situation").length;
     case "predict":
     case "equation":
+    case "order":
       return 1;
     case "numeric":
       return s.steps.length;

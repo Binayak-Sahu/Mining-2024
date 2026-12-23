@@ -30,6 +30,7 @@ export const STAGE_XP: Record<string, number> = {
   numeric: 30,
   crisis: 35,
   swipe: 25,
+  order: 20,
 };
 
 export const LESSON_BONUS = 50;

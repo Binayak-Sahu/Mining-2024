@@ -3,13 +3,16 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { arrange } from "@/lib/shuffle";
 import { motion } from "framer-motion";
-import { Siren, Timer } from "lucide-react";
+import { Signpost, Siren, Timer } from "lucide-react";
 import type { CrisisStage } from "@/lib/types";
 import { CardFrame, Feedback, Lines, PrimaryButton, optionClass, type CardProps } from "./ui";
 
 /** Telemetry value colours (§2.2 tint text, AA on the card face in both themes). */
 const TELEMETRY_TEXT: Record<string, string> = { ok: "text-success-tint-text", crit: "text-danger-tint-text", warn: "text-energy-tint-text", info: "text-action-tint-text" };
 
+const STORY = { label: "You decide", Icon: Signpost };
+
+/** A shift crisis against the clock or, when the stage has no `seconds`, a calm "You decide" story (DESIGN §5.17b). */
 export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: CardProps<CrisisStage>) {
   // Each decision's options are shown in a balanced, deterministic order (authored order puts the right call first).
   const stage = useMemo(
@@ -24,7 +27,9 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
   );
   const [phase, setPhase] = useState(0);
   const [pick, setPick] = useState<number | null>(null);
-  const [left, setLeft] = useState(stage.seconds);
+  const [left, setLeft] = useState(stage.seconds ?? 0);
+  const seconds = stage.seconds;
+  const timed = seconds !== undefined;
   const [timedOut, setTimedOut] = useState(false);
   const [started, setStarted] = useState(false);
   const finished = phase >= stage.phases.length;
@@ -34,10 +39,11 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
   // Each new decision scrolls its prompt to the top so the options sit on screen above the action bar.
   useEffect(() => {
     if (started && !finished && phase > 0) promptRef.current?.scrollIntoView({ behavior: "smooth", block: "start" });
-  }, [phase, started, finished]);
+    if (finished && !timed) window.scrollTo({ top: 0 });
+  }, [phase, started, finished, timed]);
 
   useEffect(() => {
-    if (!started || finished || timedOut) return;
+    if (!timed || !started || finished || timedOut) return;
     const id = setInterval(() => {
       setLeft((l) => {
         if (l <= 1) {
@@ -50,7 +56,18 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
       });
     }, 1000);
     return () => clearInterval(id);
-  }, [started, finished, timedOut, stage.concept]);
+  }, [timed, started, finished, timedOut, stage.concept]);
+
+  if (!started && !timed) {
+    return (
+      <CardFrame kind="crisis" eyebrow={STORY} title={stage.title} footer={<PrimaryButton tone="tech" onClick={() => setStarted(true)}>Start the story</PrimaryButton>}>
+        <p className="flow-body text-fg">{stage.scenario}</p>
+        <p className="t-secondary">
+          {stage.phases.length} decisions, no clock and no hearts lost. After a wrong choice you see what it leads to. Then the story goes on from the right one.
+        </p>
+      </CardFrame>
+    );
+  }
 
   if (!started) {
     return (
@@ -68,16 +85,17 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
   const choose = (i: number) => {
     if (pick !== null) return;
     setPick(i);
-    if (!cur.options[i].correct) onMistake(`${stage.concept} — ${cur.label}`);
+    if (!cur.options[i].correct) onMistake(`${stage.concept} — ${cur.label}`, timed ? undefined : { heart: false });
   };
 
   return (
     <CardFrame
       kind="crisis"
+      eyebrow={timed ? undefined : STORY}
       title={stage.title}
       footer={
         finished ? (
-          <PrimaryButton tone="safe" onClick={onDone}>Debrief complete: continue</PrimaryButton>
+          <PrimaryButton tone="safe" onClick={onDone}>{timed ? "Debrief complete: continue" : "Continue"}</PrimaryButton>
         ) : (
           // Thumb-zone decision bar: which decision, the clock, and the primary action.
           <div className="flex items-center gap-3">
@@ -85,9 +103,11 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
               <div className="readout t-label !font-bold text-fg-2">
                 Decision {phase + 1}/{stage.phases.length}
               </div>
-              <div className={`readout text-[17px] font-extrabold flex items-center gap-1 ${left <= 10 ? "text-danger-tint-text" : "text-fg"}`}>
-                <Timer size={16} aria-hidden /> {left}s
-              </div>
+              {timed && (
+                <div className={`readout text-[17px] font-extrabold flex items-center gap-1 ${left <= 10 ? "text-danger-tint-text" : "text-fg"}`}>
+                  <Timer size={16} aria-hidden /> {left}s
+                </div>
+              )}
             </div>
             <PrimaryButton
               tone={pick !== null && cur.options[pick].correct ? "safe" : "ink"}
@@ -97,12 +117,14 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
                 setPick(null);
               }}
             >
-              {pick === null ? "Choose an action" : phase + 1 < stage.phases.length ? "Next decision" : "Stand down & debrief"}
+              {pick === null ? "Choose an action" : phase + 1 < stage.phases.length ? "Next decision" : timed ? "Stand down & debrief" : "End of the story"}
             </PrimaryButton>
           </div>
         )
       }
     >
+      {timed && (
+        <>
       <div className={`${finished ? "bg-surface-2 text-fg" : "bg-danger-tint text-danger-tint-text"} rounded-[12px] px-4 py-3 flex items-center justify-between t-label !font-bold`} role="status">
         <span className="flex items-center gap-2">
           <Siren size={18} aria-hidden /> {stage.alarm}
@@ -112,8 +134,10 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
         </span>
       </div>
       <div className="h-2.5 rounded-full bg-surface-2 overflow-hidden">
-        <motion.div className="h-full rounded-full bg-danger" animate={{ width: `${(left / stage.seconds) * 100}%` }} transition={{ ease: "linear", duration: 1 }} />
+        <motion.div className="h-full rounded-full bg-danger" animate={{ width: `${(left / seconds) * 100}%` }} transition={{ ease: "linear", duration: 1 }} />
       </div>
+        </>
+      )}
       {stage.telemetry && (
         <div className="grid grid-cols-2 sm:grid-cols-4 gap-2">
           {stage.telemetry.map((t) => (
@@ -124,7 +148,7 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
           ))}
         </div>
       )}
-      <Lines lines={[stage.scenario]} />
+      {(timed || finished) && <Lines lines={[timed ? stage.scenario : stage.debrief]} />}
       {timedOut && !finished && (
         <Feedback show ok={false} title="Response window lapsed — heart lost">
           Hazards escalate while you deliberate. Finish the sequence to learn the correct response.
@@ -136,6 +160,7 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
           <div className="t-eyebrow">
             {cur.label} · {phase + 1}/{stage.phases.length}
           </div>
+          {cur.scene && <p className="flow-body text-fg !mb-4">{cur.scene}</p>}
           <p className="flow-q text-fg !font-semibold">{cur.prompt}</p>
           <div className="grid gap-3 pt-2">
             {cur.options.map((o, i) => {
@@ -157,19 +182,19 @@ export function ShiftCrisisCard({ stage: authored, onMistake, onDone, seed }: Ca
       ) : null}
       {!finished && pick !== null && (
         // The reasons live in the feedback sheet behind "Why?" (§5.7), so the tiles never grow when a pick is made.
-        <Feedback key={phase} show ok={!!cur.options[pick].correct} title={cur.options[pick].correct ? "Correct!" : "Not the right call"}>
+        <Feedback key={phase} show ok={!!cur.options[pick].correct} startOpen={!timed} title={cur.options[pick].correct ? (timed ? "Correct!" : "Good decision") : timed ? "Not the right call" : "What happens next"}>
           <span className="block">{cur.options[pick].why}</span>
           {!cur.options[pick].correct &&
             cur.options
               .filter((o) => o.correct)
               .map((o) => (
                 <span key={o.text} className="block mt-2">
-                  <b>Right call: {o.text}.</b> {o.why}
+                  <b>Right call: {o.text.replace(/\.$/, "")}.</b> {o.why}
                 </span>
               ))}
         </Feedback>
       )}
-      {finished && (
+      {finished && timed && (
         <Feedback show ok title="Shift debrief">
           {stage.debrief}
         </Feedback>

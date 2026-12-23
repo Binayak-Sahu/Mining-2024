@@ -41,7 +41,7 @@ function firstCheck(st: Stage): number | undefined {
 }
 
 const WARMUP_SIZE = 5;
-const REVIEW_KINDS = new Set(["predict", "swipe", "equation", "numeric", "crisis"]);
+const REVIEW_KINDS = new Set(["predict", "swipe", "equation", "numeric", "crisis", "order"]);
 
 /** Due items in both stores (main progress; law checks and the law numbers drill), oldest first, most-missed first. Read only. */
 function dueItems(today: string) {

@@ -2,6 +2,7 @@ import type { Unit } from "@/lib/types";
 import { U0L1_FLOW } from "../flows/u0-l1";
 import { U0L2_FLOW, U0L2_VIVA } from "../flows/u0-l2";
 import { U0L3_FLOW, U0L3_VIVA } from "../flows/u0-l3";
+import { MINE } from "../mine";
 import { U0L4 } from "./u0-zero/l4";
 import { U0L5 } from "./u0-zero/l5";
 import { U0L6 } from "./u0-zero/l6";
@@ -88,18 +89,101 @@ export const U0: Unit = {
         {
           kind: "swipe",
           title: "True or false: the life of a mine",
-          seconds: 80,
+          seconds: 240,
           cards: [
             { text: "The biggest spending comes before the first borehole.", truth: false, why: "It is the other way round. Early steps are kept cheap, and spending grows as results get better." },
-            { text: "Core is rock brought up from a borehole.", truth: true, why: "It shows which rocks lie below, and how deep and thick the coal is." },
+            { text: "Core is worth its cost, because it shows how deep and how thick the coal is.", truth: true, why: "Core is the rock a borehole brings up. Tests from the surface give only hints. Core lets you see the rock itself." },
             { text: "An incline is a way in that goes straight down.", truth: false, why: "Straight down is a shaft. An incline slopes." },
             { text: "Coal that would cost more to mine than it earns is left in the ground.", truth: true, why: "The planning step checks this before the big money is spent." },
             { text: "Pumping water is part of keeping a mine working.", truth: true, why: "It brings out no coal, but without it water would stop the work." },
             { text: "A mine's workshops are not part of the mine.", truth: false, why: "In Indian law the mine's own workshops and coal-carrying belts count as part of it." },
-            { text: "Once a mine shuts, its openings can be left as they are.", truth: false, why: "They must be closed off permanently, so nobody can fall or walk in." },
+            { text: "Once a mine shuts, its openings can stay open, because nobody works there.", truth: false, why: "The danger does not stop when the work does. They must be closed off permanently, so nobody can fall or walk in." },
             { text: "The plan is brought up to date before a mine closes.", truth: true, why: "Miners who later work nearby need to know where the old tunnels are." },
+            { deeper: true, text: "Pieces of core are kept in the order they came up, because mixing them could show the coal at the wrong depth.", truth: true, why: "The litholog, the drawing of the rock layers, is made from that order. Mix the pieces and the drawing goes wrong." },
+            { deeper: true, text: "The litholog of one good borehole shows you the whole coal layer.", truth: false, why: "One hole gives one strip. The layer begins to show only when strips from many holes stand side by side." },
+            { deeper: true, text: "The detailed project report is written first, so that the feasibility report has a plan to check.", truth: false, why: "It is the other way round. There is no use planning each year of a mine that would lose money, so feasibility comes first." },
+            { deeper: true, text: "A bank asked for a loan would want to see the feasibility report.", truth: true, why: "It works out the money, and shows whether the mine can pay back what it borrows." },
+            { deeper: true, text: "The government's inspectors first hear of a mine when it sells its first coal.", truth: false, why: "A notice, a map and a safety plan go to the Chief Inspector for the opening, so the inspectors know about the mine from its start." },
+            { deeper: true, text: "A shopkeeper who never worked in the mine can still lose a living when it closes.", truth: true, why: "The shop lives on the mine's workers. That is why good closing looks after people as well as land." },
           ],
           concept: "Steps in a mine's life",
+        },
+        // Added 2026-12-23 (Bink: stages may be added at the END of u0-l2 only). Sources: research/u0-l2.md, "Practice round".
+        {
+          kind: "crisis",
+          title: `You run ${MINE.name}`,
+          alarm: "No clock",
+          scenario: `A company thinks there is coal under some fields. It puts you in charge of ${MINE.name}, from the first boreholes to the day the mine closes.`,
+          phases: [
+            {
+              label: "Find",
+              scene: "Tests from the surface gave good hints, so the company paid for five boreholes, far apart. Four hit good coal. The fifth, near the edge, found none.",
+              prompt: "What do you do about the empty hole?",
+              options: [
+                { text: "Drill more holes, closer together, around the empty one", correct: true, why: "The empty hole tells you something too: the coal may have been cut away there. Closer holes help to show how far the gap goes." },
+                { text: "Leave it out of the report, because four good holes are enough", why: "The mine is planned as if the coal were everywhere. Years later a tunnel reaches the gap. The coal is not there, and part of the plan is lost." },
+                { text: "Give up on these fields, because the coal cannot be trusted", why: "The company walks away from four good holes. The gap may be one small patch, but now nobody will find out." },
+              ],
+            },
+            {
+              label: "Plan",
+              scene: "The closer holes show a small gap, with good coal all round it. A seller now offers you big machines at a low price, but only if you sign today.",
+              prompt: "What do you do first?",
+              options: [
+                { text: "Work out whether the mine would pay, and by which method", correct: true, why: "The feasibility report compares ways of mining and works out the money for each. Only then do you know which way suits this coal, and whether buying machines makes sense." },
+                { text: "Sign today, because the boreholes have proved the coal", why: "The machines arrive. Then the sums show that another way of mining suits this coal better. You own costly machines you cannot use." },
+                { text: "Leave the money for later, and plan what will be dug in each year", why: "Months of work go into the plan. Then the bank asks whether the mine can pay back the loan, and nobody knows." },
+              ],
+            },
+            {
+              label: "Open",
+              scene: `The report shows that ${MINE.name} will pay. The bank lends the money, and the detailed plan is ready. A contractor can start digging the two inclines on Monday. No manager has been appointed yet.`,
+              prompt: "What do you tell the contractor?",
+              options: [
+                { text: "Wait. We start once a qualified manager is appointed.", correct: true, why: "No mine may be opened without an appointed, qualified manager. A notice also goes to the government's Chief Inspector of Mines." },
+                { text: "Start on Monday. A manager can join when we reach the coal.", why: "Digging starts with no manager in charge. That breaks the law: no mine may be opened without one." },
+                { text: "Dig only the first few metres. That is not a mine yet.", why: "By law it is already a mine. An incline counts as part of the mine while it is still being dug, so you have opened a mine with no manager." },
+              ],
+            },
+            {
+              label: "Work",
+              scene: `${MINE.name} has now given coal for years. One of its tunnels has come within 60 m of an old, closed mine next door. Nobody has checked whether the old tunnels hold water.`,
+              prompt: "What do you do with your tunnel?",
+              options: [
+                { text: "Stop it, and ask the Chief Inspector for written permission", correct: true, why: "Old tunnels can hold water. Unless someone has physically examined them and found no water, the law lets no tunnel within 60 m go on without that permission." },
+                { text: "Carry on, and post someone at the end to watch for water", why: "One day the coal in between gives way. Water from the old tunnels floods in. Someone watching can see it, but cannot stop it." },
+                { text: "Carry on, because the old map shows thick coal in between", why: "The old mine closed without bringing its map up to date. The coal in between is far thinner than drawn. It breaks, and water floods in." },
+              ],
+            },
+            {
+              label: "Close",
+              scene: `The permission came with conditions, you kept to them, and the tunnel was safe. ${MINE.name} has now run for 25 years. The last coal worth mining is out, and the machines are gone.`,
+              prompt: "Which plan for leaving do you sign?",
+              options: [
+                { text: "Close both inclines for good, and bring the map up to date", correct: true, why: "Closed inclines keep people out. An up-to-date map shows the next mine where your old tunnels are, so its people know to take care near them." },
+                { text: "Close both inclines for good, and leave the map as it is now", why: "Nobody can walk in. But years later another mine digs nearby, trusting your old map, and breaks into your flooded tunnels." },
+                { text: "Put wire and warning boards at both inclines, and update the map", why: "The wire rusts and falls. Years later a child walks into an incline. The law wants a permanent structure that keeps people out." },
+              ],
+            },
+          ],
+          debrief: `${MINE.name} is closed, and its land can have a new use. The pattern was the same all the way: find out before you spend, put a qualified manager in charge before you open the mine, and leave nothing hidden for the people who come after you.`,
+          concept: "Decisions in a mine's life",
+        },
+        {
+          kind: "order",
+          title: "A mine's life, step by step",
+          brief: "Tap the steps in the order they happen. Tap one again to take its number back.",
+          steps: [
+            { text: "Run cheap surface tests", wait: "These tests cost the least, so they come first." },
+            { text: "Drill boreholes for core", wait: "Drilling costs far more than tests from the surface. Good hints have to come first to earn it." },
+            { text: "Ask if a mine would pay", wait: "You can't work out what the coal would earn until core has shown what is down there." },
+            { text: "Plan the work year by year", wait: "There is no use planning each year of a mine that would lose money." },
+            { text: "Make a way in for people", wait: "This is part of the really big spending. It waits until everything has been worked out on paper." },
+            { text: "Take out coal for years", wait: "People and machines have to be able to reach the coal first." },
+            { text: "Close every way in for good", wait: "The ways in are needed until the last of the coal is out." },
+          ],
+          debrief: "Each step has to earn the next one. The cheap steps come first, so a wrong guess is found while it is still cheap.",
+          concept: "The order of steps in a mine's life",
         },
       ],
     },

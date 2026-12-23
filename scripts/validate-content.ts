@@ -280,10 +280,25 @@ for (const u of UNITS) {
         case "crisis":
           s.phases.forEach((ph, j) => {
             if (ph.options.filter((o) => o.correct).length !== 1) fail(`${at}: phase ${j} must have exactly one correct option`);
+            // "You decide" stories (no clock, DESIGN §5.17b): every choice shows a consequence, and the text stays short.
+            if (s.seconds === undefined) {
+              if (!ph.scene?.trim()) fail(`${at}: decision ${j} needs a scene`);
+              if (words(ph.scene ?? "") > 40) fail(`${at}: decision ${j} scene is ${words(ph.scene ?? "")} words (> 40)`);
+              ph.options.forEach((o, k) => {
+                if (!o.why.trim()) fail(`${at}: decision ${j} option ${k} has no consequence`);
+                if (words(o.why) > 32) fail(`${at}: decision ${j} option ${k} consequence is ${words(o.why)} words (> 32)`);
+              });
+            }
           });
           break;
         case "swipe":
           if (s.cards.length < 3) fail(`${at}: swipe needs ≥ 3 cards`);
+          if (s.cards.some((c) => c.deeper) && !l.stages.some((x) => x.kind === "theory" && x.flow?.some((f) => f.kind === "explain" && f.deeper?.length))) fail(`${at}: a "Deeper" card needs a "Go deeper" sheet in the lesson`);
+          break;
+        case "order":
+          if (s.steps.length < 4 || s.steps.length > 8) fail(`${at}: ordering has ${s.steps.length} steps (needs 4–8)`);
+          if (new Set(s.steps.map((x) => x.text)).size !== s.steps.length) fail(`${at}: two steps have the same text`);
+          s.steps.forEach((x, k) => { if (!x.text.trim() || !x.wait.trim()) fail(`${at}: step ${k} needs a text and a reason to wait`); });
           break;
       }
     });

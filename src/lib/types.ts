@@ -285,9 +285,11 @@ export interface CrisisStage {
   title: string;
   alarm: string;
   scenario: string;
-  seconds: number;
+  /** Absent = "You decide" (DESIGN §5.17b): a linked story with no clock, no alarm look and no hearts lost. */
+  seconds?: number;
   telemetry?: { label: string; value: string; tone: Tone }[];
-  phases: { label: string; prompt: string; options: CrisisOption[] }[];
+  /** `scene`: what has happened since the last decision, shown above the prompt ("You decide" stories). */
+  phases: { label: string; scene?: string; prompt: string; options: CrisisOption[] }[];
   debrief: string;
   concept: string;
 }
@@ -296,6 +298,8 @@ export interface SwipeCardItem {
   text: string;
   truth: boolean;
   why: string;
+  /** Tests a "Go deeper" sheet of the same lesson: the card is marked "Deeper". */
+  deeper?: boolean;
 }
 
 export interface SwipeStage {
@@ -306,6 +310,17 @@ export interface SwipeStage {
   concept: string;
 }
 
+/** "Put it in order" (DESIGN §5.17b): `steps` are authored in the right order and shown shuffled. */
+export interface OrderStage {
+  kind: "order";
+  title: string;
+  brief: string;
+  /** `wait`: why this step cannot come any earlier. Shown when it was placed too early. */
+  steps: { text: string; wait: string }[];
+  debrief: string;
+  concept: string;
+}
+
 export type Stage =
   | TheoryStage
   | SimStage
@@ -313,7 +328,8 @@ export type Stage =
   | EquationStage
   | NumericStage
   | CrisisStage
-  | SwipeStage;
+  | SwipeStage
+  | OrderStage;
 
 export type StageKind = Stage["kind"];
 

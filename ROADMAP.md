@@ -569,7 +569,7 @@ Full rules: `.claude/commands/audit.md` (`/audit`). An audit run changes no less
 **Course audit checklist** (run in waves, one agent per unit: "Superfast mode" in `CLAUDE.md`):
 - [x] A1: Unit 0 beginner lessons (`u0-l2` to `u0-l9`) and `u6-l8`
 - [ ] A2: Unit 10 (safety and DGMS)
-- [ ] A3: Management stops that are live
+- [ ] A3: Management stops that are live (this is the whole Management law book as shown in the app)
 - [ ] A4: Unit 7 (A5, its second half, is now part of A4: units are never split)
 - [ ] A6: Unit 6 (except `u6-l8`)
 - [ ] A7: Unit 5
@@ -582,12 +582,12 @@ Full rules: `.claude/commands/audit.md` (`/audit`). An audit run changes no less
 - [ ] A13a: Law book, CMR 2017
 - [ ] A13b: Law book, OSH Code 2020
 - [ ] A13c: Law book, OSH (Central) Rules 2026
-- [ ] A13d: Law book, Management
 - [ ] A14: Whole-course summary
 
 ## Run log
 | date (UTC) | run | outcome |
 |---|---|---|
+| 2026-12-23 | Trial on `u0-l2` only: stronger practice round (Bink); merged to `main` | True/false 8 → 14 cards (6 marked "Deeper", 2 old cards now ask for the reason; time 80 → 240 s). Two stages added at the END, with Bink's permission for this lesson only: stage 3 "You decide" (a crisis stage without a clock: five linked decisions at Kanheri) and stage 4 "Put it in order" (new small card `OrderCard.tsx`, built from the existing tiles, sheet and shuffle). Stages 0 to 2 keep their index; a lesson already finished stays finished. New stages cost no hearts; misses go to review. DESIGN §5.17b (trial; "Deeper" cards are an exception to "no check depends on Go deeper"). `research/u0-l2.md` claims 37, 39 to 45. **Design review:** 4 fixes applied. **Fact-checker:** no answer changed; 2 claims re-sourced, 1 dropped, 4 texts reworded, then re-checked. Statute gate: nothing (60 m is already in `statutes.ts`). Gates: validate 0 errors (quotes 3645 found, 0 not found), tsc, lint, base-path build, touch 50/50, 390×844 light + dark walk (0 errors, 0 overflow), Inspector byte-identical; no sim changed, so no audit:svg. **For Bink:** approve or drop the practice round for other lessons; decide whether 14 true/false cards should still cost hearts (3 wrong ends the lesson). |
 | 2026-12-23 | "Superfast mode" added (Bink; docs only); merged to `main` | `CLAUDE.md` and `.claude/commands/audit.md`: audits run in waves of up to 5 Opus agents, one whole unit each; building uses up to 4 Sonnet agents in worktrees; the lead plans, reviews and merges. Replaces "no subagents". Checklist: A5 joined to A4, A9 and A13 listed one unit or book per row. No app change. **Gates:** validate 0 errors (quotes 3,637 found, 0 not found), tsc, lint, base-path build. Not run: browser walk, touch suite, Inspector, audit:svg (docs only). |
 | 2026-12-23 | L4 statute applied (Bink); merged to `main` | `statutes.ts`: new `assistant-managers-opencast`, OPENCAST only, with the approved wording (fact-checked against pp. 5–8 before approval). No lesson, picture or saved key changed. Gates: validate 0 errors, tsc, lint, build + base-path build, touch 50/50, Codex at 390×844 light + dark (0 console errors, 0 overflow). |
 | 2026-12-23 | L3 statute + `u6-l8` split (Bink); merged to `main` | `statutes.ts`: new `assistant-managers`, UNDERGROUND only (L3 applied). L4 opencast scale proposed, not applied. `u6-l8` screen 7 split into "Firing safely" and "Going back in safely"; flow is now 15 screens + summary + viva, viva links moved with it, no stage or pin changed. **Saved progress:** the new screen has its own saved number (`savedAs`, `src/lib/flowKeys.ts`), so all 700 answer-key and stage-list lines are identical before and after; a review saved before the split opens the same question. **Fact-checker:** 2 partly, both fixed with its wording.  **Design-reviewer:** no blockers; the shared picture dimming (`SimStage`, 4.36:1) is still open. **Gates:** validate 0 errors (quotes 3,637 found, 0 not found), tsc, lint, build + base-path build, audit:svg 902 renders 0/0/0/0, audit:sim 70/70, golden 70/70, touch 50/50, `u6-l8` and Warmup at 390×844 light + dark (0 console errors, 0 overflow), Inspector byte-identical on `u0-l7`. |

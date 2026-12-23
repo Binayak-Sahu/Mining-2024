@@ -9,6 +9,7 @@ import { EquationForgeCard } from "./EquationForgeCard";
 import { NumericWorkbenchCard } from "./NumericWorkbenchCard";
 import { ShiftCrisisCard } from "./ShiftCrisisCard";
 import { RapidStatutorySwipeCard } from "./RapidStatutorySwipeCard";
+import { OrderCard } from "./OrderCard";
 
 export interface StageRendererProps {
   stage: Stage;
@@ -38,5 +39,7 @@ export function StageRenderer({ stage, onMistake, onDone, onSubProgress, seed, s
       return <ShiftCrisisCard stage={stage} {...common} />;
     case "swipe":
       return <RapidStatutorySwipeCard stage={stage} {...common} />;
+    case "order":
+      return <OrderCard stage={stage} {...common} />;
   }
 }
